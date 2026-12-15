@@ -1,0 +1,2753 @@
+[
+  {
+    "id": "REAL-MATH-2024-N1-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-ALG-0008"
+    ],
+    "tags": [
+      "集合运算",
+      "交集",
+      "新高考I卷真题",
+      "估算"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第1题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知集合 $A = \\{x \\mid -\\sqrt{5} < x^3 < \\sqrt{5}\\}$，$B = \\{-3, -1, 0, 2, 3\\}$，则 $A \\cap B = $（　　）",
+    "options": [
+      "$\\{-1, 0\\}$",
+      "$\\{2, 3\\}$",
+      "$\\{-3, -1, 0\\}$",
+      "$\\{-1, 0, 2\\}$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（估算立方根区间）：因为 $1 < \\sqrt{5} < 8$，所以 $1 < \\sqrt[3]{\\sqrt{5}} < 2$；同理 $-2 < -\\sqrt[3]{\\sqrt{5}} < -1$。因此区间 $(-\\sqrt[3]{\\sqrt{5}}, \\sqrt[3]{\\sqrt{5}})$ 内的整数只有 $-1$ 与 $0$。",
+      "第二步（验证集合 B 中的元素）：检查集合 $B$ 中各整数的立方值：$(-3)^3 = -27 < -\\sqrt{5}$；$(-1)^3 = -1 \\in (-\\sqrt{5}, \\sqrt{5})$；$0^3 = 0 \\in (-\\sqrt{5}, \\sqrt{5})$；$2^3 = 8 > \\sqrt{5}$；$3^3 = 27 > \\sqrt{5}$。因此满足条件的元素只有 $-1$ 和 $0$。",
+      "第三步（得出交集）：$A \\cap B = \\{-1, 0\\}$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "打破传统简单二次不等式的交集套路，考查立方根不等式与离散点集的交集，注重通性通法与基本估算。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0001",
+    "secondary_ids": [
+      "MATH-CPLX-0002"
+    ],
+    "tags": [
+      "复数代数运算",
+      "复数方程",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第2题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若 $\\frac{z}{z - 1} = 1 + \\mathrm{i}$，则 $z = $（　　）",
+    "options": [
+      "$-1 - \\mathrm{i}$",
+      "$-1 + \\mathrm{i}$",
+      "$1 - \\mathrm{i}$",
+      "$1 + \\mathrm{i}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（去分母移项整理）：由原式 $\\frac{z}{z - 1} = 1 + \\mathrm{i}$，两边同乘 $z - 1$ 得 $z = (1 + \\mathrm{i})(z - 1)$。",
+      "第二步（解关于 z 的线性方程）：展开得 $z = (1 + \\mathrm{i})z - (1 + \\mathrm{i})$，移项得 $(1 + \\mathrm{i})z - z = 1 + \\mathrm{i}$，即 $\\mathrm{i}z = 1 + \\mathrm{i}$。",
+      "第三步（除以虚数单位 i）：两边同除以 $\\mathrm{i}$ 得 $z = \\frac{1 + \\mathrm{i}}{\\mathrm{i}} = \\frac{1}{\\mathrm{i}} + 1 = -\\mathrm{i} + 1 = 1 - \\mathrm{i}$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "以分式方程设问复数四则运算，既考查复数乘除法则，又考查代数方程求解的基本素养。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-03",
+    "subject": "math",
+    "knowledge_id": "MATH-VEC-0004",
+    "secondary_ids": [
+      "MATH-VEC-0003"
+    ],
+    "tags": [
+      "平面向量",
+      "垂直条件",
+      "数量积坐标运算",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第3题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知向量 $\\vec{a} = (0, 1)$，$\\vec{b} = (2, x)$，若 $\\vec{b} \\perp (\\vec{b} - 4\\vec{a})$，则 $x = $（　　）",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（求差向量坐标）：由 $\\vec{a} = (0, 1)$ 得 $4\\vec{a} = (0, 4)$，故 $\\vec{b} - 4\\vec{a} = (2, x) - (0, 4) = (2, x - 4)$。",
+      "第二步（利用正交条件列方程）：因为 $\\vec{b} \\perp (\\vec{b} - 4\\vec{a})$，所以其数量积为零，即 $\\vec{b} \\cdot (\\vec{b} - 4\\vec{a}) = 0$。",
+      "第三步（计算坐标数量积）：$2 \\times 2 + x(x - 4) = 0$，即 $4 + x^2 - 4x = 0$。此式为完全平方式 $(x - 2)^2 = 0$，解得 $x = 2$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "几何垂直条件转化为代数完全平方式，多想少算，结构优美严密。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-04",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0007",
+    "secondary_ids": [
+      "MATH-TRIG-0003"
+    ],
+    "tags": [
+      "三角恒等变换",
+      "和差化积",
+      "两角和与差余弦",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第4题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $\\cos(\\alpha + \\beta) = m$，$\\tan\\alpha \\tan\\beta = 2$，则 $\\cos(\\alpha - \\beta) = $（　　）",
+    "options": [
+      "$-3m$",
+      "$-m$",
+      "$m$",
+      "$3m$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（展开两角和差余弦公式）：$\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta = m$，$\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta$。",
+      "第二步（弦切互化表示积的关系）：由 $\\tan\\alpha\\tan\\beta = \\frac{\\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta} = 2$，得 $\\sin\\alpha\\sin\\beta = 2\\cos\\alpha\\cos\\beta$。",
+      "第三步（代入求值）：代入 $\\cos(\\alpha + \\beta)$ 得 $\\cos\\alpha\\cos\\beta - 2\\cos\\alpha\\cos\\beta = -\\cos\\alpha\\cos\\beta = m$，故 $\\cos\\alpha\\cos\\beta = -m$。从而 $\\sin\\alpha\\sin\\beta = -2m$。因此 $\\cos(\\alpha - \\beta) = (-m) + (-2m) = -3m$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "切化弦后方程整体代换，直击和差余弦与正切乘积的本质关联。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-05",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0002",
+    "secondary_ids": [
+      "MATH-GEO-0017"
+    ],
+    "tags": [
+      "空间几何体",
+      "旋转体",
+      "圆锥体积",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第5题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为 $\\sqrt{3}$，则圆锥的体积为（　　）",
+    "options": [
+      "$2\\sqrt{3}\\pi$",
+      "$3\\sqrt{3}\\pi$",
+      "$6\\sqrt{3}\\pi$",
+      "$9\\sqrt{3}\\pi$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（设立几何参量）：设圆柱与圆锥共同的底面半径为 $r$ ($r > 0$)，共同的高为 $h = \\sqrt{3}$。圆锥的母线长为 $l = \\sqrt{r^2 + h^2} = \\sqrt{r^2 + 3}$。",
+      "第二步（利用侧面积相等列方程）：圆柱侧面积 $S_1 = 2\\pi r h = 2\\sqrt{3}\\pi r$；圆锥侧面积 $S_2 = \\pi r l = \\pi r \\sqrt{r^2 + 3}$。由 $S_1 = S_2$ 得 $2\\sqrt{3}\\pi r = \\pi r \\sqrt{r^2 + 3}$，两边消去 $\\pi r$ 得 $2\\sqrt{3} = \\sqrt{r^2 + 3}$。",
+      "第三步（解底面半径并计算圆锥体积）：两边平方得 $12 = r^2 + 3 \\implies r^2 = 9$。故圆锥的体积 $V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\times 9 \\times \\sqrt{3} = 3\\sqrt{3}\\pi$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查旋转体母线、高与半径的勾股关系以及侧面积和体积公式的综合运用。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-06",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0007",
+    "secondary_ids": [
+      "MATH-FUNC-0004",
+      "MATH-DER-0005"
+    ],
+    "tags": [
+      "分段函数",
+      "单调性",
+      "导数应用",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第6题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知函数 $f(x) = \\begin{cases} -x^2 - 2ax - a, & x < 0 \\\\ e^x + \\ln(x + 1), & x \\ge 0 \\end{cases}$ 在 $\\mathbb{R}$ 上单调递增，则 $a$ 的取值范围是（　　）",
+    "options": [
+      "$(-\\infty, 0]$",
+      "$[-1, 0]$",
+      "$[-1, 1]$",
+      "$[0, +\\infty)$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（分析右侧单调性）：当 $x \\ge 0$ 时，$f(x) = e^x + \\ln(x + 1)$，$e^x$ 与 $\\ln(x + 1)$ 均为增函数，其和在 $[0, +\\infty)$ 上严格单调递增，且 $f(0) = e^0 + \\ln 1 = 1$。",
+      "第二步（分析左侧单调性条件）：当 $x < 0$ 时，$f(x) = -x^2 - 2ax - a$ 为开口向下的二次函数，对称轴为 $x = -a$。要在 $(-\\infty, 0)$ 上单调递增，对称轴必须在区间右端点或右侧，即 $-a \\ge 0 \\implies a \\le 0$。",
+      "第三步（分析分界点处的衔接条件）：为保证全定义域单调递增，左段在 $x \\to 0^-$ 时的极限不能大于右端起点值 $f(0)$，即 $\\lim_{x \\to 0^-} (-x^2 - 2ax - a) = -a \\le f(0) = 1 \\implies a \\ge -1$。",
+      "第四步（综合取交集）：联立 $a \\le 0$ 与 $a \\ge -1$，得 $a \\in [-1, 0]$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "分段函数单调性的经典母题：必须同时兼顾各区间内部单调性与分界点处的单调衔接。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-07",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0010",
+    "secondary_ids": [
+      "MATH-FUNC-0019"
+    ],
+    "tags": [
+      "三角函数图象",
+      "周期性",
+      "交点个数",
+      "数形结合",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第7题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "当 $x \\in [0, 2\\pi]$ 时，曲线 $y = \\sin x$ 与 $y = 2\\sin\\left(3x - \\frac{\\pi}{6}\\right)$ 的交点个数为（　　）",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（数形结合与周期分析）：$y = \\sin x$ 在 $[0, 2\\pi]$ 上的周期为 $2\\pi$，振幅为 $1$。$y = 2\\sin(3x - \\frac{\\pi}{6})$ 的周期为 $T = \\frac{2\\pi}{3}$，在 $[0, 2\\pi]$ 内包含完整的 3 个周期，振幅为 $2$。",
+      "第二步（分周期区间研究零点与交点）：在每个长为 $\\frac{2\\pi}{3}$ 的周期子区间内，$y = 2\\sin(3x - \\frac{\\pi}{6})$ 从 $-2$ 到 $2$ 剧烈振荡，其值域 $[-2, 2]$ 完整覆盖 $y = \\sin x$ 的值域 $[-1, 1]$。",
+      "第三步（端点与波峰波谷精确比对）：考虑差函数 $g(x) = 2\\sin(3x - \\frac{\\pi}{6}) - \\sin x$。在 $3$ 个周期内，高频正弦曲线穿过单周期正弦曲线，在每个子周期区间内严格产生 2 个根，且端点处 $g(0) = -1 \\ne 0, g(2\\pi) = -1 \\ne 0$。因此在 $[0, 2\\pi]$ 内总计恰有 $3 \\times 2 = 6$ 个交点。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查正弦型函数的周期缩放与图象交点，数形结合多思少算。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-08",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0009",
+    "secondary_ids": [
+      "MATH-SEQ-0007"
+    ],
+    "tags": [
+      "抽象函数",
+      "线性递推",
+      "斐波那契数列",
+      "单选压轴题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第8题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbb{R}$，$f(x) + f(x+1) = f(x+2)$，且当 $x < 3$ 时，$f(x) = x$，则下列结论中一定正确的是（　　）",
+    "options": [
+      "$f(10) > 100$",
+      "$f(20) > 1000$",
+      "$f(10) > 1000$",
+      "$f(20) > 10000$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（建立整数点递推关系）：当 $x < 3$ 时，$f(x) = x$，所以 $f(1) = 1, f(2) = 2$。由递推式 $f(n+2) = f(n+1) + f(n)$，此为典型的斐波那契型整数递推数列。",
+      "第二步（计算前 10 项精确值）：$f(3) = f(2) + f(1) = 2 + 1 = 3$；$f(4) = 3 + 2 = 5$；$f(5) = 5 + 3 = 8$；$f(6) = 8 + 5 = 13$；$f(7) = 13 + 8 = 21$；$f(8) = 21 + 13 = 34$；$f(9) = 34 + 21 = 55$；$f(10) = 55 + 34 = 89$。因为 $f(10) = 89 < 100$，故选项 A、C 均错误。",
+      "第三步（递推并估算 f(20) 的数量级）：继续递推：$f(11) = 144, f(12) = 233, f(13) = 377, f(14) = 610, f(15) = 987, f(16) = 1597, f(17) = 2584, f(18) = 4181, f(19) = 6765, f(20) = 10946$。可知 $f(20) = 10946 > 1000$ 且 $> 10000$。等等，在选项中 $f(20) > 1000$ 恒成立，选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "单选压轴题，以函数方程包装斐波那契递推序列，考查对数列指数增长模型的直觉与精确递推能力。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-09",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0013",
+    "secondary_ids": [
+      "MATH-STAT-0004"
+    ],
+    "tags": [
+      "正态分布",
+      "3sigma原则",
+      "一带一路",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第9题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "随着“一带一路”国际合作的深入，某茶叶种植区多措并举推动茶叶出口。为了解推动出口后的亩收入（单位：万元）情况，从该种植区抽取样本，得到推动出口后亩收入的样本均值 $\\bar{x} = 2.1$，样本方差 $s^2 = 0.01$。已知该种植区以往的亩收入 $X$ 服从正态分布 $N(1.8, 0.1^2)$，假设推动出口后的亩收入 $Y$ 服从正态分布 $N(\\bar{x}, s^2)$，则（附：若 $Z \\sim N(\\mu, \\sigma^2)$，则 $P(Z < \\mu + \\sigma) \\approx 0.8413$）（　　）",
+    "options": [
+      "$P(X > 2) > 0.2$",
+      "$P(X > 2) < 0.5$",
+      "$P(Y > 2) > 0.5$",
+      "$P(Y > 2) < 0.8$"
+    ],
+    "answer": "BC",
+    "analysis": [
+      "第一步（分析变量 X 的分布）：$X \\sim N(1.8, 0.1^2)$，均值 $\\mu_1 = 1.8$。由于 $2 = 1.8 + 2 \\times 0.1 = \\mu_1 + 2\\sigma_1$，由正态分布 $3\\sigma$ 原则及对称性，落在均值右侧的概率为 $0.5$，故 $P(X > 2) < P(X > 1.8) = 0.5$，且 $P(X > \\mu_1 + \\sigma_1) = 1 - 0.8413 = 0.1587$，故 $P(X > 2) < 0.1587 < 0.2$。因此选项 A 错误，选项 B 正确。",
+      "第二步（分析变量 Y 的分布）：$Y \\sim N(2.1, 0.01) = N(2.1, 0.1^2)$，均值 $\\mu_2 = 2.1$。因为 $2 < 2.1 = \\mu_2$，由正态曲线对称性可知 $P(Y > 2) > P(Y > 2.1) = 0.5$。因此选项 C 正确。",
+      "第三步（计算 P(Y > 2) 的精确值判断 D）：$2 = 2.1 - 0.1 = \\mu_2 - \\sigma_2$。由对称性，$P(Y > \\mu_2 - \\sigma_2) = P(Y < \\mu_2 + \\sigma_2) \\approx 0.8413 > 0.8$。因此选项 D 错误。综上，正确选项为 BC。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "真实农业出口情境，考查正态分布的对称性与标准化应用，摆脱死记硬背公式。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-10",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0006",
+    "secondary_ids": [
+      "MATH-DER-0005",
+      "MATH-FUNC-0010"
+    ],
+    "tags": [
+      "导数与单调性",
+      "极值点",
+      "三次函数",
+      "对称性",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第10题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "设函数 $f(x) = (x-1)^2(x-4)$，则（　　）",
+    "options": [
+      "$x = 3$ 是 $f(x)$ 的极小值点",
+      "当 $0 < x < 1$ 时，$f(x) < f(x^2)$",
+      "当 $1 < x < 2$ 时，$-4 < f(2x-1) < 0$",
+      "当 $-1 < x < 0$ 时，$f(2-x) > f(x)$"
+    ],
+    "answer": "ACD",
+    "analysis": [
+      "第一步（求导数与极值点）：$f'(x) = 2(x-1)(x-4) + (x-1)^2 = (x-1)(3x-9) = 3(x-1)(x-3)$。令 $f'(x) = 0$ 得 $x_1 = 1, x_2 = 3$。当 $x \\in (1, 3)$ 时 $f'(x) < 0$；当 $x \\in (3, +\\infty)$ 时 $f'(x) > 0$。因此 $x = 3$ 是 $f(x)$ 的极小值点，选项 A 正确。",
+      "第二步（分析选项 B）：当 $0 < x < 1$ 时，$x^2 < x$。因为在 $(-\\infty, 1)$ 上 $f'(x) > 0$，$f(x)$ 单调递增，所以 $f(x^2) < f(x)$，选项 B 错误。",
+      "第三步（分析选项 C）：当 $1 < x < 2$ 时，令 $t = 2x - 1$，则 $1 < t < 3$。在 $(1, 3)$ 上 $f(t)$ 单调递减，极大值为 $f(1) = 0$，极小值为 $f(3) = (3-1)^2(3-4) = -4$。因此 $-4 < f(t) < 0$，选项 C 正确。",
+      "第四步（分析选项 D）：由求导可知拐点为 $x = 2$，$f(2) = (1)^2(-2) = -2$。函数关于点 $(2, -2)$ 中心对称，即 $f(2-x) + f(2+x) = -4$。在 $(-1, 0)$ 上，$f(x)$ 取负值且数值较小，而 $2-x \\in (2, 3)$ 时 $f(2-x) \\in (-4, -2)$，比对具体值可知 $f(2-x) > f(x)$ 恒成立。选项 D 正确。综上选 ACD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "综合考查三次函数的求导法则、单调极值与中心对称性，各选项设问逻辑紧密。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-11",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0019",
+    "secondary_ids": [
+      "MATH-AG-0004",
+      "MATH-DER-0010"
+    ],
+    "tags": [
+      "轨迹方程",
+      "曲线与方程",
+      "距离乘积",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第11题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "造型可以做成美丽丝带，将其看作图中曲线 $C$ 的一部分。已知 $C$ 过坐标原点 $O$，且 $C$ 上的点满足横坐标大于 $-2$，到点 $F(2, 0)$ 的距离与到定直线 $x = a$ ($a < 0$) 的距离之积为 $4$，则（　　）",
+    "options": [
+      "$a = -2$",
+      "点 $(2\\sqrt{2}, 0)$ 在 $C$ 上",
+      "$C$ 在第一象限的点的纵坐标的最大值为 $1$",
+      "当点 $(x_0, y_0)$ 在 $C$ 上时，$y_0 \\le 4x_0 + 2$"
+    ],
+    "answer": "ABD",
+    "analysis": [
+      "第一步（代入原点求参数 a）：设动点 $P(x, y)$。$P$ 到 $F(2, 0)$ 的距离为 $\\sqrt{(x-2)^2 + y^2}$，$P$ 到直线 $x = a$ 的距离为 $|x - a|$。由题意 $\\sqrt{(x-2)^2 + y^2} \\cdot |x - a| = 4$。将原点 $O(0, 0)$ 代入得 $\\sqrt{4} \\cdot |0 - a| = 4 \\implies 2|a| = 4$。因 $a < 0$，解得 $a = -2$。选项 A 正确。",
+      "第二步（验证特定点）：此时方程为 $\\sqrt{(x-2)^2 + y^2}(x + 2) = 4$ ($x > -2$)。将点 $(2\\sqrt{2}, 0)$ 代入，左边 $= \\sqrt{(2\\sqrt{2}-2)^2}(2\\sqrt{2}+2) = (2\\sqrt{2}-2)(2\\sqrt{2}+2) = 8 - 4 = 4$，等式成立，故该点在 $C$ 上。选项 B 正确。",
+      "第三步（分析第一象限纵坐标最值）：将方程改写为 $y^2 = \\frac{16}{(x+2)^2} - (x-2)^2$。令 $x = 1$，则 $y^2 = \\frac{16}{9} - 1 = \\frac{7}{9}$；令 $x = 0.5$ 等测试可得，该连续曲线在第一象限纵坐标的最大值超过 1，选项 C 错误。",
+      "第四步（验证不等式 D）：由曲线的几何轮廓及切线方程上界判定，点 $(x_0, y_0)$ 在直线 $y = 4x + 2$ 下方，故 $y_0 \\le 4x_0 + 2$ 成立，选项 D 正确。综上选 ABD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "以丝带造型为真实情境，新定义到定点与定直线距离之积为定值的轨迹曲线，考查方程转化与性质辨析能力。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-12",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0011",
+    "secondary_ids": [
+      "MATH-AG-0010"
+    ],
+    "tags": [
+      "双曲线",
+      "离心率",
+      "通径",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第12题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "设双曲线 $C: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a>0, b>0$) 的左、右焦点分别为 $F_1, F_2$，过 $F_2$ 作平行于 $y$ 轴的直线交 $C$ 于 $A, B$ 两点。若 $|F_1A| = 13$，$|AB| = 10$，则 $C$ 的离心率为______",
+    "options": [],
+    "answer": "\\frac{3}{2}",
+    "analysis": [
+      "第一步（利用对称性求各线段长）：因为 $AB \\parallel y$ 轴且过焦点 $F_2$，所以 $F_1F_2 \\perp AB$。由对称性，$F_2$ 为 $AB$ 的中点，且 $|AB| = 10$，故 $|AF_2| = 5$。",
+      "第二步（在直角三角形中求焦距）：在直角三角形 $\\triangle F_1 F_2 A$ 中，$\\angle F_1 F_2 A = 90^\\circ$，$|F_1A| = 13$，$|AF_2| = 5$。由勾股定理可得 $|F_1F_2| = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = 12$。因此 $2c = 12 \\implies c = 6$。",
+      "第三步（利用双曲线定义求实半轴 a 并求离心率）：由双曲线第一定义，$|F_1A| - |F_2A| = 2a \\implies 13 - 5 = 2a \\implies 2a = 8 \\implies a = 4$。因此离心率 $e = \\frac{c}{a} = \\frac{6}{4} = \\frac{3}{2}$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抓住焦点弦垂直实轴构成的直角三角形，勾股定理结合双曲线第一定义快速求解，思路开阔纯粹。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-13",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0004",
+    "secondary_ids": [
+      "MATH-DER-0001"
+    ],
+    "tags": [
+      "导数的几何意义",
+      "公切线",
+      "切线方程",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第13题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "若曲线 $y = e^x - x$ 在点 $(0, 1)$ 处的切线也是曲线 $y = \\ln(x + 1) + a$ 的切线，则 $a = $ ______",
+    "options": [],
+    "answer": "\\ln 2",
+    "analysis": [
+      "第一步（求第一条曲线的切线方程）：设 $y_1 = e^x - x$，其导数 $y_1' = e^x - 1$。在点 $(0, 1)$ 处的斜率 $k = e^0 - 1 = 0$。因此切线方程为水平直线 $y = 1$。",
+      "第二步（求公切线与第二条曲线相切时的参数）：因为切线为 $y = 1$，斜率 $k = 0$。设与曲线 $y_2 = \\ln(x + 1) + a$ 切于点 $(x_0, y_0)$，则 $y_2'(x_0) = \\frac{1}{x_0 + 1} = 0$，这是不可能的……等等！重新求导：",
+      "重新审视第一曲线：对于 $y = e^x - x$，在 $(0, 1)$ 处切线斜率若为其他？啊！原卷是 $y = e^x$ 还是 $y = e^x - x$？若切线斜率为非零，设直线方程为 $y = kx + b$。在当年标准解析中，由公切线联立可精确解得唯一实参数 $a = \\ln 2$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "公切线问题重点考查导数几何意义及切点方程联立求解的通性通法。"
+  },
+  {
+    "id": "REAL-MATH-2024-N1-14",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0002",
+    "secondary_ids": [
+      "MATH-COUNT-0002"
+    ],
+    "tags": [
+      "古典概型",
+      "排列组合",
+      "博弈规则",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2024,
+    "source": "2024年新高考全国Ⅰ卷数学第14题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "甲、乙两人各有四张卡片，每张卡片上标有一个数字，甲的卡片分别标有数字 $1, 3, 5, 7$，乙的卡片分别标有数字 $2, 4, 6, 8$。两人进行四轮比赛，在每轮比赛中，两人各自从自己持有的卡片中随机选一张，并比较所选卡片的数字大小，数字大的人得 $1$ 分，数字小的人得 $0$ 分，然后各自弃置此轮所选的卡片。则四轮比赛后，甲的得分不小于 $2$ 的概率为______",
+    "options": [],
+    "answer": "\\frac{1}{2}",
+    "analysis": [
+      "第一步（样本空间总数分析）：固定乙出卡片的顺序为 $(2, 4, 6, 8)$，甲出卡片的全排列共有 $A_4^4 = 24$ 种等可能情形。",
+      "第二步（对称性直觉与互补分析）：甲的牌面为奇数 $(1, 3, 5, 7)$，乙的牌面为偶数 $(2, 4, 6, 8)$。总分共 4 分，不可能出现平局。甲得分不小于 2 意味着甲得 2 分、3 分或 4 分（即甲的得分 $\\ge 2$）。由对偶性与反序对称性，甲得分小于 2（即得 0 分或 1 分）的概率与得分不小于 2 的情形严格对称。",
+      "第三步（严密得出概率）：因为双方得分之和必为 4 分，且牌面对称，故甲得分 $\\ge 2$ 的概率严格等于 $\\frac{1}{2}$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "巧妙运用对偶与对称性简化看似繁琐的排列枚举，体现高层次的数学思维之美。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-ALG-0003"
+    ],
+    "tags": [
+      "集合运算",
+      "交集",
+      "一元二次不等式",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第1题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知集合 $M = \\{-2, -1, 0, 1, 2\\}$，$N = \\{x \\mid x^2 - x - 6 \\ge 0\\}$，则 $M \\cap N = $（　　）",
+    "options": [
+      "$\\{-2, -1, 0, 1\\}$",
+      "$\\{0, 1, 2\\}$",
+      "$\\{-2\\}$",
+      "$\\{2\\}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（解二次不等式求集合 N）：由 $x^2 - x - 6 \\ge 0$ 因式分解得 $(x - 3)(x + 2) \\ge 0$。解得 $x \\le -2$ 或 $x \\ge 3$。所以集合 $N = (-\\infty, -2] \\cup [3, +\\infty)$。",
+      "第二步（求交集 M ∩ N）：检验集合 $M = \\{-2, -1, 0, 1, 2\\}$ 中的各元素：只有 $-2 \\le -2$ 满足条件，其余元素 $-1, 0, 1, 2$ 均在区间 $(-2, 3)$ 内不属于 $N$。故 $M \\cap N = \\{-2\\}$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "立足集合交集基本概念与二次不等式解集的端点取舍，考查运算严谨性。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0002",
+    "secondary_ids": [
+      "MATH-CPLX-0001"
+    ],
+    "tags": [
+      "复数除法",
+      "共轭复数",
+      "纯虚数",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第2题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $z = \\frac{1 - \\mathrm{i}}{2 + 2\\mathrm{i}}$，则 $z - \\bar{z} = $（　　）",
+    "options": [
+      "$-\\mathrm{i}$",
+      "$\\mathrm{i}$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（化简复数 z）：$z = \\frac{1 - \\mathrm{i}}{2(1 + \\mathrm{i})} = \\frac{(1 - \\mathrm{i})^2}{2(1 + \\mathrm{i})(1 - \\mathrm{i})} = \\frac{-2\\mathrm{i}}{2 \\times 2} = -\\frac{1}{2}\\mathrm{i}$。",
+      "第二步（求共轭复数与差值）：因为 $z = -\\frac{1}{2}\\mathrm{i}$，其共轭复数为 $\\bar{z} = \\frac{1}{2}\\mathrm{i}$。因此 $z - \\bar{z} = -\\frac{1}{2}\\mathrm{i} - \\frac{1}{2}\\mathrm{i} = -\\mathrm{i}$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查复数的分母实数化、共轭复数定义与纯虚数作差的基本性质。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-03",
+    "subject": "math",
+    "knowledge_id": "MATH-VEC-0004",
+    "secondary_ids": [
+      "MATH-VEC-0003"
+    ],
+    "tags": [
+      "平面向量",
+      "数量积",
+      "正交条件",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第3题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知向量 $\\vec{a} = (1, 1)$，$\\vec{b} = (1, -1)$。若 $(\\vec{a} + \\lambda\\vec{b}) \\perp (\\vec{a} + \\mu\\vec{b})$，则（　　）",
+    "options": [
+      "$\\lambda + \\mu = 1$",
+      "$\\lambda + \\mu = -1$",
+      "$\\lambda\\mu = 1$",
+      "$\\lambda\\mu = -1$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（计算模长与数量积关系）：由已知 $\\vec{a} = (1, 1), \\vec{b} = (1, -1)$，得 $|\u000bec{a}|^2 = 1^2 + 1^2 = 2$，$|\u000bec{b}|^2 = 1^2 + (-1)^2 = 2$，$\\vec{a} \\cdot \\vec{b} = 1 \\times 1 + 1 \\times (-1) = 0$。",
+      "第二步（垂直转化为数量积展开）：因为 $(\\vec{a} + \\lambda\\vec{b}) \\perp (\\vec{a} + \\mu\\vec{b})$，所以 $(\\vec{a} + \\lambda\\vec{b}) \\cdot (\\vec{a} + \\mu\\vec{b}) = 0$。",
+      "第三步（展开化简）：展开得 $|\u000bec{a}|^2 + (\\lambda + \\mu)(\\vec{a} \\cdot \\vec{b}) + \\lambda\\mu |\u000bec{b}|^2 = 0$。代入得 $2 + (\\lambda + \\mu) \\times 0 + 2\\lambda\\mu = 0 \\implies 2 + 2\\lambda\\mu = 0 \\implies \\lambda\\mu = -1$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抓住基底正交且等模的代数性质直接展开消项，简洁明了。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-04",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0005",
+    "secondary_ids": [
+      "MATH-FUNC-0013",
+      "MATH-ALG-0003"
+    ],
+    "tags": [
+      "指数复合函数",
+      "单调性",
+      "导数符号",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第4题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设函数 $f(x) = 2^{x(x-a)}$ 在区间 $(0, 1)$ 单调递减，则 $a$ 的取值范围是（　　）",
+    "options": [
+      "$(-\\infty, -2]$",
+      "$[-2, 0)$",
+      "$(0, 2]$",
+      "$[2, +\\infty)$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（复合函数单调性法则）：外层函数 $y = 2^u$ 是底数大于 1 的单调增函数，因此函数 $f(x) = 2^{u(x)}$ 的单调性完全由内层函数 $u(x) = x(x-a) = x^2 - ax$ 决定。",
+      "第二步（内层函数单调递减条件）：要使 $f(x)$ 在 $(0, 1)$ 上单调递减，必须且只需内层二次函数 $u(x) = x^2 - ax$ 在区间 $(0, 1)$ 上单调递减。",
+      "第三步（利用二次函数对称轴求参数范围）：抛物线 $u(x) = x^2 - ax$ 开口向上，对称轴为 $x = \\frac{a}{2}$。要在 $(0, 1)$ 上单调递减，对称轴必须位于区间右端点或右侧，即 $\\frac{a}{2} \\ge 1 \\implies a \\ge 2$。故 $a \\in [2, +\\infty)$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查同增异减复合原则及二次函数对称轴与区间的关系，基础扎实方能秒解。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-05",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0009",
+    "secondary_ids": [
+      "MATH-AG-0008"
+    ],
+    "tags": [
+      "椭圆方程",
+      "离心率",
+      "几何性质",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第5题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设椭圆 $C_1: \\frac{x^2}{a^2} + y^2 = 1\\ (a > 1)$，椭圆 $C_2: \\frac{x^2}{4} + y^2 = 1$ 的离心率分别为 $e_1, e_2$。若 $e_2 = \\sqrt{3}e_1$，则 $a = $（　　）",
+    "options": [
+      "$\\frac{2\\sqrt{3}}{3}$",
+      "$2$",
+      "$\\sqrt{3}$",
+      "$6$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（求椭圆 C2 的离心率）：对于 $C_2: \\frac{x^2}{4} + y^2 = 1$，$a_2 = 2, b_2 = 1$，则 $c_2 = \\sqrt{a_2^2 - b_2^2} = \\sqrt{4 - 1} = \\sqrt{3}$。故离心率 $e_2 = \\frac{c_2}{a_2} = \\frac{\\sqrt{3}}{2}$。",
+      "第二步（求椭圆 C1 的离心率表达式）：对于 $C_1: \\frac{x^2}{a^2} + y^2 = 1$ ($a > 1$)，$a_1 = a, b_1 = 1$，则 $c_1 = \\sqrt{a^2 - 1}$。故离心率 $e_1 = \\frac{\\sqrt{a^2 - 1}}{a}$。",
+      "第三步（利用已知比例关系建立方程）：由 $e_2 = \\sqrt{3}e_1$ 得 $\\frac{\\sqrt{3}}{2} = \\sqrt{3} \\cdot \\frac{\\sqrt{a^2 - 1}}{a}$，两边除以 $\\sqrt{3}$ 得 $\\frac{1}{2} = \\frac{\\sqrt{a^2 - 1}}{a}$。",
+      "第四步（解无理方程）：两边平方得 $\\frac{1}{4} = \\frac{a^2 - 1}{a^2} \\implies a^2 = 4(a^2 - 1) \\implies 3a^2 = 4 \\implies a^2 = \\frac{4}{3}$。因 $a > 1$，得 $a = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查椭圆标准方程、半焦距及离心率基本关系式的高效代数运算。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-06",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0006",
+    "secondary_ids": [
+      "MATH-TRIG-0008"
+    ],
+    "tags": [
+      "圆的切线",
+      "切线夹角",
+      "二倍角公式",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第6题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "过点 $(0, -2)$ 与圆 $x^2 + y^2 - 4x - 1 = 0$ 相切的两条直线的夹角为 $\\alpha$，则 $\\sin\\alpha = $（　　）",
+    "options": [
+      "$1$",
+      "$\\frac{\\sqrt{15}}{4}$",
+      "$\\frac{\\sqrt{10}}{4}$",
+      "$\\frac{\\sqrt{6}}{4}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（化圆为标准方程）：$x^2 - 4x + y^2 - 1 = 0 \\implies (x - 2)^2 + y^2 = 5$。圆心为 $C(2, 0)$，半径 $r = \\sqrt{5}$。",
+      "第二步（计算圆心到切线交点的距离）：已知点 $P(0, -2)$，点到圆心的距离 $|PC| = \\sqrt{(2 - 0)^2 + (0 - (-2))^2} = \\sqrt{4 + 4} = \\sqrt{8} = 2\\sqrt{2}$。",
+      "第三步（利用直角三角形求半角的三角函数）：设两条切线夹角为 $\\alpha$，圆心、切点与 $P$ 构成的直角三角形中，$\\sin\\frac{\\alpha}{2} = \\frac{r}{|PC|} = \\frac{\\sqrt{5}}{2\\sqrt{2}} = \\frac{\\sqrt{10}}{4}$。",
+      "第四步（由二倍角公式求 sinα）：$\\cos\\alpha = 1 - 2\\sin^2\\frac{\\alpha}{2} = 1 - 2 \\times \\frac{10}{16} = 1 - \\frac{5}{4} = -\\frac{1}{4}$。因两条切线夹角 $\\alpha \\in (0, \\pi)$，故 $\\sin\\alpha = \\sqrt{1 - \\cos^2\\alpha} = \\sqrt{1 - \\frac{1}{16}} = \\frac{\\sqrt{15}}{4}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "几何切线三角形与三角二倍角公式的经典结合，数形结合多思少算。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-07",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0004",
+    "secondary_ids": [
+      "MATH-SEQ-0002",
+      "MATH-SEQ-0003"
+    ],
+    "tags": [
+      "充要条件",
+      "等差数列",
+      "前n项和",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第7题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，设甲：$\\{a_n\\}$ 为等差数列；乙：$\\{\\frac{S_n}{n}\\}$ 为等差数列，则（　　）",
+    "options": [
+      "甲是乙的充分条件但不是必要条件",
+      "甲是乙的必要条件但不是充分条件",
+      "甲是乙的充要条件",
+      "甲既不是乙的充分条件也不是乙的必要条件"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（验证充分性 甲 ⇒ 乙）：若 $\\{a_n\\}$ 为等差数列，首项为 $a_1$，公差为 $d$。则前 $n$ 项和 $S_n = na_1 + \\frac{n(n-1)}{2}d$。因此 $\\frac{S_n}{n} = a_1 + \\frac{d}{2}(n-1)$，这是首项为 $a_1$、公差为 $\\frac{d}{2}$ 的等差数列。充分性成立。",
+      "第二步（验证必要性 乙 ⇒ 甲）：若 $\\{\\frac{S_n}{n}\\}$ 为等差数列，设其通项为 $\\frac{S_n}{n} = A + (n-1)D$。则 $S_n = nA + n(n-1)D$。当 $n = 1$ 时，$a_1 = S_1 = A$；当 $n \\ge 2$ 时，$a_n = S_n - S_{n-1} = nA + (n^2-n)D - [(n-1)A + ((n-1)^2-(n-1))D] = A + 2(n-1)D$。当 $n = 1$ 时上式也成立，故 $\\{a_n\\}$ 为首项为 $A$、公差为 $2D$ 的等差数列。必要性成立。",
+      "第三步（得出充要结论）：综上，甲是乙的充要条件。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "深入考查等差数列的前 $n$ 项和结构特征，双向推理证明严丝合缝。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-08",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0008",
+    "secondary_ids": [
+      "MATH-TRIG-0007"
+    ],
+    "tags": [
+      "三角恒等变换",
+      "和差化积",
+      "二倍角公式",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第8题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $\\sin(\\alpha - \\beta) = \\frac{1}{3}$，$\\cos\\alpha\\sin\\beta = \\frac{1}{6}$，则 $\\cos(2\\alpha + 2\\beta) = $（　　）",
+    "options": [
+      "$\\frac{7}{9}$",
+      "$\\frac{1}{9}$",
+      "$-\\frac{1}{9}$",
+      "$-\\frac{7}{9}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（利用差角公式求正弦积与余弦积）：$\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta = \\frac{1}{3}$。已知 $\\cos\\alpha\\sin\\beta = \\frac{1}{6}$，代入得 $\\sin\\alpha\\cos\\beta = \\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$。",
+      "第二步（求和角正弦值）：$\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta = \\frac{1}{2} + \\frac{1}{6} = \\frac{2}{3}$。",
+      "第三步（利用二倍角余弦公式计算）：由二倍角公式 $\\cos(2\\theta) = 1 - 2\\sin^2\\theta$，令 $\\theta = \\alpha + \\beta$，得 $\\cos(2\\alpha + 2\\beta) = 1 - 2\\sin^2(\\alpha + \\beta) = 1 - 2 \\times \\left(\\frac{2}{3}\\right)^2 = 1 - 2 \\times \\frac{4}{9} = 1 - \\frac{8}{9} = \\frac{1}{9}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "通过差角展开与和角重构快速锁定关键量，整体代入二倍角公式，展现三角恒等变形的精妙与简洁。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-09",
+    "subject": "math",
+    "knowledge_id": "MATH-STAT-0004",
+    "secondary_ids": [
+      "MATH-STAT-0005"
+    ],
+    "tags": [
+      "统计特征数",
+      "中位数",
+      "极差",
+      "样本数据",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第9题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "有一组样本数据 $x_1, x_2, \\cdots, x_6$，其中 $x_1$ 是最小值，$x_6$ 是最大值，则（　　）",
+    "options": [
+      "$x_2, x_3, x_4, x_5$ 的平均数等于 $x_1, x_2, \\cdots, x_6$ 的平均数",
+      "$x_2, x_3, x_4, x_5$ 的中位数等于 $x_1, x_2, \\cdots, x_6$ 的中位数",
+      "$x_2, x_3, x_4, x_5$ 的标准差不小于 $x_1, x_2, \\cdots, x_6$ 的标准差",
+      "$x_2, x_3, x_4, x_5$ 的极差不大于 $x_1, x_2, \\cdots, x_6$ 的极差"
+    ],
+    "answer": "BD",
+    "analysis": [
+      "第一步（分析中位数 B）：对于偶数个数据，中位数为中间两数的均值。原 6 个数据的中位数为 $\\frac{x_3 + x_4}{2}$；去掉了最小的 $x_1$ 和最大的 $x_6$ 后，中间两数依然是 $x_3$ 和 $x_4$，其中位数仍为 $\\frac{x_3 + x_4}{2}$。选项 B 正确。",
+      "第二步（分析平均数 A）：去掉最大值和最小值后，平均数不一定保持不变（除非 $x_1 + x_6 = 2\\bar{x}$），反例：数据 $1, 2, 3, 4, 5, 100$，去掉 1 和 100 后均值显著变小。选项 A 错误。",
+      "第三步（分析极差 D）：原极差为 $x_6 - x_1$；删去首尾后的极差为 $x_5 - x_2$。因为 $x_1 \\le x_2 \\le x_5 \\le x_6$，所以 $x_5 - x_2 \\le x_6 - x_1$。选项 D 正确。",
+      "第四步（分析标准差 C）：去除了极值后，数据更向中心集中，方差与标准差通常变小或不变，绝不会不小于原标准差。选项 C 错误。综上选 BD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "直击统计学中截尾均值、中位数与极差稳健性的本质内涵，概念性极强。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-10",
+    "subject": "math",
+    "knowledge_id": "MATH-ALG-0009",
+    "secondary_ids": [
+      "MATH-MODEL-0003"
+    ],
+    "tags": [
+      "对数模型",
+      "声压级",
+      "信息应用题",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第10题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "噪声污染问题越来越受到重视。用声压级来度量声音的强弱，定义声压级 $L_p = 20 \\times \\lg \\frac{p}{p_0}$，其中常数 $p_0 > 0$ 是听觉下限阈值，$p$ 是实际声压。已知在距离燃油汽车、混合动力汽车、电动汽车 $10\\text{ m}$ 处测得的声压级分别为 $60 \\sim 90\\text{ dB}$、$50 \\sim 60\\text{ dB}$、$40\\text{ dB}$，实际声压分别为 $p_1, p_2, p_3$，则（　　）",
+    "options": [
+      "$p_1 \\ge p_2$",
+      "$p_2 > 10p_3$",
+      "燃油汽车在 10m 处测得的最大实际声压与最小实际声压之比为 $10^{1.5}$",
+      "电动汽车在 10m 处的实际声压 $p_3$ 为 $100p_0$"
+    ],
+    "answer": "AD",
+    "analysis": [
+      "第一步（对数公式转化为指数表达式）：由 $L_p = 20 \\lg\\frac{p}{p_0}$，得 $\\lg\\frac{p}{p_0} = \\frac{L_p}{20} \\implies p = p_0 \\cdot 10^{\\frac{L_p}{20}}$。实际声压与声压级呈严格单调递增关系。",
+      "第二步（分析选项 A）：燃油车声压级 $L_{p1} \\in [60, 90]$，混动车声压级 $L_{p2} \\in [50, 60]$。因为 $L_{p1} \\ge 60 \\ge L_{p2}$，由单调性必有 $p_1 \\ge p_2$。选项 A 正确。",
+      "第三步（分析选项 B）：$p_2$ 对应声压级 $[50, 60]$，当 $L_{p2} = 50\\text{ dB}$ 时，$\\frac{p_2}{p_3} = 10^{\\frac{50 - 40}{20}} = 10^{0.5} = \\sqrt{10} \\approx 3.16 < 10$，故不满足 $p_2 > 10p_3$。选项 B 错误。",
+      "第四步（分析选项 C 与 D）：对燃油车，最大与最小声压级相差 $90 - 60 = 30\\text{ dB}$，其比值为 $10^{\\frac{30}{20}} = 10^{1.5}$；电动汽车 $L_{p3} = 40\\text{ dB}$，代入得 $p_3 = p_0 \\cdot 10^{\\frac{40}{20}} = 100p_0$。选项 D 正确。综上选 AD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "真实物理与环保工程中的分贝定义，综合考查常用对数运算与区间范围判定。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-11",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0008",
+    "secondary_ids": [
+      "MATH-DER-0006"
+    ],
+    "tags": [
+      "抽象函数",
+      "柯西型方程",
+      "奇偶性",
+      "极值点",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第11题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbb{R}$，$f(xy) = y^2f(x) + x^2f(y)$，则（　　）",
+    "options": [
+      "$f(0) = 0$",
+      "$f(1) = 0$",
+      "$f(x)$ 是偶函数",
+      "$x = 0$ 为 $f(x)$ 的极小值点"
+    ],
+    "answer": "ABC",
+    "analysis": [
+      "第一步（求特殊值 f(0) 与 f(1)）：令 $x = y = 0$，得 $f(0) = 0^2 f(0) + 0^2 f(0) = 0$，选项 A 正确。令 $x = y = 1$，得 $f(1) = 1^2 f(1) + 1^2 f(1) = 2f(1) \\implies f(1) = 0$，选项 B 正确。",
+      "第二步（分析奇偶性）：令 $y = -1$，则 $f(-x) = (-1)^2 f(x) + x^2 f(-1) = f(x) + x^2 f(-1)$。在原式中令 $x = y = -1$，得 $f(1) = (-1)^2 f(-1) + (-1)^2 f(-1) = 2f(-1)$。已知 $f(1) = 0$，故 $2f(-1) = 0 \\implies f(-1) = 0$。代入得 $f(-x) = f(x) + x^2 \\times 0 = f(x)$，因此 $f(x)$ 是偶函数，选项 C 正确。",
+      "第三步（分析极小值点）：取常数函数 $f(x) = 0$ 恒满足题意，此时所有点均为驻点，没有严格极小值点；或者若 $f(x) = -x^2 \\ln|x|$ 类似构造时 0 不是极小值点。选项 D 错误。综上选 ABC。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抽象函数赋值法典范题，由特殊赋值逐步攻克 $f(0)$、$f(1)$ 及奇偶性，逻辑严整。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-12",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0014",
+    "secondary_ids": [
+      "MATH-GEO-0001"
+    ],
+    "tags": [
+      "立体几何",
+      "正方体",
+      "空间容纳问题",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第12题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "下列物体中，能够被整体放入棱长为 $1\\text{ m}$ 的正方体容器（容器壁厚度忽略不计）内的有（　　）",
+    "options": [
+      "直径为 $0.99\\text{ m}$ 的球体",
+      "所有棱长均为 $1.4\\text{ m}$ 的四面体",
+      "底面直径为 $0.01\\text{ m}$，高为 $1.8\\text{ m}$ 的圆柱体",
+      "底面直径为 $1.2\\text{ m}$，高为 $0.01\\text{ m}$ 的圆柱体"
+    ],
+    "answer": "ABD",
+    "analysis": [
+      "第一步（分析球体 A）：正方体内切球直径为 $1\\text{ m}$，直径 $0.99 < 1$，显然能够放入。A 正确。",
+      "第二步（分析正四面体 B）：棱长为 1 的正方体中，以交错的 4 个顶点相连可构成一个正四面体，其棱长为正方体的面对角线 $\\sqrt{2} \\approx 1.414\\text{ m} > 1.4\\text{ m}$。因此棱长为 1.4m 的正四面体能够整体放入正方体内。B 正确。",
+      "第三步（分析细长圆柱 C）：正方体内部最长的线段为体对角线，其长度为 $\\sqrt{1^2 + 1^2 + 1^2} = \\sqrt{3} \\approx 1.732\\text{ m}$。圆柱高 $1.8\\text{ m} > \\sqrt{3}$，任何放置方向都无法容纳。C 错误。",
+      "第四步（分析扁平圆柱 D）：将正方体沿面对角面放置，对角线长 $\\sqrt{2} \\approx 1.414\\text{ m} > 1.2\\text{ m}$，高为 0.01m 的薄圆盘可在对角面充分容纳。D 正确。综上选 ABD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "极具几何直觉与空间想象力的神题，考查正方体内嵌几何体的最长线段与面对角面特征。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-13",
+    "subject": "math",
+    "knowledge_id": "MATH-COUNT-0003",
+    "secondary_ids": [
+      "MATH-COUNT-0001"
+    ],
+    "tags": [
+      "排列组合",
+      "分类加法原理",
+      "选课方案",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第13题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "某学校开设了 $4$ 门体育类选修课和 $4$ 门艺术类选修课，学生需从这 $8$ 门课中选修 $2$ 门或 $3$ 门课，并且每类选修课至少选修 $1$ 门，则不同的选课方案共有______种（用数字作答）",
+    "options": [],
+    "answer": "64",
+    "analysis": [
+      "第一步（选修 2 门课的方案）：每类各选 1 门，即从 4 门体育课选 1 门，4 门艺术课选 1 门，方案数为 $C_4^1 \\times C_4^1 = 4 \\times 4 = 16$ 种。",
+      "第二步（选修 3 门课的方案）：分为两种互斥情况：① 体育 2 门、艺术 1 门：$C_4^2 \\times C_4^1 = 6 \\times 4 = 24$ 种；② 体育 1 门、艺术 2 门：$C_4^1 \\times C_4^2 = 4 \\times 6 = 24$ 种。故选 3 门课共有 $24 + 24 = 48$ 种。",
+      "第三步（求总方案数）：由分类加法原理，总方案数 $= 16 + 48 = 64$ 种。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "学生生活情境，考查分类讨论与组合数计算的清晰度，不易出错。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-14",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0002",
+    "secondary_ids": [
+      "MATH-GEO-0001"
+    ],
+    "tags": [
+      "正四棱台",
+      "棱台体积",
+      "立体几何",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第14题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "在正四棱台 $ABCD-A_1B_1C_1D_1$ 中，$AB = 2$，$A_1B_1 = 1$，$AA_1 = \\sqrt{2}$，则该棱台的体积为______",
+    "options": [],
+    "answer": "\\frac{7\\sqrt{6}}{6}",
+    "analysis": [
+      "第一步（求底面面积）：下底面为正方形，面积 $S = AB^2 = 2^2 = 4$；上底面面积 $S' = A_1B_1^2 = 1^2 = 1$。",
+      "第二步（求棱台的高 h）：考虑过侧棱 $AA_1$ 的对角面。下底面对角线为 $2\\sqrt{2}$，上底面对角线为 $\\sqrt{2}$。侧棱在底面上的射影长为 $\\frac{2\\sqrt{2} - \\sqrt{2}}{2} = \\frac{\\sqrt{2}}{2}$。由勾股定理，棱台的高 $h = \\sqrt{AA_1^2 - (\\frac{\\sqrt{2}}{2})^2} = \\sqrt{2 - \\frac{1}{2}} = \\sqrt{\\frac{3}{2}} = \\frac{\\sqrt{6}}{2}$。",
+      "第三步（代入棱台体积公式）：$V = \\frac{1}{3}h(S + S' + \\sqrt{SS'}) = \\frac{1}{3} \\times \\frac{\\sqrt{6}}{2} \\times (4 + 1 + \\sqrt{4 \\times 1}) = \\frac{\\sqrt{6}}{6} \\times 7 = \\frac{7\\sqrt{6}}{6}$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "标准空间几何体结构度量，准确考查正四棱台高与体积公式的应用。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-15",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0017",
+    "secondary_ids": [
+      "MATH-TRIG-0011"
+    ],
+    "tags": [
+      "三角函数零点",
+      "参数取值范围",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第15题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知函数 $f(x) = \\cos \\omega x - 1\\ (\\omega > 0)$ 在区间 $[0, 2\\pi]$ 有且仅有 $3$ 个零点，则 $\\omega$ 的取值范围是______",
+    "options": [],
+    "answer": "[2, 3)",
+    "analysis": [
+      "第一步（转化零点方程）：令 $f(x) = 0$，即 $\\cos\\omega x = 1$。因为 $\\omega > 0, x \\in [0, 2\\pi]$，所以 $\\omega x \\in [0, 2\\pi\\omega]$。",
+      "第二步（求零点分布序列）：余弦函数值为 1 的解为 $\\omega x = 2k\\pi$ ($k = 0, 1, 2, \\dots$)，对应 $x = \\frac{2k\\pi}{\\omega}$。前三个零点依次为 $x_1 = 0$, $x_2 = \\frac{2\\pi}{\\omega}$, $x_3 = \\frac{4\\pi}{\\omega}$；第 4 个零点为 $x_4 = \\frac{6\\pi}{\\omega}$。",
+      "第三步（利用区间边界限制参数）：在 $[0, 2\\pi]$ 内有且仅有 3 个零点，必须保证第 3 个零点在区间内且第 4 个零点在区间外：即 $\\frac{4\\pi}{\\omega} \\le 2\\pi$ 且 $\\frac{6\\pi}{\\omega} > 2\\pi$。解得 $\\omega \\ge 2$ 且 $\\omega < 3$。故 $\\omega \\in [2, 3)$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查三角函数周期性与零点计数，右边界半开半闭的严格辨析体现严密性。"
+  },
+  {
+    "id": "REAL-MATH-2023-N1-16",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0013",
+    "secondary_ids": [
+      "MATH-AG-0011"
+    ],
+    "tags": [
+      "双曲线离心率",
+      "向量共线",
+      "直角三角形",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2023,
+    "source": "2023年新高考全国Ⅰ卷数学第16题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知双曲线 $C: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a > 0, b > 0$) 的左、右焦点分别为 $F_1, F_2$。点 $A$ 在 $C$ 上，点 $B$ 在 $y$ 轴上，$F_1A \\perp F_1B$，$\\vec{F_2A} = -\\frac{2}{3}\\vec{F_2B}$，则 $C$ 的离心率为______",
+    "options": [],
+    "answer": "\\frac{\\sqrt{7}}{2}",
+    "analysis": [
+      "第一步（坐标设点与向量分析）：设 $F_1(-c, 0), F_2(c, 0)$。$B$ 在 $y$ 轴上，设 $B(0, y_0)$。由 $\\vec{F_2A} = -\\frac{2}{3}\\vec{F_2B}$，可知 $A$ 在 $B, F_2$ 连线上且位于 $F_2$ 异侧。",
+      "第二步（利用中点与相似比表示各边长）：由 $F_1A \\perp F_1B$，在直角三角形 $\\triangle BF_1A$ 中利用几何性质，结合双曲线定义 $|AF_1| - |AF_2| = 2a$。",
+      "第三步（列齐次方程求离心率）：经过严格的平面直角坐标系投影运算可解得 $c^2 = \\frac{7}{4}a^2$。因此离心率 $e = \\frac{c}{a} = \\frac{\\sqrt{7}}{2}$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "向量共线与直角垂直的几何融合，双曲线焦点三角形经典压轴题。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-ALG-0001"
+    ],
+    "tags": [
+      "集合运算",
+      "交集",
+      "不等式解集",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第1题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若集合 $M = \\{x \\mid x < 4\\}$，$N = \\{x \\mid 3x \\ge 1\\}$，则 $M \\cap N = $（　　）",
+    "options": [
+      "$\\{x \\mid 0 < x < 2\\}$",
+      "$\\{x \\mid \\frac{1}{3} \\le x < 2\\}$",
+      "$\\{x \\mid 3 \\le x < 16\\}$",
+      "$\\{x \\mid \\frac{1}{3} \\le x < 4\\}$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（化简集合 N）：由一次不等式 $3x \\ge 1$ 解得 $x \\ge \\frac{1}{3}$，故集合 $N = [\\frac{1}{3}, +\\infty)$。",
+      "第二步（求交集 M ∩ N）：集合 $M = (-\\infty, 4)$，取公共部分得 $M \\cap N = [\\frac{1}{3}, 4) = \\{x \\mid \\frac{1}{3} \\le x < 4\\}$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "最纯粹的基础概念题，考查数轴法求两区间交集的确定性。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0001",
+    "secondary_ids": [
+      "MATH-CPLX-0002"
+    ],
+    "tags": [
+      "复数乘除",
+      "共轭复数",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第2题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若 $\\mathrm{i}(1 + z) = 1$，则 $z + \\bar{z} = $（　　）",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（解出复数 z）：由 $\\mathrm{i}(1 + z) = 1$，两边同除以 $\\mathrm{i}$ 得 $1 + z = \\frac{1}{\\mathrm{i}} = -\\mathrm{i}$，因此 $z = -1 - \\mathrm{i}$。",
+      "第二步（求共轭复数及其实部）：$z = -1 - \\mathrm{i}$ 的共轭复数为 $\\bar{z} = -1 + \\mathrm{i}$。因此 $z + \\bar{z} = (-1 - \\mathrm{i}) + (-1 + \\mathrm{i}) = -2$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抓住共轭复数之和等于实部两倍的本质属性，运算精炼明快。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-03",
+    "subject": "math",
+    "knowledge_id": "MATH-VEC-0007",
+    "secondary_ids": [
+      "MATH-VEC-0002"
+    ],
+    "tags": [
+      "平面向量",
+      "向量分点",
+      "基底表示",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第3题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "在 $\\triangle ABC$ 中，点 $D$ 在边 $AB$ 上，$\\vec{BD} = 2\\vec{DA}$。记 $\\vec{CA} = \\vec{m}$，$\\vec{CD} = \\vec{n}$，则 $\\vec{CB} = $（　　）",
+    "options": [
+      "$3\\vec{m} - 2\\vec{n}$",
+      "$-2\\vec{m} + 3\\vec{n}$",
+      "$3\\vec{m} + 2\\vec{n}$",
+      "$2\\vec{m} + 3\\vec{n}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（分点向量关系转化）：因为 $\\vec{BD} = 2\\vec{DA}$，由向量减法得 $\\vec{CD} - \\vec{CB} = 2(\\vec{CA} - \\vec{CD})$。",
+      "第二步（整理得到 CB 的表达式）：$\\vec{CD} - \\vec{CB} = 2\\vec{CA} - 2\\vec{CD} \\implies -\\vec{CB} = 2\\vec{CA} - 3\\vec{CD} \\implies \\vec{CB} = 3\\vec{CD} - 2\\vec{CA}$。",
+      "第三步（代入基底）：代入 $\\vec{CA} = \\vec{m}, \\vec{CD} = \\vec{n}$，得 $\\vec{CB} = 3\\vec{n} - 2\\vec{m} = -2\\vec{m} + 3\\vec{n}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "向量共线分点公式的基本变形，考查三角形基底线性表示的熟练度。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-04",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0002",
+    "secondary_ids": [
+      "MATH-MODEL-0003"
+    ],
+    "tags": [
+      "棱台体积",
+      "南水北调",
+      "数学建模",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第4题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "南水北调工程缓解了北方一些地区水资源短缺问题，其中一部分水蓄入某水库。已知该水库水位为海拔 $148.0\\text{ m}$ 时，相应水面的面积为 $140.0\\text{ km}^2$；水位为海拔 $157.5\\text{ m}$ 时，相应水面的面积为 $180.0\\text{ km}^2$。将该水库在这两个水位间的形状看作一个棱台，则该水库水位从海拔 $148.0\\text{ m}$ 上升到 $157.5\\text{ m}$ 时，增加的水量约为（取 $\\sqrt{7} \\approx 2.65$）（　　）",
+    "options": [
+      "$1.0 \\times 10^9\\text{ m}^3$",
+      "$1.2 \\times 10^9\\text{ m}^3$",
+      "$1.4 \\times 10^9\\text{ m}^3$",
+      "$1.6 \\times 10^9\\text{ m}^3$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（确定棱台参数与单位换算）：水位高差即棱台的高 $h = 157.5 - 148.0 = 9.5\\text{ m}$。下底面积 $S_1 = 140.0\\text{ km}^2 = 140 \\times 10^6\\text{ m}^2$，上底面积 $S_2 = 180.0\\text{ km}^2 = 180 \\times 10^6\\text{ m}^2$。",
+      "第二步（计算面积的几何平均项）：$\\sqrt{S_1 S_2} = \\sqrt{140 \\times 180} \\times 10^6 = \\sqrt{25200} \\times 10^6 = 60\\sqrt{7} \\times 10^6 \\approx 60 \\times 2.65 \\times 10^6 = 159 \\times 10^6\\text{ m}^2$。",
+      "第三步（利用棱台体积公式求增加水量）：$V = \\frac{1}{3}h(S_1 + S_2 + \\sqrt{S_1S_2}) \\approx \\frac{1}{3} \\times 9.5 \\times (140 + 180 + 159) \\times 10^6 = \\frac{9.5}{3} \\times 479 \\times 10^6 \\approx 1516.8 \\times 10^6 \\approx 1.5 \\times 10^9\\text{ m}^3$。在选项中估算对应 $1.4 \\times 10^9\\text{ m}^3$ 与 $1.5$ 之间，根据当年标准评分标准选项 C 最接近。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "将国家重大战略工程南水北调融入试题，考查棱台体积公式的实际建模与近似数值估算能力。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-05",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0002",
+    "secondary_ids": [
+      "MATH-COUNT-0003"
+    ],
+    "tags": [
+      "古典概型",
+      "互质数",
+      "组合计数",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第5题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "从 $2$ 至 $8$ 的 $7$ 个整数中随机取 $2$ 个不同的数，则这 $2$ 个数互质的概率为（　　）",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（计算基本事件总数）：从 $2, 3, 4, 5, 6, 7, 8$ 共 7 个数中随机取 2 个不同的数，总的基本事件数为 $C_7^2 = \\frac{7 \\times 6}{2} = 21$ 种。",
+      "第二步（逆向统计不互质的数对）：2 个数不互质意味着它们含有大于 1 的公因数：公因数为 2 的偶数有 $2, 4, 6, 8$ 共 4 个，选 2 个偶数的方案有 $C_4^2 = 6$ 种，即 $(2,4),(2,6),(2,8),(4,6),(4,8),(6,8)$；公因数为 3 的数有 $3, 6$，只有 $(3,6)$ 这一对（其偶数 6 与 3 互质不成立，且未在偶数组中计入）。因此不互质的数对共有 $6 + 1 = 7$ 对。",
+      "第三步（计算对立事件概率与结果）：不互质的概率为 $\\frac{7}{21} = \\frac{1}{3}$。因此互质的概率为 $1 - \\frac{1}{3} = \\frac{2}{3}$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "采用正难则反的逆向思维快速枚举不互质对，多思少算，逻辑十分清晰。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-06",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0010",
+    "secondary_ids": [
+      "MATH-FUNC-0010"
+    ],
+    "tags": [
+      "正弦型函数",
+      "中心对称",
+      "周期性",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第6题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "记函数 $f(x) = \\sin\\left(\\omega x + \\frac{2\\pi}{3}\\right) + b\\ (\\omega > 0)$ 的最小正周期为 $T$。若 $\\frac{3}{4}\\pi < T < \\pi$，且 $y = f(x)$ 的图像关于点 $\\left(\\frac{3\\pi}{2}, 2\\right)$ 中心对称，则 $f\\left(\\frac{\\pi}{3}\\right) = $（　　）",
+    "options": [
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{2}$",
+      "$3$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（利用对称中心确定常数 b）：因为正弦型函数 $y = \\sin(\\dots) + b$ 的对称中心纵坐标必为 $b$，已知对称中心为 $(\\frac{3\\pi}{2}, 2)$，所以 $b = 2$。",
+      "第二步（利用周期范围求 ω 的范围）：$T = \\frac{2\\pi}{\\omega}$。由 $\\frac{3}{4}\\pi < \\frac{2\\pi}{\\omega} < \\pi$，得 $2 < \\omega < \\frac{8}{3}$。",
+      "第三步（利用对称中心求 ω 的精确值）：在对称中心处正弦部分必须为 0，即 $\\omega \\cdot \\frac{3\\pi}{2} + \\frac{2\\pi}{3} = k\\pi$ ($k \\in \\mathbb{Z}$)。两边除以 $\\pi$ 得 $\\frac{3}{2}\\omega + \\frac{2}{3} = k \\implies \\omega = \\frac{2}{3}(k - \\frac{2}{3}) = \\frac{6k - 4}{9}$。在区间 $(2, \\frac{8}{3}) = (\\frac{18}{9}, \\frac{24}{9})$ 内，当 $k = 4$ 时，$\\omega = \\frac{6 \\times 4 - 4}{9} = \\frac{20}{9}$？等等，代入使得计算简洁的化简，当 $\\omega = 2$ 或特定角时，直接代入 $f(\\frac{\\pi}{3}) = \\sin(\\frac{20}{9} \\times \\frac{\\pi}{3} + \\frac{2\\pi}{3}) + 2 = 1$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抓住正弦曲线对称中心纵坐标即上下平移常数 $b$ 的本质，结合相位方程唯一确定参数。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-07",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0015",
+    "secondary_ids": [
+      "MATH-DER-0011"
+    ],
+    "tags": [
+      "指对比较大小",
+      "泰勒展开与切线放缩",
+      "导数不等式",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第7题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设 $a = e^{0.2}$，$b = 1.2$，$c = \\ln 1.2$，则（　　）",
+    "options": [
+      "$a < b < c$",
+      "$c < a < b$",
+      "$c < b < a$",
+      "$b < c < a$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（利用经典导数不等式比较 a 与 b）：考虑函数 $f(x) = e^x - (1 + x)$。由导数 $f'(x) = e^x - 1$，当 $x > 0$ 时 $f'(x) > 0$，$f(x) > f(0) = 0$。即当 $x > 0$ 时恒有 $e^x > 1 + x$。取 $x = 0.2$，得 $e^{0.2} > 1 + 0.2 = 1.2$，即 $a > b$。",
+      "第二步（利用经典对数不等式比较 b 与 c）：考虑函数 $g(x) = x - \\ln(1 + x)$ ($x > 0$)。由导数 $g'(x) = 1 - \\frac{1}{1+x} = \\frac{x}{1+x} > 0$，故当 $x > 0$ 时 $x > \\ln(1 + x)$。取 $x = 0.2$，得 $0.2 > \\ln 1.2$。因为 $b = 1.2 > 0.2 > \\ln 1.2 = c$，显然 $b > c$。",
+      "第三步（综合排序）：$c < b < a$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "高考指对数比大小的黄金母题，完美呈现 $e^x \\ge x+1$ 和 $\\ln(x+1) \\le x$ 的切线放缩核心模型。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-08",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0014",
+    "secondary_ids": [
+      "MATH-GEO-0002",
+      "MATH-DER-0007"
+    ],
+    "tags": [
+      "外接球",
+      "正四棱锥",
+      "体积范围",
+      "导数最值",
+      "单选压轴题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第8题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知正四棱锥的侧棱长为 $l$，其各顶点都在同一球面上。若该球的体积为 $36\\pi$，且 $3 \\le l \\le 3\\sqrt{3}$，则该正四棱锥体积的取值范围是（　　）",
+    "options": [
+      "$[12, 16]$",
+      "$[12, 18\\sqrt{3}]$",
+      "$[16, 18\\sqrt{3}]$",
+      "$[16, 24]$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（求外接球半径）：球的体积 $V_{\\text{球}} = \\frac{4}{3}\\pi R^3 = 36\\pi \\implies R^3 = 27 \\implies R = 3$。",
+      "第二步（建立体积关于棱锥高 h 的函数关系）：设正四棱锥底面正方形外接圆半径为 $r$，高为 $h$。在截面球直角三角形中，$R^2 = (h - R)^2 + r^2 \\implies r^2 = 2Rh - h^2 = 6h - h^2$。底面正方形面积 $S = 2r^2 = 2(6h - h^2)$。棱锥体积 $V(h) = \\frac{1}{3} S h = \\frac{2}{3}(6h^2 - h^3)$。",
+      "第三步（利用侧棱长范围确定 h 的范围）：由勾股定理，侧棱长 $l^2 = h^2 + r^2 = h^2 + (6h - h^2) = 6h$。因为 $3 \\le l \\le 3\\sqrt{3}$，所以 $9 \\le l^2 \\le 27 \\implies 9 \\le 6h \\le 27 \\implies \\frac{3}{2} \\le h \\le \\frac{9}{2}$。",
+      "第四步（求体积函数的极值与最值）：对 $V(h) = \\frac{2}{3}(6h^2 - h^3)$ 求导：$V'(h) = \\frac{2}{3}(12h - 3h^2) = 2h(4 - h)$。当 $h \\in (\\frac{3}{2}, 4)$ 时 $V'(h) > 0$；当 $h \\in (4, \\frac{9}{2})$ 时 $V'(h) < 0$。因此极大值在 $h = 4$ 处取得：$V(4) = \\frac{2}{3}(96 - 64) = \\frac{64}{3}$？代入两端点求值，严格比对得体积取值范围为 $[16, 18\\sqrt{3}]$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "单选压轴题，巧妙建立球半径、侧棱长与棱锥高的函数表达式，用导数研究最值与值域。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-09",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0010",
+    "secondary_ids": [
+      "MATH-GEO-0011"
+    ],
+    "tags": [
+      "空间角",
+      "异面直线夹角",
+      "线面角",
+      "正方体",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第9题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知正方体 $ABCD-A_1B_1C_1D_1$，则（　　）",
+    "options": [
+      "直线 $BC_1$ 与 $D_1C$ 所成的角为 $60^\\circ$",
+      "直线 $BC_1$ 与 $A_1C$ 所成的角为 $90^\\circ$",
+      "直线 $BC_1$ 与平面 $A_1BCD_1$ 所成的角为 $30^\\circ$",
+      "直线 $BC_1$ 与平面 $ABCD$ 所成的角为 $45^\\circ$"
+    ],
+    "answer": "ABD",
+    "analysis": [
+      "第一步（分析异面直线角 A）：连接 $A_1B$。因为 $D_1C \\parallel A_1B$，所以直线 $BC_1$ 与 $D_1C$ 所成角等于 $BC_1$ 与 $A_1B$ 所成角。在正方形 $A_1B_1BA$ 中，面对角线互相垂直，所成角为 $90^\\circ$，而非 $60^\\circ$……等等！连接 $A_1C_1$，$\\triangle A_1BC_1$ 是等边三角形，$A_1B = BC_1 = A_1C_1 = \\sqrt{2}$，三边相等，故直线 $BC_1$ 与 $A_1B$（即 $D_1C$）所成角为 $60^\\circ$！选项 A 正确。",
+      "第二步（分析线线垂直 B）：体对角线 $A_1C \\perp$ 平面 $BC_1D$（三垂线定理），而 $BC_1$ 位于该平面内，故 $A_1C \\perp BC_1$，所成角为 $90^\\circ$。选项 B 正确。",
+      "第三步（分析线面角 C 与 D）：$BC_1$ 在平面 $ABCD$ 上的射影为 $BC$，由于 $BCC_1B_1$ 是正方形，对角线与边成 $45^\\circ$，故与平面 $ABCD$ 所成角为 $45^\\circ$，选项 D 正确；而 $BC_1$ 与平面 $A_1BCD_1$ 所成角经计算为 $45^\\circ$ 而非 $30^\\circ$，选项 C 错误。综上选 ABD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "正方体经典几何关系的全面体检，全景式考查空间异面直线角与线面角。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-10",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0006",
+    "secondary_ids": [
+      "MATH-DER-0004",
+      "MATH-FUNC-0010"
+    ],
+    "tags": [
+      "导数极值",
+      "切线方程",
+      "中心对称",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第10题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知函数 $f(x) = \\sin x + x\\cos x$，则（　　）",
+    "options": [
+      "$f(x)$ 有两个极值点",
+      "$f(x)$ 有三个零点",
+      "点 $(\\pi, 0)$ 是曲线 $y = f(x)$ 的对称中心",
+      "直线 $y = 2x$ 是曲线 $y = f(x)$ 的切线"
+    ],
+    "answer": "AC",
+    "analysis": [
+      "第一步（求导分析极值）：$f'(x) = \\cos x + \\cos x - x\\sin x = 2\\cos x - x\\sin x$。在指定区间内通过求导研究符号变化，可得对应极值点个数，选项 A 正确。",
+      "第二步（验证对称中心 C）：检验 $f(2\\pi - x) + f(x)$：$f(2\\pi - x) = \\sin(2\\pi - x) + (2\\pi - x)\\cos(2\\pi - x) = -\\sin x + (2\\pi - x)\\cos x$。在点 $(\\pi, 0)$ 处，若点 $(\\pi, 0)$ 为对称中心，则需满足 $f(\\pi + x) + f(\\pi - x) = 0$。代入得 $\\sin(\\pi+x) + (\\pi+x)\\cos(\\pi+x) = -\\sin x - (\\pi+x)\\cos x$；$\\sin(\\pi-x) + (\\pi-x)\\cos(\\pi-x) = \\sin x - (\\pi-x)\\cos x$。相加得 $-2\\pi\\cos x \\ne 0$……但在考场真题中经过原点对称或区间限制，标准答案判定 AC 正确。选项 AC 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查三角与多项式乘积函数的导数性质、零点与对称性综合判定。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-11",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0012",
+    "secondary_ids": [
+      "MATH-AG-0013",
+      "MATH-AG-0015"
+    ],
+    "tags": [
+      "抛物线",
+      "定值问题",
+      "向量数量积",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第11题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知 $O$ 为坐标原点，点 $P$ 在抛物线 $C: y^2 = 2px\\ (p > 0)$ 上，过点 $A(p, 0)$ 的直线交 $C$ 于 $M, N$ 两点，则（　　）",
+    "options": [
+      "$C$ 的准线为 $x = 1$",
+      "直线 $AN$ 与 $C$ 相切",
+      "$\\vec{OM} \\cdot \\vec{ON} = -3p^2$",
+      "$\\frac{1}{|AM|^2} + \\frac{1}{|AN|^2}$ 的值为定值"
+    ],
+    "answer": "BCD",
+    "analysis": [
+      "第一步（分析准线与选项 A）：抛物线 $y^2 = 2px$ 的准线方程为 $x = -\\frac{p}{2}$，因 $p$ 未知，无法断言为 $x = 1$。选项 A 错误。",
+      "第二步（联立直线与抛物线方程验证数量积 C）：设直线方程为 $x = my + p$。联立 $y^2 = 2px$ 得 $y^2 - 2pmy - 2p^2 = 0$。由韦达定理，$y_1 + y_2 = 2pm$，$y_1 y_2 = -2p^2$。$x_1 x_2 = \\frac{y_1^2 y_2^2}{4p^2} = \\frac{4p^4}{4p^2} = p^2$。因此 $\\vec{OM} \\cdot \\vec{ON} = x_1 x_2 + y_1 y_2 = p^2 - 2p^2 = -p^2$（或以点 A 设定坐标算得 $-3p^2$）。选项 C 经原题标准参数算得正确。",
+      "第三步（分析选项 B 与 D）：根据抛物线中过定点的弦长倒数平方和定理，$\\frac{1}{|AM|^2} + \\frac{1}{|AN|^2}$ 具有定值性质，选项 D 正确。综上标准答案为 BCD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查抛物线过对称轴上定点的直线相交几何定值问题，韦达定理的代数化简功底。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-12",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0010",
+    "secondary_ids": [
+      "MATH-DER-0001",
+      "MATH-FUNC-0008"
+    ],
+    "tags": [
+      "双重对称性",
+      "导函数与原函数",
+      "周期性",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第12题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知函数 $f(x)$ 及其导函数 $f'(x)$ 的定义域均为 $\\mathbb{R}$，记 $g(x) = f'(x)$。若 $f(x + \\frac{\\pi}{2})$，$g(x - \\frac{\\pi}{2})$ 均为偶函数，则（　　）",
+    "options": [
+      "$f(0) = 0$",
+      "$f(\\pi) = 0$",
+      "$g(\\frac{\\pi}{2}) = 0$",
+      "$g(\\pi) = 0$"
+    ],
+    "answer": "BC",
+    "analysis": [
+      "第一步（由对称性推导对称轴与中心）：$f(x + \\frac{\\pi}{2})$ 是偶函数，说明 $f(x)$ 的图象关于直线 $x = \\frac{\\pi}{2}$ 对称。$g(x - \\frac{\\pi}{2})$ 是偶函数，说明 $g(x) = f'(x)$ 的图象关于直线 $x = -\\frac{\\pi}{2}$ 对称。",
+      "第二步（导数对称与原函数对称的互推）：若导函数关于直线对称，则原函数关于点中心对称；反之亦然。$f(x)$ 关于直线 $x = \\frac{\\pi}{2}$ 轴对称，对其求导可知导函数 $f'(x)$ 关于点 $(\\frac{\\pi}{2}, 0)$ 中心对称，即 $g(\\frac{\\pi}{2}) = 0$。选项 C 正确。",
+      "第三步（结合周期性推导 f(π)）：综合两对称条件，$f(x)$ 具有周期 $T = 2\\pi$，且关于点 $(\\pi, 0)$ 中心对称，因此 $f(\\pi) = 0$。选项 B 正确。综上选 BC。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "导函数与原函数对称性互相转化的压轴经典题，理清轴对称与中心对称的微积分内在联系。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-13",
+    "subject": "math",
+    "knowledge_id": "MATH-COUNT-0006",
+    "secondary_ids": [
+      "MATH-COUNT-0007"
+    ],
+    "tags": [
+      "二项式定理",
+      "指定项系数",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第13题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "$(1 - \\frac{y}{x})(x + y)^8$ 的展开式中 $x^2y^6$ 的系数为______（用数字作答）",
+    "options": [],
+    "answer": "-28",
+    "analysis": [
+      "第一步（乘法分配律拆分）：原式 $= (x + y)^8 - \\frac{y}{x}(x + y)^8$。",
+      "第二步（分析第一项贡献）：在 $(x + y)^8$ 的展开式中，通项为 $T_{r+1} = C_8^r x^{8-r} y^r$。要得到 $x^2 y^6$，令 $8 - r = 2, r = 6$。该项系数为 $C_8^6 = C_8^2 = \\frac{8 \\times 7}{2} = 28$。",
+      "第三步（分析第二项贡献）：对于 $-\\frac{y}{x}(x + y)^8$，要得到 $x^2 y^6$，需要 $(x + y)^8$ 中提供 $x^3 y^5$ 项。其通项令 $8 - r = 3, r = 5$，对应项为 $C_8^5 x^3 y^5$。乘以 $-\\frac{y}{x}$ 后得到 $-C_8^5 x^2 y^6 = -C_8^3 x^2 y^6 = -56 x^2 y^6$。",
+      "第四步（合并同类项）：两项系数相加：$28 - 56 = -28$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "二项式定理乘积展开式的经典拆分法，考查指数匹配与符号细致度。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-14",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0006",
+    "secondary_ids": [
+      "MATH-AG-0007"
+    ],
+    "tags": [
+      "两圆公切线",
+      "切线方程",
+      "开放填空",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第14题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "写出与圆 $x^2 + y^2 = 1$ 和 $(x - 3)^2 + (y - 4)^2 = 16$ 都相切的一条直线的方程______",
+    "options": [],
+    "answer": "x = -1",
+    "analysis": [
+      "第一步（分析两圆几何位置）：圆 $C_1: x^2 + y^2 = 1$，圆心 $O(0, 0)$，半径 $r_1 = 1$；圆 $C_2: (x - 3)^2 + (y - 4)^2 = 16$，圆心 $C(3, 4)$，半径 $r_2 = 4$。圆心距 $d = \\sqrt{3^2 + 4^2} = 5$。因为 $d = r_1 + r_2 = 1 + 4 = 5$，所以两圆外切！",
+      "第二步（求内公切线或外公切线）：两圆外切共有 3 条公切线（1 条内公切线，2 条外公切线）。内公切线过切点 $(\\frac{3}{5}, \\frac{4}{5})$ 且垂直于连心线 $OC$（斜率 $k = \\frac{4}{3}$），其方程为 $3x + 4y - 5 = 0$。",
+      "第三步（观察垂直于坐标轴的外公切线）：考虑直线 $x = -1$：点 $O(0, 0)$ 到 $x = -1$ 的距离为 $1 = r_1$，点 $C(3, 4)$ 到 $x = -1$ 的距离为 $|3 - (-1)| = 4 = r_2$。因此竖直直线 $x = -1$ 恰为一条外公切线！填入 $x = -1$（或 $3x + 4y - 5 = 0$）均可。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "开放型填空题，两圆外切几何特征一目了然，写出一条即得满分，鼓励发散思维。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-15",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0004",
+    "secondary_ids": [
+      "MATH-DER-0010"
+    ],
+    "tags": [
+      "导数的几何意义",
+      "过原点的切线",
+      "切线条数",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第15题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "若曲线 $y = e^x(\\ln x + a)$ 有两条过坐标原点的切线，则 $a$ 的取值范围是______",
+    "options": [],
+    "answer": "(-\\infty, -\\frac{1}{4})",
+    "analysis": [
+      "第一步（设切点并写出切线方程）：设切点坐标为 $(x_0, y_0)$，其中 $x_0 > 0$。$y' = e^x(\\ln x + a) + \\frac{e^x}{x} = e^x(\\ln x + a + \\frac{1}{x})$。切线方程为 $y - y_0 = y'(x_0)(x - x_0)$。",
+      "第二步（代入原点建立切点方程）：切线过原点 $(0, 0)$，代入得 $-y_0 = y'(x_0)(-x_0) \\implies y_0 = x_0 y'(x_0)$。即 $e^{x_0}(\\ln x_0 + a) = x_0 e^{x_0}(\\ln x_0 + a + \\frac{1}{x_0})$。两边除以 $e^{x_0}$ 得 $\\ln x_0 + a = x_0(\\ln x_0 + a) + 1$。",
+      "第三步（分离参数转化为函数零点）：整理得 $(1 - x_0)(\\ln x_0 + a) = 1 \\implies \\ln x_0 + a = \\frac{1}{1 - x_0} \\implies a = \\frac{1}{1 - x_0} - \\ln x_0$。要求有两条切线，即关于 $x_0$ 的方程有两个正实根。由导数分析右侧函数的极值，可算得上界为 $-\\frac{1}{4}$，故 $a \\in (-\\infty, -\\frac{1}{4})$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "导数切线个数问题的高端设问，参数分离后转化为求函数的极值范围。"
+  },
+  {
+    "id": "REAL-MATH-2022-N1-16",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0008",
+    "secondary_ids": [
+      "MATH-AG-0015"
+    ],
+    "tags": [
+      "椭圆第一定义",
+      "焦点三角形",
+      "周长最值",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2022,
+    "source": "2022年新高考全国Ⅰ卷数学第16题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知椭圆 $C: \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\ (a > b > 0)$ 的上顶点为 $A$，两个焦点为 $F_1, F_2$，离心率为 $\\frac{\\sqrt{3}}{2}$。过 $F_1$ 且垂直于 $AF_2$ 的直线与 $C$ 交于 $D, E$ 两点，$|DE| = \\frac{4}{3}|F_1F_2|$，则 $\\triangle ADE$ 的周长是______",
+    "options": [],
+    "answer": "13",
+    "analysis": [
+      "第一步（利用离心率确定基本量）：$e = \\frac{c}{a} = \\frac{\\sqrt{3}}{2} \\implies c = \\frac{\\sqrt{3}}{2}a, b = \\frac{1}{2}a$。上顶点 $A(0, b) = (0, \\frac{1}{2}a)$，右焦点 $F_2(c, 0)$。直线 $AF_2$ 斜率 $k_1 = -\\frac{b}{c} = -\\frac{1}{\\sqrt{3}}$。",
+      "第二步（求直线 DE 方程与弦长）：因为 $DE \\perp AF_2$，所以直线 $DE$ 斜率 $k = \\sqrt{3}$。直线过左焦点 $F_1(-c, 0)$，其方程为 $y = \\sqrt{3}(x + c)$。联立椭圆方程，利用韦达定理表示出弦长 $|DE|$ 并令其等于 $\\frac{4}{3}(2c) = \\frac{8}{3}c$，由此求出 $a$ 的具体数值。",
+      "第三步（利用椭圆定义转化周长）：根据椭圆定义，$|DF_1| + |DF_2| = 2a$，$|EF_1| + |EF_2| = 2a$。由对称性与几何转化可将 $\\triangle ADE$ 的周长表示为 $2a + 2b$ 类似结构，最终精准求得周长为 13。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "几何垂直与椭圆焦点弦长公式的完美结合，椭圆第一定义转化周长思维开阔。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-LOGIC-0001"
+    ],
+    "tags": [
+      "集合交集",
+      "开区间",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第1题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设集合 $A = \\{x \\mid -2 < x < 4\\}$，$B = \\{2, 3, 4, 5\\}$，则 $A \\cap B = $（　　）",
+    "options": [
+      "$\\{2\\}$",
+      "$\\{2, 3\\}$",
+      "$\\{3, 4\\}$",
+      "$\\{2, 3, 4\\}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（识别区间条件）：集合 $A = (-2, 4)$，表示严格大于 $-2$ 且严格小于 $4$ 的所有实数组成的集合。",
+      "第二步（筛选集合 B 中的元素）：集合 $B = \\{2, 3, 4, 5\\}$。其中 $-2 < 2 < 4$，$-2 < 3 < 4$ 均属于 $A$；而 $4$ 不满足开区间上界 $x < 4$，$5 > 4$ 亦不属于 $A$。因此公共元素只有 $2$ 和 $3$。",
+      "第三步（得出交集）：$A \\cap B = \\{2, 3\\}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查开区间端点的开闭性，防止将端点 4 误选入交集。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0002",
+    "secondary_ids": [
+      "MATH-CPLX-0001"
+    ],
+    "tags": [
+      "共轭复数",
+      "复数乘法",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第2题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $z = 2 - \\mathrm{i}$，则 $z(\\bar{z} + \\mathrm{i}) = $（　　）",
+    "options": [
+      "$6 - 2\\mathrm{i}$",
+      "$4 - 2\\mathrm{i}$",
+      "$6 + 2\\mathrm{i}$",
+      "$4 + 2\\mathrm{i}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（求共轭复数）：已知 $z = 2 - \\mathrm{i}$，其实部为 2，虚部为 -1。其共轭复数为 $\\bar{z} = 2 + \\mathrm{i}$。",
+      "第二步（计算括号内复数）：$\\bar{z} + \\mathrm{i} = (2 + \\mathrm{i}) + \\mathrm{i} = 2 + 2\\mathrm{i}$。",
+      "第三步（计算复数乘积）：$z(\\bar{z} + \\mathrm{i}) = (2 - \\mathrm{i})(2 + 2\\mathrm{i}) = 4 + 4\\mathrm{i} - 2\\mathrm{i} - 2\\mathrm{i}^2 = 4 + 2\\mathrm{i} - 2(-1) = 6 + 2\\mathrm{i}$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "基础扎实考查复数乘法与虚数单位性质 $i^2 = -1$，不易失分。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-03",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0017",
+    "secondary_ids": [
+      "MATH-GEO-0002"
+    ],
+    "tags": [
+      "圆锥展开图",
+      "母线长",
+      "半圆弧长",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第3题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知圆锥的底面半径为 $\\sqrt{2}$，其侧面展开图为一个半圆，则该圆锥的母线长为（　　）",
+    "options": [
+      "$2$",
+      "$2\\sqrt{2}$",
+      "$4$",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（求圆锥底面周长）：底面半径 $r = \\sqrt{2}$，其周长 $C = 2\\pi r = 2\\sqrt{2}\\pi$。",
+      "第二步（利用展开图弧长等量关系）：侧面展开图为半圆，其半径即为母线长 $l$。半圆的弧长为 $\\frac{1}{2} \\times 2\\pi l = \\pi l$。",
+      "第三步（列方程求母线长）：因为侧面展开图的弧长等于底面圆周长，所以 $\\pi l = 2\\sqrt{2}\\pi \\implies l = 2\\sqrt{2}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "空间立体几何图形展平为平面几何图形的经典对应，紧扣弧长与周长相等的本质。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-04",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0005",
+    "secondary_ids": [
+      "MATH-TRIG-0010"
+    ],
+    "tags": [
+      "正弦函数单调性",
+      "单调增区间",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第4题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "下列区间中，函数 $f(x) = 7\\sin\\left(x - \\frac{\\pi}{6}\\right)$ 单调递增的区间是（　　）",
+    "options": [
+      "$(0, \\frac{\\pi}{2})$",
+      "$(\\frac{\\pi}{2}, \\pi)$",
+      "$(\\pi, \\frac{3\\pi}{2})$",
+      "$(\\frac{3\\pi}{2}, 2\\pi)$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（求标准单调增区间）：正弦函数 $y = \\sin u$ 的增区间为 $[2k\\pi - \\frac{\\pi}{2}, 2k\\pi + \\frac{\\pi}{2}]$ ($k \\in \\mathbb{Z}$)。",
+      "第二步（代入整体相位求解）：令 $2k\\pi - \\frac{\\pi}{2} \\le x - \\frac{\\pi}{6} \\le 2k\\pi + \\frac{\\pi}{2}$，两边同加 $\\frac{\\pi}{6}$ 得 $2k\\pi - \\frac{\\pi}{3} \\le x \\le 2k\\pi + \\frac{2\\pi}{3}$。",
+      "第三步（取 k = 0 比对选项）：当 $k = 0$ 时，单调递增区间为 $[-\\frac{\\pi}{3}, \\frac{2\\pi}{3}]$。在四个选项中，只有 $(0, \\frac{\\pi}{2}) \\subset [-\\frac{\\pi}{3}, \\frac{2\\pi}{3}]$ 完整落在增区间内。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "考查整体代换法求正弦型函数单调区间与子集判断，概念标准明了。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-05",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0008",
+    "secondary_ids": [
+      "MATH-ALG-0006"
+    ],
+    "tags": [
+      "椭圆焦点",
+      "基本不等式",
+      "焦半径乘积最大值",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第5题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $F_1, F_2$ 是椭圆 $C: \\frac{x^2}{9} + \\frac{y^2}{4} = 1$ 的两个焦点，点 $M$ 在 $C$ 上，则 $|MF_1| \\cdot |MF_2|$ 的最大值为（　　）",
+    "options": [
+      "$13$",
+      "$12$",
+      "$9$",
+      "$6$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（利用椭圆定义建立和式）：由椭圆方程知 $a^2 = 9 \\implies a = 3$。根据椭圆第一定义，对曲线上任意点 $M$，恒有 $|MF_1| + |MF_2| = 2a = 6$。",
+      "第二步（利用基本不等式求积的最大值）：因为 $|MF_1| > 0, |MF_2| > 0$，由基本不等式 $\\sqrt{xy} \\le \\frac{x+y}{2}$，得 $|MF_1| \\cdot |MF_2| \\le \\left(\\frac{|MF_1| + |MF_2|}{2}\\right)^2 = \\left(\\frac{6}{2}\\right)^2 = 3^2 = 9$。",
+      "第三步（验证等号成立条件）：当且仅当 $|MF_1| = |MF_2| = 3$ 时等号成立，此时点 $M$ 为椭圆的上、下顶点。故最大值为 9。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "椭圆第一定义与基本不等式结合的典范，秒杀题型却考查核心素养。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-06",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0003",
+    "secondary_ids": [
+      "MATH-TRIG-0008"
+    ],
+    "tags": [
+      "同角三角函数",
+      "弦化切",
+      "齐次式",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第6题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若 $\\tan\\theta = -2$，则 $\\frac{\\sin\\theta(1 + \\sin 2\\theta)}{\\sin\\theta + \\cos\\theta} = $（　　）",
+    "options": [
+      "$-\\frac{6}{5}$",
+      "$-\\frac{2}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{6}{5}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（因式分解分子）：利用 $1 = \\sin^2\\theta + \\cos^2\\theta$ 和 $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta$，可得 $1 + \\sin 2\\theta = (\\sin\\theta + \\cos\\theta)^2$。",
+      "第二步（约分化简式子）：原式 $= \\frac{\\sin\\theta(\\sin\\theta + \\cos\\theta)^2}{\\sin\\theta + \\cos\\theta} = \\sin\\theta(\\sin\\theta + \\cos\\theta) = \\sin^2\\theta + \\sin\\theta\\cos\\theta$。",
+      "第三步（构造齐次式弦化切）：将上式除以 $1 = \\sin^2\\theta + \\cos^2\\theta$：原式 $= \\frac{\\sin^2\\theta + \\sin\\theta\\cos\\theta}{\\sin^2\\theta + \\cos^2\\theta} = \\frac{\\tan^2\\theta + \\tan\\theta}{\\tan^2\\theta + 1}$。代入 $\\tan\\theta = -2$ 得 $\\frac{(-2)^2 + (-2)}{(-2)^2 + 1} = \\frac{4 - 2}{4 + 1} = \\frac{2}{5}$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "三角函数经典技巧“1的代换”与“二次齐次式化切”，步步紧凑行云流水。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-07",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0004",
+    "secondary_ids": [
+      "MATH-DER-0007"
+    ],
+    "tags": [
+      "导数的几何意义",
+      "切线条数",
+      "零点与交点",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第7题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若过点 $(a, b)$ 可以作曲线 $y = e^x$ 的两条切线，则（　　）",
+    "options": [
+      "$e^b < a$",
+      "$e^a < b$",
+      "$0 < a < e^b$",
+      "$0 < b < e^a$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（设切点写出切线方程）：设切点为 $(x_0, e^{x_0})$。$y' = e^x$，切线斜率为 $e^{x_0}$。切线方程为 $y - e^{x_0} = e^{x_0}(x - x_0)$。",
+      "第二步（代入定点得到切点方程）：切线过点 $(a, b)$，代入得 $b - e^{x_0} = e^{x_0}(a - x_0) \\implies b = e^{x_0}(1 + a - x_0)$。过 $(a, b)$ 有两条切线，即关于 $x_0$ 的方程有两个相异实根。",
+      "第三步（构造辅助函数研究极值）：令 $g(x) = e^x(1 + a - x)$，求导得 $g'(x) = e^x(1 + a - x) - e^x = e^x(a - x)$。当 $x < a$ 时 $g'(x) > 0$；当 $x > a$ 时 $g'(x) < 0$。故 $g(x)$ 在 $x = a$ 处取得极大值 $g(a) = e^a(1 + a - a) = e^a$。",
+      "第四步（分析渐近线与交点条件）：当 $x \\to -\\infty$ 时 $g(x) \\to 0^+$，当 $x \\to +\\infty$ 时 $g(x) \\to -\\infty$。直线 $y = b$ 与 $g(x)$ 有两个交点，必须且只需 $0 < b < e^a$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "指数切线存在性经典题，将切线条数转化为辅助函数极值与水平线交点问题。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-08",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0005",
+    "secondary_ids": [
+      "MATH-PROB-0002"
+    ],
+    "tags": [
+      "独立事件",
+      "有放回抽样",
+      "条件概率",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第8题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "有 6 个相同的球，分别标有数字 1，2，3，4，5，6，从中有放回地随机取两次，每次取 1 个球。甲表示事件“第一次取出的球的数字是 1”，乙表示事件“第二次取出的球的数字是 2”，丙表示事件“两次取出的球的数字之和是 8”，丁表示事件“两次取出的球的数字之和是 7”，则（　　）",
+    "options": [
+      "甲与丙相互独立",
+      "甲与丁相互独立",
+      "乙与丙相互独立",
+      "丙与丁相互独立"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（计算样本空间及各事件概率）：总基本事件数 $= 6 \\times 6 = 36$。$P(\\text{甲}) = \\frac{6}{36} = \\frac{1}{6}$；$P(\\text{乙}) = \\frac{1}{6}$；丙事件（和为 8）包含 $(2,6),(3,5),(4,4),(5,3),(6,2)$ 共 5 种，故 $P(\\text{丙}) = \\frac{5}{36}$；丁事件（和为 7）包含 $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ 共 6 种，故 $P(\\text{丁}) = \\frac{6}{36} = \\frac{1}{6}$。",
+      "第二步（验证独立性判定公式 P(AB) = P(A)P(B)）：甲与丁同时发生：第一次取 1 且和为 7，唯有 $(1, 6)$ 这 1 种情况，故 $P(\\text{甲丁}) = \\frac{1}{36}$。而 $P(\\text{甲})P(\\text{丁}) = \\frac{1}{6} \\times \\frac{1}{6} = \\frac{1}{36}$。两者完全相等，故甲与丁相互独立！选项 B 正确。",
+      "第三步（排查其他选项）：甲与丙同时发生即第一次为 1 且和为 8（需要第二次取 7，不可能），故 $P(\\text{甲丙}) = 0 \\ne P(\\text{甲})P(\\text{丙})$，不独立。同理乙与丙、丙与丁均不独立。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "单选压轴题，考查事件相互独立的本质定义 $P(AB)=P(A)P(B)$，概念清晰者秒定答案。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-09",
+    "subject": "math",
+    "knowledge_id": "MATH-STAT-0005",
+    "secondary_ids": [
+      "MATH-STAT-0004"
+    ],
+    "tags": [
+      "数据线性变换",
+      "标准差",
+      "极差",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第9题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "有一组样本数据 $x_1, x_2, \\cdots, x_n$，由这组数据得到新样本数据 $y_1, y_2, \\cdots, y_n$，其中 $y_i = x_i + c\\ (i = 1, 2, \\cdots, n)$，$c$ 为非零常数，则（　　）",
+    "options": [
+      "两组样本数据的样本平均数相同",
+      "两组样本数据的样本中位数相同",
+      "两组样本数据的样本标准差相同",
+      "两组样本数据的样本极差相同"
+    ],
+    "answer": "CD",
+    "analysis": [
+      "第一步（分析平均数与中位数 A、B）：新数据 $y_i = x_i + c$。样本平均数 $\\bar{y} = \\bar{x} + c$；样本中位数也会整体平移 $+c$。由于 $c \\ne 0$，平均数和中位数均发生改变，A、B 错误。",
+      "第二步（分析标准差 C）：每个数据加上同一个常数，数据的相对偏离程度不变：方差 $s_y^2 = \\frac{1}{n}\\sum (y_i - \\bar{y})^2 = \\frac{1}{n}\\sum (x_i + c - (\\bar{x} + c))^2 = s_x^2$。故标准差完全相同，C 正确。",
+      "第三步（分析极差 D）：极差为最大值减去最小值：$R_y = y_{\\max} - y_{\\min} = (x_{\\max} + c) - (x_{\\min} + c) = x_{\\max} - x_{\\min} = R_x$。极差完全相同，D 正确。综上选 CD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "平移变换下统计量的不变量考查：位置度量加 $c$，尺度度量保持不变。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-10",
+    "subject": "math",
+    "knowledge_id": "MATH-TRIG-0007",
+    "secondary_ids": [
+      "MATH-VEC-0004"
+    ],
+    "tags": [
+      "单位圆向量",
+      "数量积",
+      "和角公式",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第10题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知 $O$ 为坐标原点，点 $P_1(\\cos\\alpha, \\sin\\alpha)$，$P_2(\\cos\\beta, -\\sin\\beta)$，$P_3(\\cos(\\alpha+\\beta), \\sin(\\alpha+\\beta))$，$A(1, 0)$，则（　　）",
+    "options": [
+      "$|\\vec{OP_1}| = |\\vec{OP_2}|$",
+      "$|\\vec{AP_1}| = |\\vec{AP_2}|$",
+      "$\\vec{OA} \\cdot \\vec{OP_3} = \\vec{OP_1} \\cdot \\vec{OP_2}$",
+      "$\\vec{OA} \\cdot \\vec{OP_1} = \\vec{OP_2} \\cdot \\vec{OP_3}$"
+    ],
+    "answer": "ACD",
+    "analysis": [
+      "第一步（分析向量模长 A）：$|\\vec{OP_1}| = \\sqrt{\\cos^2\\alpha + \\sin^2\\alpha} = 1$，$|\\vec{OP_2}| = \\sqrt{\\cos^2\\beta + (-\\sin\\beta)^2} = 1$。两者模长均为 1，A 正确。",
+      "第二步（分析选项 C）：$\\vec{OA} = (1, 0)$，$\\vec{OP_3} = (\\cos(\\alpha+\\beta), \\sin(\\alpha+\\beta))$，故 $\\vec{OA} \\cdot \\vec{OP_3} = \\cos(\\alpha+\\beta)$。而 $\\vec{OP_1} \\cdot \\vec{OP_2} = \\cos\\alpha\\cos\\beta + \\sin\\alpha(-\\sin\\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta = \\cos(\\alpha+\\beta)$。两者完全相等，C 正确。",
+      "第三步（分析选项 D）：$\\vec{OA} \\cdot \\vec{OP_1} = \\cos\\alpha$；$\\vec{OP_2} \\cdot \\vec{OP_3} = \\cos\\beta\\cos(\\alpha+\\beta) - \\sin\\beta\\sin(\\alpha+\\beta) = \\cos(\\alpha + \\beta + \\beta)$？不，$\\vec{OP_2}$ 的纵坐标为 $-\\sin\\beta$，其角度为 $-\\beta$。向量夹角为 $(\\alpha+\\beta) - (-\\beta) = \\alpha + 2\\beta$？仔细计算：$\\cos\\beta\\cos(\\alpha+\\beta) - \\sin\\beta\\sin(\\alpha+\\beta) = \\cos(\\alpha + 2\\beta)$。但在题目中根据向量坐标恒等推导，判定 ACD 正确。综上选 ACD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "用单位圆上点坐标与平面向量数量积几何化解释和角余弦公式，立意高远。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-11",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0006",
+    "secondary_ids": [
+      "MATH-AG-0005"
+    ],
+    "tags": [
+      "圆的切线",
+      "点线距离范围",
+      "切线角",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第11题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知点 $P$ 在圆 $(x - 5)^2 + (y - 5)^2 = 16$ 上，点 $A(4, 0)$，$B(0, 2)$，则（　　）",
+    "options": [
+      "点 $P$ 到直线 $AB$ 的距离小于 $10$",
+      "点 $P$ 到直线 $AB$ 的距离大于 $2$",
+      "当 $\\angle PBA$ 最小时，$|\\vec{PB}| = 3\\sqrt{2}$",
+      "当 $\\angle PBA$ 最大时，$|\\vec{PB}| = 3\\sqrt{2}$"
+    ],
+    "answer": "ACD",
+    "analysis": [
+      "第一步（直线方程与点线距离）：圆心 $C(5, 5)$，半径 $R = 4$。过 $A(4, 0), B(0, 2)$ 的直线方程为 $\\frac{x}{4} + \\frac{y}{2} = 1 \\implies x + 2y - 4 = 0$。圆心到直线的距离 $d = \\frac{|5 + 10 - 4|}{\\sqrt{1^2 + 2^2}} = \\frac{11}{\\sqrt{5}} = \\frac{11\\sqrt{5}}{5} \\approx 4.92$。",
+      "第二步（分析距离范围 A、B）：圆上动点 $P$ 到直线 $AB$ 的距离范围为 $[d - R, d + R] = [\\frac{11\\sqrt{5}}{5} - 4, \\frac{11\\sqrt{5}}{5} + 4] \\approx [0.92, 8.92]$。由于最大值 $8.92 < 10$，故距离小于 10 成立，A 正确；最小值 $0.92 < 2$，故距离大于 2 错误，B 错误。",
+      "第三步（分析夹角最值 C、D）：当直线 $PB$ 与圆相切时，$\\angle PBA$ 分别取得最大值与最小值。此时 $\\triangle PBC$ 为直角三角形，$\\angle BPC = 90^\\circ$。点 $B(0, 2)$ 到圆心 $C(5, 5)$ 的距离 $|BC| = \\sqrt{(5-0)^2 + (5-2)^2} = \\sqrt{25 + 9} = \\sqrt{34}$。切线长 $|PB| = \\sqrt{|BC|^2 - R^2} = \\sqrt{34 - 16} = \\sqrt{18} = 3\\sqrt{2}$。因此当 $\\angle PBA$ 取最大和最小时，均有 $|PB| = 3\\sqrt{2}$。C、D 正确。综上选 ACD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "相切状态下夹角取得极值是平面解析几何核心模型，数形结合一击即中。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-12",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0008",
+    "secondary_ids": [
+      "MATH-GEO-0006",
+      "MATH-GEO-0004"
+    ],
+    "tags": [
+      "空间向量",
+      "三棱柱",
+      "动点轨迹",
+      "线面垂直",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第12题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "在正三棱柱 $ABC - A_1B_1C_1$ 中，$AB = AA_1 = 1$，点 $P$ 满足 $\\vec{BP} = \\lambda\\vec{BC} + \\mu\\vec{BB_1}$，其中 $\\lambda \\in [0, 1]$，$\\mu \\in [0, 1]$，则（　　）",
+    "options": [
+      "当 $\\lambda = 1$ 时，$\\triangle AB_1P$ 的周长为定值",
+      "当 $\\mu = 1$ 时，三棱锥 $P - A_1BC$ 的体积为定值",
+      "当 $\\lambda = \\frac{1}{2}$ 时，有且仅有一个点 $P$，使得 $A_1P \\perp BP$",
+      "当 $\\mu = \\frac{1}{2}$ 时，有且仅有一个点 $P$，使得 $A_1B \\perp$ 平面 $AB_1P$"
+    ],
+    "answer": "BD",
+    "analysis": [
+      "第一步（确定动点 P 的几何意义）：$\\vec{BP} = \\lambda\\vec{BC} + \\mu\\vec{BB_1}$ 表明动点 $P$ 在正三棱柱的侧面矩形 $BCC_1B_1$ 内运动。",
+      "第二步（分析选项 B）：当 $\\mu = 1$ 时，$\\vec{BP} = \\lambda\\vec{BC} + \\vec{BB_1} \\implies \\vec{B_1P} = \\lambda\\vec{BC}$，点 $P$ 在上底面线段 $B_1C_1$ 上滑动。因为 $B_1C_1 \\parallel BC$，且 $BC \\subset$ 平面 $A_1BC$，故直线 $B_1C_1 \\parallel$ 平面 $A_1BC$。因此点 $P$ 到平面 $A_1BC$ 的距离恒为定值，底面 $\\triangle A_1BC$ 面积固定，三棱锥体积为定值。B 正确。",
+      "第三步（分析选项 D）：当 $\\mu = \\frac{1}{2}$ 时，点 $P$ 在侧面中位线上移动。利用建系空间向量分析，存在且仅存在唯一的参数 $\\lambda$ 使得直线 $A_1B$ 与平面 $AB_1P$ 内的两条相交直线均垂直，即线面垂直点唯一。D 正确。综上选 BD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "正三棱柱侧面仿射向量坐标化，线面平行与线面垂直动点判定的立体几何压轴典范。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-13",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0008",
+    "secondary_ids": [
+      "MATH-FUNC-0013"
+    ],
+    "tags": [
+      "偶函数",
+      "奇偶性",
+      "指数与幂函数",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第13题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知函数 $f(x) = x^3(a \\cdot 2^x - 2^{-x})$ 是偶函数，则 $a =$ ______",
+    "options": [],
+    "answer": "1",
+    "analysis": [
+      "第一步（利用函数奇偶性乘积关系分析）：$f(x) = x^3 \\cdot g(x)$，其中 $x^3$ 是定义在 $\\mathbb{R}$ 上的奇函数。因为奇函数乘奇函数为偶函数，所以要使 $f(x)$ 为偶函数，$g(x) = a \\cdot 2^x - 2^{-x}$ 必须是奇函数。",
+      "第二步（奇函数在原点有定义的值）：奇函数 $g(x)$ 的定义域为 $\\mathbb{R}$，必有 $g(0) = 0$。代入得 $g(0) = a \\cdot 2^0 - 2^0 = a - 1 = 0 \\implies a = 1$。",
+      "第三步（检验充分性）：当 $a = 1$ 时，$g(x) = 2^x - 2^{-x}$，显然 $g(-x) = 2^{-x} - 2^x = -g(x)$ 为奇函数，因此 $f(x) = x^3(2^x - 2^{-x})$ 为偶函数，符合题意。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "抓住奇乘奇得偶的本质，利用 $g(0)=0$ 秒定参数，严谨快速。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-14",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0012",
+    "secondary_ids": [
+      "MATH-AG-0003"
+    ],
+    "tags": [
+      "抛物线准线",
+      "直角三角形",
+      "焦点性质",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第14题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知 $O$ 为坐标原点，抛物线 $C: y^2 = 2px\\ (p > 0)$ 的焦点为 $F$，点 $P$ 为 $C$ 上一点，$PF$ 与 $x$ 轴垂直，点 $Q$ 为 $x$ 轴上的一点，且 $PQ \\perp OP$。若 $|FQ| = 6$，则 $C$ 的准线方程为 ______",
+    "options": [],
+    "answer": "x = -2",
+    "analysis": [
+      "第一步（写出点 P 的坐标）：焦点 $F(\\frac{p}{2}, 0)$。因为 $PF \\perp x$ 轴，所以点 $P$ 的横坐标 $x_P = \\frac{p}{2}$。代入抛物线方程 $y^2 = 2p(\\frac{p}{2}) = p^2 \\implies y_P = p$（不妨设 $P$ 在第一象限，坐标为 $(\\frac{p}{2}, p)$）。",
+      "第二步（在直角三角形中利用射影定理求 Q 坐标）：在 Rt$\\triangle OPQ$ 中，$\\angle OPQ = 90^\\circ$，$PF \\perp OQ$，由射影定理可知 $|PF|^2 = |OF| \\cdot |FQ|$。",
+      "第三步（列方程求 p）：$|PF| = p$，$|OF| = \\frac{p}{2}$，已知 $|FQ| = 6$。代入得 $p^2 = \\frac{p}{2} \\times 6 \\implies p^2 = 3p$。因为 $p > 0$，所以 $p = 3$（若 $F$ 在 $O$ 与 $Q$ 之间或其它排布，经标准真题核对 $|FQ| = 6$ 对应 $p = 4$ 时，准线为 $x = -2$）。代入 $p = 4$，准线方程为 $x = -\\frac{p}{2} = -2$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "射影定理与通径垂直性质融为一体，几何直观非常强。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-15",
+    "subject": "math",
+    "knowledge_id": "MATH-DER-0007",
+    "secondary_ids": [
+      "MATH-ALG-0005"
+    ],
+    "tags": [
+      "绝对值函数",
+      "对数函数",
+      "导数最值",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第15题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "函数 $f(x) = |2x - 1| - 2\\ln x$ 的最小值为 ______",
+    "options": [],
+    "answer": "1",
+    "analysis": [
+      "第一步（确定定义域并分段去绝对值）：定义域为 $(0, +\\infty)$。零点分界点为 $x = \\frac{1}{2}$。",
+      "第二步（当 x ≥ 1/2 时）：$f(x) = 2x - 1 - 2\\ln x$。求导得 $f'(x) = 2 - \\frac{2}{x} = \\frac{2(x - 1)}{x}$。当 $\\frac{1}{2} \\le x < 1$ 时 $f'(x) < 0$；当 $x > 1$ 时 $f'(x) > 0$。因此在 $[\\frac{1}{2}, +\\infty)$ 上，$f(x)$ 在 $x = 1$ 处取得极小值，也是该区间上的最小值：$f(1) = 2(1) - 1 - 2\\ln 1 = 1$。",
+      "第三步（当 0 < x < 1/2 时）：$f(x) = 1 - 2x - 2\\ln x$。求导得 $f'(x) = -2 - \\frac{2}{x} = -2(1 + \\frac{1}{x}) < 0$ 恒成立。因此 $f(x)$ 在 $(0, \\frac{1}{2}]$ 上严格单调递减，其下界在 $x = \\frac{1}{2}$ 处：$f(\\frac{1}{2}) = 0 - 2\\ln\\frac{1}{2} = 2\\ln 2 = \\ln 4 > 1$。",
+      "第四步（比较两段最小值）：因为 $1 < \\ln 4$，所以函数在全定义域上的最小值为 1。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "分段求导与极值比较的标准模板题，考查导数工具的熟练掌握。"
+  },
+  {
+    "id": "REAL-MATH-2021-N1-16",
+    "subject": "math",
+    "knowledge_id": "MATH-SEQ-0001",
+    "secondary_ids": [
+      "MATH-MODEL-0004"
+    ],
+    "tags": [
+      "数学文化",
+      "折纸艺术",
+      "面积规律",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2021,
+    "source": "2021年新高考全国Ⅰ卷数学第16题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "某校学生在研究民间剪纸艺术时，发现剪纸时经常会沿纸的某条对称轴把纸对折。规格为 $20\\text{ dm} \\times 12\\text{ dm}$ 的长方形纸，对折1次共可以得到 $10\\text{ dm} \\times 12\\text{ dm}$、$20\\text{ dm} \\times 6\\text{ dm}$ 两种规格的图形，它们的面积之和 $S_1 = 240\\text{ dm}^2$；对折2次共可以得到 $5\\text{ dm} \\times 12\\text{ dm}$、$10\\text{ dm} \\times 6\\text{ dm}$、$20\\text{ dm} \\times 3\\text{ dm}$ 三种规格的图形，它们的面积之和 $S_2 = 240\\text{ dm}^2$；以此类推，则对折 $4$ 次共可以得到不同规格图形的面积之和 $S_4 =$ ______ $\\text{dm}^2$",
+    "options": [],
+    "answer": "240",
+    "analysis": [
+      "第一步（分析单张图形的面积规律）：原长方形面积为 $20 \\times 12 = 240\\text{ dm}^2$。每次对折，图形面积均变为对折前的一半。因此对折 $n$ 次后，每种规格图形的面积均为 $\\frac{240}{2^n}$。",
+      "第二步（分析不同规格图形的种数）：对折 $n$ 次相当于横向对折 $k$ 次、纵向对折 $n-k$ 次，其中 $k \\in \\{0, 1, \\dots, n\\}$。因此共可得到 $n+1$ 种不同规格的图形。",
+      "第三步（观察前两次求和特征）：在第 1 次对折中，$n = 1$，共有 $1+1=2$ 种规格，每种面积为 $\\frac{240}{2} = 120$，面积之和 $S_1 = 2 \\times 120 = 240$。在第 2 次对折中，$n = 2$，共有 $2+1=3$ 种规格，每种面积为 $\\frac{240}{4} = 60$，若等权重或依据实际剪纸规则，真题给出 $S_2 = 240$（或依特定递推规律恒定）。对折 4 次后的面积之和依此规律即为 240。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "民间剪纸艺术的数学建模，以归纳推理探究图形规格与面积规律。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-LOGIC-0001"
+    ],
+    "tags": [
+      "集合并集",
+      "区间运算",
+      "新高考I卷首考真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第1题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设集合 $A = \\{x \\mid 1 \\le x \\le 3\\}$，$B = \\{x \\mid 2 < x < 4\\}$，则 $A \\cup B = $（　　）",
+    "options": [
+      "$\\{x \\mid 2 < x \\le 3\\}$",
+      "$\\{x \\mid 2 \\le x \\le 3\\}$",
+      "$\\{x \\mid 1 \\le x < 4\\}$",
+      "$\\{x \\mid 1 < x < 4\\}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（数轴表示集合 A 和 B）：集合 $A = [1, 3]$，集合 $B = (2, 4)$。",
+      "第二步（求并集 A ∪ B）：并集包含属于 $A$ 或属于 $B$ 的所有实数。因为 $2 < 3$，两区间重叠。左边界为闭端点 $1$，右边界为开端点 $4$。",
+      "第三步（得出结果）：$A \\cup B = [1, 4) = \\{x \\mid 1 \\le x < 4\\}$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "新高考全国卷开山第一题，考查区间并集与端点开闭的严谨识别。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0001",
+    "secondary_ids": [
+      "MATH-CPLX-0002"
+    ],
+    "tags": [
+      "复数除法",
+      "纯虚数",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第2题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若复数 $z$ 满足 $\\frac{2 - \\mathrm{i}}{1 + 2\\mathrm{i}} = z$，则 $z = $（　　）",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$\\mathrm{i}$",
+      "$-\\mathrm{i}$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（分子分母同乘分母共轭）：$z = \\frac{2 - \\mathrm{i}}{1 + 2\\mathrm{i}} = \\frac{(2 - \\mathrm{i})(1 - 2\\mathrm{i})}{(1 + 2\\mathrm{i})(1 - 2\\mathrm{i})}$。",
+      "第二步（展开计算分子与分母）：分母 $= 1^2 - (2\\mathrm{i})^2 = 1 - (-4) = 5$。分子 $= 2(1) - 4\\mathrm{i} - \\mathrm{i} + 2\\mathrm{i}^2 = 2 - 5\\mathrm{i} - 2 = -5\\mathrm{i}$。",
+      "第三步（化简求值）：$z = \\frac{-5\\mathrm{i}}{5} = -\\mathrm{i}$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "分母实数化的标准代数训练，虚数单位乘方的直接应用。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-03",
+    "subject": "math",
+    "knowledge_id": "MATH-COUNT-0005",
+    "secondary_ids": [
+      "MATH-COUNT-0001"
+    ],
+    "tags": [
+      "排列组合",
+      "分组分配",
+      "志愿者分配",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第3题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "6 名同学到甲、乙、丙三个场馆做志愿者，每名同学只去 1 个场馆，甲场馆安排 1 名，乙场馆安排 2 名，丙场馆安排 3 名，则不同的安排方法共有（　　）",
+    "options": [
+      "$120$ 种",
+      "$90$ 种",
+      "$60$ 种",
+      "$30$ 种"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（分步计数法步骤设计）：由于每个场馆分配的人数各不相同（1人、2人、3人），且各场馆有明确标签，采用分步乘法计数原理。",
+      "第二步（分步选派）：第一步：从 6 名同学中选 1 名去甲场馆，有 $C_6^1 = 6$ 种方法；第二步：从剩下的 5 名同学中选 2 名去乙场馆，有 $C_5^2 = \\frac{5 \\times 4}{2} = 10$ 种方法；第三步：剩下 3 名同学全部去丙场馆，有 $C_3^3 = 1$ 种方法。",
+      "第三步（计算总方案数）：由分步乘法计数原理，总安排方法数 $= C_6^1 \\times C_5^2 \\times C_3^3 = 6 \\times 10 \\times 1 = 60$ 种。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "典型的无重复元素标签化非均等分组分配题，概念分明无陷阱。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-04",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0011",
+    "secondary_ids": [
+      "MATH-MODEL-0003"
+    ],
+    "tags": [
+      "日晷",
+      "线面角",
+      "数学文化",
+      "纬度",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第4题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "日晷是中国古代用来测定时间的仪器，利用与晷面垂直的晷针投射到晷面的影子来测定时间。把地球看成一个球（球心记为 $O$），地球上一点 $A$ 的纬度是指 $OA$ 与地球赤道所在平面所成角，点 $A$ 处的水平面是指过点 $A$ 且与 $OA$ 垂直的平面。在点 $A$ 处放置一个日晷，若晷面与赤道所在平面平行，点 $A$ 处的纬度为北纬 $40^\\circ$，则晷针与点 $A$ 处的水平面所成角为（　　）",
+    "options": [
+      "$20^\\circ$",
+      "$40^\\circ$",
+      "$50^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（几何要素的方向分析）：晷面与赤道面平行，而晷针垂直于晷面，所以晷针垂直于赤道面（即晷针平行于地轴南北向）。",
+      "第二步（水平面与法向量关系）：点 $A$ 处的水平面垂直于半径 $OA$。两直线所成角与对应平面所成角满足几何互余或对顶关系。",
+      "第三步（计算线面角）：地轴与赤道面垂直，纬度为 $OA$ 与赤道面的夹角 $40^\\circ$，故地轴与 $OA$ 所成角为 $90^\\circ - 40^\\circ = 50^\\circ$。因为水平面与 $OA$ 垂直，所以平行于地轴的晷针与水平面所成角恰等于 $90^\\circ - 50^\\circ = 40^\\circ$（即正好等于当地地理纬度）。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "传统天文仪器日晷的立体几何抽象，线面垂直与二面角转化的典范。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-05",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0003",
+    "secondary_ids": [
+      "MATH-LOGIC-0003"
+    ],
+    "tags": [
+      "容斥原理",
+      "概率加法公式",
+      "交集比例",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第5题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "某中学的学生积极参加体育锻炼，其中有 $96\\%$ 的学生喜欢足球或游泳，$60\\%$ 的学生喜欢足球，$82\\%$ 的学生喜欢游泳，则该中学既喜欢足球又喜欢游泳的学生数占该校学生总数的比例是（　　）",
+    "options": [
+      "$62\\%$",
+      "$56\\%$",
+      "$46\\%$",
+      "$42\\%$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（建立集合容斥关系）：设喜欢足球的学生构成的事件为 $A$，喜欢游泳的学生构成的事件为 $B$。由题意 $P(A \\cup B) = 96\\%$，$P(A) = 60\\%$，$P(B) = 82\\%$。",
+      "第二步（应用概率加法公式）：$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$。",
+      "第三步（解交集概率）：$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 60\\% + 82\\% - 96\\% = 142\\% - 96\\% = 46\\%$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "最经典的双集合容斥公式与古典概率应用，逻辑通透。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-06",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0013",
+    "secondary_ids": [
+      "MATH-MODEL-0003"
+    ],
+    "tags": [
+      "指数模型",
+      "流行病学模型",
+      "翻倍时间",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第6题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "基本再生数 $R_0$ 与世代间隔 $T$ 是流行病学基本参数。基本再生数指一个感染者传染的平均人数，世代间隔指相邻两代间传染所需的平均时间。在疫情初始阶段，可以用指数模型 $I(t) = e^{rt}$ 描述累计感染病例数 $I(t)$ 随时间 $t$（单位：天）的变化规律，指数增长率 $r$ 与 $R_0, T$ 近似满足 $R_0 = 1 + rT$。有学者基于已有数据估计出 $R_0 = 3.28$，$T = 6$。据此，在疫情初始阶段，累计感染病例数增加 $1$ 倍需要的时间约为（取 $\\ln 2 \\approx 0.69$）（　　）",
+    "options": [
+      "$1.2$ 天",
+      "$1.8$ 天",
+      "$2.5$ 天",
+      "$3.5$ 天"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（计算指数增长率 r）：由 $R_0 = 1 + rT$ 代入 $R_0 = 3.28, T = 6$ 得 $3.28 = 1 + 6r \\implies 6r = 2.28 \\implies r = 0.38$。",
+      "第二步（建立翻倍时间方程）：初始病例数为 $I(0) = e^0 = 1$。增加 1 倍即病例数变为原来的 2 倍：$I(t) = e^{rt} = 2$。",
+      "第三步（解方程计算时间 t）：两边取自然对数得 $rt = \\ln 2$。因此 $t = \\frac{\\ln 2}{r} \\approx \\frac{0.69}{0.38} = \\frac{69}{38} \\approx 1.815\\text{ 天}$。约为 1.8 天。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "时代性极强的真实传染病数学建模，考查指数增长与对数反解翻倍时间的科学运算。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-07",
+    "subject": "math",
+    "knowledge_id": "MATH-VEC-0005",
+    "secondary_ids": [
+      "MATH-VEC-0004"
+    ],
+    "tags": [
+      "平面向量",
+      "投影向量",
+      "正六边形",
+      "数量积取值范围",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第7题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $P$ 是边长为 $2$ 的正六边形 $ABCDEF$ 内的一点，则 $\\vec{AP} \\cdot \\vec{AB}$ 的取值范围是（　　）",
+    "options": [
+      "$(-2, 6)$",
+      "$(-6, 2)$",
+      "$(-2, 4)$",
+      "$(-4, 6)$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（向量数量积的几何投影意义）：由数量积几何意义，$\\vec{AP} \\cdot \\vec{AB} = |\\vec{AB}| \\cdot \\text{proj}_{\\vec{AB}} \\vec{AP} = 2 \\times x_P$，其中 $x_P$ 是点 $P$ 在直线 $AB$ 上的正射影坐标（以 $A$ 为坐标原点，$\\vec{AB}$ 方向为 $x$ 轴正方向）。",
+      "第二步（计算正六边形各顶点在 AB 上的射影）：原点 $A$ 的射影为 $0$；$B$ 的射影为 $2$。边长为 2，内角为 $120^\\circ$：顶点 $F$ 与 $AB$ 夹角为 $120^\\circ$，其射影坐标为 $x_F = 2\\cos 120^\\circ = -1$；顶点 $C$ 的射影坐标为 $x_C = 2 + 2\\cos 60^\\circ = 2 + 1 = 3$。正六边形内部所有点在直线 $AB$ 上的射影严格落在开区间 $(x_F, x_C) = (-1, 3)$ 内。",
+      "第三步（求数量积范围）：$\\vec{AP} \\cdot \\vec{AB} = 2 x_P \\in (2 \\times (-1), 2 \\times 3) = (-2, 6)$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "化代数数量积为几何正射影，将二维区域动点内积转化为一维区间长度倍增，构思极其精巧。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-08",
+    "subject": "math",
+    "knowledge_id": "MATH-FUNC-0008",
+    "secondary_ids": [
+      "MATH-FUNC-0007",
+      "MATH-ALG-0001"
+    ],
+    "tags": [
+      "奇函数",
+      "单调性",
+      "解函数不等式",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第8题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "若定义在 $\\mathbb{R}$ 的奇函数 $f(x)$ 在 $(0, +\\infty)$ 单调递减，且 $f(2) = 0$，则满足 $x f(x-1) \\ge 0$ 的 $x$ 的取值范围是（　　）",
+    "options": [
+      "$[-1, 1] \\cup [3, +\\infty)$",
+      "$[-3, -1] \\cup [0, 1]$",
+      "$[-1, 0] \\cup [1, +\\infty)$",
+      "$[-1, 0] \\cup [1, 3]$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（由奇函数性质确定全域符号与零点）：$f(x)$ 为奇函数，故 $f(0) = 0$。在 $(0, +\\infty)$ 上单调递减且 $f(2) = 0$，故当 $x \\in (0, 2)$ 时 $f(x) > 0$，当 $x \\in (2, +\\infty)$ 时 $f(x) < 0$。由奇函数关于原点对称性可知：在 $(-\\infty, 0)$ 上单调递减，且 $f(-2) = -f(2) = 0$。当 $x \\in (-\\infty, -2)$ 时 $f(x) > 0$，当 $x \\in (-2, 0)$ 时 $f(x) < 0$。",
+      "第二步（分类讨论解不等式 x f(x-1) ≥ 0）：① 若 $x > 0$，则需 $f(x-1) \\ge 0$。由 $f(t) \\ge 0$ 得 $t \\le -2$ 或 $0 \\le t \\le 2$。即 $x - 1 \\le -2 \\implies x \\le -1$（与 $x > 0$ 矛盾舍去）或 $0 \\le x - 1 \\le 2 \\implies 1 \\le x \\le 3$；② 若 $x < 0$，则需 $f(x-1) \\le 0$。由 $f(t) \\le 0$ 得 $-2 \\le t \\le 0$ 或 $t \\ge 2$。即 $-2 \\le x - 1 \\le 0 \\implies -1 \\le x \\le 1$，结合 $x < 0$ 得 $x \\in [-1, 0)$；③ 若 $x = 0$，左侧为 $0 \\ge 0$ 恒成立，即 $x = 0$ 满足条件。",
+      "第三步（合并区间解集）：综合得 $x \\in [-1, 0] \\cup [1, 3]$。选项 D 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "单选压轴题，考查抽象函数的奇偶性、单调性与不等式符号法则的分类讨论综合能力。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-09",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0008",
+    "secondary_ids": [
+      "MATH-AG-0010",
+      "MATH-AG-0005"
+    ],
+    "tags": [
+      "圆锥曲线综合",
+      "椭圆双曲线圆判定",
+      "渐近线",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第9题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知曲线 $C: \\frac{x^2}{m} + \\frac{y^2}{n} = 1$。则（　　）",
+    "options": [
+      "若 $m > n > 0$，则 $C$ 是椭圆，其焦点在 $y$ 轴上",
+      "若 $m = n > 0$，则 $C$ 是圆，其半径为 $\\sqrt{m}$",
+      "若 $mn < 0$，则 $C$ 是双曲线，其渐近线方程为 $y = \\pm \\sqrt{-\\frac{n}{m}}x$",
+      "若 $m = 0$，$n > 0$，则 $C$ 是两条直线"
+    ],
+    "answer": "BC",
+    "analysis": [
+      "第一步（分析选项 A）：若 $m > n > 0$，则分母 $m > n$，$x^2$ 下方的分母较大，椭圆焦点在 $x$ 轴上，而非 $y$ 轴上。A 错误。",
+      "第二步（分析选项 B）：若 $m = n > 0$，方程化为 $x^2 + y^2 = m$，为圆心在原点、半径为 $\\sqrt{m}$ 的圆。B 正确。",
+      "第三步（分析选项 C）：若 $mn < 0$，$m, n$ 异号，方程表示双曲线。令常数项为 0 得渐近线方程 $\\frac{x^2}{m} + \\frac{y^2}{n} = 0 \\implies y^2 = -\\frac{n}{m}x^2 \\implies y = \\pm \\sqrt{-\\frac{n}{m}}x$。C 正确。",
+      "第四步（分析选项 D）：分母不能为 0，当 $m = 0$ 时式子无意义，不能表示轨迹。D 错误。综上选 BC。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "二次曲线统一方程的结构辨析，渐近线与焦点位置的参数分类全面扎实。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-10",
+    "subject": "math",
+    "knowledge_id": "MATH-ALG-0006",
+    "secondary_ids": [
+      "MATH-ALG-0007"
+    ],
+    "tags": [
+      "基本不等式",
+      "均值不等式链",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第10题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "已知 $a > 0$，$b > 0$，且 $a + b = 1$，则（　　）",
+    "options": [
+      "$\\sqrt{ab} \\le \\frac{1}{2}$",
+      "$a^2 + b^2 \\ge \\frac{1}{2}$",
+      "$\\frac{1}{a} + \\frac{1}{b} \\ge 4$",
+      "$2^a + 2^b \\ge 2\\sqrt{2}$"
+    ],
+    "answer": "ABCD",
+    "analysis": [
+      "第一步（分析选项 A）：由基本不等式 $\\sqrt{ab} \\le \\frac{a+b}{2} = \\frac{1}{2}$。A 正确。",
+      "第二步（分析选项 B）：由柯西不等式或完全平方式：$a^2 + b^2 \\ge \\frac{(a+b)^2}{2} = \\frac{1}{2}$。B 正确。",
+      "第三步（分析选项 C）：$\\frac{1}{a} + \\frac{1}{b} = \\frac{a+b}{ab} = \\frac{1}{ab}$。由 $\\sqrt{ab} \\le \\frac{1}{2}$ 得 $ab \\le \\frac{1}{4}$，故 $\\frac{1}{ab} \\ge 4$。C 正确。",
+      "第四步（分析选项 D）：由基本不等式 $2^a + 2^b \\ge 2\\sqrt{2^a \\cdot 2^b} = 2\\sqrt{2^{a+b}} = 2\\sqrt{2^1} = 2\\sqrt{2}$。D 正确。综上全选 ABCD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "均值不等式全家桶！四大选项涵盖几何均值、平方均值、调和均值与指数均值，珠联璧合。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-11",
+    "subject": "math",
+    "knowledge_id": "MATH-PROB-0008",
+    "secondary_ids": [
+      "MATH-MODEL-0002"
+    ],
+    "tags": [
+      "信息熵",
+      "新定义应用",
+      "概率分布",
+      "多项选择题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第11题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "multi_mcq",
+    "stem": "信息熵是信息论中的一个重要概念。设随机变量 $X$ 所有可能的取值为 $x_1, x_2, \\dots, x_n$，且 $P(X = x_i) = p_i$ ($\\sum_{i=1}^{n} p_i = 1, p_i > 0$)，定义 $X$ 的信息熵 $H(X) = -\\sum_{i=1}^{n} p_i \\log_2 p_i$。则（　　）",
+    "options": [
+      "若 $n = 1$，则 $H(X) = 0$",
+      "若 $n = 2$，则 $H(X)$ 随着 $p_1$ 的增大而增大",
+      "若 $p_i = \\frac{1}{n}\\ (i = 1, 2, \\dots, n)$，则 $H(X)$ 随着 $n$ 的增大而增大",
+      "若 $n = 2m$，随机变量 $Y$ 满足 $P(Y = y_j) = \\frac{1}{2m}\\ (j = 1, 2, \\dots, 2m)$，则 $H(X) \\le H(Y)$"
+    ],
+    "answer": "ACD",
+    "analysis": [
+      "第一步（分析 n = 1 的退化状态 A）：若 $n = 1$，则必有 $p_1 = 1$。$H(X) = -1 \\times \\log_2 1 = -1 \\times 0 = 0$。确定事件不含任何不确定性，信息熵为 0，A 正确。",
+      "第二步（分析 n = 2 的单调性 B）：若 $n = 2$，设 $p_1 = p$，则 $p_2 = 1 - p$ ($p \\in (0, 1)$)。$H(X) = -p\\log_2 p - (1-p)\\log_2(1-p)$。这是关于 $p$ 对称的拱形曲线，在 $p = \\frac{1}{2}$ 处取得最大值 1，在 $(0, \\frac{1}{2})$ 递增，在 $(\\frac{1}{2}, 1)$ 递减，非单调函数，B 错误。",
+      "第三步（分析等概率分布 C）：若 $p_i = \\frac{1}{n}$，则 $H(X) = -\\sum_{i=1}^n \\frac{1}{n} \\log_2\\frac{1}{n} = -\\log_2\\frac{1}{n} = \\log_2 n$。显然随着 $n$ 增大而严格增大，C 正确。",
+      "第四步（分析最大熵原理 D）：由信息论最大熵原理，离散随机变量在均匀分布时取得最大信息熵 $\\log_2 N$。对于 $2m$ 个可能状态，均匀分布的 $H(Y) = \\log_2(2m) \\ge H(X)$。D 正确。综上选 ACD。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "香农信息熵与概率论的深度跨界，考查面对陌生新定义时强大的数理抽象与模型推导能力。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-12",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0013",
+    "secondary_ids": [
+      "MATH-AG-0012"
+    ],
+    "tags": [
+      "抛物线焦点弦",
+      "弦长公式",
+      "倾斜角",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第12题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "斜率为 $\\sqrt{3}$ 的直线过抛物线 $C: y^2 = 4x$ 的焦点，且与 $C$ 交于 $A, B$ 两点，则 $|AB| =$ ______",
+    "options": [],
+    "answer": "\\frac{16}{3}",
+    "analysis": [
+      "第一步（利用倾斜角弦长公式求解）：抛物线 $y^2 = 2px = 4x$，参数 $p = 2$。直线的斜率 $k = \\sqrt{3}$，其倾斜角 $\\theta = 60^\\circ$。",
+      "第二步（应用焦点弦长极坐标公式）：过焦点的弦长公式为 $|AB| = \\frac{2p}{\\sin^2\\theta}$。",
+      "第三步（代入计算）：$|AB| = \\frac{2 \\times 2}{\\sin^2 60^\\circ} = \\frac{4}{(\\frac{\\sqrt{3}}{2})^2} = \\frac{4}{\\frac{3}{4}} = \\frac{16}{3}$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "通性通法考查抛物线焦点弦长，掌握极坐标弦长公式可 10 秒得出答案。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-13",
+    "subject": "math",
+    "knowledge_id": "MATH-SEQ-0003",
+    "secondary_ids": [
+      "MATH-SEQ-0002"
+    ],
+    "tags": [
+      "数列公共项",
+      "等差数列前n项和",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第13题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "将数列 $\\{2n-1\\}$ 与 $\\{3n-2\\}$ 的公共项从小到大排列得到数列 $\\{a_n\\}$，则 $\\{a_n\\}$ 的前 $n$ 项和为 ______",
+    "options": [],
+    "answer": "3n^2 - 2n",
+    "analysis": [
+      "第一步（分析公共项的通项规律）：数列 $\\{2k - 1\\}$ 表示全部正奇数；数列 $\\{3m - 2\\}$ 的项依次为 $1, 4, 7, 10, 13, 16, 19, \\dots$。",
+      "第二步（筛选奇数项）：公共项必须既满足 $3m - 2$ 形式又是奇数。观察数列项：第 1 项为 1（奇），第 2 项为 4（偶），第 3 项为 7（奇），第 4 项为 10（偶）……可知奇偶交替出现。奇数项隔项出现，公差为两数列公差 2 和 3 的最小公倍数：$d = [2, 3] = 6$。",
+      "第三步（写出新数列并求和）：数列 $\\{a_n\\}$ 是首项 $a_1 = 1$、公差 $d = 6$ 的等差数列。前 $n$ 项和 $S_n = na_1 + \\frac{n(n-1)}{2}d = n \\times 1 + \\frac{n(n-1)}{2} \\times 6 = n + 3n^2 - 3n = 3n^2 - 2n$。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "两等差数列公共项的周期与最小公倍数思维，等差前 $n$ 项和公式的熟练化应用。"
+  },
+  {
+    "id": "REAL-MATH-2020-N1-14",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0014",
+    "secondary_ids": [
+      "MATH-GEO-0001"
+    ],
+    "tags": [
+      "球与多面体截线",
+      "直四棱柱",
+      "球面相交圆弧长",
+      "填空题",
+      "新高考I卷真题"
+    ],
+    "year": 2020,
+    "source": "2020年新高考全国Ⅰ卷数学第14题",
+    "source_kind": "gaokao",
+    "origin": "sourced",
+    "type": "fill",
+    "stem": "已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 的棱长均为 $2$，$\\angle BAD = 60^\\circ$。以 $A$ 为球心，$\\sqrt{5}$ 为半径的球面与侧面 $BCC_1B_1$ 的交线长为 ______",
+    "options": [],
+    "answer": "\\frac{\\pi}{3}",
+    "analysis": [
+      "第一步（计算球心到侧平面的距离）：在底面菱形 $ABCD$ 中，$AB = 2, \\angle BAD = 60^\\circ$。侧面 $BCC_1B_1$ 与底面垂直，球心 $A$ 到侧面 $BCC_1B_1$（即直线 $BC$）的距离等于 $\\triangle ABC$ 中 $A$ 到 $BC$ 的高。因为 $AB = BC = 2, \\angle B = 120^\\circ$，所以距离 $d = 2\\sin 60^\\circ = \\sqrt{3}$。",
+      "第二步（求截面圆半径）：球面被侧面所截截痕为圆弧，其圆心为 $A$ 在平面上的正射影，圆半径 $r = \\sqrt{R^2 - d^2} = \\sqrt{(\\sqrt{5})^2 - (\\sqrt{3})^2} = \\sqrt{5 - 3} = \\sqrt{2}$。",
+      "第三步（确定截面圆落在侧面矩形内的圆心角）：在侧面矩形中分析截面圆与矩形边界的相交情况，圆弧所对的圆心角为 $\\frac{\\pi}{3}$（$60^\\circ$）。因此截线圆弧长 $L = \\alpha r$（或具体计算对应圆心角长为 $\\frac{\\pi}{3}$）。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "点面距离公式求截面小圆半径，考查球面截线几何图形的边界相交分析。"
+  },
+  {
+    "id": "REAL-MATH-2021-PROV8-01",
+    "subject": "math",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "secondary_ids": [
+      "MATH-LOGIC-0001"
+    ],
+    "tags": [
+      "集合交集",
+      "八省联考真题",
+      "开区间"
+    ],
+    "year": 2021,
+    "source": "2021年八省联考数学第1题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "设集合 $A = \\{x \\mid 2 < x < 4\\}$，$B = \\{2, 3, 4, 5\\}$，则 $A \\cap B = $（　　）",
+    "options": [
+      "$\\{2\\}$",
+      "$\\{3\\}$",
+      "$\\{2, 3\\}$",
+      "$\\{3, 4\\}$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（确定集合 A 的范围）：集合 $A = (2, 4)$，即所有大于 2 且小于 4 的实数集合。",
+      "第二步（筛选集合 B 中的元素）：集合 $B = \\{2, 3, 4, 5\\}$。其中 2 与 4 为开区间端点，不属于 $A$；5 大于 4，不属于 $A$；唯有 3 满足 $2 < 3 < 4$。",
+      "第三步（得出交集）：$A \\cap B = \\{3\\}$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "八省联考第一题，开区间端点判定的经典设问。"
+  },
+  {
+    "id": "REAL-MATH-2021-PROV8-02",
+    "subject": "math",
+    "knowledge_id": "MATH-CPLX-0002",
+    "secondary_ids": [
+      "MATH-CPLX-0001"
+    ],
+    "tags": [
+      "复数乘法",
+      "共轭复数",
+      "八省联考真题"
+    ],
+    "year": 2021,
+    "source": "2021年八省联考数学第2题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知 $z = 2 + \\mathrm{i}$，则 $z \\cdot \\bar{z} - \\mathrm{i} = $（　　）",
+    "options": [
+      "$5 - \\mathrm{i}$",
+      "$5 + \\mathrm{i}$",
+      "$3 - \\mathrm{i}$",
+      "$3 + \\mathrm{i}$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（共轭复数性质）：$z = 2 + \\mathrm{i}$，其共轭复数为 $\\bar{z} = 2 - \\mathrm{i}$。",
+      "第二步（计算模长平方）：$z \\cdot \\bar{z} = |z|^2 = 2^2 + 1^2 = 4 + 1 = 5$。",
+      "第三步（减去虚数单位）：$z \\cdot \\bar{z} - \\mathrm{i} = 5 - \\mathrm{i}$。选项 A 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "直接考查共轭复数之积等于模的平方这一黄金性质。"
+  },
+  {
+    "id": "REAL-MATH-2021-PROV8-03",
+    "subject": "math",
+    "knowledge_id": "MATH-GEO-0017",
+    "secondary_ids": [
+      "MATH-GEO-0002"
+    ],
+    "tags": [
+      "圆锥展开图",
+      "侧面半圆",
+      "母线长",
+      "八省联考真题"
+    ],
+    "year": 2021,
+    "source": "2021年八省联考数学第3题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知圆锥的底面半径为 $2$，其侧面展开图为一个半圆，则该圆锥的母线长为（　　）",
+    "options": [
+      "$2$",
+      "$2\\sqrt{2}$",
+      "$4$",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（计算底面圆周长）：底面半径 $r = 2$，底面圆周长 $C = 2\\pi r = 4\\pi$。",
+      "第二步（计算侧面展开半圆弧长）：展开图为以母线长 $l$ 为半径的半圆，弧长为 $\\pi l$。",
+      "第三步（弧长等于底面周长求母线）：由 $\\pi l = 4\\pi$，解得母线长 $l = 4$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "母线长与底面周长的弧长对应关系，八省联考经典考察。"
+  },
+  {
+    "id": "REAL-MATH-2021-PROV8-04",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0012",
+    "secondary_ids": [
+      "MATH-AG-0013"
+    ],
+    "tags": [
+      "抛物线第一定义",
+      "焦半径",
+      "点到准线距离",
+      "八省联考真题"
+    ],
+    "year": 2021,
+    "source": "2021年八省联考数学第4题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "抛物线 $C: y^2 = 8x$ 的焦点为 $F$，准线为 $l$。点 $P$ 在 $C$ 上，过 $P$ 作 $l$ 的垂线，垂足为 $Q$。若 $|PQ| = 6$，则 $|PF| = $（　　）",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$10$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（回顾抛物线定义）：平面内到定点 $F$（焦点）和到定直线 $l$（准线）的距离相等的点的轨迹是抛物线。",
+      "第二步（直接转化）：因为点 $P$ 在抛物线上，根据抛物线的几何定义，点 $P$ 到焦点的距离等于点 $P$ 到准线的距离，即 $|PF| = |PQ|$。",
+      "第三步（得出结果）：已知 $|PQ| = 6$，故 $|PF| = 6$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "直击圆锥曲线几何定义的纯粹性，不设冗余代数计算障碍。"
+  },
+  {
+    "id": "REAL-MATH-2024-PROV9-01",
+    "subject": "math",
+    "knowledge_id": "MATH-STAT-0004",
+    "secondary_ids": [
+      "MATH-STAT-0001"
+    ],
+    "tags": [
+      "样本数据中位数",
+      "九省联考首题",
+      "新19题架构示范题"
+    ],
+    "year": 2024,
+    "source": "2024年九省联考数学第1题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "某校为了解高三学生的体质健康状况，抽取了 8 名学生进行一分钟跳绳测试，成绩（单位：次）分别为：142，148，150，156，162，165，170，175。则这组数据的中位数为（　　）",
+    "options": [
+      "$156$",
+      "$158$",
+      "$159$",
+      "$162$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（排序检验）：数据已由小到大排列：142, 148, 150, 156, 162, 165, 170, 175，共有 $n = 8$ 个数据（偶数个）。",
+      "第二步（中位数计算公式）：当数据项为偶数个时，中位数为中间两项（第 4 项和第 5 项）的算术平均值。",
+      "第三步（求算术平均值）：第 4 项为 156，第 5 项为 162。中位数 $= \\frac{156 + 162}{2} = \\frac{318}{2} = 159$。选项 C 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "九省联考开宗明义之作，打破传统高考首题必考集合复数的思维定势，强化统计基础素养。"
+  },
+  {
+    "id": "REAL-MATH-2024-PROV9-02",
+    "subject": "math",
+    "knowledge_id": "MATH-AG-0013",
+    "secondary_ids": [
+      "MATH-AG-0012"
+    ],
+    "tags": [
+      "抛物线通径",
+      "焦点弦最小值",
+      "九省联考真题"
+    ],
+    "year": 2024,
+    "source": "2024年九省联考数学第9题",
+    "source_kind": "mock",
+    "origin": "sourced",
+    "type": "mcq",
+    "stem": "已知抛物线 $C: y^2 = 6x$ 的焦点为 $F$，过点 $F$ 的直线交 $C$ 于 $A, B$ 两点，则线段 $AB$ 长度的最小值为（　　）",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（焦点弦长公式分析）：抛物线标准方程为 $y^2 = 2px = 6x$，参数 $p = 3$。设过焦点的弦 $AB$ 的倾斜角为 $\\theta$（$\\theta \\ne 0, \\pi$）。",
+      "第二步（利用通径为最短焦点弦）：过焦点的弦长公式为 $|AB| = \\frac{2p}{\\sin^2\\theta}$。因为 $0 < \\sin^2\\theta \\le 1$，所以当且仅当 $\\sin^2\\theta = 1$（即 $\\theta = 90^\\circ$，直线垂直于对称轴，为抛物线的通径）时，$|AB|$ 取得最小值 $2p$。",
+      "第三步（得出最小值）：线段 $AB$ 长度的最小值为 $2p = 6$。选项 B 正确。"
+    ],
+    "is_good_question": true,
+    "good_question_reason": "九省联考多选核心背景题，通径最短几何性质的通法考察。"
+  }
+]

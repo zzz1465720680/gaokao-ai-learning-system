@@ -1,0 +1,183 @@
+{
+  "version": "physics-motion-notes-20261008-v1",
+  "base_commit": "e9bc25fd0ca4e313c92c2b1953543c86dee5752d",
+  "operation": "revise-existing-guide",
+  "guides": {
+    "PHY-MECH-0004": {
+      "subject": "physics",
+      "recap": [
+        "$v-t$ 图像的纵坐标是带方向的速度，斜率是加速度；速度为零不等于加速度为零。",
+        "图像与时间轴之间的有向面积给位移；把各段面积的绝对值相加才给路程。",
+        "匀变速直线运动在相等时段 $T$ 内的位移满足 $s_{k+1}-s_k=aT^2$；非等时或非恒加速度不能直接用。"
+      ],
+      "examples": [
+        {
+          "title": "跨过时间轴：位移与路程分开算",
+          "problem": "取向右为正。一物体在 $0\\le t\\le4\\,\\mathrm{s}$ 内的速度由 $6\\,\\mathrm{m/s}$ 线性变为 $-2\\,\\mathrm{m/s}$，随后保持 $-2\\,\\mathrm{m/s}$ 到 $t=6\\,\\mathrm{s}$。求各阶段加速度、转向时刻、全程位移与路程，以及平均速度和平均速率。",
+          "steps": [
+            {
+              "title": "先读斜率，再找零点",
+              "body": "前 $4\\,\\mathrm{s}$ 的斜率 $a_1=(-2-6)/4=-2\\,\\mathrm{m/s^2}$，故 $v=6-2t$（数值式中采用 SI 单位）。令 $v=0$ 得 $t=3\\,\\mathrm{s}$；速度在此由正变负，才说明转向。$4$ 到 $6\\,\\mathrm{s}$ 图线水平，$a_2=0$。分段模型在 $t=4\\,\\mathrm{s}$ 的斜率跳变，不必给这一瞬间硬套唯一加速度。"
+            },
+            {
+              "title": "按速度正负拆面积",
+              "body": "$0$ 到 $3\\,\\mathrm{s}$ 位移为正三角形面积 $\\Delta x_1=\\frac12\\times3\\times6=9\\,\\mathrm{m}$；$3$ 到 $4\\,\\mathrm{s}$ 为负三角形，$\\Delta x_2=-\\frac12\\times1\\times2=-1\\,\\mathrm{m}$；$4$ 到 $6\\,\\mathrm{s}$ 为负矩形，$\\Delta x_3=-2\\times2=-4\\,\\mathrm{m}$。"
+            },
+            {
+              "title": "分别合成位移和路程",
+              "body": "位移 $\\Delta x=9-1-4=4\\,\\mathrm{m}$，方向向右；路程 $s=9+1+4=14\\,\\mathrm{m}$。后 $3\\,\\mathrm{s}$ 向左运动不能把已经走过的路程抵消掉。"
+            },
+            {
+              "title": "算平均量并交叉检查",
+              "body": "平均速度 $\\bar v=\\Delta x/\\Delta t=2/3\\,\\mathrm{m/s}$，向右；平均速率 $\\bar u=s/\\Delta t=7/3\\,\\mathrm{m/s}$。用前 $4\\,\\mathrm{s}$ 的梯形有向面积 $(6-2)\\times4/2=8\\,\\mathrm{m}$，再减去 $4\\,\\mathrm{m}$，仍得 $4\\,\\mathrm{m}$；且 $s\\ge|\\Delta x|$，检查通过。"
+            }
+          ],
+          "answer": "两阶段加速度分别为 $-2\\,\\mathrm{m/s^2}$ 和 $0$；$3\\,\\mathrm{s}$ 时转向；位移向右 $4\\,\\mathrm{m}$，路程 $14\\,\\mathrm{m}$；平均速度向右 $2/3\\,\\mathrm{m/s}$，平均速率 $7/3\\,\\mathrm{m/s}$。",
+          "transfer": "遮住解析，先在图上标出 $t=3\\,\\mathrm{s}$ 再重算。如果只问前 $4\\,\\mathrm{s}$，应得位移 $8\\,\\mathrm{m}$、路程 $10\\,\\mathrm{m}$；这两个数不同的原因是中途转向。"
+        },
+        {
+          "title": "等时位置记录：逐差求加速度，再反推初速度",
+          "problem": "已知一质点做匀变速直线运动，取记录起点为 $t=0$。在 $t=0,1,2,3\\,\\mathrm{s}$ 时，位置分别为 $x=0,3,8,15\\,\\mathrm{m}$。求加速度、$t=0$ 时的速度及 $t=4\\,\\mathrm{s}$ 时的位置。",
+          "steps": [
+            {
+              "title": "把位置转成相邻时段的位移",
+              "body": "每段时间 $T=1\\,\\mathrm{s}$。三段位移依次为 $s_1=3-0=3\\,\\mathrm{m}$、$s_2=8-3=5\\,\\mathrm{m}$、$s_3=15-8=7\\,\\mathrm{m}$。不能直接把位置 $0,3,8,15$ 当作三段位移。"
+            },
+            {
+              "title": "用二阶差分求加速度",
+              "body": "$s_2-s_1=2\\,\\mathrm{m}$，$s_3-s_2=2\\,\\mathrm{m}$。在题目已给定恒加速度的条件下，$a=(s_2-s_1)/T^2=2\\,\\mathrm{m/s^2}$。这里除的是时间间隔的平方，量纲才是加速度。"
+            },
+            {
+              "title": "由第一段位移反求初速度",
+              "body": "$s_1=v_0T+\\frac12aT^2$，所以 $3=v_0\\times1+\\frac12\\times2\\times1^2$，得 $v_0=2\\,\\mathrm{m/s}$。第一段平均速度 $3\\,\\mathrm{m/s}$ 对应其中间时刻的瞬时速度，不是初速度。"
+            },
+            {
+              "title": "外推并用另一条路径核算",
+              "body": "$x(4)=0+2\\times4+\\frac12\\times2\\times4^2=24\\,\\mathrm{m}$。逐差法给第四段位移 $s_4=7+2=9\\,\\mathrm{m}$，所以 $x(4)=15+9=24\\,\\mathrm{m}$，一致。只有稀疏记录而没有匀变速前提时，不能保证记录点之间或之后仍服从该模型。"
+            }
+          ],
+          "answer": "$a=2\\,\\mathrm{m/s^2}$，$v_0=2\\,\\mathrm{m/s}$，$x(4\\,\\mathrm{s})=24\\,\\mathrm{m}$。",
+          "transfer": "若同样的四个位置改为每隔 $2\\,\\mathrm{s}$ 记录一次，$a=0.5\\,\\mathrm{m/s^2}$、$v_0=1\\,\\mathrm{m/s}$；先改 $T$，不能只把原答案的加速度除以 $2$。"
+        }
+      ],
+      "pitfalls": [
+        "图线向下仅说明加速度为负：$v>0$ 时在减速，$v<0$ 时反而在加速。",
+        "平均速度不能把首末速度简单平均，除非整段满足相应的匀变速条件。",
+        "速度图像中的面积单位是 $(\\mathrm{m/s})\\times\\mathrm{s}=\\mathrm{m}$；图上面积不是没有单位的几何数。"
+      ],
+      "diagram": {
+        "kind": "velocity-time",
+        "title": "例 1 的速度—时间图",
+        "description": "依次连线；0—3 秒图线在时间轴上方，3—6 秒在下方。上方面积 9 m，下方面积合计 5 m，位移为 4 m、路程为 14 m。",
+        "points": [
+          {
+            "x": 0,
+            "y": 6,
+            "label": "初速度 6 m/s"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "label": "3 s：转向"
+          },
+          {
+            "x": 4,
+            "y": -2,
+            "label": "4 s：改为匀速"
+          },
+          {
+            "x": 6,
+            "y": -2,
+            "label": "末速度 −2 m/s"
+          }
+        ],
+        "xLabel": "时间 t / s",
+        "yLabel": "速度 v / (m/s)",
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "motion-notes-m04-concept-solution"
+        },
+        "review_question_ids": [
+          "PHY-MECH-0004-check"
+        ]
+      },
+      "human_reviewed": false,
+      "source": "原创示例，未经独立教师审校",
+      "scope": [
+        "速度—时间图像的斜率与位移面积；原创数据和逐差算例由代数独立核算。"
+      ],
+      "concept_review": [
+        {
+          "title": "保留原课程的图像读法",
+          "body": "$v-t$ 图像的纵坐标是带方向的速度，斜率是加速度；速度为零不等于加速度为零。 图像与时间轴之间的有向面积给位移；把各段面积的绝对值相加才给路程。 匀变速直线运动在相等时段 $T$ 内的位移满足 $s_{k+1}-s_k=aT^2$；非等时或非恒加速度不能直接用。"
+        },
+        {
+          "title": "先认轴，再解释两条图线的交点",
+          "body": "位置图的纵轴若是同一参考系、同一原点下的位置$x$，两图线在同一时刻相交表示$x_A=x_B$，质点在该时刻相遇。速度图的纵轴则是$v$，交点只给$v_A=v_B$；位置还要加上各自初位置与累计位移。不能把书中简写的“交点：相遇”从位置图搬到速度图；若纵轴只是各自起点算起的位移，初位置不同，纵坐标相等也未必相遇。"
+        },
+        {
+          "title": "等速不是追上：用一组原创数据把差别画出来",
+          "body": "在同一轴和时钟中设$x_A(0)=0$、$x_B(0)=6\\,\\mathrm m$，$v_A=2t$、$v_B=2\\,\\mathrm{m/s}$（$t$以秒代入）。速度图在$t=1\\,\\mathrm s$相交，但此时$x_A=1\\,\\mathrm m$、$x_B=8\\,\\mathrm m$，还相距7米。位置图由$x_A=t^2$、$x_B=6+2t$给出，真实相遇时刻为$t=1+\\sqrt7\\,\\mathrm s$。等速点附近的间距先增后减，是否相遇仍需解位置关系并核对有效过程。"
+        },
+        {
+          "title": "初速为零的等时比例：累计位移与每段位移分开",
+          "body": "取加速方向为正，从静止开始且$a>0$恒定，在碰撞或其他模型改变之前，$x(t)-x(0)=\\tfrac12at^2$。令$L=\\tfrac12aT^2$，在$T,2T,3T$末的累计位移是$L,4L,9L$，比为$1:4:9$；第1、2、3个等长时段各自位移却是$L,3L,5L$，比为$1:3:5$。一般第$n$段为$[(nT)^2-((n-1)T)^2]a/2=(2n-1)L$。两套比例分子不同，不能见“第3秒”就代入累计9倍。"
+        },
+        {
+          "title": "等位移的计时：先开根号，再做时间差",
+          "body": "仍在从静止出发的恒加速度单向运动中，连续通过长度均为$L$的区间。令首段用时$\\tau=\\sqrt{2L/a}$，到达$L,2L,3L$处的累计时刻为$\\tau,\\sqrt2\\tau,\\sqrt3\\tau$；第$n$段用时为$(\\sqrt n-\\sqrt{n-1})\\tau$。因此等距离各段所用时间越来越短。不要把累计时刻的$1:\\sqrt2:\\sqrt3$误写成各段时间之比，也不能把等时的$1:3:5$直接用于等距离分段。"
+        },
+        {
+          "title": "比例模型的前提不能省略",
+          "body": "上述平方数、奇数与根号比例依赖从静止计时、加速度恒定、同一方向运动以及统一的分段规则。若$v_0\\ne0$，第$n$个等时段位移为$v_0T+\\tfrac12a(2n-1)T^2$，虽然相邻段位移差仍是$aT^2$，一般不再有$1:3:5$。若刹停后静止，或运动中发生转向、碰撞，先分过程；按路程分段时还必须核对是否单向。"
+        }
+      ],
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0004-practice",
+        "PHY-MECH-0004-check"
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0004-practice",
+        "PHY-MECH-0004-check"
+      ],
+      "source_refs": [
+        "用户提供《高考学霸笔记·物理手写版》（2015版），PDF第10页／书第2页：位置与速度图像；PDF第12页／书第4页：从静止开始的匀加速比例。只作概念补充来源，不作现行考试范围依据。"
+      ],
+      "supplement_revision": {
+        "version": "physics-motion-notes-20261008-v1",
+        "base_knowledge_id": "PHY-MECH-0004",
+        "source_pages": [
+          {
+            "pdf_page": 10,
+            "printed_page": 2
+          },
+          {
+            "pdf_page": 12,
+            "printed_page": 4
+          }
+        ],
+        "scope": "原创重述图像交点条件及等时/等位移比例；原例题、题库和学习身份不变",
+        "human_reviewed": false
+      }
+    }
+  },
+  "figures": {
+    "motion-notes-m04-concept-solution": {
+      "asset": "assets/diagrams/physics-kinematics-motion-notes-m04-concept-solution.svg",
+      "stage": "solution",
+      "title": "位置交点与速度交点；两种分段比例",
+      "description": "同一坐标和时钟下，位置曲线的交点给相遇，速度曲线交点只给同速。原创对照中1秒时速度相同但位置为1米与8米。下图用从静止恒加速的空间刻度区分累计位移1、4、9与逐段位移1、3、5；等距离段的累计时刻为τ、√2τ、√3τ。",
+      "width": 1000,
+      "height": 830
+    }
+  },
+  "preserve": [
+    "examples",
+    "question bank",
+    "lesson IDs",
+    "guide insertion order",
+    "learning records"
+  ]
+}

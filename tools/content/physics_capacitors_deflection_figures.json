@@ -1,0 +1,320 @@
+{
+  "version": "physics-capacitors-deflection-four-20261006-v1",
+  "knowledge_ids": [
+    "PHY-EM-0010",
+    "PHY-EM-0012",
+    "PHY-EM-0013",
+    "PHY-EM-0014"
+  ],
+  "new_knowledge_ids": [],
+  "examples": [
+    {
+      "knowledge_id": "PHY-EM-0010",
+      "index": 0,
+      "problem": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+      "given": "em10-e1-given",
+      "solution": "em10-e1-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0010",
+      "index": 1,
+      "problem": "【原创训练题】平行板重叠面积加倍、板距也加倍，介质不变，电容变为几倍？",
+      "given": "em10-e2-given",
+      "solution": "em10-e2-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0012",
+      "index": 0,
+      "problem": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+      "given": "em12-e1-given",
+      "solution": "em12-e1-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0012",
+      "index": 1,
+      "problem": "【原创训练题】孤立电容器电容减半、电荷不变，储能变为几倍？",
+      "given": "em12-e2-given",
+      "solution": "em12-e2-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0013",
+      "index": 0,
+      "problem": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+      "given": "em13-e1-given",
+      "solution": "em13-e1-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0013",
+      "index": 1,
+      "problem": "【原创训练题】电子从静止经$100\\,\\mathrm V$有效加速电压，获得多少电子伏动能？",
+      "given": "em13-e2-given",
+      "solution": "em13-e2-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0014",
+      "index": 0,
+      "problem": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+      "given": "em14-e1-given",
+      "solution": "em14-e1-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    },
+    {
+      "knowledge_id": "PHY-EM-0014",
+      "index": 1,
+      "problem": "【原创训练题】板长加倍，其余不变且仍不撞板，出口偏移和偏角正切各变为几倍？",
+      "given": "em14-e2-given",
+      "solution": "em14-e2-solution",
+      "reason": "Exact original problem. Given-only panel and fallback before durable contact; solution only after save succeeds."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-EM-0010-practice",
+      "prompt": "平行板重叠面积加倍、板距也加倍，介质不变，电容变为几倍？",
+      "context": "电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+      "given": "em10-e2-given",
+      "reason": "Match the exact original question ID, prompt and inherited context; given stage contains no answer."
+    },
+    {
+      "question_id": "PHY-EM-0012-practice",
+      "prompt": "孤立电容器电容减半、电荷不变，储能变为几倍？",
+      "context": "$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+      "given": "em12-e2-given",
+      "reason": "Match the exact original question ID, prompt and inherited context; given stage contains no answer."
+    },
+    {
+      "question_id": "PHY-EM-0013-practice",
+      "prompt": "电子从静止经$100\\,\\mathrm V$有效加速电压，获得多少电子伏动能？",
+      "context": "两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+      "given": "em13-e2-given",
+      "reason": "Match the exact original question ID, prompt and inherited context; given stage contains no answer."
+    },
+    {
+      "question_id": "PHY-EM-0014-practice",
+      "prompt": "板长加倍，其余不变且仍不撞板，出口偏移和偏角正切各变为几倍？",
+      "context": "粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+      "given": "em14-e2-given",
+      "reason": "Match the exact original question ID, prompt and inherited context; given stage contains no answer."
+    }
+  ],
+  "figures": {
+    "em10-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em10-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 电容定义与平行板电容器（题设）",
+      "description": "【stage-question-1】例1 · 题设：同一只电容器 C = 5 μF；初电压20 V 两板电荷相反；求单板电荷大小 电压减半；结构与介质不变 +Q −Q",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em10-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em10-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 电容定义与平行板电容器（分析与结论）",
+      "description": "【stage-analysis-1】例1 · 分析：Q-U直线的斜率是C Q / μC U / V 20 10 100 50 Q = CU 【stage-conclusion-1】例1 · 结论：状态变，电容不变 初态 Q = 100 μC 调压后 Q = 50 μC C = 5 μF，仍为同一直线的斜率 Q只取单板大小，不取两板之和",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em10-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em10-e2-given.svg",
+      "stage": "given",
+      "title": "原训练题 · 电容定义与平行板电容器（题设）",
+      "description": "【stage-question-2】例2 · 题设：面积和板距同时加倍 重叠面积：S → 2S 法向板距：d → 2d 介质不变；仍忽略边缘效应",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em10-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em10-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练题 · 电容定义与平行板电容器（分析与结论）",
+      "description": "【stage-analysis-2】例2 · 分析：两个倍率相除 S 2S 面积增大×2；距离增大使C×1/2 【stage-conclusion-2】例2 · 结论：电容倍率1 C₂/C₁ = (2S/S) × (d/2d) = 1 电容不变 未给电路边界，不推断末Q、U",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em12-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em12-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 电容储能、外界做功与充电能量（题设）",
+      "description": "【stage-question-1】例1 · 题设：经电阻从零充满 C = 10 μF；理想电源12 V 初始电容电压0；固定结构 经非零电阻充到终态，无其他通道",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em12-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em12-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 电容储能、外界做功与充电能量（分析与结论）",
+      "description": "【stage-analysis-1】例1 · 分析：三角形储能与矩形源功 U / V 12 Q / μC 120 源：恒12 V 电容：q/C 【stage-conclusion-1】例1 · 结论：能量流守恒 源输入 1.44 mJ 储能0.72 mJ 热0.72 mJ 仅限本题固定C、恒压、从零经电阻充足",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em12-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em12-e2-given.svg",
+      "stage": "given",
+      "title": "原训练题 · 电容储能、外界做功与充电能量（题设）",
+      "description": "【stage-question-2】例2 · 题设：孤立且电荷不变 C → C/2 Q固定；比较初末电场能 未给具体机械过程和耗散情况",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em12-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em12-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练题 · 电容储能、外界做功与充电能量（分析与结论）",
+      "description": "【stage-analysis-2】例2 · 分析：选含Q不变量的一式 E₁ = Q²/(2C) E₂ = Q²/[2(C/2)] E₂/E₁ = 2 【stage-conclusion-2】例2 · 结论：储能变两倍 0 初态 E₀ 1 末态 2E₀ 2 纵轴：E / E₀；零点相同",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em13-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em13-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 带电粒子的电场加速与能量换算（题设）",
+      "description": "【stage-question-1】例1 · 题设：同电荷，不同质量 q₁ = q₂ = +e；m₁ = m，m₂ = 4m 均从静止经同一有效电压U 仅电场力做功；经典动能模型",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em13-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em13-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 带电粒子的电场加速与能量换算（分析与结论）",
+      "description": "【stage-analysis-1】例1 · 分析：电场输入相同能量 0 粒子1：m 1 粒子2：4m 1 每个粒子获得eU；纵轴Ek/(eU) 【stage-conclusion-1】例1 · 结论：能量同，速率不同 Ek₁ : Ek₂ = 1 : 1 v₁ v₂ v₁:v₂=2:1",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em13-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em13-e2-given.svg",
+      "stage": "given",
+      "title": "原训练题 · 带电粒子的电场加速与能量换算（题设）",
+      "description": "【stage-question-2】例2 · 题设：电子有效加速100 V 电子q = −e，初速为零 有效加速电压大小100 V 求末动能：以eV和J表示",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em13-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em13-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练题 · 带电粒子的电场加速与能量换算（分析与结论）",
+      "description": "【stage-analysis-2】例2 · 分析：电子走向高电势 − φA φB = φA + 100 V UAB = −100 V；qUAB > 0 只画端点关系，不指定加速长度 【stage-conclusion-2】例2 · 结论：获得100电子伏 Ek = (−e) × (−100 V) = 100 eV ≈ 1.60×10⁻¹⁷ J 静止条件让末动能等于本次增量",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em14-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em14-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 匀强电场偏转与荧光屏位移（题设）",
+      "description": "【stage-question-1】例1 · 题设：中线入射，求电压上限 d L v₀",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em14-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em14-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 匀强电场偏转与荧光屏位移（分析与结论）",
+      "description": "【stage-analysis-1】例1 · 分析：最大偏移在板尾 d L v₀ |y| ∝ x² 临界点 【stage-conclusion-1】例1 · 结论：等号只属擦边临界 |yL| = |q|Ud L²/(2mdv₀²) 令 |yL| = d/2 Ud,crit = md²v₀²/(|q|L²) 严格不接触：Ud < Ud,crit",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em14-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em14-e2-given.svg",
+      "stage": "given",
+      "title": "原训练题 · 匀强电场偏转与荧光屏位移（题设）",
+      "description": "【stage-question-2】例2 · 题设：板长L变2L v₀、d、Ud、q、m不变 两种长度均仍不撞板 求出口偏移与偏角正切的倍率",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em14-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em14-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练题 · 匀强电场偏转与荧光屏位移（分析与结论）",
+      "description": "【stage-analysis-2】例2 · 分析：同一抛物线延长 L 2L y 4y 时间2倍，位移4倍，出口斜率2倍 【stage-conclusion-2】例2 · 结论：正切倍率不是角度倍率 y₂/y₁ = 4 tanθ₂/tanθ₁ = 2 一般 θ₂ ≠ 2θ₁ 长板通过要求原L端 |y| < d/8",
+      "width": 900,
+      "height": 820,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em14-concept-screen": {
+      "asset": "assets/diagrams/physics-kinematics-em14-concept-screen.svg",
+      "stage": "solution",
+      "title": "偏转概念补充 · 板外沿出口切线到屏",
+      "description": "【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线",
+      "width": 900,
+      "height": 450,
+      "source_asset": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg",
+      "source_stages": [
+        "concept-screen"
+      ]
+    }
+  }
+}

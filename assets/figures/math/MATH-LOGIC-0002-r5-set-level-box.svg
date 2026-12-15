@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 442" width="760" height="442" role="img" aria-label="集合的集合层级辨析：拆一层快递箱区分属于符号与包含符号">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .big-box { fill: #edf5f1; stroke: #245f52; stroke-width: 2; }
+      .item-box { fill: #ffffff; stroke: #245f52; stroke-width: 1.5; }
+      .item-hi { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.8; }
+      .card-ok { fill: #ffffff; stroke: #7db49f; stroke-width: 1.5; }
+      .card-no { fill: #fdf4f2; stroke: #d98d82; stroke-width: 1.5; }
+      .math-b { font-family: "Georgia", "Times New Roman", serif; font-size: 16px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-ok { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-no { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.2px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .sub-l { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #4a5a55; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="442" rx="10"/>
+
+  <!-- 顶部：打开大箱子 P 查看 4 件货 -->
+  <rect class="panel" x="18" y="14" width="724" height="132" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="380" height="26" rx="13"/>
+  <text class="hdr-txt" x="222" y="37">第一步：打开大箱子 P，只认这 4 件“原装货”</text>
+  <text class="sub-l" x="426" y="37">设 A = {1, 2}，P = {X | X ⊆ A}（箱里没有裸数字 1、2）</text>
+
+  <rect class="big-box" x="38" y="60" width="684" height="74" rx="10"/>
+  <text class="math-b" x="78" y="97">P = {</text>
+  <rect class="item-box" x="116" y="72" width="110" height="50" rx="8"/>
+  <text class="math-b" x="171" y="90">∅</text>
+  <text class="sub-mid" x="171" y="110">货 1：空箱</text>
+
+  <rect class="item-hi" x="242" y="72" width="124" height="50" rx="8"/>
+  <text class="math-b" x="304" y="90">{1}</text>
+  <text class="sub-mid" x="304" y="110">货 2：装 1 的小箱</text>
+
+  <rect class="item-box" x="382" y="72" width="124" height="50" rx="8"/>
+  <text class="math-b" x="444" y="90">{2}</text>
+  <text class="sub-mid" x="444" y="110">货 3：装 2 的小箱</text>
+
+  <rect class="item-box" x="522" y="72" width="144" height="50" rx="8"/>
+  <text class="math-b" x="594" y="90">{1, 2}</text>
+  <text class="sub-mid" x="594" y="110">货 4：装 1,2 的小箱</text>
+  <text class="math-b" x="692" y="97">}</text>
+
+  <!-- 中部：四组高频式子拆包对照 -->
+  <rect class="panel" x="18" y="158" width="724" height="214" rx="10"/>
+  <rect class="hdr-pill" x="32" y="168" width="420" height="26" rx="13"/>
+  <text class="hdr-txt" x="242" y="181">第二步：判 ∈ 直接对照原样；判 ⊆ 先剥左边最外层花括号</text>
+
+  <!-- 1: {1} ∈ P (正确) -->
+  <rect class="card-ok" x="32" y="206" width="340" height="72" rx="8"/>
+  <text class="title-ok" x="202" y="225">{1} ∈ P   ✓ 正确</text>
+  <text class="sub-mid" x="202" y="248">用 ∈ 不拆箱：直接找原样小箱 {1}</text>
+  <text class="sub-mid" x="202" y="266">正好是 P 清单里的“货 2”，命中</text>
+
+  <!-- 2: {1} ⊆ P (错误) -->
+  <rect class="card-no" x="388" y="206" width="340" height="72" rx="8"/>
+  <text class="title-no" x="558" y="225">{1} ⊆ P   ✕ 错误（最高频陷阱）</text>
+  <text class="sub-mid" x="558" y="248">用 ⊆ 先剥去最外层 { } → 露出裸数字 1</text>
+  <text class="sub-mid" x="558" y="266">要求 1 ∈ P，但 P 清单里没有裸数字 1</text>
+
+  <!-- 3: {{1}} ⊆ P (正确) -->
+  <rect class="card-ok" x="32" y="288" width="340" height="72" rx="8"/>
+  <text class="title-ok" x="202" y="307">{{1}} ⊆ P   ✓ 正确</text>
+  <text class="sub-mid" x="202" y="330">用 ⊆ 剥去最外层 { } → 露出小箱 {1}</text>
+  <text class="sub-mid" x="202" y="348">要求 {1} ∈ P，命中清单“货 2”，成立</text>
+
+  <!-- 4: ∅ ∈ P 与 ∅ ⊆ P -->
+  <rect class="card-ok" x="388" y="288" width="340" height="72" rx="8"/>
+  <text class="title-ok" x="558" y="307">∅ ∈ P 与 ∅ ⊆ P（看清是否收空集）</text>
+  <text class="sub-mid" x="558" y="330">∅ ⊆ 任意集合永远成立；∅ ∈ P 仅当清单含 ∅ 时成立</text>
+  <text class="sub-mid" x="558" y="348">（若题目只收“非空子集”，则 ∅ ∉ Q）</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="384" width="724" height="46" rx="8"/>
+  <text class="foot-txt" x="34" y="407"><tspan class="foot-em">两步铁律：</tspan>① 见“集合的集合”先列出原装清单；② 见 ∈ 直接核对原样，见 ⊆ 必须先剥掉左边最外层一对 { } 再核对。</text>
+</svg>

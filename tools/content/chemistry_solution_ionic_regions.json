@@ -1,0 +1,1687 @@
+{
+  "author_head": "5d722e744e9b91b7f2a72f9cfbc54f201e4b8db9",
+  "mapping_policy": "Exact displayed concept+other_text, each indexed example, and full SVG+fallback; no topic-based inference. Existing BASE12/13 are outside this additive packet.",
+  "lessons": {
+    "CHEM-BASE-0011": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-EXPT-0009-APPLY-1",
+            "CHEM-EXPT-0009-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0009",
+              "scope": "partial-answer",
+              "detail": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0009-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0009",
+              "scope": "partial-answer",
+              "detail": "极有限前提：准确移取才能保同量、最终V固定；未分析残水润洗导致样品稀释及偏低结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "25 mL",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.050 mol/L",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c₁V₁=c₂V₂",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "reason": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "excerpt": "无损失无反应",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0009-APPLY-2",
+              "reason": "极有限前提：准确移取才能保同量、最终V固定；未分析残水润洗导致样品稀释及偏低结论。"
+            },
+            {
+              "excerpt": "H⁺+OH⁻→H₂O是1:1",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "excerpt": "c=n/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            },
+            {
+              "excerpt": "25 mL",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.050 mol/L",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "n=cV不变",
+              "locator": "/recap/0",
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "reason": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "excerpt": "按1:1扣除",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "excerpt": "除0.200 L",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-EXPT-0009-APPLY-1",
+            "CHEM-EXPT-0009-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0009",
+              "scope": "partial-answer",
+              "detail": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0009-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0009",
+              "scope": "partial-answer",
+              "detail": "极有限前提：准确移取才能保同量、最终V固定；未分析残水润洗导致样品稀释及偏低结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "25 mL",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "n₁=n₂",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "reason": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "excerpt": "移取体积含相同组分量",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0009-APPLY-2",
+              "reason": "极有限前提：准确移取才能保同量、最终V固定；未分析残水润洗导致样品稀释及偏低结论。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "局部方法：正负单位电荷总量核对；未展示Mg²⁺需权重2或候选Cl⁻数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.050 mol/L",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "H⁺+OH⁻→H₂O",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "excerpt": "0.010/0.200",
+              "locator": "/examples/1/steps/4",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            },
+            {
+              "excerpt": "正负单位电荷均0.020 mol",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "局部方法：正负单位电荷总量核对；未展示Mg²⁺需权重2或候选Cl⁻数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-EXPT-0009-APPLY-1",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0009",
+              "scope": "partial-answer",
+              "detail": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "25 mL",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.050 mol/L",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "最终刻线",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "reason": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "excerpt": "量条抵消，系数1:1",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "excerpt": "0.010/0.200",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            },
+            {
+              "excerpt": "原液25 mL",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.050 mol/L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c₁V₁=c₂V₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0009-APPLY-1",
+              "reason": "部分方法：稀释同组分cV守恒、最终定容而非水量；未给候选的移取数值。"
+            },
+            {
+              "excerpt": "按1:1抵消",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "部分方法：强酸碱先按mol及1:1反应求余量，再除总体积；未给候选OH⁻、pOH或pH数值。"
+            },
+            {
+              "excerpt": "除最终0.200 L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V、最终溶液体积方法，未给盐的2Na⁺系数与候选浓度。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0014": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0004-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。；极有限物种前提：HCO₃⁻作为实际整体物种保留；本区域未给强酸中显著消耗或不能共存的结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。；部分判据：氧化态不变不计转移电子；未给候选CaO+CO₂→CaCO₃各元素的完整价态核查。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。；极有限酸处理理由：碳酸盐遇酸也可放气；未给Na₂CO₃固体混NaHCO₃的加热除杂结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "总电荷+2→+2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不是此题任意的等价拆写",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "Ca+2、C+4、O−2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            },
+            {
+              "excerpt": "HCl的H⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "HCl的H⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "+2→+2",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "拆开不是等价改写",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻是此题主要反应物种",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "极有限物种前提：HCO₃⁻作为实际整体物种保留；本区域未给强酸中显著消耗或不能共存的结论。"
+            },
+            {
+              "excerpt": "CaCO₃(s)+2H⁺→Ca²⁺+CO₂+H₂O",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "极有限酸处理理由：碳酸盐遇酸也可放气；未给Na₂CO₃固体混NaHCO₃的加热除杂结论。"
+            },
+            {
+              "excerpt": "电子只在价态改变的反应中记账",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "部分判据：氧化态不变不计转移电子；未给候选CaO+CO₂→CaCO₃各元素的完整价态核查。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0004-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "总电荷均+2",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "价态未变，电子转移为零",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "excerpt": "水中HCl和CaCl₂用H⁺",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "水中HCl和CaCl₂用H⁺",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不是等价改写",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "与一个H⁺生成CO₂和H₂O",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "excerpt": "与一个H⁺生成CO₂和H₂O",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "与一个H⁺生成CO₂和H₂O",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "与一个H⁺生成CO₂和H₂O",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0004-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "+2→+2",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "任意拆开非等价",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "价态未变，电子转移为零",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            },
+            {
+              "excerpt": "电荷+2→+2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "任意拆开非等价",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应HCO₃⁻与H⁺放气消耗已给；尚未逐组分析Na⁺/Cl⁻强酸共存，但本题不能作为完全陌生判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分前提：碳酸氢根接受质子放气的阶段与物种；未给0.10/0.15mol分步/逆向数值或加入方向比较。"
+            },
+            {
+              "excerpt": "价态未变电子零",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "部分价态前提：Ca+2/C+4/O−2在CaCO₃、CO₂中不变；未展开候选CaO与CO₂成盐的完整判断。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分理由：碳酸钙/碳酸氢根受酸消耗说明酸处理会改含碳物种；未讲Na₂CO₃/NaHCO₃固体除杂热分解方法。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0015": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "气体0.05 mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.075 mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            },
+            {
+              "excerpt": "1 mol提供1 mol H⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "1 mol提供1 mol H⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "0.05 molCO₂",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.075 molCO₂",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "后0.05 mol酸放0.05 molCO₂",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "excerpt": "转HCO₃⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "excerpt": "0.15/2=0.075 molCO₂",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.05 mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "excerpt": "已溶强酸1:1酸当量",
+              "locator": "/examples/0/assumptions/0",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            },
+            {
+              "excerpt": "已溶强酸1:1酸当量",
+              "locator": "/examples/0/assumptions/0",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "极有限已溶强酸HCl→H⁺的计量/粒子前提；未给此候选中和剩量、总体积或酸碱度结论。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.075 mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂↑+H₂O",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "core-answer",
+              "detail": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "CO₂ 0.05 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "CO₂ 0.075 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "先一酸当量成HCO₃⁻，再一酸当量放气",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "excerpt": "先一酸当量成HCO₃⁻，再一酸当量放气",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂↑+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            },
+            {
+              "excerpt": "0.05 mol气体",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.075 mol气",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "0.10到0.15 mol再按1:1形成",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "关键反应：酸使HCO₃⁻放气消耗；未逐组讨论Na⁺/Cl⁻的大量共存，但本区触及核心理由。"
+            },
+            {
+              "excerpt": "先形成HCO₃⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分物种/反应前提：整体HCO₃⁻接受H⁺；未直接论证任意拆写为何不等价。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "酸使碳酸根/碳酸氢根消耗的部分理由已给；未讲固体除杂的热分解选择。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0016": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。；极有限强酸消耗HCO₃⁻的前提；本区域未给完整产物式、正反加入方向或计量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。；极有限强酸消耗HCO₃⁻的前提；本区域未给完整产物式、正反加入方向或计量结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "被显著消耗",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不能简单同判",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻作为整体多原子离子",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            },
+            {
+              "excerpt": "Fe²⁺→Fe³⁺+e⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            },
+            {
+              "excerpt": "不能大量共存",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不作中性、强酸性同判",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻被H⁺消耗",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "excerpt": "HCO₃⁻被H⁺消耗",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "极有限强酸消耗HCO₃⁻的前提；本区域未给完整产物式、正反加入方向或计量结论。"
+            },
+            {
+              "excerpt": "HCO₃⁻被H⁺消耗",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "极有限强酸消耗HCO₃⁻的前提；本区域未给完整产物式、正反加入方向或计量结论。"
+            },
+            {
+              "excerpt": "HCO₃⁻被H⁺消耗",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能大量共存",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能简单同判",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "3Fe²⁺+NO₃⁻+4H⁺→3Fe³⁺",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0016-APPLY-1",
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能大量共存",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不能简单同判",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "HCO₃⁻+H⁺→CO₂↑+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            },
+            {
+              "excerpt": "3Fe²⁺→3Fe³⁺+3e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            },
+            {
+              "excerpt": "整组不能大量共存",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0016-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不能简单同判",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "HCO₃⁻作为整体多原子离子",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "部分前提：整体HCO₃⁻与H⁺的真实反应物种；未专门证明任意拆写的不等价。"
+            },
+            {
+              "excerpt": "接受H⁺，CO₂气体箭头离开",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "接受H⁺，CO₂气体箭头离开",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "部分反应前提：HCO₃⁻受酸放CO₂与水；未给CO₃²⁻第一步、加入方向或分步/逆向气量。"
+            },
+            {
+              "excerpt": "接受H⁺，CO₂气体箭头离开",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "部分酸处理消耗碳酸氢根的理由；未讲固体Na₂CO₃/NaHCO₃除杂的热分解方法。"
+            },
+            {
+              "excerpt": "3Fe²⁺+NO₃⁻+4H⁺→3Fe³⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限前提：氧化Fe²⁺可形成Fe³⁺；未给SCN⁻显色、检出限或该实验的证据判断。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0017": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-ELEM-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。；极有限BaSO₄物种前提：提示硫酸钡是候选沉淀；未提供候选的硫守恒量或沉淀质量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "极有限前提：BaCO₃受酸放气提示难溶碳酸盐酸反应；未写CaCO₃净式、电荷或足酸场景全解。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "极有限酸处理前提：BaCO₃受酸放气并改变含碳物种；未展开钠盐固体除杂的酸不适用及加热原理。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不是硫酸根身份指纹",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "并不必有Cl⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c(Na⁺)=c(Cl⁻)+c(NO₃⁻)",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "excerpt": "BaSO₄",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "excerpt": "空白、独立取样及候选集合",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "excerpt": "条件/检出限下未检出",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            },
+            {
+              "excerpt": "BaCO₃受酸放气",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "极有限前提：BaCO₃受酸放气提示难溶碳酸盐酸反应；未写CaCO₃净式、电荷或足酸场景全解。"
+            },
+            {
+              "excerpt": "BaCO₃受酸放气",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "极有限酸处理前提：BaCO₃受酸放气并改变含碳物种；未展开钠盐固体除杂的酸不适用及加热原理。"
+            },
+            {
+              "excerpt": "不能直接确定SO₄²⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "不证明Cl⁻必有",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c(Na⁺)=c(Cl⁻)+c(NO₃⁻)",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "excerpt": "预处理须排干扰",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "excerpt": "无现象也不等于绝对没有",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            },
+            {
+              "excerpt": "白色沉淀并不唯一BaSO₄",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "极有限BaSO₄物种前提：提示硫酸钡是候选沉淀；未提供候选的硫守恒量或沉淀质量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能直接确定硫酸根",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "BaSO₄",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "excerpt": "独立取样、空白和适当预处理",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "excerpt": "后见BaSO₄不能证明原本已含",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-BASE-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能断定Cl⁻必有",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c(Na⁺)=c(Cl⁻)+c(NO₃⁻)",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "唯一硫酸根证据",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "Cl⁻不必有",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "c(Na⁺)=c(Cl⁻)+c(NO₃⁻)",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "excerpt": "BaSO₄",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "excerpt": "同一现象的候选分支",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "excerpt": "后不能反推原SO₄²⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            },
+            {
+              "excerpt": "不能唯一确定硫酸根",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "Cl⁻不是必有",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区给该题关键方法/判断或数值，已形成答案接触；不作独立陌生题证明。"
+            },
+            {
+              "excerpt": "两套电中性但右无Cl⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "部分电中性方法：本课一价阴离子总电荷约束，未代入候选Na⁺/Mg²⁺数量或Cl⁻结果。"
+            },
+            {
+              "excerpt": "白色BaSO₄",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限物种前提：SO₄²⁻可以形成BaSO₄沉淀；未讲源题总硫mol守恒及质量换算。"
+            },
+            {
+              "excerpt": "独立取样/空白/排干扰",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "部分证据方法：白色沉淀需排同现象干扰、试剂引入与独立取样；未给Ag₂CO₃/AgCl的酸处理完整方案。"
+            },
+            {
+              "excerpt": "不能反推处理前身份",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "有限证据前提：无现象不是绝对无、处理前后物种来源须区分；未讲SCN⁻显色或Fe²⁺氧化后证据全链。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

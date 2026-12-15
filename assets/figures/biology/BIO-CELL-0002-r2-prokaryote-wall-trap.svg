@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" width="760" height="434" role="img" aria-label="原核生物三类代表、唯一细胞器核糖体与细胞壁青霉素靶点对照图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-hi { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.5; }
+      .box-warn { fill: #fdf4f2; stroke: #e3b2aa; stroke-width: 1.4; }
+      .title-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .title-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.2px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="434" rx="10"/>
+
+  <!-- 区块一：原核红线 -->
+  <rect class="panel" x="18" y="14" width="724" height="106" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="386" height="26" rx="13"/>
+  <text class="hdr-txt" x="225" y="37">一、见“原核生物”四字，立刻锁死三条零例外铁律</text>
+
+  <rect class="box-w" x="32" y="58" width="224" height="50" rx="7"/>
+  <text class="title-c" x="144" y="75">唯一细胞器：核糖体</text>
+  <text class="sub-mid" x="144" y="95">绝无线粒体、叶绿体、内质网</text>
+
+  <rect class="box-w" x="268" y="58" width="224" height="50" rx="7"/>
+  <text class="title-c" x="380" y="75">遗传物质一律是 DNA</text>
+  <text class="sub-mid" x="380" y="95">拟核环状 DNA，无核膜染色体</text>
+
+  <rect class="box-w" x="504" y="58" width="224" height="50" rx="7"/>
+  <text class="title-c" x="616" y="75">功能不唯具膜细胞器</text>
+  <text class="sub-mid" x="616" y="95">靠细胞膜/细胞质酶也能呼吸光合</text>
+
+  <!-- 区块二：四类生物细胞壁与青霉素/纤维素酶靶点对照 -->
+  <rect class="panel" x="18" y="132" width="724" height="232" rx="10"/>
+  <rect class="hdr-pill" x="32" y="142" width="386" height="26" rx="13"/>
+  <text class="hdr-txt" x="225" y="155">二、细胞壁成分 × 青霉素（抑制肽聚糖）作用靶点对照</text>
+
+  <rect class="box-w" x="32" y="180" width="166" height="170" rx="8"/>
+  <text class="title-c" x="115" y="200">典型细菌 · 原核</text>
+  <text class="sub-mid" x="115" y="222">大肠杆菌 / 乳酸菌</text>
+  <text class="sub-mid" x="115" y="242">肺炎链球菌 / 根瘤菌</text>
+  <line x1="46" y1="258" x2="184" y2="258" stroke="#e2ebe7"/>
+  <text class="title-c" x="115" y="278">壁：肽聚糖</text>
+  <text class="sub-mid" x="115" y="302">青霉素：有效 ✓</text>
+  <text class="sub-mid" x="115" y="324">纤维素酶：无效</text>
+
+  <rect class="box-hi" x="208" y="180" width="166" height="170" rx="8"/>
+  <text class="title-amber" x="291" y="200">支原体 · 特殊原核</text>
+  <text class="sub-mid" x="291" y="222">最小细胞生物</text>
+  <text class="sub-mid" x="291" y="242">有细胞膜 + 核糖体</text>
+  <line x1="222" y1="258" x2="360" y2="258" stroke="#e8d6b3"/>
+  <text class="title-red" x="291" y="278">壁：无细胞壁</text>
+  <text class="title-red" x="291" y="302">青霉素：无效（无靶点）</text>
+  <text class="sub-mid" x="291" y="324">绝不含线粒体</text>
+
+  <rect class="box-w" x="384" y="180" width="166" height="170" rx="8"/>
+  <text class="title-c" x="467" y="200">蓝细菌 · 原核自养</text>
+  <text class="sub-mid" x="467" y="222">颤蓝细菌 / 念珠蓝细菌</text>
+  <text class="sub-mid" x="467" y="242">发菜 / 色球蓝细菌</text>
+  <line x1="398" y1="258" x2="536" y2="258" stroke="#e2ebe7"/>
+  <text class="title-c" x="467" y="278">壁：肽聚糖</text>
+  <text class="sub-mid" x="467" y="302">含叶绿素 + 藻蓝素</text>
+  <text class="sub-mid" x="467" y="324">无叶绿体也能光合</text>
+
+  <rect class="box-warn" x="560" y="180" width="168" height="170" rx="8"/>
+  <text class="title-red" x="644" y="200">真菌与绿藻 · 真核</text>
+  <text class="sub-mid" x="644" y="222">酵母菌 / 霉菌（真菌）</text>
+  <text class="sub-mid" x="644" y="242">水绵 / 衣藻（绿藻）</text>
+  <line x1="574" y1="258" x2="714" y2="258" stroke="#eccbc5"/>
+  <text class="title-red" x="644" y="278">壁：几丁质 / 纤维素</text>
+  <text class="sub-mid" x="644" y="302">青霉素：均无效</text>
+  <text class="sub-mid" x="644" y="324">有成形核膜 + 线粒体</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="376" width="724" height="46" rx="8"/>
+  <text class="foot-txt" x="34" y="399"><tspan class="foot-em">排除口诀：</tspan>题干只要标明“原核生物”，带“线粒体 / 叶绿体 / 核膜 / 染色体”或“遗传物质为 RNA”的选项直接淘汰。</text>
+</svg>

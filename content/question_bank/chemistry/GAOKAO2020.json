@@ -1,0 +1,123 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "chemistry",
+  "module": "GAOKAO2020",
+  "module_name": "GAOKAO2020",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-CHEM-BJ-2020-02",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-beijing-gaokao-chemistry",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "source": "2020年北京高考化学第2题",
+      "source_year": 2020,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "下列物质的应用中，利用了氧化还原反应的是（　）",
+      "options": [
+        "用石灰乳脱除烟气中的$\\mathrm{SO_2}$",
+        "用明矾[$\\mathrm{KAl(SO_4)_2\\cdot 12H_2O}$]处理污水",
+        "用盐酸去除铁锈（主要成分$\\mathrm{Fe_2O_3\\cdot}x\\mathrm{H_2O}$）",
+        "用$84$消毒液（有效成分$\\mathrm{NaClO}$）杀灭细菌"
+      ],
+      "answer": "D",
+      "knowledge_id": "CHEM-ELEM-0007",
+      "secondary_ids": [
+        "CHEM-BASE-0003"
+      ],
+      "thinking": {
+        "breakthrough": "检查各实际应用中核心元素的化合价是否变化：石灰乳吸收 $\\mathrm{SO_2}$ 属酸碱氧化物成盐、明矾净水靠 $\\mathrm{Al^{3+}}$ 水解生成胶体、盐酸除铁锈属酸与碱性氧化物复分解；唯 $\\mathrm{NaClO}$ 消毒依靠 $+1$ 价氯的强氧化性。",
+        "pitfall": "误将明矾净水或氯气/次氯酸盐消毒的反应类型混淆，忽略杀菌漂白的本质是强氧化还原反应使细菌蛋白质变性。"
+      },
+      "analysis": [
+        "用石灰乳吸收烟气中的 $\\mathrm{SO_2}$ 生成亚硫酸钙和水，各元素化合价未发生变化，不属于氧化还原反应，A 错误；明矾溶于水后 $\\mathrm{Al^{3+}}$ 水解生成 $\\mathrm{Al(OH)_3}$ 胶体吸附悬浮杂质，水解反应非氧化还原反应，B 错误；盐酸与 $\\mathrm{Fe_2O_3}$ 反应生成 $\\mathrm{FeCl_3}$ 和水，铁、氧、氯等化合价均不变，C 错误。",
+        "$84$ 消毒液的有效成分 $\\mathrm{NaClO}$ 中氯为 $+1$ 价，具有强氧化性，能使细菌体内的蛋白质等发生氧化变性而被杀灭，此过程存在化合价升降，利用了氧化还原反应，D 正确。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "含氯消毒剂与次氯酸盐",
+        "氧化还原判断",
+        "生活化学"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "元素及其化合物",
+      "section": "铝离子—沉淀—铝酸根分段图像"
+    },
+    {
+      "id": "GAOKAO-CHEM-BJ-2020-05",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-beijing-gaokao-chemistry",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2020年北京高考化学第5题",
+      "source_year": 2020,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "下列说法正确的是（　）",
+      "options": [
+        "同温同压下，$\\mathrm{O_2}$和$\\mathrm{CO_2}$的密度相同",
+        "质量相同的$\\mathrm{H_2O}$和$\\mathrm{D_2O}$（重水）所含的原子数相同",
+        "物质的量相同的$\\mathrm{CH_3CH_2OH}$和$\\mathrm{CH_3OCH_3}$所含共价键数相同",
+        "室温下，$\\mathrm{pH}$相同的盐酸和硫酸中，溶质的物质的量浓度相同"
+      ],
+      "answer": "C",
+      "knowledge_id": "CHEM-BASE-0008",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "依次围绕阿伏加德罗定律推论（$\\rho \\propto M$）、摩尔质量与原子数比（$M(\\mathrm{H_2O})=18$ 与 $M(\\mathrm{D_2O})=20$）、同分异构体化学键计数以及强酸元数与氢离子浓度的关系进行对比。",
+        "pitfall": "误把重水 $\\mathrm{D_2O}$ 的摩尔质量也当成 $18\\,\\mathrm{g/mol}$，或将 $\\mathrm{pH}$ 相同错当成强酸溶质物质的量浓度相同而忽视硫酸是二元强酸。"
+      },
+      "analysis": [
+        "同温同压下气体摩尔体积相同，密度与摩尔质量成正比；$\\mathrm{O_2}$（$32$）与 $\\mathrm{CO_2}$（$44$）摩尔质量不同，故密度不同，A 错误。",
+        "等质量的 $\\mathrm{H_2O}$（$M=18\\,\\mathrm{g/mol}$）与 $\\mathrm{D_2O}$（$M=20\\,\\mathrm{g/mol}$）物质的量之比为 $10:9$，每个分子均含 $3$ 个原子，因此所含原子数之比为 $10:9$、不相同，B 错误。",
+        "乙醇（$\\mathrm{CH_3CH_2OH}$）分子含 $1$ 个 $\\mathrm{C-C}$、$5$ 个 $\\mathrm{C-H}$、$1$ 个 $\\mathrm{C-O}$、$1$ 个 $\\mathrm{O-H}$ 共 $8$ 条共价键；二甲醚（$\\mathrm{CH_3OCH_3}$）含 $6$ 个 $\\mathrm{C-H}$ 和 $2$ 个 $\\mathrm{C-O}$ 也共 $8$ 条共价键。故等物质的量时二者共价键总数相同，C 正确。",
+        "室温下 $\\mathrm{pH}$ 相同意味着 $c(\\mathrm{H^+})$ 相同；$\\mathrm{HCl}$ 为一元强酸而 $\\mathrm{H_2SO_4}$ 为二元强酸，故硫酸溶质物质的量浓度仅为盐酸的一半，D 错误。故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "阿伏加德罗常数",
+        "同分异构体成键数",
+        "pH与元数"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "阿伏加德罗定律与气体密度"
+    }
+  ]
+}

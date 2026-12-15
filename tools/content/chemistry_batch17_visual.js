@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryBatch17(v){
+    var registry={"CHEM-PRIN-0029": {"asset": "assets/diagrams/buffer-solubility-electrodes-five-CHEM-PRIN-0029.svg", "width": 900, "height": 1810, "alt": "共轭伙伴怎样承受有限的酸碱扰动完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0030": {"asset": "assets/diagrams/buffer-solubility-electrodes-five-CHEM-PRIN-0030.svg", "width": 900, "height": 1880, "alt": "溶解度怎样由物料和平衡共同决定完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0032": {"asset": "assets/diagrams/buffer-solubility-electrodes-five-CHEM-PRIN-0032.svg", "width": 900, "height": 2110, "alt": "自由离子怎样联系沉淀、转化和络合完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0033": {"asset": "assets/diagrams/buffer-solubility-electrodes-five-CHEM-PRIN-0033.svg", "width": 900, "height": 2350, "alt": "把电极界面与两条通路连成闭合电池完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0034": {"asset": "assets/diagrams/buffer-solubility-electrodes-five-CHEM-PRIN-0034.svg", "width": 900, "height": 2260, "alt": "介质补项后用原子、电荷和总式三次核验完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-batch17' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-batch17',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'本批课程完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

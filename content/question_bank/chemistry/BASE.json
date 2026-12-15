@@ -1,0 +1,73 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "chemistry",
+  "module": "BASE",
+  "module_name": "基本概念与计量",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-CHEM-BASE-ORIG01",
+      "knowledge_id": "CHEM-BASE-0019",
+      "chapter": "基本概念与计量",
+      "section": "氧化还原基础",
+      "subject": "chemistry",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（闽江工业废水中六价铬还原处理配平）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "氧化还原",
+        "守恒法",
+        "多思少算",
+        "环保"
+      ],
+      "stem": "闽江下游某电镀工业园区排放的酸性废水中含有剧毒的重铬酸根离子 $\\text{Cr}_2\\text{O}_7^{2-}$。处理厂采用绿矾（$\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$）作为还原剂，在稀硫酸介质中将 $\\text{Cr}_2\\text{O}_7^{2-}$ 还原为低毒的 $\\text{Cr}^{3+}$，自身被氧化为 $\\text{Fe}^{3+}$。\n(1) 请配平该氧化还原反应的离子方程式：\n$\\text{Cr}_2\\text{O}_7^{2-} + \\underline{\\quad}\\text{Fe}^{2+} + \\underline{\\quad}\\text{H}^+ = 2\\text{Cr}^{3+} + \\underline{\\quad}\\text{Fe}^{3+} + \\underline{\\quad}\\text{H}_2\\text{O}$\n(2) 若完全还原 $1\\text{ mol}\\text{ }\\text{Cr}_2\\text{O}_7^{2-}$，则反应转移的电子物质的量为 ______ $\\text{mol}$，消耗的 $\\text{H}^+$ 物质的量为 ______ $\\text{mol}$。",
+      "answer": "(1) 1, 6, 14, 6, 7; (2) 6, 14",
+      "accepted": [
+        "6, 14",
+        "6; 14",
+        "6mol, 14mol",
+        "6，14"
+      ],
+      "thinking": {
+        "breakthrough": "根据电子得失守恒定律（氧化剂化合价降低总数等于还原剂化合价升高总数）配平氧化还原反应计量数。$1\\text{ 个 }\\text{Cr}_2\\text{O}_7^{2-}$ 中 $2\\text{ 个 }\\text{Cr}$ 由 +6 价降至 +3 价，共降低 6 价，故需 $6\\text{ 个 }\\text{Fe}^{2+}$ 升价配平。",
+        "pitfall": "容易忘记重铬酸根中含有 2 个铬原子，误将电子转移算成 3 mol。"
+      },
+      "analysis": [
+        "第一步（化合价升降与电子守恒）：在反应物 $\\text{Cr}_2\\text{O}_7^{2-}$ 中，$\\text{Cr}$ 元素为 +6 价，还原产物为 $\\text{Cr}^{3+}$，每个 $\\text{Cr}$ 原子得 3 个电子，两个 $\\text{Cr}$ 共得 $2 \\times 3 = 6$ 个电子。还原剂 $\\text{Fe}^{2+}$ 被氧化为 $\\text{Fe}^{3+}$，每个 $\\text{Fe}$ 失去 1 个电子。根据得失电子守恒，$\\text{Fe}^{2+}$ 与 $\\text{Fe}^{3+}$ 的化学计量数均为 6。",
+        "第二步（电荷守恒与质量守恒）：反应左侧现有电荷：$-2 + 6 \\times (+2) = +10$；右侧现有电荷：$2 \\times (+3) + 6 \\times (+3) = +24$。为使两边电荷平衡，左侧需补充 $14\\text{ 个 }\\text{H}^+$。最后根据氢原子守恒，右侧生成 $7\\text{ 个 }\\text{H}_2\\text{O}$。核对氧原子：左边 $7$ 个氧，右边 $7$ 个氧，完全守恒。配平后化学计量数依次为 1, 6, 14, 2, 6, 7。",
+        "第三步（计算微粒物质的量）：由配平式可知，$1\\text{ mol}\\text{ }\\text{Cr}_2\\text{O}_7^{2-}$ 完全反应转移电子的物质的量为 $6\\text{ mol}$，消耗 $\\text{H}^+$ 的物质的量为 $14\\text{ mol}$。"
+      ],
+      "rubric": [
+        {
+          "point": "正确配平离子方程式计量数 1, 6, 14, 6, 7",
+          "score": 3
+        },
+        {
+          "point": "正确给出转移电子物质的量 6 mol 与消耗氢离子物质的量 14 mol",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "options": [],
+      "secondary_ids": [
+        "CHEM-BASE-0005",
+        "CHEM-BASE-0018"
+      ]
+    }
+  ]
+}

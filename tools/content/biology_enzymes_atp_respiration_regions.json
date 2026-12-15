@@ -1,0 +1,860 @@
+{
+  "knowledge_ids": [
+    "BIO-CELL-0018",
+    "BIO-CELL-0019",
+    "BIO-CELL-0020",
+    "BIO-CELL-0016",
+    "BIO-CELL-0021"
+  ],
+  "lessons": {
+    "BIO-CELL-0018": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0018-APPLY",
+            "Q-BIO-CELL-0018-T01",
+            "Q-BIO-CELL-0005-T01",
+            "Q-BIO-CELL-0010-T01",
+            "BIO-CELL-0019-APPLY",
+            "BIO-CELL-0010-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：起始样品；本题关键机制与边界已经解释。；/recap/1：背景；标题/易错/回顾给出关键方向。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0018-T01",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：十分钟；本题关键机制与边界已经解释。；/title：不凭空增加终点产物；标题/易错/回顾给出关键方向。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0005-T01",
+              "knowledge_id": "BIO-CELL-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：蔗糖原本不呈淀粉显色；局部：提供蔗糖的碘液性质，未完整确认水解候选。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0010-T01",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：起始样品是否含还原糖；局部：目标信号需与背景区分，未给有色果汁完整方案。；/recap/1：背景与对照；局部：检测对照思路。"
+            },
+            {
+              "question_id": "BIO-CELL-0019-APPLY",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：初始速率—底物浓度平台；局部context：区分原题context中的速率平台与本课产物平台。"
+            },
+            {
+              "question_id": "BIO-CELL-0010-APPLY",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：同批阳性与空白对照；关键局部context：失效试剂基础情境应先检验方法有效性。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0018-APPLY",
+            "Q-BIO-CELL-0010-T01",
+            "BIO-CELL-0010-APPLY",
+            "Q-BIO-CELL-0018-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：需排除底物原有还原糖、酶液背景和非酶变化，并设各自适当对照、统一反应和检测条件，才能把新增产物差异用于判断底物选择性。；完整原题与分步答案已呈现。；e1-question/exposures：题给摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0018-T01",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0010-T01",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：起始背景；局部：检测背景与新增信号区分。；e1-question/exposures：局部：检测背景与对照方向，未完整处理果汁颜色。；e1-analysis/exposures：局部：检测背景与对照方向，未完整处理果汁颜色。；e1-conclusion/exposures：局部：检测背景与对照方向，未完整处理果汁颜色。"
+            },
+            {
+              "question_id": "BIO-CELL-0010-APPLY",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：阳性/空白对照；关键局部context：已明确给出检验有效性的对照。；e1-analysis/exposures：右图明确提出阳性/空白核查，直接提示失效试剂基础情境的方法有效性。；e1-conclusion/exposures：右图明确提出阳性/空白核查，直接提示失效试剂基础情境的方法有效性。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0018-T01",
+            "BIO-CELL-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0018-T01",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：支持该条件下酶加快反应；不支持改变平衡或增加底物，也不能量化相对无机催化剂的高效性。120/10=12是到终点时间比，不是无条件的瞬时速率比。；完整原题与分步答案已呈现。；e2-question/exposures：题设右图把两小时换成120分钟并按同尺度横轴画示意曲线，包含单位换算提示。；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-analysis/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-conclusion/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0018-APPLY",
+            "Q-BIO-CELL-0018-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0018-T01",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0019": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0019-APPLY",
+            "Q-BIO-CELL-0019-T01",
+            "Q-BIO-CELL-0007-T01",
+            "Q-BIO-CELL-0018-T01",
+            "Q-BIO-CELL-0017-T01",
+            "BIO-CELL-0007-APPLY",
+            "BIO-CELL-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0019-APPLY",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：酶与底物先混合；本题关键机制与边界已经解释。；/pitfalls/0：先混合；标题/易错/回顾给出关键方向。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0019-T01",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：恢复；本题关键机制与边界已经解释。；/pitfalls/1：恢复实验；标题/易错/回顾给出关键方向。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0007-T01",
+              "knowledge_id": "BIO-CELL-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：蛋白质酶结构受损；关键局部：加热可影响蛋白天然结构，未给双缩脲与水解完整判断。；/pitfalls/1：低温慢与高温慢不必同机制；局部：高温与低温机制区分。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0018-T01",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：底物耗尽把不同组拉到相同终点；关键局部：终点相同不排除速率不同。；/pitfalls/2：初始速率平台不是终点产物平台；局部：速度与终点量区分。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0017-T01",
+              "knowledge_id": "BIO-CELL-0017",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：观察时长；局部：不恢复需核损伤与时间等多候选，未给换液情境全部方案。"
+            },
+            {
+              "question_id": "BIO-CELL-0007-APPLY",
+              "knowledge_id": "BIO-CELL-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：蛋白质酶结构受损；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。；/pitfalls/1：低温慢与高温慢不必同机制；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。"
+            },
+            {
+              "question_id": "BIO-CELL-0018-APPLY",
+              "knowledge_id": "BIO-CELL-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：底物耗尽把不同组拉到相同终点；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。；/pitfalls/2：初始速率平台不是终点产物平台；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0019-APPLY",
+            "Q-BIO-CELL-0019-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0019-APPLY",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：提前混合使反应在到目标温度前已进行，各组温度历程不同，读数混入不受控阶段；应分别预平衡再混合计时，并统一反应及检测流程。；完整原题与分步答案已呈现。；e1-question/exposures：题给摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0019-T01",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0019-T01",
+            "Q-BIO-CELL-0007-T01",
+            "Q-BIO-CELL-0017-T01",
+            "BIO-CELL-0007-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0019-T01",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：低温组恢复支持可逆速率抑制；高温组不恢复可由结构损伤解释，但需核其他条件，结论限该酶和具体处理，不能作所有酶的普遍断言。；完整原题与分步答案已呈现。；e2-question/exposures：题给摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0007-T01",
+              "knowledge_id": "BIO-CELL-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：蛋白质酶性质；局部：高温受损机制。；e2-analysis/exposures：局部：热处理可能影响蛋白结构。；e2-conclusion/exposures：重复温度恢复比较图，保留热处理后功能未恢复的局部证据；不是肽键或双缩脲的完整解释。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0017-T01",
+              "knowledge_id": "BIO-CELL-0017",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：未恢复；局部：恢复失败不是唯一损伤证据。；e2-analysis/exposures：局部：未恢复不能唯一定位损伤。"
+            },
+            {
+              "question_id": "BIO-CELL-0007-APPLY",
+              "knowledge_id": "BIO-CELL-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：蛋白质酶性质；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。；e2-analysis/exposures：相关完整原题context基础情境的局部提示，非主问完整答案。；e2-conclusion/exposures：重复温度恢复比较图，保留热处理后功能未恢复的局部证据；不是肽键或双缩脲的完整解释。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0019-APPLY",
+            "Q-BIO-CELL-0019-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0019-APPLY",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0019-T01",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0019-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0019-APPLY",
+              "knowledge_id": "BIO-CELL-0019",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0020": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01",
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0015-T01",
+            "Q-BIO-CELL-0014-T01",
+            "BIO-CELL-0016-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：ATP合成受抑；本题关键机制与边界已经解释。；/pitfalls/2：不直接消耗ATP；标题/易错/回顾给出关键方向。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：50/10=5；本题关键机制与边界已经解释。；/recap/1：存量；标题/易错/回顾给出关键方向。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：已有ATP和离子梯度可维持短时残余功能；关键局部：现存梯度能暂时支持依赖能量的过程。；/pitfalls/2：不直接消耗ATP；关键局部：直接ATP与总体能量关系。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0015-T01",
+              "knowledge_id": "BIO-CELL-0015",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：自由扩散不直接水解ATP；局部：不直接耗ATP与长期影响区分，未替代载体与顺梯度判断。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0014-T01",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：存量均可保持；局部：存量不变不代表无周转，支持总量与通量区分。；/recap/1：存量；局部：存量和通量定义。"
+            },
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：已有ATP和离子梯度可维持短时残余功能；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。；/pitfalls/2：不直接消耗ATP；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0015-T01",
+            "BIO-CELL-0016-APPLY",
+            "Q-BIO-CELL-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：逆梯度运输、合成和运动等耗能过程可能较早受影响，已有ATP及梯度会造成缓冲；自由扩散不直接依赖ATP，但长期可被膜和梯度变化间接影响。；完整原题与分步答案已呈现。；e1-question/exposures：题给摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：离子梯度；关键局部：梯度储备造成延迟。；e1-analysis/exposures：关键局部：储备梯度可缓冲。；e1-conclusion/exposures：关键局部：右图重复储备梯度提示。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0015-T01",
+              "knowledge_id": "BIO-CELL-0015",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：不直接消耗ATP；局部：直接供能与长期膜状态区分。；e1-conclusion/exposures：局部：扩散无需直接ATP，未替代载体分类。"
+            },
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：离子梯度；局部context：该完整原题context中的基础情境已获得相关机制/对照提示；不是声称其主问已完整解答。；e1-analysis/exposures：相关完整原题context基础情境的局部提示，非主问完整答案。；e1-conclusion/exposures：相关完整原题context基础情境的局部提示，非主问完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0020-T01",
+            "Q-BIO-CELL-0014-T01",
+            "BIO-CELL-0016-APPLY",
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能。两组存量同为5，周转通量分别为50和10单位/分钟，前者是后者5倍；存量稳定不代表没有或相同强度的周转。；完整原题与分步答案已呈现。；e2-question/exposures：题给摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-analysis/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-conclusion/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0014-T01",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：净变化可接近零；局部：总量不变与流量不同。；e2-analysis/exposures：局部：总量与通量差别。；e2-conclusion/exposures：右图重复等量存量与不同进出，保留总量/通量区别的局部接触。"
+            },
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：短时正常、随后下降；局部context：明确引导检查已有储备和维持过程，对钠泵抑制延迟基础情境有直接提示。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "core-answer",
+              "detail": "旧源例原解析已完整说明本题的核心判别：ATP存量不等于周转通量，或钠梯度是共运输能量来源。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0016": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0016-APPLY",
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0012-T01",
+            "BIO-CELL-0013-APPLY",
+            "Q-BIO-CELL-0013-T01",
+            "Q-BIO-CELL-0011-T01",
+            "Q-BIO-CELL-0015-T01",
+            "BIO-CELL-0020-APPLY",
+            "BIO-CELL-0006-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：囊泡融合；本题关键机制与边界已经解释。；/pitfalls/2：胞吐；标题/易错/回顾给出关键方向。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：人工膜；本题关键机制与边界已经解释。；/pitfalls/0：无ATP；标题/易错/回顾给出关键方向。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：不能把胞外减少等同合成停止；关键局部：合成和分泌分开。；/pitfalls/2：胞外少不等于合成停止；关键局部：合成与分泌区分。"
+            },
+            {
+              "question_id": "BIO-CELL-0013-APPLY",
+              "knowledge_id": "BIO-CELL-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：合成、降解和囊泡定位；关键局部：积累和胞外减少不能唯一判机制。；/recap/1：囊泡融合；局部：分泌后段环节。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0013-T01",
+              "knowledge_id": "BIO-CELL-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：合成、降解和囊泡定位；关键局部：输出与降解等影响分布。；/recap/1：囊泡融合；局部：后段融合可能受阻。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0011-T01",
+              "knowledge_id": "BIO-CELL-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：膜形变及相关能量支持；关键局部：囊泡运输依赖膜状态，未完整解释小分子保留。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0015-T01",
+              "knowledge_id": "BIO-CELL-0015",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不在转运蛋白处直接水解ATP；关键局部：仅无直接ATP不足分类，还看梯度方向。；/pitfalls/0：无ATP不等于无能量；关键局部：无ATP不能独自分类。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：原有梯度可能短时仍在；关键局部：能量供应抑制后的缓冲。；/pitfalls/0：离子梯度也是能量来源；关键局部：现存梯度储能。"
+            },
+            {
+              "question_id": "BIO-CELL-0006-APPLY",
+              "knowledge_id": "BIO-CELL-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：转运蛋白；局部：特定转运需要膜蛋白机制，未给磷脂双层全部条件。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0016-APPLY",
+            "Q-BIO-CELL-0012-T01",
+            "BIO-CELL-0013-APPLY",
+            "Q-BIO-CELL-0013-T01",
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0011-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：支持胞吐依赖囊泡与细胞膜融合。分泌蛋白经囊泡内容物释放到胞外，不是直接穿脂双层；分泌下降不等同合成停止。；完整原题与分步答案已呈现。；e1-question/exposures：题给摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：不把分泌少写成合成停止；关键局部：分泌与合成区分。；e1-conclusion/exposures：关键局部：分泌下降不等同合成停止。"
+            },
+            {
+              "question_id": "BIO-CELL-0013-APPLY",
+              "knowledge_id": "BIO-CELL-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：不能单凭积累量定合成速率；局部：积累由多种通量决定。；e1-analysis/exposures：局部：分泌后段可在融合受阻。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0013-T01",
+              "knowledge_id": "BIO-CELL-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：合成和降解变化；局部：输出定位需排除周转变化。；e1-analysis/exposures：局部：后段输出涉及融合。；e1-conclusion/exposures：局部：后段输出涉及融合。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0011-T01",
+              "knowledge_id": "BIO-CELL-0011",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：局部：图显示膜形变，非所有小分子同机制。；e1-conclusion/exposures：局部：图显示膜形变，非所有小分子同机制。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0015-T01",
+            "BIO-CELL-0020-APPLY",
+            "BIO-CELL-0006-APPLY",
+            "BIO-CELL-0016-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能称完全无能量。按钠耦联模型，预先建立的Na+电化学梯度供能，耗散后难以持续逆梯度转运；不直接加ATP不等于无能量，具体机制仍需额外证据。；完整原题与分步答案已呈现。；e2-question/exposures：题给摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-analysis/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-conclusion/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0015-T01",
+              "knowledge_id": "BIO-CELL-0015",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：葡萄糖逆浓度差；关键局部：同为无ATP体系，需看方向和梯度来源。；e2-question/exposures：关键局部：比较无ATP但方向不同的运输，不能只按ATP判。；e2-analysis/exposures：关键局部：比较无ATP但方向不同的运输，不能只按ATP判。；e2-conclusion/exposures：关键局部：比较无ATP但方向不同的运输，不能只按ATP判。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：梯度若耗散；局部：能量储备耗散限制运输。；e2-conclusion/exposures：局部：梯度不补充会耗散限制过程。"
+            },
+            {
+              "question_id": "BIO-CELL-0006-APPLY",
+              "knowledge_id": "BIO-CELL-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：蛋白机制；局部：特定转运由蛋白机制承担。；e2-analysis/exposures：局部：跨膜蛋白耦联，不是磷脂自身载体功能。；e2-conclusion/exposures：局部：跨膜蛋白耦联，不是磷脂自身载体功能。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0016-APPLY",
+            "Q-BIO-CELL-0016-T01",
+            "Q-BIO-CELL-0015-T01",
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0016-T01",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "core-answer",
+              "detail": "旧源例原解析已完整说明本题的核心判别：ATP存量不等于周转通量，或钠梯度是共运输能量来源。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0015-T01",
+              "knowledge_id": "BIO-CELL-0015",
+              "scope": "partial-answer",
+              "detail": "旧源例明确逆梯度与顺梯度运输、直接ATP与梯度供能的区别，局部比较依据。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "旧源例抑制钠泵后梯度耗散，局部说明ATP不足可延后影响运输。"
+            }
+          ]
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0016-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0016-APPLY",
+              "knowledge_id": "BIO-CELL-0016",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0021": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0021-APPLY",
+            "Q-BIO-CELL-0021-T01",
+            "Q-BIO-CELL-0002-T01",
+            "BIO-CELL-0020-APPLY",
+            "BIO-CELL-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0021-APPLY",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：分离线粒体；本题关键机制与边界已经解释。；/recap/0：胞质糖酵解；标题/易错/回顾给出关键方向。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0021-T01",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：糖酵解本身不直接消耗O2；本题关键机制与边界已经解释。；/pitfalls/2：糖酵解不直接用氧；标题/易错/回顾给出关键方向。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0002-T01",
+              "knowledge_id": "BIO-CELL-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：原核细胞没有线粒体也可呼吸；关键局部：无特定细胞器不等于无呼吸能力。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：ATP合酶利用梯度进行ATP合成；局部：梯度与ATP供应关联。；/pitfalls/2：整体能量和受体状态；局部：能量不足影响整体代谢。"
+            },
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：发酵途径；局部：有氧末端受阻时其他途径可并存，不据此判乳酸量。；/pitfalls/2：糖酵解不直接用氧；局部：氧与代谢路径并非一一对应。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0021-APPLY",
+            "Q-BIO-CELL-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0021-APPLY",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：说明分离线粒体可利用丙酮酸等后续底物；葡萄糖到丙酮酸通常需要细胞质糖酵解酶系。葡萄糖组少耗氧不证明线粒体无有氧呼吸功能。；完整原题与分步答案已呈现。；e1-question/exposures：题给摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0021-T01",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0021-T01",
+            "BIO-CELL-0020-APPLY",
+            "BIO-CELL-0022-APPLY",
+            "BIO-CELL-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0021-T01",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：最直接影响线粒体内膜呼吸链末端。糖酵解不直接用氧，已有条件或适当NAD+再生可支持短时继续，但长期受到能量和物质平衡限制。；完整原题与分步答案已呈现。；e2-question/exposures：题给摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0021-APPLY",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-analysis/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。；e2-conclusion/exposures：本题完整原对象context的相关基础情境或核心机制已局部出现；不表示主问全部解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：ATP合成；局部：呼吸链影响ATP供应。；e2-conclusion/exposures：局部：ATP供应与代谢限制关联。"
+            },
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：发酵途径；局部：不直接用氧的代谢可在条件允许时维持。；e2-analysis/exposures：局部：某些过程不直接消耗氧，未解决乳酸定量。；e2-conclusion/exposures：局部：右图保留糖酵解不直接用氧的提示。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0021-APPLY",
+            "Q-BIO-CELL-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0021-APPLY",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0021-T01",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0021-APPLY",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" width="760" height="530" role="img" aria-label="原核细胞、真核细胞与非细胞生物病毒的结构剖面对比图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .card-v { fill: #ffffff; stroke: #e0bbb5; stroke-width: 1.3; }
+      .pill-pro { fill: #edf5f1; stroke: #245f52; stroke-width: 1.3; }
+      .pill-euk { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.3; }
+      .pill-vir { fill: #fdf1ef; stroke: #b84a39; stroke-width: 1.3; }
+      .pill-txt-g { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .pill-txt-a { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .pill-txt-r { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .cell-wall { fill: #edf5f1; stroke: #245f52; stroke-width: 2.2; }
+      .cell-mem { fill: #f9fcfa; stroke: #63716a; stroke-width: 1.5; }
+      .euk-mem { fill: #fffdf7; stroke: #c48b2e; stroke-width: 2.2; }
+      .nucleus { fill: #fdf6e6; stroke: #8f5d14; stroke-width: 2.2; stroke-dasharray: 18 3; }
+      .nucleolus { fill: #c48b2e; opacity: 0.7; }
+      .dna-loop { fill: none; stroke: #b84a39; stroke-width: 1.7; }
+      .chromatin { fill: none; stroke: #8f5d14; stroke-width: 1.3; }
+      .mito { fill: #edf5f1; stroke: #245f52; stroke-width: 1.4; }
+      .er { fill: none; stroke: #8aa39a; stroke-width: 1.6; }
+      .ribo { fill: #245f52; }
+      .capsid { fill: #fdf1ef; stroke: #b84a39; stroke-width: 2; }
+      .ptr { stroke: #63716a; stroke-width: 1.1; }
+      .lbl-diag-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; }
+      .lbl-warn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; }
+      .list-hdr { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; }
+      .list-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; }
+      .sep { stroke: #e3e6e1; stroke-width: 1.2; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="530" rx="10"/>
+
+  <!-- 顶部标题 -->
+  <rect class="hdr-pill" x="24" y="14" width="712" height="34" rx="17"/>
+  <text class="hdr-txt" x="380" y="31">原核细胞、真核细胞与病毒的结构特征三联对比</text>
+
+  <!-- 左栏：原核细胞 -->
+  <rect class="card" x="24" y="60" width="224" height="412" rx="8"/>
+  <rect class="pill-pro" x="34" y="70" width="204" height="28" rx="14"/>
+  <text class="pill-txt-g" x="136" y="84">原核细胞（大肠杆菌）</text>
+
+  <!-- 标注（上方） -->
+  <text class="lbl-diag-c" x="86" y="122">细胞壁(肽聚糖)</text>
+  <line class="ptr" x1="88" y1="128" x2="96" y2="152"/>
+  <text class="lbl-diag-c" x="196" y="122">细胞膜</text>
+  <line class="ptr" x1="192" y1="128" x2="178" y2="158"/>
+
+  <!-- 细菌剖面 -->
+  <rect class="cell-wall" x="56" y="152" width="144" height="68" rx="34"/>
+  <rect class="cell-mem" x="62" y="158" width="132" height="56" rx="28"/>
+  <path fill="none" stroke="#52605b" stroke-width="1.6" d="M 200 186 Q 214 174 226 186 T 242 183"/>
+  <path class="dna-loop" d="M 102 180 C 110 169, 134 171, 138 183 C 142 195, 120 203, 108 197 C 96 191, 95 185, 102 180 Z"/>
+  <path class="dna-loop" d="M 110 185 C 122 177, 132 187, 122 194 C 112 201, 102 191, 110 185 Z"/>
+  <circle class="ribo" cx="78" cy="176" r="2.5"/>
+  <circle class="ribo" cx="84" cy="196" r="2.5"/>
+  <circle class="ribo" cx="156" cy="175" r="2.5"/>
+  <circle class="ribo" cx="164" cy="198" r="2.5"/>
+  <circle class="ribo" cx="176" cy="183" r="2.5"/>
+
+  <!-- 标注（下方） -->
+  <line class="ptr" x1="118" y1="198" x2="104" y2="236"/>
+  <text class="lbl-diag-c" x="98" y="254">拟核(环状DNA)</text>
+  <line class="ptr" x1="176" y1="185" x2="196" y2="236"/>
+  <text class="lbl-diag-c" x="200" y="254">核糖体</text>
+  <text class="lbl-warn" x="136" y="282">无核膜、无染色体</text>
+
+  <line class="sep" x1="36" y1="298" x2="236" y2="298"/>
+  <text class="list-hdr" x="38" y="324">关键判别特征：</text>
+  <text class="list-txt" x="38" y="352">• 核膜/染色体：均无</text>
+  <text class="list-txt" x="38" y="380">• 细胞器：仅有核糖体</text>
+  <text class="list-txt" x="38" y="408">• 核酸：含 DNA 和 RNA</text>
+  <text class="list-txt" x="38" y="436">• 代表：细菌、蓝细菌、</text>
+  <text class="list-txt" x="50" y="458">支原体（无细胞壁）</text>
+
+  <!-- 中栏：真核细胞 -->
+  <rect class="card" x="268" y="60" width="224" height="412" rx="8"/>
+  <rect class="pill-euk" x="278" y="70" width="204" height="28" rx="14"/>
+  <text class="pill-txt-a" x="380" y="84">真核细胞（动植物）</text>
+
+  <text class="lbl-diag-c" x="380" y="120">细胞核(双层核膜)</text>
+  <line class="ptr" x1="376" y1="126" x2="376" y2="164"/>
+  <text class="lbl-diag-c" x="302" y="146">线粒体</text>
+  <line class="ptr" x1="312" y1="152" x2="322" y2="174"/>
+  <text class="lbl-diag-c" x="454" y="146">内质网</text>
+  <line class="ptr" x1="444" y1="152" x2="412" y2="180"/>
+
+  <!-- 细胞轮廓与细胞核 -->
+  <ellipse class="euk-mem" cx="380" cy="192" rx="74" ry="44"/>
+  <circle class="nucleus" cx="372" cy="190" r="24"/>
+  <circle class="nucleolus" cx="366" cy="185" r="6"/>
+  <path class="chromatin" d="M 358 198 Q 368 192 378 200 Q 385 205 388 194"/>
+  <path class="chromatin" d="M 372 174 Q 382 182 384 190"/>
+  <path class="er" d="M 398 176 Q 408 182 400 190 Q 412 196 400 204"/>
+  <ellipse class="mito" cx="326" cy="182" rx="13" ry="6.5"/>
+  <path fill="none" stroke="#245f52" stroke-width="1.1" d="M 317 182 L 322 180 L 326 184 L 330 180 L 335 182"/>
+  <circle class="ribo" cx="332" cy="208" r="2.3"/>
+  <circle class="ribo" cx="348" cy="220" r="2.3"/>
+  <circle class="ribo" cx="424" cy="182" r="2.3"/>
+  <circle class="ribo" cx="420" cy="208" r="2.3"/>
+
+  <text class="lbl-diag-c" x="380" y="256">核糖体与多种具膜细胞器</text>
+  <text class="lbl-diag-c" x="380" y="282">植物另有细胞壁与叶绿体</text>
+
+  <line class="sep" x1="280" y1="298" x2="480" y2="298"/>
+  <text class="list-hdr" x="282" y="324">关键判别特征：</text>
+  <text class="list-txt" x="282" y="352">• 核膜/染色体：均有</text>
+  <text class="list-txt" x="282" y="380">• 细胞器：含多种具膜器</text>
+  <text class="list-txt" x="282" y="408">• 核酸：含 DNA 和 RNA</text>
+  <text class="list-txt" x="282" y="436">• 代表：酵母菌、绿藻、</text>
+  <text class="list-txt" x="294" y="458">水绵、动植物细胞</text>
+
+  <!-- 右栏：病毒 -->
+  <rect class="card-v" x="512" y="60" width="224" height="412" rx="8"/>
+  <rect class="pill-vir" x="522" y="70" width="204" height="28" rx="14"/>
+  <text class="pill-txt-r" x="624" y="84">病毒（无细胞结构）</text>
+
+  <text class="lbl-diag-c" x="568" y="122">T₂ 噬菌体</text>
+  <polygon class="capsid" points="568,132 588,144 588,166 568,178 548,166 548,144"/>
+  <path class="dna-loop" d="M 560 148 C 570 142, 576 154, 564 158 C 556 162, 574 170, 572 160"/>
+  <rect x="564" y="178" width="8" height="22" fill="#e0bbb5" stroke="#b84a39" stroke-width="1.2"/>
+  <path fill="none" stroke="#b84a39" stroke-width="1.4" d="M 564 200 L 548 216 M 566 200 L 555 220 M 570 200 L 581 220 M 572 200 L 588 216"/>
+
+  <text class="lbl-diag-c" x="672" y="122">囊膜病毒</text>
+  <circle fill="#fdf6e6" stroke="#c48b2e" stroke-width="1.5" stroke-dasharray="4 3" cx="672" cy="176" r="30"/>
+  <circle class="capsid" cx="672" cy="176" r="20"/>
+  <path fill="none" stroke="#245f52" stroke-width="1.8" d="M 661 174 Q 667 166 673 176 T 683 174"/>
+
+  <text class="lbl-diag-c" x="624" y="252">蛋白质衣壳 + 单一核酸</text>
+  <text class="lbl-warn" x="624" y="282">无细胞膜、无核糖体</text>
+
+  <line class="sep" x1="524" y1="298" x2="724" y2="298"/>
+  <text class="list-hdr" x="526" y="324">关键判别铁律：</text>
+  <text class="list-txt" x="526" y="352">• 结构：衣壳 + 核心核酸</text>
+  <text class="list-txt" x="526" y="380">• 核酸：仅 DNA 或 RNA</text>
+  <text class="list-txt" x="526" y="408">• 增殖：必须寄生活细胞</text>
+  <text class="list-txt" x="526" y="436">• 培养：不可用普通培养基</text>
+  <text class="list-txt" x="526" y="458">• 层次：不属生命系统</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="24" y="482" width="712" height="34" rx="8"/>
+  <text class="foot-txt" x="380" y="499">统一性与分界：<tspan class="foot-em">细胞生物</tspan>均有细胞膜、核糖体和 DNA；<tspan class="foot-em">原真核</tspan>看核膜，<tspan class="foot-em">病毒</tspan>无细胞结构</text>
+</svg>

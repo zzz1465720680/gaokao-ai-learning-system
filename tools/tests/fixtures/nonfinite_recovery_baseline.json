@@ -1,0 +1,772 @@
+{
+  "baseline_commit": "859b2913dda420338db91c1ccea460095465106a",
+  "recovery_source": "e92460d 更新文件/tools/qbdata/grammar_nonfinite.py",
+  "source_sha256": "234852046d96f406178cf689f16880e925ffc0f29954acf51d24f8479e80984f",
+  "baseline_bank_sha256": "2cd1f146db687014353613119e5e251ac0e8b30d4cf73d3d6ea1c01c40be8d11",
+  "recovery_bank_sha256": "2fd1af9b5e80137d5d3f72eb52b20a808b008c6b216f572118cbb5b0a9613dae",
+  "records": [
+    {
+      "question_id": "Q-GRAM-PART-000006",
+      "before": {
+        "question_type": "FILL",
+        "stem": "____ (not have) enough money, he could not buy the book.",
+        "options": {},
+        "correct_answer": "Not having",
+        "explanation": "非谓语否定式 not 置前；he 与 have 是主动关系，用现在分词完成式，合成 Not having enough money 作原因状语。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "Not had：误用过去分词；Having not：not 位置错误"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 50,
+        "difficulty": 3,
+        "purpose": "REVIEW",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "非谓语否定式",
+          "完成式"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-PART-000006",
+        "primary_knowledge_id": "GRAM-0110",
+        "knowledge_ids": [
+          "GRAM-0110"
+        ],
+        "family_id": "GRAM-0110:FILL",
+        "material_id": "",
+        "content_hash": "1d109c701647ee6168bb09742d175217feed01d33833b82325386df706aa3ab8",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "FILL",
+        "stem": "____ (not have) enough money, he could not buy the book.",
+        "options": {},
+        "correct_answer": "Not having",
+        "explanation": "非谓语否定式 not 置前；having 是实义动词 have（有）的现在分词一般式，Not having enough money 作原因状语，表示「因为没有足够的钱」。这里没有 having + 过去分词的结构，不是完成式。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "Not had：误用过去分词；Having not：not 位置错误"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 50,
+        "difficulty": 3,
+        "purpose": "REVIEW",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "非谓语否定式",
+          "现在分词一般式"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-PART-000006",
+        "primary_knowledge_id": "GRAM-0110",
+        "knowledge_ids": [
+          "GRAM-0110"
+        ],
+        "family_id": "GRAM-0110:FILL",
+        "material_id": "",
+        "content_hash": "3b629714afc4a2275e133ca5e06d883d63c154cd8a823b64647a2c6b20cf4471",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-NFIN-000017",
+      "before": {
+        "question_type": "MCQ",
+        "stem": "下列句子中，存在「一句两谓语」错误的是：",
+        "options": {
+          "A": "He sat there, reading a book.",
+          "B": "He sat there, read a book.",
+          "C": "Reading a book, he sat there.",
+          "D": "He sat there and read a book."
+        },
+        "correct_answer": "B",
+        "explanation": "B 中 sat 与 read 之间没有连词，却都是谓语形式，构成「一句两谓语」。A 用现在分词作伴随状语，C 用分词作状语，D 用 and 连接并列谓语，三者都合法。",
+        "option_explanations": {
+          "A": "正确。reading 是非谓语，作伴随状语。",
+          "B": "错误（本题答案）。两个谓语之间必须有连词。",
+          "C": "正确。Reading 是非谓语作状语。",
+          "D": "正确。and 连接两个并列谓语，是合法的并列句结构。"
+        },
+        "common_wrong_answers": [
+          "D：误以为 D 也是一句两谓语，其实 and 已把两个谓语合法并列"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 45,
+        "difficulty": 2,
+        "purpose": "LEARN",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "一句两谓语",
+          "并列连词"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-NFIN-000017",
+        "primary_knowledge_id": "GRAM-0113",
+        "knowledge_ids": [
+          "GRAM-0113"
+        ],
+        "family_id": "GRAM-0113:MCQ",
+        "material_id": "",
+        "content_hash": "17f9a6f6d63e5a8f9b2e5117862aa5ac6d85234b82fb9397b420ef0a80410c20",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "MCQ",
+        "stem": "按标准书面英语判断，下列哪句把两个完整分句直接连写，缺少连接或分隔？",
+        "options": {
+          "A": "He sat there, reading a book.",
+          "B": "He sat there he read a book.",
+          "C": "Reading a book, he sat there.",
+          "D": "He sat there and read a book."
+        },
+        "correct_answer": "B",
+        "explanation": "B 把 He sat there 和 he read a book 两个完整分句直接连写，既没有连接词，也没有适当标点分隔。可改为 He sat there and read a book.，或用分号分隔两个完整分句。A、C 用分词作状语；D 的 sat 与 read 由 and 连接，共用主语 He。不能只数动词就判错。",
+        "option_explanations": {
+          "A": "正确。reading 是非谓语，作伴随状语。",
+          "B": "错误（本题答案）。两个完整分句直接连写，缺少连接词或适当标点分隔。",
+          "C": "正确。Reading 是非谓语作状语。",
+          "D": "正确。and 连接共用主语 He 的两个并列谓语，不是两个各有主语的完整分句。"
+        },
+        "common_wrong_answers": [
+          "D：误以为 D 也是一句两谓语，其实 and 已把两个谓语合法并列"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 45,
+        "difficulty": 2,
+        "purpose": "LEARN",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "一句两谓语",
+          "并列连词"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-NFIN-000017",
+        "primary_knowledge_id": "GRAM-0113",
+        "knowledge_ids": [
+          "GRAM-0113"
+        ],
+        "family_id": "GRAM-0113:MCQ",
+        "material_id": "",
+        "content_hash": "90d57e6c13b3b01d0fc063e2072c3d72e556330e9fb66b88202b52248fde1e70",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000013",
+      "before": {
+        "question_type": "MCQ",
+        "stem": "____ coming late made the teacher quite angry.",
+        "options": {
+          "A": "He",
+          "B": "Him",
+          "C": "His",
+          "D": "Him's"
+        },
+        "correct_answer": "C",
+        "explanation": "动名词复合结构作主语：物主代词 His + coming late，中心词是动名词 coming，谓语 made 用单数；书面语中复合结构用所有格，不用宾格 Him。",
+        "option_explanations": {
+          "A": "He 是主格代词，后面不能直接接 coming 构成复合结构作主语。",
+          "B": "Him 是宾格，书面语的复合结构用所有格 His。",
+          "C": "正确。His coming late 构成复合结构作主语。",
+          "D": "Him's 不是合格的物主代词形式。"
+        },
+        "common_wrong_answers": [
+          "B：口语里能听到 Him coming，忽略书面语规范用所有格"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 35,
+        "difficulty": 2,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "动名词复合结构",
+          "物主代词"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000013",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "7bdffa01ef1a541e6d1fd5d15645b2de8cf7be80c09e7bc6fee350652f241f11",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "MCQ",
+        "stem": "请用【形容词性物主代词 + -ing】构成主语：\n____ coming late made the teacher quite angry.",
+        "options": {
+          "A": "He",
+          "B": "Him",
+          "C": "His",
+          "D": "Him's"
+        },
+        "correct_answer": "C",
+        "explanation": "本题明确要求形容词性物主代词，故选 His。His coming late 整体作主语，表示「他迟到这件事」。所有格形式在正式文体中常见；Him coming late 也可见于实际用法，但不符合本题指定的形式。",
+        "option_explanations": {
+          "A": "He 是主格代词，后面不能直接接 coming 构成复合结构作主语。",
+          "B": "Him 是宾格，不符合本题明确要求的物主代词形式；不能据此说所有 him + -ing 都错。",
+          "C": "正确。His coming late 构成复合结构作主语。",
+          "D": "Him's 不是合格的物主代词形式。"
+        },
+        "common_wrong_answers": [
+          "B：没有按题干要求选择形容词性物主代词；本题不是判定宾格形式一律错误"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 35,
+        "difficulty": 2,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "动名词复合结构",
+          "物主代词"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000013",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "baec48d8c219313166026216965b709792e9074e569d9c0e0f6302906dea8ae0",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000014",
+      "before": {
+        "question_type": "FILL",
+        "stem": "Would you mind ____ (I) opening the window? It is getting hot in here.",
+        "options": {},
+        "correct_answer": "my",
+        "explanation": "mind 后接动名词复合结构：物主代词 my + opening；书面语和考试规范用 my 而非宾格 me。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "me：口语可接受，但考试规范写法是物主代词 my"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 35,
+        "difficulty": 2,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "动名词复合结构",
+          "mind"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000014",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:FILL",
+        "material_id": "",
+        "content_hash": "83159ff3fd9bbd664e2013df61e0ffde8fae334b977da46e98729b65c3904fb1",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "FILL",
+        "stem": "Would you mind ____ (I) opening the window? It is getting hot in here.",
+        "options": {},
+        "correct_answer": "my",
+        "explanation": "my 和 me 都可接受：mind my opening 与 mind me opening 都能表示「介意我开窗」。my 是所有格形式，常用于较正式的表达；me 是宾格形式。本题没有限定必须用所有格，不能把 me 判错。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "I：主格不能直接用于此处的 mind + 代词 + opening 结构"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 35,
+        "difficulty": 2,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "动名词复合结构",
+          "mind"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "accepted_answers": [
+          "my",
+          "me"
+        ],
+        "question_id": "Q-GRAM-GER-000014",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:FILL",
+        "material_id": "",
+        "content_hash": "9224725be1f58c72ca03d8d305fe6171da02eff4da9d60e9fb0d69ddbf688e46",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000015",
+      "before": {
+        "question_type": "FILL",
+        "stem": "____ (finish) the report ahead of time, she emailed it to the manager.",
+        "options": {},
+        "correct_answer": "Having finished",
+        "explanation": "finish 的动作明显先于 emailed，且 she 与 finish 是主动关系，用动名词完成式 Having finished 作时间状语。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "Finished：漏掉 having，主动先时不能用过去分词；Finishing：没有体现「先写完再发」的先后关系"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "having done",
+          "先时"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000015",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:FILL",
+        "material_id": "",
+        "content_hash": "c97596b1c98ff9eba18ed06be99f45cf21c9e6da92a4d91802d752d12cf0aea2",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "FILL",
+        "stem": "请用【现在分词的完成式】填空，明确表示先完成报告再发送：\n____ (finish) the report ahead of time, she emailed it to the manager.",
+        "options": {},
+        "correct_answer": "Having finished",
+        "explanation": "she 是 finish 的动作执行者，本题指定用现在分词的完成式 Having finished 作时间状语，明确标出完成报告先于发送。这里作状语，应称分词结构，不是作主语或宾语的动名词结构。一般式 -ing 在一些语境中也能表示先后动作，不能仅凭先后关系断言必须用完成式。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "Finished：不能在此处带宾语 the report 表示 she 主动完成；Finishing：不是题干指定的完成式"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "PRACTICE",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "having done",
+          "先时"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000015",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:FILL",
+        "material_id": "",
+        "content_hash": "c13583862a692ad58e4adc9abe0215dc89ab32aa9a86b02d5d709f2e9e9366d0",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000016",
+      "before": {
+        "question_type": "MCQ",
+        "stem": "____ the exam twice before, he finally passed it last month.",
+        "options": {
+          "A": "Having failed",
+          "B": "Failing",
+          "C": "Failed",
+          "D": "To fail"
+        },
+        "correct_answer": "A",
+        "explanation": "before 表明「考砸两次」发生在 finally passed 之前，主动且先时，用 having done；failing 不能体现明确的先时关系。",
+        "option_explanations": {
+          "A": "正确。主动 + 先时用 Having failed。",
+          "B": "Failing 未用完成式，before 这个先时信号没有落实。",
+          "C": "Failed 是谓语/被动形式，句中已有谓语 passed。",
+          "D": "To fail 表目的或将来，与语境矛盾。"
+        },
+        "common_wrong_answers": [
+          "B：看到失败就选 Failing，忽略 before 要求的先时"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "REVIEW",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "having done",
+          "before"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000016",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "a82f685bb70b6d3a50dc30b101f825bf620ebf373e99d3d719b1eb86207a8ba7",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "MCQ",
+        "stem": "请选择【现在分词的完成式】，明确标出先前两次未通过的经历：\n____ the exam twice before, he finally passed it last month.",
+        "options": {
+          "A": "Having failed",
+          "B": "Failing",
+          "C": "Failed",
+          "D": "To fail"
+        },
+        "correct_answer": "A",
+        "explanation": "Having failed 是题干要求的现在分词完成式，表示 he 主动经历的两次失败发生在 passed 之前。before 提供先后信息，但并不在所有句子中强制使用完成式；本题的唯一答案由指定形式确定。",
+        "option_explanations": {
+          "A": "正确。Having failed 是现在分词完成式，明确标出先前的经历。",
+          "B": "Failing 是一般式，不符合本题指定的完成式；不能概括为一般式永远不能表示先后关系。",
+          "C": "Failed 不是现在分词完成式，不能在此处带宾语 the exam 表示 he 主动参加考试却未通过。",
+          "D": "To fail 表目的或将来，与语境矛盾。"
+        },
+        "common_wrong_answers": [
+          "B：没有按题干要求识别现在分词的完成式"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "REVIEW",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "having done",
+          "before"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000016",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "cce37048e266499df9ac8588133fb9f66d3b1383743eb06e6085d31448e01a42",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000017",
+      "before": {
+        "question_type": "MCQ",
+        "stem": "下列句子中【有语法错误】的一句是（判断复合结构的语格）：",
+        "options": {
+          "A": "Tom's winning the prize surprised nobody.",
+          "B": "She is proud of her son's passing the exam.",
+          "C": "Having been told many times, he still made the same mistake.",
+          "D": "The delay was caused by him being ill."
+        },
+        "correct_answer": "D",
+        "explanation": "介词 by 后的动名词复合结构，书面语规范用所有格：D 应改为 The delay was caused by his being ill.",
+        "option_explanations": {
+          "A": "正确。Tom's winning 复合结构作主语。",
+          "B": "正确。介词 of 后用 her son's passing。",
+          "C": "正确。被动先时用 having been done。",
+          "D": "错误（本题答案）。介词后应用 his being ill。"
+        },
+        "common_wrong_answers": [
+          "D：把宾格 him 当成复合结构的规范形式"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 45,
+        "difficulty": 4,
+        "purpose": "DIAGNOSTIC",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "复合结构",
+          "所有格",
+          "高频易错"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000017",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "7392b45c0c9dcb3670066e018e1275b306e1827d172b9bceb703793b915e76ac",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "MCQ",
+        "stem": "下列句子中【有语法错误】的一句是（判断复合结构的语格）：",
+        "options": {
+          "A": "Tom's winning the prize surprised nobody.",
+          "B": "She is proud of her son's passing the exam.",
+          "C": "Having been told many times, he still made the same mistake.",
+          "D": "The delay was caused by he being ill."
+        },
+        "correct_answer": "D",
+        "explanation": "D 的 he 是主格，不能在这里直接放在 by 后引出 -ing 分句。可改为 The delay was caused by his being ill.，也可用 by him being ill。介词后的这类结构可以用所有格或宾格作逻辑主语，不能把 him being ill 一律判错。",
+        "option_explanations": {
+          "A": "正确。Tom's winning 复合结构作主语。",
+          "B": "正确。介词 of 后用 her son's passing。",
+          "C": "正确。被动先时用 having been done。",
+          "D": "错误（本题答案）。此处不能用主格 he；his being ill 和 him being ill 都可接受。"
+        },
+        "common_wrong_answers": [
+          "D：误用主格 he；不要把可接受的宾格 him 也判作错误"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 45,
+        "difficulty": 4,
+        "purpose": "DIAGNOSTIC",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "复合结构",
+          "所有格",
+          "高频易错"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000017",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114:MCQ",
+        "material_id": "",
+        "content_hash": "caccbe90d41c6831e2c50ab66bc7c47255ca4fa1ecedfede4473eb0896ae489b",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    },
+    {
+      "question_id": "Q-GRAM-GER-000018",
+      "before": {
+        "question_type": "FILL",
+        "stem": "The coach spoke highly of ____ (they) training twice a day.",
+        "options": {},
+        "correct_answer": "their",
+        "explanation": "介词 of 后的动名词复合结构：物主代词 their + training；their training 整体作 of 的宾语。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "them：口语形式，考试规范为物主代词 their；they：主格不能作 of 的宾语"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "ASSESSMENT",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "PILOT_APPROVED",
+        "version": "QB v1.0",
+        "tags": [
+          "动名词复合结构",
+          "介词宾语"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "question_id": "Q-GRAM-GER-000018",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114-EXIT-6",
+        "material_id": "",
+        "content_hash": "0dad28ad58469a740783f85dd6a2b9a7dd90bbf89821605611db1b5248b05354",
+        "difficulty_source": "EDITOR_ESTIMATE",
+        "review": {
+          "reviewer": "owner",
+          "mode": "waiver",
+          "date": "2026-09-20",
+          "verdict": "PILOT_APPROVED",
+          "note": "用户指示免审放行；未经独立人工审校"
+        }
+      },
+      "after": {
+        "question_type": "FILL",
+        "stem": "The coach spoke highly of ____ (they) training twice a day.",
+        "options": {},
+        "correct_answer": "their",
+        "explanation": "their 和 them 都可接受。of their training 与 of them training 都能表达「赞扬他们每天训练两次这件事」。their 是所有格形式，them 是宾格形式；本题未限制语体或要求必须用所有格。",
+        "option_explanations": {},
+        "common_wrong_answers": [
+          "they：主格不能在这里直接放在 of 后引出 training 结构"
+        ],
+        "error_types": [
+          "Grammar"
+        ],
+        "estimated_time": 40,
+        "difficulty": 3,
+        "purpose": "ASSESSMENT",
+        "secondary_knowledge_ids": [],
+        "source_type": "AI_GENERATED",
+        "source_ref": "SR-AI1",
+        "verification_status": "NEEDS_REVIEW",
+        "version": "QB v1.1-explain-first",
+        "tags": [
+          "动名词复合结构",
+          "介词宾语"
+        ],
+        "duplicate_group": "",
+        "similarity": 0.0,
+        "accepted_answers": [
+          "their",
+          "them"
+        ],
+        "question_id": "Q-GRAM-GER-000018",
+        "primary_knowledge_id": "GRAM-0114",
+        "knowledge_ids": [
+          "GRAM-0114"
+        ],
+        "family_id": "GRAM-0114-EXIT-6",
+        "material_id": "",
+        "content_hash": "378f13215a0bac3eb429ba48077e39c7f4cad892ae6f4b16f56e5ca4c1773491",
+        "difficulty_source": "EDITOR_ESTIMATE"
+      }
+    }
+  ],
+  "baseline_bank_canonical_sha256": "c748efb08a5bb69d9cf034e094cf255ba09f72fb233cfd78fc76afd2a7e739ff"
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1510" width="900" height="1510"><title>校准与数据：反推浓度，别把均值当真值</title><desc>题给直线在(0,0.020)截轴，读数点(20.0,0.420)对应稀释液20.0 mg/L、原样100 mg/L；三次数据均值1.02，真值未知。</desc>
+<rect width="900" height="1510" fill="#f8f7f2"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#172a35" font-size="30">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#294f60"/></marker></defs>
+<text x="36" y="56" font-size="36" font-weight="bold">24  校准曲线与数据可信度</text>
+<text x="36" y="105" font-size="31" font-weight="bold">原题一｜A = 0.020c + 0.020</text>
+<rect x="36" y="130" width="828" height="600" rx="12" fill="#ffffff" stroke="#c6d2d5" stroke-width="2"/>
+<text x="62" y="170" font-size="27">A：题给响应量（单位未给）</text>
+<line x1="130" y1="650" x2="775" y2="650" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="130" y1="650" x2="130" y2="198" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="130" y1="630" x2="705" y2="170" stroke="#376e70" stroke-width="5"/>
+<line x1="130" y1="230" x2="630" y2="230" stroke="#294f60" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="630" y1="230" x2="630" y2="650" stroke="#294f60" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="630" cy="230" r="9" fill="#b5753f"/>
+<circle cx="130" cy="630" r="7" fill="#b5753f"/>
+<text x="58" y="242" font-size="24">0.420</text>
+<text x="444" y="210" font-size="28" font-weight="bold">(20.0, 0.420)</text>
+<text x="116" y="684" font-size="26" text-anchor="end">0</text>
+<text x="630" y="684" font-size="27" text-anchor="middle">20.0</text>
+<text x="405" y="712" font-size="27">c（mg/L，稀释液）</text>
+<line x1="137" y1="629" x2="280" y2="609" stroke="#294f60" stroke-width="3"/>
+<text x="296" y="622" font-size="29">截距 (0, 0.020)</text>
+<text x="39" y="777" font-size="28">题给关系局部示意；画幅不是已验证范围</text>
+<text x="36" y="832" font-size="30" font-weight="bold">先追踪样品层级，再逆向求浓度</text>
+<rect x="36" y="861" width="174" height="66" rx="12" fill="#ffffff" stroke="#c6d2d5" stroke-width="2"/>
+<text x="123" y="905" font-size="27" text-anchor="middle">原样</text>
+<rect x="254" y="861" width="174" height="66" rx="12" fill="#ffffff" stroke="#c6d2d5" stroke-width="2"/>
+<text x="341" y="905" font-size="27" text-anchor="middle">五倍稀释</text>
+<rect x="472" y="861" width="174" height="66" rx="12" fill="#ffffff" stroke="#c6d2d5" stroke-width="2"/>
+<text x="559" y="905" font-size="27" text-anchor="middle">稀释液</text>
+<rect x="690" y="861" width="174" height="66" rx="12" fill="#ffffff" stroke="#c6d2d5" stroke-width="2"/>
+<text x="777" y="905" font-size="27" text-anchor="middle">响应 A</text>
+<line x1="214" y1="894" x2="248" y2="894" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="432" y1="894" x2="466" y2="894" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="650" y1="894" x2="684" y2="894" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="52" y="981" font-size="29">c = (0.420 − 0.020) / 0.020 = 20.0 mg/L</text>
+<text x="52" y="1034" font-size="33" font-weight="bold">c0 = 5 × 20.0 = 100 mg/L</text>
+<text x="52" y="1080" font-size="28">同一截距只扣一次；五倍稀释按无损模型</text>
+<rect x="36" y="1120" width="828" height="294" rx="12" fill="#e9f0eb" stroke="#c6d2d5" stroke-width="2"/>
+<text x="60" y="1168" font-size="30" font-weight="bold">原题二｜三次很近，但真值在哪里？</text>
+<line x1="111" y1="1230" x2="795" y2="1230" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="220" cy="1230" r="10" fill="#376e70"/>
+<text x="220" y="1210" font-size="29" text-anchor="middle">1.01</text>
+<circle cx="450" cy="1230" r="10" fill="#376e70"/>
+<text x="450" y="1210" font-size="29" text-anchor="middle">1.02</text>
+<circle cx="680" cy="1230" r="10" fill="#376e70"/>
+<text x="680" y="1210" font-size="29" text-anchor="middle">1.03</text>
+<line x1="450" y1="1290" x2="450" y2="1249" stroke="#294f60" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="450" y="1338" font-size="31" font-weight="bold" text-anchor="middle">均值 1.02；真值未知</text>
+<text x="62" y="1387" font-size="27">数轴为题给同一单位；未自设参考真值</text>
+<text x="52" y="1471" font-size="30" font-weight="bold">集中说明本组波动小，不能据此证明准确</text>
+</g></svg>

@@ -1,0 +1,120 @@
+{
+  "scope": "CW-09 exact aliases and lazy material body; fixed reviewed example-reference contracts for CW-07/CN-01/CN-02/CW-09; unregistered lesson and other material/history behavior unchanged",
+  "files": {
+    "js/core/course_content.js": {
+      "before_sha256": "7f7c495743a6abc50ccb0d9e8f07e2ab819d727367f83a7ed3005fcf731c147b",
+      "after_sha256": "d39ea2e55b30d19619de12ea662e31738e00f82495e8cacbca20566954984878",
+      "hunks": [
+        {
+          "before_start": 43,
+          "before_end": 46,
+          "after_start": 43,
+          "after_end": 47,
+          "before": [
+            "    'CW-07':{kid:'WRITE-0036',ids:['CX-WRITE-0036-01','CW-07-Q01']},\n",
+            "    'CN-01':{kid:'WRITE-0028',ids:['CX-WRITE-0028-01','CN-01-Q01']},\n",
+            "    'CN-02':{kid:'WRITE-0028',ids:['CN-02-Q01']}\n"
+          ],
+          "after": [
+            "    'CW-09':{exampleIndex:2,kid:'WRITE-0038',ids:['CX-WRITE-0038-01','CW-09-Q01']},\n",
+            "    'CW-07':{exampleIndex:2,kid:'WRITE-0036',ids:['CX-WRITE-0036-01','CW-07-Q01']},\n",
+            "    'CN-01':{exampleIndex:2,kid:'WRITE-0028',ids:['CX-WRITE-0028-01','CN-01-Q01']},\n",
+            "    'CN-02':{exampleIndex:3,kid:'WRITE-0028',ids:['CN-02-Q01']}\n"
+          ]
+        },
+        {
+          "before_start": 47,
+          "before_end": 47,
+          "after_start": 48,
+          "after_end": 57,
+          "before": [],
+          "after": [
+            "  // A fixed reviewed contract survives deletion of a guide's own mapping field.\n",
+            "  // Return fresh arrays so callers cannot mutate the internal owner/alias registry.\n",
+            "  function reviewedExampleReferences(kid) {\n",
+            "    var contracts=Object.keys(reviewedMaterialReferences).map(function(mid){return reviewedMaterialReferences[mid];}).filter(function(c){return c.kid===kid;});\n",
+            "    if(!contracts.length)return null;\n",
+            "    var rows=Array.from({length:Math.max.apply(null,contracts.map(function(c){return c.exampleIndex;}))+1},function(){return [];});\n",
+            "    contracts.forEach(function(c){rows[c.exampleIndex]=c.ids.slice();});\n",
+            "    return rows;\n",
+            "  }\n"
+          ]
+        },
+        {
+          "before_start": 199,
+          "before_end": 200,
+          "after_start": 209,
+          "after_end": 210,
+          "before": [
+            "  global.CourseContent={data:D,needsDailyPolicyRefresh:needsDailyPolicyRefresh,planKnowledgeIds:planKnowledgeIds,unplannedLessons:unplannedLessons,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,materialReview:materialReview,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ],
+          "after": [
+            "  global.CourseContent={data:D,needsDailyPolicyRefresh:needsDailyPolicyRefresh,planKnowledgeIds:planKnowledgeIds,unplannedLessons:unplannedLessons,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,materialReview:materialReview,reviewedExampleReferences:reviewedExampleReferences,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-teaching.js": {
+      "before_sha256": "d68c8dbac6e2fe79232dfeced408eb164f4f6b8a742f1a5b7e0f54f248c51b05",
+      "after_sha256": "9f07b08245853c74924ff2a56612b7f9f5bed623590a76e2451c1b83d04fb276",
+      "hunks": [
+        {
+          "before_start": 48,
+          "before_end": 48,
+          "after_start": 48,
+          "after_end": 50,
+          "before": [],
+          "after": [
+            "    var contract=C.reviewedExampleReferences(id);\n",
+            "    if(contract && (!g || JSON.stringify(g.example_review_question_ids)!==JSON.stringify(contract)))return p('示范与原题的对应关系尚未核对，暂不展开参考。','hint');\n"
+          ]
+        },
+        {
+          "before_start": 51,
+          "before_end": 51,
+          "after_start": 53,
+          "after_end": 54,
+          "before": [],
+          "after": [
+            "      if(contract && JSON.stringify(maps)!==JSON.stringify(C.reviewedExampleReferences(id)))return null;\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-courses.js": {
+      "before_sha256": "e58e9cf3d9b55a31974a7dba105c55453e9c45c2050768afe9afdb45b3eda7f8",
+      "after_sha256": "5195079787aa8275db05d59c975e88ba4c5797994f53abdf7c070904ef1d63c3",
+      "hunks": [
+        {
+          "before_start": 46,
+          "before_end": 47,
+          "after_start": 46,
+          "after_end": 48,
+          "before": [
+            "     var el=detail(c.title || '参考内容',[para(c.body || '')]);\n"
+          ],
+          "after": [
+            "     // Only CW-09 opts into lazy material text; preserve other reference/history flows.\n",
+            "     var lazy=c.material_id==='CW-09',el=detail(c.title || '参考内容',lazy?[]:[para(c.body || '')]);\n"
+          ]
+        },
+        {
+          "before_start": 54,
+          "before_end": 55,
+          "after_start": 55,
+          "after_end": 60,
+          "before": [
+            "     },current);\n"
+          ],
+          "after": [
+            "     },function(){\n",
+            "       if(!current())return false;\n",
+            "       if(lazy){var body=el.children[1];UI.clear(body);body.appendChild(para(c.body || ''));}\n",
+            "       return true;\n",
+            "     });\n"
+          ]
+        }
+      ]
+    }
+  }
+}

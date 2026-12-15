@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-label="集合的交集、并集、补集韦恩图与连续区间数轴端点翻转示意">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .u-box { fill: #ffffff; stroke: #9bb8ae; stroke-width: 1.3; }
+      .u-box-shaded { fill: #cde5dc; stroke: #245f52; stroke-width: 1.4; }
+      .u-lbl { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #52605b; text-anchor: end; }
+      .set-base { fill: #f7faf8; stroke: #63716a; stroke-width: 1.5; }
+      .set-hole { fill: #fffefa; stroke: #63716a; stroke-width: 1.5; }
+      .set-ring { fill: none; stroke: #245f52; stroke-width: 1.7; }
+      .set-lbl { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 16px; font-weight: 700; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .sub-cap { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .axis-lbl { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #25302e; dominant-baseline: central; }
+      .axis-math { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14.5px; font-weight: 700; }
+      .tick-txt { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: 700; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .note-teal { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .note-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; }
+      .callout-box { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.3; }
+      .callout-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; }
+      .callout-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; text-anchor: middle; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <clipPath id="clip-inter-A">
+      <circle cx="110" cy="126" r="42"/>
+    </clipPath>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 Z" fill="#63716a"/>
+    </marker>
+    <marker id="arr-teal-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1.5 L 0 5 L 9 8.5 Z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-red-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 Z" fill="#b84a39"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="470" rx="10"/>
+
+  <!-- 卡片 1：交集 A ∩ B -->
+  <rect class="card" x="22" y="16" width="228" height="216" rx="10"/>
+  <rect class="hdr-pill" x="40" y="25" width="192" height="28" rx="14"/>
+  <text class="hdr-txt" x="136" y="39">交集 A ∩ B（且）</text>
+  <rect class="u-box" x="38" y="64" width="196" height="122" rx="8"/>
+  <text class="u-lbl" x="225" y="82">U</text>
+  <circle class="set-base" cx="110" cy="126" r="42"/>
+  <circle class="set-base" cx="162" cy="126" r="42"/>
+  <circle cx="162" cy="126" r="42" fill="#cde5dc" clip-path="url(#clip-inter-A)"/>
+  <circle class="set-ring" cx="110" cy="126" r="42"/>
+  <circle class="set-ring" cx="162" cy="126" r="42"/>
+  <text class="set-lbl" x="88" y="126">A</text>
+  <text class="set-lbl" x="184" y="126">B</text>
+  <text class="sub-cap" x="136" y="209">公共部分：x ∈ A 且 x ∈ B</text>
+
+  <!-- 卡片 2：并集 A ∪ B -->
+  <rect class="card" x="266" y="16" width="228" height="216" rx="10"/>
+  <rect class="hdr-pill" x="284" y="25" width="192" height="28" rx="14"/>
+  <text class="hdr-txt" x="380" y="39">并集 A ∪ B（或）</text>
+  <rect class="u-box" x="282" y="64" width="196" height="122" rx="8"/>
+  <text class="u-lbl" x="469" y="82">U</text>
+  <circle cx="354" cy="126" r="42" fill="#cde5dc"/>
+  <circle cx="406" cy="126" r="42" fill="#cde5dc"/>
+  <circle class="set-ring" cx="354" cy="126" r="42"/>
+  <circle class="set-ring" cx="406" cy="126" r="42"/>
+  <text class="set-lbl" x="332" y="126">A</text>
+  <text class="set-lbl" x="428" y="126">B</text>
+  <text class="sub-cap" x="380" y="209">全部覆盖：x ∈ A 或 x ∈ B</text>
+
+  <!-- 卡片 3：补集 ∁_U A -->
+  <rect class="card" x="510" y="16" width="228" height="216" rx="10"/>
+  <rect class="hdr-pill" x="528" y="25" width="192" height="28" rx="14"/>
+  <text class="hdr-txt" x="624" y="39">补集 ∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">A</tspan>（非）</text>
+  <rect class="u-box-shaded" x="526" y="64" width="196" height="122" rx="8"/>
+  <text class="u-lbl" x="713" y="82">U</text>
+  <circle class="set-hole" cx="624" cy="126" r="40"/>
+  <text class="set-lbl" x="624" y="126">A</text>
+  <text class="sub-cap" x="624" y="209">全集余部：x ∈ U 且 x ∉ A</text>
+
+  <!-- 下半部分：数轴区间与取补端点翻转 -->
+  <rect class="card" x="22" y="244" width="716" height="172" rx="10"/>
+  <rect class="hdr-pill" x="36" y="254" width="336" height="28" rx="14"/>
+  <text class="hdr-txt" x="204" y="268">连续实数区间数轴：端点开闭与取补翻转</text>
+
+  <!-- 原集合数轴 A = (-∞, 2] -->
+  <text class="axis-lbl" x="38" y="314" fill="#245f52">原集 <tspan class="axis-math" fill="#245f52">A = (−∞, 2]</tspan></text>
+  <rect x="234" y="303" width="170" height="11" fill="#edf5f1"/>
+  <line x1="226" y1="314" x2="536" y2="314" stroke="#8aa39a" stroke-width="1.6" marker-end="url(#arr-axis)"/>
+  <line x1="404" y1="314" x2="234" y2="314" stroke="#245f52" stroke-width="4" marker-end="url(#arr-teal-l)"/>
+  <line x1="306" y1="309" x2="306" y2="319" stroke="#63716a" stroke-width="1.4"/>
+  <line x1="496" y1="309" x2="496" y2="319" stroke="#63716a" stroke-width="1.4"/>
+  <circle cx="404" cy="314" r="6" fill="#245f52"/>
+  <text class="note-teal" x="404" y="294">实心 ● 包含 2</text>
+
+  <!-- 垂直虚线对齐 x=2，中间用白底标出刻度 0, 2, 4 -->
+  <line x1="404" y1="322" x2="404" y2="366" stroke="#b84a39" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <rect x="394" y="335" width="20" height="18" rx="4" fill="#ffffff"/>
+  <text class="tick-txt" x="306" y="344">0</text>
+  <text class="tick-txt" x="404" y="344">2</text>
+  <text class="tick-txt" x="496" y="344">4</text>
+
+  <!-- 补集数轴 ∁_U A = (2, +∞) -->
+  <text class="axis-lbl" x="38" y="374" fill="#b84a39">补集 <tspan class="axis-math" fill="#b84a39">∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">A</tspan> = (2, +∞)</tspan></text>
+  <rect x="404" y="363" width="124" height="11" fill="#fdf1ef"/>
+  <line x1="226" y1="374" x2="536" y2="374" stroke="#8aa39a" stroke-width="1.6" marker-end="url(#arr-axis)"/>
+  <line x1="404" y1="374" x2="528" y2="374" stroke="#b84a39" stroke-width="4" marker-end="url(#arr-red-r)"/>
+  <line x1="306" y1="369" x2="306" y2="379" stroke="#63716a" stroke-width="1.4"/>
+  <line x1="496" y1="369" x2="496" y2="379" stroke="#63716a" stroke-width="1.4"/>
+  <circle cx="404" cy="374" r="6" fill="#fffefa" stroke="#b84a39" stroke-width="2.4"/>
+  <text class="note-red" x="404" y="400">空心 ○ 剔除 2</text>
+
+  <!-- 右侧端点翻转规律盒 -->
+  <rect class="callout-box" x="548" y="256" width="176" height="148" rx="8"/>
+  <text class="callout-title" x="636" y="280">端点翻转规律</text>
+  <text class="callout-txt" x="636" y="310">原含端点（● 闭）</text>
+  <text class="callout-txt" x="636" y="336" fill="#b84a39" font-weight="700">↓ 取补必剔除（○ 开）</text>
+  <text class="callout-txt" x="636" y="362">原不含则补必含</text>
+  <text class="callout-txt" x="636" y="388" fill="#245f52" font-weight="700">端点开闭严格反转</text>
+
+  <!-- 底部图例带 -->
+  <rect class="foot-bar" x="22" y="426" width="716" height="32" rx="8"/>
+  <rect x="36" y="435" width="14" height="14" rx="3" fill="#cde5dc" stroke="#245f52" stroke-width="1.2"/>
+  <text class="foot-txt" x="56" y="442">运算结果</text>
+  <circle cx="130" cy="442" r="5" fill="#245f52"/>
+  <text class="foot-txt" x="141" y="442">含端点</text>
+  <circle cx="202" cy="442" r="5" fill="#fffefa" stroke="#b84a39" stroke-width="2"/>
+  <text class="foot-txt" x="213" y="442">不含端点</text>
+  <text class="foot-txt" x="286" y="442">记忆：<tspan class="foot-em">交找公共、并找覆盖、补取余部并反转端点</tspan></text>
+</svg>

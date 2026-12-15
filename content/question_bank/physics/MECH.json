@@ -1,0 +1,96 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "MECH",
+  "module_name": "力学",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-PHY-MECH-ORIG01",
+      "knowledge_id": "PHY-MECH-0040",
+      "chapter": "力学",
+      "section": "动量",
+      "subject": "physics",
+      "type": "open",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（福建平潭外海 16MW 超大风机微元动量建模）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "平潭海上风电",
+        "动量微元",
+        "跨模块融合",
+        "一题多解",
+        "分层Rubric"
+      ],
+      "stem": "我国在福建平潭海域成功并网发电了全球首台 16 兆瓦（16 MW）超大容量海上风力发电机组。该机组叶轮扫掠面积为 $S = 5 \\times 10^4\\text{ m}^2$。现建立风穿过风机叶轮的简化流管物理模型：设海面水平平直风速为 $v = 12\\text{ m/s}$，空气密度 $\\rho = 1.2\\text{ kg/m}^3$。风垂直吹向叶轮平面，穿过叶轮后速度衰减为 $\\alpha v$，其中流速衰减比 $\\alpha = \\frac{1}{3}$。已知流经叶轮处的平均等效流速满足贝兹定律推论 $\\bar{v} = \\frac{v + \\alpha v}{2}$。风穿过叶轮前后压强变化忽略不计。\n(1) 试建立空气流管微元模型，推导叶轮受到的水平推力 $F$ 与 $S, \\rho, v, \\alpha$ 的符号关系式，并计算推力 $F$ 的具体数值；\n(2) 试推导风机叶轮从空气动能流中提取的机械功率 $P_{\\text{mech}}$ 表达式；\n(3) 若风机机电转化效率为 $\\eta = 0.45$，求该机组的实际输出电功率 $P_{\\text{elec}}$（以兆瓦 MW 为单位输出）。",
+      "answer": "(1) F = 1/2 * rho * S * v^2 * (1 - alpha^2) = 3.84 * 10^6 N; (2) P_mech = 1/4 * rho * S * v^3 * (1 + alpha) * (1 - alpha^2); (3) P_elec = 13.824 MW",
+      "thinking": {
+        "breakthrough": "流体持续作用问题核心在于取微元时间 $\\Delta t$ 内流经叶轮的空气质量 $\\Delta m = \\rho S \\bar{v} \\Delta t$。对该微元应用动量定理 $F \\Delta t = \\Delta m (v - \\alpha v)$ 即可求得推力；由动能损失率即可求得机械功率。",
+        "pitfall": "误将微元流速写成未减速时的上游风速 $\\rho S v \\Delta t$，导致推力与功率计算结果偏大。"
+      },
+      "analysis": [
+        "第一步（流体微元质量与推力推导）：在微小时间 $\\Delta t$ 内，穿过面积为 $S$ 的叶轮的空气柱长度为 $\\bar{v} \\Delta t$。因此流经叶轮的微元空气质量为 $\\Delta m = \\rho S \\bar{v} \\Delta t = \\rho S \\left(\\frac{1 + \\alpha}{2} v\\right) \\Delta t$。这部分空气在穿过前后速度由 $v$ 变为 $\\alpha v$，由动量定理，叶轮对空气的作用力大小满足 $F' \\Delta t = \\Delta m (v - \\alpha v) = \\rho S \\frac{1+\\alpha}{2} v \\Delta t \\cdot v(1-\\alpha) = \\frac{1}{2} \\rho S v^2 (1 - \\alpha^2) \\Delta t$。根据牛顿第三定律，空气对叶轮的反作用推力为 $F = F' = \\frac{1}{2} \\rho S v^2 (1 - \\alpha^2)$。代入数据：$F = \\frac{1}{2} \\times 1.2 \\times (5 \\times 10^4) \\times 12^2 \\times \\left(1 - \\frac{1}{9}\\right) = 30000 \\times 144 \\times \\frac{8}{9} = 3.84 \\times 10^6\\text{ N}$。",
+        "第二步（机械功率表达式推导）：微元空气穿过叶轮前后的动能减少量为 $\\Delta E_k = \\frac{1}{2} \\Delta m v^2 - \\frac{1}{2} \\Delta m (\\alpha v)^2 = \\frac{1}{2} \\Delta m v^2 (1 - \\alpha^2)$。叶轮提取的机械功率即为动能流的损失率：$P_{\\text{mech}} = \\frac{\\Delta E_k}{\\Delta t} = \\frac{1}{2} \\left(\\frac{\\Delta m}{\\Delta t}\\right) v^2 (1 - \\alpha^2) = \\frac{1}{2} \\left[\\rho S \\frac{1+\\alpha}{2} v\\right] v^2 (1 - \\alpha^2) = \\frac{1}{4} \\rho S v^3 (1 + \\alpha)(1 - \\alpha^2)$。",
+        "第三步（输出电功率计算）：代入数据计算机械功率：$P_{\\text{mech}} = \\frac{1}{4} \\times 1.2 \\times (5 \\times 10^4) \\times 12^3 \\times \\left(1 + \\frac{1}{3}\\right) \\times \\left(1 - \\frac{1}{9}\\right) = 1.5 \\times 10^4 \\times 1728 \\times \\frac{4}{3} \\times \\frac{8}{9} = 3.072 \\times 10^7\\text{ W} = 30.72\\text{ MW}$。实际输出电功率 $P_{\\text{elec}} = P_{\\text{mech}} \\times \\eta = 30.72\\text{ MW} \\times 0.45 = 13.824\\text{ MW}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：动量定理与动能流微元法（规范物理通法）",
+          "steps": [
+            "取时间微元 $\\Delta t$，建立平均等效流速 $\\bar{v} = \\frac{1+\\alpha}{2}v$；",
+            "列出动量定理 $F \\Delta t = \\Delta m (v - \\alpha v)$ 导出推力 $F = \\frac{1}{2} \\rho S v^2 (1 - \\alpha^2)$；",
+            "根据 $P_{\\text{mech}} = \\Delta E_k / \\Delta t$ 导出机械功率并结合 $\\eta$ 计算输出电功率。"
+          ],
+          "advantage": "推导严格符合流体力学微元定理，物理图景坚实透明。"
+        },
+        {
+          "name": "解法二：功率做功法（多思少算）",
+          "steps": [
+            "已知叶轮受到的平均阻力为 $F$，风在叶轮截面处的流动速度为 $\\bar{v}$；",
+            "根据力做功功率公式直接列出：$P_{\\text{mech}} = F \\cdot \\bar{v}$；",
+            "代入 $F = \\frac{1}{2}\\rho S v^2(1-\\alpha^2)$ 与 $\\bar{v} = \\frac{1+\\alpha}{2}v$，两项相乘瞬间得到 $P_{\\text{mech}} = \\frac{1}{4}\\rho S v^3(1+\\alpha)(1-\\alpha^2)$。"
+          ],
+          "advantage": "将繁重的动能差微元消元简化为一步乘法 $P = F\\bar{v}$，减少一半推演量。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "正确写出空气微元质量关系式 Δm = rho * S * v_bar * Δt 并应用动量定理导出 F 表达式",
+          "score": 4
+        },
+        {
+          "point": "代入数据准确算出推力 F = 3.84 * 10^6 N",
+          "score": 2
+        },
+        {
+          "point": "正确导出机械功率 P_mech 表达式并算出 P_mech = 30.72 MW",
+          "score": 3
+        },
+        {
+          "point": "结合机电效率 eta=0.45 准确求出输出电功率 P_elec = 13.824 MW",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "options": [],
+      "secondary_ids": [
+        "PHY-MECH-0031",
+        "PHY-BASE-0003"
+      ]
+    }
+  ]
+}

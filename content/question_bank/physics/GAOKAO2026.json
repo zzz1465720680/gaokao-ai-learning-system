@@ -1,0 +1,2067 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "GAOKAO2026",
+  "module_name": "2026 福建高考物理",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-PHY-2026-01",
+      "subject": "physics",
+      "type": "mcq",
+      "stem": "我国科学家在钍基熔盐堆中成功实现了钍—铀核燃料循环，该成果入选“2025年度中国科学十大进展”。循环涉及的核反应方程包含：\n①23290Th ＋ X →23390Th\n②23390Th →23391Pa ＋ Y ＋ ν̄e\n③23391Pa →23392U ＋ Y ＋ ν̄e\n其中 ν̄e是质量可忽略不计的中性粒子，则",
+      "options": [
+        "X 是0−1e",
+        "Y 是10n",
+        "方程②属于 α 衰变",
+        "方程③属于 β 衰变"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第1题",
+      "knowledge_id": "PHY-MOD-0010",
+      "secondary_ids": [
+        "PHY-MOD-0009"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "先把三个方程逐个用质量数守恒、电荷数守恒把未知粒子的质量数 A 与电荷数 Z 定出来，再按“核电荷数增 1 即为 β 衰变”判断类型。",
+        "pitfall": "②③ 两式都含中性反中微子 ν̄e，它不带电、质量可忽略；若把它当成电子或整个漏掉，就会把 Y 误判成中子而错选 B。"
+      },
+      "analysis": [
+        "方程①：质量数 232＝233＋A(X)，电荷数 90＝90＋Z(X)，得 A(X)＝1、Z(X)＝0，X 是中子 10n；选项 A 说 X 是 0−1e，错。",
+        "方程②：质量数 233＝233＋A(Y)＋0，电荷数 90＝91＋Z(Y)＋0，得 A(Y)＝0、Z(Y)＝−1，Y 是电子 0−1e，不是中子，B 错；该方程核电荷数由 90 增至 91，属 β 衰变，C 错。",
+        "方程③：电荷数 91＝92＋Z(Y)＋0，得 Z(Y)＝−1，Y 仍是电子，核电荷数由 91 增至 92，属 β 衰变，D 对。故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-02",
+      "subject": "physics",
+      "type": "mcq",
+      "stem": "反射飞行时间质谱仪的核心部件中存在真空无场漂移区和匀强电场反射区，竖直剖面如图所示。某次调试过程中，比荷（电荷量与质量之比）均为 k 的离子 a、b 分别以不同速率 va、vb从入口 O 点入射，入射方向与水平方向的夹角均为 θ，经漂移区进入反射区后，在水平向右的电场作用下返回漂移区，最终到达 O 点正上方的探测屏。已知漂移区长度为 L，离子运动轨迹处于与电场方向平行的竖直面内，重力不计。要使离子 a、b 从 O 点到探测屏的飞行时间相等，反射区电场强度大小 E 应调为",
+      "options": [
+        "vavbcosθ/(kL)",
+        "2vavbcosθ/(kL)",
+        "vavbcos²θ/(kL)",
+        "2vavbcos²θ/(kL)"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "4",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第4题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-02-fig1.webp",
+          "title": "原卷第4题配图",
+          "caption": "反射飞行时间质谱仪竖直剖面：左侧为匀强电场反射区（电场方向水平向右），右侧为长 L 的真空无场漂移区，右端为探测屏，离子从右下角入口 O 以与水平方向夹角 θ 射入。",
+          "source": "2026年福建省普通高考物理第4题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-03.webp"
+        }
+      ],
+      "knowledge_id": "PHY-EM-0033",
+      "secondary_ids": [
+        "PHY-EM-0013",
+        "PHY-MECH-0017"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "thinking": {
+        "breakthrough": "把 O 点到探测屏的飞行时间拆成“漂移区往返匀速”和“反射区往返匀变速”两段，两段都只由水平分速度 v cosθ 决定，直接写出总时间再令两离子相等。",
+        "pitfall": "反射区里被电场改变的只是水平分速度 v cosθ，不是合速度 v；若拿 v 去算减速时间，会多出 1/cosθ 因子而误选 D。"
+      },
+      "analysis": [
+        "离子在真空无场漂移区内不受力，做匀速直线运动，水平分速度恒为 v cosθ；漂移区长度 L，进出共走 2L，用时 t₁＝2L/(v cosθ)。",
+        "进入反射区后，水平方向受电场力 qE 作用做匀变速运动，加速度大小 a＝qE/m＝kE；水平分速度由 v cosθ 减到 0 再反向增到 v cosθ，用时 t₂＝2v cosθ/(kE)。",
+        "总时间 t＝t₁＋t₂＝2L/(v cosθ)＋2v cosθ/(kE)。令 a、b 两离子总时间相等并消去公共因子：L(1/va−1/vb)＝(cos²θ/(kE))(vb−va)，化简得 E＝vavb cos²θ/(kL)，选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": false,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-03",
+      "subject": "physics",
+      "type": "multi_mcq",
+      "stem": "1970年，我国第一颗人造卫星“东方红一号”成功进入绕地椭圆轨道，轨道半长轴约为 7.8×10³ km。在稀薄大气阻力影响下，卫星运行轨道半长轴缓慢减小，2026年其值约为 7.6×10³ km。如图，1970年和2026年的轨道分别记为轨道Ⅰ和Ⅱ，且视作稳定运行轨道。忽略卫星质量变化，则卫星",
+      "options": [
+        "在轨道Ⅰ上的机械能比在轨道Ⅱ上的大",
+        "在轨道Ⅰ、Ⅱ上的机械能变化量等于在两轨道远地点动能的变化量",
+        "在轨道Ⅰ、Ⅱ上运行的周期之比约为 393/2∶383/2",
+        "在轨道Ⅰ、Ⅱ上远地点的加速度大小之比约为 39²∶38²"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "AC",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "6",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第6题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-03-fig1.webp",
+          "title": "原卷第6题配图",
+          "caption": "地球与卫星轨道示意图：外侧椭圆轨道为1970年的轨道Ⅰ，内侧为2026年的轨道Ⅱ，卫星沿轨道绕地球运行。",
+          "source": "2026年福建省普通高考物理第6题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-05.webp"
+        }
+      ],
+      "knowledge_id": "PHY-MECH-0029",
+      "secondary_ids": [
+        "PHY-MECH-0027",
+        "PHY-MECH-0026"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "thinking": {
+        "breakthrough": "半长轴减小即机械能减小（阻力做负功）；周期由开普勒第三定律 T∝a 的 3/2 次方给出，远地点加速度只看 a＝GM/r²。",
+        "pitfall": "C、D 的指数最容易对调：周期是 a 的 3/2 次方，加速度是 a 的 −2 次方（在分母上），D 给的正是倒数关系。"
+      },
+      "analysis": [
+        "稀薄大气阻力对卫星做负功，机械能不断减小；轨道Ⅱ的半长轴小于轨道Ⅰ，故轨道Ⅰ上的机械能比轨道Ⅱ上的大，A 对。",
+        "机械能的变化量等于阻力做的功，并不等于“两轨道远地点动能的变化量”——从轨道Ⅰ到轨道Ⅱ，远地点的势能与动能同时改变，B 错。",
+        "由开普勒第三定律 T∝a 的 3/2 次方，a₁:a₂＝7.8×10³:7.6×10³＝39:38，故 T₁:T₂＝39 的 3/2 次方:38 的 3/2 次方，C 对。",
+        "远地点加速度由 a＝GM/r² 决定；两轨道远地点到地心距离之比约 39:38，故加速度大小之比约 38²:39²，而 D 给的是 39²:38²（倒数），D 错。故选 AC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-04",
+      "subject": "physics",
+      "type": "fill",
+      "stem": "如图，长方形 ABCD 的四个顶点固定有电荷量均为 Q 的点电荷，其中 A、C 点上的点电荷带负电，B、D 点上的点电荷带正电。AB 和 BC 的长度分别为 2a 和 √3a。O 为长方形中心，长为 2a 的线段 OP 与长方形所在平面垂直，M 为 AB 边中点。将一电荷量为 q（q>0）的点电荷从 P 点移到 M 点，电场力对该点电荷所做的功为______（填“大于零”“等于零”或“小于零”），该点电荷在 M 点所受电场力大小为______。（静电力常量为 k）",
+      "options": [],
+      "option_ids": [],
+      "answer": "等于零；7kqQ/(4a²)",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第10题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-04-fig1.webp",
+          "title": "原卷第10题配图",
+          "caption": "长方形 ABCD 顶点固定点电荷的立体示意图：A、C 处为负电荷，B、D 处为正电荷，O 为长方形中心，OP 垂直于长方形所在平面，M 为 AB 边中点。",
+          "source": "2026年福建省普通高考物理第10题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-09.webp"
+        }
+      ],
+      "knowledge_id": "PHY-EM-0003",
+      "secondary_ids": [
+        "PHY-EM-0005"
+      ],
+      "difficulty": "hard",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "先比电势：P 到四个顶点等距、四电荷两正两负，电势代数和为零；M 点同样两两相消为零，故电场力做功为零。再在 M 点按矢量叠加求合场强。",
+        "pitfall": "M 点求场强时，C、D 到 M 的距离是 2a 而非 √3a，其沿水平方向的分量还要乘 1/2；此外 C、D 的贡献方向与 A、B 的相反，应当相减而不是相加。"
+      },
+      "analysis": [
+        "P 点在过长方形中心 O 且垂直于长方形平面的直线上，到 A、B、C、D 四个顶点的距离相等，记为 r。四电荷两正两负，P 点电势 φP＝kQ/r＋kQ/r−kQ/r−kQ/r＝0。",
+        "M 为 AB 中点：MA＝MB＝a，MC＝MD＝√(a²＋(√3a)²)＝2a，故 φM＝k(−Q)/a＋kQ/a＋k(−Q)/(2a)＋kQ/(2a)＝0。于是 φP＝φM，把 q 从 P 移到 M 电场力做功 W＝q(φP−φM)＝0，第一空填“等于零”。",
+        "求 M 点场强：A（负）、B（正）在 M 点的场强方向相同（均由 B 指向 A），大小均为 kQ/a²，合成为 2kQ/a²，方向由 B 指向 A。",
+        "C（负）、D（正）到 M 的距离均为 2a，各自场强大小为 kQ/(4a²)；垂直于 MB 的分量互相抵消，沿 MB 方向的分量各为 kQ/(4a²)×1/2，合成为 kQ/(4a²)，方向由 A 指向 B，与前者相反。",
+        "故 M 点合场强大小 E＝2kQ/a²−kQ/(4a²)＝7kQ/(4a²)，点电荷 q 所受电场力 F＝qE＝7kqQ/(4a²)，第二空填“7kqQ/(4a²)”。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-05",
+      "subject": "physics",
+      "type": "fill",
+      "stem": "如图，两端开口、粗细均匀的 U 形玻璃管竖直放置，两侧分别与装有一定质量理想气体的气瓶甲、乙相连，构成一个密闭系统。初始时，U 形管两侧液面高度相同，瓶内气体压强均为 p₀、温度均为 T₀。将甲瓶浸入热水，乙瓶仍保持原温度，稳定后 U 形管两侧液面高度差为 h（液体未溢出），则______（填“甲”或“乙”）内气体的温度较高，两气瓶内气体的温度差绝对值为______。已知重力加速度大小为 g，液体密度为 ρ 且保持不变。",
+      "options": [],
+      "option_ids": [],
+      "answer": "甲；ρghT₀/p₀",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "11",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第11题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-05-fig1.webp",
+          "title": "原卷第11题配图",
+          "caption": "U 形玻璃管两侧分别与气瓶甲、乙相连构成密闭系统，管内液体在两侧形成高度差 h。",
+          "source": "2026年福建省普通高考物理第11题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-10.webp"
+        }
+      ],
+      "knowledge_id": "PHY-THERM-0012",
+      "secondary_ids": [
+        "PHY-THERM-0009"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "两瓶气体体积不变，是等容过程：温度升高则压强增大；稳定时两瓶的压强差由 U 形管两侧液柱高度差 h 提供，|Δp|＝ρgh，再用 Δp/ΔT＝p₀/T₀ 换算温度差。",
+        "pitfall": "容易把 h 直接当成温度差的量度，漏掉 T₀/p₀ 这个比例；也容易把 ρgh 误当成某一瓶的压强，而它只是两瓶的压强差。"
+      },
+      "analysis": [
+        "甲瓶浸入热水后温度升高，瓶内气体体积不变、压强增大，把 U 形管中的液体压向乙瓶一侧，故甲瓶内气体温度较高，第一空填“甲”。",
+        "稳定后两瓶气体的压强差等于液柱高度差产生的压强：p甲−p乙＝ρgh。",
+        "两瓶气体体积始终不变，均可按等容变化处理：Δp＝(p₀/T₀)ΔT，故温度差绝对值 ΔT＝T₀Δp/p₀＝ρghT₀/p₀，第二空填“ρghT₀/p₀”。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-06",
+      "subject": "physics",
+      "type": "mcq",
+      "stem": "在一均匀介质中，位于 x＝0 和 x＝10 m 处的两个波源 P 和 Q 沿 y 轴方向振动，形成了两列相向传播的简谐横波，波速均为 2 m/s。t＝0 时，两列波分别传播至 x＝4 m 和 x＝6 m 处，波形图如图所示。则",
+      "options": [
+        "两列波的周期不同",
+        "t＝0 时，x＝2 m 处质点振动方向沿 y 轴正方向",
+        "t＝1 s 时，两列波开始相遇",
+        "从 t＝0 到 t＝1 s，x＝8 m 处质点沿 x 轴负方向移动了 2 m"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第2题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-06-fig1.webp",
+          "title": "原卷第2题配图",
+          "caption": "t＝0 时两列相向传播的简谐横波波形图：波源 P 在 x＝0、Q 在 x＝10 m 处，两列波分别传播至 x＝4 m 和 x＝6 m 处。",
+          "source": "2026年福建省普通高考物理第2题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-01.webp"
+        }
+      ],
+      "knowledge_id": "PHY-WAVE-0008",
+      "secondary_ids": [
+        "PHY-WAVE-0009",
+        "PHY-WAVE-0007"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "先数波形：0—4 m 与 6—10 m 各是一个完整波形，两列波波长都是 4 m，再用 T＝λ/v 统一周期；判断质点振动方向时让波形沿传播方向平移，看该点下一时刻的位移。",
+        "pitfall": "把波的传播方向当成质点振动方向而误选 D；只看波前位置不数波长就判不了 A；算相遇时间时用单列波速 2 m/s 而不是相对速率 4 m/s，会把 0.5 s 误算成 1 s。"
+      },
+      "analysis": [
+        "由题图，t＝0 时波源 P 一侧的波前到达 x＝4 m，0—4 m 之间正好是一个完整波形（x＝0 处位移为零、x＝1 m 处为波峰、x＝3 m 处为波谷），故 λ＝4 m；Q 一侧 6—10 m 之间同样是一个完整波形，波长也是 4 m。",
+        "两列波在同一均匀介质中传播，波速均为 v＝2 m/s，由 T＝λ/v 得两列波的周期都是 2 s，周期相同，A 错。",
+        "t＝0 时两列波的波前分别在 x＝4 m 与 x＝6 m，相距 2 m，相向传播的相对速率为 4 m/s，相遇所需时间 t＝2 m÷4 m/s＝0.5 s，即 t＝0.5 s 时开始相遇，C 错。",
+        "x＝2 m 处是 P 波由波峰（x＝1 m）过渡到波谷（x＝3 m）的零点，P 波沿 x 轴正方向传播，其左侧邻近点的位移为正，波形右移使该点位移由零变正，故该点振动方向沿 y 轴正方向，B 对。",
+        "机械波传播的是振动形式与能量，介质质点只在平衡位置附近振动、不随波沿 x 轴迁移，D 错。故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-07",
+      "subject": "physics",
+      "type": "multi_mcq",
+      "stem": "高速运行的磁悬浮列车利用空气阻力进行制动。在某次测试中，关闭动力后，列车在水平直轨道上受阻力 f 作用做减速运动，f 随时间 t 的变化关系如图所示。则列车在 0—200 s 内",
+      "options": [
+        "做匀减速直线运动",
+        "加速度大小随时间不断减小",
+        "所受阻力 f 的功率随时间不断增大",
+        "所受阻力 f 的功率随时间不断减小"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BD",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第5题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-07-fig1.webp",
+          "title": "原卷第5题配图",
+          "caption": "磁悬浮列车制动时阻力 f 随时间 t 变化的曲线图：0—200 s 内阻力由约 20×10⁴ N 单调减小。",
+          "source": "2026年福建省普通高考物理第5题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-04.webp"
+        }
+      ],
+      "knowledge_id": "PHY-MECH-0032",
+      "secondary_ids": [
+        "PHY-MECH-0013"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "图像只给一个信息：阻力 f 随时间单调减小。加速度由 a＝f/m 决定，功率由 P＝fv 决定，两问都化归为判断增减趋势。",
+        "pitfall": "把“阻力减小”误当成加速度不变而选 A；判断功率时只看 f 减小却漏掉 v 也在减小，或误以为速度减小功率反而增大。"
+      },
+      "analysis": [
+        "由 f–t 图像，0—200 s 内阻力 f 由约 20×10⁴ N 单调减小到约 2×10⁴ N，不是恒定值。",
+        "由牛顿第二定律 a＝f/m，列车质量不变，f 不断减小则加速度大小不断减小，列车做加速度逐渐减小的减速运动而不是匀减速直线运动，A 错、B 对。",
+        "阻力的功率 P＝fv：f 随时间不断减小，列车又在减速使 v 也不断减小，两个因子同时减小，故 P 随时间不断减小，C 错、D 对。故选 BD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-08",
+      "subject": "physics",
+      "type": "fill",
+      "stem": "空气中，两块相同的平行玻璃板Ⅰ和Ⅱ镜像对称放置于水平底座上，玻璃板与底座的夹角均为 θ（θ<90°），如图所示。一束绿光水平射入玻璃板Ⅰ，入射光的延长线如图中虚线所示，则从玻璃板Ⅰ出射的光将出现在虚线______（填“上方”或“下方”），从玻璃板Ⅱ出射的光______（填“会”或“不会”）与虚线重合。（不考虑反射）",
+      "options": [],
+      "option_ids": [],
+      "answer": "上方；会",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "9",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第9题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-08-fig1.webp",
+          "title": "原卷第9题配图",
+          "caption": "两块相同的平行玻璃板Ⅰ、Ⅱ镜像对称放在水平底座上，与底座夹角均为 θ；一束绿光水平射入玻璃板Ⅰ，虚线为入射光的延长线。",
+          "source": "2026年福建省普通高考物理第9题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-08.webp"
+        }
+      ],
+      "knowledge_id": "PHY-OPT-0004",
+      "secondary_ids": [
+        "PHY-OPT-0002"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "抓住平行玻璃板只改变光线位置、不改变方向：单板侧移的方向看板面朝哪边倾斜，双板则用镜像对称判断两次侧移能否抵消。",
+        "pitfall": "以为折射一定让光线向下偏；实际上出射光线与入射光线平行、只是整体平移，方向由板面倾斜决定。第二空也容易误判为出射方向被改变而不与虚线重合。"
+      },
+      "analysis": [
+        "由题图，两块平行玻璃板下端靠近底座中部、上端向外分开，Ⅰ 板的上端向左倾斜；绿光水平射入 Ⅰ 板后，在前、后两个平行界面上各发生一次折射。",
+        "平行玻璃板两侧介质相同，出射光线与入射光线平行，只发生侧移：设入射角为 i、折射角为 r，侧移量 Δ＝d·sin(i−r)/cos r，方向偏向板面倾斜的一侧。Ⅰ 板沿光线前进方向向上倾斜，光线在板内偏折后出射点高于入射光的延长线，第一空填“上方”。",
+        "Ⅱ 板与 Ⅰ 板关于竖直方向镜像对称，光线穿过 Ⅱ 板产生的侧移与穿过 Ⅰ 板的侧移大小相等、方向相反，两次平移恰好抵消，出射光线回到虚线上，第二空填“会”。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-09",
+      "subject": "physics",
+      "type": "mcq",
+      "stem": "我国航空母舰“福建舰”的电磁弹射系统装配有直线电机。如图，电机水平轨道两侧对称平行固定有多组相同线圈。P 点为过轨道中轴线的竖直线上一点，在相邻线圈组 aa′ 和 bb′ 中通有图示方向、大小分别为 2I 和 I 的电流时，两组线圈在 P 点产生的磁场的方向为",
+      "options": [
+        "沿图中①方向",
+        "沿图中②方向",
+        "沿图中③方向",
+        "沿图中④方向"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第3题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-09-fig1.webp",
+          "title": "原卷第3题配图",
+          "caption": "直线电机线圈与待选磁场方向示意图：水平轨道两侧对称平行固定多组相同线圈，上方相邻线圈组 aa′（左右各一只，均通 2I）与下方线圈组 bb′（均通 I）以虚线轴线和⋮表示沿轨道重复；P 点在过轨道中轴线的竖直线上、与 aa′ 组等高，图中①向上、②向左、③向下、④向右为四个待选磁场方向。",
+          "source": "2026年福建省普通高考物理第3题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-02.webp"
+        }
+      ],
+      "knowledge_id": "PHY-EM-0027",
+      "secondary_ids": [
+        "PHY-BASE-0002",
+        "PHY-EM-0028"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "thinking": {
+        "breakthrough": "先用安培定则（右手螺旋定则）定出每只线圈管内磁场的方向，再回到 P 点做矢量叠加：P 在过轨道中轴线的竖直线上、与上方线圈组 aa′ 等高，正处在该组两只线圈的轴线之间，两者的水平磁场同向叠加；下方 bb′ 组左右对称，竖直分量互相抵消。",
+        "pitfall": "①③ 是竖直方向，最容易因为“线圈上下排列”就把两组磁场往竖直方向叠而错选 ① 或 ③；另一个坑是把螺线管的绕向（或电流方向）判反，把水平磁场判成相反方向的 ④。2I 与 I 只差在大小，只影响合磁场强弱，不改变方向。"
+      },
+      "analysis": [
+        "读图定位：每组线圈由轨道两侧对称放置的两只相同线圈组成——aa′ 是上方一组（两只都通 2I），bb′ 是下方一组（两只都通 I），⋮ 表示沿轨道还有多组相同线圈。P 点在过轨道中轴线的竖直线上，与 aa′ 组等高，到左右两只线圈的距离相等。",
+        "用安培定则判断通电螺线管的磁场：右手握住线圈、四指沿电流环绕方向弯曲，拇指指向管内磁场方向（即 N 极那一端）；线圈轴线及其延长线上的磁场沿轴线方向。每组线圈左右对称地分居轨道两侧，竖直分量成对相消，故每组线圈在 P 点的合磁场只剩水平分量。",
+        "对 aa′ 组（2I）：左右两只线圈形状与绕向相同、电流方向也相同，由安培定则它们的管内磁场指向同一绝对方向；P 点正处在这两只线圈的轴线之间，两者在 P 点的磁场都沿轴线方向、同向叠加（P 在轴线上，没有竖直分量），结合图中绕向判得合成后沿图中 ② 方向（水平向左）。",
+        "对 bb′ 组（I）：两只线圈与 aa′ 组相同、电流同为图示方向，它在 P 点产生的磁场同样沿 ② 方向，只是电流由 2I 减为 I、磁场较弱；该组左右两只线圈关于过轨道中轴线的竖直线对称，磁场的竖直分量大小相等、方向相反而抵消，只剩水平分量。",
+        "两组水平磁场同向叠加，P 点合磁场沿 ② 方向，故选 B。（电流 2I 与 I 只影响合磁场的强弱；若把螺线管的绕向判反，就会把方向判成 ④；若把线圈的上下排列误当成磁场方向，就会误选 ① 或 ③。）"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-10",
+      "subject": "physics",
+      "type": "fill",
+      "stem": "某小组利用如图(a)所示的实验装置验证动量定理。所用器材有：气垫导轨、光电门、安装有遮光板的滑块、游标卡尺等。\n（1）将气垫导轨的一端用垫块垫高。测得两光电门中心距离 l 为 50.00 cm，两光电门处轨道的高度差 h 为 8.00 cm，滑块（含遮光板）质量 m 为 200.0 g；用游标卡尺测量遮光板宽度 d，示数如图(b)所示，读出 d＝______mm。\n（2）将滑块移至位置 O，由静止释放，测出遮光板通过光电门1、2的遮光时间以及通过两光电门的时间间隔，重复多次测量，算出它们的平均值 Δt₁、Δt₂、t 分别为 10.00 ms、6.25 ms、390.00 ms。\n（3）基于所测数据，并利用动量变化量大小的表达式 Δp＝______（用 m、d、Δt₁、Δt₂ 表示），可算出 Δp＝______kg·m/s（结果保留3位有效数字）。\n（4）重力加速度大小取 9.80 m/s²，根据测量数据，计算可得滑块从光电门1运动到光电门2过程中合外力冲量大小 I＝0.122 N·s。由此可得，在误差允许范围内，物体所受合外力冲量大小等于动量变化量大小。\n（5）关于本实验，下列说法正确的是______。（单选，填正确答案标号）\nA．垫高导轨的目的是为了平衡滑块所受的阻力\nB．若选用宽度为 d/2 的遮光板，瞬时速率测量值会更准确\nC．若滑块从不同位置静止释放，测得的遮光时间不变",
+      "options": [],
+      "option_ids": [],
+      "answer": "（1）10.0 mm；（3）Δp＝md(1/Δt₂−1/Δt₁)，0.120 kg·m/s；（5）B",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "12",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "origin": "sourced",
+      "source": "2026年福建省普通高考物理第12题",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-10-fig1.webp",
+          "title": "原卷第12题配图（图(a) 实验装置、图(b) 游标卡尺示数）",
+          "caption": "验证动量定理的实验器材与读数：左为图(a)——一端垫高的气垫导轨上装有遮光板的滑块、光电门1 与光电门2（两光电门中心距离 l）、垫块与水平桌面；右为图(b)——10 分度游标卡尺测遮光板宽度 d 的示数，主尺读数为 10 mm、游标零刻线与主尺刻线对齐。",
+          "source": "2026年福建省普通高考物理第12题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-11.webp"
+        }
+      ],
+      "knowledge_id": "PHY-MECH-0041",
+      "secondary_ids": [
+        "PHY-EXP-0004",
+        "PHY-EXP-0002"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "thinking": {
+        "breakthrough": "把实验拆成三层：读数（游标卡尺量 d）→ 测速（光电门用 d/Δt 近似瞬时速度）→ 验证（比较合外力冲量 I 与动量变化量 Δp）。气垫导轨近似无摩擦，合外力就是重力沿导轨方向的分力 mg·h/l。",
+        "pitfall": "（1）把游标卡尺读数多估一位或忘记游标零刻线位置；（3）把 Δp 写成 m(v₁−v₂) 而漏掉符号，或直接用 v＝d/t 混用两个挡光时间；（5）误以为垫高导轨是为了“平衡阻力”——气垫导轨已经把摩擦降得很小，垫高是为了让重力分力充当合外力。"
+      },
+      "analysis": [
+        "（1）遮光板宽度用 10 分度游标卡尺测量：主尺读数为 10 mm，游标零刻线与主尺刻线对齐、游标部分为 0，故 d＝10.0 mm＝1.00×10⁻² m。",
+        "（3）遮光时间很短，可用遮光过程的平均速度近似滑块经过光电门时的瞬时速度：v₁＝d/Δt₁＝1.00×10⁻² m÷10.00×10⁻³ s＝1.00 m/s，v₂＝d/Δt₂＝1.00×10⁻² m÷6.25×10⁻³ s＝1.60 m/s。",
+        "动量变化量 Δp＝m(v₂−v₁)＝md(1/Δt₂−1/Δt₁)＝0.2000×(1.60−1.00) kg·m/s＝0.120 kg·m/s，保留 3 位有效数字。",
+        "（4）气垫导轨上摩擦可忽略，合外力为重力沿导轨方向的分力 F＝mg·h/l＝0.2000×9.80×8.00/50.00 N≈0.314 N，合外力冲量 I＝Ft＝0.314×0.390 N·s≈0.122 N·s，与 Δp＝0.120 kg·m/s 在误差允许范围内相等，动量定理得到验证。",
+        "（5）A 错：垫高导轨是让重力沿导轨的分力充当合外力（气垫导轨已使阻力很小），不是“平衡阻力”；B 对：遮光板越窄，遮光时间越短，平均速度越接近瞬时速度，测量更准确；C 错：释放位置不同，滑块到达光电门的速度不同，遮光时间随之改变。故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": false,
+        "cross_module": false,
+        "anti_formulaic": true
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-2026-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2026年福建省普通高考物理第13题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026年福建高考物理第三方整理原卷与公开一致参考答案（answers.txt）及电表读数、互感物理推导复核",
+      "verbatim": true,
+      "knowledge_id": "PHY-EXP-0023",
+      "secondary_ids": [
+        "PHY-EXP-0018",
+        "PHY-EM-0048",
+        "PHY-EM-0036",
+        "PHY-EM-0045",
+        "PHY-EXP-0001",
+        "PHY-BASE-0004",
+        "PHY-EXP-0026",
+        "PHY-EM-0051"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "experimental_inquiry",
+      "difficulty": "medium",
+      "tags": [
+        "福建高考",
+        "2026",
+        "实验题",
+        "位移传感器",
+        "互感与漏磁",
+        "多用电表读数"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-13-fig1.webp",
+          "title": "原卷第13题图(a)实验装置与实物电路",
+          "caption": "图(a)包含多用电表、空芯线圈 L1（1200 匝）与 L2（2300 匝）、单刀开关 S 及学生电源（左侧交流输出、右侧直流输出与电压调节旋钮）",
+          "source": "2026年福建省普通高考物理第13题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-12.webp"
+        },
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-13-fig2.webp",
+          "title": "原卷第13题图(b)多用电表示数",
+          "caption": "图(b)多用电表选择开关指向交流电压 10 V 挡，右侧局部放大显示指针落在刻度 4 左侧半格处（3.9 V）",
+          "source": "2026年福建省普通高考物理第13题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-13.webp"
+        },
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-13-fig3.webp",
+          "title": "原卷第13题图(c) U2-x 坐标描点图",
+          "caption": "图(c)横轴为位移 x/cm（1.00~7.00 cm）、纵轴为感应电压 U2/V（0~5.0 V），已标出 7 组实验数据点",
+          "source": "2026年福建省普通高考物理第13题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-14.webp"
+        }
+      ],
+      "stem": "某小组利用电磁感应原理自制位移传感器。所用器材有：空芯线圈 $L_1$（匝数 $N_1=1200$ 匝）、空芯线圈 $L_2$（匝数 $N_2=2300$ 匝，表面贴有刻度尺）、学生电源、多用电表、开关 $\\mathrm{S}$、导线若干。\n（1）$L_1$、$L_2$ 同轴嵌套，用学生电源给 $L_1$ 提供交流电，用多用电表测量 $L_2$ 上的感应电压。改变 $L_2$ 位置，感应电压值会随之改变。根据上述原理，将图（a）中的实物电路连线补充完整。\n（2）打开学生电源，将输出电压调至 $16\\text{ V}$ 档；接通开关 $\\mathrm{S}$，用多用电表测得 $L_1$ 两端电压 $U_1=16.1\\text{ V}$。\n（3）使 $L_2$ 刻度尺零刻度线与 $L_1$ 的上平面对齐，用多用电表测量此初始位置 $L_2$ 两端电压 $U_2$ 的值。测量时，遵循______（填“由大到小”或“由小到大”）的原则进行量程选择。最终，选择开关和指针的位置如图（b）所示，读出 $U_2=$______$\\text{V}$。经计算，$U_2/U_1$ 明显小于 $N_2/N_1$，主要原因是______（填“涡流损耗”或“漏磁”）。\n（4）将 $L_2$ 沿轴向缓慢抽出，测量 $7$ 组 $L_2$ 位移 $x$ 及其对应的电压 $U_2$ 值。这 $7$ 组数据点已在图（c）坐标纸上描出，请根据所描数据点绘制 $U_2-x$ 关系图线。\n（5）由所绘的图线可知，在测量范围内，$L_2$ 两端电压 $U_2$ 与其位移 $x$ 成______（填“线性”或“非线性”）关系。由此，利用该传感器可将位移测量转换为电压测量。",
+      "options": [],
+      "answer": "（1）（该问作图略，参考解析要点：将学生电源「交流输出」两个接线柱分别连接到开关 $\\mathrm{S}$ 空余接线柱及线圈 $L_1$ 空余接线柱，构成「交流电源—开关 $\\mathrm{S}$—$L_1$」串联回路）；（3）由大到小；$3.9$；漏磁；（4）（该问作图略，参考解析要点：作一条拟合直线使各点均匀分布在直线两侧或直线上）；（5）线性",
+      "thinking": {
+        "breakthrough": "空芯线圈 $L_1$ 与 $L_2$ 构成无铁芯的互感变压器，必须由学生电源「交流输出」向 $L_1$ 供电才能在线圈中产生交变磁通量；无铁芯导致绝大部分磁感线未穿过 $L_2$（漏磁严重），从而使输出电压远低于理想匝数比预测值。",
+        "pitfall": "实物连线时误把 $L_1$ 接入学生电源「直流输出」接线柱；读取多用电表图（b）时未看清交流电压 $10\\text{ V}$ 量程（错按 $2.5\\text{ V}$ 或 $50\\text{ V}$ 刻度盘读数），或连线作图时把图（c）中的数据点用折线逐点连接而非线性拟合直线。"
+      },
+      "analysis": [
+        "（1）原线圈 $L_1$ 需要通过交变电流才能产生变化的磁场使副线圈 $L_2$ 产生感应电动势。图（a）中 $L_2$ 已与多用电表连接，开关 $\\mathrm{S}$ 一端已接 $L_1$ 左接线柱，因此需用两条导线将学生电源的「交流输出」两个插孔分别接至开关 $\\mathrm{S}$ 的另一接线柱和 $L_1$ 的右接线柱，使交流电源、开关 $\\mathrm{S}$ 与 $L_1$ 组成闭合串联回路。",
+        "（3）使用多用电表测量未知交流电压时，为防止表头过载损坏，试触选挡应遵循「由大到小」的原则。由图（b）可知选择开关指向交流电压挡（$10\\text{ V}$ 量程），对应表盘中间 $0\\sim 10$ 刻度线，每大格代表 $2\\text{ V}$、每小格分度值为 $0.2\\text{ V}$；局部放大图显示指针指在刻度 $4$ 左侧第 $0.5$ 小格处，故读数 $U_2 = 3.9\\text{ V}$。",
+        "对比理论理想变压比 $\\frac{N_2}{N_1} = \\frac{2300}{1200} \\approx 1.92$ 与实测电压比 $\\frac{U_2}{U_1} = \\frac{3.9}{16.1} \\approx 0.24$，$U_2/U_1$ 远小于 $N_2/N_1$。由于两线圈为空芯嵌套且 $L_2$ 部分伸出在 $L_1$ 之外，没有闭合铁芯约束磁路，$L_1$ 产生的磁通量大量散失在空气中未能完全穿过 $L_2$，因此主要原因为「漏磁」（非导电铁芯内部涡流导致）。",
+        "（4）观察图（c）中 $x = 1.00\\text{ cm}$ 至 $7.00\\text{ cm}$ 处的 $7$ 组数据点，各点整体呈单调下降的直线性分布，用直尺绘制一条倾斜直线使尽可能多的点落在直线上，其余点大致均匀分布在直线两侧。",
+        "（5）所拟合出的 $U_2-x$ 图线是一条不经过原点的倾斜直线，满足一次线性方程 $U_2 = U_0 - kx$，说明在测量范围内 $U_2$ 与位移 $x$ 成「线性」关系。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问（作图略，参考要点）：从学生电源「交流输出」接线柱引线与开关 S、原线圈 L1 串联成闭合回路",
+          "score": 2
+        },
+        {
+          "point": "第（3）问：量程选择原则填「由大到小」（1 分）；多用电表读数填「3.9」（1 分）；原因分析填「漏磁」（1 分）",
+          "score": 3
+        },
+        {
+          "point": "第（4）问（作图略，参考要点）：用直尺作出拟合直线，使数据点大致均匀分布在直线两侧或直线上",
+          "score": 2
+        },
+        {
+          "point": "第（5）问：由拟合直线正确判定 U2 与 x 成「线性」关系",
+          "score": 1
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "传感器标定、分压读取与采样限制"
+    },
+    {
+      "id": "GAOKAO-PHY-2026-14",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "14",
+      "source_kind": "gaokao",
+      "source": "2026年福建省普通高考物理第14题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026年福建高考物理第三方整理原卷与公开一致参考答案（answers.txt）并独立推导验算",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0043",
+      "secondary_ids": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0003",
+        "PHY-MECH-0013",
+        "PHY-MECH-0034",
+        "PHY-MECH-0042",
+        "PHY-BASE-0005"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "concept_essential",
+      "difficulty": "easy",
+      "tags": [
+        "福建高考",
+        "2026",
+        "弹性碰撞",
+        "速度交换",
+        "匀减速直线运动"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-14-fig1.webp",
+          "title": "原卷第14题冰壶滑行与碰撞示意图",
+          "caption": "冰壶运动员从 M 点掷出冰壶，N 点与大本营中心 O 点共线，N、O 间距为 L",
+          "source": "2026年福建省普通高考物理第14题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-15.webp"
+        }
+      ],
+      "stem": "如图，运动员在水平冰道上练习冰壶投掷时，将冰壶 A 以初速度 $v_0$ 从 $M$ 点掷出，使其沿直线滑行一段距离后停在 $N$ 点。随后，运动员又将冰壶 B 从 $M$ 点掷出，使其与冰壶 A 发生正碰。碰撞后，冰壶 A 最终停在大本营中心 $O$ 点。已知 $M$、$N$、$O$ 点在同一直线上，$N$、$O$ 两点距离为 $L$，冰壶与冰道间的动摩擦因数为 $\\mu$，重力加速度大小为 $g$；冰壶 A、B 质量相同，均视为质点，碰撞时间极短，可视为弹性碰撞。求：\n（1）冰壶 A 从 $M$ 点滑行到 $N$ 点所用时间；\n（2）碰撞后瞬间，冰壶 A 的速度大小；\n（3）碰撞前瞬间，冰壶 B 的速度大小。",
+      "options": [],
+      "answer": "（1）$\\frac{v_0}{\\mu g}$；（2）$\\sqrt{2\\mu gL}$；（3）$\\sqrt{2\\mu gL}$",
+      "thinking": {
+        "breakthrough": "区分不同物理过程的守恒边界：冰壶滑行过程受滑动摩擦力做匀减速直线运动，应用牛顿第二定律或动能定理；碰撞过程时间极短且外力（摩擦力）冲量远小于内力冲量，两等质量冰壶发生弹性正碰满足动量与机械能守恒，核心结论为「速度交换」。",
+        "pitfall": "在列碰撞方程时混淆碰撞前后各物体的速度指向，或者错误地把冰壶滑行全程当作动量守恒过程处理；忽略「冰壶 A 碰前静止且两冰壶质量相同」这一等质量弹性正碰对称性，导致无谓解一元二次方程。"
+      },
+      "analysis": [
+        "（1）冰壶 A 在水平冰道滑行时，竖直方向重力与支持力平衡 $F_N = mg$，水平方向只受滑动摩擦力 $f = \\mu F_N = \\mu mg$。由牛顿第二定律得匀减速加速度大小 $a = \\frac{f}{m} = \\mu g$。设冰壶 A 从 $M$ 到 $N$ 滑行时间为 $t$，由匀减速到静止的速度公式 $0 = v_0 - at$，解得 $t = \\frac{v_0}{\\mu g}$。",
+        "（2）碰撞后冰壶 A 从 $N$ 点沿直线滑行距离 $L$ 停在 $O$ 点，加速度大小仍为 $a = \\mu g$。设碰撞后瞬间冰壶 A 的速度大小为 $v_A$，由速度—位移公式 $0 - v_A^2 = -2aL$（或由动能定理 $-\\mu mgL = 0 - \\frac{1}{2}mv_A^2$），解得 $v_A = \\sqrt{2\\mu gL}$。",
+        "（3）碰撞时间极短，系统内力远大于冰道摩擦力，沿 $MO$ 方向系统动量守恒。设两冰壶质量均为 $m$，碰撞前瞬间 B 的速度为 $v_B$（A 静止），碰撞后瞬间 B 和 A 的速度分别为 $v_B'$ 和 $v_A$。由动量守恒定律得 $mv_B = mv_B' + mv_A$，由弹性碰撞机械能守恒定律得 $\\frac{1}{2}mv_B^2 = \\frac{1}{2}mv_B'^2 + \\frac{1}{2}mv_A^2$。",
+        "联立消去 $v_B'$ 可得 $v_B' = 0$、$v_A = v_B$（等质量物体弹性正碰速度交换），故碰撞前瞬间冰壶 B 的速度大小 $v_B = v_A = \\sqrt{2\\mu gL}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：由牛顿第二定律求得滑行加速度大小 $a = \\mu g$",
+          "score": 2
+        },
+        {
+          "point": "第（1）问：结合运动学公式 $v_0 = at$ 解得滑行时间 $t = \\frac{v_0}{\\mu g}$",
+          "score": 2
+        },
+        {
+          "point": "第（2）问：对碰后 A 的匀减速过程列动能定理或运动学公式 $v_A^2 = 2\\mu gL$，解得 $v_A = \\sqrt{2\\mu gL}$",
+          "score": 3
+        },
+        {
+          "point": "第（3）问：列出弹性正碰动量守恒与机械能守恒方程（或说明等质量弹性正碰速度交换），解得 $v_B = \\sqrt{2\\mu gL}$",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "一维弹性碰撞与速度交换"
+    },
+    {
+      "id": "GAOKAO-PHY-2026-15",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "15",
+      "source_kind": "gaokao",
+      "source": "2026年福建省普通高考物理第15题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026年福建高考物理第三方整理原卷答案（answers.txt）经带电粒子动力学矢量与几何对称推导及 Python 数值遍历验算确认完全一致",
+      "verbatim": true,
+      "knowledge_id": "PHY-EM-0035",
+      "secondary_ids": [
+        "PHY-EM-0014",
+        "PHY-EM-0030",
+        "PHY-EM-0031",
+        "PHY-EM-0029",
+        "PHY-MECH-0017"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "multi_solution_agile",
+      "difficulty": "hard",
+      "tags": [
+        "福建高考",
+        "2026",
+        "交替电磁场",
+        "带电粒子运动",
+        "周期性多解"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-15-fig1.webp",
+          "title": "原卷第15题图(a)金属板与中轴线 MN",
+          "caption": "图(a)两平行金属板间中轴线 MN，粒子 t=0 从 M 点以速度 v0 沿 MN 向右射入",
+          "source": "2026年福建省普通高考物理第15题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-16.webp"
+        },
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-15-fig2.webp",
+          "title": "原卷第15题图(b)(c)交变电场与交变磁场波形",
+          "caption": "图(b)为竖直向下匀强电场 E 随时间变化规律，图(c)为垂直纸面向里匀强磁场 B 随时间变化规律（幅值 B0=√3E0/(3v0)）",
+          "source": "2026年福建省普通高考物理第15题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-17.webp"
+        }
+      ],
+      "stem": "如图(a)，两块足够大的平行金属板水平放置，板间加有大小随时间 $t$ 变化的匀强电场和匀强磁场，变化规律分别如图(b)和(c)所示，电场强度幅值为 $E_0$、方向竖直向下，磁感应强度幅值为 $B_0$、方向平行板面且垂直纸面向里。$t=0$ 时，一带正电的粒子以速率 $v_0$ 从 $M$ 点沿两金属板中轴线 $MN$ 向右射入；$t=t_0$ 时，粒子速度方向与 $MN$ 的夹角为 $60^\\circ$。运动过程中粒子始终不与板相碰，重力不计，忽略电场、磁场突变瞬间对粒子速度的影响。\n（1）求粒子比荷；\n（2）求 $0\\text{—}3t_0$ 内粒子的速度大小和运动轨道半径；\n（3）现调节 $0\\text{—}8t_0$ 内磁感应强度幅值，使粒子在 $t=8t_0$ 时运动到中轴线，此时速度大小为 $v_0$、方向水平向右，且在 $0\\text{—}3t_0$ 内粒子速度方向的偏转角小于 $360^\\circ$，则幅值应调为多少？",
+      "options": [],
+      "answer": "（1）$\\frac{\\sqrt{3}v_0}{E_0 t_0}$；（2）$0\\sim t_0$ 内速度大小为 $\\sqrt{v_0^2 + \\frac{3v_0^2 t^2}{t_0^2}}$（无圆周轨道半径，做类平抛运动），$t_0\\sim 3t_0$ 内速度大小保持 $2v_0$ 不变、圆周运动轨道半径为 $2v_0 t_0$；（3）$\\frac{\\sqrt{3}\\pi E_0}{9v_0}$ 或 $\\frac{\\sqrt{3}\\pi E_0}{6v_0}$",
+      "thinking": {
+        "breakthrough": "读清图(b)与图(c)可知电场和磁场交替单独存在：电场只在 $0\\sim t_0$、$3t_0\\sim 5t_0$、$7t_0\\sim 8t_0$ 存在且方向始终竖直向下（总作用时间 $4t_0$），磁场在 $t_0\\sim 3t_0$ 与 $5t_0\\sim 7t_0$ 存在使粒子逆时针偏转相同圆心角 $\\alpha$。利用速度空间与竖直位移的对称性，可直接锁定使 $t=8t_0$ 回到 $MN$ 轴且末速度回归 $(v_0, 0)$ 的两个偏转角 $\\alpha = 120^\\circ$ 与 $\\alpha = 180^\\circ$。",
+        "pitfall": "误把图(b)(c)当作正负交变方波，忽略磁场 $t_0\\sim 3t_0$ 时长实际为 $2t_0$；或在解第（3）问时只找到轨迹关于中心对称的 $\\alpha = 120^\\circ$（半个周期回到原斜率方向）而漏掉 $\\alpha = 180^\\circ$（半周偏转后中段直线水平反向、再经第二次 $180^\\circ$ 偏转恰好竖直位移抵消回到中轴线）这一多解。"
+      },
+      "analysis": [
+        "（1）由图(b)(c)可知，$0\\sim t_0$ 时间内板间只有竖直向下的匀强电场 $E_0$、磁场为零。带正电粒子水平方向以 $v_0$ 做匀速直线运动，竖直方向受恒定电场力 $qE_0$ 向下做初速度为零的匀加速直线运动，加速度 $a = \\frac{qE_0}{m}$。至 $t = t_0$ 时刻，竖直分速度 $v_y = at_0 = \\frac{qE_0 t_0}{m}$。由题意此时速度方向与 $MN$ 夹角为 $60^\\circ$，即 $\\tan 60^\\circ = \\frac{v_y}{v_0} = \\sqrt{3}$，故解得粒子比荷 $\\frac{q}{m} = \\frac{\\sqrt{3}v_0}{E_0 t_0}$。",
+        "（2）在 $0\\sim t_0$ 内任意时刻 $t$，粒子做类平抛运动，竖直分速度 $v_y(t) = \\frac{\\sqrt{3}v_0}{t_0}t$，故瞬时速度大小为 $v(t) = \\sqrt{v_0^2 + v_y^2(t)} = v_0\\sqrt{1 + 3\\left(\\frac{t}{t_0}\\right)^2}$（类平抛轨迹非圆弧）。在 $t = t_0$ 时刻速度大小达到 $v_1 = \\frac{v_0}{\\cos 60^\\circ} = 2v_0$。",
+        "在 $t_0\\sim 3t_0$ 时间内，电场为零、磁感应强度恒为 $B_0 = \\frac{\\sqrt{3}E_0}{3v_0}$（垂直纸面向里）。洛伦兹力不做功，故 $t_0\\sim 3t_0$ 内粒子速度大小保持 $v = 2v_0$ 不变，做匀速圆周运动。由牛顿第二定律 $qvB_0 = m\\frac{v^2}{r}$，代入 $\\frac{q}{m} = \\frac{\\sqrt{3}v_0}{E_0 t_0}$ 与 $B_0 = \\frac{\\sqrt{3}E_0}{3v_0}$，解得轨道半径 $r = \\frac{mv}{qB_0} = \\frac{2v_0}{\\frac{\\sqrt{3}v_0}{E_0 t_0} \\cdot \\frac{\\sqrt{3}E_0}{3v_0}} = 2v_0 t_0$。",
+        "（3）设调解后的磁感应强度幅值为 $B'$，粒子在磁场中回旋角速度 $\\omega = \\frac{qB'}{m}$，则在 $t_0\\sim 3t_0$ 与 $5t_0\\sim 7t_0$ 两段各历时 $2t_0$ 的磁场区间内，粒子均逆时针偏转相同圆心角 $\\alpha = 2\\omega t_0$，题设限制 $0 < \\alpha < 2\\pi$。全过程各时段速度与竖直位移演化如下（取水平向右为 $+x$、竖直向上为 $+y$）：\n① $0\\sim t_0$（电场 $E_0$ 向下）：$v_x = v_0$，$v_y$ 由 $0$ 变为 $-\\sqrt{3}v_0$，速度大小为 $2v_0$、仰角为 $-60^\\circ$，竖直位移 $\\Delta y_1 = -\\frac{\\sqrt{3}}{2}v_0 t_0$。\n② $t_0\\sim 3t_0$（磁场 $B'$）：速度逆时针转过 $\\alpha$ 至仰角 $(-60^\\circ + \\alpha)$，末速度 $(v_{x2}, v_{y2}) = (2v_0\\cos(\\alpha - 60^\\circ), 2v_0\\sin(\\alpha - 60^\\circ))$，竖直位移 $\\Delta y_2 = \\frac{v_0(1 - \\cos\\alpha) - \\sqrt{3}v_0\\sin\\alpha}{\\omega}$。\n③ $3t_0\\sim 5t_0$（电场 $E_0$ 向下历时 $2t_0$）：$v_{x3} = v_{x2}$，$v_{y3} = v_{y2} - 2\\sqrt{3}v_0$，竖直位移 $\\Delta y_3 = 2v_{y2} t_0 - 2\\sqrt{3}v_0 t_0$。\n④ $5t_0\\sim 7t_0$（磁场 $B'$）：$(v_{x3}, v_{y3})$ 逆时针转过 $\\alpha$ 为 $(v_{x4}, v_{y4})$。\n⑤ $7t_0\\sim 8t_0$（电场 $E_0$ 向下历时 $t_0$）：末速度为 $(v_{x4}, v_{y4} - \\sqrt{3}v_0)$。",
+        "要求 $t = 8t_0$ 时回到中轴线（总 $\\Delta y = 0$）且末速度恢复 $(v_0, 0)$，需 $v_{x4} = v_0$、$v_{y4} = \\sqrt{3}v_0$。由对称性先考察两类满足条件的 $\\alpha \\in (0, 2\\pi)$：\n情况一：当 $\\alpha = \\frac{2\\pi}{3}$（即 $120^\\circ$）时，$t_0\\sim 3t_0$ 末速度由 $-60^\\circ$ 转至 $+60^\\circ$ 即 $(v_0, +\\sqrt{3}v_0)$，对称圆弧 $\\Delta y_2 = 0$；$3t_0\\sim 5t_0$ 经对称类平抛竖直速度由 $+\\sqrt{3}v_0$ 减至 $-\\sqrt{3}v_0$，故 $\\Delta y_3 = 0$；$5t_0\\sim 7t_0$ 再次转 $120^\\circ$ 回到 $(v_0, +\\sqrt{3}v_0)$，故 $\\Delta y_4 = 0$；最后 $7t_0\\sim 8t_0$ 竖直方向从 $+\\sqrt{3}v_0$ 减速至 $0$，位移 $\\Delta y_5 = +\\frac{\\sqrt{3}}{2}v_0 t_0$。总位移 $\\Delta y = -\\frac{\\sqrt{3}}{2}v_0 t_0 + \\frac{\\sqrt{3}}{2}v_0 t_0 = 0$，末速度恰为 $(v_0, 0)$。此时 $\\frac{qB'}{m} \\cdot 2t_0 = \\frac{2\\pi}{3}$，解得 $B' = \\frac{\\pi m}{3qt_0} = \\frac{\\sqrt{3}\\pi E_0}{9v_0}$。",
+        "情况二：当 $\\alpha = \\pi$（即 $180^\\circ$）时，$t_0\\sim 3t_0$ 粒子恰好转过半圆，速度由 $(v_0, -\\sqrt{3}v_0)$ 反转为 $(-v_0, +\\sqrt{3}v_0)$，竖直位移 $\\Delta y_2 = \\frac{2v_0}{\\omega} = \\frac{4v_0 t_0}{\\pi}$；$3t_0\\sim 5t_0$ 抛体运动由 $(-v_0, +\\sqrt{3}v_0)$ 变为 $(-v_0, -\\sqrt{3}v_0)$，竖直位移 $\\Delta y_3 = 0$；$5t_0\\sim 7t_0$ 再转过半圆变为 $(+v_0, +\\sqrt{3}v_0)$，竖直位移 $\\Delta y_4 = -\\frac{4v_0 t_0}{\\pi}$；$7t_0\\sim 8t_0$ 末速度变为 $(v_0, 0)$ 且 $\\Delta y_5 = +\\frac{\\sqrt{3}}{2}v_0 t_0$。五段竖直位移总和 $\\Delta y = -\\frac{\\sqrt{3}}{2}v_0 t_0 + \\frac{4v_0 t_0}{\\pi} + 0 - \\frac{4v_0 t_0}{\\pi} + \\frac{\\sqrt{3}}{2}v_0 t_0 = 0$，同样精准满足条件。此时 $\\frac{qB'}{m} \\cdot 2t_0 = \\pi$，解得 $B' = \\frac{\\pi m}{2qt_0} = \\frac{\\sqrt{3}\\pi E_0}{6v_0}$。（其余 $\\alpha \\in (0, 2\\pi)$ 经矢量约束验证均无法同时满足末速度为 $(v_0, 0)$ 与 $\\Delta y = 0$）。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：列出 $0\\sim t_0$ 内类平抛分运动方程 $v_y = \\frac{qE_0}{m}t_0$ 与 $\\tan 60^\\circ = \\frac{v_y}{v_0}$，解得 $\\frac{q}{m} = \\frac{\\sqrt{3}v_0}{E_0 t_0}$",
+          "score": 3
+        },
+        {
+          "point": "第（2）问：正确给出 $0\\sim t_0$ 类平抛速度表达式（或明确指出 $t_0\\sim 3t_0$ 速度大小 $v = 2v_0$）及圆周半径方程 $qvB_0 = m\\frac{v^2}{r}$",
+          "score": 2
+        },
+        {
+          "point": "第（2）问：代入 $B_0$ 与比荷解得 $t_0\\sim 3t_0$ 圆周运动轨道半径 $r = 2v_0 t_0$",
+          "score": 2
+        },
+        {
+          "point": "第（3）问：分析五段电磁场交替运动周期对称性，列式得出 $\\alpha = 120^\\circ$ 解 $B' = \\frac{\\sqrt{3}\\pi E_0}{9v_0}$",
+          "score": 4
+        },
+        {
+          "point": "第（3）问：发掘第二组半圆反转对称多解 $\\alpha = 180^\\circ$（中段反向且两次半圆竖直位移互消），求得 $B' = \\frac{\\sqrt{3}\\pi E_0}{6v_0}$",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "电磁学",
+      "section": "电磁场分区、切换与轨迹衔接"
+    },
+    {
+      "id": "GAOKAO-PHY-2026-16",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-gaokao-physics",
+      "source_question": "16",
+      "source_kind": "gaokao",
+      "source": "2026年福建省普通高考物理第16题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026年福建高考物理第三方整理原卷答案（answers.txt）经连接体动能定理、绳松弛临界条件与 Python 数值验证完全一致",
+      "verbatim": true,
+      "knowledge_id": "PHY-SYN-0002",
+      "secondary_ids": [
+        "PHY-MECH-0031",
+        "PHY-BASE-0004",
+        "PHY-MECH-0034",
+        "PHY-MECH-0014",
+        "PHY-MECH-0016",
+        "PHY-MECH-0009"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "cross_module_synthesis",
+      "difficulty": "hard",
+      "tags": [
+        "福建高考",
+        "2026",
+        "传送带",
+        "变力做功",
+        "绳松弛临界",
+        "连接体动能定理"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2026-16-fig1.webp",
+          "title": "原卷第16题图(a)(b)(c)传送带装置与 F-x、v-x 图像",
+          "caption": "图(a)为传送带与滑轮连接体 A、B、C 装置图；图(b)为变力 F-x 线性图像（x=6 m 时 F=-120 N）；图(c)为 A 向右运动的 v-x 图像（x=1 m 与 x=4 m 时与传送带共速）",
+          "source": "2026年福建省普通高考物理第16题；content/raw_papers/physics/2026-fujian-gaokao-physics/figs/fig-18.webp"
+        }
+      ],
+      "stem": "如图(a)，物块 A 置于水平传送带上，通过跨过光滑轻质定滑轮的轻绳与右边的物块 B 相连。B 通过轻绳与物块 C 相连，连接各物块的轻绳均处于拉紧状态且不可伸长，A 与滑轮间的绳子与传送带平行。传送带始终以恒定速率顺时针转动。用挡板 P 使 A 保持静止。$t=0$ 时，撤去挡板 P，同时在 A 上施加一水平外力 $F$，A、B、C 从静止开始运动。以 $x$ 表示 A 离开初始位置的位移，$F$ 与 $x$ 成正比关系，取水平向右为 $F$ 和 $x$ 的正方向，变化关系如图(b)所示。A 第一次向右运动过程中，其速度 $v$ 随位移 $x$ 的变化关系如图(c)所示。当 $x=1\\text{ m}$ 时，A 与传送带共速。已知 A、B 质量分别为 $2\\text{ kg}$、$3\\text{ kg}$，A 与传送带间的动摩擦因数小于 $1$，最大静摩擦力等于滑动摩擦力，重力加速度大小取 $10\\text{ m/s}^2$，A 一直没有从传送带上掉下，B、C 一直没有落地，滑轮和绳子的质量均不计。求：\n（1）求 A 离开初始位置向右运动 $1\\text{ m}$ 的过程中，$F$ 做的功；\n（2）求 C 的质量和 A 与传送带间的动摩擦因数；\n（3）当 A 第一次运动到 $x=6\\text{ m}$ 时，剪断 B、C 间的绳子，A 开始向左运动。求 A 第一次运动到最左端时相对 $x=0$ 位置的位移。",
+      "options": [],
+      "answer": "（1）$-10\\text{ J}$；（2）$m_C = 3\\text{ kg}$，$\\mu = 0.5$；（3）$\\left(\\frac{1}{2} - \\frac{7\\sqrt{10}}{10}\\right)\\text{ m}$（即位于 $x=0$ 左侧 $\\left(\\frac{7\\sqrt{10}}{10} - \\frac{1}{2}\\right)\\text{ m}$ 处）",
+      "thinking": {
+        "breakthrough": "两处关键转化：第一，由图(c)看出 $x=1\\text{ m}$ 和 $x=4\\text{ m}$ 两处速度均等于传送带速率，说明 $0\\sim 1\\text{ m}$ 与 $4\\sim 6\\text{ m}$ 两段 A 速度小于传送带受向右摩擦力、仅 $1\\sim 4\\text{ m}$ 一段受向左摩擦力；第二，剪断 BC 绳后 A 向左先加速后减速，向左运动过程中一旦系统向右加速度达到 $g = 10\\text{ m/s}^2$，上升的 B 仅靠重力即可完成该减速，AB 间轻绳在 $x = -0.5\\text{ m}$ 处发生松弛，此后 A 独自向左减速至最左端。",
+        "pitfall": "在列第（2）问全程动能定理时误以为 $1\\sim 6\\text{ m}$ 内 A 的速度始终大于传送带（忽略了图(c)中 $x=4\\text{ m}$ 再次共速后在 $4\\sim 6\\text{ m}$ 摩擦力重新反向向右）；在第（3）问剪断 BC 绳后误认为 AB 绳子一直处于张紧状态直接对 A、B 系统全程用动能定理算到 $x = -2\\text{ m}$，漏掉了 AB 轻绳不能受压而在 $x = -0.5\\text{ m}$ 处松弛的动力学临界判定。"
+      },
+      "analysis": [
+        "（1）由图(b)知外力 $F$ 与位移 $x$ 成正比例关系，过点 $(6\\text{ m}, -120\\text{ N})$，故力—位移函数关系为 $F = -20x\\text{ (N)}$。在 $x=0$ 至 $x=1\\text{ m}$ 过程中，外力均值或 $F-x$ 图线与横轴围成的三角形面积即为 $F$ 做的功：$W_F = \\frac{1}{2} \\times 1 \\times (-20)\\text{ J} = -10\\text{ J}$。",
+        "（2）由图(c)可知，$x=1\\text{ m}$ 与 $x=4\\text{ m}$ 时物块 A 的速度均等于传送带恒定速率 $v_{\\text{带}}$。因此，$x \\in [1\\text{ m}, 4\\text{ m}]$ 区间内 $v > v_{\\text{带}}$，传送带对 A 的滑动摩擦力向左（$f = \\mu m_A g$）；而在 $x \\in [0, 1\\text{ m}]$ 与 $x \\in [4\\text{ m}, 6\\text{ m}]$ 区间内 $v < v_{\\text{带}}$，滑动摩擦力向右。\n先对 A、B、C 整体考察 $x=1\\text{ m}$ 到 $x=4\\text{ m}$（位移 $\\Delta x_{14} = 3\\text{ m}$）过程：初末动能相等（$\\Delta E_k = 0$），外力 $F$ 做功 $W_{F,14} = -10\\times(4^2 - 1^2) = -150\\text{ J}$，B、C 重力做功 $(m_B + m_C)g \\cdot 3$，摩擦力做功 $-\\mu m_A g \\cdot 3$。由动能定理：\n$-150 + 3(3 + m_C)\\times 10 - 3\\mu \\times 2\\times 10 = 0$，整理得 $m_C - 2\\mu = 2$。\n再对 A、B、C 整体考察 $x=0$ 到 $x=6\\text{ m}$（初末速度均为零，$\\Delta E_k = 0$）：外力 $F$ 做功 $W_{F,06} = -10\\times 6^2 = -360\\text{ J}$，B、C 重力做功 $6(3 + m_C)\\times 10$，摩擦力做功 $+\\mu m_A g(1) - \\mu m_A g(3) + \\mu m_A g(2) = 0$。由动能定理：\n$-360 + 60(3 + m_C) = 0$，解得 $m_C = 3\\text{ kg}$。代入 $m_C - 2\\mu = 2$ 解得 $\\mu = 0.5$（满足 $\\mu < 1$）。",
+        "（3）在 $x=6\\text{ m}$ 处 A 瞬时速度为零，剪断 B、C 间轻绳后 A 向左运动、B 向上运动。由于传送带仍顺时针向右转动，A 相对传送带向左滑动，所受滑动摩擦力始终向右，大小为 $f = \\mu m_A g = 0.5\\times 2\\times 10 = 10\\text{ N}$；B 受向下重力 $m_B g = 30\\text{ N}$；外力 $F(x) = -20x$（当 $x > 0$ 时向左，当 $x < 0$ 时向右）。\n只要 AB 间细绳张紧（拉力 $T > 0$），A、B 系统加速度向右的大小（即 A 的向右减速度、B 的向下减速度）为 $a = \\frac{m_B g + f - 20x}{m_A + m_B} = \\frac{30 + 10 - 20x}{2 + 3} = 8 - 4x\\text{ (m/s}^2\\text{)}$。当向右加速度 $a$ 增大到等于 $g = 10\\text{ m/s}^2$ 时，B 仅受重力即能实现该减速，细绳拉力降为零，即 $8 - 4x_1 = 10$，解得绳子松弛临界位置 $x_1 = -0.5\\text{ m}$。",
+        "先求 A、B 整体从 $x=6\\text{ m}$ 运动到 $x_1 = -0.5\\text{ m}$ 时的速率 $v_1$：此段位移大小为 $6 - (-0.5) = 6.5\\text{ m}$。对 A、B 系统应用动能定理：\n$W_F + W_{G_B} + W_f = \\frac{1}{2}(m_A + m_B)v_1^2 - 0$\n其中 $W_F = \\int_{6}^{-0.5} (-20x)\\,\\mathrm{d}x = -10\\left[(-0.5)^2 - 6^2\\right] = 357.5\\text{ J}$，$W_{G_B} = -30\\times 6.5 = -195\\text{ J}$，$W_f = -10\\times 6.5 = -65\\text{ J}$。\n故 $357.5 - 195 - 65 = 97.5 = \\frac{1}{2}\\times 5 v_1^2$，解得 $v_1^2 = 39\\text{ m}^2/\\text{s}^2$。",
+        "越过 $x_1 = -0.5\\text{ m}$ 向左进入 $x < -0.5\\text{ m}$ 区域后，若绳松弛，A 独自受外力 $F = -20x$（向右）和摩擦力 $f = 10\\text{ N}$（向右），其向右减速度 $a_A = \\frac{10 - 20x}{2} = 5 - 10x > 10\\text{ m/s}^2 = g$，大于 B 竖直上抛的向下加速度 $g$，因此 A 向左减速更快，轻绳保持松弛直至 A 速度减为零。对 A 单独从 $x_1 = -0.5\\text{ m}$ 到最左端 $x_{\\min}$ 列动能定理：\n$-10\\left(x_{\\min}^2 - (-0.5)^2\\right) - 10(-0.5 - x_{\\min}) = 0 - \\frac{1}{2}m_A v_1^2 = -39$\n化简得 $10x_{\\min}^2 - 10x_{\\min} - 46.5 = 0$，即 $x_{\\min}^2 - x_{\\min} - 4.65 = 0$。\n由求根公式并取负根（位于 $x=0$ 左侧），解得 $x_{\\min} = \\frac{1 - \\sqrt{1 + 18.6}}{2} = \\frac{1 - \\sqrt{19.6}}{2} = \\left(\\frac{1}{2} - \\frac{7\\sqrt{10}}{10}\\right)\\text{ m}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：根据图(b)写出 $F = -20x$ 或利用面积计算 $0\\sim 1\\text{ m}$ 过程功 $W_F = -10\\text{ J}$",
+          "score": 2
+        },
+        {
+          "point": "第（2）问：结合图(c)识别 $x=1\\text{ m}$ 与 $x=4\\text{ m}$ 均共速并判定各区间摩擦力方向，对 $1\\sim 4\\text{ m}$ 过程列动能定理方程",
+          "score": 3
+        },
+        {
+          "point": "第（2）问：对 $0\\sim 6\\text{ m}$ 全过程列动能定理方程，联立准确解得 $m_C = 3\\text{ kg}$ 与 $\\mu = 0.5$",
+          "score": 3
+        },
+        {
+          "point": "第（3）问：分析剪断 BC 绳后 AB 间绳松弛临界条件（$a = g = 10\\text{ m/s}^2$），求得松弛临界位置 $x_1 = -0.5\\text{ m}$",
+          "score": 3
+        },
+        {
+          "point": "第（3）问：用动能定理算出到达 $x_1 = -0.5\\text{ m}$ 处速率平方 $v_1^2 = 39\\text{ m}^2/\\text{s}^2$，说明此后 A 独立减速且绳保持松弛",
+          "score": 3
+        },
+        {
+          "point": "第（3）问：对 A 从 $x_1 = -0.5\\text{ m}$ 到最左端列动能定理求解方程，正确得出相对 $x=0$ 的位移 $\\left(\\frac{1}{2} - \\frac{7\\sqrt{10}}{10}\\right)\\text{ m}$",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "综合建模",
+      "section": "传送带：速度匹配、停留时间与电机功"
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2026-05",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-zhejiang-gaokao-physics",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2026年浙江省普通高考物理第5题",
+      "source_year": 2026,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "多彩的灯光为晚会营造快乐的气氛。某彩灯带由 $121$ 个灯泡并联组成，每个灯泡的额定电压为 $4\\text{ V}$，额定电流为 $0.1\\text{ A}$。将其接在理想变压器的副线圈上，变压器原线圈输入电压为 $220\\text{ V}$，该彩灯带正常发光。则变压器（　）",
+      "options": [
+        "原、副线圈的匝数之比为 $1:55$",
+        "原、副线圈的电流之比为 $55:1$",
+        "原线圈的输入功率为 $0.4\\text{ W}$",
+        "原线圈的电流为 $0.22\\text{ A}$"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-EXP-0026",
+      "secondary_ids": [
+        "PHY-EM-0048"
+      ],
+      "thinking": {
+        "breakthrough": "先确认并联灯带总电压与总电流：$U_2 = 4\\text{ V}$，$I_2 = 121 \\times 0.1 = 12.1\\text{ A}$；再由理想变压器 $\\frac{U_1}{U_2} = \\frac{n_1}{n_2} = \\frac{I_2}{I_1}$ 与 $P_1 = P_2$ 直接算出各量。",
+        "pitfall": "将原副线圈匝数比与电流比同向写反，或把单个灯泡电流 $0.1\\text{ A}$ 误作副线圈总电流。"
+      },
+      "analysis": [
+        "副线圈参量与匝数比：并联灯带正常发光时，副线圈电压 $U_2 = 4\\text{ V}$，总电流 $I_2 = 121 \\times 0.1\\text{ A} = 12.1\\text{ A}$，副线圈输出功率（即理想变压器输入功率）$P_1 = P_2 = U_2 I_2 = 4 \\times 12.1 = 48.4\\text{ W}$（C 错误）。原、副线圈匝数比 $\\frac{n_1}{n_2} = \\frac{U_1}{U_2} = \\frac{220}{4} = 55:1$（A 错误）。",
+        "原线圈电流计算：单个副线圈供电的理想变压器满足 $\\frac{I_1}{I_2} = \\frac{n_2}{n_1} = \\frac{1}{55}$（B 错误），因此原线圈电流 $I_1 = \\frac{I_2}{55} = \\frac{12.1}{55} = 0.22\\text{ A}$（D 正确）。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [
+        "理想变压器",
+        "电压与匝数比",
+        "功率与电流关系"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "实验与数据",
+      "section": "探究变压器匝数与电压比"
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2026-08",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-zhejiang-gaokao-physics",
+      "source_question": "8",
+      "source_kind": "gaokao",
+      "source": "2026年浙江省普通高考物理第8题",
+      "source_year": 2026,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，在竖直向上的匀强磁场中，同轴固定的两个电阻不计、光滑的相同金属圆环，其轴线水平，它们与电动势恒为 $E$ 的电源相连接。有一导体棒水平置于两圆环之间、且具有良好的电接触，接触点记作 $M$、$M'$，它们与环心 $O$、$O'$ 的连线 $MO$、$M'O'$ 与竖直方向的夹角为 $\\theta$。闭合开关 $\\mathrm{S}$ 后，导体棒平衡在 $\\theta_0 = 30^\\circ$ 处；让其偏离 $\\theta_0$ 小角度，此后运动的 $\\theta - t$ 关系示意图最接近的是（　）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "knowledge_id": "PHY-WAVE-0006",
+      "secondary_ids": [
+        "PHY-WAVE-0001",
+        "PHY-EM-0038"
+      ],
+      "thinking": {
+        "breakthrough": "分析系统能量演化：导体棒在平衡角 $\\theta_0 = 30^\\circ$ 附近往复摆动时切割磁感线产生反电动势并引起电路焦耳热耗散（电磁阻尼），机械能不断减小使振幅逐渐衰减，但静止时仍应停在原来的受力平衡位置 $\\theta_0 = 30^\\circ$。",
+        "pitfall": "误把阻尼摆动当成无阻尼等幅振动（选 A），或错认为棒最终会落回环底 $\\theta = 0^\\circ$（忽视电路始终闭合存在稳态安培力维持 $\\theta_0 = 30^\\circ$ 平衡，选 B 或 D）。"
+      },
+      "analysis": [
+        "平衡位置与电磁阻尼判断：开关 $\\mathrm{S}$ 保持闭合时，静止状态下导体棒受力矩平衡的位置仍在 $\\theta_0 = 30^\\circ$。偏离 $\\theta_0$ 小角度后在回复切向分力矩作用下围绕 $\\theta_0 = 30^\\circ$ 做往复振动，故 $\\theta - t$ 曲线的振动中心线必须是 $\\theta = 30^\\circ$，排除中心向 $0^\\circ$ 偏移的 B、D。",
+        "能量耗散与振幅衰减：棒运动时切割竖直磁感线产生动生反电动势，使回路电流发生变化并产生额外焦耳热（电磁阻尼效应），持续耗散振动机械能，因此摆角振幅不断衰减并最终趋于稳定在平衡位置 $\\theta_0 = 30^\\circ$，图 C 符合这一物理过程。故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [
+        "阻尼振动",
+        "电磁阻尼",
+        "平衡位置与振动图像"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-ZJ-2026-08-fig1.png",
+          "title": "圆环导轨导体棒振动装置及四个 θ-t 图像选项（A~D）",
+          "caption": "图上部为竖直匀强磁场中双金属圆环与水平导体棒 $MM'$ 及闭合电路图；A~D 依次展示四种角度 $\\theta$ 随时间 $t$ 的变化趋势图。",
+          "source": "GAOKAO-PHY-ZJ-2026-08；content/raw_papers/physics/2026-zhejiang-gaokao-physics/q08.png"
+        }
+      ],
+      "chapter": "振动与波",
+      "section": "阻尼、受迫振动与共振"
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2026-11",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-zhejiang-gaokao-physics",
+      "source_question": "11",
+      "source_kind": "gaokao",
+      "source": "2026年浙江省普通高考物理第11题",
+      "source_year": 2026,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "关于下列关系曲线，说法正确的是（　）",
+      "options": [
+        "图甲中 $T_1 > T_2$",
+        "图乙中 $l_1 > l_2$",
+        "图丙中 $C_1 < C_2$",
+        "图丁中 $1$ 为半导体，$2$ 为金属"
+      ],
+      "answer": "BC",
+      "knowledge_id": "PHY-EXP-0021",
+      "secondary_ids": [
+        "PHY-MOD-0001",
+        "PHY-WAVE-0006",
+        "PHY-EXP-0012",
+        "PHY-EM-0017",
+        "PHY-EM-0010"
+      ],
+      "thinking": {
+        "breakthrough": "逐图紧扣核心图像物理意义：黑体温度越高总辐射越大且峰值波长越短；共振峰值横坐标对应单摆固有频率 $f_0 = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{l}}$；相同电源对电容充电的 $I-t$ 图线与时间轴围成面积等于电荷量 $Q = CU$；金属电阻随温度升高略增而典型热敏半导体随温度升高显著下降。",
+        "pitfall": "把共振频率高低与单摆摆长正反搞混（高频对应更短摆长），或在电容 $I-t$ 图像中只看初始电流相同而忽视积分面积等于总电量 $Q = CU$。"
+      },
+      "analysis": [
+        "图甲与图乙分析：黑体温度越高，各个波长处辐射强度越大且极大值向短波方向移动，图中 $T_2$ 曲线整体更高、峰值波长更短，故 $T_2 > T_1$（A 错误）；受迫振动共振峰出现在驱动力频率等于固有频率处，图中 $l_1$ 共振峰频率小于 $l_2$，结合单摆固有频率 $f_0 = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{l}}$ 知固有频率越低摆长越长，故 $l_1 > l_2$（B 正确）。",
+        "图丙与图丁分析：用同一电源给电容充电，最终两板电压 $U$ 相同，而 $I-t$ 图像与坐标轴所围面积表示充入的总电荷量 $Q = CU$，图中 $C_1$ 围成面积小于 $C_2$，因此 $Q_1 < Q_2 \\implies C_1 < C_2$（C 正确）；一般金属电阻率随温度升高缓慢增大（对应图丁中的曲线 $1$），而常见半导体电阻随温度升高明显减小（对应曲线 $2$），选项 D 说反了（D 错误）。故选 BC。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [
+        "黑体辐射",
+        "单摆共振频率",
+        "电容充电图像面积",
+        "电阻率温度特性"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-ZJ-2026-11-fig1.png",
+          "title": "四幅物理关系曲线（甲、乙、丙、丁）",
+          "caption": "甲为黑体在温度 $T_1$、$T_2$ 下的辐射强度-波长曲线；乙为不同摆长 $l_1$、$l_2$ 单摆受迫振动共振曲线；丙为同一电路对不同电容 $C_1$、$C_2$ 充电的 $I-t$ 曲线；丁为材料 $1$、$2$ 的电阻-温度曲线。",
+          "source": "GAOKAO-PHY-ZJ-2026-11；content/raw_papers/physics/2026-zhejiang-gaokao-physics/q11.png"
+        }
+      ],
+      "chapter": "实验与数据",
+      "section": "电容器充放电、电荷积分与容量测量"
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2026-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-zhejiang-gaokao-physics",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2026年浙江省普通高考物理第13题",
+      "source_year": 2026,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图甲所示，初速度近似为 $0$ 的热电子进入电势差为 $U_0$ 的加速区，被加速后轰击处于基态的冷氢原子气体，电子和原子发生弹性或非弹性碰撞。发生非弹性碰撞的部分电子使氢原子激发到不同能级（两个电子连续激发同一原子概率极低，可忽略），电子能量减小后向不同方向射出。具有不同能量的电子经准直后，均从 $O$ 点以入射角 $\\theta = 45^\\circ$ 射入电势差 $U = 8\\text{ V}$、间距 $d = 4\\text{ cm}$ 的两极板间匀强电场区，经电场偏转后打到下极板上，形成一系列分立的荧光斑点，其中最远的斑点离 $O$ 点距离 $L = 12.8\\text{ cm}$。已知氢原子能级如图乙所示。则（　）",
+      "options": [
+        "加速电压 $U_0 = 12.8\\text{ V}$",
+        "被激发的氢原子可发出 $3$ 种不同频率的可见光",
+        "下极板上可以观测到 $5$ 个荧光斑点",
+        "相邻荧光斑点间距的最大值为 $10.2\\text{ cm}$"
+      ],
+      "answer": "AD",
+      "knowledge_id": "PHY-MOD-0008",
+      "secondary_ids": [
+        "PHY-MOD-0007",
+        "PHY-SYN-0007"
+      ],
+      "thinking": {
+        "breakthrough": "最远斑点对应弹性碰撞未失能的电子，利用斜抛射程在 $\\theta = 45^\\circ$ 时的比例公式 $x = \\frac{2E_k}{eE}\\sin 2\\theta = \\frac{2d E_k}{eU}$ 立即算出电子初动能 $eU_0 = 12.8\\text{ eV}$；进而结合 $E_n - E_1$ 确定能激发到的最高能级（$n=4$，因为 $\\Delta E_{41} = 12.75 < 12.8 < \\Delta E_{51} = 13.06$）并分别计算其余斑点位置与可见光谱线数。",
+        "pitfall": "忽略最大射程正比于电子动能这一简便关系，或误把全部分立能级跃迁总数 $\\mathrm{C}_4^2 = 6$ 当成可见光（巴耳末系到 $n=2$）谱线条数（应仅 $n=4\\to 2, 3\\to 2$ 共 $2$ 条）。"
+      },
+      "analysis": [
+        "射程与加速电压计算：电子以初动能 $E_k$、仰角 $\\theta = 45^\\circ$ 射入板间匀强电场（场强 $E = \\frac{U}{d}$），在平行极板方向做匀速运动，垂直极板做往返匀变速直线运动，落回下极板时的水平射程 $x = \\frac{v_0^2\\sin 2\\theta}{a} = \\frac{2E_k}{eU/d}\\sin 90^\\circ = \\frac{2d}{eU}E_k$。将 $d=4\\text{ cm}$、$U=8\\text{ V}$、最大射程 $L=12.8\\text{ cm}$（对应弹性碰撞能量无损失的电子 $E_k = eU_0$）代入得 $12.8 = \\frac{2 \\times 4}{8} U_0 \\implies U_0 = 12.8\\text{ V}$（A 正确）。",
+        "激发能级、荧光斑点数与谱线核验：基态氢原子各能级差为 $\\Delta E_{21} = 10.2\\text{ eV}$，$\\Delta E_{31} = 12.09\\text{ eV}$，$\\Delta E_{41} = 12.75\\text{ eV}$，$\\Delta E_{51} = 13.06\\text{ eV}$。由于 $12.75\\text{ eV} < 12.8\\text{ eV} < 13.06\\text{ eV}$，氢原子最高被激发至 $n=4$ 能级；由 $n=4$ 退激发跃迁到 $n=2$ 的可见光区（巴耳末系）仅有 $4\\to 2$、$3\\to 2$ 共 $2$ 种频率可见光（B 错误）。碰撞后散射电子剩余动能有 $12.8\\text{ eV}$（弹性）、$2.6\\text{ eV}$、$0.71\\text{ eV}$、$0.05\\text{ eV}$ 共 $4$ 种，对应下极板 $4$ 个荧光斑点（C 错误），斑点距 $O$ 位置（按 $x(\\text{cm}) = U_{\\text{剩}}(\\text{V})$ 比例）依次为 $0.05\\text{ cm}, 0.71\\text{ cm}, 2.6\\text{ cm}, 12.8\\text{ cm}$，相邻间距最大值为 $12.8 - 2.6 = 10.2\\text{ cm}$（D 正确）。故选 AD。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "hard",
+      "tags": [
+        "原子激发与跃迁",
+        "电偏转射程公式",
+        "弗兰克-赫兹实验思路"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-ZJ-2026-13-fig1.png",
+          "title": "电子碰撞激发氢原子与电场偏转分析装置及氢原子能级图",
+          "caption": "图甲为热电子经电压 $U_0$ 加速后与冷氢原子碰撞，散射电子经准直孔以 $\\theta=45^\\circ$ 射入板间距为 $d$、电压为 $U$ 的下偏转电场落在下板距 $O$ 点 $L$ 处；图乙为氢原子 $n=1$ 至 $n=\\infty$ 能级数值表。",
+          "source": "GAOKAO-PHY-ZJ-2026-13；content/raw_papers/physics/2026-zhejiang-gaokao-physics/q13.png"
+        }
+      ],
+      "chapter": "近代物理",
+      "section": "谱线计数、激发与电离的边界"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2026-03",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-shandong-gaokao-physics",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "source": "2026年山东高考物理第3题",
+      "source_year": 2026,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "一定质量的理想气体由状态$\\mathrm{I}$变化到状态$\\mathrm{II}$，两种状态下气体分子的速率分布如图所示，图中$f(v)$是速率$v$附近单位速率区间内分子数占总分子数的百分比。下列说法正确的是（　）",
+      "options": [
+        "气体一定从外界吸收热量",
+        "气体中每个分子的速率都增加",
+        "速率$v_1$附近单位速率区间内的分子数增加",
+        "气体中速率在$v_1 \\sim v_2$区间的分子数占总分子数的比例减小"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-THERM-0004",
+      "secondary_ids": [],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2026-03-fig1.png",
+          "title": "两种状态下气体分子速率分布曲线",
+          "caption": "状态I与状态II的f(v)-v分布曲线及特征速率v1、v2",
+          "source": "2026年山东高考物理第3题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先比较两曲线峰值位置判别温度高低与内能变化，再结合热力学第一定律做功未知、分子速率统计分布意义，以及区间面积代表该区间分子数占比来逐项判断。",
+        "pitfall": "误把“温度升高、平均动能增大”等同于“每个分子速率都增大”或“必然吸热”，忽视气体是否对外做功未定。"
+      },
+      "analysis": [
+        "曲线II峰值右移，$v_2 > v_1$，说明状态II温度高于状态I，理想气体内能增大（$\\Delta U > 0$）；但过程是否对外做功及做功多少未知，由 $\\Delta U = Q + W$ 不能判定气体一定吸热，A 错误。",
+        "温度升高只表示分子平均速率增大，速率分布呈现统计规律，仍有部分分子速率可能减小，B 错误；由图看出在 $v_1$ 处 $f_{\\mathrm{II}}(v_1) < f_{\\mathrm{I}}(v_1)$，总分子数一定时 $v_1$ 附近单位速率区间内的分子数减少，C 错误。",
+        "曲线与横轴在某速率区间所围面积表示该区间内分子数占总分子数的比例。在 $v_1 \\sim v_2$ 区间内，曲线I下方与横轴围成的面积更大，故从状态I到状态II该区间分子数比例减小，D 正确。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "麦克斯韦速率分布",
+        "温度微观意义",
+        "统计规律"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "热学",
+      "section": "热平衡、温标与温度的微观含义"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2026-07",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-shandong-gaokao-physics",
+      "source_question": "7",
+      "source_kind": "gaokao",
+      "source": "2026年山东高考物理第7题",
+      "source_year": 2026,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "图甲是某交流发电机的原理图，在$Oxy$坐标系中，以$O$为圆心的上、下两个半圆区域内分别充满垂直$Oxy$面向外和向里的匀强磁场，磁感应强度大小均为$B_1=B_0$，金属棒一端始终位于$O$点，绕$O$点在$Oxy$面内以恒定角速度$\\omega$转动，产生有效值为$E_\\text{甲}$、周期为$T_\\text{甲}$的交变电动势。如图乙所示，现将一、四象限磁场方向分别变为垂直$Oxy$面向里和向外，整个圆形区域磁感应强度大小变为$B_2=4B_0$，且金属棒转动角速度变为$2\\omega$，产生有效值为$E_\\text{乙}$、周期为$T_\\text{乙}$的交变电动势。则（　）",
+      "options": [
+        "$E_\\text{乙}=4E_\\text{甲}$、$T_\\text{乙}=\\frac{1}{2}T_\\text{甲}$",
+        "$E_\\text{乙}=8E_\\text{甲}$、$T_\\text{乙}=\\frac{1}{2}T_\\text{甲}$",
+        "$E_\\text{乙}=4E_\\text{甲}$、$T_\\text{乙}=\\frac{1}{4}T_\\text{甲}$",
+        "$E_\\text{乙}=8E_\\text{甲}$、$T_\\text{乙}=\\frac{1}{4}T_\\text{甲}$"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-EM-0040",
+      "secondary_ids": [],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2026-07-fig1.png",
+          "title": "图甲与图乙转动金属棒磁场分布对比",
+          "caption": "图甲上下半圆反向磁场与图乙四象限交替磁场分布",
+          "source": "2026年山东高考物理第7题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先用转动导体棒动生电动势公式 $E = \\frac{1}{2}B\\omega r^2$ 判断每段时间内电动势大小恒定且成方波交变，有效值等于峰值；再数清金属棒转一圈内磁场方向改变几次来确定交变电动势的周期。",
+        "pitfall": "误把金属棒机械转动周期当成电动势电周期而错选 $\\frac{1}{2}T_\\text{甲}$；图乙每转过 $90^\\circ$ 磁场反向一次，转半圈即完成一个完整周期。"
+      },
+      "analysis": [
+        "设圆形磁场区域半径为 $r$。金属棒绕一端 $O$ 匀速切割匀强磁场时，各处线速度随半径线性增大，动生电动势大小为 $|e| = \\frac{1}{2}B\\omega r^2$。图甲与图乙均为正负对称的方波交变电动势，故有效值等于瞬时值大小。",
+        "因此 $E_\\text{甲} = \\frac{1}{2}B_0\\omega r^2$，$E_\\text{乙} = \\frac{1}{2}(4B_0)(2\\omega)r^2 = 8E_\\text{甲}$。",
+        "周期看极性重复一次的时间：图甲转一圈完成一次正负交替，机械转动一周即为一个电周期 $T_\\text{甲} = \\frac{2\\pi}{\\omega}$；图乙一、二、三、四象限磁场交替（二、四向外，一、三向里），每转 $\\frac{\\pi}{2}$ 换向一次，故转过 $\\pi$ 完成一个完整周期，$T_\\text{乙} = \\frac{\\pi}{2\\omega} = \\frac{1}{4}T_\\text{甲}$。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "转动切割电动势",
+        "交流电有效值",
+        "磁场分区换向"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "电磁学",
+      "section": "转动导体的动生电动势与等效长度"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2026-09",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-shandong-gaokao-physics",
+      "source_question": "9",
+      "source_kind": "gaokao",
+      "source": "2026年山东高考物理第9题",
+      "source_year": 2026,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "波源$O$在$t=0$时开始振动，产生一列沿$x$轴正方向传播的简谐横波。$t=4\\,\\mathrm{s}$时质点$M$刚好开始振动，质点$M$与$N$的平衡位置相距$5\\,\\mathrm{m}$。某时刻的波形如图所示，下列说法正确的是（　）",
+      "options": [
+        "波速为$2\\,\\mathrm{m/s}$",
+        "波长为$4\\,\\mathrm{m}$",
+        "从图示状态经过$2\\,\\mathrm{s}$，$M$和$N$速度相同",
+        "从图示状态经过$3\\,\\mathrm{s}$，$M$和$N$偏离平衡位置的位移相同"
+      ],
+      "answer": "BD",
+      "knowledge_id": "PHY-WAVE-0010",
+      "secondary_ids": [
+        "PHY-WAVE-0003"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2026-09-fig1.png",
+          "title": "简谐横波某时刻波形图",
+          "caption": "平衡位置相距5 m的质点M、N在波形图上的位置",
+          "source": "2026年山东高考物理第9题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "从波形图直接数出 $M$ 与 $N$ 之间包含多少个完整波长求出 $\\lambda$，再结合波源到 $M$ 的距离与 $t=4\\,\\mathrm{s}$ 算出波速 $v$ 和周期 $T$，最后按圆周相角追踪后续时刻两质点状态。",
+        "pitfall": "误把 $M, N$ 间距 $5\\,\\mathrm{m}$ 当成整数个波长，或忘记 $t=4\\,\\mathrm{s}$ 对应的传播距离是 $OM = \\frac{1}{2}\\lambda = 2\\,\\mathrm{m}$ 导致算错波速和周期。"
+      },
+      "analysis": [
+        "由波形图可知，$O$ 到 $M$ 恰为 $\\frac{1}{2}\\lambda$，$M$ 到 $N$ 之间有 $1\\frac{1}{4}\\lambda = \\frac{5}{4}\\lambda$。已知 $MN$ 平衡位置相距 $5\\,\\mathrm{m}$，则 $\\frac{5}{4}\\lambda = 5\\,\\mathrm{m}$，解得波长 $\\lambda = 4\\,\\mathrm{m}$，B 正确。",
+        "$O$ 点到 $M$ 点的距离 $x_{OM} = \\frac{1}{2}\\lambda = 2\\,\\mathrm{m}$，$t=4\\,\\mathrm{s}$ 时波传到 $M$，故波速 $v = \\frac{x_{OM}}{t} = \\frac{2}{4} = 0.5\\,\\mathrm{m/s}$，A 错误；周期 $T = \\frac{\\lambda}{v} = \\frac{4}{0.5} = 8\\,\\mathrm{s}$。",
+        "波沿 $+x$ 方向传播，由同侧法知图示时刻 $M$ 向上振动，$N$ 位于波谷速度为零。经过 $2\\,\\mathrm{s} = \\frac{1}{4}T$，$M$ 到达波峰速度为零，$N$ 回到平衡位置且向上运动，二者速度不同，C 错误。",
+        "经过 $3\\,\\mathrm{s} = \\frac{3}{8}T$（相位前移 $\\frac{3\\pi}{4}$），$M$ 从平衡位置向上转为越过波峰处于正位移 $\\frac{\\sqrt{2}}{2}A$；$N$ 从波谷前移 $\\frac{3\\pi}{4}$ 同样到达 $\\frac{\\sqrt{2}}{2}A$，位移相同，D 正确。故选 BD。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "机械波波形图",
+        "波长波速周期",
+        "质点振动相位差"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "振动与波",
+      "section": "波的相位、周期多解与传播限制"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2026-10",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-shandong-gaokao-physics",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "source": "2026年山东高考物理第10题",
+      "source_year": 2026,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "融合新型功能材料的传感器在智能感知领域得到广泛应用。如图所示，光滑、绝缘椭圆轨道竖直放置，长轴$AC=2a$、短轴$BD=2b$，$AC$与$BD$交于$O$点，$B$为最低点，$A$点处内置可感知轨道压力的传感器。空间内充满平行轨道平面、斜向上的匀强电场（图中未画出）。质量为$m$、电荷量为$+q$的小球置于$A$点时恰好静止，此时传感器示数等于$mg$，$g$为重力加速度的大小。下列说法正确的是（　）",
+      "options": [
+        "电场强度的大小为$\\frac{mg}{q}$",
+        "电场强度方向与$OA$的夹角为$45^\\circ$",
+        "$A$、$B$两点间的电势差$U_{AB}=-\\frac{(a+b)mg}{q}$",
+        "若小球在$B$点的速度水平向右、大小为$v_0$，则到达$D$点时速度大小仍为$v_0$"
+      ],
+      "answer": "BCD",
+      "knowledge_id": "PHY-EM-0015",
+      "secondary_ids": [
+        "PHY-EM-0007"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2026-10-fig1.png",
+          "title": "竖直光滑绝缘椭圆轨道及A点传感器示意图",
+          "caption": "长轴AC、短轴BD与A点压力传感器示意",
+          "source": "2026年山东高考物理第10题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先在 $A$ 点对小球做正交受力平衡分解（竖直重力与电场力竖直分量平衡、水平轨道弹力与电场力水平分量平衡），直接解出 $\\vec{E}$ 的水平与竖直分量，随后用 $\\vec{E}\\cdot\\Delta\\vec{r}$ 算电势差与等势/做功问题。",
+        "pitfall": "误认为椭圆轨道上任意两点动能相等必须关于轴几何对称；实际上只要重力与电场力的合力做总功为零，两点动能即相等，且 $BD$ 间电场力竖直分力正好抵消重力。"
+      },
+      "analysis": [
+        "小球在 $A$ 点静止，传感器（轨道内壁）在最右端 $A$ 处对小球施以水平向左的弹力 $N = mg$。由平衡条件：$qE_x = N = mg$（向右），$qE_y = mg$（向上）。故 $E = \\sqrt{E_x^2 + E_y^2} = \\frac{\\sqrt{2}mg}{q}$，A 错误；因 $E_x = E_y > 0$，电场强度方向斜向右上且与 $OA$ 夹角为 $45^\\circ$，B 正确。",
+        "从 $A$ 到 $B$ 位移矢量为 $(-a, -b)$，则 $U_{AB} = \\vec{E}\\cdot\\Delta\\vec{r}_{AB} = E_x(-a) + E_y(-b) = -\\frac{(a+b)mg}{q}$，C 正确。",
+        "从 $B$ 到 $D$ 仅竖直上升 $2b$，水平位移为零。重力做功 $W_G = -2mgb$，电场力做功 $W_E = qE_y(2b) = +2mgb$，轨道光滑支持力不做功，故合外力总功为零。由动能定理知到达 $D$ 点时速度大小仍为 $v_0$，D 正确。故选 BCD。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": true,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "等效重力场",
+        "匀强电场电势差",
+        "受力平衡正交分解"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "电磁学",
+      "section": "重力与电场力叠加的等效场"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2026-12",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-shandong-gaokao-physics",
+      "source_question": "12",
+      "source_kind": "gaokao",
+      "source": "2026年山东高考物理第12题",
+      "source_year": 2026,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，足够长$\\mathrm{U}$形光滑金属导轨固定在绝缘水平面上，宽度为$L$，电阻不计。区域$\\mathrm{I}$为正方形，充满垂直轨道平面向上、磁感应强度大小$B_1$随时间$t$均匀变化的匀强磁场，即$B_1=kt$（$k$为大于零的常量）；区域$\\mathrm{II}$内，导轨上接有开关$\\mathrm{S}_1$、$\\mathrm{S}_2$，导轨间接有电容为$C_1$、$C_2$的两电容器；区域$\\mathrm{III}$内充满方向垂直轨道平面向下、磁感应强度大小为$B$的匀强磁场。初始时，质量为$m$、有一定阻值的导体棒$MN$静止于区域$\\mathrm{III}$中某处，$\\mathrm{S}_1$闭合，$\\mathrm{S}_2$断开，$C_1$充电。$C_1$充电完毕后，断开$\\mathrm{S}_1$，闭合$\\mathrm{S}_2$，$MN$开始运动，经过一段时间系统达到最终稳定状态。$MN$长度与导轨宽度相同并始终与导轨接触良好。下列说法正确的是（　）",
+      "options": [
+        "$C_1$充电完毕时的电荷量为$C_1kL^2$",
+        "$C_1$充电完毕时，上极板带负电",
+        "最终$MN$的速度为$\\frac{kC_1BL^3}{B^2L^2(C_1+C_2)+m}$",
+        "最终$C_2$的电荷量为$\\frac{kC_1C_2B^2L^4}{B^2L^2C_2+m}$"
+      ],
+      "answer": "AC",
+      "knowledge_id": "PHY-EM-0024",
+      "secondary_ids": [
+        "PHY-EM-0041",
+        "PHY-EM-0042"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2026-12-fig1.png",
+          "title": "分区域磁场导轨与双电容器开关电路示意图",
+          "caption": "感生电动势充电区I、双电容切换区II与导体棒运动区III",
+          "source": "2026年山东高考物理第12题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "分两阶段分析：先用感生电动势与楞次定律求 $C_1$ 充电终态电荷及极性；再对断开 $\\mathrm{S}_1$ 闭合 $\\mathrm{S}_2$ 后的“电容串联放电驱动导体棒”过程，联立电荷守恒、动量定理 $BL\\Delta q = mv$ 与稳态等压条件 $U = BLv$ 求解。",
+        "pitfall": "在列 $C_1, C_2$ 放电后的稳态方程时漏掉 $C_2$ 分得的电荷，或忘记动量定理中的电流积分就是两电容总电荷减少量 $\\Delta q = Q_1 - (C_1+C_2)BLv$。"
+      },
+      "analysis": [
+        "区域I面积为 $L^2$，磁通量变化率 $\\frac{\\Delta\\Phi}{\\Delta t} = L^2\\frac{\\Delta B_1}{\\Delta t} = kL^2$，故感生电动势 $E_1 = kL^2$。$C_1$ 充电完毕时电路无电流，$U_{C_1} = E_1$，电荷量 $Q_1 = C_1 kL^2$，A 正确。",
+        "区域I垂直纸面向上的磁通量增大，由楞次定律知感应电流磁场方向向下，在左回路中感应电流顺时针流动，电流从上导轨流向 $C_1$ 上极板，故上极板带正电，B 错误。",
+        "断开 $\\mathrm{S}_1$ 闭合 $\\mathrm{S}_2$ 后，$C_1$ 放电使 $C_2$ 充电并驱动 $MN$ 加速，直至 $MN$ 切割磁感线产生的反电动势 $BLv$ 与两并联电容器极板间电压相等，电流为零达到稳定。此时剩余总电荷 $Q_\\text{余} = (C_1 + C_2)BLv$，通过导体棒的电荷量 $\\Delta q = Q_1 - (C_1 + C_2)BLv$。",
+        "对导体棒 $MN$ 全程应用动量定理：$B\\bar{I}L\\,\\Delta t = BL\\Delta q = mv$，代入 $\\Delta q$ 得 $BL[C_1 kL^2 - (C_1 + C_2)BLv] = mv$，解得 $v = \\frac{kC_1BL^3}{B^2L^2(C_1+C_2)+m}$，C 正确；最终 $C_2$ 电荷量 $Q_2 = C_2 BLv = \\frac{kC_1C_2B^2L^4}{B^2L^2(C_1+C_2)+m}$，分母缺少 $C_1$，D 错误。故选 AC。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": true,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "感生电动势",
+        "含容单棒动量定理",
+        "电路稳态电荷分配"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "电磁学",
+      "section": "含电容器直流稳态与电荷变化"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-01",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第1题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，插入水中的筷子看上去产生了侧移。这种现象属于（　）",
+      "options": [
+        "光的全反射",
+        "光的折射",
+        "光的干涉",
+        "光的衍射"
+      ],
+      "answer": "B",
+      "knowledge_id": "PHY-OPT-0002",
+      "secondary_ids": [
+        "PHY-OPT-0004"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-01-fig1.png",
+          "title": "插入水中的筷子侧移实拍图",
+          "caption": "光线从水中斜射出空气界面偏折造成水中筷子视位置侧移",
+          "source": "2026年北京高考物理第1题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "判断水中筷子反射出的光线在跨越水—空气界面进入人眼时传播方向如何偏折，人眼逆着折射光线看到的虚像因此与水上部分错位。",
+        "pitfall": "把界面处的折射偏折与全反射、光的波动干涉或衍射混淆。"
+      },
+      "analysis": [
+        "水中筷子表面反射的光线从水斜射入空气及玻璃杯壁发生折射，传播方向发生偏折；人眼逆着出射光线反向延长看到水中部分的虚像相对空气中部分发生侧移，这属于光的折射现象，B 正确。",
+        "该视角未达到全反射且有光线射入人眼，也不涉及双缝干涉或孔缝衍射条纹，故 A、C、D 错误。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "光的折射",
+        "视深与侧移",
+        "光学现象辨析"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "光学",
+      "section": "折射定律、折射率与波长变化"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-03",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第3题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "一定质量的理想气体在等温膨胀过程中（　）",
+      "options": [
+        "气体压强减小",
+        "外界对气体做正功",
+        "气体分子平均动能增大",
+        "气体与外界无热量交换"
+      ],
+      "answer": "A",
+      "knowledge_id": "PHY-THERM-0008",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "紧扣“理想气体”和“等温膨胀”两个条件：先由玻意耳定律 $pV=C$ 判断压强变化，再由温度不变确定分子平均动能与内能不变，进而用热力学第一定律判断吸放热。",
+        "pitfall": "误以为“等温（温度不变）”就等于“绝热（无热量交换）”，忽视气体膨胀对外做功必须吸热才能维持温度恒定。"
+      },
+      "analysis": [
+        "一定质量的理想气体发生等温变化时满足玻意耳定律 $pV = \\text{常量}$；膨胀过程中体积 $V$ 增大，故气体压强 $p$ 减小，A 正确。",
+        "体积增大是气体对外界做功，即外界对气体做负功（$W < 0$），B 错误；温度是分子平均动能的标志，等温过程分子平均动能不变，理想气体内能 $\\Delta U = 0$，C 错误。",
+        "由热力学第一定律 $\\Delta U = Q + W = 0$ 得 $Q = -W > 0$，气体必须从外界吸收热量，并非无热量交换，D 错误。故选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "玻意耳定律",
+        "等温膨胀",
+        "热力学第一定律"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "热学",
+      "section": "等温变化与玻意耳定律"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-05",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第5题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "一列简谐横波在$t=0$时的波形图如图所示，此时$x=3\\,\\mathrm{m}$处的质点$P$位于平衡位置且沿$y$轴正方向运动，经过$1\\,\\mathrm{s}$第一次回到平衡位置。下列说法正确的是（　）",
+      "options": [
+        "波沿$x$轴正方向传播",
+        "波的传播速度为$4\\,\\mathrm{m/s}$",
+        "一个周期内质点$P$运动的路程为$4\\,\\mathrm{m}$",
+        "$t=0.5\\,\\mathrm{s}$时，质点$P$的加速度沿$y$轴负方向"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-WAVE-0003",
+      "secondary_ids": [
+        "PHY-WAVE-0001"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-05-fig1.png",
+          "title": "t=0时刻简谐横波波形图",
+          "caption": "振幅10 cm、波长4 m的简谐横波及x=3 m处质点P",
+          "source": "2026年北京高考物理第5题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先由同侧法从 $P$ 点向上振动判别波传播方向，再由“经 $1\\,\\mathrm{s}$ 第一次回到平衡位置”确定 $\\frac{T}{2} = 1\\,\\mathrm{s} \\Rightarrow T = 2\\,\\mathrm{s}$，结合波形图波长 $\\lambda = 4\\,\\mathrm{m}$ 与振幅 $A = 10\\,\\mathrm{cm}$ 逐项检验。",
+        "pitfall": "误把经 $1\\,\\mathrm{s}$ 回到平衡位置当成一个周期，或把振幅单位 $\\mathrm{cm}$ 错看成 $\\mathrm{m}$；注意简谐运动加速度总是指向平衡位置（与位移反向）。"
+      },
+      "analysis": [
+        "$t=0$ 时 $x=3\\,\\mathrm{m}$ 处质点 $P$ 沿 $+y$ 轴方向运动，用上下坡法或同侧法可知波沿 $-x$ 轴（即 $x$ 轴负方向）传播，A 错误。",
+        "由波形图读出波长 $\\lambda = 4\\,\\mathrm{m}$、振幅 $A = 10\\,\\mathrm{cm} = 0.1\\,\\mathrm{m}$。质点 $P$ 从平衡位置向上运动到首次回到平衡位置用时半个周期，故 $\\frac{T}{2} = 1\\,\\mathrm{s}$，$T = 2\\,\\mathrm{s}$，波速 $v = \\frac{\\lambda}{T} = \\frac{4}{2} = 2\\,\\mathrm{m/s}$，B 错误。",
+        "一个周期内质点运动的路程为 $4A = 40\\,\\mathrm{cm} = 0.4\\,\\mathrm{m}$，而非 $4\\,\\mathrm{m}$，C 错误。",
+        "$t = 0.5\\,\\mathrm{s} = \\frac{1}{4}T$，质点 $P$ 刚好运动到正向最大位移处（$+10\\,\\mathrm{cm}$），回复力和加速度总指向平衡位置，故加速度沿 $y$ 轴负方向，D 正确。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "简谐横波",
+        "振动与波关联",
+        "简谐运动加速度方向"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "振动与波",
+      "section": "简谐运动的速度、加速度与能量图像"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-07",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "7",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第7题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，理想变压器的原、副线圈匝数比为$2:1$，原线圈接在$u=U_m\\sin(\\omega t+\\varphi)$的交流电源上，副线圈接定值电阻$R_0$和滑动变阻器$R$，电流表、电压表均为理想电表。滑动变阻器$R$的滑片由$a$端向$b$端缓慢滑动（　）",
+      "options": [
+        "电压表$\\mathrm{V}_1$、$\\mathrm{V}_2$的示数之比为$2:1$",
+        "电流表$\\mathrm{A}_1$示数不变",
+        "电流表$\\mathrm{A}_2$示数增加",
+        "变压器输出功率减小"
+      ],
+      "answer": "C",
+      "knowledge_id": "PHY-EM-0045",
+      "secondary_ids": [
+        "PHY-EM-0023"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-07-fig1.png",
+          "title": "理想变压器与副线圈串联滑变电路图",
+          "caption": "电压表V2并联在滑变R两端，与定值电阻R0串联接于副线圈",
+          "source": "2026年北京高考物理第7题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先看清电路图中 $\\mathrm{V}_2$ 只测滑变 $R$ 两端电压而不含 $R_0$；再按理想变压器“原决定副电压、副决定原电流和功率”的因果链追踪滑片下移造成 $R$ 减小后的各表变化。",
+        "pitfall": "错把 $\\mathrm{V}_2$ 示数当成副线圈总电压 $U_2$ 而误选 A；实际 $U_{\\mathrm{V}_2} = U_2 - I_2 R_0 < U_2$。"
+      },
+      "analysis": [
+        "原线圈输入电压有效值 $U_1 = \\frac{U_m}{\\sqrt{2}}$ 恒定，理想变压器副线圈两端总电压 $U_2 = \\frac{1}{2}U_1$ 保持不变；由于定值电阻 $R_0$ 分压，电压表 $\\mathrm{V}_2$ 仅测 $R$ 两端电压，故 $U_{\\mathrm{V}_2} = U_2 - I_2 R_0 < \\frac{1}{2}U_1$，即 $U_{\\mathrm{V}_1}:U_{\\mathrm{V}_2} > 2:1$，A 错误。",
+        "滑片由 $a$ 向 $b$ 滑动时接入电阻 $R$ 减小，副线圈总负载 $R_0 + R$ 减小，则副线圈电流 $I_2 = \\frac{U_2}{R_0 + R}$ 增加，即电流表 $\\mathrm{A}_2$ 示数增加，C 正确。",
+        "由理想变压器电流比 $I_1 = \\frac{n_2}{n_1}I_2$ 可知，电流表 $\\mathrm{A}_1$ 示数随之增大，B 错误；变压器输出功率 $P_2 = U_2 I_2$ 也相应增大，D 错误。故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "理想变压器动态分析",
+        "局部分压与整体电流"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "电磁学",
+      "section": "理想变压器与负载决定电流"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-08",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "8",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第8题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "$2026$年$2$月，我国捷龙三号运载火箭成功发射七颗卫星。假设某卫星在距离地面高度为$h$的轨道上绕地球做匀速圆周运动，周期为$T$。地球的半径为$R$，下列说法正确的是（　）",
+      "options": [
+        "若已知引力常量$G$，可计算地球的质量",
+        "该卫星的运行速度大于第一宇宙速度",
+        "该卫星的加速度大于地球表面的重力加速度",
+        "$h$越大，卫星运行的周期$T$越小"
+      ],
+      "answer": "A",
+      "knowledge_id": "PHY-MECH-0026",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "写出万有引力提供圆周向心力的基本方程 $\\frac{GMm}{(R+h)^2} = m\\frac{4\\pi^2}{T^2}(R+h)$，直接判断未知量 $M$ 是否可由已知量 $R, h, T, G$ 解出，并与近地轨道（$h=0$）的第一宇宙速度及表面重力加速度对比。",
+        "pitfall": "混淆轨道半径 $r = R + h$ 与离地高度 $h$，或记反“高轨低速长周期”规律。"
+      },
+      "analysis": [
+        "由万有引力提供向心力得 $G\\frac{Mm}{(R+h)^2} = m\\frac{4\\pi^2}{T^2}(R+h)$，解得地球质量 $M = \\frac{4\\pi^2(R+h)^3}{GT^2}$，已知 $R, h, T, G$ 即可算出地球质量，A 正确。",
+        "由 $v = \\sqrt{\\frac{GM}{R+h}}$ 可知，由于 $R+h > R$，该卫星运行线速度小于近地第一宇宙速度，B 错误。",
+        "由 $a = \\frac{GM}{(R+h)^2}$ 可知，高度越高加速度越小，故小于地球表面重力加速度 $g = \\frac{GM}{R^2}$，C 错误。",
+        "由开普勒第三定律（或周期公式 $T = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$）可知，$h$ 越大周期 $T$ 越大，D 错误。故选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "圆轨道卫星",
+        "中心天体质量测量",
+        "第一宇宙速度"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "力学",
+      "section": "圆轨道卫星与中心天体测量"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-09",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "9",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第9题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "将直流电源$E$、电阻$R$、平行板电容器$C$与开关$\\mathrm{S}$连接成如图所示的电路。闭合开关$\\mathrm{S}$，电路达到稳定状态。下列说法正确的是（　）",
+      "options": [
+        "此过程电源输出的能量等于电容器存储的电场能",
+        "若增大电容器两极板间距离，有从$b$到$a$的电流流过电阻",
+        "若断开开关，减小电容器两极板间距离，极板间电场强度增大",
+        "若断开开关，在电容器两极板间插入电介质后，两极板间电势差增大"
+      ],
+      "answer": "B",
+      "knowledge_id": "PHY-EM-0024",
+      "secondary_ids": [
+        "PHY-EM-0011",
+        "PHY-EM-0012"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-09-fig1.png",
+          "title": "含平行板电容器的直流电路图",
+          "caption": "直流电源E、电阻R、平行板电容器C与开关S串联电路",
+          "source": "2026年北京高考物理第9题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "区分“开关闭合（恒压 $U=E$）”与“开关断开（恒电荷 $Q$ 不变）”两种约束：由 $C = \\frac{\\varepsilon_r S}{4\\pi kd}$、$Q = CU$ 和 $E_\\text{场} = \\frac{4\\pi kQ}{\\varepsilon_r S}$ 分别推出电荷、电流流向、场强与电势差变化，充电能量还须计入电阻焦耳热。",
+        "pitfall": "误以为断开开关改变板距也会改变板间场强（恒 $Q$ 时真空中 $E_\\text{场}$ 与板距 $d$ 无关），或忽略充电过程中电阻 $R$ 上消耗了与电容储能相等的一半电源能量。"
+      },
+      "analysis": [
+        "直流电源通过电阻对电容器充电达到稳态时，电源输出总能量 $W_\\text{源} = QE$，电容器存储电场能仅为 $\\frac{1}{2}QE$，另一半转化为电阻 $R$ 的焦耳热，A 错误。",
+        "保持开关闭合则 $U = E$ 不变；增大板距 $d$ 使电容 $C = \\frac{\\varepsilon_r S}{4\\pi kd}$ 减小，由 $Q = CU$ 知极板电荷量减少，电容器上极板正电荷经电阻 $R$ 放回电源正极，电流方向由 $b$ 到 $a$，B 正确。",
+        "若断开开关则极板电荷量 $Q$ 保持不变，由 $E_\\text{场} = \\frac{U}{d} = \\frac{Q}{Cd} = \\frac{4\\pi kQ}{\\varepsilon_r S}$ 可知，板间电场强度与板距 $d$ 无关，C 错误。",
+        "断开开关后 $Q$ 不变，插入电介质使 $\\varepsilon_r$ 增大，电容 $C$ 增大，由 $U = \\frac{Q}{C}$ 可知两极板间电势差减小，D 错误。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "含容直流稳态",
+        "电容器动态分析",
+        "电容充电能量分配"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "电磁学",
+      "section": "含电容器直流稳态与电荷变化"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-10",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第10题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "将蹦极运动简化为直线运动。如图所示，轻质弹性绳的一端固定在$O$点，另一端和人（视为质点）相连。人从$a$点静止下落，经$b$点时绳恰好伸直，到达最低点$c$后向上运动。假设整个过程弹性绳的弹力与伸长量成正比，不计空气阻力。下列说法正确的是（　）",
+      "options": [
+        "人运动到$bc$中点处速度最大",
+        "人在$b$点的加速度大于在$c$点的加速度",
+        "从$b$点到$c$点的过程中，人一直处于失重状态",
+        "从$a$点到$c$点的过程中，重力势能与弹性势能之和先减小后增大"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-MECH-0035",
+      "secondary_ids": [
+        "PHY-MECH-0036",
+        "PHY-MECH-0037"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-10-fig1.png",
+          "title": "竖直蹦极过程位置示意图",
+          "caption": "起跳点a、弹性绳恰好伸直点b与最低点c位置关系",
+          "source": "2026年北京高考物理第10题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "以人—绳—地球为系统：不计空气阻力时机械能守恒，总势能（重力势能+弹性势能）与动能此消彼长！先确定速度最大点（即弹力等于重力的平衡位置）在 $bc$ 之间存在且高于简谐振子由静止下落的半程，于是动能先增后减，势能之和先减后增。",
+        "pitfall": "误以为刚过 $b$ 点速度就达到最大，或套用从平衡绳长位置静止释放的对称模型误判速度最大点在 $bc$ 中点。"
+      },
+      "analysis": [
+        "从 $a$ 到 $b$ 自由下落，到 $b$ 点时已有向下的速度 $v_b > 0$。过 $b$ 点后弹力随伸长量线性增大，在弹力等于重力（$k\\Delta x = mg$）的平衡位置速度达到最大。与从 $b$ 点静止释放相比，$c$ 点位置更低，平衡位置并不一定是 $bc$ 中点，A 错误。",
+        "若是自 $b$ 点静止下落，由简谐对称性最低点加速度大小恰为 $g$；由于人在 $b$ 点速度非零，最高动能对应的最低点 $c$ 伸长量更大，故 $c$ 点向上加速度大于 $b$ 点的向下加速度 $g$，B 错误。",
+        "从 $b$ 点到平衡位置加速度向下，人处于失重状态；从平衡位置到 $c$ 点弹力大于重力、加速度向上，人处于超重状态，C 错误。",
+        "整个过程人、绳和地球组成的系统机械能守恒，即 $E_k + (E_{p\\text{重}} + E_{p\\text{弹}}) = \\text{常量}$。从 $a$ 到平衡位置速度增大、动能增大，到达最低点 $c$ 动能又减为零，故重力势能与弹性势能之和先减小后增大，D 正确。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "重力势能与弹性势能",
+        "机械能守恒",
+        "变加速临界与超失重"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "力学",
+      "section": "重力势能、零势面与保守力功"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-12",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "12",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第12题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "用如图1所示的装置研究线圈中的感应电流。固定在支架上的线圈与电流传感器、滑动变阻器连接。$t=0$时磁铁从线圈上方某高处开始下落，穿过线圈并远离线圈。电流传感器采集的电流随时间变化的图像如图2所示。下列说法正确的是（　）",
+      "options": [
+        "$t_1 \\sim t_2$时间内，感应电流方向从$b$到$a$",
+        "$t_2$时刻，穿过线圈的磁通量为$0$",
+        "$t_1 \\sim t_2$、$t_2 \\sim t_3$两段时间内曲线与时间轴围成的面积相等",
+        "向左移动滑片$\\mathrm{P}$，重复实验所得图像中的$\\Delta t = t_2 - t_1$变小"
+      ],
+      "answer": "C",
+      "knowledge_id": "PHY-EXP-0022",
+      "secondary_ids": [
+        "PHY-EM-0037",
+        "PHY-EM-0041"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-12-fig1.png",
+          "title": "磁铁穿过线圈的感应电流实验装置与I-t图像",
+          "caption": "图1实验电路（含线圈、电流传感器与滑变P）及图2传感器测得的I-t曲线",
+          "source": "2026年北京高考物理第12题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "抓住电磁感应实验中的两条关键物理线索：$I = 0$ 对应磁通量变化率 $\\frac{\\Delta\\Phi}{\\Delta t} = 0$（即磁通量极值而非磁通量为零）；$I\\text{-}t$ 图像与时间轴围成的面积代表通过电荷量 $q = \\frac{\\Delta\\Phi}{R_\\text{总}}$。",
+        "pitfall": "误把感应电流为零的 $t_2$ 时刻当成“磁通量为零”，实际上磁铁中心到达线圈正中时磁通量最大、变化率为零；同时忽视电阻减小时电磁阻尼变强反而使下落更慢、耗时更长。"
+      },
+      "analysis": [
+        "磁铁 $N$ 极向下进入线圈时向下磁通量增大，由楞次定律知线圈感应磁场向上，结合图1螺线管从左上端向前绕向右下端的绕线方式，右手螺旋定则判得电流从线圈下端经 $a \\to b$ 流过滑动变阻器，A 错误。",
+        "$t_2$ 时刻感应电流为零，说明磁通量变化率 $\\frac{\\Delta\\Phi}{\\Delta t} = 0$，此时磁铁中点位于线圈中心，穿过线圈的磁通量达到最大值而不为零，B 错误。",
+        "$I\\text{-}t$ 曲线与时间轴所围面积表示感应电荷量大小 $q = \\frac{\\Delta\\Phi}{R_\\text{总}}$。$t_1 \\sim t_2$（进入线圈过程）磁通量由 $0$ 增至 $\\Phi_m$，$t_2 \\sim t_3$（穿出线圈过程）磁通量由 $\\Phi_m$ 减至 $0$，总电阻不变故两段磁通量变化量大小相等、面积相等，C 正确。",
+        "向左移动滑片 $\\mathrm{P}$ 使总电阻减小，相同下落高度下感应电流增大、阻碍磁铁下落的安培力变大，平均下落速度变小，穿过线圈所需时间 $\\Delta t = t_2 - t_1$ 变大，D 错误。故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "楞次定律实验",
+        "I-t图像面积与电荷量",
+        "电磁阻尼"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "实验与数据",
+      "section": "楞次定律实验与方向证据链"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2026-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-beijing-gaokao-physics",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2026年北京高考物理第13题",
+      "source_year": 2026,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "光照射到某半导体上，光子能量超过特定值$W_1$，会激发半导体内部一些受束缚的电子，使其能够在半导体内部自由运动，从而增强导电能力，这属于光电导效应。可用如图所示电路研究光电导效应。用频率为$\\nu$的单色光分别均匀照射该半导体和逸出功为$W_2$的金属，$W_1 < h\\nu < W_2$，$h$为普朗克常量。下列说法错误的是（　）",
+      "options": [
+        "金属不发生光电效应，半导体发生光电导效应",
+        "增大单色光的强度，电流表示数增大",
+        "对调电源的正负极，通过半导体的电流反向",
+        "半导体两端电压为$0$时，电流表示数不为$0$"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-MOD-0002",
+      "secondary_ids": [
+        "PHY-EXP-0016"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2026-13-fig1.png",
+          "title": "研究半导体光电导效应的分压接法测量电路",
+          "caption": "直流电源分压控制半导体两端电压，并用电流表与电压表测量导通电流",
+          "source": "2026年北京高考物理第13题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "将光电导效应与外光电效应区分：光子能量满足 $W_1 < h\\nu < W_2$ 时半导体产生内光电载流子使电导率增大（自身不产生电动势），而金属达不到逸出功 $W_2$ 不发生外光电效应；再看外接分压电路在 $U=0$ 时是否还有驱动电压。",
+        "pitfall": "把“光电导效应（光致电阻率下降）”混同于“光伏/外光电效应（无外电压时也能产生光电流）”，误以为光照就能在零电压下形成净电流。"
+      },
+      "analysis": [
+        "单色光光子能量 $h\\nu$ 小于金属逸出功 $W_2$，不能使电子逸出金属表面，故金属不发生外光电效应；而 $h\\nu > W_1$ 足以激发半导体内部自由载流子，发生光电导效应，A 正确。",
+        "光子能量满足条件时，增大入射单色光强度会增加单位时间激发的载流子数，半导体电阻进一步减小，在给定外加电压下电流表示数增大，B 正确。",
+        "图中滑变采用分压接法为半导体提供外加电压，对调电源正负极后电场方向反向，通过半导体的电流随之反向，C 正确。",
+        "光电导效应仅提高半导体内部导电能力而不会产生内建电动势；当分压电路使半导体两端电压为 $0$ 时，电路中没有驱动电流的电势差，电流表示数为 $0$，D 错误（符合题意）。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "光电效应极限条件",
+        "光电导效应",
+        "分压电路伏安特性"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "近代物理",
+      "section": "光电效应现象与经典解释的局限"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "baseline_commit": "380d77fd97a2a47f69440b182529f4021c5e8e20",
+  "knowledge_ids": [
+    "MATH-LOGIC-0006",
+    "MATH-LOGIC-0007",
+    "MATH-LOGIC-0008",
+    "MATH-ALG-0001"
+  ],
+  "math_sha256": "eaabdf29d62ead776b19b3dbf6df478d42c5d5ddf944fc66f5b5347d0beb6d67",
+  "science_sha256": "9a62f793dff40d823380fd7ea76644dea611d02a7ff5678037bb7b4df584b282",
+  "prior_guides_sha256": "9938aec1a58ac774eade1d0b7a5183f6974be4712c81f7c86b6060baf1a7296d",
+  "protected_files": {
+    "js/data/math.js": "4bc344f13a378bbe19974cd10b122eba25b4ada3ccbdbeccd43eaca55e027a05",
+    "js/data/chemistry.js": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc",
+    "js/data/physics.js": "42656afb73ba78f2ba2fe7bfa9e35913d9adc288f4c80574c0217c61074a7c29",
+    "js/data/biology.js": "6b05735c01deae50f96e01669966b077f0f76ba6d024604ee840832e68fa1169",
+    "js/data/teachingGuides.js": "c9e3b9469524e32a42942668ea787633e7c1d9230aa4c06d77c652ee64dc457d",
+    "js/data/courseContent.js": "e2835f401bc77b0f1dce9c7b1663553a2844e6fb9ca7295742336244adfc8dc5",
+    "js/core/store.js": "585691f1c916453c130b525722cd4bda05cee9c7e5221cae94061ab25b0b276b",
+    "js/core/storage_db.js": "2cb8f7e504495aae0f62c487bcdcdaf2d7c01947d001737bd238217345353706",
+    "js/core/learning_checks.js": "4239310af3bcd110ac6774e28abaa7452d5bd40382a3f463eae1eabcd2903381",
+    "js/ui/reference-panels.js": "44412ea6fd2a8d56a7ddc74913cbc9fcd0e5868e3a5909fa220eb5724cd9cf5c",
+    "js/ui/pages-teaching.js": "68869fc0c2bbb1f0716017db99d622cd41e165134d7d1670b5bfbc9fc0a3dd8f",
+    "js/ui/teaching-diagrams.js": "cdef2effb77ac1cd88d45011092a7463cc56af3dbf3ff605e506e8621c1a6f70",
+    "tools/content_workflow/v1/workflow.py": "3c785b12e726d70869da2381e0c1669b7d0cf55fba8f7ee2bef467e387ac7d1e",
+    "tools/content_workflow/v1/protocol.md": "3757e7d74c63379118b9b31e27aed9a19b537872d32ca2e0919d1bd76efa2b10",
+    "tools/content_workflow/v1/lesson.template.json": "37d22750451510d25f45bed91325fcc73d59e1e6e7f71afce1849dfeca0ff291",
+    "js/ui/pages-physics.js": "c1b41fde2746574e34068d3aebe6b4b85a49f281d3ea2d2bb88716ac858818b4",
+    "tools/content/math_logic_foundations.py": "151e6c7984a5745cfc1350d44eb568ff26fd26097d4b1c3286c7017f90d29feb",
+    "tools/content/math_logic_foundations_baseline.json": "3ff7ecf4ef6e68ed6df5927e97842a347e0af92ea83ed5dec407a613df5b2aca",
+    "tools/content/math_logic_foundations_revision.json": "f5373621d5dbe43aa75a0b54abbff4feb372882bd0471a2cb21844b18006d9ff",
+    "tools/tests/math-logic-foundations-four.py": "8f3950675381ad6e9b6ac48112eb75fef7726501e4a15996f5a839f865fc32ae",
+    "tools/tests/math-logic-foundations-four-runtime.cjs": "2b544a39169cf7f54896cc42313f7deee1ce1e59815a194556c5bba5afd10ef5"
+  },
+  "original_examples": {
+    "MATH-LOGIC-0006": [
+      {
+        "en": "",
+        "zh": "【原创母题】$A=\\{x\\mid 1<x<a\\}$，$B=(0,3)$，若$A\\subseteq B$，求$a$。",
+        "analysis": "$a\\le1$时$A$为空，均可；$a>1$时为非空区间，包含要求$a\\le3$，且$a=3$允许。合并为$a\\le3$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】$[a,a+1]\\subseteq(0,3)$，求$a$。",
+        "analysis": "该集合恒非空且取到两端。故必须$a>0$且$a+1<3$，得到$0<a<2$。若端点等于目标开区间边界，将出现不属于目标的元素。"
+      }
+    ],
+    "MATH-LOGIC-0007": [
+      {
+        "en": "",
+        "zh": "【原创母题】求命题“$x>1$且$x<3$”的否定对应的实数集合。",
+        "analysis": "否定为“$x\\le1$或$x\\ge3$”，故集合为$(-\\infty,1]\\cup[3,+\\infty)$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】已知$p\\lor q$为真，$p\\land q$为假，能推出什么？",
+        "analysis": "至少一个真但不能都真，因此恰有一个真。不能仅由这些条件确定究竟是哪一个真。"
+      }
+    ],
+    "MATH-LOGIC-0008": [
+      {
+        "en": "",
+        "zh": "【原创母题】设$n\\in\\mathbb Z$。证明：若$n^2$为奇数，则$n$为奇数。",
+        "analysis": "证逆否命题。若$n$为偶数，则$n=2k$，$k\\in\\mathbb Z$，故$n^2=4k^2=2(2k^2)$为偶数。逆否命题成立，原命题成立。",
+        "content_revision": {
+          "version": "model-condition-clarifications-20261001-v1",
+          "date": "2026-10-01",
+          "issue_id": "LOGIC-CONDITION-001",
+          "reason": "显式限定 n∈Z，整数论中非奇即偶的逆否证明才适用；√3 的平方为奇整数说明原题仅限定 n² 不充分。同步卡片正例中的同一命题；原证明和所有数值不变。",
+          "classification": "model_condition_correction",
+          "human_reviewed": false,
+          "independent_review_status": "content_reviewed_by_independent_ai",
+          "numerical_answers_changed": false,
+          "previous_prompt": "【原创母题】证明：若整数$n^2$为奇数，则$n$为奇数。",
+          "answers_changed": false
+        }
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】反驳“若实数$a>b$，则$a^2>b^2$”。",
+        "analysis": "取$a=-1,b=-2$，满足$a>b$，却有$a^2=1<4=b^2$。必须同时核验前提与结论，而不只是找两数使平方逆序。"
+      }
+    ],
+    "MATH-ALG-0001": [
+      {
+        "en": "",
+        "zh": "【原创母题】解关于$x$的不等式$ax>a$，其中$a\\in\\mathbb R$。",
+        "analysis": "化为$a(x-1)>0$。当$a>0$，解$x>1$；当$a<0$，解$x<1$；当$a=0$，原式为$0>0$，解集为空。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】解$\\sqrt{x+1}=x-1$。",
+        "analysis": "先由根式和右侧非负得$x\\ge1$；平方得$x+1=(x-1)^2$，即$x(x-3)=0$。候选$0,3$中只有$3$满足$x\\ge1$，故解为$x=3$。"
+      }
+    ]
+  },
+  "shared_edits": {
+    "js/core/subjects.js": [
+      [
+        "['MATH-LOGIC-0001','MATH-LOGIC-0002','MATH-LOGIC-0004','MATH-LOGIC-0005']",
+        "['MATH-LOGIC-0001','MATH-LOGIC-0002','MATH-LOGIC-0004','MATH-LOGIC-0005','MATH-LOGIC-0006','MATH-LOGIC-0007','MATH-LOGIC-0008','MATH-ALG-0001']"
+      ],
+      [
+        "// Cross-lesson references are explicit declarations for chemistry and the four\n    // scoped math foundations, never inferred from a shared concept.",
+        "// Cross-lesson references are explicit declarations for chemistry and the eight\n    // scoped math foundations, never inferred from a shared concept."
+      ]
+    ]
+  },
+  "subjects_before_sha256": "e9f8e68fb31ad4eaf9c46804fbf3c08e68bef2122cb37155d9f1f0643938460f",
+  "build_addition": "    from content.math_logic_algebra import extend_guides as extend_math_logic_algebra\n    science_out=extend_math_logic_algebra(science_out,dataset(ROOT/'js/data/math.js'))\n",
+  "build_before_sha256": "f312b6707271c611021c66630b42337d81ea7279e9286262fe5f1eedfda7a334"
+}

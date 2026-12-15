@@ -1,0 +1,303 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "GAOKAO2019",
+  "module_name": "GAOKAO2019",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-PHY-JS-2019-12",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2019-jiangsu-gaokao-physics",
+      "source_question": "12",
+      "source_kind": "gaokao",
+      "source": "2019年江苏高考物理第12题",
+      "source_year": 2019,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "12．[选修3-5]（12分）\n（1）质量为$M$的小孩站在质量为$m$的滑板上，小孩和滑板均处于静止状态，忽略滑板与地面间的摩擦。小孩沿水平方向跃离滑板，离开滑板时的速度大小为$v$，此时滑板的速度大小为（　）\nA. $\\frac{m}{M}v$　B. $\\frac{M}{m}v$　C. $\\frac{m}{m+M}v$　D. $\\frac{M}{m+M}v$\n（2）$100$年前，卢瑟福用$\\alpha$粒子轰击氮核打出了质子。后来，人们用$\\alpha$粒子轰击$^{60}_{28}\\mathrm{Ni}$核也打出了质子：$^{4}_{2}\\mathrm{He} + ^{60}_{28}\\mathrm{Ni} \\rightarrow ^{62}_{29}\\mathrm{Cu} + ^{1}_{1}\\mathrm{H} + \\mathrm{X}$；该反应中的$\\mathrm{X}$是______（选填“电子”“正电子”或“中子”）。此后，对原子核反应的持续研究为核能利用提供了可能。目前人类获得核能的主要方式是______（选填“核衰变”“核裂变”或“核聚变”）。\n（3）在“焊接”视网膜的眼科手术中，所用激光的波长$\\lambda = 6.4 \\times 10^{-7}\\,\\mathrm{m}$，每个激光脉冲的能量$E = 1.5 \\times 10^{-2}\\,\\mathrm{J}$。求每个脉冲中的光子数目。（已知普朗克常量$h = 6.63 \\times 10^{-34}\\,\\mathrm{J\\cdot s}$，光速$c = 3 \\times 10^8\\,\\mathrm{m/s}$。计算结果保留一位有效数字）",
+      "options": [],
+      "answer": "（1）B\n（2）中子；核裂变\n（3）光子能量 $\\varepsilon = \\frac{hc}{\\lambda}$，光子数目 $n = \\frac{E}{\\varepsilon}$，代入数据得 $n = 5\\times 10^{16}$",
+      "knowledge_id": "PHY-MECH-0045",
+      "secondary_ids": [
+        "PHY-MOD-0001"
+      ],
+      "thinking": {
+        "breakthrough": "（1）系统水平方向动量守恒、反冲时 $Mv = m v_\\text{板}$；（2）按质量数守恒与核电荷数守恒定未知粒子；（3）先算单个光子能量 $\\varepsilon = \\frac{hc}{\\lambda}$，再用总脉冲能量除单个光子能量求光子数。",
+        "pitfall": "第（1）问易把 $M$ 和 $m$ 写反；第（3）问要注意原网传文本印刷把 $10^{-7}\\,\\mathrm{m}$ 误植为 $10^7$ 应结合可见光激光波长与计算结果 $5\\times 10^{16}$ 核对数量级，同时不要把激光总能量与单光子能量混为一谈。"
+      },
+      "analysis": [
+        "（1）光滑水平面上小孩和滑板组成的系统初始静止、水平动量守恒：$0 = Mv - mv_\\text{板}$，解得滑板速度大小为 $\\frac{M}{m}v$，故选 B。",
+        "（2）由质量数守恒：$4 + 60 = 62 + 1 + A_\\mathrm{X} \\Rightarrow A_\\mathrm{X} = 1$；电荷数守恒：$2 + 28 = 29 + 1 + Z_\\mathrm{X} \\Rightarrow Z_\\mathrm{X} = 0$，故 $\\mathrm{X}$ 为中子；目前核电站等人类大规模利用核能的主要方式为核裂变。",
+        "（3）每个光子能量 $\\varepsilon = \\frac{hc}{\\lambda} = \\frac{6.63\\times 10^{-34}\\times 3\\times 10^8}{6.4\\times 10^{-7}} \\approx 3.1\\times 10^{-19}\\,\\mathrm{J}$；则每个激光脉冲含光子数 $n = \\frac{E}{\\varepsilon} = \\frac{1.5\\times 10^{-2}}{3.1\\times 10^{-19}} \\approx 5\\times 10^{16}$。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [
+        "反冲与动量守恒",
+        "核反应方程",
+        "光子能量与光子数"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "chapter": "力学",
+      "section": "爆炸、反冲与内能释放"
+    },
+    {
+      "id": "GAOKAO-PHY-JS-2019-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2019-jiangsu-gaokao-physics",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2019年江苏高考物理第13题",
+      "source_year": 2019,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "13A．[选修3-3]（12分）\n（1）在没有外界影响的情况下，密闭容器内的理想气体静置足够长时间后，该气体（　）\nA. 分子的无规则运动停息下来\nB. 每个分子的速度大小均相等\nC. 分子的平均动能保持不变\nD. 分子的密集程度保持不变\n（2）由于水的表面张力，荷叶上的小水滴总是球形的。在小水滴表面层中，水分子之间的相互作用总体上表现为______（选填“引力”或“斥力”）。分子势能$E_p$和分子间距离$r$的关系图象如题13A-1图所示，能总体上反映小水滴表面层中水分子$E_p$的是图中______（选填“$A$”“$B$”或“$C$”）的位置。\n（3）如题13A-2图所示，一定质量理想气体经历$A\\to B$的等压过程，$B\\to C$的绝热过程（气体与外界无热量交换），其中$B\\to C$过程中内能减少$900\\,\\mathrm{J}$。求$A\\to B\\to C$过程中气体对外界做的总功。",
+      "options": [],
+      "answer": "（1）CD\n（2）引力；C\n（3）$A\\to B$过程 $W_1 = -p(V_B - V_A) = -600\\,\\mathrm{J}$；$B\\to C$过程由热力学第一定律 $W_2 = \\Delta U = -900\\,\\mathrm{J}$；则对外界做的总功 $W_\\text{外} = -(W_1 + W_2) = 1500\\,\\mathrm{J}$",
+      "knowledge_id": "PHY-THERM-0010",
+      "secondary_ids": [
+        "PHY-THERM-0003"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-JS-2019-13-fig1.png",
+          "title": "分子势能Ep-r曲线与理想气体等压-绝热p-V图像",
+          "caption": "题13A-1图（Ep随分子间距r变化曲线）与题13A-2图（A→B等压膨胀与B→C绝热膨胀过程）",
+          "source": "2019年江苏高考物理第13A题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "紧扣热学三大关键点：（1）宏观平衡态分子热运动永不停息且速率分布恒定；（2）液体表面层分子间距大于内部平衡距离 $r_0$，分子力表现引力，位于 $E_p\\text{-}r$ 曲线谷底右侧；（3）等压膨胀功用 $p\\Delta V$、绝热膨胀功由 $\\Delta U = W$ 给出。",
+        "pitfall": "混淆“分子势能最小值处 $B$（$r=r_0$）”与“表面层分子间距较大处 $C$（$r > r_0$）”；以及分清“气体对外界做功”和热力学第一定律中“外界对气体做功 $W$”的符号正负。"
+      },
+      "analysis": [
+        "（1）热力学平衡态下气体分子无规则热运动永不停息且遵循统计分布（并非每个分子速率相等），只是宏观状态不变即温度与体积不变，故分子平均动能和分子密集程度保持不变，选 CD。",
+        "（2）液体表面层水分子比液体内部稀疏，分子间距离 $r > r_0$，总体表现相互吸引（形成表面张力）；在 $E_p\\text{-}r$ 曲线上，$B$ 点是 $r=r_0$ 的势能最低点，$C$ 点位于 $r > r_0$ 右支，故选填“引力”与“C”。",
+        "（3）$A\\to B$ 为等压膨胀过程，由题 13A-2 图读出 $p = 6\\times 10^5\\,\\mathrm{Pa}$，$V_A = 2\\times 10^{-3}\\,\\mathrm{m^3}$，$V_B = 3\\times 10^{-3}\\,\\mathrm{m^3}$，气体对外做功 $W_{1\\text{外}} = p(V_B - V_A) = 6\\times 10^5\\times 10^{-3} = 600\\,\\mathrm{J}$；$B\\to C$ 为绝热过程（$Q=0$），由热力学第一定律知气体对外做功 $W_{2\\text{外}} = -\\Delta U = 900\\,\\mathrm{J}$。故全过程对外界做总功 $W_\\text{外} = 600 + 900 = 1500\\,\\mathrm{J}$。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "等压变化做功",
+        "分子势能与表面张力",
+        "绝热过程与热力学第一定律"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "chapter": "热学",
+      "section": "等压变化与体积温度关系"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2019-14",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2019-beijing-gaokao-physics",
+      "source_question": "14",
+      "source_kind": "gaokao",
+      "source": "2019年北京市普通高考物理第14题",
+      "source_year": 2019,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "利用图1所示的装置（示意图），观察光的干涉、衍射现象，在光屏上得到如图2中甲和乙两种图样。下列关于P处放置的光学元件说法正确的是（　　）",
+      "options": [
+        "甲对应单缝，乙对应双缝",
+        "甲对应双缝，乙对应单缝",
+        "都是单缝，甲对应的缝宽较大",
+        "都是双缝，甲对应的双缝间距较大"
+      ],
+      "answer": "A",
+      "knowledge_id": "PHY-OPT-0008",
+      "secondary_ids": [
+        "PHY-OPT-0007"
+      ],
+      "thinking": {
+        "breakthrough": "区分单缝衍射条纹与双缝干涉条纹的典型特征：单缝衍射中央明条纹最宽最亮、两侧不等距递减；双缝干涉条纹近似等间距且亮度均匀。",
+        "pitfall": "忘记“中央宽、两边窄”是衍射的核心标志，误将甲当成双缝或仅靠缝宽大小区分甲乙。"
+      },
+      "analysis": [
+        "步骤1（识别图2甲、乙条纹特征）：图2甲中正中央的亮条纹宽度明显大于两侧其他亮条纹，且向两侧亮度迅速减弱，这是单缝衍射条纹的典型分布；图2乙中各明暗条纹间距相等且宽度均匀，是双缝干涉条纹的典型分布。",
+        "步骤2（确定P处光学元件）：因此甲图样对应P处放置单缝，乙图样对应P处放置双缝，故选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cognitive_dimension": "concept_essential",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2019-14-fig1.png",
+          "title": "原卷第14题光的干涉与衍射图样示意图",
+          "caption": "图1为光源、光学元件P与光屏共轴示意图；图2给出光屏上甲、乙两种条纹图样，其中甲中央亮纹明显更宽且两侧条纹渐窄渐暗，乙呈现等间距、亮暗相间的均匀条纹。",
+          "source": "2019年北京市普通高考物理第14题；content/raw_papers/physics/2019-beijing-gaokao-physics/gaokao-detail-7.json"
+        }
+      ],
+      "chapter": "光学",
+      "section": "光的衍射、孔缝尺度与分辨限制"
+    },
+    {
+      "id": "GAOKAO-PHY-JS-2019-10",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2019-jiangsu-gaokao-physics",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "source": "2019年江苏省普通高考物理第10题",
+      "source_year": 2019,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "某兴趣小组用如题10-1图所示的装置验证动能定理．\n（1）有两种工作频率均为50 Hz的打点计时器供实验选用：\nA．电磁打点计时器\nB．电火花打点计时器\n为使纸带在运动时受到的阻力较小，应选择_______（选填“A”或“B”）．\n（2）保持长木板水平，将纸带固定在小车后端，纸带穿过打点计时器的限位孔．实验中，为消除摩擦力的影响，在砝码盘中慢慢加入沙子，直到小车开始运动．同学甲认为此时摩擦力的影响已得到消除．同学乙认为还应从盘中取出适量沙子，直至轻推小车观察到小车做匀速运动．看法正确的同学是_____（选填“甲”或“乙”）．\n（3）消除摩擦力的影响后，在砝码盘中加入砝码．接通打点计时器电源，松开小车，小车运动．纸带被打出一系列点，其中的一段如题10-2图所示．图中纸带按实际尺寸画出，纸带上A点的速度v_A=______m/s．\n（4）测出小车的质量为M，再测出纸带上起点到A点的距离为L．小车动能的变化量可用ΔE_k=(1/2)Mv_A²算出．砝码盘中砝码的质量为m，重力加速度为g；实验中，小车的质量应______（选填“远大于”“远小于”或“接近”）砝码、砝码盘和沙子的总质量，小车所受合力做的功可用W=mgL算出．多次测量，若W与ΔE_k均基本相等则验证了动能定理．",
+      "options": [],
+      "answer": "（1）B；（2）乙；（3）0.31（0.30～0.33均正确）；（4）远大于。",
+      "knowledge_id": "PHY-EXP-0008",
+      "secondary_ids": [
+        "PHY-MECH-0022"
+      ],
+      "thinking": {
+        "breakthrough": "理解动能定理实验三大关键：电火花计时器无振针接触纸带摩擦更小；最大静摩擦力大于滑动摩擦力，补偿阻力须达“轻推匀速”；用平均速度代替中间时刻瞬时速度，并用 M ≫ m_总 保证绳拉力近似等于 mg。",
+        "pitfall": "混淆最大静摩擦力与滑动摩擦力（误认“刚启动”即消除摩擦力）；忽略砝码盘和沙子质量随小车一起加速带来的失重偏差而未满足“远大于”。"
+      },
+      "analysis": [
+        "步骤1（选打点计时器与平衡摩擦力）：电火花打点计时器利用电火花放电打点，不像电磁打点计时器通过振针敲击复写纸产生较大机械摩擦，故选 B。由“刚要开始滑动”对应最大静摩擦力略大于匀速滑动时的滑动摩擦力，为精准抵消滑动摩擦力应从盘中取出少量沙子至轻推小车匀速运动，故乙同学正确。",
+        "步骤2（瞬时速度计算与质量近似条件）：利用匀变速直线运动中间时刻瞬时速度等于相邻两点间的平均速度 v_A = x / (2T)（50 Hz 对应 T = 0.02 s），按实际尺寸测得 A 点前后等距区间位移可得 v_A ≈ 0.31 m/s（0.30～0.33 m/s 均符合范围）。由牛顿第二定律 T = M·mg / (M + m_总)，欲使拉力 W ≈ mgL 成立，小车质量 M 须远大于砝码、砝码盘和沙子的总质量。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "cognitive_dimension": "experimental_inquiry",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-JS-2019-10-fig1.png",
+          "title": "原卷第10题验证动能定理实验装置图（题10-1图）",
+          "caption": "长木板水平放置，右侧有打点计时器与纸带相连小车，左侧通过定滑轮挂有砝码盘。",
+          "source": "2019年江苏省普通高考物理第10题；content/raw_papers/physics/2019-jiangsu-gaokao-physics/q10-1.png"
+        },
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-JS-2019-10-fig2.png",
+          "title": "原卷第10题实验打出纸带（题10-2图）",
+          "caption": "按实际尺寸画出的打点纸带，中央点记为A，用于测量A点左右对称间隔以求瞬时速度v_A。",
+          "source": "2019年江苏省普通高考物理第10题；content/raw_papers/physics/2019-jiangsu-gaokao-physics/q10-2.png"
+        }
+      ],
+      "chapter": "实验与数据",
+      "section": "探究做功与动能变化关系"
+    },
+    {
+      "id": "GAOKAO-PHY-NATC-2019-33",
+      "source_question": "33",
+      "type": "open",
+      "knowledge_id": "PHY-EXP-0020",
+      "difficulty": "easy",
+      "cognitive_dimension": "experimental_inquiry",
+      "stem": "用油膜法估算分子大小的实验中，首先需将纯油酸稀释成一定浓度的油酸酒精溶液，稀释的目的是________________________________________________________________。实验中为了测量出一滴已知浓度的油酸酒精溶液中纯油酸的体积，可以________________________________________________________________________________。为得到油酸分子的直径，还需测量的物理量是___________________________________。",
+      "answer": "使油酸在浅盘的水面上容易形成一块单分子层油膜；把油酸酒精溶液一滴一滴地滴入小量筒中，测出 1 mL 油酸酒精溶液的滴数，得到一滴溶液中纯油酸的体积；单分子层油膜的面积",
+      "answer_source": "unofficial",
+      "rubric": [
+        {
+          "point": "写出稀释目的：使油酸在水面上容易形成单分子层油膜",
+          "score": 2
+        },
+        {
+          "point": "写出累积法测一滴溶液体积并乘以浓度得纯油酸体积",
+          "score": 2
+        },
+        {
+          "point": "写出还需测量的物理量：单分子层油膜的面积",
+          "score": 1
+        }
+      ],
+      "thinking": {
+        "breakthrough": "油膜法核心模型为 d = V_纯 / S：稀释酒精既减少单滴纯油酸量又助铺展成单分子层；单滴体积太小须用累积滴数法测量；最后测油膜面积 S 即可求直径 d。",
+        "pitfall": "答成“为了测总溶液体积”而遗漏“单分子层油膜”的核心建模前提，或忘记将一滴溶液体积乘以油酸体积分数。"
+      },
+      "analysis": [
+        "步骤1（稀释目的）：纯油酸一滴体积过大且不易在水面充分铺开，用酒精稀释后酒精易溶于水并挥发，可使油酸在浅盘水面上容易形成一块单分子层油膜。",
+        "步骤2（一滴纯油酸体积测法）：单滴液体体积微小难以直接测量，可采用累积法——把油酸酒精溶液一滴一滴地滴入小量筒中，测出 1 mL（或一定体积）溶液的总滴数 N，结合已知体积浓度 η 算出一滴溶液中纯油酸的体积 V = η / N。",
+        "步骤3（分子直径计算所需量）：将油酸分子视为球形且紧密排列成单分子层，分子直径 d = V / S，因此还需测量的物理量是单分子层油膜的面积 S。"
+      ],
+      "raw_paper_id": "2019-national_3-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2019,
+      "region": "全国卷III",
+      "source": "2019年全国卷III省普通高考物理第33题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "油膜法估测分子尺寸与稀释量换算"
+    }
+  ]
+}

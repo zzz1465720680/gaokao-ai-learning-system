@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryBatch20(v){
+    var registry={"CHEM-STRC-0008": {"asset": "assets/diagrams/radii-ionization-bonding-five-native-20261006-CHEM-STRC-0008.svg", "width": 900, "height": 1760, "alt": "可比半径与等电子离子完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0009": {"asset": "assets/diagrams/radii-ionization-bonding-five-native-20261006-CHEM-STRC-0009.svg", "width": 900, "height": 1760, "alt": "逐级电离跳跃与氮氧异常完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0010": {"asset": "assets/diagrams/radii-ionization-bonding-five-native-20261006-CHEM-STRC-0010.svg", "width": 900, "height": 1760, "alt": "键极性与整体分子偶极完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0011": {"asset": "assets/diagrams/radii-ionization-bonding-five-native-20261006-CHEM-STRC-0011.svg", "width": 900, "height": 1760, "alt": "逐键清点σ与π完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0013": {"asset": "assets/diagrams/radii-ionization-bonding-five-native-20261006-CHEM-STRC-0013.svg", "width": 900, "height": 1760, "alt": "电子域、杂化与原子构型完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-batch20' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-batch20',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'本批课程完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

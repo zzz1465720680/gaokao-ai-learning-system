@@ -1,0 +1,53 @@
+{
+  "scope": "Exact full-builder projection and prewrite validation repair; no generated content or audio change.",
+  "files": {
+    "tools/build_course_content.py": {
+      "before_sha256": "4cb32c9bf0c0361d0281ec0b7e93cdd4b656581e98f9f4d061ccf951ae4593c9",
+      "after_sha256": "59939339d7b5e7e63882ae14fae1aa1fd6a9618e85e4405d906c5cabac27d6d6",
+      "hunks": [
+        {
+          "before_start": 142,
+          "before_end": 143,
+          "after_start": 142,
+          "after_end": 145,
+          "before": [
+            "    write_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE',project_opinion_kb(project_logical_kb(project_cause_kb(project_chart_kb(project_continuation_kb(project_speech_kb(project_closings_kb(project_body_kb(project_inference_kb(project_reading_kb(project_structure_kb(project_openings_kb(project_forms_kb(project_tag_kb(project_future_kb(project_kb(kb,True),True),True),True),True),True),True),True),True),True),True),True),True),True),True),True))\n"
+          ],
+          "after": [
+            "    final_kb=project_opinion_kb(project_logical_kb(project_cause_kb(project_chart_kb(project_continuation_kb(project_speech_kb(project_closings_kb(project_body_kb(project_inference_kb(project_reading_kb(project_structure_kb(project_openings_kb(project_forms_kb(project_tag_kb(project_future_kb(project_kb(kb,True),True),True),True),True),True),True),True),True),True),True),True),True),True),True),True)\n",
+            "    final_kb=project_relative_kb(final_kb,True)\n",
+            "    final_kb=project_adverbial_kb(final_kb,True)\n"
+          ]
+        },
+        {
+          "before_start": 207,
+          "before_end": 207,
+          "after_start": 209,
+          "after_end": 215,
+          "before": [],
+          "after": [
+            "    # The author source already carries this exact reviewed question revision.\n",
+            "    # Normalize only that complete object before replaying the strict old/new layer.\n",
+            "    from content import reading_sentence_depth as reading_revision\n",
+            "    if data['questions'].get(reading_revision.QID)!=reading_revision.D['question_after']:\n",
+            "        raise ValueError('Full build reading source question is not the exact reviewed revision')\n",
+            "    data['questions'][reading_revision.QID]=copy.deepcopy(reading_revision.B['question_before'])\n"
+          ]
+        },
+        {
+          "before_start": 224,
+          "before_end": 224,
+          "after_start": 232,
+          "after_end": 236,
+          "before": [],
+          "after": [
+            "    data=project_relative_course(data,True)\n",
+            "    data=project_adverbial_course(data,True)\n",
+            "    # Both complete targets have passed strict projections before either write.\n",
+            "    write_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE',final_kb)\n"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "baseline_commit": "633e07433dc5549eafef684c07c8d393be5a68f7",
+  "knowledge_ids": [
+    "MATH-ALG-0002",
+    "MATH-ALG-0003",
+    "MATH-ALG-0005",
+    "MATH-ALG-0006"
+  ],
+  "math_sha256": "eaabdf29d62ead776b19b3dbf6df478d42c5d5ddf944fc66f5b5347d0beb6d67",
+  "science_sha256": "82e2b1d5319857ae2257b24a246b0f648519ac8c6f6cfe8fef488f51de93d028",
+  "prior_guides_sha256": "746fc0a728c15b0fd80bf1e879ee9978580e4e4d2090b76b9594c75ad2f79fd3",
+  "protected_files": {
+    "js/data/math.js": "4bc344f13a378bbe19974cd10b122eba25b4ada3ccbdbeccd43eaca55e027a05",
+    "js/data/chemistry.js": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc",
+    "js/data/physics.js": "42656afb73ba78f2ba2fe7bfa9e35913d9adc288f4c80574c0217c61074a7c29",
+    "js/data/biology.js": "6b05735c01deae50f96e01669966b077f0f76ba6d024604ee840832e68fa1169",
+    "js/data/teachingGuides.js": "c9e3b9469524e32a42942668ea787633e7c1d9230aa4c06d77c652ee64dc457d",
+    "js/data/courseContent.js": "e2835f401bc77b0f1dce9c7b1663553a2844e6fb9ca7295742336244adfc8dc5",
+    "js/core/store.js": "585691f1c916453c130b525722cd4bda05cee9c7e5221cae94061ab25b0b276b",
+    "js/core/storage_db.js": "2cb8f7e504495aae0f62c487bcdcdaf2d7c01947d001737bd238217345353706",
+    "js/core/learning_checks.js": "4239310af3bcd110ac6774e28abaa7452d5bd40382a3f463eae1eabcd2903381",
+    "js/ui/reference-panels.js": "44412ea6fd2a8d56a7ddc74913cbc9fcd0e5868e3a5909fa220eb5724cd9cf5c",
+    "js/ui/pages-teaching.js": "68869fc0c2bbb1f0716017db99d622cd41e165134d7d1670b5bfbc9fc0a3dd8f",
+    "js/ui/teaching-diagrams.js": "cdef2effb77ac1cd88d45011092a7463cc56af3dbf3ff605e506e8621c1a6f70",
+    "tools/content_workflow/v1/workflow.py": "3c785b12e726d70869da2381e0c1669b7d0cf55fba8f7ee2bef467e387ac7d1e",
+    "tools/content_workflow/v1/protocol.md": "3757e7d74c63379118b9b31e27aed9a19b537872d32ca2e0919d1bd76efa2b10",
+    "tools/content_workflow/v1/lesson.template.json": "37d22750451510d25f45bed91325fcc73d59e1e6e7f71afce1849dfeca0ff291",
+    "js/ui/pages-physics.js": "c1b41fde2746574e34068d3aebe6b4b85a49f281d3ea2d2bb88716ac858818b4",
+    "tools/content/math_logic_foundations.py": "151e6c7984a5745cfc1350d44eb568ff26fd26097d4b1c3286c7017f90d29feb",
+    "tools/content/math_logic_foundations_baseline.json": "3ff7ecf4ef6e68ed6df5927e97842a347e0af92ea83ed5dec407a613df5b2aca",
+    "tools/content/math_logic_foundations_revision.json": "f5373621d5dbe43aa75a0b54abbff4feb372882bd0471a2cb21844b18006d9ff",
+    "tools/tests/math-logic-foundations-four.py": "8f3950675381ad6e9b6ac48112eb75fef7726501e4a15996f5a839f865fc32ae",
+    "tools/tests/math-logic-foundations-four-runtime.cjs": "2b544a39169cf7f54896cc42313f7deee1ce1e59815a194556c5bba5afd10ef5",
+    "tools/content/math_logic_algebra.py": "6578c0bcdc8b09edd3eaa025d07368873c558b38d0cb4dd2a1bbf4c676903b2d",
+    "tools/content/math_logic_algebra_baseline.json": "c4e73e99a02a881fe4b98a59465f277392cc81785c1f74092d73b1685435282e",
+    "tools/content/math_logic_algebra_revision.json": "887b00ab9e5e680ef2056c51b71c1a24bfb2416b610a197eef0a66115914e8b9",
+    "tools/tests/math-logic-algebra-four.py": "eb9e162723d5560cf2168c7f756f641bf3c67ff34731c47dbcffa9685aa1f8df",
+    "tools/tests/math-logic-algebra-four-runtime.cjs": "2b235bcd1f94bb23ff5bf69b85bd37fa5893d69997e33c013a3fcea027855f44"
+  },
+  "original_examples": {
+    "MATH-ALG-0002": [
+      {
+        "en": "",
+        "zh": "【原创母题】方程$x^2-5x+3=0$的两根为$x_1,x_2$，求$1/x_1+1/x_2$。",
+        "analysis": "$\\Delta=13>0$，两实根存在；积为$3\\ne0$，倒数有意义。所求为$(x_1+x_2)/(x_1x_2)=5/3$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求$x^2-2ax+a+2=0$有两个不同正实根的$a$范围。",
+        "analysis": "要求$\\Delta=4(a^2-a-2)>0$，即$a<-1$或$a>2$；根和$2a>0$，根积$a+2>0$。三者交集为$a>2$。"
+      }
+    ],
+    "MATH-ALG-0003": [
+      {
+        "en": "",
+        "zh": "【原创母题】解$-x^2+3x+4\\ge0$。",
+        "analysis": "乘以负一并反向，得$x^2-3x-4\\le0$，分解为$(x-4)(x+1)\\le0$。两根之间含端点，解集为$[-1,4]$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求使$x^2-2x+a>0$对一切实数$x$成立的$a$。",
+        "analysis": "配方为$(x-1)^2+a-1$，最小值在$x=1$取得，为$a-1$。要求$a-1>0$，故$a>1$；非严格版本则为$a\\ge1$。"
+      }
+    ],
+    "MATH-ALG-0005": [
+      {
+        "en": "",
+        "zh": "【原创母题】解$|2x-1|\\le3$。",
+        "analysis": "由$-3\\le2x-1\\le3$，得到$-2\\le2x\\le4$，所以$x\\in[-1,2]$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求$|x+1|+|x-2|$的最小值及全部取到位置。",
+        "analysis": "它是到数轴两点$-1,2$的距离之和，不小于两点距离$3$。当且仅当$x\\in[-1,2]$时两段距离拼成这段线段，因此最小值$3$且取等集合为整个闭区间。"
+      }
+    ],
+    "MATH-ALG-0006": [
+      {
+        "en": "",
+        "zh": "【原创母题】若$x>0$，求$2x+8/x$的最小值。",
+        "analysis": "两项正且积恒为$16$，故和不小于$2\\sqrt{16}=8$。等号需$2x=8/x$，由$x>0$得$x=2$，可以取到。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】$x\\ge3$，求$x+4/x$最小值。",
+        "analysis": "基本不等式下界$4$要求$x=2$，不在定义域内。对$x\\ge3$，比较与端点：$x+4/x-13/3=(x-3)(3x-4)/(3x)\\ge0$。故最小值为$13/3$，在$x=3$取得。"
+      }
+    ]
+  },
+  "shared_edits": {
+    "js/core/subjects.js": [
+      [
+        "'MATH-LOGIC-0008','MATH-ALG-0001']",
+        "'MATH-LOGIC-0008','MATH-ALG-0001','MATH-ALG-0002','MATH-ALG-0003','MATH-ALG-0005','MATH-ALG-0006']"
+      ]
+    ]
+  },
+  "subjects_before_sha256": "76b3948bb1f291b68f3d10c6725256e7bbafc83671291def7829402875775fe2",
+  "build_before_sha256": "28009085ad26a0e49c092daadbdc31c35cc5cf16e2f215339d76e943bc618350",
+  "build_addition": "    from content.math_algebra_foundations import extend_guides as extend_math_algebra_foundations\n    science_out=extend_math_algebra_foundations(science_out,dataset(ROOT/'js/data/math.js'))\n"
+}

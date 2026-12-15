@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高考 AI 备考系统</title>
+<link rel="stylesheet" href="css/style.css?v=20260920-2">
+<link rel="stylesheet" href="css/course-content.css?v=20260920-2">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/subjects.css?v=20260921-5">
+<link rel="stylesheet" href="css/reading-room.css">
+<link rel="stylesheet" href="css/science-reading.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ============ 侧边导航 ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-title">高考备考</div>
+      <div class="brand-sub">AI 学习系统</div>
+      <div class="brand-ver" id="brandVer">Master Plan v1.0</div>
+    </div>
+    <div class="subject-switcher">
+      <label for="subjectSelect">当前学科</label>
+      <select id="subjectSelect" aria-label="切换学科">
+        <option value="english">英语</option>
+        <option value="physics">物理</option>
+        <option value="math">数学</option>
+        <option value="chemistry">化学</option>
+        <option value="biology">生物</option>
+      </select>
+    </div>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#today" class="nav-item" data-page="today">今天</a>
+      <a href="#masterplan" class="nav-item" data-page="masterplan">学习路径</a>
+      <a href="#courses" class="nav-item" data-page="courses">课程内容</a>
+      <a href="#kb" class="nav-item" data-page="kb">知识库</a>
+      <a href="#papers" class="nav-item" data-page="papers">试卷库</a>
+      <a href="#records" class="nav-item" data-page="records">学习记录</a>
+      <a href="#settings" class="nav-item" data-page="settings">设置</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="mini" id="sideDayInfo">—</div>
+      <div class="mini" id="sideCountdown">—</div>
+    </div>
+  </aside>
+
+  <!-- ============ 主区 ============ -->
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="菜单">☰</button>
+      <div class="topbar-title">
+        <h1 id="pageTitle">今天</h1>
+        <div class="topbar-sub" id="pageSub">—</div>
+      </div>
+      <div class="topbar-right">
+        <span class="badge" id="statusBadge">—</span>
+        <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+      </div>
+    </header>
+
+    <div id="storageAlert" role="alert" class="storage-alert" hidden></div>
+    <main id="view" class="view"><!-- 页面渲染到这里 --></main>
+
+    <footer class="footer">
+      <span>学习计划 <b id="footVer">v1.0</b> · 数据保存在本机客户端</span>
+      <span class="dot">·</span>
+      <span id="footSave">—</span>
+    </footer>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<!-- 数据层（课程 + Daily Plan + 知识库 + 题库 + 来源登记，由 tools/*.py 生成） -->
+<script src="js/data/course.js?v=20260920-2"></script>
+<script src="js/data/dailyPlans.js?v=20260920-2"></script>
+<script src="js/data/knowledgeBase.js?v=20260920-2"></script>
+<script src="js/data/sources.js?v=20260920-2"></script>
+<script src="js/data/questionBank.js?v=20260920-2"></script>
+<!-- 核心层：存储 / 引擎 / 选题引擎 / 每日课程备课 -->
+<script src="js/core/storage_db.js?v=20260930-1"></script>
+<script src="js/core/store.js?v=20260930-1"></script>
+<script src="js/core/engine.js?v=20260921-3"></script>
+<script src="js/core/question_engine.js?v=20260920-2"></script>
+<script src="js/core/lesson_contract.js?v=20260920-2"></script>
+<script src="js/core/ai.js?v=20260920-2"></script>
+<script src="js/data/wordList.js?v=20260920-2"></script>
+<script src="js/data/wordList3500.js?v=20260920-2"></script>
+<script src="js/data/learningMaterials.js?v=20260920-2"></script>
+<script src="js/data/taskContracts.js?v=20260920-2"></script>
+<script src="js/core/curriculum_runtime.js?v=20260920-2"></script>
+<script src="js/data/courseContent.js?v=20260920-2"></script>
+<script src="js/core/course_content.js?v=20260921-3"></script>
+<script src="js/core/lesson.js?v=20260921-3"></script>
+<script src="js/data/physics.js?v=20260921-2"></script>
+<script src="js/data/math.js?v=20260921-5"></script>
+<script src="js/data/chemistry.js?v=20260921-5"></script>
+<script src="js/data/biology.js?v=20260921-5"></script>
+<script src="js/data/subjectConnections.js?v=20260921-5"></script>
+<script src="js/core/subjects.js?v=20260921-5"></script>
+<script src="js/data/importedPapers.js?v=20260921-1"></script>
+<script src="js/core/papers.js?v=20260921-5"></script>
+<script src="js/data/physicsChecks.js?v=20260921-2"></script>
+<script src="js/core/learning_checks.js?v=20260921-5"></script>
+<script src="js/core/remediation.js?v=20260921-5"></script>
+<script src="js/core/study_flow.js?v=20260921-5"></script>
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/vendor/katex/auto-render.min.js"></script>
+<!-- UI 层 -->
+<script src="js/ui/dom.js?v=20260920-2"></script>
+<script src="js/ui/reference-panels.js"></script>
+<script src="js/data/teachingGuides.js"></script>
+<script src="js/data/scienceGuides.js"></script>
+<script src="js/ui/pages-dashboard.js?v=20260921-3"></script>
+<script src="js/ui/pages-plan.js?v=20260921-5"></script>
+<script src="js/ui/pages-kb.js?v=20260921-1"></script>
+<script src="js/ui/pages-lesson.js?v=20260920-2"></script>
+<script src="js/ui/pages-modules.js?v=20260920-2"></script>
+<script src="js/ui/pages-records.js?v=20260920-2"></script>
+<script src="js/ui/pages-learning.js?v=20260921-3"></script>
+<script src="js/ui/pages-courses.js?v=20260920-2"></script>
+<script src="js/ui/pages-library.js?v=20260921-5"></script>
+<script src="js/ui/pages-physics.js?v=20260921-5"></script>
+<script src="js/ui/pages-papers.js?v=20260921-5"></script>
+<script src="js/ui/pages-study-flow.js?v=20260921-5"></script>
+<script src="js/ui/teaching-diagrams.js"></script>
+<script src="js/ui/pages-teaching.js"></script>
+<script src="js/ui/app.js?v=20260921-5"></script>
+</body>
+</html>

@@ -1,0 +1,845 @@
+{
+  "knowledge_ids": [
+    "BIO-GENE-0014",
+    "BIO-GENE-0015",
+    "BIO-GENE-0016",
+    "BIO-GENE-0017",
+    "BIO-GENE-0018"
+  ],
+  "lessons": {
+    "BIO-GENE-0014": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0014-APPLY",
+            "Q-BIO-GENE-0014-T01",
+            "BIO-GENE-0012-APPLY",
+            "Q-BIO-GENE-0012-T01",
+            "BIO-GENE-0013-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0014-APPLY",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：结果相同使该方向缺乏区分力；本题关键机制、计算或边界已讲解。；/recap/0：红纯合母×白父，两模型均可全红。；回顾/易错提供关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0014-T01",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：改为隐性雌与正常雄；本题关键机制、计算或边界已讲解。；/recap/1：隐性母×正常父：X隐性儿子隐性、女儿正常携带，可与常染色体预测区分。；回顾/易错提供关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0012-APPLY",
+              "knowledge_id": "BIO-GENE-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：红色女儿X^A X^a、白色儿子X^a Y；X显性父亲给女儿相关X而儿子取Y的具体传递局部；此处颜色标签只是该模型性状。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0012-T01",
+              "knowledge_id": "BIO-GENE-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：女儿X^A X^a、儿子X^A Y；X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。；/concepts/4/body：女儿X^A X^a正常携带，儿子X^a Y；X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。"
+            },
+            {
+              "question_id": "BIO-GENE-0013-APPLY",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：不能用该方向排除其中一个；多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。；/concepts/3/body：假说相容与假说唯一不同；多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。；/concepts/4/body：女儿X^A X^a正常携带；context局部：正常父方Xᴬ使女儿至少有A的路线，可用于检查正常父亲与隐性女儿是否相容，不给完整系谱排除。；/recap/1：女儿正常携带；context局部：正常父方Xᴬ使女儿至少有A的路线，可用于检查正常父亲与隐性女儿是否相容，不给完整系谱排除。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0014-APPLY",
+            "BIO-GENE-0013-APPLY",
+            "Q-BIO-GENE-0012-T01",
+            "Q-BIO-GENE-0014-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0014-APPLY",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：因为两模型都预测两性全红：常染色体AA×aa得Aa；X连锁X^A X^A母本给儿女显性A。仅此方向不能区分，须比较更有分歧的交配。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要及示意；完整原题与context须保留。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0014-T01",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：两题共享反向交配同预测与比较候选的关键方法局部；颜色/隐性表型按各题条件解释。；e1-conclusion/exposures：两题共享反向交配同预测与比较候选的关键方法局部；颜色/隐性表型按各题条件解释。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0013-APPLY",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：两假说同预测；多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。；e1-analysis/exposures：两模型同预测，局部提示相容不等于唯一定位，不直接完成母子系谱题。；e1-conclusion/exposures：多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0012-T01",
+              "knowledge_id": "BIO-GENE-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：女儿X^A X^a，儿子X^A Y；父母X/Y传递及子代基因型的局部，当前母本不同，不给目标女儿1/2或总体1/4。；e1-analysis/exposures：X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。；e1-conclusion/exposures：X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0014-T01",
+            "BIO-GENE-0013-APPLY",
+            "Q-BIO-GENE-0012-T01",
+            "BIO-GENE-0014-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0014-T01",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不足以排除。补隐性雌与正常雄反交：常染色体模型两性均正常；典型X隐性模型儿子隐性、女儿正常携带。需分性别统计并保留题定条件。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要及示意；完整原题与context须保留。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0014-APPLY",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：两题共享反向交配同预测与比较候选的关键方法局部；颜色/隐性表型按各题条件解释。；e2-conclusion/exposures：两题共享反向交配同预测与比较候选的关键方法局部；颜色/隐性表型按各题条件解释。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0013-APPLY",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：女儿正常携带；context局部：正常父方Xᴬ使女儿至少有A的路线，可用于检查正常父亲与隐性女儿是否相容，不给完整系谱排除。；/examples/1/steps/3：女儿正常携带；context局部：正常父方Xᴬ使女儿至少有A的路线，可用于检查正常父亲与隐性女儿是否相容，不给完整系谱排除。；e2-analysis/exposures：多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。；e2-conclusion/exposures：多个假说同预测时不能唯一定位的关键方法局部，不给母子小系谱全部解释。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0012-T01",
+              "knowledge_id": "BIO-GENE-0012",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。；e2-conclusion/exposures：X/Y来源与子代基因型的局部；当前母本与目标杂合母本不同，不给女儿1/2或总体1/4。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0014-APPLY",
+            "Q-BIO-GENE-0014-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0014-APPLY",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0014-T01",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0014-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0014-APPLY",
+              "knowledge_id": "BIO-GENE-0014",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0015": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0015-APPLY",
+            "Q-BIO-GENE-0015-T01",
+            "Q-BIO-GENE-0013-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0024-APPLY",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01",
+            "BIO-GENE-0010-APPLY",
+            "Q-BIO-GENE-0010-T01",
+            "BIO-GENE-0003-APPLY",
+            "BIO-GENE-0008-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0015-APPLY",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：遗传分配与表型映射两条线；本题关键机制、计算或边界已讲解。；/recap/0：分配与表型两条线：基因可分离，早期表型可由母体统一影响。；回顾/易错提供关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0015-T01",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不能排除常染色体；本题关键机制、计算或边界已讲解。；/recap/1：只在雌性表现，仍可由常染色体限雌模型解释。；回顾/易错提供关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：不表现的雌性可传递相关等位基因；不表达不等于不携带或不传递的概念局部；当前限性情境不是常隐条件化2/3的计算。；/concepts/4/body：父亲虽然不表达仍可携带并传递；不表达不等于不携带或不传递的概念局部；当前限性情境不是常隐条件化2/3的计算。；/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/pitfalls/1：不表现者也可能携带并传递；不表达不等于不携带或不传递的概念局部；当前限性情境不是常隐条件化2/3的计算。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：父亲虽然不表达仍可携带并传递；context局部：表型正常仍可能携带并传递的概念，未给正常子代携带者概率。；/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/pitfalls/1：不表现者也可能携带并传递；context局部：表型正常仍可能携带并传递的概念，未给正常子代携带者概率。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：父亲虽然不表达仍可携带并传递；未表达仍可能携带的局部，未进行显性后代筛选及测交。；/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/pitfalls/1：不表现者也可能携带并传递；未表达仍可能携带的局部，未进行显性后代筛选及测交。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：表达是否受性别条件影响；同基因型的表型可依表达条件改变的局部，不由表型变化直接推DNA序列必变。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0010-APPLY",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0010-T01",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Aa×Aa且正常分离时基因型1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：基因型1:2:1；Aa×Aa原始1:2:1及三类基因型的具体分布局部，未解释四种来源方式如何去重。"
+            },
+            {
+              "question_id": "BIO-GENE-0008-APPLY",
+              "knowledge_id": "BIO-GENE-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：遗传分配与表型映射两条线；基因分配与表型映射是不同层次的局部，当前母体效应不是9:3:4双位点完整机制。；/recap/0：分配与表型两条线；基因分配与表型映射是不同层次的局部，当前母体效应不是9:3:4双位点完整机制。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0015-APPLY",
+            "BIO-GENE-0024-APPLY",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01",
+            "BIO-GENE-0010-APPLY",
+            "Q-BIO-GENE-0010-T01",
+            "Q-BIO-GENE-0013-T01",
+            "BIO-GENE-0003-APPLY",
+            "BIO-GENE-0008-APPLY",
+            "Q-BIO-GENE-0015-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0015-APPLY",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不违背。子代核基因仍按双亲模型分离，早期表型受母体核基因产物影响；例如Aa×Aa可有1:2:1基因型而早期表型相同。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要及示意；完整原题与context须保留。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0015-T01",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：同一输入基因型在不同环境或时期可映成不同表型；同基因型的表型可依表达条件改变的局部，不由表型变化直接推DNA序列必变。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0010-APPLY",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0010-T01",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：Aa×Aa可有1:2:1基因型；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；/examples/0/steps/3：Aa×Aa正常分离示例中仍可1:2:1；Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-analysis/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。；e1-conclusion/exposures：Aa×Aa正常分离的原始1:2:1分布局部；不补GENE5亲本表型，不给筛正常的2/3、存活加权或连续代数结果。"
+            },
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：仍可1:2:1；Aa×Aa原始1:2:1及三类基因型的具体分布局部，未解释四种来源方式如何去重。；e1-analysis/exposures：原始分布1:2:1的具体局部，未解释四种结合去重。；e1-conclusion/exposures：原始分布1:2:1的具体局部，未解释四种结合去重。"
+            },
+            {
+              "question_id": "BIO-GENE-0008-APPLY",
+              "knowledge_id": "BIO-GENE-0008",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：改变的是基因型到早期表型的关系；基因分配与表型映射是不同层次的局部，当前母体效应不是9:3:4双位点完整机制。；e1-analysis/exposures：分配规律与表型映射不同的关键方法局部，未给双位点9:3:4的全题解释。；e1-conclusion/exposures：分配规律与表型映射不同的关键方法局部，未给双位点9:3:4的全题解释。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0015-T01",
+            "Q-BIO-GENE-0013-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0015-APPLY",
+            "BIO-GENE-0024-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0015-T01",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能排除。常染色体限雌表达可完全相容；父亲不表达仍可携带并传给女儿。还需和伴X等模型比较，不作唯一定位。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要及示意；完整原题与context须保留。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0015-APPLY",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：性别限定表达可与常染色体位置相容；当前限雌而基础题限雄，不混作同一性状。；e2-conclusion/exposures：context局部：性别限定表达可与常染色体位置相容；当前限雌而基础题限雄，不混作同一性状。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：未表达不等于未携带；不表达不等于不携带或不传递的概念局部；当前限性情境不是常隐条件化2/3的计算。；e2-analysis/exposures：不表达不等于不携带或不传递的概念局部；当前限性情境不是常隐条件化2/3的计算。；e2-conclusion/exposures：重复右图明确不表达父亲仍携带Aa并传递，局部概念并非正常常隐子代2/3的条件概率。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：未表达不等于未携带；context局部：表型正常仍可能携带并传递的概念，未给正常子代携带者概率。；e2-analysis/exposures：context局部：表型正常仍可能携带并传递的概念，未给正常子代携带者概率。；e2-conclusion/exposures：重复右图明确不表达父亲仍携带Aa并传递，局部概念并非正常常隐子代2/3的条件概率。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：未表达不等于未携带；未表达仍可能携带的局部，未进行显性后代筛选及测交。；e2-analysis/exposures：未表达仍可能携带的局部，未进行显性后代筛选及测交。；e2-conclusion/exposures：重复右图明确不表达父亲仍携带Aa并传递，局部概念并非正常常隐子代2/3的条件概率。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：两类子代在同一位点均Aa但表达不同，提供不由表型变化直接判该位点突变的局部方法。；e2-conclusion/exposures：两类子代在同一位点均Aa但表达不同，提供不由表型变化直接判该位点突变的局部方法。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0015-APPLY",
+            "Q-BIO-GENE-0015-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0015-APPLY",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0015-T01",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0015-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0015-APPLY",
+              "knowledge_id": "BIO-GENE-0015",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0016": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0016-APPLY",
+            "Q-BIO-GENE-0016-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0016-APPLY",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：转化比例小于100%；本题关键机制、计算或边界已讲解。；/pitfalls/0：稳定转化不是死细胞复活，也不要求100%受体转化。；回顾/易错提供关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0016-T01",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：如果DNA酶处理同时使受体失去活性；本题关键机制、计算或边界已讲解。；/recap/1：DNA酶效应需同时核受体活性、处理有效与特异性。；回顾/易错提供关键提示。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0016-APPLY",
+            "Q-BIO-GENE-0016-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0016-APPLY",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不必然。关键是稳定改变对相应材料的依赖和可遗传性，而非必须100%受体改变；仍要排除背景等替代解释。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要及示意；完整原题与context须保留。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0016-T01",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0016-T01",
+            "BIO-GENE-0016-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0016-T01",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：支持DNA对该转化作用必要，处理有效前提下被蛋白酶去掉的成分不是不可替代因素。必要控制包括确认受体活性未被DNA酶相关条件损害，并核处理有效/特异。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要及示意；完整原题与context须保留。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0016-APPLY",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：基础DNA酶题的受体损伤替代解释已展示。；e2-conclusion/exposures：context局部：基础DNA酶题的受体损伤替代解释已展示。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0016-APPLY",
+            "Q-BIO-GENE-0016-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0016-APPLY",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0016-T01",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0016-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0016-APPLY",
+              "knowledge_id": "BIO-GENE-0016",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0017": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0017-APPLY",
+            "Q-BIO-GENE-0017-T01",
+            "BIO-CELL-0030-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0017-APPLY",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：后期裂解释放含标记子代；本题关键机制、计算或边界已讲解。；/recap/1：先进入可后释放；按时间和步骤解释残留与分布。；回顾/易错提供关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：DNA碱基与蛋白质氨基酸都含氮；本题关键机制、计算或边界已讲解。；/recap/0：N共有难区分；经典S/P按具体材料分组追踪。；回顾/易错提供关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：终点分布需与分子身份、时间；示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。；/recap/1：先进入可后释放；示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0017-APPLY",
+            "BIO-CELL-0030-APPLY",
+            "Q-BIO-GENE-0017-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0017-APPLY",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：可能是后期宿主裂解释放含标记子代或DNA相关物质，使上清信号增加；需时序等证据区分初始未进入与后期再释放，不能仅看终点。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要及示意；完整原题与context须保留。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：任何示踪先写所标元素、所追分子与观察时点；示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。；e1-analysis/exposures：示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。；e1-conclusion/exposures：示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0017-T01",
+            "BIO-CELL-0030-APPLY",
+            "BIO-GENE-0017-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：单用N通常不适合，因为DNA和蛋白均含氮。经典材料分别用S追踪含硫蛋白、P追踪DNA，从而区分去向；选择依具体组成而非无条件规则。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要及示意；完整原题与context须保留。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0017-APPLY",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：基础蛋白标记组的分子组成背景，未解释沉淀残留机制。；e2-conclusion/exposures：context局部：基础蛋白标记组的分子组成背景，未解释沉淀残留机制。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：分离位置不自动等于原始来源；示踪终点不能直接定位最初/直接过程的方法局部，当前追踪DNA，不给氨基酸碳到CO2的全部路线。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0017-APPLY",
+            "Q-BIO-GENE-0017-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0017-APPLY",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0017-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0017-APPLY",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0018": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0018-APPLY",
+            "Q-BIO-GENE-0018-T01",
+            "BIO-CELL-0009-APPLY",
+            "Q-BIO-GENE-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0018-APPLY",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：20、10、40、30；本题关键机制、计算或边界已讲解。；/recap/0：互补链组成：20、10、40、30；整体两两相等。；回顾/易错提供关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0018-T01",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：600−2=598；本题关键机制、计算或边界已讲解。；/recap/1：300对GC40%：A180、氢键720、骨架键598。；回顾/易错提供关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：只给数量不能恢复具体排列序列；组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：DNA两条链反向平行；互补链反向平行的局部方向基础，未给RNA用U及题定模板的具体序列答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0018-APPLY",
+            "BIO-CELL-0009-APPLY",
+            "Q-BIO-GENE-0018-T01",
+            "Q-BIO-GENE-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0018-APPLY",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：互补链A、T、G、C依次20、10、40、30；双链合计A=T=30，G=C=70。不能由数量唯一恢复序列。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要及示意；完整原题与context须保留。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0018-T01",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：实际右图示A-T两条、G-C三条氢键及骨架/方向，为300对计数提供局部结构规则。；e1-conclusion/exposures：实际右图示A-T两条、G-C三条氢键及骨架/方向，为300对计数提供局部结构规则。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：不能由数量唯一恢复序列；组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。；/examples/0/steps/4：数量信息仍不确定排列顺序；组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。；e1-question/exposures：组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。；e1-conclusion/exposures：组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：互补链反向平行的局部方向基础，未给RNA用U及题定模板的具体序列答案。；e1-conclusion/exposures：互补链反向平行的局部方向基础，未给RNA用U及题定模板的具体序列答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0018-T01",
+            "BIO-CELL-0009-APPLY",
+            "BIO-GENE-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0018-T01",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：A为180个，氢键720个，磷酸二酯键598个；前提为完整常规线性双链。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要及示意；完整原题与context须保留。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0018-APPLY",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：基础1000核苷酸例使用同一按对数算氢键、线性两链算骨架的方法，数字不同。；e2-conclusion/exposures：context局部：基础1000核苷酸例使用同一按对数算氢键、线性两链算骨架的方法，数字不同。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：数量也不能代替序列；组成计数不唯一确定排列序列的关键局部，未给蛋白编码方向和区段全部判断。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0018-APPLY",
+            "Q-BIO-GENE-0018-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0018-APPLY",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0018-T01",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0018-APPLY",
+              "knowledge_id": "BIO-GENE-0018",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="三大分散系粒子直径划分、丁达尔效应与半透膜渗析对比示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .zone-sol { fill: #f3f7f5; stroke: #9bb8ae; stroke-width: 1.4; }
+      .zone-col { fill: #edf5f1; stroke: #245f52; stroke-width: 2; }
+      .zone-sus { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .zone-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #25302e; text-anchor: middle; }
+      .zone-title-col { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15.5px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .zone-title-sus { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #8f5d14; text-anchor: middle; }
+      .sub-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; }
+      .tick-line { stroke: #c48b2e; stroke-width: 1.8; stroke-dasharray: 4 3; }
+      .tick-lbl { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; }
+      .light-bar { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.3; }
+      .light-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .card-hdr { fill: #f3f7f5; }
+      .card-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .beaker { fill: none; stroke: #63716a; stroke-width: 1.6; }
+      .liquid-sol { fill: #eef5f2; }
+      .liquid-col { fill: #fbe9df; }
+      .beam-pass { stroke: #d49b35; stroke-width: 2.2; stroke-dasharray: 5 4; opacity: 0.75; }
+      .beam-tyndall { fill: #f6c453; opacity: 0.45; }
+      .beam-core { stroke: #c48b2e; stroke-width: 3.2; }
+      .scatter-ray { stroke: #c48b2e; stroke-width: 1.3; opacity: 0.85; }
+      .p-ion { fill: #52605b; }
+      .p-col { fill: #245f52; }
+      .p-sus { fill: #b84a39; opacity: 0.85; }
+      .mem-paper { stroke: #52605b; stroke-width: 2.4; stroke-dasharray: 9 10; }
+      .mem-semi { stroke: #245f52; stroke-width: 2.4; stroke-dasharray: 2 4; }
+      .arrow-go { fill: none; stroke: #245f52; stroke-width: 1.6; }
+      .arrow-stop { fill: none; stroke: #b84a39; stroke-width: 1.6; }
+      .lbl-sm { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; }
+      .lbl-em { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .lbl-warn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="520" rx="10"/>
+
+  <!-- 顶部标题 -->
+  <rect class="hdr-pill" x="24" y="14" width="712" height="34" rx="17"/>
+  <text class="hdr-txt" x="380" y="31">分散系尺度标尺：分散质粒子直径（1 nm 与 100 nm）</text>
+
+  <!-- 上半区：三类分散系尺度带 -->
+  <rect class="zone-sol" x="24" y="60" width="224" height="120" rx="8"/>
+  <text class="zone-title" x="136" y="86">溶液（&lt; 1 nm）</text>
+  <text class="sub-txt" x="136" y="110">小分子或简单离子</text>
+  <circle class="p-ion" cx="98" cy="136" r="2.8"/>
+  <circle class="p-ion" cx="122" cy="130" r="2.8"/>
+  <circle class="p-ion" cx="148" cy="138" r="2.8"/>
+  <circle class="p-ion" cx="174" cy="132" r="2.8"/>
+  <text class="sub-txt" x="136" y="166">如 NaCl、蔗糖溶液</text>
+
+  <rect class="zone-col" x="268" y="60" width="224" height="120" rx="8"/>
+  <text class="zone-title-col" x="380" y="86">胶体（1 ~ 100 nm）</text>
+  <text class="sub-txt" x="380" y="110">微粒或大分子聚集体</text>
+  <circle class="p-col" cx="326" cy="135" r="7"/>
+  <circle class="p-col" cx="362" cy="131" r="7.5"/>
+  <circle class="p-col" cx="398" cy="137" r="7"/>
+  <circle class="p-col" cx="434" cy="133" r="7.5"/>
+  <text class="sub-txt" x="380" y="166">如 Fe(OH)₃ 胶体、云雾</text>
+
+  <rect class="zone-sus" x="512" y="60" width="224" height="120" rx="8"/>
+  <text class="zone-title-sus" x="624" y="86">浊液（&gt; 100 nm）</text>
+  <text class="sub-txt" x="624" y="110">大微粒或液滴团块</text>
+  <ellipse class="p-sus" cx="578" cy="135" rx="13" ry="8.5"/>
+  <ellipse class="p-sus" cx="624" cy="134" rx="15" ry="9.5"/>
+  <ellipse class="p-sus" cx="670" cy="136" rx="12" ry="9"/>
+  <text class="sub-txt" x="624" y="166">如泥水、油水乳浊液</text>
+
+  <!-- 分界尺度线（第 1 层次） -->
+  <line class="tick-line" x1="258" y1="56" x2="258" y2="188"/>
+  <text class="tick-lbl" x="258" y="206">1 nm (10⁻⁹ m)</text>
+  <line class="tick-line" x1="502" y1="56" x2="502" y2="188"/>
+  <text class="tick-lbl" x="518" y="206">100 nm (10⁻⁷ m)</text>
+
+  <!-- 可见光波长参照（第 2 层次） -->
+  <rect class="light-bar" x="512" y="220" width="224" height="32" rx="8"/>
+  <text class="light-txt" x="624" y="236">可见光波长 400 ~ 700 nm</text>
+  <path class="arrow-go" d="M 512 236 L 446 236 L 446 185"/>
+  <polygon fill="#245f52" points="446,180 441,189 451,189"/>
+  <text class="lbl-em" x="326" y="241">胶粒直径 &lt; 光波长 → 引发光散射</text>
+
+  <!-- 下半区左卡：丁达尔效应 -->
+  <rect class="card" x="24" y="266" width="346" height="196" rx="8"/>
+  <rect class="card-hdr" x="25" y="267" width="344" height="32" rx="7"/>
+  <text class="card-title" x="197" y="283">光学鉴别：丁达尔效应（散射 vs 透射）</text>
+
+  <rect x="34" y="348" width="20" height="16" rx="3" fill="#52605b"/>
+  <polygon points="54,347 62,342 62,369 54,364" fill="#c48b2e"/>
+
+  <!-- 烧杯1：溶液 -->
+  <rect class="liquid-sol" x="78" y="324" width="76" height="68" rx="3"/>
+  <path class="beaker" d="M 76 312 L 78 392 Q 78 396 82 396 L 150 396 Q 154 396 154 392 L 156 312"/>
+  <line class="beam-pass" x1="64" y1="356" x2="218" y2="356"/>
+  <circle class="p-ion" cx="102" cy="340" r="2.5"/>
+  <circle class="p-ion" cx="132" cy="374" r="2.5"/>
+  <circle class="p-ion" cx="114" cy="382" r="2.5"/>
+  <text class="lbl-sm" x="108" y="422">NaCl 溶液（无光路）</text>
+  <text class="lbl-sm" x="108" y="446">微粒极小，几乎不散射</text>
+
+  <!-- 烧杯2：胶体 -->
+  <rect class="liquid-col" x="234" y="324" width="88" height="68" rx="3"/>
+  <path class="beaker" d="M 232 312 L 234 392 Q 234 396 238 396 L 318 396 Q 322 396 322 392 L 324 312"/>
+  <polygon class="beam-tyndall" points="234,345 322,338 322,374 234,367"/>
+  <line class="beam-core" x1="218" y1="356" x2="356" y2="356"/>
+  <circle class="p-col" cx="258" cy="355" r="4.5"/>
+  <circle class="p-col" cx="282" cy="349" r="4.5"/>
+  <circle class="p-col" cx="302" cy="360" r="4.5"/>
+  <line class="scatter-ray" x1="258" y1="347" x2="253" y2="335"/>
+  <line class="scatter-ray" x1="282" y1="341" x2="285" y2="329"/>
+  <line class="scatter-ray" x1="302" y1="368" x2="306" y2="380"/>
+  <text class="lbl-em" x="284" y="422">Fe(OH)₃ 胶体（亮光柱）</text>
+  <text class="lbl-sm" x="284" y="446">胶粒散射可见光</text>
+
+  <!-- 下半区右卡：滤纸与半透膜 -->
+  <rect class="card" x="390" y="266" width="346" height="196" rx="8"/>
+  <rect class="card-hdr" x="391" y="267" width="344" height="32" rx="7"/>
+  <text class="card-title" x="563" y="283">分离提纯：孔径筛分（过滤 vs 渗析）</text>
+
+  <text class="lbl-em" x="476" y="320">普通滤纸 (&gt;100 nm)</text>
+  <line class="mem-paper" x1="406" y1="364" x2="546" y2="364"/>
+  <ellipse class="p-sus" cx="434" cy="344" rx="11" ry="6.5"/>
+  <path class="arrow-stop" d="M 434 352 L 434 360 M 429 356 L 439 356"/>
+  <circle class="p-col" cx="476" cy="342" r="5.5"/>
+  <path class="arrow-go" d="M 476 350 L 476 392"/>
+  <polygon fill="#245f52" points="476,397 471,388 481,388"/>
+  <circle class="p-ion" cx="516" cy="342" r="3"/>
+  <path class="arrow-go" d="M 516 348 L 516 392"/>
+  <polygon fill="#245f52" points="516,397 511,388 521,388"/>
+  <text class="lbl-sm" x="476" y="422">仅拦住浊液大颗粒</text>
+  <text class="lbl-warn" x="476" y="446">胶粒与离子均透过</text>
+
+  <line x1="563" y1="306" x2="563" y2="454" stroke="#dcded8" stroke-width="1.2"/>
+
+  <text class="lbl-em" x="649" y="320">半透膜 (&lt;1 nm 渗析)</text>
+  <line class="mem-semi" x1="579" y1="364" x2="719" y2="364"/>
+  <circle class="p-col" cx="614" cy="342" r="6"/>
+  <path class="arrow-stop" d="M 614 350 L 614 360"/>
+  <line class="arrow-stop" x1="607" y1="355" x2="621" y2="361"/>
+  <line class="arrow-stop" x1="621" y1="355" x2="607" y2="361"/>
+  <text class="lbl-warn" x="614" y="388">胶粒截留</text>
+  <circle class="p-ion" cx="684" cy="342" r="3"/>
+  <path class="arrow-go" d="M 684 348 L 684 392"/>
+  <polygon fill="#245f52" points="684,397 679,388 689,388"/>
+  <text class="lbl-em" x="684" y="422">Cl⁻ 透出</text>
+  <text class="lbl-sm" x="649" y="446">可渗析提纯胶体</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="24" y="474" width="712" height="34" rx="8"/>
+  <text class="foot-txt" x="380" y="491">本质判据：<tspan class="foot-em">分散质粒子直径（1 ~ 100 nm）</tspan>；整杯胶体含抗衡离子，宏观呈<tspan class="foot-em">电中性</tspan></text>
+</svg>

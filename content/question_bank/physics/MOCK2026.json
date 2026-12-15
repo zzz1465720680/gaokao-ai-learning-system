@@ -1,0 +1,1133 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "MOCK2026",
+  "module_name": "MOCK2026",
+  "updated_at": "2026-11-22",
+  "questions": [
+    {
+      "id": "MOCK-FJPHY-2026-01",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "1",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第1题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-WAVE-0014",
+      "secondary_ids": [
+        "PHY-OPT-0009",
+        "PHY-OPT-0006",
+        "PHY-WAVE-0011",
+        "PHY-OPT-0007"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-01-fig1.png",
+          "title": "原卷第1题配图",
+          "caption": "教材四幅光学与声学示意图：图甲汽车前挡玻璃反光照片、图乙双缝干涉、图丙救护车多普勒效应、图丁干涉型消声器",
+          "source": "2026年福建高三11月百校联考物理第1题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=1"
+        }
+      ],
+      "stem": "如图所示的甲、乙、丙、丁四幅图均来自物理课本，下列说法正确的是",
+      "options": [
+        "图甲所示为相机拍摄车前挡玻璃的照片，利用薄膜干涉原理能明显减弱汽车玻璃表面反射光",
+        "图乙为双缝干涉示意图，若仅换成频率更高的单色光照射双缝，则实验得到的条纹间距应该更大",
+        "图丙救护车向右运动的过程中，静止站在地面上的 $A$、$B$ 两人听到警笛声的频率不同",
+        "图丁是干涉型消声器的结构示意图，波长为 $\\lambda$ 的声波通过上下两通道后相遇的路程差应该为 $\\lambda$ 的整数倍"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "逐图对应物理原理与定量判据：偏振片滤除斜入射反射偏振光、双缝条纹间距 $\\Delta x = \\frac{l}{d}\\lambda$ 与频率成反比、多普勒效应看声源靠近或远离观察者、干涉型消声器利用相消干涉要求路程差为半波长奇数倍。",
+        "pitfall": "把相机镜头前加偏振片消除玻璃反射光误记为增透膜的薄膜干涉，或把声波消声的减弱条件记成波程差为波长的整数倍（相长干涉条件）。"
+      },
+      "analysis": [
+        "图甲中相机拍摄汽车前挡风玻璃时，斜入射的反射光为偏振光，在镜头前加装偏振片即可滤除反射光以清晰拍出车内景象，利用的是光的偏振原理而非薄膜干涉，A 项错误。",
+        "图乙为双缝干涉示意图，条纹间距 $\\Delta x = \\frac{l}{d}\\lambda$。若换成频率更高的单色光，由 $c = \\lambda\\nu$ 知波长 $\\lambda$ 变小，在 $l$、$d$ 不变时条纹间距 $\\Delta x$ 变小，B 项错误。",
+        "图丙中救护车向右运动，靠近右侧静止的观察者 $A$ 而远离左侧静止的观察者 $B$。根据多普勒效应，$A$ 接收到的警笛声频率高于声源频率，$B$ 接收到的频率低于声源频率，两人听到的频率不同，C 项正确。",
+        "图丁是干涉型消声器，要使声波经过上下两通道后相遇处振动减弱达到消声效果，两束声波的路程差应满足 $\\Delta r = (2k+1)\\frac{\\lambda}{2}$（$k=0,1,2,\\dots$），即半波长的奇数倍而非波长的整数倍，D 项错误。故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "偏振",
+        "双缝干涉",
+        "多普勒效应",
+        "波的干涉"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "振动与波",
+      "section": "多普勒效应与相对运动",
+      "tag_version": "v2"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-02",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "2",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第2题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0033",
+      "secondary_ids": [
+        "PHY-MECH-0032"
+      ],
+      "stem": "在某次新车型测试中，甲、乙两种车型均以它们的额定功率启动做直线运动。已知乙车型的最大速度是甲车型的 $\\mu$ 倍，整个过程两车所受的阻力恒定且相等，则甲、乙两车的额定功率之比为",
+      "options": [
+        "$1:\\mu$",
+        "$1:\\mu^3$",
+        "$\\mu^2:1$",
+        "$\\sqrt[3]{\\mu}:1$"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "汽车以额定功率启动达到最大速度时，加速度为零，牵引力大小恰好等于阻力大小，结合瞬时功率公式 $P = Fv$ 直接建立额定功率与最大速度的正比关系。",
+        "pitfall": "在比例顺序上把甲、乙写反成 $\\mu:1$，或把功率公式误记成与速度的平方、立方成正比。"
+      },
+      "analysis": [
+        "汽车以额定功率 $P$ 启动做直线运动，当速度达到最大值 $v_{\\text{m}}$ 时，加速度为零，此时牵引力与阻力平衡，即 $F = f$。",
+        "由功率表达式 $P = Fv$ 可得，两车达到最大速度时各自满足 $P_{\\text{甲}} = f_{\\text{甲}} v_{\\text{甲m}}$、$P_{\\text{乙}} = f_{\\text{乙}} v_{\\text{乙m}}$。",
+        "已知两车所受阻力恒定且相等（$f_{\\text{甲}} = f_{\\text{乙}}$），且 $v_{\\text{乙m}} = \\mu v_{\\text{甲m}}$，因此 $P_{\\text{甲}} : P_{\\text{乙}} = v_{\\text{甲m}} : v_{\\text{乙m}} = 1 : \\mu$。故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "额定功率",
+        "机车启动"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "机车恒功率与恒加速度启动"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-03",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "3",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第3题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0030",
+      "secondary_ids": [
+        "PHY-MECH-0026"
+      ],
+      "stem": "一稳定的双星系统由一个黑洞和一个白矮星组成，白矮星的表层物质被黑洞引力剥离后，会在相对较短的时间内被黑洞吸收。在这段转移时间内，黑洞与白矮星之间的距离保持不变，且黑洞的质量始终大于白矮星的质量（两者总质量不变）。不考虑相对论效应和其它星体的影响。下列有关白矮星的物理量中减小的是",
+      "options": [
+        "线速度",
+        "角速度",
+        "受到的万有引力",
+        "做圆周运动的半径"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "写出双星角速度 $\\omega = \\sqrt{\\frac{G(M+m)}{L^3}}$ 与白矮星轨道半径 $r_{\\text{白}} = \\frac{M}{M+m}L$；因为总质量 $M+m$ 与间距 $L$ 不变，角速度不变，白矮星随 $M$ 增大而轨道半径和线速度均增大；万有引力 $F \\propto Mm$，由于始终 $M > m$，质量从较小数向较大数转移使两数差 $|M-m|$ 增大，乘积 $Mm$ 减小。",
+        "pitfall": "直觉认为质量大的黑洞吸走物质后“黑洞质量增大”，于是万有引力应该增大，忽视了 $M+m$ 守恒且 $M > m$ 时，两者质量越悬殊乘积 $Mm$ 越小。"
+      },
+      "analysis": [
+        "设黑洞质量为 $M$、白矮星质量为 $m$，双星间距为 $L$，白矮星质量转移给黑洞后，$m$ 减小、$M$ 增大，且总质量 $M+m$ 不变，始终满足 $M > m$。双星具有相同的角速度 $\\omega$，由万有引力提供向心力得 $G\\frac{Mm}{L^2} = m\\omega^2 r_{\\text{白}} = M\\omega^2 r_{\\text{黑}}$，且 $r_{\\text{白}} + r_{\\text{黑}} = L$。",
+        "联立上述两式消去 $r_{\\text{白}}$、$r_{\\text{黑}}$，得 $\\omega = \\sqrt{\\frac{G(M+m)}{L^3}}$。因总质量 $M+m$ 与间距 $L$ 均不变，双星角速度 $\\omega$ 保持不变，B 项错误。",
+        "由向心力等式与几何关系可得白矮星做圆周运动的半径 $r_{\\text{白}} = \\frac{M}{M+m}L$。由于黑洞质量 $M$ 增大、总质量 $M+m$ 不变，$r_{\\text{白}}$ 增大；再由 $v_{\\text{白}} = \\omega r_{\\text{白}}$ 可得白矮星线速度增大，A、D 项均错误。",
+        "白矮星受到的万有引力大小 $F = G\\frac{Mm}{L^2}$。因 $Mm = \\frac{(M+m)^2 - (M-m)^2}{4}$，在 $M+m$ 恒定且始终有 $M > m$ 的条件下，$M$ 增大、$m$ 减小使 $(M-m)$ 增大，故乘积 $Mm$ 减小，万有引力 $F$ 减小，C 项正确。故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "双星系统",
+        "万有引力",
+        "质量转移"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "双星系统与共同质心"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-04",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "4",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第4题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0019",
+      "secondary_ids": [
+        "PHY-MECH-0022",
+        "PHY-MECH-0017"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-04-fig1.png",
+          "title": "原卷第4题配图",
+          "caption": "图甲为窗户风撑实物图，图乙为最初窗扇与下框垂直简化图，图丙为 t 时刻风撑与窗扇垂直简化图",
+          "source": "2026年福建高三11月百校联考物理第4题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=2"
+        }
+      ],
+      "stem": "如图甲所示，家用窗户经常用风撑来固定窗扇。已知风撑在窗扇上的转轴到窗扇竖直转轴的距离为 $L$，风撑长度为 $d$，最初窗扇与窗户下框垂直，其简化图如图乙所示。现将窗扇以角速度 $\\omega$ 匀速关闭，$t$ 时刻风撑恰好与窗扇垂直，简化图如图丙所示。则 $t$ 时刻连接风撑的滑块的速度大小为",
+      "options": [
+        "$\\frac{\\omega L}{\\sqrt{L^2+d^2}}$",
+        "$\\frac{\\omega d\\sqrt{L^2+d^2}}{L}$",
+        "$\\frac{\\omega Ld}{\\sqrt{L^2+d^2}}$",
+        "$\\frac{\\omega L\\sqrt{L^2+d^2}}{d}$"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "找准刚性风撑两端的速度与约束方向：风撑转轴点绕窗扇转轴做圆周运动，速度大小 $v_{\\text{端}} = \\omega L$ 且方向垂直于窗扇，在 $t$ 时刻恰好完全沿着风撑杆方向；滑块只能沿窗户下框直线滑动，将滑块速度向风撑杆方向正交分解即可建立等式。",
+        "pitfall": "在风撑与滑块之间的速度分解方向搞反（把杆两端沿杆分速度相等错列为滑块速度等于杆端速度在水平方向的投影，导致在分子分母间颠倒）。"
+      },
+      "analysis": [
+        "在图丙所示的 $t$ 时刻，设窗扇竖直转轴为 $O$、风撑在窗扇上的转轴为 $A$（$OA = L$）、滑块为 $B$（$AB = d$）。由于此时风撑恰好与窗扇垂直，即 $\\angle OAB = 90^\\circ$，由勾股定理得 $OB = \\sqrt{L^2 + d^2}$。",
+        "转轴点 $A$ 绕 $O$ 点以角速度 $\\omega$ 做圆周运动，其线速度大小 $v_A = \\omega L$，方向垂直于窗扇 $OA$ 并指向关闭方向，即恰好沿着风撑杆 $AB$ 方向。",
+        "因风撑为不可伸长的刚性杆，杆两端点沿杆方向的分速度相等。滑块 $B$ 沿窗户下框 $OB$ 运动，设其速度大小为 $v$，则 $v \\cos\\angle OBA = v_A$。在直角三角形 $OAB$ 中，$\\cos\\angle OBA = \\frac{AB}{OB} = \\frac{d}{\\sqrt{L^2 + d^2}}$。",
+        "代入联立解得滑块速度大小 $v = \\frac{\\omega L}{\\cos\\angle OBA} = \\frac{\\omega L\\sqrt{L^2 + d^2}}{d}$。故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "关联速度",
+        "刚性杆约束",
+        "运动的分解"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "不可伸长绳的速度约束"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-05",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "5",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第5题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0015",
+      "secondary_ids": [
+        "PHY-MECH-0013"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-05-fig1.png",
+          "title": "原卷第5题配图",
+          "caption": "朱雀三号遥二运载火箭发射升空示意图",
+          "source": "2026年福建高三11月百校联考物理第5题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=2"
+        }
+      ],
+      "stem": "如图所示，$2026$ 年 $8$ 月 $19$ 日，朱雀三号遥二运载火箭在东风商业航天创新试验区发射升空，成功实现一子级陆地垂直回收，成为我国首款入轨后完成着陆支脚方式软着陆的重复使用运载火箭。下列说法正确的是",
+      "options": [
+        "火箭加速升空阶段处于超重状态",
+        "火箭加速升空阶段处于失重状态",
+        "火箭减速下降阶段处于超重状态",
+        "火箭减速下降阶段处于失重状态"
+      ],
+      "answer": "AC",
+      "thinking": {
+        "breakthrough": "超重和失重只取决于加速度的竖直方向分量：只要加速度方向竖直向上就处于超重状态，只要加速度方向竖直向下就处于失重状态，与速度是上升还是下降无关。",
+        "pitfall": "把速度方向当成超失重的判据，看到“下降”就习惯性认为处于失重状态，忽略了“减速下降”时加速度竖直向上。"
+      },
+      "analysis": [
+        "火箭加速升空阶段，速度方向向上且速度增大，加速度方向竖直向上。物体具有向上的加速度时处于超重状态，因此 A 项正确，B 项错误。",
+        "火箭减速下降阶段，速度方向向下而速度减小，加速度方向与速度方向相反，即竖直向上。具有向上的加速度时同样处于超重状态，因此 C 项正确，D 项错误。故选 AC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "超重与失重",
+        "航天科技情境"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "超重、失重与测力计读数"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-06",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "6",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第6题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0009",
+      "secondary_ids": [
+        "PHY-MECH-0010",
+        "PHY-MECH-0011"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-06-fig1.png",
+          "title": "原卷第6题配图甲",
+          "caption": "图甲为两块垂直矩形木板拼成 V 型木槽（两侧倾角 45°）及槽内正方体木料截面图",
+          "source": "2026年福建高三11月百校联考物理第6题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=3"
+        },
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-06-fig2.png",
+          "title": "原卷第6题配图乙",
+          "caption": "图乙为将 V 型木槽一端抬起后槽底边与水平面成夹角 θ 的立体示意图",
+          "source": "2026年福建高三11月百校联考物理第6题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=3"
+        }
+      ],
+      "stem": "古代修建房屋时，工匠从山上运送石料，会用厚木板拼成 V 型木槽，简化模型如下：两块完全相同的矩形木板垂直拼接固定，形成木槽后正放在水平面上（左右两侧木板与水平地面的夹角均为 $45^\\circ$），槽内放置一块正方体木料，木料的底面与水平面平行，如图甲所示。现以槽的一端为支点，将另一端缓慢抬起，如图乙所示，设槽底边与水平面的夹角为 $\\theta$，已知最大静摩擦力等于滑动摩擦力。下列判断正确的是",
+      "options": [
+        "当 $\\theta$ 由 $0^\\circ$ 增大到 $90^\\circ$ 的过程中，木料所受的摩擦力一直变大",
+        "当 $\\theta$ 由 $0^\\circ$ 增大到 $90^\\circ$ 的过程中，木料所受的摩擦力先变大后变小",
+        "若 $\\theta=45^\\circ$ 时木料刚要滑动，则木料与木溜槽间的动摩擦因数为 $\\frac{1}{2}$",
+        "若 $\\theta=45^\\circ$ 时木料刚要滑动，则木料与木溜槽间的动摩擦因数为 $\\frac{\\sqrt{2}}{2}$"
+      ],
+      "answer": "BD",
+      "thinking": {
+        "breakthrough": "先在垂直于槽底边的横截面内求两块垂直木板对木料的支持力合力：两支持力相互垂直且对称，合力 $2F_N\\cos 45^\\circ = mg\\cos\\theta$，得单个接触面压力 $F_N = \\frac{\\sqrt{2}}{2}mg\\cos\\theta$；再分两阶段分析沿槽方向摩擦力：滑动前为静摩擦力 $mg\\sin\\theta$（增函数），滑动后为两侧滑动摩擦力之和 $2\\mu F_N$（减函数）。",
+        "pitfall": "在列两侧木板支持力与动摩擦因数时漏掉一个接触面或忘记 $\\cos 45^\\circ$ 投影，直接套用单斜面结论 $\\mu = \\tan\\theta = 1$；或在写两侧合力时把两支持力直接代数相加而非矢量合成。"
+      },
+      "analysis": [
+        "在垂直于木槽底边的方向上，木料与左右两块木板分别接触并受到大小相等的支持力 $F_N$。由于两木板相互垂直且关于竖直面左右对称（各自法线与垂直槽底边平面法线夹角为 $45^\\circ$），两支持力的合力大小等于重力的垂直分力，即 $2F_N \\cos 45^\\circ = mg\\cos\\theta$，解得 $F_N = \\frac{\\sqrt{2}}{2}mg\\cos\\theta$。",
+        "在 $\\theta$ 由 $0^\\circ$ 增大到 $90^\\circ$ 的过程中：木料未滑动前受到静摩擦力，沿槽方向平衡有 $f_{\\text{静}} = mg\\sin\\theta$，随 $\\theta$ 增大而增大；一旦木料开始沿槽滑动，木料受到两个接触面的滑动摩擦力之和 $f_{\\text{滑}} = 2\\mu F_N = \\sqrt{2}\\mu mg\\cos\\theta$，随 $\\theta$ 增大而减小（至 $\\theta = 90^\\circ$ 时减为零）。因此摩擦力先变大后变小，A 项错误，B 项正确。",
+        "若 $\\theta = 45^\\circ$ 时木料刚要滑动，此时静摩擦力达到最大静摩擦力（等于滑动摩擦力），即 $mg\\sin 45^\\circ = 2\\mu F_N = \\sqrt{2}\\mu mg\\cos 45^\\circ$。两边消去 $mg$ 并代入 $\\sin 45^\\circ = \\cos 45^\\circ$，解得 $\\mu = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$，C 项错误，D 项正确。故选 BD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "静摩擦与滑动摩擦",
+        "空间受力分解",
+        "V型槽模型"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "静摩擦、滑动摩擦与相对运动"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-07",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "7",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第7题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0037",
+      "secondary_ids": [
+        "PHY-MECH-0036",
+        "PHY-MECH-0013"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-07-fig1.png",
+          "title": "原卷第7题配图",
+          "caption": "倾角 30° 的光滑细杆 AC、中点 O 及连接小球与竖直固定点 B 的轻弹簧装置图",
+          "source": "2026年福建高三11月百校联考物理第7题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=3"
+        }
+      ],
+      "stem": "如图所示，倾角为 $30^\\circ$ 光滑细杆一端固定在水平面的 $C$ 点，细杆上套有一个可视为质点的小球，轻弹簧一端与小球相连位于 $A$ 点，另一端固定在水平面的 $B$ 点，且处于竖直原长状态，已知 $AB$ 间距为 $l$，重力加速度为 $g$，$O$ 为 $AC$ 中点。若小球从 $A$ 点由静止释放，从 $A$ 点到 $C$ 点的过程中，下列说法正确的是",
+      "options": [
+        "弹簧始终对小球做负功",
+        "小球到达 $O$ 点的速度大小为 $\\sqrt{gl}$",
+        "小球在 $C$ 点的动能与 $O$ 点动能的比值小于 $2$",
+        "除 $A$ 点外，还有且仅有一个位置小球的加速度大小等于 $\\frac{g}{2}$"
+      ],
+      "answer": "BC",
+      "thinking": {
+        "breakthrough": "先提取关键几何性质：在 $\\text{Rt}\\triangle ABC$ 中，斜边 $AC = 2AB = 2l$，斜边中线 $OB = \\frac{1}{2}AC = l$，所以 $O$ 点处弹簧同样处于原长！由此不仅 $A \\to O$ 机械能守恒可直接化为重力势能全转化为动能，而且在 $A \\to O$ 段弹簧必先压缩后恢复原长（做功先负后正），且在弹簧垂直细杆的位置弹力沿杆分量为零、加速度也等于 $g\\sin 30^\\circ = \\frac{g}{2}$。",
+        "pitfall": "没有看出直角三角形斜边中线 $OB = l$（弹簧在 $O$ 点原长），误以为从 $A$ 到 $C$ 弹簧一直在伸长或一直在压缩，或漏掉弹簧与细杆垂直位置处弹力沿杆分量为零的情况。"
+      },
+      "analysis": [
+        "在直角三角形 $ABC$ 中，$AB \\perp BC$，$AB = l$，$\\angle ACB = 30^\\circ$，故 $AC = 2l$。因为 $O$ 为斜边 $AC$ 的中点，由直角三角形斜边中线等于斜边一半可知 $OB = OA = OC = l$，即小球在 $O$ 点时弹簧也处于原长状态。",
+        "从 $A$ 到 $O$ 过程中，弹簧长度先缩短后恢复到原长 $l$，弹性势能先增大后减小，因此弹簧弹力先对小球做负功后做正功；从 $O$ 到 $C$ 过程，$BC = \\sqrt{3}l > l$，弹簧伸长，弹力做负功，A 项错误。",
+        "小球和弹簧组成的系统只有重力和弹簧弹力做功，机械能守恒。在 $A$ 点和 $O$ 点弹簧均处于原长，弹性势能均为零，$A$ 到 $O$ 下降的高度 $h_{AO} = OA \\sin 30^\\circ = \\frac{l}{2}$，故 $mg\\frac{l}{2} = \\frac{1}{2}mv_O^2$，解得 $v_O = \\sqrt{gl}$，B 项正确。",
+        "$A$ 到 $C$ 下降的高度 $h_{AC} = l = 2h_{AO}$。到达 $C$ 点时弹簧处于伸长状态，弹性势能 $E_{pC} > 0$，由机械能守恒得 $E_{kC} = mgl - E_{pC} < mgl = 2E_{kO}$，故 $\\frac{E_{kC}}{E_{kO}} < 2$，C 项正确。",
+        "刚释放时在 $A$ 点弹簧处于原长，小球加速度 $a = g\\sin 30^\\circ = \\frac{g}{2}$。沿杆下滑过程中，只要弹簧弹力沿杆方向的分量为零（在 $O$ 点弹簧处于原长，以及在 $AO$ 之间当弹簧与细杆 $AC$ 垂直的位置处弹力垂直于杆），小球沿杆方向只受重力分力，加速度大小均等于 $g\\sin 30^\\circ = \\frac{g}{2}$，因此除 $A$ 点外至少已有两个位置加速度大小为 $\\frac{g}{2}$，D 项错误。故选 BC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "机械能守恒",
+        "弹簧弹力做功",
+        "直角三角形中线几何"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "机械能守恒的系统与条件"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-08",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "8",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第8题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0006",
+      "secondary_ids": [
+        "PHY-MECH-0004",
+        "PHY-BASE-0004"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-08-fig1.png",
+          "title": "原卷第8题配图",
+          "caption": "自行车与摩托车速度差 Δv = v_B - v_A 随时间 t 变化的关系图像",
+          "source": "2026年福建高三11月百校联考物理第8题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=3"
+        }
+      ],
+      "stem": "一辆摩托车和一辆自行车均停靠在一条平直公路上，摩托车在自行车前方 $9\\text{ m}$ 处，二者同时从静止出发开始计时，摩托车先做匀加速直线运动，一段时间后刹车；自行车做匀加速直线运动，达到最大速度后保持匀速行驶。已知摩托车开始刹车的同时，自行车恰好达到最大速度。设摩托车的速度为 $v_A$，自行车的速度为 $v_B$，定义二者的速度差值为 $\\Delta v = v_B - v_A$，此过程的速度差 $\\Delta v$ 与时间 $t$ 的关系图像如图所示，下列说法正确的是",
+      "options": [
+        "$t=4\\text{ s}$ 时，摩托车速度大小为 $9\\text{ m/s}$",
+        "自行车匀速行驶的速度大小为 $4\\text{ m/s}$",
+        "两车在 $t=15.5\\text{ s}$ 时相遇",
+        "相遇前，两车在 $t=9\\text{ s}$ 时相距最远"
+      ],
+      "answer": "BC",
+      "thinking": {
+        "breakthrough": "紧扣相对速度图像 $\\Delta v = v_B - v_A$ 的两个物理意义：图线斜率表示相对加速度 $a_B - a_A$，图线与时间轴围成的面积表示相对位移 $x_B - x_A$；结合 $t=4\\text{ s}$ 后 $a_B = 0$、$t=9\\text{ s}$ 后两车均不变速直接反推出 $v_{Bm}=4\\text{ m/s}$ 与摩托车刹车速度 $v_{Am}=10\\text{ m/s}$。",
+        "pitfall": "错把 $\\Delta v-t$ 图像当成 $v-t$ 图像读数，或者忽略初始时摩托车已领先 $9\\text{ m}$ 的条件，直接令图像正负面积相等求解相遇时刻。"
+      },
+      "analysis": [
+        "由 $\\Delta v - t$ 图像的分段特征结合运动过程可知：$0\\sim 4\\text{ s}$ 内摩托车与自行车均做匀加速直线运动；$t = 4\\text{ s}$ 时摩托车开始刹车、自行车恰好达到最大速度并保持匀速；$t = 9\\text{ s}$ 起 $\\Delta v$ 恒为 $4\\text{ m/s}$，说明摩托车在 $t = 9\\text{ s}$ 时恰好刹停（$v_A = 0$），此时 $\\Delta v = v_{Bm} - 0 = 4\\text{ m/s}$，故自行车匀速行驶的速度大小 $v_{Bm} = 4\\text{ m/s}$，B 项正确。",
+        "在 $4\\sim 9\\text{ s}$ 内，自行车匀速运动（$a_B = 0$），摩托车匀减速至停下，图线斜率等于摩托车减速加速度大小 $a_{A2} = \\frac{4 - (-6)}{9 - 4}\\text{ m/s}^2 = 2\\text{ m/s}^2$。由于摩托车从 $t = 4\\text{ s}$ 到 $t = 9\\text{ s}$ 用时 $5\\text{ s}$ 匀减速至零，故 $t = 4\\text{ s}$ 时摩托车速度大小 $v_{Am} = a_{A2}\\times 5 = 2\\times 5\\text{ m/s} = 10\\text{ m/s}$，A 项错误。",
+        "由于初始时摩托车在自行车前方 $9\\text{ m}$，只要 $v_A > v_B$（即 $\\Delta v < 0$），两车距离就持续增大；当 $\\Delta v = 0$ 时两车共速，间距达到最大。由图线在 $4\\sim 9\\text{ s}$ 内的斜率 $2\\text{ m/s}^2$ 得 $\\Delta v = 0$ 对应时刻 $t = 4 + \\frac{6}{2} = 7\\text{ s}$，故相遇前在 $t = 7\\text{ s}$ 时相距最远，D 项错误。",
+        "$\\Delta v - t$ 图线与时间轴围成的面积表示相对位移 $x_B - x_A$。$0\\sim 7\\text{ s}$ 内相对位移为 $-\\frac{1}{2}\\times 7\\times 6\\text{ m} = -21\\text{ m}$，此时两车间距为 $9\\text{ m} + 21\\text{ m} = 30\\text{ m}$；$7\\sim 9\\text{ s}$ 内相对位移为 $+\\frac{1}{2}\\times 2\\times 4\\text{ m} = +4\\text{ m}$，故 $t = 9\\text{ s}$ 时两车相距 $30\\text{ m} - 4\\text{ m} = 26\\text{ m}$。此后摩托车静止，自行车以 $4\\text{ m/s}$ 追赶 $26\\text{ m}$ 用时 $\\Delta t = \\frac{26}{4}\\text{ s} = 6.5\\text{ s}$，故两车在 $t = 9 + 6.5 = 15.5\\text{ s}$ 时相遇，C 项正确。故选 BC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "追及相遇",
+        "相对速度图像",
+        "图像面积与斜率"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "追及、相遇与相对运动"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-09",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "9",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第9题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-WAVE-0006",
+      "secondary_ids": [
+        "PHY-WAVE-0004"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-09-fig1.png",
+          "title": "原卷第9题配图",
+          "caption": "同一支架上悬挂甲、乙两个弹簧振子做受迫振动装置示意图",
+          "source": "2026年福建高三11月百校联考物理第9题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=4"
+        }
+      ],
+      "stem": "如图所示，把甲、乙两个弹簧振子悬挂在同一支架上，已知甲弹簧振子的固有频率为 $9\\text{ Hz}$，乙弹簧振子的固有频率为 $72\\text{ Hz}$，当支架受到竖直方向且频率为 $9\\text{ Hz}$ 的驱动力作用做受迫振动时，则乙的振动频率为______$\\text{Hz}$，______（填“甲”或“乙”）的振幅较大。",
+      "options": [],
+      "answer": "9；甲",
+      "accepted": [
+        "9；甲",
+        "9，甲",
+        "9 甲",
+        "①9；②甲"
+      ],
+      "thinking": {
+        "breakthrough": "区分受迫振动中“振动频率”和“振幅”的决定因素：稳定后所有振子的振动频率均等于驱动力频率，与自身固有频率无关；振子固有频率越接近驱动力频率，振幅越大，相等时发生共振。",
+        "pitfall": "把乙振子自身的固有频率 $72\\text{ Hz}$ 当成它做受迫振动时的实际振动频率。"
+      },
+      "analysis": [
+        "物体做受迫振动达到稳定状态后，其振动频率始终等于驱动力的频率，与物体自身的固有频率无关。本题中驱动力频率为 $9\\text{ Hz}$，故乙弹簧振子的振动频率为 $9\\text{ Hz}$。",
+        "当振子的固有频率等于驱动力的频率时发生共振，振幅达到最大。甲振子固有频率为 $9\\text{ Hz}$，与驱动力频率相等，发生共振；乙振子固有频率 $72\\text{ Hz}$ 远大于驱动力频率，因此甲的振幅较大。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": false
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "受迫振动",
+        "共振"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "振动与波",
+      "section": "阻尼、受迫振动与共振"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-10",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "10",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第10题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-WAVE-0009",
+      "secondary_ids": [
+        "PHY-WAVE-0002",
+        "PHY-WAVE-0008"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-10-fig1.png",
+          "title": "原卷第10题配图",
+          "caption": "图甲为 t = 2.5 s 时刻的简谐横波波形图，图乙为 x = 5 m 处质点 a 的振动图像",
+          "source": "2026年福建高三11月百校联考物理第10题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=4"
+        }
+      ],
+      "stem": "图甲为一列沿 $x$ 轴传播的简谐横波在 $t=2.5\\text{ s}$ 时刻的波形图，图乙为平衡位置在 $x=5\\text{ m}$ 处的 $a$ 质点的振动图像。则该波沿 $x$ 轴的______（填“正方向”或“负方向”）传播，在 $2.5\\sim 4.5\\text{ s}$ 时间内，质点 $a$ 运动的路程为______$\\text{cm}$。",
+      "options": [],
+      "answer": "负方向；20",
+      "accepted": [
+        "负方向；20",
+        "负方向，20",
+        "负方向 20",
+        "负；20",
+        "①负方向；②20"
+      ],
+      "thinking": {
+        "breakthrough": "先从振动图像（图乙）读出 $t = 2.5\\text{ s}$ 时刻质点 $a$ 的振动方向（向上）和周期 $T = 4\\text{ s}$，再回到同在 $t = 2.5\\text{ s}$ 时刻的波形图（图甲），对 $x = 5\\text{ m}$ 处的质点 $a$ 用同侧法反推波的传播方向；$2.5\\sim 4.5\\text{ s}$ 恰好是半个周期，任何初相位下半周期路程恒等于 $2A$。",
+        "pitfall": "看错图乙在 $t = 2.5\\text{ s}$ 的位置（图乙横轴为时间 $t$，在 $t=2\\text{ s}$ 到 $t=3\\text{ s}$ 之间是上升段而非下降段），或在计算非整周期初相位的路程时忘记半周期路程恒为 $2A$。"
+      },
+      "analysis": [
+        "由质点 $a$ 的振动图像（图乙）可知，周期 $T = 4\\text{ s}$、振幅 $A = 10\\text{ cm}$。在 $t = 2.5\\text{ s}$ 时刻（处于 $2\\text{ s}$ 到 $3\\text{ s}$ 之间），质点 $a$ 位移为正且正沿 $y$ 轴正方向（向上）振动。",
+        "在 $t = 2.5\\text{ s}$ 时刻的波形图（图甲）中，$x = 5\\text{ m}$ 处的质点 $a$ 处于左低右高的斜坡段，由“同侧法”（或“下坡上”规律）判定：质点向上振动时，该波沿 $x$ 轴负方向传播，故第一空填“负方向”。",
+        "在 $2.5\\sim 4.5\\text{ s}$ 时间内，经历的时间间隔 $\\Delta t = 2\\text{ s} = \\frac{T}{2}$。简谐运动质点在任意半个周期内通过的路程恒等于 $2A = 2\\times 10\\text{ cm} = 20\\text{ cm}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "波动图像与振动图像",
+        "波的传播方向",
+        "简谐运动路程"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "振动与波",
+      "section": "波动图像与振动图像互相转换"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-11",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "11",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第11题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-OPT-0002",
+      "secondary_ids": [
+        "PHY-OPT-0001"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-11-fig1.png",
+          "title": "原卷第11题配图",
+          "caption": "过玻璃球球心 O 的横截面光路图（含入射点 B、交点 C、D 及角度 30°、45° 标注）",
+          "source": "2026年福建高三11月百校联考物理第11题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=4"
+        }
+      ],
+      "stem": "某玻璃球过球心 $O$ 的横截面如图所示，$OA$ 是半径，一束单色光从截面圆上的 $B$ 点射入，入射光延长线与 $OA$ 的延长线交于 $C$ 点，折射光线与 $OA$ 交于 $D$ 点。已知 $O$、$D$ 两点间的距离为 $d$，$\\angle BDO=45^\\circ$，$\\angle DBO=30^\\circ$，$\\angle BCD=30^\\circ$，光在真空中的传播速度为 $c$，$\\sin 75^\\circ = \\frac{\\sqrt{6}+\\sqrt{2}}{4}$。则玻璃球对此单色光的折射率为______，光从 $B$ 到 $D$ 的传播时间为______。",
+      "options": [],
+      "answer": "√2；(√3+1)d/c",
+      "accepted": [
+        "√2；(√3+1)d/c",
+        "√2，(√3+1)d/c",
+        "$\\sqrt{2}$；$\\frac{(\\sqrt{3}+1)d}{c}$",
+        "①√2；②(√3+1)d/c"
+      ],
+      "thinking": {
+        "breakthrough": "先抓准入射点 $B$ 处的法线是半径 $OB$ 的延长线，由对顶角关系知入射角 $i = \\angle CBO$，在 $\\triangle CBD$ 中利用外角 $\\angle BDO = \\angle BCD + \\angle CBD$ 算出 $\\angle CBD = 15^\\circ$，从而立刻得到入射角 $i = 45^\\circ$ 与折射角 $r = 30^\\circ$；再用正弦定理在 $\\triangle BOD$ 中求出光程 $BD$。",
+        "pitfall": "在确定 $B$ 处入射角时没有利用圆的半径即法线来找角，或把光在玻璃中的速度误直接代入真空光速 $c$（忘记除以折射率 $n$）。"
+      },
+      "analysis": [
+        "玻璃球在 $B$ 点的法线沿半径 $OB$ 方向，故折射角 $r = \\angle DBO = 30^\\circ$。在 $\\triangle CBD$ 中，外角 $\\angle BDO = \\angle BCD + \\angle CBD$，代入已知角度得 $\\angle CBD = 45^\\circ - 30^\\circ = 15^\\circ$。由对顶角关系可知入射角 $i = \\angle CBO = \\angle CBD + \\angle DBO = 15^\\circ + 30^\\circ = 45^\\circ$。",
+        "由折射定律得玻璃球对此单色光的折射率 $n = \\frac{\\sin i}{\\sin r} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\sqrt{2}$。",
+        "在 $\\triangle BOD$ 中，$\\angle BOD = 180^\\circ - 45^\\circ - 30^\\circ = 105^\\circ$。由正弦定理 $\\frac{BD}{\\sin 105^\\circ} = \\frac{d}{\\sin 30^\\circ}$，且 $\\sin 105^\\circ = \\sin 75^\\circ = \\frac{\\sqrt{6}+\\sqrt{2}}{4}$，解得 $BD = 2d \\sin 75^\\circ = \\frac{(\\sqrt{6}+\\sqrt{2})d}{2}$。",
+        "单色光在玻璃球中的传播速度 $v = \\frac{c}{n} = \\frac{c}{\\sqrt{2}}$，因此光从 $B$ 到 $D$ 的传播时间 $t_{BD} = \\frac{BD}{v} = \\frac{(\\sqrt{6}+\\sqrt{2})d}{2} \\cdot \\frac{\\sqrt{2}}{c} = \\frac{(\\sqrt{3}+1)d}{c}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "光的折射定律",
+        "几何光路",
+        "正弦定理"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "光学",
+      "section": "折射定律、折射率与波长变化"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-12",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "difficulty": "easy",
+      "cognitive_dimension": "experimental_inquiry",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "12",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第12题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-EXP-0025",
+      "secondary_ids": [
+        "PHY-MECH-0023",
+        "PHY-MECH-0022"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-12-fig1.png",
+          "title": "原卷第12题配图",
+          "caption": "图甲为转轴带动水平长木条与固定手机转动测向心加速度的实验装置图",
+          "source": "2026年福建高三11月百校联考物理第12题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=4"
+        }
+      ],
+      "stem": "某研究小组利用如图所示装置探究圆周运动物体的向心加速度与角速度、线速度和半径的关系：水平长木条由电动机通过转轴带动转动，转轴固定在长木条的中心，将一部手机固定在长木条上，打开手机某测量软件，记录长木条转动时手机的向心加速度 $a$ 与角速度 $\\omega$，忽略手机大小的影响。\n（1）控制手机的位置不变，改变电动机转速，多次实验，根据多组实验数据得到 $a-\\omega$ 图像，发现二者并非线性关系，根据所学知识可得，为了得到线性变化的图像，该小组同学应该绘制______（填“$a-\\frac{1}{\\omega}$”“$a^2-\\omega$”或“$a-\\omega^2$”）的图像。\n（2）控制手机转动的角速度不变，改变手机的固定位置，并计算对应的线速度 $v$，重复实验，得到多组数据，并绘制向心加速度 $a$ 与线速度 $v$ 的关系图像（以 $a$ 为纵轴，$v$ 为横轴），根据软件拟合后得到一条倾斜直线的斜率为 $k$，由此可得手机转动的角速度为______（用 $k$ 表示）。",
+      "options": [],
+      "answer": "①a-ω²；②k",
+      "accepted": [
+        "①a-ω²；②k",
+        "a-ω²；k",
+        "a-ω^2；k",
+        "①$a-\\omega^2$；②$k$"
+      ],
+      "thinking": {
+        "breakthrough": "运用控制变量法选取对应的向心加速度公式：第（1）问保持半径 $r$ 不变时用 $a = r\\omega^2$；第（2）问保持角速度 $\\omega$ 不变且图像坐标为 $a-v$，应将半径消去改用 $a = \\omega v$。",
+        "pitfall": "第（2）问习惯性地套用 $a = \\frac{v^2}{r}$ 或 $a = r\\omega^2$，没有注意题干控制的是“角速度 $\\omega$ 不变”且横轴是线速度 $v$。"
+      },
+      "analysis": [
+        "（1）控制手机固定位置不变，即转动半径 $r$ 保持不变。根据向心加速度公式 $a = r\\omega^2$，向心加速度 $a$ 与角速度的平方 $\\omega^2$ 成正比，因此为了得到过原点的线性图像，应该绘制 $a-\\omega^2$ 图像。",
+        "（2）控制手机转动的角速度 $\\omega$ 不变，改变半径 $r$ 时线速度 $v = \\omega r$，由向心加速度公式 $a = \\omega^2 r = \\omega v$ 可知，$a$ 与 $v$ 成正比，以 $a$ 为纵轴、$v$ 为横轴的直线斜率 $k = \\omega$，故手机转动的角速度为 $k$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "向心加速度实验",
+        "控制变量法",
+        "图像化曲为直"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "探究向心力与控制变量"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "13",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第13题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "PHY-EXP-0007",
+      "secondary_ids": [
+        "PHY-EXP-0004",
+        "PHY-MECH-0014"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-13-fig1.png",
+          "title": "原卷第13题配图甲",
+          "caption": "图甲为气垫导轨、光电门 1 与 2、滑块挡光板及砝码盘实验装置示意图",
+          "source": "2026年福建高三11月百校联考物理第13题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=5"
+        },
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-13-fig2.png",
+          "title": "原卷第13题配图乙",
+          "caption": "图乙为滑块加速度 a 与外力 F 关系的三条图线 1、2、3 示意图",
+          "source": "2026年福建高三11月百校联考物理第13题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=5"
+        }
+      ],
+      "stem": "某小组同学利用图甲所示的实验装置探究物体加速度与其所受合力的关系，具体操作如下：在气垫导轨上固定两个相距 $x$ 的光电门，跨过定滑轮的细线连接砝码盘，调节导轨至水平，测出挡光板的宽度为 $d$、滑块及挡光板的总质量 $M$、砝码盘以及砝码的总质量 $m$，启动气泵释放滑块，测量滑块依次经过光电门 $1$、$2$ 的挡光时间 $\\Delta t_1$ 和 $\\Delta t_2$；改变砝码盘中砝码的质量，重复上述操作，绘制出滑块的加速度 $a$ 与砝码及砝码盘的总重力 $F=mg$ 关系如图乙所示。根据上述操作，回答下列问题：\n（1）关于本实验，不需要进行的操作是______。\nA．平衡滑块所受的阻力\nB．保持砝码的质量远小于滑块质量\nC．调整细绳使其与气垫导轨表面平行\n（2）滑块的加速度表达式为 $a =$ ______（用 $d$、$x$、$\\Delta t_1$、$\\Delta t_2$ 表示）。\n（3）绘制实验图像时，若忘记计入砝码盘的重力，仅将砝码重力作为横坐标，则绘制出的图像应该是图中的______（填“$1$”“$2$”或“$3$”）。\n（4）实验中砝码质量越大，图像会发生“弯曲”如第（3）问图像所示，原因是实际滑块所受拉力 $F_{\\text{真}}$ 与理论值 $F$ 并不相等。若本实验相对误差 $\\delta = \\frac{F-F_{\\text{真}}}{F_{\\text{真}}} \\times 100\\%$，则 $\\delta =$ ______ $\\times 100\\%$（用 $m$、$M$ 表示）。",
+      "options": [],
+      "answer": "①A；②d²/(2x)·[1/(Δt₂)²-1/(Δt₁)²]；③1；④m/M",
+      "accepted": [
+        "①A；②d²/(2x)·[1/(Δt₂)²-1/(Δt₁)²]；③1；④m/M",
+        "A；d²[1/(Δt₂)²-1/(Δt₁)²]/(2x)；1；m/M",
+        "①A；②$\\frac{d^2}{2x}\\left[\\frac{1}{(\\Delta t_2)^2}-\\frac{1}{(\\Delta t_1)^2}\\right]$；③1；④$\\frac{m}{M}$"
+      ],
+      "thinking": {
+        "breakthrough": "气垫导轨调平后几乎无摩擦，无需平衡阻力；用平均速度代替光电门瞬时速度结合 $v_2^2 - v_1^2 = 2ax$ 求加速度；漏计砝码盘重力相当于图像向左平移，在横坐标为零时已有正加速度，对应纵轴正截距图线 1；对滑块和整体列牛顿第二定律直接对比 $F_{\\text{真}} = Ma$ 与 $F = (M+m)a$ 求相对误差。",
+        "pitfall": "误把第（4）问分母看成理论值 $F$ 而错填成 $\\frac{m}{M+m}$；题干明确定义相对误差分母为 $F_{\\text{真}}$，因此结果是 $\\frac{m}{M}$ 而非 $\\frac{m}{M+m}$。"
+      },
+      "analysis": [
+        "（1）本实验采用气垫导轨，启动气泵并调至水平后滑块与导轨间几乎没有摩擦阻力，不需要再倾斜木板去平衡阻力，故 A 项不需要；由于实验直接把 $F = mg$ 当作滑块合力，仍需保持砝码及砝码盘总质量远小于滑块质量，并使细绳平行于气垫导轨以保证拉力沿运动方向，B、C 项均需要进行。故填 A。",
+        "（2）滑块通过光电门 $1$、$2$ 的瞬时速度可分别近似为 $v_1 = \\frac{d}{\\Delta t_1}$、$v_2 = \\frac{d}{\\Delta t_2}$。由匀变速直线运动速度—位移关系 $v_2^2 - v_1^2 = 2ax$，代入得 $a = \\frac{d^2}{2x}\\left[\\frac{1}{(\\Delta t_2)^2} - \\frac{1}{(\\Delta t_1)^2}\\right]$。",
+        "（3）若忘记计入砝码盘的重力，当所放砝码重力（横坐标）为零时，砝码盘自身重力仍会拉动滑块产生加速度，即纵轴 $a$ 上出现正截距，故对应的图像为图乙中的 $1$。",
+        "（4）对滑块，由牛顿第二定律得实际拉力 $F_{\\text{真}} = Ma$；对滑块与砝码盘（含砝码）整体，有理论值 $F = mg = (M + m)a$。代入相对误差定义得 $\\delta = \\frac{F - F_{\\text{真}}}{F_{\\text{真}}} \\times 100\\% = \\frac{(M+m)a - Ma}{Ma} \\times 100\\% = \\frac{m}{M} \\times 100\\%$，故空处填 $\\frac{m}{M}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "百校联考",
+        "2026",
+        "牛顿第二定律实验",
+        "气垫导轨与光电门",
+        "系统误差分析"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "探究加速度与力、质量的关系"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-14",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "14",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第14题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "源自原卷 answers.pdf 第 3 页（2026年福建高三11月适应性练习物理参考答案、提示及评分细则）",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0013",
+      "secondary_ids": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0014",
+        "PHY-BASE-0002"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "multi_solution_agile",
+      "difficulty": "easy",
+      "tags": [
+        "福建联考",
+        "2026",
+        "斜面滑块",
+        "牛顿第二定律",
+        "整体法求静摩擦"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-14-fig1.png",
+          "title": "原卷第14题货车车斗倾斜卸货示意图",
+          "caption": "停在水平地面的货车车斗倾角为 α，货物从车斗最上端沿斜面加速滑下",
+          "source": "2026年福建高三11月百校联考物理第14题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=5"
+        }
+      ],
+      "stem": "水平面上停放着一辆货车，当货车车斗倾角为 $\\alpha$ 时，质量为 $m$ 的货物（可视为质点）从车斗最上端开始下滑，如图所示。已知车斗与货物间的动摩擦因数为 $\\mu$，车斗长为 $L$，货车始终保持静止，重力加速度为 $g$，最大静摩擦力等于滑动摩擦力。求：\n（1）货物滑离车斗时的速度大小。\n（2）货物滑出车斗前，地面对货车的摩擦力大小。",
+      "options": [],
+      "answer": "（1）$\\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}$；（2）$mg\\cos\\alpha(\\sin\\alpha - \\mu\\cos\\alpha)$",
+      "thinking": {
+        "breakthrough": "第（2）问采用「系统整体牛顿第二定律」最快：把静止货车和加速下滑的货物看作一个整体，货车加速度为零、货物加速度水平向右分量为 $a_x = a\\cos\\alpha$，因此整体水平方向所受唯一外力（地面对货车的静摩擦力）必须提供货物的水平加速度分力，一步得出 $f_{\\text{地}} = m a\\cos\\alpha$。",
+        "pitfall": "第（2）问若用隔离法分别投影货物对车斗的压力和摩擦力再做水平相减，不仅计算繁琐且极易弄反货物对车斗的摩擦力方向；或错把压力与摩擦力的水平分量相加而非相减（注意货物对车斗压力向右下方、摩擦力向左下方，水平分力方向相反）。"
+      },
+      "analysis": [
+        "（1）以货物为研究对象，沿车斗斜面方向受重力沿斜面向下分力 $mg\\sin\\alpha$ 与沿斜面向上的滑动摩擦力 $f = \\mu N = \\mu mg\\cos\\alpha$。由牛顿第二定律得 $mg\\sin\\alpha - \\mu mg\\cos\\alpha = ma$，解得货物下滑加速度大小 $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$。\n货物从静止沿车斗滑行长度 $L$，由匀变速直线运动速度—位移公式 $v^2 = 2aL$，解得滑离车斗时的速度大小 $v = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}$。",
+        "（2）方法一（整体法）：将货车与货物视为整体。货车保持静止（加速度为零），货物的加速度 $a$ 沿车斗斜面向右下方，其水平向右的分加速度为 $a_x = a\\cos\\alpha = g\\cos\\alpha(\\sin\\alpha - \\mu\\cos\\alpha)$。整体在水平方向只受地面对货车的静摩擦力 $F_f$ 作用，由系统牛顿第二定律得 $F_f = m a_x = mg\\cos\\alpha(\\sin\\alpha - \\mu\\cos\\alpha)$（方向水平向右）。\n方法二（隔离法验证）：货物对车斗的压力 $N' = mg\\cos\\alpha$ 垂直车斗斜向右下方（水平向右分力 $N'\\sin\\alpha$），货物对车斗的滑动摩擦力 $f' = \\mu mg\\cos\\alpha$ 沿车斗斜向右下方还是左下方？注意货物相对车斗向右下方滑动，故车斗对货物摩擦力向左上方，从而货物对车斗摩擦力向右下方（水平向右分力错了：货物对车斗的摩擦力沿斜面向下即右下方，其水平分力向右；而车斗对货物支持力向右上方，故货物对车斗压力向左下方，水平分力向左！）。两者水平合力 $N'\\sin\\alpha - f'\\cos\\alpha = mg\\cos\\alpha(\\sin\\alpha - \\mu\\cos\\alpha)$，与整体法一致。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：由牛顿第二定律求出货物沿斜面向下加速度 $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$",
+          "score": 3
+        },
+        {
+          "point": "第（1）问：由运动学公式 $v^2 = 2aL$ 解得滑离车斗时的速度大小 $v = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}$",
+          "score": 2
+        },
+        {
+          "point": "第（2）问：将货物加速度水平分解 $a_x = a\\cos\\alpha$ 并对系统应用水平牛顿第二定律（或隔离车斗受力投影），正确求出地面静摩擦力 $F_f = mg\\cos\\alpha(\\sin\\alpha - \\mu\\cos\\alpha)$",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "牛顿第二定律与受力—运动闭环"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-15",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "15",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第15题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "源自原卷 answers.pdf 第 3-4 页（2026年福建高三11月适应性练习物理参考答案、提示及评分细则）",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0024",
+      "secondary_ids": [
+        "PHY-MECH-0037",
+        "PHY-MECH-0034",
+        "PHY-MECH-0023",
+        "PHY-MECH-0012"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "multi_solution_agile",
+      "difficulty": "medium",
+      "tags": [
+        "福建联考",
+        "2026",
+        "圆管道双解",
+        "竖直圆周运动",
+        "动能定理"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-15-fig1.png",
+          "title": "原卷第15题光滑圆弧与弯曲管道轨道示意图",
+          "caption": "小球从 A 点上方 H 处自由下落进入光滑圆弧 AB，经粗糙弯曲管道 BD 到达半圆管道最高点 D",
+          "source": "2026年福建高三11月百校联考物理第15题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=6"
+        }
+      ],
+      "stem": "如图所示，在同一竖直面内的轨道由四分之一光滑圆轨道 $AB$、粗糙弯曲管道 $BD$ 和半圆管道 $CD$ 组成，半径 $OA$ 水平，直径 $CD$ 竖直，三部分平滑连接，$B$、$D$ 分别为圆轨道最低点和圆管道最高点，$B$ 与圆管道最低点 $C$ 等高。质量 $m=0.6\\text{ kg}$ 的小球从 $A$ 点正上方高度 $H=1.8\\text{ m}$ 处由静止下落，进入四分之一光滑圆弧轨道，之后沿弯曲管道运动到 $D$ 点，已知 $AB$ 半径 $R=2\\text{ m}$，$CD$ 半径 $r=1.2\\text{ m}$，重力加速度 $g$ 取 $10\\text{ m/s}^2$，不计空气阻力。\n（1）求小球运动到轨道最低点 $B$ 时，对圆弧轨道的压力大小。\n（2）若小球运动到 $D$ 点时对圆管道的弹力大小为 $3\\text{ N}$，求小球从 $B$ 到 $D$ 过程克服摩擦力做的功。",
+      "options": [],
+      "answer": "（1）$28.8\\text{ N}$；（2）$6.6\\text{ J}$ 或 $3\\text{ J}$",
+      "thinking": {
+        "breakthrough": "圆管道与轻杆类似具有「双向约束」特征：小球运动到管道最高点 $D$ 时，对管道大小为 $3\\text{ N}$ 的弹力既可能是速度较小时向下压管内下壁（管壁提供向上支持力 $3\\text{ N}$），也可能是速度较大时向上顶压管外上壁（管壁提供向下压力 $3\\text{ N}$），因此第（2）问必然对应两组动能定理合理解。",
+        "pitfall": "第（2）问按单侧绳轨模型只列出向下压力情形 $mg + F_N = m\\frac{v_D^2}{r}$ 或只列出向上支持情形 $mg - F_N = m\\frac{v_D^2}{r}$，漏掉另一种方向解；或者第（1）问未区分「对轨道压力」与「轨道支持力」并交代牛顿第三定律，以及忽略 $A$ 点上方下落高度 $H$ 加上圆弧半径 $R$ 才是到 $B$ 点的总下落高度。"
+      },
+      "analysis": [
+        "（1）小球从释放位置下落至圆弧最低点 $B$ 的过程中，轨道 $AB$ 光滑、不计空气阻力，机械能守恒（或用动能定理）：$mg(H + R) = \\frac{1}{2}mv_B^2$。\n在最低点 $B$，圆弧轨道对小球向上的支持力 $F_N$ 与重力 $mg$ 的合力提供向心力：$F_N - mg = m\\frac{v_B^2}{R}$。\n联立消去 $v_B^2$ 得 $F_N = mg + \\frac{2mg(H + R)}{R} = 0.6\\times 10 + \\frac{2\\times 0.6\\times 10\\times(1.8 + 2)}{2} = 6 + 22.8 = 28.8\\text{ N}$。\n由牛顿第三定律，小球对圆弧轨道的压力大小为 $F_N' = 28.8\\text{ N}$。",
+        "（2）在圆管道最高点 $D$，小球重力 $mg = 0.6\\times 10 = 6\\text{ N}$，圆管道对小球的弹力大小为 $3\\text{ N}$。因管道上下壁均可施力，分两种情况讨论：\n情况一：小球速度较小，管道内下壁对小球施加竖直向上的支持力 $F_{N1} = 3\\text{ N}$。向心力方程为 $mg - F_{N1} = m\\frac{v_{D1}^2}{r}$，代入数据 $6 - 3 = 0.6\\times\\frac{v_{D1}^2}{1.2}$，解得 $v_{D1}^2 = 6\\text{ m}^2/\\text{s}^2$。\n对小球从初始静止释放到 $D$ 点的全过程（由于 $AB$ 光滑，$B$ 到 $D$ 克服摩擦力做功 $W_{f1}$ 即全过程克服摩擦力做功），总下落高度为 $H + R - 2r = 1.8 + 2 - 2\\times 1.2 = 1.4\\text{ m}$，由动能定理：\n$mg(H + R - 2r) - W_{f1} = \\frac{1}{2}mv_{D1}^2 - 0$\n代入得 $0.6\\times 10\\times 1.4 - W_{f1} = \\frac{1}{2}\\times 0.6\\times 6$，即 $8.4 - W_{f1} = 1.8$，解得 $W_{f1} = 6.6\\text{ J}$。",
+        "情况二：小球速度较大，管道外上壁对小球施加竖直向下的压力 $F_{N2} = 3\\text{ N}$。向心力方程为 $mg + F_{N2} = m\\frac{v_{D2}^2}{r}$，代入数据 $6 + 3 = 0.6\\times\\frac{v_{D2}^2}{1.2}$，解得 $v_{D2}^2 = 18\\text{ m}^2/\\text{s}^2$。\n同理对释放至 $D$ 点全过程应用动能定理：\n$mg(H + R - 2r) - W_{f2} = \\frac{1}{2}mv_{D2}^2 - 0$\n代入得 $8.4 - W_{f2} = \\frac{1}{2}\\times 0.6\\times 18 = 5.4$，解得 $W_{f2} = 3\\text{ J}$。\n（两种情况均有 $W_f > 0$，均物理自洽）。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：列出释放至 $B$ 点机械能守恒/动能定理 $mg(H + R) = \\frac{1}{2}mv_B^2$ 与最低点向心力方程 $F_N - mg = m\\frac{v_B^2}{R}$",
+          "score": 4
+        },
+        {
+          "point": "第（1）问：联立算得 $F_N = 28.8\\text{ N}$ 并由牛顿第三定律说明对轨道压力为 $28.8\\text{ N}$",
+          "score": 2
+        },
+        {
+          "point": "第（2）问：讨论弹力向上（支持力）情形 $mg - F_{N1} = m\\frac{v_{D1}^2}{r}$ 及动能定理，解得 $W_{f1} = 6.6\\text{ J}$",
+          "score": 4
+        },
+        {
+          "point": "第（2）问：讨论弹力向下（压力）情形 $mg + F_{N2} = m\\frac{v_{D2}^2}{r}$ 及动能定理，解得 $W_{f2} = 3\\text{ J}$",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "竖直圆周中的绳、杆与接触临界"
+    },
+    {
+      "id": "MOCK-FJPHY-2026-16",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-fujian-mock-physics",
+      "source_question": "16",
+      "source_kind": "mock",
+      "source": "2026年福建高三11月百校联考物理第16题",
+      "source_year": 2026,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "源自原卷 answers.pdf 第 4 页（2026年福建高三11月适应性练习物理参考答案、提示及评分细则）并经动量定理递推等比数列求和 Python 验算",
+      "verbatim": true,
+      "knowledge_id": "PHY-MECH-0045",
+      "secondary_ids": [
+        "PHY-MECH-0042",
+        "PHY-MECH-0021",
+        "PHY-MECH-0041",
+        "PHY-MECH-0009"
+      ],
+      "tag_version": "v2",
+      "cognitive_dimension": "cross_module_synthesis",
+      "difficulty": "hard",
+      "tags": [
+        "福建联考",
+        "2026",
+        "反冲动量守恒",
+        "斜抛射程最值",
+        "多次碰撞动量定理"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/MOCK-FJPHY-2026-16-fig1.png",
+          "title": "原卷第16题弹射装置与双木板碰撞示意图",
+          "caption": "光滑水平面上并排放置 A、B 两木板，A 左端弹射装置以倾角 θ、初速 v0 斜向右上方弹射物块",
+          "source": "2026年福建高三11月百校联考物理第16题；content/raw_papers/physics/2026-fujian-mock-physics/paper.pdf#page=6"
+        }
+      ],
+      "stem": "一项娱乐游戏装置如下：在光滑水平桌面上并排放着 $A$、$B$ 两块长木板，在 $A$ 的左端装有一个微型弹射装置（大小不计），可斜向上瞬间弹射出物块，物块被弹射出瞬间的速度方向与水平方向间的夹角 $\\theta$ 可调节。已知 $A$ 木板质量为 $M=0.2\\text{ kg}$，长度为 $L=0.4\\text{ m}$，物块质量为 $m=0.6\\text{ kg}$，重力加速度 $g$ 取 $10\\text{ m/s}^2$，$\\cos 53^\\circ=0.6$，$\\sin 53^\\circ=0.8$，不计空气阻力，物块可视为质点。\n（1）若某次弹射物块的 $\\theta=53^\\circ$，初速度大小为 $v=5\\text{ m/s}$，求物块弹射后 $A$ 的速度大小。\n（2）求物块能够落在 $B$ 板上的最小弹射初速度 $v_{\\min}$ 以及此时的弹射角度 $\\theta$。\n（3）若 $B$ 板足够长且被固定不动，现弹射装置将物块以 $\\theta=45^\\circ$、大小为 $v_0=2\\sqrt{2}\\text{ m/s}$ 的初速度射出，落到 $B$ 板后，物块竖直方向分速度反向，且每次作用后瞬间竖直方向分速度大小均为作用前瞬间的 $\\lambda=\\frac{1}{2}$ 倍，水平方向分速度由于木板的摩擦也会减小。已知物块与 $B$ 板间的动摩擦因数为 $\\mu=\\frac{1}{7}$，每次与 $B$ 板作用的时间极短，作用过程中重力产生的冲量可忽略不计，整个过程中物块的水平速度未减小到 $0$。求物块与 $B$ 板第 $6$ 次作用后，物块的竖直分速度 $v_{y6}$ 和水平分速度 $v_{x6}$ 的大小。",
+      "options": [],
+      "answer": "（1）$9\\text{ m/s}$；（2）$v_{\\min}=2\\text{ m/s}$，$\\theta=45^\\circ$；（3）$v_{y6} = \\frac{1}{32}\\text{ m/s}$，$v_{x6} = \\frac{37}{32}\\text{ m/s}$",
+      "thinking": {
+        "breakthrough": "第（3）问物理规律极清澈：每次碰撞极短且忽略重力冲量，水平速度一直向右不为零，说明碰撞期间滑动摩擦力始终向左、大小为 $\\mu F_N$，从而水平方向动量变化量与竖直方向动量变化量通过 $\\Delta p_x = \\mu \\Delta p_y$ 严格成比例耦合；竖直方向按公比 $\\lambda = \\frac{1}{2}$ 衰减，累计 $6$ 次水平速度损失直接化为等比数列求和！",
+        "pitfall": "第（1）问误把物块总速度而非水平分速度代入水平动量守恒；第（3）问由于未知每次碰撞的具体时间 $\\Delta t$ 与变化弹力 $F_N(t)$ 而卡住——必须用冲量积分耦合 $\\int \\mu F_N\\,\\mathrm{d}t = \\mu \\int F_N\\,\\mathrm{d}t = \\mu m(v_{y,k-1} + v_{y,k})$ 绕过对碰撞时间和弹力细节的依赖。"
+      },
+      "analysis": [
+        "（1）弹射瞬间，物块与木板 $A$ 在水平方向不受外力（由于 $A$ 向左反冲脱离静止的 $B$ 板，故 $A$、$B$ 之间无弹力），以物块与木板 $A$ 为系统，水平方向动量守恒：$M v_A - m v\\cos 53^\\circ = 0$。代入 $M = 0.2\\text{ kg}$、$m = 0.6\\text{ kg}$、$v = 5\\text{ m/s}$、$\\cos 53^\\circ = 0.6$，解得 $v_A = \\frac{0.6\\times 5\\times 0.6}{0.2}\\text{ m/s} = 9\\text{ m/s}$。",
+        "（2）木板 $A$ 向左反冲时不会带动 $B$ 移动，$B$ 板左端距物块起射点水平距离恰好为木板 $A$ 的长度 $L = 0.4\\text{ m}$。物块恰好越过 $A$ 落在 $B$ 板左端时对应最小射程 $x = L$。\n由斜抛运动规律，飞行总时间 $t = \\frac{2v'\\sin\\theta}{g}$，水平位移 $x = v'\\cos\\theta \\cdot t = \\frac{v'^2\\sin(2\\theta)}{g} \\ge L$，即 $v'^2 \\ge \\frac{gL}{\\sin(2\\theta)}$。\n当 $\\sin(2\\theta) = 1$（即弹射角度 $\\theta = 45^\\circ$）时所需初速度最小，代入 $g = 10\\text{ m/s}^2$、$L = 0.4\\text{ m}$ 得最小初速度 $v_{\\min} = \\sqrt{gL} = \\sqrt{10\\times 0.4}\\text{ m/s} = 2\\text{ m/s}$。",
+        "（3）以 $\\theta = 45^\\circ$、$v_0 = 2\\sqrt{2}\\text{ m/s}$ 射出，初始水平分速度与竖直分速度大小相等：$v_{x0} = v_0\\cos 45^\\circ = 2\\text{ m/s}$，$v_{y0} = v_0\\sin 45^\\circ = 2\\text{ m/s}$。物块第一次落到 $B$ 板前瞬间竖直分速度大小仍为 $v_y = 2\\text{ m/s}$（由斜抛对称性，注意此时水平射程 $\\frac{v_0^2}{g} = 0.8\\text{ m} > L = 0.4\\text{ m}$，确能落在固定不动的 $B$ 板上）。\n每次与 $B$ 板作用后竖直分速度大小按比例 $\\lambda = \\frac{1}{2}$ 衰减，且在空中抛体上升与下落对称，故第 $k$ 次作用前瞬间竖直速度大小为 $v_{y,k-1} = 2\\lambda^{k-1}$，作用后瞬间竖直速度大小为 $v_{yk} = 2\\lambda^k$。第 $6$ 次作用后竖直分速度大小为：\n$v_{y6} = 2\\times \\left(\\frac{1}{2}\\right)^6\\text{ m/s} = \\frac{1}{32}\\text{ m/s}$。",
+        "求第 $6$ 次作用后水平分速度 $v_{x6}$：在第 $k$ 次与 $B$ 板碰撞极短时间内，忽略重力冲量，设竖直向上平均弹力为 $\\bar{F}_{Nk}$、作用时间为 $\\Delta t_k$。对物块列竖直方向与水平方向动量定理：\n竖直方向：$\\bar{F}_{Nk}\\Delta t_k = m(v_{y,k-1} + v_{yk}) = m\\cdot 2\\lambda^{k-1}(1 + \\lambda)$\n水平方向（因水平速度始终向右未减为零，滑动摩擦力始终向左）：$-\\mu \\bar{F}_{Nk}\\Delta t_k = m(v_{xk} - v_{x,k-1})$。\n消去 $\\bar{F}_{Nk}\\Delta t_k$ 与 $m$ 得每次水平速度减小的递推式：$v_{xk} - v_{x,k-1} = -2\\mu(1 + \\lambda)\\lambda^{k-1}$。\n将 $k = 1, 2, \\dots, 6$ 式左右累加，得：\n$v_{x6} = v_{x0} - 2\\mu(1 + \\lambda)(1 + \\lambda + \\lambda^2 + \\dots + \\lambda^5) = 2 - 2\\mu(1 + \\lambda)\\frac{1 - \\lambda^6}{1 - \\lambda}$\n代入 $\\mu = \\frac{1}{7}$、$\\lambda = \\frac{1}{2}$：\n$v_{x6} = 2 - 2\\times\\frac{1}{7}\\times\\frac{3}{2}\\times\\frac{1 - \\frac{1}{64}}{\\frac{1}{2}} = 2 - \\frac{6}{7}\\times\\frac{63}{64} = 2 - \\frac{27}{32} = \\frac{37}{32}\\text{ m/s}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第（1）问：水平方向动量守恒 $M v_A = m v\\cos 53^\\circ$，解得 $v_A = 9\\text{ m/s}$",
+          "score": 3
+        },
+        {
+          "point": "第（2）问：写出斜抛水平与竖直分运动方程得 $v'^2 = \\frac{gL}{\\sin 2\\theta}$，判出 $\\theta = 45^\\circ$ 时最小初速度 $v_{\\min} = 2\\text{ m/s}$",
+          "score": 4
+        },
+        {
+          "point": "第（3）问：算出抛射初分速度 $v_{x0} = v_{y0} = 2\\text{ m/s}$，并推得第 6 次作用后竖直分速度 $v_{y6} = 2\\lambda^6 = \\frac{1}{32}\\text{ m/s}$",
+          "score": 3
+        },
+        {
+          "point": "第（3）问：列出每次碰撞竖直和水平方向动量定理，建立冲量耦合递推式 $v_{xk} - v_{x,k-1} = -2\\mu(1+\\lambda)\\lambda^{k-1}$",
+          "score": 4
+        },
+        {
+          "point": "第（3）问：利用等比数列求和正确算出 $v_{x6} = \\frac{37}{32}\\text{ m/s}$",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "力学",
+      "section": "爆炸、反冲与内能释放"
+    }
+  ]
+}

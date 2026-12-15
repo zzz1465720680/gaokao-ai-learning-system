@@ -1,0 +1,137 @@
+{
+  "id": "LLM-L04",
+  "course_id": "llm-from-scratch",
+  "order": 4,
+  "part_id": "part-2",
+  "part_title": "第二篇 · 训练：在浓雾高山里点亮智慧",
+  "title": "预训练与梯度下降：靠“完形填空”在黑夜浓雾中摸索下山",
+  "subtitle": "从 Next Token Prediction、交叉熵惩罚到反向传播、学习率退火与万卡集群心跳",
+  "estimated_minutes": 18,
+  "tags": ["预训练", "梯度下降", "反向传播", "交叉熵损失", "余弦退火", "AdamW"],
+  "lead": "在第一篇里，我们为大模型清洗好了人类文明的语料大餐，把文字切成了 Token 积木，又搭好了一座叠着上百层楼、拥有几百亿个可调节旋钮的 Transformer 摩天大楼。现在，这台庞大的机器正式迈入“第二篇 · 训练”的征程。令人惊讶的是，科学家并没有给它安排“周一学语法、周二学历史、周三学物理”的繁琐课表，而是让它从头到尾只做一件看似极其朴素的事——接龙猜下一个词。这一课，我们将潜入数据中心的算力腹地，看清“完形填空”如何逼出逻辑推理，为什么它本质上是一场“有损压缩”，以及大模型究竟如何依靠交叉熵、反向传播与梯度下降，在黑夜浓雾的重重高山里一步步摸索下山、点亮智慧。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、唯一的一门功课：为什么“完形填空”能逼出推理？",
+      "paragraphs": [
+        "许多人第一次了解大模型的训练方式时，都会下意识地以为工程师一定为它编排了一套无比复杂的教学大纲：比如周一上午专门练汉语语法，周二学世界历史，周三啃高等物理，周四再刷编程题库。然而，真实世界的答案却简单到令人难以置信——整个漫长的预训练阶段，模型从头到尾只做一件事，叫做 Next Token Prediction（预测下一个词）。",
+        "具体操作极其朴素：把前两课清洗好的几万亿字网页、书籍、论文与代码送进模型，每次只给它看一段前文，比如“床前明月”，遮住后面的字，让它猜紧接着的下一个 Token 是什么。等它猜完并算出误差，立即揭晓标准答案“光”；接着阅读窗口向右挪动一格，把“床前明月光”作为新的前文，让它继续猜下一个字。周而复始，人类文明留下的几乎所有公开文本，全都被切成了无数道环环相扣的“完形填空”。",
+        "听到这里，你很可能会心生疑惑：仅仅靠着玩这种文字接龙游戏，既没有老师拿着红笔逐行批改逻辑，也没有人给它讲解物理定律，大模型怎么就能在最后涌现出推理、翻译乃至编写复杂软件的能力呢？",
+        "仔细想想，这其实是一个把表面规则推向极致、从而在深处倒逼出真功夫的任务。假设前文是一首唐诗，它要想准确猜出下一个字，光靠生搬硬套常见词汇是猜不对的，必须暗自摸清五言绝句的平仄格律、对仗关系与文化典故；假设前文是一部几千字的侦探小说，最后一行写着“侦探缓缓转过身，抬手指向人群说道，真正的凶手就是——”，模型要想以高概率精准填出后面那个人的名字，死记硬背词语搭配毫无用处，它必须在神经网络内部真正理顺前文几千字里所有人物的时间线、不在场证明、作案动机以及关键物证的矛盾点；再假设前文是一段写到一半的 Python 快速排序算法，为了猜出下一行缩进里的代码，它必须真正理解递归边界、数组分区与变量作用域。",
+        "为了把“预测下一个词”这件事做到极致，拥有几百亿个参数的模型被逼无奈，只能在自己的神经元深处一点点归纳、提炼并重构出隐藏在人类文字背后的语言规律、事实知识、因果链条与抽象思维模型。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "重要科学纠偏：预训练是“有损压缩”，而非完美无损压缩",
+        "body": "业界常有人将大模型预训练比作“对人类知识的无损压缩”，这个比喻虽然形象地说明了海量文本被浓缩进了权重参数，但从信息论与机器学习的本质来看，更准确的说法是**有损压缩（Lossy Compression）**。就像把一张几十兆的高清原图压成几百 KB 的 JPEG 照片：反复出现的高频主干规律（通用语法、基础常识、严密逻辑结构）会被极其精准地保留下来；而只出现过一两次的低频长尾细节（例如某位冷门学者的精确生卒年份、某份晦涩报告里的孤立编号）则会不可避免地被平滑、模糊化。当模型在回答时遇到记忆模糊的长尾区间，它就会凭着对常见语言模式的统计习惯“脑补”出一个听起来极其顺溜却并不存在的答案——这恰恰为本课程第 10 课“为什么大模型会产生幻觉”埋下了最深层的数学伏笔。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、从 Logits 到 Loss：模型如何知道自己错得多离谱？",
+      "paragraphs": [
+        "明确了考试题型是“完形填空”，下一个问题便随之而来：模型每次填完空之后，到底是如何衡量自己猜得好不好、错了多少分的呢？这就必须认识从“原始打分”到“惩罚函数”的三道关卡：Logits、Softmax 与交叉熵损失（Cross-Entropy Loss）。",
+        "当输入文本穿过上百层 Transformer 大楼、来到最后一层输出端时，模型并不会直接吐出一个孤零零的汉字。相反，它会同时对词表里的全部 $10$ 万（或 $15$ 万）个候选 Token 每人打出一个原始实数得分——这组未经过任何加工的原始打分，在技术上叫作 Logits。刚出厂的傻瓜模型因为旋钮都是随机乱拧的，面对前文“床前明月”，它给“光”打出的 Logit 可能是 $-2.1$，给“拖拉机”打出 $+3.4$，给“红烧肉”打出 $+2.7$。",
+        "这些正负交错、大小悬殊的原始分数很难直接当成概率来用。于是紧接着，模型会在最后套上一层极其重要的翻译器——Softmax 函数。Softmax 的工作分为两步：先以自然常数 $e$ 为底对每个词的 Logit 取指数（这样无论原本是正是负，结果全部严格大于 $0$，而且高分会被指数级拉开差距），再把所有词的指数值加起来作为分母做除法归一化。经过 Softmax 这么一转换，那 $10$ 万个原始得分就变成了一组全部为正数、且总和恰好等于 $100\\%$ 的清晰概率分布：比如“光”的概率只有 $0.0001\\%$，“拖拉机”占 $0.02\\%$，“红烧肉”占 $0.01\\%$。",
+        "接下来，主考官亮出标准答案“光”，拿出数学上的交叉熵损失函数（Cross-Entropy Loss）来打惩罚分。它的计算思路异常简洁：完全只看模型给“标准答案”分配了多高的概率 $p$，然后取一个负对数 $L = -\\ln(p)$。如果模型给“光”的概率低到可怜的 $0.0001\\%$，算出来的惩罚分就会高得惊人；反之，经过千锤百炼后，如果模型胸有成竹地给“光”打出 $99\\%$ 的高分，那么它的 Loss 就会滑落到几乎等于 $0$。整场耗资数亿元的预训练工程，说白了只有这一个终极数学目标：调动那几百亿个旋钮，让模型在几万亿字语料上的平均 Loss 降得越低越好。"
+      ],
+      "math_window": {
+        "title": "数理小窗：用高中函数图像看懂交叉熵 $-\\ln(p)$ 与梯度下降链式法则",
+        "paragraphs": [
+          "把交叉熵公式 $L = -\\ln(p)$ 放到高中数学的坐标系里，它的惩罚哲学立刻一目了然。因为概率 $p$ 只能落在 $(0, 1]$ 区间内，回忆一下对数函数 $y = \\ln(x)$ 的图像并沿 $x$ 轴翻折：当模型答得极准、$p \\to 1$ 时，$-\\ln(1) = 0$，Loss 稳稳贴近 $0$，几乎不施加任何惩罚；而一旦模型极其自信地错过了正确答案、让 $p \\to 0^+$，曲线便会瞬间直插云霄，$-\\ln(p) \\to +\\infty$，给参数拍下一记天价重罚，逼着模型立刻猛改。",
+          "那该往哪个方向改呢？这就用到了导数。在一元函数 $f(x)$ 的图像上，某一点的导数 $f'(x)$ 就是切线斜率：如果斜率大于 $0$（往右走是上坡），想降低函数值就得往反方向（左边）迈步；推广到高维空间，顺着梯度 $\\nabla L$ 的反方向更新参数 $\\theta_{\\text{new}} = \\theta_{\\text{old}} - \\eta \\nabla L$，正是沿着切线坡度最快下坡的数学保证。",
+          "而面对上百层神经网络嵌套起来的庞大复合函数 $y = f(g(h(x)))$，反向传播依靠的正是高中微积分里最核心的链式法则：$$\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$$ 只需从最后的 Loss 出发，逐层把局部导数乘回去，一次遍历就能把最底层几十亿个旋钮各自该往哪边拧、拧多少全部算得清清楚楚。"
+        ]
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、黑夜浓雾空投高山：梯度下降的直觉与“步长”陷阱",
+      "paragraphs": [
+        "知道了 Loss 是用来打惩罚分的，那模型怎么根据惩罚分去拧动那几百亿个旋钮呢？这就要请出整个现代机器学习最核心的引擎——梯度下降（Gradient Descent）。",
+        "请闭上眼睛，在脑海里勾勒这样一幅画面。现在是伸手不见五指的深夜，四周弥漫着化不开的浓雾。一架直升机把你蒙着眼睛，随机空投到了一片连绵起伏、无比辽阔的崇山峻岭之中。在这个隐喻世界里，你所处山坡的海拔高度，代表的就是模型的 Loss（误差）：山峰越高耸，说明模型胡说八道的程度越严重；山谷越深邃，说明模型预测得越精准、越聪明。而你脚下站立位置的经度与纬度坐标，代表的就是模型里全部参数的当前取值。当然，真实大模型脚下踩的不是二维地图，而是一片拥有几百亿个维度的超级高维山脉，但走法与道理却完全一模一样。",
+        "你的唯一任务，是在这片黑灯瞎火的浓雾里，安全走到整片山脉最低的谷底去。",
+        "可是，你手里既没有全局等高线地图，也根本看不见百米之外的山峰长什么模样。那该怎么办呢？其实人类的本能早就给出了答案：你蹲下身子，用双手和脚底仔仔细细感受自己周围这一小块地面的坡度。左前方微微向上翘起，右后方近似平地，唯独正前方往下倾斜得最陡峭。",
+        "这个你用脚感受到的“周围地面坡度最陡的方向与陡峭程度”，在微积分里就叫做梯度（Gradient）。既然梯度的数学定义永远指向“上坡最陡的方向”，那么反过来，朝着梯度的反方向迈出一步，就必然是当下局部“下坡最快的方向”。迈出这一步，双脚站稳，再重新感受新位置脚下的坡度，继续朝着新的最陡下坡方向迈出一步。就这么一步接着一步，在黑夜浓雾中稳扎稳打地不断往下走，海拔（Loss）随之越来越低，这整个摸索下山的过程，便是大名鼎鼎的梯度下降。",
+        "然而，下山绝非有脚就能随便走。在真实的大模型训练工程里，有三个极为关键的细节，直接决定了一辆满载几千万美元电费的训练列车是稳稳驶入智慧谷底，还是半途翻车坠崖：",
+        "第一个关键细节，叫做反向传播（Backpropagation）。刚才的比喻里我们只有双脚去探两条腿的坡度，可大模型手里攥着几百亿个参数旋钮！总不能挨个把每个旋钮左拧一点试试 Loss 降没降、再右拧一点试试吧？如果靠这种笨办法逐个试错，哪怕用到宇宙毁灭也算不完第一轮。于是，数学家们搬出了微积分里的链式法则，也就是反向传播算法。当模型在最后一层算出总 Loss 之后，反向传播就像开启了一次极其精密的“全楼层责任倒查”：从顶层的输出开始，把误差沿着计算路径一层一层往回传，一直穿回第一层的词嵌入星空。在这一遍倒查结束时，每一层、每一个神经元、甚至每一个权重旋钮，都会精准领到属于自己的那一份梯度账单——明确得知“刚才猜错‘光’字，我有 $0.003$ 的责任，应该往负方向微调一点点”。整套倒查只需从后往前走一遍，几百亿个参数的坡度方向就全部算清了。",
+        "第二个关键细节，叫做学习率（Learning Rate），也就是你在黑夜里每一步迈出去的步子究竟有多大。这件事极讲究分寸。如果学习率设得太大，步子迈得太过狂野，明明谷底就在脚下不远处，结果你一大步直接跨到了对面的半山腰上，越走海拔越高，甚至在两侧陡峭的山壁之间来回反弹，最后直接跌飞出整座山脉——这在训练监控面板上叫做“Loss 爆炸”或“发散”，整批昂贵的训练瞬间前功尽弃。反过来，如果因为害怕翻车而把学习率设得太小，每次只谨慎地挪动一毫米，那走到地老天荒也下不了山，成千上万张显卡的电费烧光了，模型却还停留在半山腰当个傻瓜。"
+      ],
+      "diagram": {
+        "id": "diag-l04-1",
+        "title": "黑夜浓雾中的 Loss 山谷与三种学习率（步长）轨迹对比",
+        "caption": "学习率过小会停滞在山腰烧光算力；学习率过大则在山壁间剧烈横跳乃至发散飞出；适中且配合调度的学习率才能稳步探入最低谷。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"756\" height=\"256\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">高维 Loss 山谷横截面：三种学习率下的梯度下降轨迹</text><rect x=\"18\" y=\"38\" width=\"228\" height=\"206\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1.3\"/><text x=\"132\" y=\"59\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-muted)\">① 学习率过小 (步子太碎)</text><path d=\"M 42 80 Q 132 248 222 80\" fill=\"none\" stroke=\"var(--ec-border)\" stroke-width=\"2.2\"/><circle cx=\"58\" cy=\"104\" r=\"4.5\" fill=\"var(--ec-gold)\"/><polyline points=\"58,104 64,113 70,121 76,128 82,135\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"135\" r=\"3.5\" fill=\"var(--ec-gold)\"/><text x=\"102\" y=\"132\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">每次挪 1 毫米</text><text x=\"132\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-ink)\">卡在半山腰原地碎步</text><text x=\"132\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">电费烧光仍未走出浓雾</text><rect x=\"266\" y=\"38\" width=\"228\" height=\"206\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\"/><text x=\"380\" y=\"59\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">② 学习率适中 (稳步入谷)</text><path d=\"M 290 80 Q 380 248 470 80\" fill=\"none\" stroke=\"var(--ec-border)\" stroke-width=\"2.2\"/><circle cx=\"306\" cy=\"104\" r=\"4.5\" fill=\"var(--ec-accent)\"/><polyline points=\"306,104 326,131 348,151 366,161 380,164\" fill=\"none\" stroke=\"var(--ec-accent)\" stroke-width=\"2.4\"/><circle cx=\"326\" cy=\"131\" r=\"3\" fill=\"var(--ec-accent)\"/><circle cx=\"348\" cy=\"151\" r=\"3\" fill=\"var(--ec-accent)\"/><circle cx=\"366\" cy=\"161\" r=\"3\" fill=\"var(--ec-accent)\"/><circle cx=\"380\" cy=\"164\" r=\"5.5\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"2.2\"/><circle cx=\"380\" cy=\"164\" r=\"2.2\" fill=\"var(--ec-accent)\"/><text x=\"380\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"var(--ec-accent)\">最低谷 (Loss 最小)</text><text x=\"380\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">沿负梯度大步下探</text><text x=\"380\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">配合退火轻巧停在谷底</text><rect x=\"514\" y=\"38\" width=\"228\" height=\"206\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-rose)\" stroke-width=\"1.6\"/><text x=\"628\" y=\"59\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-rose)\">③ 学习率过大 (Loss 爆炸)</text><path d=\"M 538 80 Q 628 248 718 80\" fill=\"none\" stroke=\"var(--ec-border)\" stroke-width=\"2.2\"/><circle cx=\"560\" cy=\"118\" r=\"4.5\" fill=\"var(--ec-rose)\"/><polyline points=\"560,118 696,112 544,86 710,68\" fill=\"none\" stroke=\"var(--ec-rose)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><polygon points=\"706,65 715,67 709,74\" fill=\"var(--ec-rose)\"/><circle cx=\"696\" cy=\"112\" r=\"3\" fill=\"var(--ec-rose)\"/><circle cx=\"544\" cy=\"86\" r=\"3\" fill=\"var(--ec-rose)\"/><text x=\"628\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-rose)\">跨过谷底剧烈横跳</text><text x=\"628\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">越走越高，直接飞出山脉</text></svg>"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、学习率退火、AdamW 登山鞋与万卡集群的同步“心跳”",
+      "paragraphs": [
+        "为了完美避开步子太大飞出山谷、步子太小蜗牛爬行的两难困境，工程师们为大模型设计了一套极其温柔而富有韵律的步伐节奏——学习率调度（Learning Rate Schedule）。",
+        "刚开始训练时，模型还处在彻底瞎蒙的混沌状态，算出来的梯度方向杂乱无章，如果上来就猛迈大步，极易一步踏偏方向。因此，最开始的几千步通常会采用 Warmup（预热）策略：先把步子放得极小，像盲人刚落山时小心翼翼用拐杖探路，然后再线性放大步长；等大方向彻底稳住了，便开足马力大步流星沿着山坡往下冲；等到训练进入中后期、快接近山谷底部、周围地形变得愈发精细复杂时，再切换成 Cosine Decay（余弦退火）——沿着优美的余弦曲线，让每一步的步子如同滑翔机降落跑道一般越来越轻、越来越小，最终丝滑地停稳在谷底最深、最平缓的凹槽里。",
+        "有了好路线，还得有一双好鞋。这就来到了第三个关键细节：优化器（Optimizer）。如果把最朴素的梯度下降比作穿着单薄草鞋徒步下山，那么今天整个大模型界标配的 AdamW 优化器，就是一双集成了智能芯片、自带惯性动量与自适应减震功能的高科技登山鞋。它会默默记住你前几步走下来的“惯性动量”，遇到平坦宽阔的高原时帮你借着冲劲加速冲刺；遇到左右陡峭颠簸的狭窄峡谷时，自动感知剧烈震荡并帮你把垂直方向的步子调小、稳住身体重心；此外，AdamW 末尾那个 W 代表的权重衰减（Weight Decay），还会温和地把过大的参数往回拽一拽，防止某几个旋钮被拧得过于极端而导致模型死记硬背钻牛角尖。",
+        "在实际工程中，还有一个“每读多少字迈一步”的节奏问题。如果我们强迫模型把几万亿字的全部语料完整读完一遍才更新一次参数，那等待一步的时间实在太漫长；可如果每读完一个词就急吼吼地拧一次旋钮，单个词带来的梯度噪音太大，下山路线就会像喝醉了酒一样左右剧烈摇晃。聪明的折中方案叫做 Mini-batch（小批次梯度下降）：每次从清洗好的语料池里随机抓出一大把文本——在现代超大规模预训练里，一个 Batch 往往包含几百万个 Token——让模型同时读完这一批、算出平均误差与平均坡度，再稳稳地迈出一步。",
+        "试着想象一下那个令人屏息的画面：在地球某个远离喧嚣的数据中心深处，几千张甚至几万张顶级 GPU 计算卡通过高速光纤连成一片，组成了一支庞大无比的交响合唱团。每一轮迭代，几百万个 Token 被均匀切分给每一张显卡，成千上万块芯片在同一纳秒开始前向推理、同一微秒算出 Loss、同时执行反向传播倒查梯度，然后在一毫秒之内通过高速互联网络汇总彼此手中的梯度账单，齐刷刷地把几百亿个参数同步更新一次。",
+        "这样一次惊心动魄的协同“心跳”，在整场预训练里要昼夜不息地重复几十万次，持续整整几个月，消耗掉数百万度电能。而就在这几十万次平稳有力的心跳之间，智慧的微光一点一点在硅基芯片里悄然点亮：起初，模型吐出来的全是毫无逻辑的乱码；跳动几万次之后，它忽然学会了拼写完整单词、学会了在句末加上恰当的标点；再过一段时间，它能流畅说出符合语法的长短句；紧接着，历史年代、地理常识、人物关系开始在 FFN 档案库里成型；到了预训练后半程，它甚至突然涌现出了多步逻辑推理、撰写优雅代码，乃至于听懂人类字里行间隐晦的讽刺与幽默的能力。"
+      ],
+      "diagram": {
+        "id": "diag-l04-2",
+        "title": "Warmup 预热 + Cosine Decay 余弦退火曲线与模型能力涌现时间轴",
+        "caption": "学习率经历“线性预热探路 → 达峰高速下坡 → 余弦退火滑翔落地”，几十万次集群心跳间，模型从乱码逐步涌现出语法、常识与推理能力。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"756\" height=\"256\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\"/><text x=\"380\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">预训练学习率调度曲线与能力涌现进程</text><line x1=\"66\" y1=\"36\" x2=\"66\" y2=\"164\" stroke=\"var(--ec-muted)\" stroke-width=\"1.5\"/><polygon points=\"62,39 66,31 70,39\" fill=\"var(--ec-muted)\"/><line x1=\"66\" y1=\"164\" x2=\"712\" y2=\"164\" stroke=\"var(--ec-muted)\" stroke-width=\"1.5\"/><polygon points=\"709,160 717,164 709,168\" fill=\"var(--ec-muted)\"/><text x=\"58\" y=\"48\" text-anchor=\"end\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">学习率</text><text x=\"58\" y=\"62\" text-anchor=\"end\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">(LR)</text><text x=\"716\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">训练步数</text><line x1=\"156\" y1=\"50\" x2=\"156\" y2=\"164\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><path d=\"M 66 162 L 156 52\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"3\"/><path d=\"M 156 52 C 330 52, 480 154, 700 156\" fill=\"none\" stroke=\"var(--ec-accent)\" stroke-width=\"3\"/><circle cx=\"156\" cy=\"52\" r=\"4.5\" fill=\"var(--ec-gold)\" stroke=\"var(--ec-surface)\" stroke-width=\"1.5\"/><rect x=\"76\" y=\"68\" width=\"72\" height=\"36\" rx=\"6\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1\"/><text x=\"112\" y=\"83\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-gold)\">Warmup</text><text x=\"112\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">线性预热探路</text><rect x=\"330\" y=\"60\" width=\"210\" height=\"38\" rx=\"6\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"1\"/><text x=\"435\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">Cosine Decay（余弦退火）</text><text x=\"435\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">步长如滑翔机落地般渐轻，稳停谷底</text><line x1=\"74\" y1=\"202\" x2=\"700\" y2=\"202\" stroke=\"var(--ec-border)\" stroke-width=\"2\"/><circle cx=\"92\" cy=\"202\" r=\"5.5\" fill=\"var(--ec-rose)\"/><text x=\"92\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-rose)\">随机乱码</text><text x=\"92\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">初始混沌</text><circle cx=\"228\" cy=\"202\" r=\"5.5\" fill=\"var(--ec-gold)\"/><text x=\"228\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">拼词与标点</text><text x=\"228\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">掌握高频搭配</text><circle cx=\"376\" cy=\"202\" r=\"5.5\" fill=\"var(--ec-accent)\"/><text x=\"376\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">流畅语法</text><text x=\"376\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">长短句连贯</text><circle cx=\"524\" cy=\"202\" r=\"5.5\" fill=\"var(--ec-accent)\"/><text x=\"524\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">常识与知识</text><text x=\"524\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">档案写入 FFN</text><circle cx=\"666\" cy=\"202\" r=\"6\" fill=\"var(--ec-accent)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\"/><text x=\"666\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">推理与代码</text><text x=\"666\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">涌现高阶幽默</text></svg>"
+      },
+      "table": {
+        "title": "大模型预训练核心工程组件分工一览",
+        "headers": ["工程组件", "浓雾下山隐喻", "核心作用"],
+        "rows": [
+          ["Softmax + 交叉熵 Loss", "海拔高度尺", "将词表原始得分 Logits 转为概率，用 $-\\ln(p)$ 严厉惩罚猜偏的预测"],
+          ["反向传播 (Backprop)", "全楼层责任倒查", "借链式法则从输出层回传误差，一次遍历算清几百亿参数的各自梯度"],
+          ["学习率调度 (Warmup + Cosine)", "先探路后滑翔的步幅", "前期防走偏，中期高速下冲，末期放轻脚步稳停在谷底凹槽"],
+          ["AdamW 优化器", "自适应防滑登山鞋", "融合历史惯性动量与步幅自适应减震，辅以权重衰减防钻牛角尖"],
+          ["Mini-batch 小批次", "稳健的采样取平均", "每次同步吞吐数百万 Token 计算平均坡度，兼顾训练速度与方向抗噪"]
+        ]
+      },
+      "callout": {
+        "type": "insight",
+        "title": "通往下一课的线索：烧钱的尽头藏着物理定律",
+        "body": "在这样一次次漫长又昂贵的集群心跳背后，科学家们意外发现了过去几十年人工智能领域从未见过的惊人规律——只要按特定法则同步放大模型规模、数据体量与算力预算，Loss 竟然会像沿着直尺画出的轨迹一般平稳下降。下一课，我们将揭开大模型时代最震撼的“大力出奇迹”物理学：Scaling Law（缩放定律）。"
+      }
+    }
+  ],
+  "takeaways": [
+    "预训练只依靠 Next Token Prediction（预测下一个词）这一件朴素任务，却因为唐诗格律、长篇推理与代码逻辑的倒逼，让模型在深处压缩重构出世界规律；本质上这是一种偏重高频主干、模糊低频长尾的“有损压缩”，为大模型幻觉埋下了数学伏笔。",
+    "模型最后一层用 Softmax 将原始 Logits 化为概率分布，再用交叉熵 −ln(p) 计算惩罚；梯度下降则像黑夜浓雾里用脚探坡下山，借助反向传播链式法则一次倒查清几百亿参数的更新方向。",
+    "高水准训练离不开学习率调度的韵律（Warmup 探路 + Cosine Decay 余弦退火滑翔落地）、AdamW 自适应登山鞋以及 Mini-batch 折中降噪，让万卡光纤合唱团在几十万次同步心跳中完成从乱码到推理的涌现。"
+  ],
+  "glossary": [
+    {
+      "term": "Next Token Prediction（预测下一个词）",
+      "brief": "大模型预训练的唯一核心任务，遮住后文让模型根据上文接龙预测紧接着的下一个 Token，并据此计算误差优化参数。"
+    },
+    {
+      "term": "Logits 与 Softmax",
+      "brief": "模型最后一层对整个词表算出的未归一化原始分数称为 Logits；Softmax 通过指数运算与归一化将其转化为总和为 100% 的概率分布。"
+    },
+    {
+      "term": "Cross-Entropy Loss（交叉熵损失）",
+      "brief": "衡量模型给正确答案分配的概率与 100% 之间差距的指标，公式为 −ln(p)，概率越低惩罚越重。"
+    },
+    {
+      "term": "Gradient Descent（梯度下降）",
+      "brief": "沿着损失函数梯度（最陡上坡）的反方向迭代更新权重参数，从而不断降低预测误差的优化方法。"
+    },
+    {
+      "term": "Backpropagation（反向传播）",
+      "brief": "基于微积分链式法则，从最终 Loss 自顶向下逐层回传误差并一次性算出所有参数梯度的核心算法。"
+    },
+    {
+      "term": "Warmup 与 Cosine Decay",
+      "brief": "主流学习率调度策略：初期用 Warmup 线性放大步长防震荡，中后期沿余弦曲线平滑缩减步长使模型稳停谷底。"
+    },
+    {
+      "term": "AdamW 优化器",
+      "brief": "集成了动量记忆、参数级自适应步长缩放与解耦权重衰减的大模型标准优化器。"
+    }
+  ]
+}

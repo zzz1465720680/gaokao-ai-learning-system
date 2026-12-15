@@ -1,0 +1,139 @@
+{
+  "id": "CRYPTO-L03",
+  "course_id": "cryptography-and-pqc",
+  "order": 3,
+  "part_id": "part-1",
+  "part_title": "第一篇 · 序幕与地基：风暴悬念、信息论与对称哈希",
+  "title": "现代对称锁与数字指纹：AES-GCM 与 SHA-256 为何稳如磐石",
+  "subtitle": "拆开十四轮混沌搅拌机，看懂 ECB 企鹅惨案、认证加密与密码学哈希的四大战场",
+  "estimated_minutes": 16,
+  "tags": ["AES-256", "AES-GCM", "ECB企鹅", "SHA-256", "生日悖论"],
+  "lead": "有了香农留下的“混淆 + 扩散”蓝图，现代密码学家终于造出了支撑起当代数字文明的两根钢铁地基：一根是每天默默加密全球海量网络流量与硬盘数据的对称密码（AES-256 与 ChaCha20），另一根是给文件、代码、区块链乃至银行口令按下唯一数字指纹的密码学哈希函数（SHA-256 与 SHA-3）。然而，把顶级算法装进真实软件并不像“调个函数”那么简单——如果工作模式挑错了，连世界顶级的 AES 都会把加密后的企鹅轮廓画得清清楚楚；如果只加密不认证，黑客甚至能在看不懂密文的情况下精准篡改转账金额。这一课，我们掀开引擎盖，既看清这两根柱子为什么能在 2026 年的风暴中稳坐钓鱼台，也看透真正让它们发挥威力的现代工程用法。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、把香农蓝图刻进硅片：拆解 AES-256 的十四轮“混沌和面机”",
+      "paragraphs": [
+        "1997 年，面对老迈的 56 位 DES 标准已能在几天内被专用硬件暴力穷举的窘境，美国国家标准与技术研究院（NIST）面向全球发起了公开擂台赛，历时四年、历经全世界密码分析专家轮番轰炸后，最终在 2001 年选定了由两位比利时学者设计的 **Rijndael** 算法，正式定名为 **AES（Advanced Encryption Standard，高级加密标准）**。二十五年过去，它依然是地球上审查最彻底、部署最广泛的对称加密之王。",
+        "AES 是一台标准的**分组密码（Block Cipher）**，它每次吞下一块固定 128 比特（正好 16 字节）的明文，把这 16 个字节规规矩矩排成一个 $4 \\times 4$ 的魔方小方阵，然后按密钥长度（128 位跑 10 轮、192 位跑 12 轮、**256 位跑 14 轮**）把这块方阵送进一台四步连环搅拌机里疯狂翻炒：",
+        "第一步叫做 **SubBytes（字节代换）**——它是整台机器里唯一的非线性心脏，专门负责香农说的**“混淆”**。方阵里的每一个字节都会去查一张由有限域 $GF(2^8)$ 求逆加仿射变换精心构造的 **S 盒（Substitution Box）**，把输入字节彻底扭曲成另一个看似毫无关系的字节。如果没有这一步非线性扭曲，整台 AES 就会退化成线性矩阵乘法，高中生用方程组就能一把解开。\n第二步叫做 **ShiftRows（行移位）**——把方阵的第 2 行循环左移 1 格、第 3 行左移 2 格、第 4 行左移 3 格，强行把原本挤在同一列的字节拆散到不同列里。\n第三步叫做 **MixColumns（列混合）**——把每一列的 4 个字节视作多项式系数，乘上一个固定的可逆混淆矩阵，让一列里任意一个字节的变动瞬间波及整列 4 个字节。ShiftRows 与 MixColumns 珠联璧合，完美执行了香农的**“扩散”**：仅仅跑完两轮，最初 1 个字节的微小改动就足以污染整个 16 字节方阵！\n第四步叫做 **AddRoundKey（轮密钥异或）**——把主密钥经由密钥扩展算法派生出的本轮专属“轮密钥”，与当前 $4 \\times 4$ 方阵逐比特异或，把钥匙的秘密彻底揉进面团深处。",
+        "想象一下把这四个动作像揉面团一样首尾相接、连续猛揉整整 **14 轮**！哪怕你只把原始明文里的最后一个二进制位从 0 轻轻改成 1，两三轮之后整个 128 比特方阵就会面目全非，十四轮出炉时，密文与原始明文之间连最先进的差分分析、线性分析或 AI 符号搜索也抓不到任何可供求解的代数方程。而在没有硬件 AES 加速指令的手机端或嵌入式芯片上，工程师还常常请出它的好搭档 **ChaCha20**——它不靠查表 S 盒（天然免疫某些缓存时序侧信道攻击），只靠加法、异或与循环移位（ARX 操作）进行 20 轮剧烈搅动，在纯软件环境里又快又安全。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l03-1",
+        "title": "AES-256 内部构造：4×4 字节方阵与单轮四步连环搅拌流程",
+        "caption": "每块 128 比特明文排成 4×4 字节矩阵，依次穿过非线性 S 盒（混淆）、行移位与列混合（全局扩散）及轮密钥异或；连续翻炒 14 轮彻底粉碎一切统计与代数规律。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='36' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>AES-256 单轮内部四步连环变换（共循环 14 轮）</text><rect x='28' y='64' width='112' height='126' rx='8' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.2'/><text x='84' y='84' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-ink)'>128 位状态矩阵</text><g stroke='var(--ec-border)' stroke-width='0.9' fill='var(--ec-surface)'><rect x='44' y='96' width='20' height='18'/><rect x='64' y='96' width='20' height='18'/><rect x='84' y='96' width='20' height='18'/><rect x='104' y='96' width='20' height='18'/><rect x='44' y='114' width='20' height='18'/><rect x='64' y='114' width='20' height='18'/><rect x='84' y='114' width='20' height='18'/><rect x='104' y='114' width='20' height='18'/><rect x='44' y='132' width='20' height='18'/><rect x='64' y='132' width='20' height='18'/><rect x='84' y='132' width='20' height='18'/><rect x='104' y='132' width='20' height='18'/><rect x='44' y='150' width='20' height='18'/><rect x='64' y='150' width='20' height='18'/><rect x='84' y='150' width='20' height='18'/><rect x='104' y='150' width='20' height='18'/></g><rect x='44' y='96' width='20' height='18' fill='var(--ec-rose)' fill-opacity='0.35'/><text x='84' y='182' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>4×4 = 16 字节</text><line x1='142' y1='127' x2='162' y2='127' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='160,122 169,127 160,132' fill='var(--ec-muted)'/><rect x='171' y='64' width='124' height='126' rx='8' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.3'/><text x='233' y='88' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-rose)'>1. SubBytes</text><text x='233' y='106' text-anchor='middle' font-size='10.2' fill='var(--ec-ink)'>非线性 S 盒代换</text><text x='233' y='130' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>逐字节查表扭曲</text><text x='233' y='148' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>阻断线性方程求解</text><rect x='187' y='160' width='92' height='20' rx='4' fill='var(--ec-rose)' fill-opacity='0.18'/><text x='233' y='174' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-rose)'>担当「混淆」</text><line x1='297' y1='127' x2='315' y2='127' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='313,122 322,127 313,132' fill='var(--ec-muted)'/><rect x='324' y='64' width='124' height='126' rx='8' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='386' y='88' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-accent)'>2. ShiftRows</text><text x='386' y='106' text-anchor='middle' font-size='10.2' fill='var(--ec-ink)'>各行错位循环左移</text><text x='386' y='130' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>行 0/1/2/3 分别</text><text x='386' y='148' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>左移 0/1/2/3 格</text><rect x='340' y='160' width='92' height='20' rx='4' fill='var(--ec-accent)' fill-opacity='0.18'/><text x='386' y='174' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>跨列打散位置</text><line x1='450' y1='127' x2='468' y2='127' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='466,122 475,127 466,132' fill='var(--ec-muted)'/><rect x='477' y='64' width='124' height='126' rx='8' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='539' y='88' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-accent)'>3. MixColumns</text><text x='539' y='106' text-anchor='middle' font-size='10.2' fill='var(--ec-ink)'>有限域列矩阵混合</text><text x='539' y='130' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>1 字节变动两轮内</text><text x='539' y='148' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>波及全阵 16 字节</text><rect x='493' y='160' width='92' height='20' rx='4' fill='var(--ec-accent)' fill-opacity='0.18'/><text x='539' y='174' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>担当「扩散」</text><line x1='603' y1='127' x2='618' y2='127' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='616,122 625,127 616,132' fill='var(--ec-muted)'/><rect x='627' y='64' width='106' height='126' rx='8' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1.3'/><text x='680' y='88' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-gold)'>4. AddKey</text><text x='680' y='106' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>与本轮子密钥</text><text x='680' y='124' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>按位异或 XOR</text><text x='680' y='150' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>注入 256 位</text><text x='680' y='165' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>秘密基因</text><path d='M 680 190 L 680 218 L 233 218 L 233 196' fill='none' stroke='var(--ec-accent)' stroke-width='1.8' stroke-dasharray='5 3'/><polygon points='228,198 233,190 238,198' fill='var(--ec-accent)'/><rect x='304' y='206' width='302' height='24' rx='12' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1.2'/><text x='455' y='222' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-accent)'>循环重复 14 轮（末轮省去 MixColumns）→ 彻底混沌密文</text></svg>"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、顶级算法也会被“用坏”：从 ECB 企鹅惨案到现代 AES-GCM 认证加密",
+      "paragraphs": [
+        "拥有了一台坚不可摧的 16 字节加密机，是不是把一张几兆字节的照片按每 16 字节切块、一块一块塞进 AES-256 就万事大吉了？密码学工程史给所有轻敌的程序员留下过一张流传最广的搞笑又惊悚的教材插图——**“ECB 加密企鹅”**。",
+        "这种最天真的“按块各自独立加密”的做法叫做 **ECB 模式（电子密码本模式）**。它的致命毛病一眼就能看穿：**相同的明文块，只要用同一把钥匙加密，吐出来的密文块永远一模一样！** 当你拿 AES-256-ECB 去加密 Linux 吉祥物那只黑白相间的企鹅图片时，大片的白色背景块全都变成了一模一样的乱码块 A，企鹅黑漆漆的肚子全都变成了另一块乱码块 B……结果加密完打开一看，像素颜色虽然乱了，可一只活灵活现的胖企鹅轮廓竟然清清楚楚地浮在满屏雪花点里！甚至在加密网页或数据库时，攻击者连钥匙都不用猜，光靠观察哪两块密文重复了，就能判断两位客户的工资是不是一样多，或者偷偷调换两块密文的顺序。",
+        "为了消灭这种块间泄露，工程师引入了每次加密都随机更换的“盐味引子”——**初始向量（IV）或一次性随机数（Nonce）**。比如在 **CTR（计数器模式）** 里，算法把唯一的 Nonce 拼接上不断递增的计数器 `0, 1, 2, 3...` 喂进 AES，把 AES 变成一台高速吐出伪随机密钥流的生成器，再跟明文按位异或。哪怕你的明文全是连绵不绝的空白，因为每一块的计数器都不一样，吐出的密文流也宛如纯随机白噪声，胖企鹅彻底消失在迷雾里。",
+        "但故事到这里还没完！现代密码学还有一个比“防窃听”更隐蔽的敌人：**主动篡改**。在流式加密或 CTR 模式下，因为密文等于明文异或密钥流，如果黑客虽然看不懂你的密文，却知道第 20 个字节对应转账金额里的数字 `1`（ASCII 码 `0x31`），他只需在网络半路上把密文的第 20 个字节异或上一个小差值 `0x08`，收件人解密出来的金额就会神不知鬼不觉地变成 `9`（`0x39`），连一丝报错都不会触发！",
+        "因此，今天的现代互联网标准（例如 **TLS 1.3**）已经干脆利落地淘汰了所有“只管加密、不管验真”的老模式，强制全面采用 **AEAD（带关联数据的认证加密）**，两大主力就是 **AES-256-GCM** 与 **ChaCha20-Poly1305**。你可以把 AES-GCM 理解成“加密 + 封口火漆印”二合一的超级信封：它一边用 CTR 模式高速加密正文，一边同步用有限域乘法（GHASH）给全部密文和未加密的信封头部（比如数据包序号、协议头）算出一枚 128 位的**认证标签（Authentication Tag）**。收件方拆信前先核对火漆印——哪怕黑客在半路上只翻转了密文里的一个比特，或者试图篡改数据包编号，认证标签当场校验失败，整包数据直接丢弃，连明文的机会都不给攻击者留！"
+      ],
+      "callout": {
+        "type": "caution",
+        "title": "AES-GCM 的头号工程红线：同一个密钥下，Nonce 绝不可复用！",
+        "body": "记得上一课一次性密码本“复用钥匙就雪崩”的惨剧吗？AES-GCM 底层同样是用密钥流与明文异或！如果在同一把密钥下不小心把同一个 Nonce 用了两次，不仅两段明文会通过 $C_1 \\oplus C_2 = M_1 \\oplus M_2$ 互相剥光，攻击者甚至还能直接解出 GCM 用来盖火漆印的内部认证子密钥，从此任意伪造合法密文！所以现代协议（如 TLS 1.3）会用严格递增的序列号组合 Nonce，或者换用 192 位超大随机数的 `XChaCha20-Poly1305` 杜绝撞车。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、数字世界的唯一指纹：密码学哈希函数 SHA-256 的三大铁律",
+      "paragraphs": [
+        "拆完了第一根支柱对称加密，现在转向与它并肩托举整座大厦的第二根支柱——**密码学哈希函数（Cryptographic Hash Function）**。如果说 AES 是把机密装进带火漆印的保险箱，那么 **SHA-256** 就是一台给全人类数字资产验明正身的“单向指纹采集仪”。",
+        "并不是随便写个把字符串算成整数的散列公式就能叫“密码学哈希”。一把合格的密码学指纹仪，必须同时死死守住三条苛刻的数学铁律：",
+        "**铁律一：原像抗性（单向不可逆）**。给你一串 256 比特的指纹 $h = \\text{SHA-256}(x)$，你无法反推出原始输入 $x$ 是什么，只能像摸彩票一样一个个猜输入再正着算指纹去碰运气。\n**铁律二：第二原像抗性（防指定文件掉包）**。给你一份已经写好的合法合同 $x_1$ 及其指纹，你找不到另一份内容被篡改过的假合同 $x_2 \\neq x_1$，让它碰巧拥有和 $x_1$ 一模一样的指纹。\n**铁律三：抗碰撞性（防自己造一对双胞胎）**。哪怕允许黑客自由编造两份文件 $x_1$ 和 $x_2$（比如一份正常借款合同、一份把金额多添三个零的恶意合同），他也找不到任何一对不同的输入能让 $\\text{SHA-256}(x_1) = \\text{SHA-256}(x_2)$。",
+        "SHA-256 是怎么做到这种极致的单向雪崩的？它采用经典的 **Merkle-Damgård 压缩流水线**：先给任意长度的输入文件补齐到 512 比特的整数倍，并在末尾写明原始文件长度；接着拿 8 个由前八个质数（2, 3, 5, 7, 11, 13, 17, 19）平方根小数部分取出的固定初始状态字（之所以选质数平方根，正是为了用“毫无后门嫌疑的自然数学常数”向全世界自证清白，业内称为 **Nothing-up-my-sleeve Numbers**），把每一块 512 比特的数据送进包含位循环移位、逻辑选择函数、多数表决函数和模 $2^{32}$ 加法的 **64 轮非线性搅拌压缩机** 里反复绞杀。哪怕你把一篇五万字的毕业论文里最后一个句号改成逗号，输出的那 64 个十六进制字符里就会有大约一半的二进制位彻底翻转，前后两串指纹看起来像来自两个平行宇宙。",
+        "除此之外，NIST 还推出了架构完全不同的备胎王者 **SHA-3（Keccak）**。它像一块神奇的“海绵（Sponge）”：先通过多轮比特置乱把输入数据一点点“吸”进 1600 比特的内部大状态池里，再按你需要的长度任意“挤”出 256 位、512 位甚至无限长的伪随机输出（即 `SHAKE128 / SHAKE256`）。正因结构截然不同，哪怕有朝一日 SHA-2 家族遭遇理论突袭，SHA-3 依然稳稳站在另一座独立的防线上。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l03-2",
+        "title": "加密工作模式对比（ECB vs AEAD）与 SHA-256 单比特雪崩效应",
+        "caption": "左图说明为何现代系统弃用暴露规律的 ECB、全面转向带防篡改火漆印的 AES-GCM；右图直观展示 SHA-256 仅改一个标点便令整串 256 位指纹彻底重写的雪崩特性。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='354' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='189' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>工作模式生死差：ECB 企鹅 vs AES-GCM</text><rect x='28' y='52' width='322' height='80' rx='8' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='42' y='73' font-size='11' font-weight='bold' fill='var(--ec-rose)'>✘ ECB 电子密码本（严禁用于多块数据）</text><rect x='42' y='83' width='58' height='22' rx='4' fill='var(--ec-rose)' fill-opacity='0.25'/><text x='71' y='98' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>明文块 A</text><rect x='108' y='83' width='58' height='22' rx='4' fill='var(--ec-rose)' fill-opacity='0.25'/><text x='137' y='98' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>明文块 A</text><text x='182' y='98' text-anchor='middle' font-size='11' fill='var(--ec-rose)'>→</text><rect x='198' y='83' width='64' height='22' rx='4' fill='var(--ec-chip)' stroke='var(--ec-rose)' stroke-width='1'/><text x='230' y='98' text-anchor='middle' font-size='9.5' fill='var(--ec-rose)'>相同密文 X</text><rect x='270' y='83' width='64' height='22' rx='4' fill='var(--ec-chip)' stroke='var(--ec-rose)' stroke-width='1'/><text x='302' y='98' text-anchor='middle' font-size='9.5' fill='var(--ec-rose)'>相同密文 X</text><text x='42' y='122' font-size='9.5' fill='var(--ec-muted)'>相同明文吐相同密文，图像轮廓与重复模式一览无余</text><rect x='28' y='144' width='322' height='98' rx='8' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='42' y='165' font-size='11' font-weight='bold' fill='var(--ec-accent)'>✓ AES-256-GCM（现代 AEAD 认证加密）</text><rect x='42' y='176' width='134' height='30' rx='5' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1'/><text x='109' y='195' text-anchor='middle' font-size='9.8' fill='var(--ec-ink)'>Nonce + 递增计数加密</text><text x='188' y='195' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-accent)'>+</text><rect x='200' y='176' width='134' height='30' rx='5' fill='var(--ec-gold)' fill-opacity='0.18' stroke='var(--ec-gold)' stroke-width='1'/><text x='267' y='195' text-anchor='middle' font-size='9.8' fill='var(--ec-gold)'>128 位防篡改火漆印</text><text x='42' y='227' font-size='9.5' fill='var(--ec-muted)'>既消除块间重复（防窃听），又一比特篡改即拒收（防伪造）</text><rect x='382' y='12' width='366' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='565' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>SHA-256 雪崩效应：一字之差，指纹全翻</text><rect x='400' y='54' width='330' height='64' rx='7' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='414' y='76' font-size='10.8' font-weight='bold' fill='var(--ec-ink)'>输入 A：&quot;Gaokao 2027&quot;</text><text x='414' y='96' font-size='10' font-family='monospace' fill='var(--ec-accent)'>SHA-256 → 4f8a1c92e3...b70d64a1</text><text x='414' y='111' font-size='9.2' fill='var(--ec-muted)'>（固定 256 比特 / 64 位十六进制指纹）</text><rect x='400' y='130' width='330' height='64' rx='7' fill='var(--ec-rose)' fill-opacity='0.10' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='414' y='152' font-size='10.8' font-weight='bold' fill='var(--ec-ink)'>输入 B：&quot;Gaokao 2027.&quot;（仅多一个句点）</text><text x='414' y='172' font-size='10' font-family='monospace' fill='var(--ec-rose)'>SHA-256 → d91e7b04f8...22c9a5e3</text><text x='414' y='187' font-size='9.2' fill='var(--ec-rose)'>（约 50% 二进制位彻底翻转，毫无相似规律！）</text><rect x='400' y='206' width='330' height='36' rx='7' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1'/><text x='565' y='228' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-ink)'>原像不可逆 · 极难碰撞 · 成为全网完整性检验基石</text></svg>"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、哈希函数的四大现实战场：从代码树到银行口令，为何它不怕 2026 风暴？",
+      "paragraphs": [
+        "别以为哈希函数只是个默默无闻的小配角——如果你把现代软件工程和互联网安全拆开来看，SHA-256 和它的家族成员几乎无处不在，默默守着四大核心战场。",
+        "**第一战场：下载防篡改与版本控制（Git）**。每当你从官网下载一个大型安装包，页面旁常附带一行 64 位十六进制的 SHA-256 校验码，下载完在本地算一遍，只要少了一个字节或被人植入木马，指纹立刻报错。程序员每天使用的代码管理工具 Git，本质上就是一棵由内容哈希穿起来的“历史琥珀”：每一版代码、每一次提交记录都把父节点的哈希值算进自己的指纹里，想悄悄篡改三年前的一行旧代码而不改变今天整个仓库的提交哈希，在数学上绝无可能。",
+        "**第二战场：默克尔树（Merkle Tree）与海量证明**。如果一个区块或一家证书机构里躺着一百万条记录，怎么向手机端快速证明某一条记录确实在里面、又不用把一百万条数据全发过来？把一百万条记录各自算出 SHA-256 指纹排在底层，然后像网球淘汰赛对阵表一样两两拼接再算哈希，一路往上聚合成顶部唯一的一枚 32 字节“树根指纹（Merkle Root）”！以后要证明其中任意一条记录货真价实，只需提供从它爬到树根沿途的 **20 个兄弟节点哈希（总共才 640 字节）**——记住这棵神奇的哈希树，到了本课终篇，你还会看到它如何化身 **SLH-DSA 纯哈希后量子签名** 与 **Merkle 树轻证书（MTC）**，在后量子时代立下大功！",
+        "**第三战场：网站怎么保存你的登录密码（加盐 + 故意拖慢）**。一家负责任的网站数据库里，**绝对不能明文存你的密码**，甚至连直接存 `SHA-256(密码)` 都不够安全——因为黑客早就把常见弱密码（如 `123456`、`qwerty`）的 SHA-256 指纹预先算好存成了巨型“彩虹表”，一拖库就能批量查表秒破。正规做法是两招并用：首先，给每个用户的密码单独拼接一串随机乱码叫做**盐值（Salt）**，让即便两个人都设了同一弱密码，存进数据库的指纹也截然不同；其次，换用专门为口令设计的**慢哈希函数（如 Argon2id、bcrypt 或 PBKDF2）**，故意消耗几十毫秒与几十 MB 内存。正常用户登录多等 0.05 秒毫无感知，黑客拿显卡集群每秒猜十亿次密码的算盘却被瞬间拖垮！",
+        "**第四战场：消息认证（HMAC）与数据库身份核验（SCRAM-SHA-256）**。把一把共享秘密密钥和消息按特定内外两层嵌套方式喂进 SHA-256，就构成了极坚固的 **HMAC-SHA-256** 消息认证码；而现代企业级数据库（比如广泛应用于金融与互联网底座的 PostgreSQL）所采用的 **SCRAM-SHA-256** 口令质询认证机制，全流程只依赖随机质询盐值、迭代 HMAC 与 SHA-256，全程既不在网线上传输明文口令，也不依赖任何脆弱的传统公钥代数群。这也正是为什么在 2026 年 12 月“RSA/ECC 告急”的警报声中，所有纯对称认证与哈希校验机制全都安然无恙、纹丝不动。"
+      ],
+      "table": {
+        "title": "现代对称加密与哈希家族工程选型全景表",
+        "headers": ["算法 / 机制", "核心角色", "关键设计亮点", "典型应用场景与 2026 安全状态"],
+        "rows": [
+          ["AES-256-GCM", "主力认证加密（AEAD）", "14 轮混淆扩散 + 128 位防篡改火漆印", "TLS 1.3 网页流、云存储、磁盘加密（稳固抗量子）"],
+          ["ChaCha20-Poly1305", "软件高速认证加密", "纯 ARX 运算无 S 盒，防缓存侧信道", "移动端 HTTPS、WireGuard VPN（稳固抗量子）"],
+          ["SHA-256 / SHA-3", "数字指纹与结构底座", "256 位雪崩摘要，Merkle 树与海绵结构互补", "文件校验、Git、区块链、SLH-DSA 后量子底座（稳固）"],
+          ["HMAC / SCRAM-SHA-256", "对称消息认证与口令质询", "密钥 + 哈希防篡改，无公钥代数弱点", "API 签名、HKDF 密钥派生、PostgreSQL 认证（稳固）"],
+          ["Argon2id / bcrypt", "防暴力破解的口令慢哈希", "逐用户随机加盐 + 内存与算力双重拖慢", "用户登录密码存储，抵御拖库后的 GPU 集群穷举"]
+        ]
+      },
+      "callout": {
+        "type": "insight",
+        "title": "好哈希追求“快如闪电”，口令哈希却追求“恰到好处的慢”",
+        "body": "同样叫哈希，用途不同设计哲学恰好相反：校验几个 GB 的大文件、算 TLS 握手摘要时，SHA-256 越快越好；可存放用户登录口令时，太快反倒成了帮黑客加速撞库的漏洞！用随机盐废掉预计算彩虹表，再用内存困难型慢哈希（Argon2id）拖垮攻击者的显卡算力，才是口令存储的现代金标准。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、坚不可摧的对称锁，却输给了一个两千年的老难题：密钥配送悖论",
+      "paragraphs": [
+        "学完这前两根顶梁柱，你几乎会生出一种豪情：既然 AES-256-GCM 跑得比风还快、连篡改一个比特都能当场抓包，SHA-256 的指纹又牢不可破，而且它们面对量子计算机和超级 AI 都稳如泰山，那整座互联网全用对称密码不就天下太平了吗？",
+        "先别急——试着设想一个每天都在你我身上发生一万次的真实场景：今晚九点，你第一次在浏览器里点开一家从未访问过的网上书店，打算输入银行卡号买一本参考书。你和这家书店的服务器远隔千里，彼此素未谋面，中间隔着路由器、运营商基站、光纤交换机以及无数潜在的窃听者。你要用 AES-256 把银行卡号锁起来发给它——**可问题来了：你俩手里那把一模一样的 AES-256 钥匙，怎么送到对方手里呢？**",
+        "如果你把钥匙直接明晃晃发在网线上，半路偷听的黑客顺手抄走一把，后面再用 AES-256 加密就成了笑话；如果你说“那我拿另一把锁把钥匙锁起来再发过去”，可那另一把锁的钥匙又怎么给对方？总不能让全地球七十亿人每次网购之前，都先派一位提着手提箱的秘密信使坐飞机跨越太平洋去线下交接一把 U 盘钥匙吧！",
+        "这就是困扰了人类密码学整整两千年的**密钥配送悖论（Key Distribution Problem）**。在 1976 年以前，地球上绝大多数数学家和情报官员都认为这个悖论在逻辑上根本无解：想要在众目睽睽之下安全交接秘密，你必须先拥有一个已经保密的通道——这简直是一个咬住自己尾巴的死循环！直到上世纪七十年代中期，几位斯坦福和麻省理工的叛逆学者跳出常规，用高中数论里的“时钟算术”在公开大厅里变出了一出惊世魔术。下一篇，我们就走进密码学史上最灿烂的奇迹——公钥密码的世界。"
+      ],
+      "math_window": {
+        "title": "数理小窗：高中概率里的“生日悖论”，为什么 256 位哈希的抗碰撞强度是 2¹²⁸？",
+        "paragraphs": [
+          "1. **反直觉的教室奇迹**：一个班里至少要有多少名同学，才能让“班里至少有两个人生日同一天（不计闰年，共 365 天）”的概率超过 50%？直觉往往会猜 180 人左右，可实际答案惊人地小——**只要 23 人**！我们用高中数学补集思想轻松验算：$k$ 个人生日全部互不相同的概率是：$$P_{\\text{all diff}}(k) = \\frac{365}{365} \\times \\frac{364}{365} \\times \\dots \\times \\frac{365-k+1}{365}$$当 $k=23$ 时，连乘算得 $P_{\\text{all diff}}(23) \\approx 0.4927$，因此至少两人撞车的概率 $1 - 0.4927 = 50.73\\% > 50\\%$！当人数升到 50 人时，撞车概率更是飙升到 **97.04%**！",
+          "2. **为什么这么容易撞车（两两配对的平方效应）**：因为我们找的不是“谁和我同一天生日”（这只比对 $k-1$ 次），而是“**任意两个人**碰巧撞车”。$k$ 个人两两配对的组合数高达 $\\binom{k}{2} = \\frac{k(k-1)}{2} \\approx \\frac{k^2}{2}$！利用高中常见近似 $1 - x \\approx e^{-x}$，在容量为 $N$ 的抽屉里随机扔 $k$ 个球，不撞车的概率约为：$$P_{\\text{no hit}} \\approx \\exp\\!\\left(-\\frac{k^2}{2N}\\right)$$令撞车概率达到 50%（即 $e^{-k^2/(2N)} = \\frac{1}{2}$），解得临界样本量：$$k \\approx \\sqrt{2N \\ln 2} \\approx 1.177\\sqrt{N}$$验证一下：$1.177\\sqrt{365} \\approx 22.49$，精准吻合 23 人！",
+          "3. **直接指导哈希位宽设计（生日攻击）**：对于输出 $n$ 比特的哈希函数，抽屉总数 $N = 2^n$。攻击者想自由构造一对不同文件撞出相同指纹（寻找碰撞），只需随机计算约 $\\sqrt{N} = 2^{n/2}$ 次哈希就大概率成功！\n• 历史上早期的 128 位 **MD5**，生日攻击理论上限仅 $2^{64}$（再加上结构漏洞已被普通电脑秒破碰撞）；\n• 160 位的 **SHA-1**，生日上限仅 $2^{80}$，2017 年 Google 已造出两份不同内容却同指纹的 PDF（SHAttered 攻击）；\n• 正因如此，为了守住现代 **128 比特抗碰撞安全底线**，主流哈希必须把输出位宽翻倍到 **256 位（SHA-256）**，使其生日碰撞代价稳稳落在 $2^{128} \\approx 3.4 \\times 10^{38}$ 的热力学绝望区之内！"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "AES-256 通过 14 轮“非线性 S 盒混淆 + 行移位/列混合扩散 + 轮密钥异或”彻底粉碎一切代数与统计结构，是量子与 AI 时代依然稳固的高速加密主力。",
+    "工作模式决定生死：ECB 会完整暴露数据轮廓，纯加密防不住位翻转篡改；现代互联网全面采用带防篡改火漆印的 AEAD 认证加密（AES-GCM / ChaCha20-Poly1305），且同一密钥下严禁复用 Nonce。",
+    "SHA-256 与 SHA-3 凭借剧烈雪崩效应与 256 位输出（抵御 $2^{128}$ 生日碰撞攻击），撑起了校验防篡改、Merkle 树、加盐慢哈希口令与 SCRAM-SHA-256 认证防线。"
+  ],
+  "glossary": [
+    {
+      "term": "AES-256",
+      "brief": "高级加密标准，使用 256 位密钥对 128 位明文块执行 14 轮非线性代换、移位、列混合与密钥异或，是目前最核心的对称加密算法。"
+    },
+    {
+      "term": "AEAD 认证加密（AES-GCM / ChaCha20-Poly1305）",
+      "brief": "同时提供机密性（防窃听）与完整性（防篡改火漆印）的现代对称加密模式，已成为 TLS 1.3 的唯一合法加密类别。"
+    },
+    {
+      "term": "ECB 企鹅惨案",
+      "brief": "由于电子密码本（ECB）模式将相同明文块映射为相同密文块，加密位图后原图形轮廓清晰可见，以此警示切勿裸用无随机化分组模式。"
+    },
+    {
+      "term": "Merkle 树（哈希树）",
+      "brief": "将海量数据指纹两两向上归并哈希直至单一树根的二叉树结构，支持仅凭对数级（几十个）哈希节点高效验证数据完整性。"
+    },
+    {
+      "term": "生日攻击（Birthday Attack）",
+      "brief": "利用概率论生日悖论的平方配对效应，将 $n$ 比特哈希函数寻找任意碰撞的暴力复杂度从 $2^n$ 压缩至 $2^{n/2}$ 的通用攻击原理。"
+    },
+    {
+      "term": "加盐慢哈希（Salt + Argon2id）",
+      "brief": "为每个口令附加唯一随机盐以摧毁彩虹表，并故意拉高内存与计算开销以拖垮暴力撞库的现代口令存储规范。"
+    }
+  ]
+}

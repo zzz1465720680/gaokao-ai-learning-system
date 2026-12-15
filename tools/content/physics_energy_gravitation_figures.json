@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "source_files": [
+    "js/data/physics.js"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0035",
+    "PHY-MECH-0036",
+    "PHY-MECH-0037",
+    "PHY-MECH-0025"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0035",
+    "PHY-MECH-0036",
+    "PHY-MECH-0037",
+    "PHY-MECH-0025"
+  ],
+  "figures": {
+    "m35-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m35-e1-given.svg",
+      "title": "曲折路径中的初末高度与备选零势面",
+      "description": "质量2 kg，g=10 m/s²，初态A距地面5 m，末态B距地面2 m。曲折路径只作示意。图按统一竖直标度绘制0、2、3、5 m高度，橙线是距地面3 m的备选零势面。只呈现原题条件，不标高度差、任何势能数值或重力功答案。",
+      "width": 800,
+      "height": 674,
+      "stage": "given"
+    },
+    "m35-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m35-e1-solution.svg",
+      "title": "两套势能数值，重力功同为 60 J",
+      "description": "同一高度几何按两幅图展示。地面零势面时A高5 m、B高2 m，势能100 J与40 J；新零面位于地面上方3 m时A相对高2 m，B相对高−1 m，势能40 J与−20 J。两种取法ΔEp均为−60 J、Wg均为+60 J。负号表示低于所选零势面，不是负动能。两图纵坐标标度一致，零面变更不改变真实位置。",
+      "width": 800,
+      "height": 785,
+      "stage": "solution"
+    },
+    "m35-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m35-e2-given.svg",
+      "title": "搬运后回到原高度",
+      "description": "独立训练题只给物体搬运后回到原高度。A、B位于同一条水平虚线上，曲线仅示意途中可能升降，不限定具体路径。无质量、g、绝对高度、路径长度、功或势能差数值，不继承母题2 kg、5 m、2 m、3 m和g=10条件。",
+      "width": 800,
+      "height": 623,
+      "stage": "given"
+    },
+    "m35-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m35-e2-solution.svg",
+      "title": "起终点同高，全程重力功为零",
+      "description": "初末同高h₁=h₂，重力总功mg(h₁−h₂)=0，势能变化0。曲线是可能包含升降的示意路径，分段重力功不必各自为零；结论不适用于未经说明的其他力。未添加质量、具体高度或沿用母题数值。",
+      "width": 800,
+      "height": 673,
+      "stage": "solution"
+    },
+    "m36-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m36-e1-given.svg",
+      "title": "同一弹簧：伸长 0.10 m 变为 0.04 m",
+      "description": "劲度系数200 N/m的同一理想弹簧，初态伸长0.10 m，末态伸长0.04 m。三行分别是原长参照、初态、末态，固定端对齐且线圈数量相同，原长末端以竖虚线标出；两段形变按0.10:0.04=2.5:1绘制，区别于总弹簧长度之比。采用另一端固定的通常模型，明确这并非原题显式条件；不要求运动过程准静态。题设图无端点弹力、能量或弹簧功结果。",
+      "width": 800,
+      "height": 716,
+      "stage": "given"
+    },
+    "m36-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m36-e1-solution.svg",
+      "title": "弹性势能减少 0.84 J，弹簧做正功",
+      "description": "同一弹簧k=200 N/m，伸长由0.10 m变为0.04 m。真实形变图保留原长参照及2.5:1形变比例；初势能1.00 J、末势能0.16 J，能量条按1.00:0.16绘制。弹簧功Ws=Ep₁−Ep₂=0.84 J为正。采用另一端固定的通常模型，弹簧功才对应这一个连接物体；原题未明说固定端。若两端都移动，−ΔEp为弹簧对各连接物体做功之和。图未设准静态条件，也没有将任一端点弹力当平均力。",
+      "width": 800,
+      "height": 982,
+      "stage": "solution"
+    },
+    "m36-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m36-e2-given.svg",
+      "title": "同一弹簧：形变量 x 与 2x",
+      "description": "独立训练只有同一弹簧的形变量从x变成2x。原长、初态和末态画成相同圈数的真实弹簧，形变长度按x与2x绘制而非把弹簧总长加倍。采用伸长作示意，不排除压缩比较，不额外给劲度系数或数值形变量。题设图不显示势能关系、平方公式或所求倍数，也没有添加x不等于0为原题已知条件。",
+      "width": 800,
+      "height": 666,
+      "stage": "given"
+    },
+    "m36-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m36-e2-solution.svg",
+      "title": "非零形变时，势能增为 4 倍",
+      "description": "Ep(2x)=½k(2x)²=4Ep(x)。当x不等于0时，势能增为原来的4倍、增加3倍；图中能量条只表示这一非零情形，长度1:4。当x=0时两态势能均为0，等式仍成立但倍数比0/0没有定义。弹簧几何是伸长代表图，压缩的有符号形变量同样服从平方关系。未继承k=200 N/m或0.10、0.04 m等母题数值。",
+      "width": 800,
+      "height": 897,
+      "stage": "solution"
+    },
+    "m37-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m37-e1-given.svg",
+      "title": "由静止沿固定光滑轨道下滑",
+      "description": "A高于最低点B的竖直距离为h，小球从静止释放，固定轨道光滑且忽略空气阻力。单调下降至B后上升的曲线只示意一种可达形状，B处切线真实水平。图未给半径、斜角、长度或额外数值，不画受力结论、能量等式、最低点速率结果；保留确能沿轨道到达且途中不脱离的模型边界。",
+      "width": 800,
+      "height": 723,
+      "stage": "given"
+    },
+    "m37-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m37-e1-solution.svg",
+      "title": "固定光滑轨道最低点速率 √(2gh)",
+      "description": "系统为小球与地球，轨道固定、光滑且无空气阻力，支持力垂直速度而不做功。取最低点为同一零势面，初态动能0、势能mgh，末态动能½mv²、势能0，故v=√(2gh)。h图示为两态竖直高度差。曲线形状不影响该结果，但须真实可达且中途不脱离；不把图示推广为运动轨道或任意不可达路径。",
+      "width": 800,
+      "height": 853,
+      "stage": "solution"
+    },
+    "m37-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m37-e2-given.svg",
+      "title": "自由下落中的两个状态",
+      "description": "独立训练的小球自由下落，两个位置仅示意较早与较后的状态，点线是自由下落路径而不是轨道或绳。向下箭头只示意运动方向。题目未给质量、初速、高度等具体数值，因此不沿用母题由静止、h或固定轨道条件；题设图无动能变化结论、能量关系或不同长度速度箭头。",
+      "width": 800,
+      "height": 685,
+      "stage": "given"
+    },
+    "m37-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m37-e2-solution.svg",
+      "title": "自由下落：动能增加，机械能守恒",
+      "description": "两位置相差下降高度Δh>0，重力做正功mgΔh，ΔEk=mgΔh>0，动能不守恒；球与地球的重力势能变化ΔEp=−mgΔh，两者之和不变。图用下方更长的竖直向下速度箭头示意v₂>v₁，不指定速度比或从静止释放。未给任意数值高度、质量、速率或沿用固定轨道条件。",
+      "width": 800,
+      "height": 814,
+      "stage": "solution"
+    },
+    "m25-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m25-e1-given.svg",
+      "title": "距地表高度 R 的外部位置",
+      "description": "球对称地球半径R，忽略自转，地表A处重力加速度g₀。外部P位于沿半径方向距地表高度h=R处，O为球心，OA与AP实际画成相等长度。只给半径与地表高度，不标总球心距离、平方反比公式或待求引力加速度结果。经纬椭圆只为球体视觉示意，不增加密度或自转条件。",
+      "width": 800,
+      "height": 685,
+      "stage": "given"
+    },
+    "m25-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m25-e1-solution.svg",
+      "title": "球心距离 2R，引力加速度 g₀/4",
+      "description": "外部位置P地表高度h=R，球心距离OP=OA+AP=2R，图中OA、AP等长且OP尺寸线跨两段。地表g₀=GM/R²，外部P处gP=GM/(2R)²=g₀/4，方向指向球心。球对称且忽略自转，不把外部等效总质量公式延伸至天体内部。",
+      "width": 800,
+      "height": 779,
+      "stage": "solution"
+    },
+    "m25-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m25-e2-given.svg",
+      "title": "比较两颗天体：质量 4M，半径 2R",
+      "description": "独立训练比较地球M、R与某行星4M、2R。两圆半径严格1:2，橙色半径从各自球心量到表面。M只作质量基准不赋数值，未暗示两天体同密度，也未把母题的高空h=R或g₀/4带入。球对称、忽略自转是本课表面重力的模型近似。题设图无g比例、GM/R²关系或答案。",
+      "width": 800,
+      "height": 703,
+      "stage": "given"
+    },
+    "m25-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m25-e2-solution.svg",
+      "title": "质量与半径平方因素相抵，表面 g 相等",
+      "description": "地球M、R，某行星4M、2R，圆半径按1:2。球对称且忽略自转近似下，分别在各自表面求g=GM/R²、g′=G(4M)/(2R)²，所以g′/g=4/4=1。质量比没有误当成密度比，距离从球心量起；未使用母题高空位置或给出额外质量半径数值。",
+      "width": 800,
+      "height": 857,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0035",
+      "index": 0,
+      "problem": "【原创母题】$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+      "given": "m35-e1-given",
+      "solution": "m35-e1-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0035",
+      "index": 1,
+      "problem": "【原创训练题】物体水平搬运后回到原高度，重力做功多少？",
+      "given": "m35-e2-given",
+      "solution": "m35-e2-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0036",
+      "index": 0,
+      "problem": "【原创母题】劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+      "given": "m36-e1-given",
+      "solution": "m36-e1-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0036",
+      "index": 1,
+      "problem": "【原创训练题】同一弹簧形变量从$x$变为$2x$，势能增为几倍？",
+      "given": "m36-e2-given",
+      "solution": "m36-e2-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0037",
+      "index": 0,
+      "problem": "【原创母题】小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+      "given": "m37-e1-given",
+      "solution": "m37-e1-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0037",
+      "index": 1,
+      "problem": "【原创训练题】小球自由下落时，它的动能单独守恒吗？",
+      "given": "m37-e2-given",
+      "solution": "m37-e2-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0025",
+      "index": 0,
+      "problem": "【原创母题】忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+      "given": "m25-e1-given",
+      "solution": "m25-e1-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0025",
+      "index": 1,
+      "problem": "【原创训练题】某行星质量为地球的$4$倍、半径为地球的$2$倍，表面重力加速度与地球之比多少？",
+      "given": "m25-e2-given",
+      "solution": "m25-e2-solution",
+      "reason": "题设图仅呈现本题已知条件；所有所求数值、能量变化、关键列式和倍数关系仅在解析图呈现。第二例严格按独立训练题，不从母题context继承参数或轨道条件。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0035-practice",
+      "prompt": "物体水平搬运后回到原高度，重力做功多少？",
+      "context": "$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+      "given": "m35-e2-given",
+      "reason": "图只按独立训练prompt绘制，不把母题context中的质量、高度、劲度系数、初速度或轨道条件添入。"
+    },
+    {
+      "question_id": "PHY-MECH-0035-check",
+      "prompt": "“重力势能是物体独有的能量”这一说法严格吗？",
+      "context": "$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+      "given": null,
+      "reason": "检测题辨析势能归属于相互作用系统；不复用带具体质量高度的母题或同高搬运训练图，以免带入额外条件或先给系统结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0036-practice",
+      "prompt": "同一弹簧形变量从$x$变为$2x$，势能增为几倍？",
+      "context": "劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+      "given": "m36-e2-given",
+      "reason": "图只按独立训练prompt绘制，不把母题context中的质量、高度、劲度系数、初速度或轨道条件添入。"
+    },
+    {
+      "question_id": "PHY-MECH-0036-check",
+      "prompt": "弹簧从压缩$x$变为伸长$x$，弹力全程总功多少？",
+      "context": "劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+      "given": null,
+      "reason": "检测题是压缩x到伸长x的全程功；不复用正伸长0.10到0.04 m或形变加倍图，避免错配端态或预先暴露等势能结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0037-practice",
+      "prompt": "小球自由下落时，它的动能单独守恒吗？",
+      "context": "小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+      "given": "m37-e2-given",
+      "reason": "图只按独立训练prompt绘制，不把母题context中的质量、高度、劲度系数、初速度或轨道条件添入。"
+    },
+    {
+      "question_id": "PHY-MECH-0037-check",
+      "prompt": "滑块与运动斜面系统没有摩擦，能直接说滑块自身机械能守恒吗？",
+      "context": "小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+      "given": null,
+      "reason": "检测题对象是运动斜面上的滑块；固定轨道图条件不相同，自由下落图也不适用，不用它们暗示支持力不做功或单体机械能守恒。"
+    },
+    {
+      "question_id": "PHY-MECH-0025-practice",
+      "prompt": "某行星质量为地球的$4$倍、半径为地球的$2$倍，表面重力加速度与地球之比多少？",
+      "context": "忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+      "given": "m25-e2-given",
+      "reason": "图只按独立训练prompt绘制，不把母题context中的质量、高度、劲度系数、初速度或轨道条件添入。"
+    },
+    {
+      "question_id": "PHY-MECH-0025-check",
+      "prompt": "把地球内部某点的引力写成$GM/r^2$并令$r\\to0$，得到无穷大合理吗？",
+      "context": "忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+      "given": null,
+      "reason": "检测题判断把外部总质量公式用于地球内部是否合理；不复用高空外部图或两星表面比例图，以免混淆模型边界并提前给内部质量分布结论。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "individual_png_directory": "physics-energy-gravitation-review/figure-png",
+    "individual_inspection_report": "physics-energy-gravitation-review/figure-validation.json",
+    "notes": "All 16 SVGs were rasterized with Inkscape and individually inspected via actual PNG pixels. Four spring diagrams were corrected, rerasterized and individually viewed again. Exact source mapping, vector geometry, numeric checks, and all 220 text bounding boxes pass. Browser integration remains unverified by this worker.",
+    "human_reviewed": false
+  }
+}

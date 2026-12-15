@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="16" y="10" width="648" height="48" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="24" y="20" width="128" height="28" rx="6" fill="#1d4ed8"/>
+  <text x="88" y="39" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">PHY-OPT-0009</text>
+  <text x="164" y="31" font-size="15" fill="#0f172a" font-weight="bold">自然光起偏半强法则与马吕斯定律偏振图解</text>
+  <text x="164" y="49" font-size="12" fill="#64748b">只允许沿透振方向分振动通过，多片串联需逐片投影</text>
+  <rect x="16" y="64" width="648" height="302" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<line x1="48" y1="205" x2="625" y2="205" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="80" y="128" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">自然光 I₀</text>
+<circle cx="80" cy="205" r="24" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="3,2"/>
+<line x1="80" y1="175" x2="80" y2="235" stroke="#1d4ed8" stroke-width="2.2"/>
+<line x1="50" y1="205" x2="110" y2="205" stroke="#1d4ed8" stroke-width="2.2"/>
+<line x1="59" y1="184" x2="101" y2="226" stroke="#1d4ed8" stroke-width="2.0"/>
+<line x1="59" y1="226" x2="101" y2="184" stroke="#1d4ed8" stroke-width="2.0"/>
+  <text x="80" y="250" text-anchor="middle" font-size="12" fill="#475569">各向均匀分布</text>
+  <line x1="112" y1="205" x2="162" y2="205" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+<ellipse cx="188" cy="205" rx="18" ry="64" fill="#dbeafe" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="2.4"/>
+<line x1="188" y1="150" x2="188" y2="260" stroke="#1e3a8a" stroke-width="2.6" stroke-dasharray="4,3"/>
+  <text x="188" y="128" text-anchor="middle" font-size="13" fill="#1d4ed8" font-weight="bold">起偏器 P₁</text>
+  <text x="188" y="286" text-anchor="middle" font-size="12" fill="#1d4ed8">透振方向(竖直)</text>
+  <line x1="208" y1="205" x2="290" y2="205" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+<line x1="252" y1="175" x2="252" y2="235" stroke="#dc2626" stroke-width="2.8" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <text x="252" y="152" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">线偏振光</text>
+  <text x="252" y="258" text-anchor="middle" font-size="13" fill="#dc2626" font-weight="bold">I₁ = ½ I₀</text>
+<ellipse cx="322" cy="205" rx="18" ry="64" fill="#dcfce7" fill-opacity="0.7" stroke="#15803d" stroke-width="2.4"/>
+<line x1="308" y1="162" x2="336" y2="248" stroke="#15803d" stroke-width="2.6" stroke-dasharray="4,3"/>
+  <text x="322" y="128" text-anchor="middle" font-size="13" fill="#15803d" font-weight="bold">检偏器 P₂ (转角 θ)</text>
+  <text x="322" y="286" text-anchor="middle" font-size="12" fill="#15803d">与 P₁ 夹角 θ</text>
+  <line x1="342" y1="205" x2="424" y2="205" stroke="#15803d" stroke-width="2.4" marker-end="url(#arr-green)"/>
+<line x1="382" y1="180" x2="404" y2="230" stroke="#15803d" stroke-width="2.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+  <text x="394" y="156" text-anchor="middle" font-size="12" fill="#15803d" font-weight="bold">出射偏振光</text>
+  <text x="394" y="258" text-anchor="middle" font-size="13" fill="#15803d" font-weight="bold">I₂ = I₁ cos²θ</text>
+  <rect x="452" y="82" width="198" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="551" y="108" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">偏振与横波性要点</text>
+  <text x="464" y="138" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="bold">1. 物理意义：</text>
+  <text x="464" y="158" text-anchor="start" font-size="12" fill="#334155">   偏振证明光是横波</text>
+  <text x="464" y="188" text-anchor="start" font-size="12" fill="#dc2626" font-weight="bold">2. 起偏半强法则：</text>
+  <text x="464" y="208" text-anchor="start" font-size="12" fill="#334155">   自然光过任何理想偏振片</text>
+  <text x="464" y="226" text-anchor="start" font-size="12" fill="#334155">   后，光强均减半 I₁ = ½ I₀</text>
+  <text x="464" y="256" text-anchor="start" font-size="12" fill="#15803d" font-weight="bold">3. 马吕斯定律：</text>
+  <text x="464" y="276" text-anchor="start" font-size="13" fill="#0f172a" font-weight="bold">   I₂ = I₁ cos²θ</text>
+  <text x="464" y="298" text-anchor="start" font-size="12" fill="#334155">   θ=0° 全透；θ=90° 消光</text>
+  <text x="464" y="326" text-anchor="start" font-size="12" fill="#b45309" font-weight="bold">4. 串联多片时逐片重置方向</text>
+</svg>

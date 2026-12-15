@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 304" width="360" height="304" role="img" aria-labelledby="name desc">
+  <title id="name">不同量词顺序下的最小服务半径</title>
+  <desc id="desc">住户在零到十之间，站点可选在二到八之间。各选最近站时最远走二，共用中点站时最远走五。</desc>
+  <defs>
+    <g id="house" stroke="#52655d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6">
+      <path d="M-9 0V-13L0-20L9-13V0Z" fill="#fffaf0"/>
+      <path d="M-12-11L0-21L12-11M-3 0V-8H3V0" fill="none"/>
+    </g>
+    <g id="station" stroke="#176b60" stroke-linejoin="round" stroke-width="2">
+      <path d="M-9 0V-17H9V0M-13-17L-8-24H8L13-17Z" fill="#d7ebe1"/>
+      <path d="M-4 0V-11H4V0" fill="#176b60"/>
+      <path d="M-13 0H13" stroke-linecap="round"/>
+    </g>
+    <g id="street">
+      <rect x="62" y="-31" width="156" height="49" rx="5" fill="#bad9c8" opacity=".45"/>
+      <path d="M10 0H270" stroke="#718078" stroke-width="1.6"/>
+      <path d="M10 0V5M36 0V4M62 0V5M88 0V4M114 0V4M140 0V5M166 0V4M192 0V4M218 0V5M244 0V4M270 0V5" stroke="#718078"/>
+      <use href="#house" x="10" y="-4"/><use href="#house" x="270" y="-4"/>
+      <g fill="#324c47" font-family="Georgia,serif" font-size="15" text-anchor="middle">
+        <text x="10" y="21">0</text><text x="62" y="21">2</text><text x="140" y="21">5</text>
+        <text x="218" y="21">8</text><text x="270" y="21">10</text>
+      </g>
+    </g>
+  </defs>
+  <g font-family="Microsoft YaHei, sans-serif" fill="#184f47">
+    <rect width="360" height="304" rx="12" fill="#f7f4e9"/>
+    <g font-size="16" font-weight="600">
+      <text x="24" y="32">各选最近的一站</text>
+      <text x="24" y="166">共用同一站</text>
+    </g>
+    <g font-family="Georgia,serif" font-size="21" font-style="italic" fill="#995120" text-anchor="end">
+      <text x="335" y="33">r = 2</text><text x="335" y="167">r = 5</text>
+    </g>
+    <path d="M24 134H336" stroke="#d9d5c3"/>
+    <g transform="translate(40 93)">
+      <use href="#street"/>
+      <use href="#station" x="62" y="-4"/><use href="#station" x="140" y="-4"/><use href="#station" x="218" y="-4"/>
+      <path d="M10-31V-40H62V-33M218-33V-40H270V-31" fill="none" stroke="#b06832" stroke-width="2"/>
+      <path d="M10 0H62M218 0H270" stroke="#b06832" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(40 227)">
+      <use href="#street"/>
+      <use href="#station" x="140" y="-4"/>
+      <path d="M10-31V-40H140V-33M140-40H270V-31" fill="none" stroke="#b06832" stroke-width="2"/>
+      <path d="M10 0H136M144 0H270" stroke="#b06832" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <rect x="53" y="275" width="15" height="12" rx="2" fill="#bad9c8"/>
+    <path d="M202 281H221" stroke="#b06832" stroke-width="3" stroke-linecap="round"/>
+    <g font-size="13" fill="#4a5853">
+      <text x="76" y="286">可选站址范围</text>
+      <text x="229" y="286">最远步行距离</text>
+    </g>
+  </g>
+</svg>

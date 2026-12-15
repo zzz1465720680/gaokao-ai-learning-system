@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" role="img" aria-labelledby="title desc">
+<title id="title">独立双副边变压器：先定各路电压，再合计负载功率</title><desc id="desc">概念分析图。固定原边有效电压120伏，匝数600、100、200，两路独立纯电阻负载10欧和20欧，输出40瓦和80瓦，输入电流1安。只把第一路电阻加倍后，输入总功率100瓦，输入电流六分之五安。箭头表示计算及能量分配，不是导线。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#587487"/></marker></defs>
+<rect width="1000" height="730" rx="20" fill="#f5f8fc"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#18354a">
+<text x="36" y="49" font-size="28" font-weight="700">独立双副边：电压各自定，功率一起算</text>
+<text x="36" y="83" font-size="17">理想正弦交流 · 原边电压固定 · 独立纯电阻负载 · 忽略励磁电流与损耗</text>
+<text x="36" y="111" font-size="16" fill="#587487">U、I均为有效值；箭头表示计算及能量分配，不是导线或接线步骤。</text>
+<rect x="36" y="164" width="265" height="220" rx="14" fill="#e3ecf7" stroke="#8ba6bf"/>
+<text x="58" y="202" font-size="23" font-weight="700">原边</text><text x="58" y="241" font-size="21">N₁ = 600　U₁ = 120 V</text><text x="58" y="281" font-size="21">P₁ = 40 + 80 = 120 W</text><text x="58" y="328" font-size="22" font-weight="700">I₁ = 120 / 120 = 1 A</text>
+<path d="M301 242H369V199H410 M369 242V358H410" fill="none" stroke="#587487" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M369 199H410" fill="none" stroke="#587487" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="427" y="140" width="536" height="142" rx="14" fill="#e4f3ed" stroke="#74a995"/>
+<text x="449" y="175" font-size="22" font-weight="700">副边 2：N₂ = 100　R₂ = 10 Ω</text>
+<text x="449" y="214" font-size="21">U₂ = 120 × 100 / 600 = 20 V</text><text x="449" y="251" font-size="21">I₂ = 20 / 10 = 2 A　　P₂ = 40 W</text>
+<rect x="427" y="300" width="536" height="142" rx="14" fill="#fff0dc" stroke="#c4a174"/>
+<text x="449" y="335" font-size="22" font-weight="700">副边 3：N₃ = 200　R₃ = 20 Ω</text>
+<text x="449" y="374" font-size="21">U₃ = 120 × 200 / 600 = 40 V</text><text x="449" y="411" font-size="21">I₃ = 40 / 20 = 2 A　　P₃ = 80 W</text>
+<rect x="36" y="465" width="927" height="205" rx="14" fill="#fff" stroke="#b4c5d3"/>
+<text x="58" y="504" font-size="23" font-weight="700">只把 R₂ 加倍到 20 Ω，其余不变</text>
+<text x="58" y="544" font-size="21">U₂、U₃仍不变；P₂降为20 W，P₃仍为80 W。</text>
+<text x="58" y="586" font-size="24" font-weight="700" fill="#176750">I₁′ = (20 + 80) / 120 = 5/6 A，不能把总电流减半。</text>
+<text x="58" y="628" font-size="19">单副边原训练仍按单路求解；多副边要先算各路，再合计输入。</text>
+<text x="36" y="705" font-size="18">条件边界：有相位差的负载另算有功功率；本图不讨论副线圈串接。</text>
+</g></svg>

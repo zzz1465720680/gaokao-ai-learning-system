@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryBatch22(v){
+    var registry={"CHEM-STRC-0019": {"asset": "assets/diagrams/crystal-network-metals-five-native-20261006-CHEM-STRC-0019.svg", "width": 900, "height": 1760, "alt": "从粒子和连接判断晶体模型完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0020": {"asset": "assets/diagrams/crystal-network-metals-five-native-20261006-CHEM-STRC-0020.svg", "width": 900, "height": 1760, "alt": "离子晶格的载流子与静电线索完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0021": {"asset": "assets/diagrams/crystal-network-metals-five-native-20261006-CHEM-STRC-0021.svg", "width": 900, "height": 1760, "alt": "分子晶体相变时改变什么完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0022": {"asset": "assets/diagrams/crystal-network-metals-five-native-20261006-CHEM-STRC-0022.svg", "width": 900, "height": 1760, "alt": "网络结构的两端与单侧计数完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-STRC-0023": {"asset": "assets/diagrams/crystal-network-metals-five-native-20261006-CHEM-STRC-0023.svg", "width": 900, "height": 1760, "alt": "金属与合金：分清载流和性能证据完整讲解图，含两题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-batch22' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-batch22',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'本批课程完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

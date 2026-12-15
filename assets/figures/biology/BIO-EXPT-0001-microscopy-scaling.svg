@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" role="img" aria-label="显微镜倒像移片规律与放大倍数视野换算示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .sub-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #4a5a55; dominant-baseline: central; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .em-teal { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .em-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .em-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .fov-circle { fill: #ffffff; stroke: #245f52; stroke-width: 2; }
+      .fov-high { fill: #edf5f1; stroke: #c48b2e; stroke-width: 2; stroke-dasharray: 5 3; }
+      .cross { stroke: #c6dcd3; stroke-width: 1.2; stroke-dasharray: 4 3; }
+      .cell-dot { fill: #5fa08d; stroke: #245f52; stroke-width: 1; }
+      .cell-hi { fill: #f3d79e; stroke: #9c6514; stroke-width: 1.3; }
+      .box-card { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .letter-big { font-family: "Georgia", "Times New Roman", serif; font-size: 30px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c48b2e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b84a39"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="460" rx="10"/>
+
+  <!-- 左半面板：倒像成像与偏哪移哪 -->
+  <rect class="panel" x="18" y="16" width="350" height="366" rx="10"/>
+  <rect class="hdr-pill" x="52" y="28" width="282" height="30" rx="15"/>
+  <text class="hdr-txt" x="193" y="43">一、倒像（旋转 180°）与“偏哪移哪”</text>
+
+  <!-- 字符旋转 180° 示意 -->
+  <rect class="box-card" x="38" y="72" width="112" height="62" rx="8"/>
+  <text class="sub-mid" x="94" y="88">装片实物</text>
+  <text class="letter-big" x="94" y="114">b</text>
+
+  <line x1="158" y1="103" x2="226" y2="103" stroke="#245f52" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text class="em-teal" x="192" y="88">旋转 180°</text>
+  <text class="sub-mid" x="192" y="118">上下左右皆倒</text>
+
+  <rect class="box-card" x="236" y="72" width="112" height="62" rx="8"/>
+  <text class="sub-mid" x="292" y="88">视野物像</text>
+  <text class="letter-big" x="292" y="114">q</text>
+
+  <!-- 视野移片图 -->
+  <circle class="fov-circle" cx="136" cy="242" r="78"/>
+  <line class="cross" x1="58" y1="242" x2="214" y2="242"/>
+  <line class="cross" x1="136" y1="164" x2="136" y2="320"/>
+  <circle class="cell-hi" cx="98" cy="280" r="13"/>
+  <text class="em-amber" x="98" y="280">像</text>
+  <!-- 物像向右上回中央 -->
+  <line x1="110" y1="268" x2="130" y2="248" stroke="#c48b2e" stroke-width="2.4" marker-end="url(#arr-amber)"/>
+  <circle cx="136" cy="242" r="4" fill="#245f52"/>
+  <!-- 装片移向左下 -->
+  <line x1="112" y1="296" x2="72" y2="334" stroke="#b84a39" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text class="em-red" x="132" y="346">装片向左下方移</text>
+  <text class="sub-mid" x="136" y="154">视野（物像偏左下）</text>
+
+  <!-- 右侧文字要点框 -->
+  <rect class="box-card" x="226" y="168" width="128" height="156" rx="8"/>
+  <text class="em-teal" x="290" y="188">移片与环流要点</text>
+  <text class="sub-txt" x="236" y="214">1. 物像偏左下</text>
+  <text class="sub-txt" x="236" y="234">→ 装片往左下推</text>
+  <text class="sub-txt" x="236" y="254">→ 物像往右上居中</text>
+  <line x1="236" y1="269" x2="344" y2="269" stroke="#e2ebe7" stroke-width="1"/>
+  <text class="sub-txt" x="236" y="288">2. 顺时针环流</text>
+  <text class="sub-txt" x="236" y="308">转 180° 仍顺时针</text>
+
+  <!-- 右半面板：倍率与视野直径/面积换算 -->
+  <rect class="panel" x="384" y="16" width="358" height="366" rx="10"/>
+  <rect class="hdr-pill" x="412" y="28" width="302" height="30" rx="15"/>
+  <text class="hdr-txt" x="563" y="43">二、同目镜仅换物镜：100× → 400×（×4）</text>
+
+  <!-- 1. 单排细胞（线性比例 1/4） -->
+  <rect class="box-card" x="402" y="72" width="322" height="132" rx="8"/>
+  <text class="em-teal" x="563" y="90">情况 A：沿直径排成单排（按长度反比 ÷ 4）</text>
+  <circle class="fov-circle" cx="476" cy="148" r="44"/>
+  <!-- 8 个小细胞沿直径排列代表 16 个的示意，中央 2 个高亮 -->
+  <circle class="cell-dot" cx="441" cy="148" r="4.5"/>
+  <circle class="cell-dot" cx="451" cy="148" r="4.5"/>
+  <circle class="cell-dot" cx="461" cy="148" r="4.5"/>
+  <circle class="cell-hi" cx="471" cy="148" r="4.5"/>
+  <circle class="cell-hi" cx="481" cy="148" r="4.5"/>
+  <circle class="cell-dot" cx="491" cy="148" r="4.5"/>
+  <circle class="cell-dot" cx="501" cy="148" r="4.5"/>
+  <circle class="cell-dot" cx="511" cy="148" r="4.5"/>
+  <rect x="465" y="138" width="22" height="20" rx="4" fill="none" stroke="#c48b2e" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text class="sub-mid" x="476" y="196">100× 直径 d₁（16 个）</text>
+
+  <line x1="530" y1="148" x2="588" y2="148" stroke="#245f52" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text class="em-amber" x="559" y="133">d₂ = d₁ / 4</text>
+  <text class="sub-mid" x="559" y="164">单排 ÷ 4</text>
+
+  <circle class="fov-circle" cx="648" cy="148" r="44"/>
+  <circle class="cell-hi" cx="621" cy="148" r="14"/>
+  <circle class="cell-hi" cx="648" cy="148" r="14"/>
+  <circle class="cell-hi" cx="675" cy="148" r="14"/>
+  <text class="sub-mid" x="648" y="196">400× 直径 d₂（4 个）</text>
+
+  <!-- 2. 均匀铺满（面积平方反比 1/16） -->
+  <rect class="box-card" x="402" y="216" width="322" height="150" rx="8"/>
+  <text class="em-teal" x="563" y="234">情况 B：均匀铺满视野（按面积平方反比 ÷ 16）</text>
+  <circle class="fov-circle" cx="476" cy="298" r="46"/>
+  <!-- 满视野点阵 -->
+  <g class="cell-dot">
+    <circle cx="456" cy="272" r="3.5"/><circle cx="470" cy="272" r="3.5"/><circle cx="484" cy="272" r="3.5"/><circle cx="498" cy="272" r="3.5"/>
+    <circle cx="446" cy="285" r="3.5"/><circle cx="460" cy="285" r="3.5"/><circle cx="492" cy="285" r="3.5"/><circle cx="506" cy="285" r="3.5"/>
+    <circle cx="446" cy="311" r="3.5"/><circle cx="460" cy="311" r="3.5"/><circle cx="492" cy="311" r="3.5"/><circle cx="506" cy="311" r="3.5"/>
+    <circle cx="456" cy="324" r="3.5"/><circle cx="470" cy="324" r="3.5"/><circle cx="484" cy="324" r="3.5"/><circle cx="498" cy="324" r="3.5"/>
+  </g>
+  <!-- 中央 1/16 区域 -->
+  <circle class="fov-high" cx="476" cy="298" r="13"/>
+  <circle class="cell-hi" cx="472" cy="296" r="3"/>
+  <circle class="cell-hi" cx="480" cy="300" r="3"/>
+  <text class="sub-mid" x="476" y="355">100× 面积 S₁（160 个）</text>
+
+  <line x1="530" y1="298" x2="588" y2="298" stroke="#c48b2e" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text class="em-amber" x="559" y="282">S₂ = S₁ / 16</text>
+  <text class="sub-mid" x="559" y="314">满视野 ÷ 4²</text>
+
+  <circle class="fov-circle" cx="648" cy="298" r="46"/>
+  <g class="cell-hi">
+    <circle cx="634" cy="282" r="8"/><circle cx="662" cy="282" r="8"/>
+    <circle cx="624" cy="302" r="8"/><circle cx="648" cy="300" r="8"/><circle cx="672" cy="302" r="8"/>
+    <circle cx="636" cy="320" r="8"/><circle cx="660" cy="320" r="8"/>
+  </g>
+  <text class="sub-mid" x="648" y="355">400× 面积 S₂（约 10 个）</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="394" width="724" height="52" rx="8"/>
+  <text class="foot-txt" x="34" y="411"><tspan class="foot-em">公式前提：</tspan>须保持同一目镜和视场条件不变、仅更换物镜，且细胞大小相近、分布均匀；</text>
+  <text class="foot-txt" x="34" y="431"><tspan class="foot-em">高倍镜四步：</tspan>低倍找像移中央 → 转转换器换高倍物镜 → 大光圈/凹面镜调亮 → 只调细准焦螺旋。</text>
+</svg>

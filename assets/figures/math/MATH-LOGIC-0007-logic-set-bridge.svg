@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="逻辑联结词且、或、非与集合运算及或真且假对应关系示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .card { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .sub-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .em-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .venn-u { fill: #ffffff; stroke: #9bb8ae; stroke-width: 1.3; }
+      .venn-stroke { fill: none; stroke: #245f52; stroke-width: 1.8; }
+      .venn-fill { fill: #84bfa9; fill-opacity: 0.48; }
+      .venn-fill-amber { fill: #f0c975; fill-opacity: 0.55; }
+      .lbl-set { font-family: "Georgia", "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <clipPath id="clipA1"><circle cx="96" cy="146" r="36"/></clipPath>
+    <clipPath id="clipU3"><rect x="404" y="96" width="144" height="100" rx="6"/></clipPath>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="440" rx="10"/>
+
+  <!-- 顶部标题条 -->
+  <rect class="hdr-pill" x="150" y="14" width="460" height="32" rx="16"/>
+  <text class="hdr-txt" x="380" y="30">逻辑联结词（且 · 或 · 非）与集合运算（交 · 并 · 补）同构图解</text>
+
+  <!-- 卡片 1：p ∧ q ↔ A ∩ B -->
+  <rect class="card" x="20" y="58" width="174" height="202" rx="8"/>
+  <text class="title-txt" x="107" y="78">且：p ∧ q ↔ A ∩ B</text>
+  <rect class="venn-u" x="35" y="96" width="144" height="100" rx="6"/>
+  <g clip-path="url(#clipA1)">
+    <circle class="venn-fill" cx="122" cy="146" r="36"/>
+  </g>
+  <circle class="venn-stroke" cx="96" cy="146" r="36"/>
+  <circle class="venn-stroke" cx="122" cy="146" r="36"/>
+  <text class="lbl-set" x="77" y="146">P</text>
+  <text class="lbl-set" x="141" y="146">Q</text>
+  <text class="em-amber" x="107" y="216">全真才真，一假即假</text>
+  <text class="sub-txt" x="107" y="238">阴影 = 两条件同满足</text>
+
+  <!-- 卡片 2：p ∨ q ↔ A ∪ B -->
+  <rect class="card" x="202" y="58" width="174" height="202" rx="8"/>
+  <text class="title-txt" x="289" y="78">或：p ∨ q ↔ A ∪ B</text>
+  <rect class="venn-u" x="217" y="96" width="144" height="100" rx="6"/>
+  <circle class="venn-fill" cx="276" cy="146" r="36"/>
+  <circle class="venn-fill" cx="302" cy="146" r="36"/>
+  <circle class="venn-stroke" cx="276" cy="146" r="36"/>
+  <circle class="venn-stroke" cx="302" cy="146" r="36"/>
+  <text class="lbl-set" x="257" y="146">P</text>
+  <text class="lbl-set" x="321" y="146">Q</text>
+  <text class="em-amber" x="289" y="216">一真即真（包容或）</text>
+  <text class="sub-txt" x="289" y="238">包含中间 P、Q 俱真</text>
+
+  <!-- 卡片 3：¬p ↔ ∁_U A -->
+  <rect class="card" x="384" y="58" width="174" height="202" rx="8"/>
+  <text class="title-txt" x="471" y="78">非：¬p ↔ ∁ᵤA</text>
+  <rect class="venn-u" x="404" y="96" width="144" height="100" rx="6"/>
+  <g clip-path="url(#clipU3)">
+    <rect class="venn-fill" x="404" y="96" width="144" height="100"/>
+    <circle cx="476" cy="146" r="34" fill="#ffffff"/>
+  </g>
+  <circle class="venn-stroke" cx="476" cy="146" r="34"/>
+  <text class="lbl-set" x="476" y="146">P</text>
+  <text class="lbl-set" x="422" y="114">U</text>
+  <text class="em-amber" x="471" y="216">真假相反，端闭互换</text>
+  <text class="sub-txt" x="471" y="238">阴影 = P 以外全部</text>
+
+  <!-- 卡片 4：p ∨ q 真且 p ∧ q 假（恰有一真一假） -->
+  <rect class="card" x="566" y="58" width="174" height="202" rx="8"/>
+  <text class="title-txt" x="653" y="78">或真且假：一真一假</text>
+  <rect class="venn-u" x="581" y="96" width="144" height="100" rx="6"/>
+  <circle class="venn-fill-amber" cx="640" cy="146" r="36"/>
+  <circle class="venn-fill-amber" cx="666" cy="146" r="36"/>
+  <!-- 挖空交集部分 -->
+  <clipPath id="clipXor"><circle cx="640" cy="146" r="36"/></clipPath>
+  <g clip-path="url(#clipXor)">
+    <circle cx="666" cy="146" r="36" fill="#ffffff"/>
+  </g>
+  <circle class="venn-stroke" cx="640" cy="146" r="36"/>
+  <circle class="venn-stroke" cx="666" cy="146" r="36"/>
+  <text class="lbl-set" x="621" y="146">P</text>
+  <text class="lbl-set" x="685" y="146">Q</text>
+  <text class="em-amber" x="653" y="216">p 真 q 假 ∪ p 假 q 真</text>
+  <text class="sub-txt" x="653" y="238">从并集中剔除交集</text>
+
+  <!-- 下半部分：德摩根对偶与数轴示例 -->
+  <rect class="card" x="20" y="274" width="720" height="92" rx="8"/>
+  <text class="title-txt" x="380" y="295">德摩根逻辑对偶与数轴补集转换</text>
+  <rect x="40" y="310" width="326" height="44" rx="6" fill="#ffffff" stroke="#cddcd6" stroke-width="1.2"/>
+  <text class="em-amber" x="203" y="324">¬(p ∧ q) ⇔ (¬p) ∨ (¬q)</text>
+  <text class="sub-txt" x="203" y="343">例：¬(x &gt; 1 且 x &lt; 3) ⇔ x ≤ 1 或 x ≥ 3</text>
+
+  <rect x="394" y="310" width="326" height="44" rx="6" fill="#ffffff" stroke="#cddcd6" stroke-width="1.2"/>
+  <text class="em-amber" x="557" y="324">¬(p ∨ q) ⇔ (¬p) ∧ (¬q)</text>
+  <text class="sub-txt" x="557" y="343">例：¬(x &lt; 0 或 x &gt; 2) ⇔ 0 ≤ x ≤ 2</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="20" y="378" width="720" height="48" rx="8"/>
+  <text class="foot-txt" x="36" y="394"><tspan class="foot-em">解题转化口诀：</tspan>先求出简单命题 p、q 为真时对应的实数集合 P、Q；</text>
+  <text class="foot-txt" x="36" y="413">再把“且 / 或 / 非”直接落地为集合的“交 / 并 / 补”，端点取否定务必反转开闭号。</text>
+</svg>

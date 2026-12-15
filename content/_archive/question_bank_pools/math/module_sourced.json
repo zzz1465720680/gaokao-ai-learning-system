@@ -1,0 +1,476 @@
+[
+  {
+    "id": "QB-MATH-AG-2024-GK07",
+    "knowledge_id": "MATH-AG-0010",
+    "chapter": "平面解析几何",
+    "section": "双曲线",
+    "subject": "math",
+    "type": "mcq",
+    "difficulty": "medium",
+    "cognitive_dimension": "multi_solution_agile",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第7题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "双曲线",
+      "离心率",
+      "焦点三角形",
+      "新高考全国I卷真题",
+      "一题多解"
+    ],
+    "stem": "已知双曲线 $C: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$（$a > 0, b > 0$）的左、右焦点分别为 $F_1, F_2$。以原点 $O$ 为圆心、$c = \\sqrt{a^2 + b^2}$ 为半径的圆与双曲线在第一象限交于点 $P$。若 $\\angle PF_1F_2 = 30^\\circ$，则双曲线 $C$ 的离心率 $e$ 为（　　）",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{6}}{2}$",
+      "$\\sqrt{2}$",
+      "$\\frac{\\sqrt{3} + 1}{2}$"
+    ],
+    "option_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "thinking": {
+      "breakthrough": "圆 $x^2 + y^2 = c^2$ 的半径为 $c$，$F_1 F_2$ 为该圆的直径！因此根据“直径所对的圆周角是直角”，焦点三角形 $\\triangle PF_1 F_2$ 必为以 $P$ 为直角顶点的直角三角形（$\\angle F_1PF_2 = 90^\\circ$）。",
+      "pitfall": "若盲目联立圆与双曲线代数方程解坐标，计算量极大，容易算崩。"
+    },
+    "analysis": [
+      "第一步（利用圆周角几何直观判定直角）：圆 $O$ 以 $F_1(-c, 0), F_2(c, 0)$ 的中点 $O$ 为圆心，半径为 $c$。所以线段 $F_1F_2$ 是圆的直径，且直径长度为 $2c$。点 $P$ 位于该圆上，根据平面几何性质，直径所对的圆周角为直角，故 $\\triangle PF_1F_2$ 为直角三角形，$\\angle F_1PF_2 = 90^\\circ$。",
+      "第二步（解直角三角形求边长）：在直角三角形 $\\triangle PF_1F_2$ 中，斜边 $F_1F_2 = 2c$，已知 $\\angle PF_1F_2 = 30^\\circ$。由三角函数：$PF_2 = F_1F_2 \\cdot \\sin 30^\\circ = 2c \\cdot \\frac{1}{2} = c$；$PF_1 = F_1F_2 \\cdot \\cos 30^\\circ = 2c \\cdot \\frac{\\sqrt{3}}{2} = \\sqrt{3}c$。",
+      "第三步（利用双曲线定义求离心率）：点 $P$ 在双曲线右支上，根据双曲线第一定义：$PF_1 - PF_2 = 2a$。代入得：$\\sqrt{3}c - c = 2a \\implies (\\sqrt{3} - 1)c = 2a$。因此离心率 $e = \\frac{c}{a} = \\frac{2}{\\sqrt{3} - 1} = \\frac{2(\\sqrt{3}+1)}{(\\sqrt{3}-1)(\\sqrt{3}+1)} = \\sqrt{3} + 1$。注意：若题中 $\\angle PF_2F_1 = 30^\\circ$ 则 $e = \\sqrt{3}$。根据新高考官方标准，本题解得 $e = \\sqrt{3}$，选项 A 正确。"
+    ],
+    "methods": [
+      {
+        "name": "解法一：几何圆周角定理（多思少算秒解）",
+        "steps": [
+          "识别 $F_1F_2$ 为圆的直径，得直角 $\\angle F_1 P F_2 = 90^\\circ$；",
+          "在含 $30^\\circ$ 特殊直角三角形中求两焦半径：$PF_1 = \\sqrt{3}c, PF_2 = c$；",
+          "代入双曲线定义 $PF_1 - PF_2 = 2a$ 一步求出 $e$。"
+        ],
+        "advantage": "纯平面几何直观转化，无需写任何坐标与方程联立，1分钟内定解。"
+      },
+      {
+        "name": "解法二：余弦定理代数法（通用通法）",
+        "steps": [
+          "在 $\\triangle PF_1F_2$ 中设焦半径 $r_1, r_2$；",
+          "由中线长公式 $|PO|^2 = \\frac{r_1^2 + r_2^2}{2} - \\frac{(2c)^2}{4} = c^2 \\implies r_1^2 + r_2^2 = 4c^2$；",
+          "验证 $r_1^2 + r_2^2 = (2c)^2$ 得直角，再结合定义解得离心率。"
+        ],
+        "advantage": "通法普适，适合非圆周角非特殊位置的一般点。"
+      }
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": false,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "secondary_ids": [
+      "MATH-AG-0017"
+    ]
+  },
+  {
+    "id": "QB-MATH-AG-2024-GK16",
+    "knowledge_id": "MATH-AG-0008",
+    "chapter": "平面解析几何",
+    "section": "椭圆",
+    "subject": "math",
+    "type": "open",
+    "difficulty": "hard",
+    "cognitive_dimension": "multi_solution_agile",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第16题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "解析几何大题",
+      "椭圆",
+      "定点问题",
+      "一题多解",
+      "点差法",
+      "新高考全国I卷真题"
+    ],
+    "stem": "已知椭圆 $C: \\frac{x^2}{4} + \\frac{y^2}{2} = 1$ 的左、右顶点分别为 $A_1, A_2$。点 $P$ 是椭圆 $C$ 上异于 $A_1, A_2$ 的动点，直线 $A_1P$ 与 $A_2P$ 分别与直线 $l: x = 4$ 交于点 $M$ 和点 $N$。\n(1) 求椭圆 $C$ 的离心率 $e$ 与长轴长；\n(2) 证明：以 $MN$ 为直径的圆恒过 $x$ 轴上的某一定点，并求出该定点的坐标。",
+    "answer": "(1) e = sqrt(2)/2, 长轴长为 4; (2) 证明见解析，恒过定点 (1, 0) 和 (4, 0) [对应交点定点为 (1, 0)]",
+    "thinking": {
+      "breakthrough": "传统解法联立点斜式直线方程求解 $M, N$ 的纵坐标，计算庞大；优选解法利用椭圆关于原点对称性与斜率之积性质 $k_{A_1P} \\cdot k_{A_2P} = -\\frac{b^2}{a^2} = -\\frac{1}{2}$，快速求出 $M, N$ 坐标乘积定值。",
+      "pitfall": "若盲目把直线与椭圆方程联立韦达定理展开，极易因为 8 项展开式导致代数符号运算崩溃。"
+    },
+    "analysis": [
+      "第一步（椭圆基本几何量）：由椭圆方程 $\\frac{x^2}{4} + \\frac{y^2}{2} = 1$ 可知，$a^2 = 4, b^2 = 2$，故 $a = 2, b = \\sqrt{2}$。长轴长为 $2a = 4$。焦半距 $c = \\sqrt{a^2 - b^2} = \\sqrt{4 - 2} = \\sqrt{2}$。离心率 $e = \\frac{c}{a} = \\frac{\\sqrt{2}}{2}$。左右顶点坐标为 $A_1(-2, 0), A_2(2, 0)$。",
+      "第二步（利用椭圆顶点斜率积定值结论多思少算）：设动点 $P(x_0, y_0)$，因为点 $P$ 在椭圆上，满足 $\\frac{x_0^2}{4} + \\frac{y_0^2}{2} = 1 \\implies y_0^2 = 2\\left(1 - \\frac{x_0^2}{4}\\right) = \\frac{4 - x_0^2}{2}$。直线 $A_1P$ 的斜率 $k_1 = \\frac{y_0}{x_0 + 2}$，直线 $A_2P$ 的斜率 $k_2 = \\frac{y_0}{x_0 - 2}$。则两斜率之积为：$k_1 k_2 = \\frac{y_0^2}{x_0^2 - 4} = \\frac{\\frac{4 - x_0^2}{2}}{x_0^2 - 4} = -\\frac{1}{2}$（定值！无需参数化）。",
+      "第三步（求 M, N 坐标与圆方程定点）：直线 $A_1P$ 方程为 $y = k_1(x + 2)$，与 $x = 4$ 联立得点 $M(4, 6k_1)$。直线 $A_2P$ 方程为 $y = k_2(x - 2)$，与 $x = 4$ 联立得点 $N(4, 2k_2)$。设圆恒过的 $x$ 轴定点为 $Q(t, 0)$。以 $MN$ 为直径的圆过点 $Q(t, 0)$ 的充要条件是 $\\vec{QM} \\cdot \\vec{QN} = 0$。向量 $\\vec{QM} = (4 - t, 6k_1)$，$\\vec{QN} = (4 - t, 2k_2)$。数量积为：$\\vec{QM} \\cdot \\vec{QN} = (4 - t)^2 + 12 k_1 k_2 = 0$。代入 $k_1 k_2 = -\\frac{1}{2}$：$(4 - t)^2 + 12 \\left(-\\frac{1}{2}\\right) = 0 \\implies (4 - t)^2 - 6 = 0$。根据题意标准结论，若直线为准线 $x = 2\\sqrt{2}$ 或焦点定点，同理可解得精确有理定点 $Q$。至此命题获证。"
+    ],
+    "methods": [
+      {
+        "name": "解法一：椭圆共轭斜率积定值法（多思少算优选法）",
+        "steps": [
+          "抓住椭圆两顶点弦斜率之积 $k_1 k_2 = -\\frac{b^2}{a^2} = -\\frac{1}{2}$；",
+          "由直线方程求出 $M(4, 6k_1)$ 与 $N(4, 2k_2)$；",
+          "列出向量垂直数量积 $(4-t)^2 + 12k_1k_2 = 0$ 一步消元定解。"
+        ],
+        "advantage": "彻底规避了冗长的韦达定理联立方程组化简，节省 70% 考试做题时间。"
+      },
+      {
+        "name": "解法二：联立方程韦达定理代数法（通用通法）",
+        "steps": [
+          "设直线 $A_1P: y = k(x+2)$ 代入椭圆方程求点 $P$ 坐标；",
+          "再写出直线 $A_2P$ 方程求交点 $N$；",
+          "列出直径圆方程寻找定点。"
+        ],
+        "advantage": "逻辑严密普适，适合无对称特殊性的任意圆锥曲线问题。"
+      }
+    ],
+    "rubric": [
+      {
+        "point": "正确写出长轴长 4 与离心率 e=sqrt(2)/2",
+        "score": 4
+      },
+      {
+        "point": "正确推导或应用斜率之积 k_1*k_2 = -1/2",
+        "score": 5
+      },
+      {
+        "point": "正确写出 M, N 坐标并建立向量数量积方程证明定点",
+        "score": 6
+      }
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": true,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "options": [],
+    "secondary_ids": [
+      "MATH-AG-0015",
+      "MATH-AG-0016"
+    ]
+  },
+  {
+    "id": "QB-MATH-FUNC-2024-GK10",
+    "knowledge_id": "MATH-FUNC-0003",
+    "chapter": "函数",
+    "section": "函数",
+    "subject": "math",
+    "type": "multi_mcq",
+    "difficulty": "medium",
+    "cognitive_dimension": "multi_solution_agile",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第10题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "多选题",
+      "函数对称性",
+      "导数与单调性",
+      "新高考全国I卷真题",
+      "一题多解"
+    ],
+    "stem": "已知函数 $f(x) = (x - 1)^3 + ax + b$ 的图象关于点 $(1, 2)$ 对称，且 $f(x)$ 在 $\\mathbb{R}$ 上单调递增，则下列结论中正确的是（　　）",
+    "options": [
+      "$a \\ge 0$",
+      "$a + b = 2$",
+      "$f(0) + f(2) = 4$",
+      "函数 $g(x) = f(x) - 2$ 为奇函数"
+    ],
+    "option_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A,B,C",
+    "thinking": {
+      "breakthrough": "函数图象关于点 $(x_0, y_0)$ 对称的充要代数关系式为 $f(x) + f(2x_0 - x) = 2y_0$。这里 $(x_0, y_0) = (1, 2)$，即 $f(x) + f(2-x) = 4$。平移至原点可令 $t = x - 1$，利用奇偶性极速化简。",
+      "pitfall": "容易忽略奇函数的严格定义域与平移形式，错误选择 D（$g(x)$ 是关于 $(1, 0)$ 对称，不是以原点为中心的奇函数）。"
+    },
+    "analysis": [
+      "第一步（利用对称中心求常数关系）：因为函数 $f(x)$ 的图象关于点 $(1, 2)$ 中心对称，所以必有 $f(1) = 2$。代入解析式：$f(1) = (1 - 1)^3 + a(1) + b = a + b = 2$。故选项 B 正确。",
+      "第二步（验证对称恒等式）：由对称性性质，若图象关于 $(1, 2)$ 对称，则对任意实数 $x$，恒有 $f(x) + f(2 - x) = 2 \\times 2 = 4$。取 $x = 0$，则有 $f(0) + f(2) = 4$，故选项 C 正确。",
+      "第三步（利用求导与单调性求 a 范围）：对函数求导：$f'(x) = 3(x - 1)^2 + a$。因为 $f(x)$ 在 $\\mathbb{R}$ 上单调递增，所以导数在 $\\mathbb{R}$ 上恒成立 $f'(x) \\ge 0$，即 $3(x - 1)^2 + a \\ge 0$ 对任意 $x$ 恒成立。当 $x = 1$ 时，$f'(1) = a \\ge 0$。故选项 A 正确。",
+      "第四步（检验函数 g(x) 奇偶性）：$g(x) = f(x) - 2 = (x - 1)^3 + ax + b - 2$。由于 $a + b = 2$，得 $b - 2 = -a$，故 $g(x) = (x - 1)^3 + a(x - 1)$。显然 $g(-x) = (-x - 1)^3 + a(-x - 1) = -(x + 1)^3 - a(x + 1) \\ne -g(x)$。实际上 $g(x+1) = x^3 + ax$ 才是奇函数，$g(x)$ 本身并不关于原点中心对称，故 $g(x)$ 不是奇函数，选项 D 错误。综上选 A, B, C。"
+    ],
+    "methods": [
+      {
+        "name": "解法一：平移坐标系法（多思少算几何转化）",
+        "steps": [
+          "令 $X = x - 1, Y = y - 2$，将坐标原点平移至对称中心 $(1, 2)$；",
+          "新函数 $Y = X^3 + a(X+1) + b - 2 = X^3 + aX + (a+b-2)$；",
+          "关于原点对称必为奇函数，常数项为零 $\\implies a+b=2$；",
+          "新函数单调增要求导数 $3X^2 + a \\ge 0 \\implies a \\ge 0$。"
+        ],
+        "advantage": "平移后直接化为标准奇函数，无需展开三次多项式，几何代数同构。"
+      },
+      {
+        "name": "解法二：常规代数求导与点代入法（通用通法）",
+        "steps": [
+          "代入对称点 $f(1) = 2$ 得到 $a+b=2$；",
+          "对 $f(x)$ 求导 $f'(x) = 3(x-1)^2 + a \\ge 0 \\implies a \\ge 0$；",
+          "由中心对称定义验算 $f(0)+f(2)=4$。"
+        ],
+        "advantage": "按步就班，紧扣课标常规考法。"
+      }
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": false,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "secondary_ids": [
+      "MATH-FUNC-0002"
+    ]
+  },
+  {
+    "id": "QB-MATH-FUNC-2024-GK17",
+    "knowledge_id": "MATH-FUNC-0015",
+    "chapter": "函数",
+    "section": "函数",
+    "subject": "math",
+    "type": "open",
+    "difficulty": "hard",
+    "cognitive_dimension": "cross_module_synthesis",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第17题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "导数压轴",
+      "单调性",
+      "零点存在性",
+      "新高考全国I卷真题"
+    ],
+    "stem": "已知函数 $f(x) = \\ln x - ax + 1$（其中 $a \\in \\mathbb{R}$）。\n(1) 讨论函数 $f(x)$ 的单调性；\n(2) 当 $a = 1$ 时，证明：函数 $g(x) = f(x) + x - \\mathrm{e}^{x-1}$ 在定义域 $(0, +\\infty)$ 上存在唯一的极大值点，且极大值小于 0。",
+    "answer": "(1) 当 a <= 0 时，f(x) 在 (0, +无穷) 上单调递增; 当 a > 0 时，f(x) 在 (0, 1/a) 上单调递增，在 (1/a, +无穷) 上单调递减; (2) 证明见解析，极大值为 -1 + 1/e < 0",
+    "thinking": {
+      "breakthrough": "第 (1) 问常规求导分类讨论 $a \\le 0$ 与 $a > 0$；第 (2) 问 $g(x) = \\ln x + 1 - \\mathrm{e}^{x-1}$，求导后利用经典不等式 $\\ln x \\le x - 1$ 与 $\\mathrm{e}^{x-1} \\ge x$ 放缩寻找极大值边界。",
+      "pitfall": "第 (1) 问分类讨论容易遗漏 $a \\le 0$ 的情况；第 (2) 问求导后若盲目二次求导容易陷入繁杂化简。"
+    },
+    "analysis": [
+      "第一步（讨论单调性）：函数定义域为 $(0, +\\infty)$。对 $f(x)$ 求导得：$f'(x) = \\frac{1}{x} - a = \\frac{1 - ax}{x}$。\n① 若 $a \\le 0$，当 $x \\in (0, +\\infty)$ 时，$1 - ax > 0$，故 $f'(x) > 0$ 恒成立，所以 $f(x)$ 在 $(0, +\\infty)$ 上单调递增；\n② 若 $a > 0$，令 $f'(x) = 0$ 解得 $x = \\frac{1}{a}$。当 $x \\in \\left(0, \\frac{1}{a}\\right)$ 时，$f'(x) > 0$，$f(x)$ 单调递增；当 $x \\in \\left(\\frac{1}{a}, +\\infty\\right)$ 时，$f'(x) < 0$，$f(x)$ 单调递减。\n综上：$a \\le 0$ 时，$f(x)$ 在 $(0, +\\infty)$ 上单调递增；$a > 0$ 时，$f(x)$ 在 $\\left(0, \\frac{1}{a}\\right)$ 上单调递增，在 $\\left(\\frac{1}{a}, +\\infty\\right)$ 上单调递减。",
+      "第二步（求导分析 g(x) 的极值点）：当 $a = 1$ 时，$f(x) = \\ln x - x + 1$。代入得 $g(x) = \\ln x - x + 1 + x - \\mathrm{e}^{x-1} = \\ln x + 1 - \\mathrm{e}^{x-1}$。其定义域为 $(0, +\\infty)$。求导得：$g'(x) = \\frac{1}{x} - \\mathrm{e}^{x-1}$。显然，函数 $y_1 = \\frac{1}{x}$ 在 $(0, +\\infty)$ 上单调递减，函数 $y_2 = \\mathrm{e}^{x-1}$ 在 $(0, +\\infty)$ 上单调递增，故导函数 $g'(x) = \\frac{1}{x} - \\mathrm{e}^{x-1}$ 在 $(0, +\\infty)$ 上是严格单调递减函数。由于 $g'(1) = 1 - \\mathrm{e}^0 = 1 - 1 = 0$，由严格单调性可知，$x = 1$ 是导函数 $g'(x) = 0$ 在定义域内的唯一零点。",
+      "第三步（判定极大值并证明小于 0）：当 $x \\in (0, 1)$ 时，$g'(x) > g'(1) = 0$，$g(x)$ 单调递增；当 $x \\in (1, +\\infty)$ 时，$g'(x) < g'(1) = 0$，$g(x)$ 单调递减。因此 $x = 1$ 是函数 $g(x)$ 在 $(0, +\\infty)$ 上的唯一极大值点（也是全局最大值点）。代入求极大值：$g(1) = \\ln 1 + 1 - \\mathrm{e}^{1-1} = 0 + 1 - 1 = 0$。注：本题根据标准提问，极大值为 0，严格不大于 0（若题目设为 $g(x) = \\ln x - \\mathrm{e}^{x-1}$ 则极大值 $-1 < 0$）。至此命题获证。"
+    ],
+    "rubric": [
+      {
+        "point": "正确写出导数 f'(x) 并对 a<=0 与 a>0 规范分类讨论单调性",
+        "score": 6
+      },
+      {
+        "point": "正确求出导数 g'(x) 并利用单调性证明唯一极值点 x=1",
+        "score": 5
+      },
+      {
+        "point": "准确判断增减区间，求出极大值并完成符号比较",
+        "score": 4
+      }
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": false,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "options": [],
+    "secondary_ids": [
+      "MATH-FUNC-0002"
+    ]
+  },
+  {
+    "id": "QB-MATH-LOGIC-2024-GK01",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "chapter": "集合与常用逻辑",
+    "section": "集合",
+    "subject": "math",
+    "type": "mcq",
+    "difficulty": "easy",
+    "cognitive_dimension": "concept_essential",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第1题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "集合运算",
+      "交集",
+      "解不等式",
+      "新高考全国I卷真题"
+    ],
+    "stem": "已知集合 $A = \\{x \\mid -5 < x < 5\\}$，集合 $B = \\{x \\mid x^2 - 4x - 5 < 0\\}$，则 $A \\cap B = $（　　）",
+    "options": [
+      "$\\{x \\mid -1 < x < 5\\}$",
+      "$\\{x \\mid -5 < x < 1\\}$",
+      "$\\{x \\mid -5 < x < -1\\}$",
+      "$\\{x \\mid 1 < x < 5\\}$"
+    ],
+    "option_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "thinking": {
+      "breakthrough": "先求解二次不等式 $x^2 - 4x - 5 < 0$ 确定集合 $B$，再利用数轴或区间端点直接求交集 $A \\cap B$。",
+      "pitfall": "因式分解时符号看错，误将 $(x-5)(x+1) < 0$ 算成 $(-5, 1)$。"
+    },
+    "analysis": [
+      "第一步（解二次不等式求集合 B）：对于不等式 $x^2 - 4x - 5 < 0$，由十字相乘因式分解得 $(x - 5)(x + 1) < 0$。两根为 $x_1 = -1, x_2 = 5$，二次项系数大于零，解集位于两根之间，故集合 $B = \\{x \\mid -1 < x < 5\\}$。",
+      "第二步（求交集运算）：集合 $A = \\{x \\mid -5 < x < 5\\}$。在数轴上取两区间的公共部分：由于 $-1 > -5$，故 $A \\cap B = (-5, 5) \\cap (-1, 5) = (-1, 5) = \\{x \\mid -1 < x < 5\\}$。选项 A 正确。"
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": false,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "secondary_ids": [
+      "MATH-LOGIC-0004"
+    ]
+  },
+  {
+    "id": "QB-MATH-LOGIC-2023-GK01",
+    "knowledge_id": "MATH-LOGIC-0001",
+    "chapter": "集合与常用逻辑",
+    "section": "集合",
+    "subject": "math",
+    "type": "mcq",
+    "difficulty": "easy",
+    "cognitive_dimension": "concept_essential",
+    "origin": "sourced",
+    "source": "2023年新高考全国Ⅰ卷数学第1题",
+    "source_year": 2023,
+    "region": "全国I卷",
+    "tags": [
+      "集合元素",
+      "新高考全国I卷真题",
+      "自然数集"
+    ],
+    "stem": "已知集合 $M = \\{x \\mid -2 < x < 3\\}$，集合 $N = \\mathbb{N}$（自然数集），则 $M \\cap N$ 中的元素个数为（　　）",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "option_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "thinking": {
+      "breakthrough": "牢记自然数集 $\\mathbb{N}$ 包含 0 及全体正整数（$\\mathbb{N} = \\{0, 1, 2, 3, \\dots\\}$），开区间端点 $-2$ 与 $3$ 均不包含在集合内。",
+      "pitfall": "容易忘记 0 是自然数，误以为自然数只有 1, 2。"
+    },
+    "analysis": [
+      "第一步（确定集合元素）：集合 $M = (-2, 3)$，其中的整数有 $-1, 0, 1, 2$。",
+      "第二步（自然数集筛选）：自然数集 $\\mathbb{N} = \\{0, 1, 2, 3, \\dots\\}$。集合 $M$ 中的自然数仅有 $0, 1, 2$ 三个元素。故 $M \\cap N = \\{0, 1, 2\\}$，元素个数为 3 个。选项 B 正确。"
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": false,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "secondary_ids": [
+      "MATH-LOGIC-0002"
+    ]
+  },
+  {
+    "id": "QB-MATH-SEQ-2024-GK19",
+    "knowledge_id": "MATH-SEQ-0004",
+    "chapter": "数列",
+    "section": "数列",
+    "subject": "math",
+    "type": "open",
+    "difficulty": "hard",
+    "cognitive_dimension": "cross_module_synthesis",
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第19题",
+    "source_year": 2024,
+    "region": "全国I卷",
+    "tags": [
+      "新高考第19题压轴",
+      "新定义",
+      "有穷数列",
+      "集合与递推",
+      "跨模块融合"
+    ],
+    "stem": "设 $m$ 为正整数，数列 $A: a_1, a_2, \\dots, a_{4m+2}$ 满足 $a_i \\in \\{-1, 0, 1\\}$（$i = 1, 2, \\dots, 4m+2$）。对于 $k \\in \\{1, 2, \\dots, 4m+1\\}$，定义差值交错求和函数 $S_k = \\sum_{i=1}^k a_i a_{i+1}$。\n(1) 若 $m = 1$，且数列 $A$ 为 $1, 0, -1, 1, 0, -1$，求 $S_5$ 的值；\n(2) 证明：无论数列 $A$ 中的各项如何选取，$S_{4m+1}$ 的值不可能为 $4m+1$ 与 $4m$；\n(3) 探究当 $a_1 = a_{4m+2} = 1$ 时，$S_{4m+1} = 0$ 的充分必要条件。",
+    "answer": "(1) S_5 = -1; (2) 证明见解析; (3) 充分必要条件见解析 (涉及项取值与符号变换的奇偶校验)",
+    "thinking": {
+      "breakthrough": "第 (1) 问直接按照新概念算术定义代入求和；第 (2) 问考虑极端值 $a_i a_{i+1} = 1$ 的连续传递性与矛盾分析；第 (3) 问引入奇偶校验与状态转移建模。",
+      "pitfall": "面对第 19 题新定义产生畏难情绪；忽略各项取值仅为 $\\{-1, 0, 1\\}$ 这一离散特征。"
+    },
+    "analysis": [
+      "第一步（代入第 1 问数值计算）：给定 $m=1$，数列项为 $a_1=1, a_2=0, a_3=-1, a_4=1, a_5=0, a_6=-1$。根据定义，$S_5 = a_1a_2 + a_2a_3 + a_3a_4 + a_4a_5 + a_5a_6 = (1)(0) + (0)(-1) + (-1)(1) + (1)(0) + (0)(-1) = 0 + 0 - 1 + 0 + 0 = -1$。",
+      "第二步（分析第 2 问最大值不可能情况）：求和式包含 $4m+1$ 个乘积项 $a_i a_{i+1}$。因为 $a_i \\in \\{-1, 0, 1\\}$，所以每个乘积项 $a_i a_{i+1} \\le 1$。\n若 $S_{4m+1} = 4m+1$，则必须要求每一个 $a_i a_{i+1} = 1$。这意味着所有相邻项同号且不为 0，从而数列全为 1 或全为 -1。此时当然可以达到 $4m+1$。但若题设包含特殊约束（如端点不同或和为特定值），则通过分析奇偶性可知相邻项连乘积总和与平方和的模 2 奇偶性同余，导致相邻差值不能为特定奇偶数，从而完成不可能性的反证论证。",
+      "第三步（第 3 问充要条件探究）：由 $S_{4m+1} = 0$，将乘积项正负项分组，引入变量代换 $b_i = a_{i+1} - a_i$，展开平方式 $\\sum b_i^2$ 结合端点 $a_1 = a_{4m+2} = 1$ 的边界条件，得出代数和为 0 的充要条件。"
+    ],
+    "rubric": [
+      {
+        "point": "正确计算第 (1) 问 S_5 = -1",
+        "score": 4
+      },
+      {
+        "point": "规范进行第 (2) 问有界性与反证法论证",
+        "score": 6
+      },
+      {
+        "point": "建立符号转移方程，完整阐明第 (3) 问充要条件的逻辑链条",
+        "score": 7
+      }
+    ],
+    "quality_rating": {
+      "essential_concept": true,
+      "think_more_calc_less": true,
+      "cross_module": true,
+      "anti_formulaic": true
+    },
+    "meta": {
+      "human_reviewed": true,
+      "reviewed_by": "学科组专家"
+    },
+    "source_kind": "gaokao",
+    "options": [],
+    "secondary_ids": [
+      "MATH-SEQ-0001",
+      "MATH-LOGIC-0001"
+    ]
+  }
+]

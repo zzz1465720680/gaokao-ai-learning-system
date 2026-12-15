@@ -1,0 +1,680 @@
+{
+  "knowledge_ids": [
+    "BIO-CELL-0033",
+    "BIO-CELL-0034",
+    "BIO-CELL-0035",
+    "BIO-CELL-0036"
+  ],
+  "lessons": {
+    "BIO-CELL-0033": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0033-APPLY",
+            "Q-BIO-CELL-0033-T01",
+            "BIO-CELL-0007-APPLY",
+            "Q-BIO-CELL-0014-T01",
+            "Q-BIO-GENE-0024-T01",
+            "BIO-GENE-0024-APPLY",
+            "Q-BIO-CELL-0034-T01",
+            "BIO-TECH-0010-APPLY",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01",
+            "BIO-CELL-0014-APPLY",
+            "BIO-CELL-0030-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：选择性指表达集合；本题机制或关键边界已讲解。；/pitfalls/0：选择性表达允许共有基因同时表达。；易错/回顾提供本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：翻译效率；本题机制或关键边界已讲解。；/pitfalls/1：mRNA存量相同不等于转录速率相同，更不保证蛋白相同。；易错/回顾提供本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0007-APPLY",
+              "knowledge_id": "BIO-CELL-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不保证结构、定位或活性正常；总量正常不排除结构/定位/活性异常，是受体题关键局部。；/pitfalls/2：蛋白存在也不保证活性正常；总量正常不排除结构/定位/活性异常，是受体题关键局部。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0014-T01",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：总量、某区室量还是活性；区分蛋白总量、定位和降解候选，提供局部检查方向而未定位核孔。；/recap/1：加工、定位和降解候选；区分蛋白总量、定位和降解候选，提供局部检查方向而未定位核孔。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0024-T01",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：翻译效率、蛋白加工、稳定性与降解；相同mRNA而不同蛋白的翻译后候选，局部提示降解机制，未给抑制降解救援的特定结论。；/recap/1：加工、定位和降解候选；相同mRNA而不同蛋白的翻译后候选，局部提示降解机制，未给抑制降解救援的特定结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不保证结构、定位或活性正常；context/主问题局部：RNA/蛋白存在不同于酶活，状态变化也不直接证明序列突变。；/concepts/5/body：分化与DNA序列突变是不同概念；context/主问题局部：RNA/蛋白存在不同于酶活，状态变化也不直接证明序列突变。；/pitfalls/2：蛋白存在也不保证活性正常；context/主问题局部：RNA/蛋白存在不同于酶活，状态变化也不直接证明序列突变。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0034-T01",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：普通营养供给不自动保证重编程成功；核信息并不保证自动重编程/发育的关键局部。"
+            },
+            {
+              "question_id": "BIO-TECH-0010-APPLY",
+              "knowledge_id": "BIO-TECH-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：而非把不用的基因普遍删除；context局部：保留基因不等于全部表达，分化不等于普遍基因缺失。；/pitfalls/2：不是普遍删基因；context局部：保留基因不等于全部表达，分化不等于普遍基因缺失。；/recap/0：基因存在不是已经表达的证明；context局部：保留基因不等于全部表达，分化不等于普遍基因缺失。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：相同mRNA量不等于相同转录速率；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。；/pitfalls/1：mRNA存量相同不等于转录速率相同；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：相同mRNA量不等于相同转录速率；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。；/pitfalls/1：mRNA存量相同不等于转录速率相同；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。"
+            },
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不把相关变化直接说成同一场所的反应；核仁受损与蛋白合成变化不能直接推为同一合成场所的关键方法局部。"
+            },
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不把相关变化直接说成同一场所的反应；终点或相关变化不能直接定位同一反应场所，为示踪题提供关键方法局部。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0033-APPLY",
+            "Q-BIO-CELL-0033-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不矛盾。共有的基本功能基因可共同表达，特定功能又可有差异表达；选择性表达不要求不同细胞的表达集合完全不重叠。；完整原题与解答已展示。；e1-question/exposures：题给摘要和示意，完整题目含context需保留。；e1-analysis/exposures：本题分析/结论。；e1-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0033-T01",
+            "Q-BIO-GENE-0024-T01",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01",
+            "BIO-CELL-0033-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能直接归因。应考虑翻译、蛋白加工或降解等，也核mRNA稳定性、取样动态；终点mRNA相同不证明转录速率相同，但数据不足以直接宣称转录差异。；完整原题与解答已展示。；e2-question/exposures：题给摘要和示意，完整题目含context需保留。；e2-analysis/exposures：本题分析/结论。；e2-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：DNA/RNA/蛋白层次和终点读数不能唯一定位转录。；e2-conclusion/exposures：context局部：DNA/RNA/蛋白层次和终点读数不能唯一定位转录。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0024-T01",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：蛋白加工或降解；相同mRNA而不同蛋白的翻译后候选，局部提示降解机制，未给抑制降解救援的特定结论。；e2-analysis/exposures：相同mRNA而不同蛋白的翻译后候选，局部提示降解机制，未给抑制降解救援的特定结论。；e2-conclusion/exposures：相同mRNA而不同蛋白的翻译后候选，局部提示降解机制，未给抑制降解救援的特定结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：mRNA存量由合成和降解共同决定；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。；e2-analysis/exposures：存量与周转通量分离的同类关键局部；不提供ATP数值答案。；e2-conclusion/exposures：存量与周转通量分离的同类关键局部；不提供ATP数值答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：mRNA存量由合成和降解共同决定；context/方法局部：存量不等于生成利用通量，提供ATP含量与周转须区分的同类关键方法，不给ATP特定数字或耗能过程清单。；e2-analysis/exposures：存量与周转通量分离的同类关键局部；不提供ATP数值答案。；e2-conclusion/exposures：存量与周转通量分离的同类关键局部；不提供ATP数值答案。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0033-APPLY",
+            "Q-BIO-CELL-0033-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0033-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0034": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0034-APPLY",
+            "Q-BIO-CELL-0034-T01",
+            "BIO-CELL-0033-APPLY",
+            "BIO-TECH-0010-APPLY",
+            "BIO-TECH-0013-APPLY",
+            "Q-BIO-TECH-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0034-APPLY",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：仍不自动变成完整个体；本题机制或关键边界已讲解。；/pitfalls/0：多能性不等于本课完整个体标准的全能性。；易错/回顾提供本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0034-T01",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：遗传信息是重要基础；本题机制或关键边界已讲解。；/pitfalls/1：有完整DNA不保证在普通营养液中自动发育。；易错/回顾提供本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0033-APPLY",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：表达状态改变；context局部：遗传信息与表达/调控状态可分离，不给甲乙检测的唯一机制。；/concepts/2/body：遗传信息是重要基础，还需适合的调控状态；context局部：遗传信息与表达/调控状态可分离，不给甲乙检测的唯一机制。"
+            },
+            {
+              "question_id": "BIO-TECH-0010-APPLY",
+              "knowledge_id": "BIO-TECH-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：叶片细胞经培养形成愈伤组织；context及主问题局部：条件影响植物再生、完整植株终点表明一定潜能，不把少根直接归于缺根基因。；/concepts/2/body：成功结论也要限定实验条件；context及主问题局部：条件影响植物再生、完整植株终点表明一定潜能，不把少根直接归于缺根基因。"
+            },
+            {
+              "question_id": "BIO-TECH-0013-APPLY",
+              "knowledge_id": "BIO-TECH-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：受体卵细胞环境和重编程发挥作用；context局部：核供体和受体卵细胞作用不同，不把核潜能与原细胞自主发育混同。；/pitfalls/2：核移植不证明原供核细胞；context局部：核供体和受体卵细胞作用不同，不把核潜能与原细胞自主发育混同。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0013-T01",
+              "knowledge_id": "BIO-TECH-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：所有细胞组分都仅来自核供体；核供体不是所有组分的唯一来源，为线粒体归属提供局部，未给确定供卵来源。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0034-APPLY",
+            "Q-BIO-CELL-0034-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0034-APPLY",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。形成心肌样细胞只支持相应分化或重编程能力，尚无符合完整个体标准的全能性证据。；完整原题与解答已展示。；e1-question/exposures：题给摘要和示意，完整题目含context需保留。；e1-analysis/exposures：本题分析/结论。；e1-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0034-T01",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0034-T01",
+            "BIO-TECH-0010-APPLY",
+            "BIO-TECH-0013-APPLY",
+            "BIO-CELL-0034-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0034-T01",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能。完整基因组只是信息基础；发育还取决于调控、适宜环境和物种条件，普通营养液不足以保证植物或动物体细胞都能形成个体。；完整原题与解答已展示。；e2-question/exposures：题给摘要和示意，完整题目含context需保留。；e2-analysis/exposures：本题分析/结论。；e2-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0034-APPLY",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：完整基础植物再生路径及适宜条件已展示。；e2-conclusion/exposures：context局部：完整基础植物再生路径及适宜条件已展示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0010-APPLY",
+              "knowledge_id": "BIO-TECH-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：植物细胞再生也需要适宜培养；context及主问题局部：条件影响植物再生、完整植株终点表明一定潜能，不把少根直接归于缺根基因。；e2-analysis/exposures：context及主问题局部：条件影响植物再生、完整植株终点表明一定潜能，不把少根直接归于缺根基因。；e2-conclusion/exposures：context及主问题局部：条件影响植物再生、完整植株终点表明一定潜能，不把少根直接归于缺根基因。"
+            },
+            {
+              "question_id": "BIO-TECH-0013-APPLY",
+              "knowledge_id": "BIO-TECH-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/1/checks/1：是否混淆供核细胞与核移植重构细胞；context局部：核供体与卵母细胞重构体系的来源/能力不同，未给所有供者贡献。；e2-conclusion/exposures：context局部：核供体和受体卵细胞作用不同，不把核潜能与原细胞自主发育混同。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0034-APPLY",
+            "Q-BIO-CELL-0034-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0034-APPLY",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0034-T01",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0034-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0034-APPLY",
+              "knowledge_id": "BIO-CELL-0034",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0035": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-CELL-0035-T01",
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：单纯减少分裂且没有死亡/流出不能造成下降；本题机制或关键边界已讲解。；/pitfalls/1：总数下降不唯一说明死亡，更不唯一说明凋亡。；易错/回顾提供本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：不同细胞产生时间；本题机制或关键边界已讲解。；/pitfalls/2：组织中有新生细胞不否定个体老化，个体年龄不等于细胞年龄。；易错/回顾提供本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：分裂减慢、死亡增加；数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。；/pitfalls/1：总数下降不唯一说明死亡；数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：分裂减慢、死亡增加；数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。；/pitfalls/1：总数下降不唯一说明死亡；数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0035-APPLY",
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "Q-BIO-CELL-0035-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。先核相对对照还是绝对下降：前者可由分裂减慢造成；后者需清除/流出超过补充。还要补死亡类型、分裂与去向证据，不能仅凭数量确定凋亡。；完整原题与解答已展示。；e1-question/exposures：题给摘要和示意，完整题目含context需保留。；e1-analysis/exposures：本题分析/结论。；e1-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：增加与死亡清除并行的收支机制局部，未解释个体/细胞年龄。；e1-conclusion/exposures：增加与死亡清除并行的收支机制局部，未解释个体/细胞年龄。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：不能。先核相对对照还是绝对下降：前者可由分裂减慢造成；后者需清除/流出超过补充。还要补死亡类型、分裂与去向证据，不能仅凭数量确定凋亡。；数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。；/examples/0/steps/1：分裂受抑、死亡、脱落；数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。；e1-analysis/exposures：数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。；e1-conclusion/exposures：数量下降可有死亡/分裂/去向多原因，不能直接称杀伤，未给正常对照完整选择性评价。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：不能。先核相对对照还是绝对下降：前者可由分裂减慢造成；后者需清除/流出超过补充。还要补死亡类型、分裂与去向证据，不能仅凭数量确定凋亡。；数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。；/examples/0/steps/1：分裂受抑、死亡、脱落；数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。；e1-analysis/exposures：数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。；e1-conclusion/exposures：数量与死亡/增殖分离的局部，未给两组身份与等暴露完整要求。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0035-T01",
+            "BIO-CELL-0035-APPLY",
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不矛盾。组织更新可同时清除和补充细胞；细胞产生时间、寿命与功能不同，个体年龄不等于每个细胞年龄。；完整原题与解答已展示。；e2-question/exposures：题给摘要和示意，完整题目含context需保留。；e2-analysis/exposures：本题分析/结论。；e2-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：增殖与清除均可改变数量的局部，不确定死亡类型。；e2-conclusion/exposures：增殖与清除均可改变数量的局部，不确定死亡类型。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：重复组织图提供数量变化需区分补充与清除的局部机制，不给选择性对照完整要求。；e2-conclusion/exposures：重复组织图提供数量变化需区分补充与清除的局部机制，不给选择性对照完整要求。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：重复组织图提供数量变化需区分补充与清除的局部机制，不给选择性对照完整要求。；e2-conclusion/exposures：重复组织图提供数量变化需区分补充与清除的局部机制，不给选择性对照完整要求。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-CELL-0035-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0035-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0036": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-TECH-0012-T01",
+            "BIO-GENE-0024-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：只对癌细胞有效；本题机制或关键边界已讲解。；/pitfalls/1：数量下降不等于杀伤，更不等于只杀伤癌细胞。；易错/回顾提供本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：两组都减少本身不支持；本题机制或关键边界已讲解。；/recap/1：计数→存活与增殖→正常对照与等暴露→限定选择性结论。；易错/回顾提供本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：数量下降可能来自死亡；分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；/pitfalls/1：数量下降不等于杀伤；分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0012-T01",
+              "knowledge_id": "BIO-TECH-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：分裂快或不贴壁；单一不贴壁/增殖表现不足以证明癌变，直接局部边界。；/pitfalls/2：分裂快或不贴壁；单一不贴壁/增殖表现不足以证明癌变，直接局部边界。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：补回后变慢；context局部：缺失与补回加强相关基因/蛋白对表型的因果支持，不解色素酶或RNA层次全部机制。；/recap/0：缺失/补回支持条件内调控作用；context局部：缺失与补回加强相关基因/蛋白对表型的因果支持，不解色素酶或RNA层次全部机制。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0036-APPLY",
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "BIO-GENE-0024-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。相对对照较少可来自分裂减慢，绝对下降则需清除/流出超过补充；均不能只凭数量确定死亡机制。还须比较正常细胞、等暴露和剂量反应，评价是否具有选择性。；完整原题与解答已展示。；e1-question/exposures：题给摘要和示意，完整题目含context需保留。；e1-analysis/exposures：本题分析/结论。；e1-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：两题共用数量、存活/增殖和选择性对照的关键局部。；e1-conclusion/exposures：两题共用数量、存活/增殖和选择性对照的关键局部。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：不自动改成细胞死亡；分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；e1-analysis/exposures：分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；e1-conclusion/exposures：重复右图仍要求分别核存活与分裂，局部提示数量不直接确定死亡机制。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：context局部：缺失与补回加强相关基因/蛋白对表型的因果支持，不解色素酶或RNA层次全部机制。；e1-conclusion/exposures：context局部：缺失与补回加强相关基因/蛋白对表型的因果支持，不解色素酶或RNA层次全部机制。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0036-T01",
+            "BIO-CELL-0035-APPLY",
+            "BIO-GENE-0024-APPLY",
+            "BIO-CELL-0036-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：需核两组身份、下降参照、正常对照、等剂量时长及存活/增殖指标。绝对下降须有损失超过补充；相对对照较少可由分裂慢造成。两组都少不支持只对癌细胞有效，也不能唯一定位死亡机制。；完整原题与解答已展示。；e2-question/exposures：题给摘要和示意，完整题目含context需保留。；e2-analysis/exposures：本题分析/结论。；e2-conclusion/exposures：本题分析/结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：两题共用数量、存活/增殖和选择性对照的关键局部。；e2-conclusion/exposures：两题共用数量、存活/增殖和选择性对照的关键局部。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：需核两组身份、下降参照、正常对照、等剂量时长及存活/增殖指标。绝对下降须有损失超过补充；相对对照较少可由分裂慢造成。两组都少不支持只对癌细胞有效，也不能唯一定位死亡机制。；分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；/examples/1/steps/2：检测存活/死亡和增殖；分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；e2-analysis/exposures：分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。；e2-conclusion/exposures：分裂受抑和死亡不同，为不能只凭数量判凋亡提供关键局部。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：救援实验加强局部因果；context局部：缺失与补回加强相关基因/蛋白对表型的因果支持，不解色素酶或RNA层次全部机制。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "BIO-CELL-0035-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "旧源例补回增殖抑制蛋白后分裂减慢，局部说明数量变化不等于确认死亡方式。"
+            }
+          ]
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0036-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

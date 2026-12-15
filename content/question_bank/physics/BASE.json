@@ -1,0 +1,89 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "BASE",
+  "module_name": "基础与建模",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-PHY-BASE-ORIG01",
+      "knowledge_id": "PHY-BASE-0004",
+      "chapter": "基础与建模",
+      "section": "数学工具",
+      "subject": "physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（福建平潭海上风电巡检情境）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "图象法",
+        "平潭风电",
+        "多思少算",
+        "一题多解"
+      ],
+      "stem": "在福建平潭海上风电场巡检中，垂直起降巡检无人机在平直海面沿水平直线加速返航。其速度随时间变化的 $v-t$ 图象为一条过原点倾斜向上的直线，当速度达到 $v_m = 24\\text{ m/s}$ 时关闭动力，无人机在海风恒定水平阻力作用下做匀减速直线运动，再经过 $t_2 = 8\\text{ s}$ 速度减为零。已知无人机全程运动的总位移为 $x_{\\text{总}} = 240\\text{ m}$。则无人机前段加速运动的时间 $t_1$ 以及加速段的加速度大小分别为（　　）",
+      "options": [
+        "$t_1 = 12\\text{ s},\\quad a_1 = 2.0\\text{ m/s}^2$",
+        "$t_1 = 10\\text{ s},\\quad a_1 = 2.4\\text{ m/s}^2$",
+        "$t_1 = 8\\text{ s},\\quad a_1 = 3.0\\text{ m/s}^2$",
+        "$t_1 = 15\\text{ s},\\quad a_1 = 1.6\\text{ m/s}^2$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "在 $v-t$ 图象中，速度图线与时间轴包围的几何面积即为物体的位移。整个加速与减速过程包围的图形为一个三角形，底为 $t_1 + t_2$，高为 $v_m$。",
+        "pitfall": "若分别对加速和减速列繁琐公式联立求解，极易增加计算时间并产生代数化简笔误。"
+      },
+      "analysis": [
+        "第一步（利用 $v-t$ 图象面积多思少算）：全过程的 $v-t$ 图线为先升后降的三角形，三角形的底边为总时间 $T = t_1 + t_2$，高为最大速度 $v_m = 24\\text{ m/s}$。图象面积等于总位移：$x_{\\text{总}} = \\frac{1}{2} (t_1 + t_2) v_m$。",
+        "第二步（计算时间与加速度）：代入已知数值 $240 = \\frac{1}{2} (t_1 + 8) \\times 24$，解得 $t_1 + 8 = 20$，即加速时间 $t_1 = 12\\text{ s}$。加速阶段由静止加速到 $v_m$，加速度大小 $a_1 = \\frac{v_m}{t_1} = \\frac{24}{12} = 2.0\\text{ m/s}^2$。故选项 A 正确。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：v-t 图象几何面积法（多思少算推荐）",
+          "steps": [
+            "识别 $v-t$ 图象构型为三角形，面积公式 $x = \\frac{1}{2} \\times \\text{底} \\times \\text{高}$；",
+            "列方程 $240 = \\frac{1}{2} (t_1 + 8) \\times 24$，心算可得 $t_1 + 8 = 20 \\implies t_1 = 12\\text{ s}$；",
+            "由斜率得 $a_1 = \\frac{24}{12} = 2.0\\text{ m/s}^2$。"
+          ],
+          "advantage": "无需列繁杂多步代数联立方程，3 行代数心算定解。"
+        },
+        {
+          "name": "解法二：平均速度分段代数法（通用通法）",
+          "steps": [
+            "匀加速与匀减速的平均速度均等于 $\\frac{v_m}{2} = 12\\text{ m/s}$；",
+            "减速段位移 $x_2 = \\bar{v} t_2 = 12 \\times 8 = 96\\text{ m}$；",
+            "加速段位移 $x_1 = 240 - 96 = 144\\text{ m}$；",
+            "由 $x_1 = \\bar{v} t_1$ 得 $t_1 = \\frac{144}{12} = 12\\text{ s}$，$a_1 = \\frac{v_m^2}{2x_1} = 2.0\\text{ m/s}^2$。"
+          ],
+          "advantage": "基于平均速度概念分段求值，物理逻辑清晰自洽。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "secondary_ids": [
+        "PHY-BASE-0001",
+        "PHY-BASE-0002"
+      ],
+      "tag_version": "v2"
+    }
+  ]
+}

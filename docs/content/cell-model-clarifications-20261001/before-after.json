@@ -1,0 +1,1027 @@
+{
+  "packet_version": "CELL-model-condition-review-20261001-v1",
+  "baseline_commit": "00659f3ddb20a2b82134bb8d5be4b46a2df1e708",
+  "frozen_date": "2026-10-01",
+  "review_status": "AUTHOR_TECHNICAL_REEVALUATION_AWAITING_INDEPENDENT_REVIEW",
+  "human_reviewed": false,
+  "scope": "Six existing CELL model/wording clarifications only. No new questions, raw package edits, ID changes, score/history rewrites, or publication.",
+  "author_audit_input_sha256": {
+    "PROPOSED_CHANGES.md": "761f443d8545ca0bc28c82894adfb6b0d650b68fabb6e73f7984d40c967ecc14",
+    "biology_CELL_reviews.json": "263d4170e826d86fe3f5c24e11a51803030aa4ca2ddd9fb493f93e56c3d2412b",
+    "proposed_changes.json": "4317fa2939108fb908f5e6cb41035ee1567a84f711d227e47d115f5d93197cf6",
+    "manifest.json": "56b9e2f0639b31cdee0c84df44a922a86389989996f6975edc8464e10eb69430"
+  },
+  "raw_package_sha256": "693510889b06538bca73e5e445e4bc7fcad31e9dd594c28767b612e7f0ea33f9",
+  "baseline_biology_js_sha256": "6607264ceb9d185b76ba62f1ed084108e5d7ba937a853c6c528e736d1108a6c1",
+  "candidate_biology_js_sha256": "85c70f49b8c1be291282b226d82556003316489da4878033029eb786b578b2d9",
+  "counts": {
+    "cards": 168,
+    "questions": 336,
+    "changed_cards": 6,
+    "changed_source_examples": 5,
+    "changed_lesson_example_mirrors": 3,
+    "changed_derived_question_or_context_entries": 6,
+    "source_text_fields_changed": 7
+  },
+  "answer_exception_for_independent_review": {
+    "id": "CELL-M05",
+    "question_id": "Q-BIO-CELL-0029-T01",
+    "scope": "Only the explanation and explicit model boundary change. The original conditional increase conclusion remains. All example analyses and every other question answer are byte-identical.",
+    "source_ids": [
+      "CELL-R03"
+    ]
+  },
+  "sources": [
+    {
+      "id": "CELL-R01",
+      "title": "Jensen et al. (1967), Sulfhydryl groups and estradiol-receptor interaction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6061892/",
+      "type": "primary_research_abstract",
+      "checked_scope": "PubMed检索结果中的原作者摘要报告胞内上清与核提取物中的雌二醇—受体复合物。用于说明不能把所有激素默认成细胞膜受体型；不据此断言受体排查可唯一定位故障。",
+      "access": "Read indexed original abstract; direct page open failed.",
+      "checked_date": "2026-10-01"
+    },
+    {
+      "id": "CELL-R02",
+      "title": "Sacktor and Beck (1977), Na+-electrochemical potential-mediated transport of D-glucose in renal brush border membrane vesicles",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/616356/",
+      "type": "primary_experimental_abstract",
+      "checked_scope": "原作者摘要报告Na+电化学梯度可支持D-葡萄糖逆梯度摄取。用于提供题给耦联机制的实验依据；抑泵后的延迟是题设中梯度可暂存的模型推论，不宣称该论文测得题设延迟。",
+      "access": "Read PubMed abstract.",
+      "checked_date": "2026-10-01"
+    },
+    {
+      "id": "CELL-R03",
+      "title": "Gauthier et al. (2018), Measurement of Gross Photosynthesis, Respiration in the Light, and Mesophyll Conductance Using H2 18O Labeling",
+      "url": "https://academic.oup.com/plphys/article/177/1/62/6117149",
+      "doi": "10.1104/pp.16.00741",
+      "type": "primary_research_full_text",
+      "checked_scope": "原研究用H2 18O追踪叶片光合放氧；比较了菜豆光下和暗处呼吸，关系随氧条件而异。只支持氧示踪需明确元素及光下/暗处呼吸不可无条件互代；未以该研究声称普遍温度响应、固定折算系数或复现1941历史对照。",
+      "access": "Read abstract, results on respiration, discussion and methods for leaf water labeling.",
+      "checked_date": "2026-10-01"
+    },
+    {
+      "id": "CELL-R04",
+      "title": "Toth et al. (2001), Recovery of (13)CO(2) from infused [1-(13)C]leucine and [1,2-(13)C(2)]leucine in healthy humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11440898/",
+      "doi": "10.1152/ajpendo.2001.281.2.E233",
+      "type": "primary_research_abstract",
+      "checked_scope": "原作者摘要说明亮氨酸不同碳位经不同代谢步骤后可在呼出CO2中被检测；标记碳也可滞留其他化合物。用于支持限定碳标记和终点标记不能定位直接反应场所，不用于健康建议或所有氨基酸的定量外推。",
+      "access": "Read PubMed abstract.",
+      "checked_date": "2026-10-01"
+    }
+  ],
+  "changes": [
+    {
+      "id": "CELL-M01",
+      "card_id": "BIO-CELL-0011",
+      "slot": "EX2",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要：膜制剂完整脂双层不包含激素类别或下游体系是否可测的保证。补充膜受体型激素及可用下游体系后，检查受体/膜蛋白才是与题给模型相符的优先候选。保留“仍需排查”的原答案，不把候选原因说成已证实唯一原因。",
+      "primary_reference_ids": [
+        "CELL-R01"
+      ],
+      "source_fields": [
+        {
+          "path": "examples[1].zh",
+          "original_value": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？",
+          "replacement_value": "已知某激素通过细胞膜受体起效。在下游信号检测体系正常的条件下，某膜制剂保留完整脂双层却不能响应该激素，哪类缺失或失活最值得优先检验？"
+        }
+      ],
+      "question_id": "BIO-CELL-0011-APPLY",
+      "reference_answer_changed": false,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "BIO-CELL-0011-APPLY",
+        "knowledge_id": "BIO-CELL-0011",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？",
+        "context": "同课基础情境：融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+        "answer": "检验受体及相关膜蛋白是否缺失或失活。双层完整只能说明基本屏障仍在，不能保证信号识别系统完整，仍需结合后续通路排查。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "BIO-CELL-0011-APPLY",
+        "knowledge_id": "BIO-CELL-0011",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "已知某激素通过细胞膜受体起效。在下游信号检测体系正常的条件下，某膜制剂保留完整脂双层却不能响应该激素，哪类缺失或失活最值得优先检验？",
+        "context": "同课基础情境：融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+        "answer": "检验受体及相关膜蛋白是否缺失或失活。双层完整只能说明基本屏障仍在，不能保证信号识别系统完整，仍需结合后续通路排查。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M01",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "并非所有激素均通过膜受体起效；膜制剂缺失下游系统也可无响应。题目必须先限定膜受体型激素及可用检测系统，才能把膜受体列作有依据的优先检查。",
+          "previous_values": {
+            "examples[1].zh": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？"
+          },
+          "corrected_values": {
+            "examples[1].zh": "已知某激素通过细胞膜受体起效。在下游信号检测体系正常的条件下，某膜制剂保留完整脂双层却不能响应该激素，哪类缺失或失活最值得优先检验？"
+          },
+          "reference_answer_changed": false,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://pubmed.ncbi.nlm.nih.gov/6061892/"
+          ],
+          "human_reviewed": false,
+          "previous_prompt": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？",
+          "previous_context": "同课基础情境：融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+          "answers_changed": false
+        }
+      },
+      "question_before_sha256": "9e6a29bb9163cae3410d8b40d65e2b362e1e8d3b2424b1db69636ecb395ca620",
+      "question_after_sha256": "b926934e8af64f5c80404f5cf05a072cfe08482b2909d0d5d82d331d3e6f041d",
+      "card_before_sha256": "0d2623a305ffeed1413145e675dc42fee12cabd7a0cf8e5d088904bceb2f9632",
+      "card_after_sha256": "200229951fe379e05cb1bb20887194907ffed8814f89cef71fa176ae2aa5db82",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Membrane structure and properties: worked example 1",
+          "zh": "融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+          "analysis": "膜上被标记成分能发生移动且该过程受温度影响，支持一定流动性；不能由此直接证明所有物质都可自由通过膜，也不能证明每一种膜蛋白都可同样移动。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Membrane structure and properties: worked example 1",
+          "zh": "融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+          "analysis": "膜上被标记成分能发生移动且该过程受温度影响，支持一定流动性；不能由此直接证明所有物质都可自由通过膜，也不能证明每一种膜蛋白都可同样移动。"
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Membrane structure and properties: worked example 1",
+          "zh": "融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+          "analysis": "膜上被标记成分能发生移动且该过程受温度影响，支持一定流动性；不能由此直接证明所有物质都可自由通过膜，也不能证明每一种膜蛋白都可同样移动。"
+        },
+        {
+          "en": "Membrane structure and properties: worked example 2",
+          "zh": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？",
+          "analysis": "检验受体及相关膜蛋白是否缺失或失活。双层完整只能说明基本屏障仍在，不能保证信号识别系统完整，仍需结合后续通路排查。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Membrane structure and properties: worked example 1",
+          "zh": "融合细胞表面两种荧光由分区分布变为混合，降低温度后混合变慢，可得何结论？",
+          "analysis": "膜上被标记成分能发生移动且该过程受温度影响，支持一定流动性；不能由此直接证明所有物质都可自由通过膜，也不能证明每一种膜蛋白都可同样移动。"
+        },
+        {
+          "en": "Membrane structure and properties: worked example 2",
+          "zh": "已知某激素通过细胞膜受体起效。在下游信号检测体系正常的条件下，某膜制剂保留完整脂双层却不能响应该激素，哪类缺失或失活最值得优先检验？",
+          "analysis": "检验受体及相关膜蛋白是否缺失或失活。双层完整只能说明基本屏障仍在，不能保证信号识别系统完整，仍需结合后续通路排查。",
+          "content_revision": {
+            "id": "CELL-M01",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "并非所有激素均通过膜受体起效；膜制剂缺失下游系统也可无响应。题目必须先限定膜受体型激素及可用检测系统，才能把膜受体列作有依据的优先检查。",
+            "previous_values": {
+              "examples[1].zh": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？"
+            },
+            "corrected_values": {
+              "examples[1].zh": "已知某激素通过细胞膜受体起效。在下游信号检测体系正常的条件下，某膜制剂保留完整脂双层却不能响应该激素，哪类缺失或失活最值得优先检验？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://pubmed.ncbi.nlm.nih.gov/6061892/"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "某膜制剂保留完整脂双层却不能响应激素，哪类缺失最值得优先检验？",
+            "answers_changed": false
+          }
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0011-T01：某药物抑制膜脂运动后胞吞下降，但小分子运输仍部分存在，这是否矛盾？",
+        "判分依据：不矛盾。胞吞需膜形变和囊泡形成，对流动性敏感；不同小分子可经扩散或尚能发挥功能的蛋白运输。两种功能对膜结构变化的依赖程度不完全相同。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0011-T01：某药物抑制膜脂运动后胞吞下降，但小分子运输仍部分存在，这是否矛盾？",
+        "判分依据：不矛盾。胞吞需膜形变和囊泡形成，对流动性敏感；不同小分子可经扩散或尚能发挥功能的蛋白运输。两种功能对膜结构变化的依赖程度不完全相同。"
+      ]
+    },
+    {
+      "id": "CELL-M02",
+      "card_id": "BIO-CELL-0016",
+      "slot": "EX1",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要：原卡已提示二级主动运输须由题干提供机制，原例题却只给抑制钠泵与延迟。存在其他间接机制，不能由现象本身唯一推出Na+—葡萄糖耦联。新题干明确Na+顺电化学梯度、葡萄糖逆浓度差及同向转运；原延迟解释随之有据，答案逐字保留。",
+      "primary_reference_ids": [
+        "CELL-R02"
+      ],
+      "source_fields": [
+        {
+          "path": "examples[0].zh",
+          "original_value": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+          "replacement_value": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？"
+        }
+      ],
+      "question_id": "BIO-CELL-0016-APPLY",
+      "reference_answer_changed": false,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "BIO-CELL-0016-APPLY",
+        "knowledge_id": "BIO-CELL-0016",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "阻断囊泡融合导致胞内分泌蛋白累积但细胞外减少，说明跨膜方式是什么？",
+        "context": "同课基础情境：抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+        "answer": "支持胞吐依赖囊泡与细胞膜融合。蛋白质积累说明合成与释放可分离，不能将分泌减少等同于蛋白质合成停止。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "BIO-CELL-0016-APPLY",
+        "knowledge_id": "BIO-CELL-0016",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "阻断囊泡融合导致胞内分泌蛋白累积但细胞外减少，说明跨膜方式是什么？",
+        "context": "同课基础情境：已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？",
+        "answer": "支持胞吐依赖囊泡与细胞膜融合。蛋白质积累说明合成与释放可分离，不能将分泌减少等同于蛋白质合成停止。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M02",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "原题没有交代葡萄糖由钠梯度耦联摄取，原答案却直接认定逆梯度共转运。明确题给机制后，延迟才能按梯度尚存推导。",
+          "previous_values": {
+            "examples[0].zh": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？"
+          },
+          "corrected_values": {
+            "examples[0].zh": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？"
+          },
+          "reference_answer_changed": false,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://pubmed.ncbi.nlm.nih.gov/616356/"
+          ],
+          "human_reviewed": false,
+          "previous_prompt": "阻断囊泡融合导致胞内分泌蛋白累积但细胞外减少，说明跨膜方式是什么？",
+          "previous_context": "同课基础情境：抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+          "answers_changed": false
+        }
+      },
+      "question_before_sha256": "7d8e071a297afcbc31f60ec13d3fff5834f9ef3466d92915b60528aabfcc94d5",
+      "question_after_sha256": "711f6c68b609c0e679f8a4f404364cdea1a7e2c6976229fd1aa07032bbb551a0",
+      "card_before_sha256": "156a71d43a9aa936fdecbe6343d8451b454c2e34532ae6585b6613d034976e23",
+      "card_after_sha256": "ef6a08f8a73c7cb184004b0d1517ecce3d44393de166e93764e43f98707e678c",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Active transport and vesicular transport: worked example 1",
+          "zh": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+          "analysis": "原有钠梯度短时间仍可驱动协同运输；随着梯度耗散，葡萄糖逆梯度摄取下降。不能因早期不变就断言整个过程与能量无关。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Active transport and vesicular transport: worked example 1",
+          "zh": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？",
+          "analysis": "原有钠梯度短时间仍可驱动协同运输；随着梯度耗散，葡萄糖逆梯度摄取下降。不能因早期不变就断言整个过程与能量无关。",
+          "content_revision": {
+            "id": "CELL-M02",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "原题没有交代葡萄糖由钠梯度耦联摄取，原答案却直接认定逆梯度共转运。明确题给机制后，延迟才能按梯度尚存推导。",
+            "previous_values": {
+              "examples[0].zh": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://pubmed.ncbi.nlm.nih.gov/616356/"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+            "answers_changed": false
+          }
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Active transport and vesicular transport: worked example 1",
+          "zh": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+          "analysis": "原有钠梯度短时间仍可驱动协同运输；随着梯度耗散，葡萄糖逆梯度摄取下降。不能因早期不变就断言整个过程与能量无关。"
+        },
+        {
+          "en": "Active transport and vesicular transport: worked example 2",
+          "zh": "阻断囊泡融合导致胞内分泌蛋白累积但细胞外减少，说明跨膜方式是什么？",
+          "analysis": "支持胞吐依赖囊泡与细胞膜融合。蛋白质积累说明合成与释放可分离，不能将分泌减少等同于蛋白质合成停止。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Active transport and vesicular transport: worked example 1",
+          "zh": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？",
+          "analysis": "原有钠梯度短时间仍可驱动协同运输；随着梯度耗散，葡萄糖逆梯度摄取下降。不能因早期不变就断言整个过程与能量无关。",
+          "content_revision": {
+            "id": "CELL-M02",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "原题没有交代葡萄糖由钠梯度耦联摄取，原答案却直接认定逆梯度共转运。明确题给机制后，延迟才能按梯度尚存推导。",
+            "previous_values": {
+              "examples[0].zh": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "已知某细胞利用Na+顺电化学梯度内流的能量，通过同向转运蛋白逆浓度差摄取葡萄糖。抑制维持该Na+梯度的钠泵后，葡萄糖摄取先正常、随后下降，如何解释这一延迟？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://pubmed.ncbi.nlm.nih.gov/616356/"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "抑制某钠泵后葡萄糖摄取先正常、随后下降，如何解释延迟？",
+            "answers_changed": false
+          }
+        },
+        {
+          "en": "Active transport and vesicular transport: worked example 2",
+          "zh": "阻断囊泡融合导致胞内分泌蛋白累积但细胞外减少，说明跨膜方式是什么？",
+          "analysis": "支持胞吐依赖囊泡与细胞膜融合。蛋白质积累说明合成与释放可分离，不能将分泌减少等同于蛋白质合成停止。"
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0016-T01：人工膜上某蛋白只有在膜外钠浓度较高时才能逆浓度差转运葡萄糖，体系没有ATP。能否称其完全不需要能量？",
+        "判分依据：不能。能量来自预先建立的钠电化学梯度；没有直接加入ATP不等于没有能量来源，梯度耗尽后运输不能持续逆梯度进行。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0016-T01：人工膜上某蛋白只有在膜外钠浓度较高时才能逆浓度差转运葡萄糖，体系没有ATP。能否称其完全不需要能量？",
+        "判分依据：不能。能量来自预先建立的钠电化学梯度；没有直接加入ATP不等于没有能量来源，梯度耗尽后运输不能持续逆梯度进行。"
+      ]
+    },
+    {
+      "id": "CELL-M03",
+      "card_id": "BIO-CELL-0019",
+      "slot": "EX1",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要但属于语义消歧，不是10→20算错。“加入双倍酶”可能指再加入原量的2倍，也可能指使最终总量达到2倍。以体系体积固定、最终有效酶浓度2倍、初始速率平台消除分母与终点歧义。教学模型Vmax=kcat[E]中，kcat不变时2E对应2Vmax；再加2E才会成为3E。外部文献不是判定该汉语歧义的必要证据。",
+      "primary_reference_ids": [],
+      "source_fields": [
+        {
+          "path": "examples[0].zh",
+          "original_value": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+          "replacement_value": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？"
+        }
+      ],
+      "question_id": "BIO-CELL-0019-APPLY",
+      "reference_answer_changed": false,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "BIO-CELL-0019-APPLY",
+        "knowledge_id": "BIO-CELL-0019",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "研究温度时先将酶和底物混合，再分别放入不同温度水浴，主要问题是什么？",
+        "context": "同课基础情境：底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+        "answer": "在到达目标温度前反应已发生，且各组升降温过程不同，测得产物包含不受控阶段。应分别预平衡后混合，保持反应时长及取样停止方法一致。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "BIO-CELL-0019-APPLY",
+        "knowledge_id": "BIO-CELL-0019",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "研究温度时先将酶和底物混合，再分别放入不同温度水浴，主要问题是什么？",
+        "context": "同课基础情境：底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？",
+        "answer": "在到达目标温度前反应已发生，且各组升降温过程不同，测得产物包含不受控阶段。应分别预平衡后混合，保持反应时长及取样停止方法一致。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M03",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "“加入双倍酶”可被理解为在原有量上再加2倍，使总量成为3倍；题目需要规定最终有效酶浓度为原2倍，保持体积等条件。",
+          "previous_values": {
+            "examples[0].zh": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？"
+          },
+          "corrected_values": {
+            "examples[0].zh": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？"
+          },
+          "reference_answer_changed": false,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [],
+          "human_reviewed": false,
+          "previous_prompt": "研究温度时先将酶和底物混合，再分别放入不同温度水浴，主要问题是什么？",
+          "previous_context": "同课基础情境：底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+          "answers_changed": false
+        }
+      },
+      "question_before_sha256": "c0b4559a3f60ee1998b43baeda38623a74c212e0d7deca8e9723807f12f030b8",
+      "question_after_sha256": "ee1356f59d3da4d46edb22107a536bd58a78e1f461c51c9f50681c2a2a20b490",
+      "card_before_sha256": "7c89af10413d813032c9ee16b424ee06aea57fde5899f68c9b2a2c60d6f4fb6b",
+      "card_after_sha256": "df50d32745377ba4fcd01e61b7f456dbca2adfad0e770e1f99094a38695f685a",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 1",
+          "zh": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+          "analysis": "原平台主要受酶数量限制，在底物充足及其他条件不变时增加酶提高最大催化能力；这不表示每个酶分子的催化效率提高了一倍。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 1",
+          "zh": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？",
+          "analysis": "原平台主要受酶数量限制，在底物充足及其他条件不变时增加酶提高最大催化能力；这不表示每个酶分子的催化效率提高了一倍。",
+          "content_revision": {
+            "id": "CELL-M03",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "“加入双倍酶”可被理解为在原有量上再加2倍，使总量成为3倍；题目需要规定最终有效酶浓度为原2倍，保持体积等条件。",
+            "previous_values": {
+              "examples[0].zh": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [],
+            "human_reviewed": false,
+            "previous_prompt": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+            "answers_changed": false
+          }
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 1",
+          "zh": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+          "analysis": "原平台主要受酶数量限制，在底物充足及其他条件不变时增加酶提高最大催化能力；这不表示每个酶分子的催化效率提高了一倍。"
+        },
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 2",
+          "zh": "研究温度时先将酶和底物混合，再分别放入不同温度水浴，主要问题是什么？",
+          "analysis": "在到达目标温度前反应已发生，且各组升降温过程不同，测得产物包含不受控阶段。应分别预平衡后混合，保持反应时长及取样停止方法一致。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 1",
+          "zh": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？",
+          "analysis": "原平台主要受酶数量限制，在底物充足及其他条件不变时增加酶提高最大催化能力；这不表示每个酶分子的催化效率提高了一倍。",
+          "content_revision": {
+            "id": "CELL-M03",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "“加入双倍酶”可被理解为在原有量上再加2倍，使总量成为3倍；题目需要规定最终有效酶浓度为原2倍，保持体积等条件。",
+            "previous_values": {
+              "examples[0].zh": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "底物浓度增大后，初始反应速率的平台约为10单位。在保持体系体积及其他条件不变的情况下，将有效酶浓度增至原来的2倍，速率平台约为20单位。这支持何种解释？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [],
+            "human_reviewed": false,
+            "previous_prompt": "底物浓度增大后速率平台为10单位，加入双倍酶后平台约20单位，支持何解释？",
+            "answers_changed": false
+          }
+        },
+        {
+          "en": "Enzyme kinetics temperature and pH: worked example 2",
+          "zh": "研究温度时先将酶和底物混合，再分别放入不同温度水浴，主要问题是什么？",
+          "analysis": "在到达目标温度前反应已发生，且各组升降温过程不同，测得产物包含不受控阶段。应分别预平衡后混合，保持反应时长及取样停止方法一致。"
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0019-T01：低温组和高温组反应都慢，转回同一适温后只有低温组恢复。如何解释，并指出结论的限定？",
+        "判分依据：低温主要降低反应速率而未不可逆破坏酶，高温可能导致结构损伤；结论限于该酶、处理温度和时长，不能外推所有酶在任何高温下都不可恢复。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0019-T01：低温组和高温组反应都慢，转回同一适温后只有低温组恢复。如何解释，并指出结论的限定？",
+        "判分依据：低温主要降低反应速率而未不可逆破坏酶，高温可能导致结构损伤；结论限于该酶、处理温度和时长，不能外推所有酶在任何高温下都不可恢复。"
+      ]
+    },
+    {
+      "id": "CELL-M04",
+      "card_id": "BIO-CELL-0025",
+      "slot": "EX1",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要：水和CO2都需明确追踪同一种元素，才是在比较氧原子的来源。若CO2只标记碳，其未出现在O2中不能区分O2的氧来自水还是CO2。新题干将两组均明确为18O示踪；保留短时条件与原解析的标记位置/交换边界。它是题给教学对照，不声称原样复现某篇历史实验。",
+      "primary_reference_ids": [
+        "CELL-R03"
+      ],
+      "source_fields": [
+        {
+          "path": "examples[0].zh",
+          "original_value": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+          "replacement_value": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？"
+        }
+      ],
+      "question_id": "BIO-CELL-0025-APPLY",
+      "reference_answer_changed": false,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "BIO-CELL-0025-APPLY",
+        "knowledge_id": "BIO-CELL-0025",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "某物质使类囊体膜质子梯度消散，碳同化速率下降，如何建立因果链？",
+        "context": "同课基础情境：相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+        "answer": "梯度减弱使ATP合成受限，碳还原与再生等需ATP的过程受阻，进而降低碳同化。还应检测NADPH及膜损伤，避免认定该物质只影响一个环节。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "BIO-CELL-0025-APPLY",
+        "knowledge_id": "BIO-CELL-0025",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "某物质使类囊体膜质子梯度消散，碳同化速率下降，如何建立因果链？",
+        "context": "同课基础情境：用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？",
+        "answer": "梯度减弱使ATP合成受限，碳还原与再生等需ATP的过程受阻，进而降低碳同化。还应检测NADPH及膜损伤，避免认定该物质只影响一个环节。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M04",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "“标记二氧化碳”常指碳标记；若比较的是氧的来源，必须明确两组都标记氧元素，才能构成相应追踪对照。",
+          "previous_values": {
+            "examples[0].zh": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？"
+          },
+          "corrected_values": {
+            "examples[0].zh": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？"
+          },
+          "reference_answer_changed": false,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://academic.oup.com/plphys/article/177/1/62/6117149"
+          ],
+          "human_reviewed": false,
+          "previous_prompt": "某物质使类囊体膜质子梯度消散，碳同化速率下降，如何建立因果链？",
+          "previous_context": "同课基础情境：相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+          "answers_changed": false
+        }
+      },
+      "question_before_sha256": "90826e5b9ce65db3cd45ff6baa47485765e4bcc090bfbd672c9fc471e46c7ac2",
+      "question_after_sha256": "5d5c78c8a881af6f1a07c91dbc7cb0b036be0b21e09f75cb808c64428d25b248",
+      "card_before_sha256": "950822c4d26baa783495fc228989f56c95392f273de1fd17e1d2a94d57df83f1",
+      "card_after_sha256": "48e98e26511ca4c72a0ebd553a36f7edfc6b10ad97a0f180b9fc2ba865849686",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Light reactions and photophosphorylation: worked example 1",
+          "zh": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+          "analysis": "支持氧气来源于水。实验需控制同位素标记位置和取样时间，避免长期原子交换造成去向复杂化；不说明二氧化碳对光合作用不重要。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Light reactions and photophosphorylation: worked example 1",
+          "zh": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？",
+          "analysis": "支持氧气来源于水。实验需控制同位素标记位置和取样时间，避免长期原子交换造成去向复杂化；不说明二氧化碳对光合作用不重要。",
+          "content_revision": {
+            "id": "CELL-M04",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "“标记二氧化碳”常指碳标记；若比较的是氧的来源，必须明确两组都标记氧元素，才能构成相应追踪对照。",
+            "previous_values": {
+              "examples[0].zh": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://academic.oup.com/plphys/article/177/1/62/6117149"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+            "answers_changed": false
+          }
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Light reactions and photophosphorylation: worked example 1",
+          "zh": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+          "analysis": "支持氧气来源于水。实验需控制同位素标记位置和取样时间，避免长期原子交换造成去向复杂化；不说明二氧化碳对光合作用不重要。"
+        },
+        {
+          "en": "Light reactions and photophosphorylation: worked example 2",
+          "zh": "某物质使类囊体膜质子梯度消散，碳同化速率下降，如何建立因果链？",
+          "analysis": "梯度减弱使ATP合成受限，碳还原与再生等需ATP的过程受阻，进而降低碳同化。还应检测NADPH及膜损伤，避免认定该物质只影响一个环节。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Light reactions and photophosphorylation: worked example 1",
+          "zh": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？",
+          "analysis": "支持氧气来源于水。实验需控制同位素标记位置和取样时间，避免长期原子交换造成去向复杂化；不说明二氧化碳对光合作用不重要。",
+          "content_revision": {
+            "id": "CELL-M04",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "“标记二氧化碳”常指碳标记；若比较的是氧的来源，必须明确两组都标记氧元素，才能构成相应追踪对照。",
+            "previous_values": {
+              "examples[0].zh": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？"
+            },
+            "corrected_values": {
+              "examples[0].zh": "用氧同位素¹⁸O示踪：相同光照和其他条件下，一组提供H₂¹⁸O及未标记CO₂，另一组提供C¹⁸O₂及未标记水。短时间内前组释放含¹⁸O的氧气，后组未释放相应标记氧气。这支持什么结论？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://academic.oup.com/plphys/article/177/1/62/6117149"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "相同光照下，标记水组释放标记氧气，标记二氧化碳组短时不释放相应标记氧气，支持什么？",
+            "answers_changed": false
+          }
+        },
+        {
+          "en": "Light reactions and photophosphorylation: worked example 2",
+          "zh": "某物质使类囊体膜质子梯度消散，碳同化速率下降，如何建立因果链？",
+          "analysis": "梯度减弱使ATP合成受限，碳还原与再生等需ATP的过程受阻，进而降低碳同化。还应检测NADPH及膜损伤，避免认定该物质只影响一个环节。"
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0025-T01：分离类囊体在有光和适当电子受体等条件下释放氧气，但未形成糖，能否否定光合作用分阶段模型？",
+        "判分依据：不能。类囊体可进行光反应，而糖的形成还需叶绿体基质中的碳固定与还原等酶系及二氧化碳；单一组分不必完成全过程。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0025-T01：分离类囊体在有光和适当电子受体等条件下释放氧气，但未形成糖，能否否定光合作用分阶段模型？",
+        "判分依据：不能。类囊体可进行光反应，而糖的形成还需叶绿体基质中的碳固定与还原等酶系及二氧化碳；单一组分不必完成全过程。"
+      ]
+    },
+    {
+      "id": "CELL-M05",
+      "card_id": "BIO-CELL-0029",
+      "slot": "T01",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要，且是唯一解析文字修订：补偿条件用的是光下呼吸。原“升高”结论在光下呼吸也升高、补偿附近总光合曲线保持且递增的模型下正确。暗呼吸增加单独不足以知道光下呼吸的变化，故补上近似和不用近似时的信息不足判断。光下呼吸指光照时发生的细胞呼吸，不等同光呼吸(photorespiration)。不修改任何数值，也不将原条件结论标为错误。",
+      "primary_reference_ids": [
+        "CELL-R03"
+      ],
+      "source_fields": [
+        {
+          "path": "testItems[0]",
+          "original_value": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+          "replacement_value": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而补偿点附近的总光合—光强曲线几乎不变。若光下呼吸与暗呼吸随升温的变化可近似看作相同，光补偿点如何变化？若不采用这一近似，现有信息是否足够？"
+        },
+        {
+          "path": "testItems[1]",
+          "original_value": "判分依据：在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。",
+          "replacement_value": "判分依据：在光下呼吸也增加、补偿点附近总光合随光强上升且曲线基本不变的前提下，需要更强光使总光合抵消呼吸，因此光补偿点升高。若只知道暗呼吸增加，却不知道光下呼吸如何变化，现有信息不足以确定补偿点变化；总光合曲线也明显改变时同样需重新比较。"
+        }
+      ],
+      "question_id": "Q-BIO-CELL-0029-T01",
+      "reference_answer_changed": true,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "Q-BIO-CELL-0029-T01",
+        "knowledge_id": "BIO-CELL-0029",
+        "subject": "biology",
+        "type": "open",
+        "stage": "check",
+        "prompt": "升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+        "context": "",
+        "answer": "在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创检测题（开放题自评）",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "Q-BIO-CELL-0029-T01",
+        "knowledge_id": "BIO-CELL-0029",
+        "subject": "biology",
+        "type": "open",
+        "stage": "check",
+        "prompt": "升温后暗呼吸增加，而补偿点附近的总光合—光强曲线几乎不变。若光下呼吸与暗呼吸随升温的变化可近似看作相同，光补偿点如何变化？若不采用这一近似，现有信息是否足够？",
+        "context": "",
+        "answer": "在光下呼吸也增加、补偿点附近总光合随光强上升且曲线基本不变的前提下，需要更强光使总光合抵消呼吸，因此光补偿点升高。若只知道暗呼吸增加，却不知道光下呼吸如何变化，现有信息不足以确定补偿点变化；总光合曲线也明显改变时同样需重新比较。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创检测题（开放题自评）",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M05",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "补偿点取决于光下呼吸；只知暗呼吸升高不保证光下呼吸同样升高。原答案遗漏暗呼吸替代光下呼吸的模型前提。",
+          "previous_values": {
+            "testItems[0]": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+            "testItems[1]": "判分依据：在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。"
+          },
+          "corrected_values": {
+            "testItems[0]": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而补偿点附近的总光合—光强曲线几乎不变。若光下呼吸与暗呼吸随升温的变化可近似看作相同，光补偿点如何变化？若不采用这一近似，现有信息是否足够？",
+            "testItems[1]": "判分依据：在光下呼吸也增加、补偿点附近总光合随光强上升且曲线基本不变的前提下，需要更强光使总光合抵消呼吸，因此光补偿点升高。若只知道暗呼吸增加，却不知道光下呼吸如何变化，现有信息不足以确定补偿点变化；总光合曲线也明显改变时同样需重新比较。"
+          },
+          "reference_answer_changed": true,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://academic.oup.com/plphys/article/177/1/62/6117149"
+          ],
+          "human_reviewed": false,
+          "previous_prompt": "升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+          "previous_context": "",
+          "answers_changed": true
+        },
+        "answer_revision": {
+          "id": "CELL-M05",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "补偿点取决于光下呼吸；只知暗呼吸升高不保证光下呼吸同样升高。原答案遗漏暗呼吸替代光下呼吸的模型前提。",
+          "previous_values": {
+            "testItems[0]": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+            "testItems[1]": "判分依据：在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。"
+          },
+          "corrected_values": {
+            "testItems[0]": "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而补偿点附近的总光合—光强曲线几乎不变。若光下呼吸与暗呼吸随升温的变化可近似看作相同，光补偿点如何变化？若不采用这一近似，现有信息是否足够？",
+            "testItems[1]": "判分依据：在光下呼吸也增加、补偿点附近总光合随光强上升且曲线基本不变的前提下，需要更强光使总光合抵消呼吸，因此光补偿点升高。若只知道暗呼吸增加，却不知道光下呼吸如何变化，现有信息不足以确定补偿点变化；总光合曲线也明显改变时同样需重新比较。"
+          },
+          "reference_answer_changed": true,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://academic.oup.com/plphys/article/177/1/62/6117149"
+          ],
+          "human_reviewed": false,
+          "previous_answer": "在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。",
+          "explanation_changed": true,
+          "judgment_changed": false
+        }
+      },
+      "question_before_sha256": "c61abaa5c565c467ac9474c90e0144565006202d1fee1a41fa7d9747a8796844",
+      "question_after_sha256": "4ba20f1c755b369c768dc28cf75ae2c2a1cbb9384cf88f1471f847eb15fadbfb",
+      "card_before_sha256": "7b7971137cec1f9b7f6291ec74a7967d6a0c0e52ada72d229a94b11a983196c6",
+      "card_after_sha256": "24a536b8d73607b12c95bacb862bdcefb77686b62fc7a2c544f9e4d460b8d487",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 1",
+          "zh": "两叶片暗呼吸相同，低光区总光合斜率甲大于乙，其他条件一致，谁的补偿点更低？",
+          "analysis": "在该低光近似下甲以较小光强即可使总光合等于相同呼吸，补偿点更低。若呼吸不同则需重新比较，不能单凭斜率作普遍判断。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 1",
+          "zh": "两叶片暗呼吸相同，低光区总光合斜率甲大于乙，其他条件一致，谁的补偿点更低？",
+          "analysis": "在该低光近似下甲以较小光强即可使总光合等于相同呼吸，补偿点更低。若呼吸不同则需重新比较，不能单凭斜率作普遍判断。"
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 1",
+          "zh": "两叶片暗呼吸相同，低光区总光合斜率甲大于乙，其他条件一致，谁的补偿点更低？",
+          "analysis": "在该低光近似下甲以较小光强即可使总光合等于相同呼吸，补偿点更低。若呼吸不同则需重新比较，不能单凭斜率作普遍判断。"
+        },
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 2",
+          "zh": "高光下加二氧化碳后净光合增加，加光却无效，能否说二氧化碳是唯一限制？",
+          "analysis": "支持当时碳供应相关限制，但不证明唯一；温度、酶能力等仍可能共同影响。进一步增加碳后也可能出现新的平台和限制因素。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 1",
+          "zh": "两叶片暗呼吸相同，低光区总光合斜率甲大于乙，其他条件一致，谁的补偿点更低？",
+          "analysis": "在该低光近似下甲以较小光强即可使总光合等于相同呼吸，补偿点更低。若呼吸不同则需重新比较，不能单凭斜率作普遍判断。"
+        },
+        {
+          "en": "Compensation points saturation and limiting factors: worked example 2",
+          "zh": "高光下加二氧化碳后净光合增加，加光却无效，能否说二氧化碳是唯一限制？",
+          "analysis": "支持当时碳供应相关限制，但不证明唯一；温度、酶能力等仍可能共同影响。进一步增加碳后也可能出现新的平台和限制因素。"
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而低光条件下总光合曲线几乎不变，光补偿点如何变化？说明前提。",
+        "判分依据：在总光合随光强上升且低光曲线基本不变的前提下，需要更强光使总光合抵消更大呼吸，因此补偿点升高；若光合也明显变化则不能照搬。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0029-T01：升温后暗呼吸增加，而补偿点附近的总光合—光强曲线几乎不变。若光下呼吸与暗呼吸随升温的变化可近似看作相同，光补偿点如何变化？若不采用这一近似，现有信息是否足够？",
+        "判分依据：在光下呼吸也增加、补偿点附近总光合随光强上升且曲线基本不变的前提下，需要更强光使总光合抵消呼吸，因此光补偿点升高。若只知道暗呼吸增加，却不知道光下呼吸如何变化，现有信息不足以确定补偿点变化；总光合曲线也明显改变时同样需重新比较。"
+      ]
+    },
+    {
+      "id": "CELL-M06",
+      "card_id": "BIO-CELL-0030",
+      "slot": "EX2",
+      "classification": "model_condition_clarification",
+      "necessity_assessment": "必要：碳骨架进入代谢/CO2的解释应明确追踪碳原子。如果只笼统标记氨基酸，追踪氧等元素不能直接推出碳骨架去向。明确碳标记后保留“不能断言核糖体直接转化”的原主判断和中间物/时间序列要求；不推断整分子氨基酸出现在CO2中。",
+      "primary_reference_ids": [
+        "CELL-R04"
+      ],
+      "source_fields": [
+        {
+          "path": "examples[1].zh",
+          "original_value": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？",
+          "replacement_value": "给氨基酸的碳原子作同位素标记，随后在二氧化碳中检测到该标记。能否据此说核糖体将氨基酸直接转成二氧化碳？"
+        }
+      ],
+      "question_id": "BIO-CELL-0030-APPLY",
+      "reference_answer_changed": false,
+      "numeric_result_changed": false,
+      "conditional_conclusion_changed": false,
+      "question_before": {
+        "id": "BIO-CELL-0030-APPLY",
+        "knowledge_id": "BIO-CELL-0030",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？",
+        "context": "同课基础情境：同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+        "answer": "不能。氨基酸可能经代谢分解后碳骨架进入呼吸过程；仅终点标记不能定位直接反应场所，需要时间序列和中间物检测。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+      },
+      "question_after": {
+        "id": "BIO-CELL-0030-APPLY",
+        "knowledge_id": "BIO-CELL-0030",
+        "subject": "biology",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "给氨基酸的碳原子作同位素标记，随后在二氧化碳中检测到该标记。能否据此说核糖体将氨基酸直接转成二氧化碳？",
+        "context": "同课基础情境：同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+        "answer": "不能。氨基酸可能经代谢分解后碳骨架进入呼吸过程；仅终点标记不能定位直接反应场所，需要时间序列和中间物检测。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "生物知识库原创例题转练习",
+        "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING",
+        "content_revision": {
+          "id": "CELL-M06",
+          "version": "biology-cell-model-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "kind": "model_condition_clarification",
+          "reason": "原答案解释为氨基酸碳骨架进入呼吸，必须明确标记碳原子；若标记氨基酸中的氧等，不能直接沿用碳骨架结论。",
+          "previous_values": {
+            "examples[1].zh": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？"
+          },
+          "corrected_values": {
+            "examples[1].zh": "给氨基酸的碳原子作同位素标记，随后在二氧化碳中检测到该标记。能否据此说核糖体将氨基酸直接转成二氧化碳？"
+          },
+          "reference_answer_changed": false,
+          "conditional_conclusion_changed": false,
+          "numeric_results_changed": false,
+          "references": [
+            "https://pubmed.ncbi.nlm.nih.gov/11440898/"
+          ],
+          "human_reviewed": false,
+          "previous_prompt": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？",
+          "previous_context": "同课基础情境：同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+          "answers_changed": false
+        }
+      },
+      "question_before_sha256": "b576c9e7002fdaeff3f0b974f9c883f4d44b75ebb762fd242ba2e75572c93839",
+      "question_after_sha256": "1867aa429e7f82776e5bc31dd809461e8774d6929c13973d84562fa361ce559d",
+      "card_before_sha256": "ff86031202410a78e98ec86bd779989544451646a8c3088c977f469c1d2ce1f7",
+      "card_after_sha256": "13daae935b2ba2ba81fbc40b05bdb6a47e2cfbe3aa76249aa74876554110a8c1",
+      "lesson_worked_examples_before": [
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 1",
+          "zh": "同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+          "analysis": "在所有假设成立且材料代谢可比时，耗氧为8，第二装置满足放碳减耗氧等于2，因此放二氧化碳为10。不能将2直接当作放碳量。"
+        }
+      ],
+      "lesson_worked_examples_after": [
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 1",
+          "zh": "同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+          "analysis": "在所有假设成立且材料代谢可比时，耗氧为8，第二装置满足放碳减耗氧等于2，因此放二氧化碳为10。不能将2直接当作放碳量。"
+        }
+      ],
+      "source_examples_before": [
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 1",
+          "zh": "同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+          "analysis": "在所有假设成立且材料代谢可比时，耗氧为8，第二装置满足放碳减耗氧等于2，因此放二氧化碳为10。不能将2直接当作放碳量。"
+        },
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 2",
+          "zh": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？",
+          "analysis": "不能。氨基酸可能经代谢分解后碳骨架进入呼吸过程；仅终点标记不能定位直接反应场所，需要时间序列和中间物检测。"
+        }
+      ],
+      "source_examples_after": [
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 1",
+          "zh": "同样材料一装置吸收二氧化碳后气体减少8单位，另一装置不吸收时气体增加2单位，求耗氧与放二氧化碳量。",
+          "analysis": "在所有假设成立且材料代谢可比时，耗氧为8，第二装置满足放碳减耗氧等于2，因此放二氧化碳为10。不能将2直接当作放碳量。"
+        },
+        {
+          "en": "Metabolic tracing and light-dark apparatus: worked example 2",
+          "zh": "给氨基酸的碳原子作同位素标记，随后在二氧化碳中检测到该标记。能否据此说核糖体将氨基酸直接转成二氧化碳？",
+          "analysis": "不能。氨基酸可能经代谢分解后碳骨架进入呼吸过程；仅终点标记不能定位直接反应场所，需要时间序列和中间物检测。",
+          "content_revision": {
+            "id": "CELL-M06",
+            "version": "biology-cell-model-conditions-20261001-v1",
+            "date": "2026-10-01",
+            "kind": "model_condition_clarification",
+            "reason": "原答案解释为氨基酸碳骨架进入呼吸，必须明确标记碳原子；若标记氨基酸中的氧等，不能直接沿用碳骨架结论。",
+            "previous_values": {
+              "examples[1].zh": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？"
+            },
+            "corrected_values": {
+              "examples[1].zh": "给氨基酸的碳原子作同位素标记，随后在二氧化碳中检测到该标记。能否据此说核糖体将氨基酸直接转成二氧化碳？"
+            },
+            "reference_answer_changed": false,
+            "conditional_conclusion_changed": false,
+            "numeric_results_changed": false,
+            "references": [
+              "https://pubmed.ncbi.nlm.nih.gov/11440898/"
+            ],
+            "human_reviewed": false,
+            "previous_prompt": "标记氨基酸后来出现在二氧化碳中，能否说核糖体将氨基酸直接转成二氧化碳？",
+            "answers_changed": false
+          }
+        }
+      ],
+      "source_test_items_before": [
+        "Q-BIO-CELL-0030-T01：某不吸收二氧化碳的密闭装置体积不变，加入吸收剂的平行装置体积减少5单位，可作什么判断？",
+        "判分依据：在平行可比及物理条件已校正时，耗氧为5单位，不吸收组放二氧化碳也为5单位；仍不能仅凭此排除不产气的其他代谢如乳酸途径。"
+      ],
+      "source_test_items_after": [
+        "Q-BIO-CELL-0030-T01：某不吸收二氧化碳的密闭装置体积不变，加入吸收剂的平行装置体积减少5单位，可作什么判断？",
+        "判分依据：在平行可比及物理条件已校正时，耗氧为5单位，不吸收组放二氧化碳也为5单位；仍不能仅凭此排除不产气的其他代谢如乳酸途径。"
+      ]
+    }
+  ],
+  "limits": [
+    "This is an author technical re-evaluation with primary-source checks, not independent scientific approval or teacher certification.",
+    "The source author audit was read first, so this is not blind re-solving.",
+    "No optional CELL-O changes are included. The CELL-0029 EX1 low-light approximation and CELL-0030 gas-apparatus optional clarifications remain outside this packet.",
+    "No claim of complete biology curriculum or coverage follows from these six changes.",
+    "Browser layout, native IndexedDB and Windows/WebView2 were not tested."
+  ]
+}

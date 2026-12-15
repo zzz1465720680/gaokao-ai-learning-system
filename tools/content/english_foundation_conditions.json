@@ -1,0 +1,837 @@
+{
+  "version": "english-foundation-conditions-20261001-v1",
+  "date": "2026-10-01",
+  "human_reviewed": false,
+  "independent_review_status": "pending",
+  "revisions": [
+    {
+      "id": "EFC-GRAM-0001",
+      "kind": "kb",
+      "entity_id": "GRAM-0001",
+      "knowledge_id": "GRAM-0001",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "path": [
+            "rules"
+          ],
+          "before": [
+            "先找谓语动词，再往前找主语，句子主干即确定。",
+            "主系表：系动词（be/look/seem/become/get/turn）后接表语，不是宾语。",
+            "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+          ],
+          "after": [
+            "先找谓语动词，再往前找主语，句子主干即确定。",
+            "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+            "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+          ]
+        },
+        {
+          "path": [
+            "conditions"
+          ],
+          "before": [
+            "句子较长、从句嵌套时，用括号括起所有从句，露出主干"
+          ],
+          "after": [
+            "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+          ]
+        },
+        {
+          "path": [
+            "vsSimilar"
+          ],
+          "before": [
+            {
+              "name": "从句分析",
+              "diff": "基本句型只处理主干；从句属于附加层级，先主干后从句，顺序不能反。"
+            }
+          ],
+          "after": [
+            {
+              "name": "从句分析",
+              "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+            }
+          ]
+        }
+      ],
+      "anchors": {
+        "id": "GRAM-0001",
+        "skillIds": [
+          "B1.1.1"
+        ],
+        "unitIds": [
+          "B-001",
+          "E-005"
+        ],
+        "prereq": []
+      },
+      "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": null,
+      "memory_tip": {
+        "source": "tools/kb/memory_tips.json",
+        "before": "系动词（be/look/sound/taste/smell/turn/become）后面接形容词，不接副词。",
+        "after": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。"
+      }
+    },
+    {
+      "id": "EFC-GRAM-0002",
+      "kind": "kb",
+      "entity_id": "GRAM-0002",
+      "knowledge_id": "GRAM-0002",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "path": [
+            "conditions"
+          ],
+          "before": [
+            "句子读不通时，先找修饰成分并暂时括起来"
+          ],
+          "after": [
+            "句子读不通时，先划分分句，再辨认主语、谓语及必要的宾语、表语、宾补；只把修饰成分暂括起来，不能把宾补当作可随意删除的修饰。"
+          ]
+        },
+        {
+          "path": [
+            "formula"
+          ],
+          "before": "主干 = 主 + 谓 (+ 宾/表)；其余皆为修饰",
+          "after": "先分句；基本骨架含主语、谓语及所需的宾语/表语/宾补等；再辨认定语、状语、同位语，不能把其余成分全算作修饰。"
+        },
+        {
+          "path": [
+            "examTraps"
+          ],
+          "before": [
+            "把后置定语误当谓语，导致「一句两谓语」",
+            "把状语逻辑主语误当句子主语（悬垂）"
+          ],
+          "after": [
+            "未引入定语从句或并列结构，却把后置定语中的动作直接写成另一个限定谓语",
+            "把状语逻辑主语误当句子主语（悬垂）"
+          ]
+        }
+      ],
+      "anchors": {
+        "id": "GRAM-0002",
+        "skillIds": [
+          "B1.1.2"
+        ],
+        "unitIds": [
+          "B-001"
+        ],
+        "prereq": [
+          "GRAM-0001"
+        ]
+      },
+      "reason": "保留宾补等必要成分；非谓语判断限定所在分句与连接结构，不排除定语从句自己的谓语。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": null,
+      "memory_tip": {
+        "source": "tools/kb/memory_tips.json",
+        "before": "后置定语不是谓语：句中已有谓语时，修饰名词的动作要降级为非谓语。",
+        "after": "先划分分句与并列结构；当前分句已有谓语，且该位置不是另一个从句或并列谓语时，才分析修饰名词的非谓语。定语从句可有自己的谓语。"
+      }
+    },
+    {
+      "id": "EFC-GRAM-0004",
+      "kind": "kb",
+      "entity_id": "GRAM-0004",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "path": [
+            "rules"
+          ],
+          "before": [
+            "先找时间状语（last year / since / by the time / so far）确定时间轴。",
+            "句中没有时间状语时，看上下文的谓语时态，保持一致。",
+            "since / so far / over the past years → 现在完成时；by + 过去时间 → 过去完成时。",
+            "主句将来时，时间/条件状语从句用一般现在时（主将从现）。"
+          ],
+          "after": [
+            "先找时间状语（last year / since / by the time / so far），确认它修饰哪个分句，再结合上下文确定参照点。",
+            "句中没有时间状语时，看上下文的参照点与动作关系；同一语篇可按事件关系使用不同时态，不能机械保持一致。",
+            "时间义 since 表起点；主句若回看延续至今的情况，常用现在完成时，since 从句可用一般过去时说明起点事件。by 表截止点；要用时态明确呈现过去参照点前已完成时，可用过去完成时，不能只见 by 就定时态。",
+            "时间/条件状语从句谈将来时，通常用现在时形式；如需强调届时已完成，也可用现在完成时。when 引导间接问句表示“何时”时可用 will，不能套用时间状语从句的口诀。"
+          ]
+        },
+        {
+          "path": [
+            "negatives"
+          ],
+          "before": [
+            "Since 2019, the number doubled.",
+            "I will tell him when he will come."
+          ],
+          "after": [
+            "若想说“人数从 2019 年到现在翻了一番”：Since 2019, the number doubled.（该意图通常用 has doubled）",
+            "若想说“等他来了我就告诉他”：I will tell him when he will come.（时间状语从句应改为 when he comes；若表示“告诉他他何时会来”，间接问句读法可成立）"
+          ]
+        },
+        {
+          "path": [
+            "examTraps"
+          ],
+          "before": [
+            "只根据本句判时态，忽略上下文时间轴",
+            "since 后用一般过去时"
+          ],
+          "after": [
+            "只根据标志词判时态，忽略其作用的分句、参照点与上下文",
+            "误把 since 从句的一般过去时当错：We have not seen each other since we graduated. 中 graduated 说明起点事件，主句 have not seen 表截至现在的情况。"
+          ]
+        },
+        {
+          "path": [
+            "typicalErrors"
+          ],
+          "before": [
+            "Since 2019, the number doubled. → has doubled",
+            "I will tell him when he will come. → when he comes"
+          ],
+          "after": [
+            "想表达从 2019 年到现在的累计变化时：Since 2019, the number doubled. → has doubled；先明确时间范围，再选时态。",
+            "想表达“等他来了我就告诉他”时：I will tell him when he will come. → I will tell him when he comes.；原句若是“告诉他他何时会来”的间接问句读法，则可用 will come。"
+          ]
+        }
+      ],
+      "anchors": {
+        "id": "GRAM-0004",
+        "skillIds": [
+          "B2.1.1"
+        ],
+        "unitIds": [
+          "B-002",
+          "E-001"
+        ],
+        "prereq": [
+          "GRAM-0001"
+        ]
+      },
+      "reason": "区分时间状语从句与间接问句，先定位参照点及表达目标；since 从句可用一般过去时，by 不是自动定时态指令。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": null,
+      "memory_tip": {
+        "source": "tools/kb/memory_tips.json",
+        "before": "时间轴口诀：since / so far / over the past → 现在完成；by + 过去时间 → 过去完成。",
+        "after": "先找参照点，再看完成、延续或先后；since 从句可用一般过去时交代起点，by 只给截止点，标志词不能单独决定时态。"
+      }
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000001",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000001",
+      "knowledge_id": "GRAM-0001",
+      "source": "tools/qbdata/grammar_misc.py",
+      "fields": [
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "taste 在此是系动词（尝起来），后接形容词 delicious 作表语，构成「主系表」结构。判断关键：taste 后跟的是形容词而非名词，说明它不是实义动词而是系动词。",
+          "after": "taste 在此是系动词（尝起来），后接形容词 delicious 作表语，构成「主系表」结构。判断关键：delicious 说明主语 the soup 的味道；tastes 在此连接主语与表语。不能把“后面有名词”当作排除系动词的标准，如 He is a doctor.。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "主谓结构后不能再跟成分，而这里还有 delicious。",
+            "B": "正确。系动词 + 形容词表语。",
+            "C": "delicious 是形容词，不能作宾语。",
+            "D": "宾补结构需要宾语，而此处没有宾语。"
+          },
+          "after": {
+            "A": "主谓句型可带状语，如 He runs fast.；本句 delicious 说明主语的性质，是表语，所以属于主系表。",
+            "B": "正确。系动词 + 形容词表语。",
+            "C": "delicious 是形容词，不能作宾语。",
+            "D": "宾补结构需要宾语，而此处没有宾语。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000001",
+        "primary_knowledge_id": "GRAM-0001",
+        "correct_answer": "B",
+        "options": {
+          "A": "主谓",
+          "B": "主系表",
+          "C": "主谓宾",
+          "D": "主谓宾补"
+        },
+        "purpose": "LEARN",
+        "family_id": "GRAM-0001:MCQ"
+      },
+      "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000003",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000003",
+      "knowledge_id": "GRAM-0001",
+      "source": "tools/qbdata/grammar_misc.py",
+      "fields": [
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "双宾结构中两个宾语指不同对象，而 him 与 our monitor 是同一人。",
+            "B": "正确。our monitor 是宾语补足语。",
+            "C": "没有系动词。",
+            "D": "主谓结构后不能再跟成分。"
+          },
+          "after": {
+            "A": "双宾结构中两个宾语指不同对象，而 him 与 our monitor 是同一人。",
+            "B": "正确。our monitor 是宾语补足语。",
+            "C": "没有系动词。",
+            "D": "主谓句型可带状语；本句 made 后有宾语 him 和说明其身份的宾补 our monitor，属于主谓宾补。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000003",
+        "primary_knowledge_id": "GRAM-0001",
+        "correct_answer": "B",
+        "options": {
+          "A": "主谓双宾",
+          "B": "主谓宾补",
+          "C": "主系表",
+          "D": "主谓"
+        },
+        "purpose": "PRACTICE",
+        "family_id": "GRAM-0001:MCQ"
+      },
+      "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000017",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000017",
+      "knowledge_id": "GRAM-0001",
+      "source": "tools/qbdata/grammar_remediation.py",
+      "fields": [
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "taste 在此是系动词（尝起来），后接形容词 sweet 作表语，不接副词。同 GRAM-0001 的核心规则：系动词后接形容词。",
+          "after": "taste 在此是系动词（尝起来），后接形容词 sweet 作表语，不接副词。这里 sweet and soft 说明蛋糕的性质，用形容词作表语；系动词的表语并不限于形容词，如 be/become 也可接名词短语。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "正确。系动词 tastes + 形容词表语。",
+            "B": "tastes sweetly 用副词修饰，但 taste 是系动词，不能与副词搭配。",
+            "C": "is tasted 把系动词误作实义动词使用被动，不成立。",
+            "D": "tasting 是非谓语，句中缺少谓语。"
+          },
+          "after": {
+            "A": "正确。系动词 tastes + 形容词表语。",
+            "B": "sweetly 不能代替这里说明蛋糕性质的形容词表语；这不等于系动词在任何位置都不能与副词共现。",
+            "C": "is tasted 把系动词误作实义动词使用被动，不成立。",
+            "D": "tasting 是非谓语，句中缺少谓语。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000017",
+        "primary_knowledge_id": "GRAM-0001",
+        "correct_answer": "A",
+        "options": {
+          "A": "tastes",
+          "B": "tastes sweetly",
+          "C": "is tasted",
+          "D": "tasting"
+        },
+        "purpose": "REMEDIATION",
+        "family_id": "GRAM-0001:MCQ"
+      },
+      "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000012",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000012",
+      "knowledge_id": "GRAM-0002",
+      "source": "tools/qbdata/grammar_misc.py",
+      "fields": [
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "standing over there 修饰名词 the man，是后置定语。the man 与 stand 是主动关系，故用现在分词。注意句中谓语已是 is，stand 必须降级为非谓语。",
+          "after": "standing over there 修饰名词 the man，是后置定语。the man 与 stand 是主动关系，故用现在分词。本句 is 是主句谓语；空处修饰 the man，且没有关系词引入另一个从句，也不是并列谓语，所以用非谓语 standing。若改为 The man who is standing over there ...，从句可另有谓语。"
+        },
+        {
+          "path": [
+            "common_wrong_answers"
+          ],
+          "before": [
+            "stands：误把后置定语当成谓语，造成「一句两谓语」"
+          ],
+          "after": [
+            "stands：当前没有关系词或并列结构，不能在这个后置修饰位置直接加限定谓语"
+          ]
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000012",
+        "primary_knowledge_id": "GRAM-0002",
+        "correct_answer": "standing",
+        "options": {},
+        "purpose": "PRACTICE",
+        "family_id": "GRAM-0002:FILL"
+      },
+      "reason": "保留宾补等必要成分；非谓语判断限定所在分句与连接结构，不排除定语从句自己的谓语。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000015",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000015",
+      "knowledge_id": "GRAM-0002",
+      "source": "tools/qbdata/grammar_misc.py",
+      "fields": [
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "B 把修饰语写成了谓语：stands 是谓语形式，但句中已有谓语 is，构成「一句两谓语」。应改为 The girl standing there is my sister.",
+          "after": "B 的 stands 与 is 之间没有从属或并列结构，无法在当前结构中连用。可改为 The girl standing there is my sister.，或加入关系词写成 The girl who stands there is my sister.。C 中 who is standing 属定语从句，末尾 is 属主句；不同分句各有谓语是正确的。"
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000015",
+        "primary_knowledge_id": "GRAM-0002",
+        "correct_answer": "B",
+        "options": {
+          "A": "The girl standing there is my sister.",
+          "B": "The girl stands there is my sister.",
+          "C": "The girl who is standing there is my sister.",
+          "D": "The girl in red is my sister."
+        },
+        "purpose": "DIAGNOSTIC",
+        "family_id": "GRAM-0002:MCQ"
+      },
+      "reason": "保留宾补等必要成分；非谓语判断限定所在分句与连接结构，不排除定语从句自己的谓语。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-SENT-000018",
+      "kind": "question",
+      "entity_id": "Q-GRAM-SENT-000018",
+      "knowledge_id": "GRAM-0002",
+      "source": "tools/qbdata/grammar_remediation.py",
+      "fields": [
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "completed last year 修饰名词 building，是后置定语（过去分词短语）。句中谓语是 is，故 completed 不能再作谓语。同 GRAM-0002 的核心规则：修饰名词的动作不能写成谓语。",
+          "after": "completed last year 修饰名词 building，是后置定语（过去分词短语）。本句主句谓语是 is；空处修饰 building，且没有关系词引入从句，也不是并列谓语，所以用非谓语。若加入关系词可写成 The building that was completed last year ...；不能说所有修饰名词的从句都没有谓语。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "正确。过去分词短语作后置定语。",
+            "B": "completes 是谓语形式，构成「一句两谓语」。",
+            "C": "was completed 是谓语形式，同样构成「一句两谓语」。",
+            "D": "completing 表主动，而 building 是被完工的对象。"
+          },
+          "after": {
+            "A": "正确。过去分词短语作后置定语。",
+            "B": "当前没有关系词引入定语从句，completes 不能直接放在此后置修饰位置；主动意义也不符。",
+            "C": "was completed 若作定语从句谓语需加关系词 that/which；当前结构没有该连接。",
+            "D": "completing 表主动，而 building 是被完工的对象。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-SENT-000018",
+        "primary_knowledge_id": "GRAM-0002",
+        "correct_answer": "A",
+        "options": {
+          "A": "completed",
+          "B": "completes",
+          "C": "was completed",
+          "D": "completing"
+        },
+        "purpose": "REMEDIATION",
+        "family_id": "GRAM-0002:MCQ"
+      },
+      "reason": "保留宾补等必要成分；非谓语判断限定所在分句与连接结构，不排除定语从句自己的谓语。",
+      "references": [
+        "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-TENSE-000002",
+      "kind": "question",
+      "entity_id": "Q-GRAM-TENSE-000002",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/qbdata/grammar_tense.py",
+      "fields": [
+        {
+          "path": [
+            "stem"
+          ],
+          "before": "By the end of last year, he ____ over twenty novels.",
+          "after": "By the end of last year, he ____ over twenty novels.（请选择用动词形式明确呈现“截至该过去参照点已经完成”的选项。）"
+        },
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "by + 过去时间（by the end of last year）是过去完成时的标志，表示「到过去某一时间为止已经完成」。",
+          "after": "本题按“截至去年年底已经完成二十多部小说”的回看视角选择 had written。by 指定截止点，过去完成时把完成情况与这个过去参照点联系起来；不能把所有含 by 的句子一律套成过去完成时。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "wrote 只表动作发生，无法体现「到去年年底为止已完成」。",
+            "B": "has written 的参照点是现在，与 last year 矛盾。",
+            "C": "正确。by + 过去时间是过去完成时的标志。",
+            "D": "writes 与过去时间矛盾。"
+          },
+          "after": {
+            "A": "wrote 可叙述过去的写作事件；本题要求用动词形式明确呈现截至过去参照点的已完成情况，had written 更符合这一目标。",
+            "B": "has written 的参照点是现在，与 last year 矛盾。",
+            "C": "正确。had written 明确呈现截至去年年底的已完成情况。",
+            "D": "writes 与过去时间矛盾。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-TENSE-000002",
+        "primary_knowledge_id": "GRAM-0004",
+        "correct_answer": "C",
+        "options": {
+          "A": "wrote",
+          "B": "has written",
+          "C": "had written",
+          "D": "writes"
+        },
+        "purpose": "LEARN",
+        "family_id": "GRAM-0004:MCQ"
+      },
+      "reason": "区分时间状语从句与间接问句，先定位参照点及表达目标；since 从句可用一般过去时，by 不是自动定时态指令。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-TENSE-000005",
+      "kind": "question",
+      "entity_id": "Q-GRAM-TENSE-000005",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/qbdata/grammar_tense.py",
+      "fields": [
+        {
+          "path": [
+            "stem"
+          ],
+          "before": "When I got to the station, the train ____.",
+          "after": "想明确表达“我到车站时，火车在这之前已经离开”：When I got to the station, the train ____. 哪个选项用动词形式明确呈现“离开早于到达”？"
+        },
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "「我到车站」是过去的动作，「火车开走」发生在它之前，属「过去的过去」，用过去完成时。",
+          "after": "题目明确要求把离站呈现为到达前已完成。got 提供过去参照点，had left 用过去完成时明确表示更早的离站，所以选 C。原来没有这一意图限制的句子可填 left 或 had left，表达重点不同。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "leaves 与过去语境矛盾。",
+            "B": "left 无法体现先后关系，会读成「我到车站时火车同时开走」。",
+            "C": "正确。动作发生在过去某时之前，用过去完成时。",
+            "D": "has left 的参照点是现在。"
+          },
+          "after": {
+            "A": "leaves 与过去语境矛盾。",
+            "B": "left 是一般过去时，可在不同叙述中成立；与 when got 连用常表示到达时或紧接着离站。它本身没有像 had left 一样明确编码“到达前已离开”，不符合本题指定表达目标，不能笼统判为语法错误。",
+            "C": "正确。had left 以 got 为参照，明确呈现到达前已完成的离站。",
+            "D": "has left 的参照点是现在。"
+          }
+        },
+        {
+          "path": [
+            "common_wrong_answers"
+          ],
+          "before": [
+            "B：只注意「都是过去的事」，没有比较两个动作的先后"
+          ],
+          "after": [
+            "B：忽略题目要求用形式明确呈现“到达前已离开”，误把可用于另一叙述的 left 当作本题目标"
+          ]
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-TENSE-000005",
+        "primary_knowledge_id": "GRAM-0004",
+        "correct_answer": "C",
+        "options": {
+          "A": "leaves",
+          "B": "left",
+          "C": "had left",
+          "D": "has left"
+        },
+        "purpose": "PRACTICE",
+        "family_id": "GRAM-0004:MCQ"
+      },
+      "reason": "原题没有确定两个动作先后，left 与 had left 都能构成合理叙述。现明确问哪种形式呈现到达前已离站；C 保持，不把 B 笼统判成语法错误。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-TENSE-000006",
+      "kind": "question",
+      "entity_id": "Q-GRAM-TENSE-000006",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/qbdata/grammar_tense.py",
+      "fields": [
+        {
+          "path": [
+            "stem"
+          ],
+          "before": "I ____ (see) this film twice, so I do not want to watch it again.",
+          "after": "用现在完成时表示截至现在的观影经历：I ____ (see) this film twice, so I do not want to watch it again."
+        },
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "twice 表示截至目前的经历次数，参照点是现在，用现在完成时 have seen。",
+          "after": "本题指定练习现在完成时，用 have seen 表示截至现在看过两次的经历，并联系现在不想再看的决定。twice 本身不强制完成时；在另一种叙述方式下 saw 也可成立，不能笼统判为语法错误。"
+        },
+        {
+          "path": [
+            "common_wrong_answers"
+          ],
+          "before": [
+            "saw：忽略「到目前为止看过两次」的经历含义"
+          ],
+          "after": [
+            "saw：没有按本题指定的现在完成时作答；这不等于 saw 在所有相似语境中都不合语法"
+          ]
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-TENSE-000006",
+        "primary_knowledge_id": "GRAM-0004",
+        "correct_answer": "have seen",
+        "options": {},
+        "purpose": "REVIEW",
+        "family_id": "GRAM-0004:FILL"
+      },
+      "reason": "原开放语境允许 saw 等叙述。现题干明确要求现在完成时训练，仍收 have seen；未扩展 accepted、未重判旧记录。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-TENSE-000033",
+      "kind": "question",
+      "entity_id": "Q-GRAM-TENSE-000033",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/qbdata/grammar_remediation.py",
+      "fields": [
+        {
+          "path": [
+            "stem"
+          ],
+          "before": "变式题：By the time the ambulance arrived, the injured man ____ unconscious.",
+          "after": "变式题：By the time the ambulance arrived, the injured man ____ unconscious.（请选择用动词形式明确呈现“到救护车到达时已经失去意识”的选项。）"
+        },
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "by the time + 过去时间点，表示「到那时为止已经」，用过去完成时 had become。同 GRAM-0004 的核心规则：by + 过去时间 → 过去完成时。",
+          "after": "题目要求从救护车到达这一过去参照点回看已经发生的状态变化，因此用 had become。by the time 给出截止点，具体时态仍要结合动作关系与表达目标；不是见到 by 就自动选过去完成时。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "becomes 与过去语境矛盾。",
+            "B": "became 无法体现先于 arrived 的先后关系。",
+            "C": "正确。by the time + 过去完成时。",
+            "D": "has become 的参照点是现在。"
+          },
+          "after": {
+            "A": "becomes 与过去语境矛盾。",
+            "B": "became 只用一般过去时叙述状态变化；本题要求用形式明确呈现到达时已经失去意识，had become 更符合这一目标。",
+            "C": "正确。had become 明确呈现该过去参照点之前已发生的状态变化。",
+            "D": "has become 的参照点是现在。"
+          }
+        },
+        {
+          "path": [
+            "common_wrong_answers"
+          ],
+          "before": [
+            "B：原题错在把 by + 过去时间误用一般过去时，此处错因相同"
+          ],
+          "after": [
+            "B：忽略本题要求明确呈现截至过去参照点的已完成情况，机械地把两个动词都写成一般过去时"
+          ]
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-TENSE-000033",
+        "primary_knowledge_id": "GRAM-0004",
+        "correct_answer": "C",
+        "options": {
+          "A": "becomes",
+          "B": "became",
+          "C": "had become",
+          "D": "has become"
+        },
+        "purpose": "REMEDIATION",
+        "family_id": "GRAM-0004:MCQ"
+      },
+      "reason": "区分时间状语从句与间接问句，先定位参照点及表达目标；since 从句可用一般过去时，by 不是自动定时态指令。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    },
+    {
+      "id": "EFC-Q-GRAM-TENSE-000049",
+      "kind": "question",
+      "entity_id": "Q-GRAM-TENSE-000049",
+      "knowledge_id": "GRAM-0004",
+      "source": "tools/qbdata/grammar_assessment.py",
+      "fields": [
+        {
+          "path": [
+            "stem"
+          ],
+          "before": "We ____ each other since we graduated from high school.",
+          "after": "说话人回顾从高中毕业到现在的情况：We ____ each other since we graduated from high school."
+        },
+        {
+          "path": [
+            "explanation"
+          ],
+          "before": "since + 过去时间从句表示「从那时起一直到现在」，主句用现在完成时 have not seen。",
+          "after": "本题明确以现在为参照，主句 have not seen 回看从毕业至今未见面的情况；since 从句中的 graduated 用一般过去时说明已发生的起点事件，这是正确用法。"
+        },
+        {
+          "path": [
+            "option_explanations"
+          ],
+          "before": {
+            "A": "did not see 只表过去某个时段，无法与 since 的持续含义搭配。",
+            "B": "do not see 是一般现在时，不能表达「至今没见过」。",
+            "C": "正确。since + 过去时间 → 现在完成时。",
+            "D": "had not seen 的参照点是过去，与「到现在为止」矛盾。"
+          },
+          "after": {
+            "A": "did not see 叙述已结束的过去；本题指定从毕业回看到现在，用 have not seen 更符合表达目标。",
+            "B": "do not see 是一般现在时，不能表达「至今没见过」。",
+            "C": "正确。主句以现在为参照回看，since 从句用过去时交代起点。",
+            "D": "had not seen 的参照点是过去，与「到现在为止」矛盾。"
+          }
+        }
+      ],
+      "anchors": {
+        "question_id": "Q-GRAM-TENSE-000049",
+        "primary_knowledge_id": "GRAM-0004",
+        "correct_answer": "C",
+        "options": {
+          "A": "did not see",
+          "B": "do not see",
+          "C": "have not seen",
+          "D": "had not seen"
+        },
+        "purpose": "ASSESSMENT",
+        "family_id": "GRAM-0004-EXIT-10"
+      },
+      "reason": "区分时间状语从句与间接问句，先定位参照点及表达目标；since 从句可用一般过去时，by 不是自动定时态指令。",
+      "references": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false,
+      "previous_version": "QB v1.0"
+    }
+  ]
+}

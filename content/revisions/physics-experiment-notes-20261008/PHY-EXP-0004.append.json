@@ -1,0 +1,56 @@
+{
+  "knowledge_id": "PHY-EXP-0004",
+  "baseline_commit": "3d324112e944887d63204fb72549b6e6c7ed151f",
+  "operation": "append-concept-review-and-solution-diagram",
+  "concept_review_append": [
+    {
+      "title": "六段逐差：分母为什么是9T²",
+      "body": "在同一直线上取连续七个计数点x₀至x₆，相邻计数点等时T，六段有向位移记sᵢ=xᵢ−xᵢ₋₁。若整个区间符合恒加速度模型，s₄−s₁、s₅−s₂、s₆−s₃各为3aT²；三式相加得到a=[(s₄+s₅+s₆)−(s₁+s₂+s₃)]/(9T²)。也可把前三段与后三段看成两个连续的3T长时间窗，使用a=(后窗位移−前窗位移)/(3T)²。这里的T是相邻计数点间隔，不能再把3T当T代入一次。"
+    },
+    {
+      "title": "合并后只剩三个位置，仍要保留七点记录",
+      "body": "由于连续段相加会消去内部端点，同一式可写为a=(x₆−2x₃+x₀)/(9T²)。因此它不是把六个独立加速度简单平均：由同一组位置读出的相邻段还共享端点误差。宽时间窗可减轻有限读数分辨力相对信号的影响，但不能消除频率偏差，也不能仅凭这个汇总数证明恒加速度；保留全部点的原始位置，另外检查局部位移差、重复记录及残差。若中途加速度变化，此值只是该计算式的结果，不能无检查地报告全过程的恒定a。"
+    },
+    {
+      "title": "计数间隔来自仪器频率，不能照搬笔记中的数值",
+      "body": "补充来源PDF第16页（书页8）把两类打点计时器写为f=20 Hz，却没有提供对应器材或校准条件；这个数值不能当所有计时器的通用常量。实际先核对器材说明、设置和校准，再用T=m/f，其中m为相邻计数点之间的原始时间间隔数。本课原例已明确T=0.10 s，继续使用原题条件，不改成笔记数值。"
+    }
+  ],
+  "source_append": {
+    "id": "physics-handwritten-notes-2015-experiment-selective",
+    "title": "高考学霸笔记·物理手写版（2015年1月版）",
+    "url": "https://drive.google.com/file/d/1HXTiHZY4LJb_nQhVPct_EWREP2Ui0Fbj/view",
+    "scope": "PDF第16页／书页8：六段逐差分组；公式独立推导，未采用未校准的20 Hz频率陈述。2015笔记不作当前考纲依据。"
+  },
+  "figure_key": "notes-exp04-six-interval-solution",
+  "stage": "solution",
+  "diagram_same_question_exposures": [
+    {
+      "question_id": "PHY-EXP-0004-check",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "新增六段逐差概念及solution图明确：汇总数不能验证恒加速度，局部差异需结合精度与模型检查；给出本题核心否定与理由。"
+    }
+  ],
+  "diagram_cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0004-practice",
+      "knowledge_id": "PHY-MECH-0004",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-practice",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-check",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    }
+  ],
+  "preserve": "All prior examples, problems, answers, question IDs/order, guide identity, original contact scopes and learner state."
+}

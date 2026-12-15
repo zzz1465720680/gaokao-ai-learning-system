@@ -1,0 +1,162 @@
+{
+  "files": {
+    "tools/kbdata/writing.py": {
+      "before_sha256": "9d4a2e25344173b210a436e563e23c06a504f72c98e13295086686de37dfc7da",
+      "after_sha256": "4946715f412729ea0dc782479480bef4c43ee8d838501698152e40d6825e4c0f",
+      "hunks": [
+        {
+          "before_start": 1069,
+          "before_end": 1069,
+          "after_start": 1069,
+          "after_end": 1073,
+          "before": [],
+          "after": [
+            "\n",
+            "# Sentence-level WRITE-0023 logic clarification; original examples stay anchored.\n",
+            "from content.writing_logical_relations import amend_author_entries as amend_logical_entries\n",
+            "amend_logical_entries(ENTRIES)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_kb.py": {
+      "before_sha256": "dc64965926762b5245c3fcebd9c89e9a888e4e9f12264f41f2cbc6499a07f94f",
+      "after_sha256": "36e9b762f08b5abb928099d53c242e603704c49e621e840aab8fe1b22fdd9432",
+      "hunks": [
+        {
+          "before_start": 89,
+          "before_end": 89,
+          "after_start": 89,
+          "after_end": 91,
+          "before": [],
+          "after": [
+            "    from content.writing_logical_relations import carry_revisions as carry_logical\n",
+            "    carry_logical(entries)\n"
+          ]
+        },
+        {
+          "before_start": 360,
+          "before_end": 360,
+          "after_start": 362,
+          "after_end": 364,
+          "before": [],
+          "after": [
+            "    from content.writing_logical_relations import normalize_knowledge_source as normalize_logical_source, project_kb as project_logical_kb\n",
+            "    data = normalize_logical_source(data)\n"
+          ]
+        },
+        {
+          "before_start": 388,
+          "before_end": 388,
+          "after_start": 392,
+          "after_end": 393,
+          "before": [],
+          "after": [
+            "    data = project_logical_kb(data, True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_course_content.py": {
+      "before_sha256": "b430011941a2b83ed7b079146c6f9f26ff309eb0c1baf99b45a6a3bd821642a3",
+      "after_sha256": "7093db4782e69dfdcd44e1774d7b3fa598e775953be5b4905ebe68b55f0e6fad",
+      "hunks": [
+        {
+          "before_start": 21,
+          "before_end": 21,
+          "after_start": 21,
+          "after_end": 22,
+          "before": [],
+          "after": [
+            "from content.writing_logical_relations import project_kb as project_logical_kb, project_course as project_logical_course\n"
+          ]
+        },
+        {
+          "before_start": 69,
+          "before_end": 70,
+          "after_start": 70,
+          "after_end": 71,
+          "before": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ],
+          "after": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(project_logical_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ]
+        },
+        {
+          "before_start": 83,
+          "before_end": 83,
+          "after_start": 84,
+          "after_end": 85,
+          "before": [],
+          "after": [
+            "    final_kb=project_logical_kb(final_kb,True);final_course=project_logical_course(final_course,True)\n"
+          ]
+        },
+        {
+          "before_start": 91,
+          "before_end": 92,
+          "after_start": 93,
+          "after_end": 94,
+          "before": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ],
+          "after": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(project_logical_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ]
+        },
+        {
+          "before_start": 94,
+          "before_end": 95,
+          "after_start": 96,
+          "after_end": 97,
+          "before": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only']):\n"
+          ],
+          "after": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only','--refresh-logical-relations-only']):\n"
+          ]
+        },
+        {
+          "before_start": 134,
+          "before_end": 135,
+          "after_start": 136,
+          "after_end": 137,
+          "before": [
+            "    write_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE',project_cause_kb(project_chart_kb(project_continuation_kb(project_speech_kb(project_closings_kb(project_body_kb(project_inference_kb(project_reading_kb(project_structure_kb(project_openings_kb(project_forms_kb(project_tag_kb(project_future_kb(project_kb(kb,True),True),True),True),True),True),True),True),True),True),True),True),True),True))\n"
+          ],
+          "after": [
+            "    write_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE',project_logical_kb(project_cause_kb(project_chart_kb(project_continuation_kb(project_speech_kb(project_closings_kb(project_body_kb(project_inference_kb(project_reading_kb(project_structure_kb(project_openings_kb(project_forms_kb(project_tag_kb(project_future_kb(project_kb(kb,True),True),True),True),True),True),True),True),True),True),True),True),True),True),True))\n"
+          ]
+        },
+        {
+          "before_start": 214,
+          "before_end": 214,
+          "after_start": 216,
+          "after_end": 217,
+          "before": [],
+          "after": [
+            "    data=project_logical_course(data,True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_teaching_guides.py": {
+      "before_sha256": "953b352545e1c969752edaacc59b5dfb381821196ecfe9b1ae293485e4780e4d",
+      "after_sha256": "bae27ccc5c38b5de1598c6fc107b7a5b16827440bab23cd75e04f41bcac6f80e",
+      "hunks": [
+        {
+          "before_start": 113,
+          "before_end": 113,
+          "after_start": 113,
+          "after_end": 115,
+          "before": [],
+          "after": [
+            "    from content.writing_logical_relations import project_teaching as project_logical_teaching\n",
+            "    english=project_logical_teaching(english,True)\n"
+          ]
+        }
+      ]
+    }
+  }
+}

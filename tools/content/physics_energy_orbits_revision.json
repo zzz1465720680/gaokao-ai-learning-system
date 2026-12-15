@@ -1,0 +1,2284 @@
+{
+  "version": "physics-energy-orbits-power-five-20261005-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0039",
+    "PHY-MECH-0029",
+    "PHY-MECH-0030",
+    "PHY-MECH-0032",
+    "PHY-MECH-0033"
+  ],
+  "guides": {
+    "PHY-MECH-0039": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0039",
+      "title": "先选系统，再追踪每一焦耳",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-energy-orbits-power-five-20261005-v1",
+      "hook": "能量在系统之间传递并在动能、势能、内能、电能等形式之间转化，总量守恒。功能关系须按具体系统和能量形式记账，避免同一作用重复计入。",
+      "reading_goal": "区分功、机械能、内能与热传递，能量账不遗漏、不重复。",
+      "prerequisites": [
+        "PHY-MECH-0034",
+        "PHY-MECH-0037",
+        "PHY-MECH-0038"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/lesson.json",
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "os-energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+          "locator": "§8.3 Eq8.12–8.13；Problem-Solving Strategy；Example8.8；Systems with Several Particles（网页34–56、93–117、155–156）",
+          "supports": [
+            "系统、势能与非保守功的记账关系",
+            "阻力下机械能耗散仍有去向"
+          ],
+          "limits": "教材仅支持原理，原题数值与图独立推导；不指定摩擦发热在两物体间的分配或证明现实收率。",
+          "read": true
+        },
+        {
+          "id": "os-heat",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+          "locator": "§1.4 Internal Energy and Heat / Mechanical Equivalent of Heat（网页29–47、134–135）",
+          "supports": [
+            "内能是状态量；热传递是温差导致的能量传递",
+            "机械做功也可改变内能"
+          ],
+          "limits": "不由摩擦耗散总量给出任一接触物体升温、比热或温差热流；本题记E_diss与Q_transfer分开。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "能量账先写边界",
+          "body": "先决定研究物块单独，还是物块与接触面组成的系统，再写初末状态。系统外可以通过做功和温差热传递交换能量；系统内可以在动能、势能和内能之间转化。总能量守恒不等于每个物体的动能守恒，也不等于受驱动系统的储能不变。"
+        },
+        {
+          "title": "从动能定理接到总能量",
+          "body": "质量不变的低速质点满足$\\sum W=\\Delta E_k$。只研究物块时电机的功与摩擦功都要计入；扩大到物块与固定面，摩擦成为内部作用，接触耗散改记为双方内能增加。两种账可以相互核对，不能在同一账里既扣摩擦功，又把同一次耗散再扣一遍。"
+        },
+        {
+          "title": "内能增加与热传递不同",
+          "body": "内能$U_{\\text{内}}$是系统内微观运动与相互作用能量的总和。温差导致跨边界的能量传递才叫热传递，记$Q_{\\text{传}}$；摩擦可以通过机械耗散使接触对内能增加，记$E_{\\text{耗散}}$。原解沿用“热量$Q$”的习惯记号，本讲解解释为摩擦转化的内能，不把它说成外界因温差输入的热量。"
+        },
+        {
+          "title": "受驱动的系统不是孤立系统",
+          "body": "在没有质量流入流出、未计储能或其他能量通道的模型内，$\\Delta(E_k+E_p+U_{\\text{内}})=W_{\\text{外}}+Q_{\\text{传}}$，两项均取传入为正。本课水平固定面模型忽略对外热传递，故外部电机功分配为动能增加与接触内能增加。若有显著对外散热，还要把这条输出单独列出。"
+        },
+        {
+          "title": "摩擦看相对滑动",
+          "body": "理想恒定干滑动摩擦中，耗散$E_{\\text{耗散}}=f s_{\\text{相对}}$。另一接触面固定时，相对路程等于物块滑行路程，块侧摩擦功$W_f=-fs$。换成运动板或带面，不能沿用这一步：两侧作用点位移不同，需另算双方功与相对路程。耗散总量也不告诉我们两侧各分得多少内能。"
+        },
+        {
+          "title": "保守力的功只算一次",
+          "body": "把物体与地球纳入系统后，重力功可写成$W_g=-\\Delta E_p$。若已经在能量式中计入重力势能减少，就不能再把同一重力功当额外输入。自由下落且忽略阻力时，重力势能转为动能，动能增大，两者之和才守恒；有阻力时还要追踪耗散去向。"
+        },
+        {
+          "title": "由机械能差求耗散",
+          "body": "无其他输入输出或储能形式变化时，重力势能的减少量等于动能增加量加耗散。因此下落题可以用$E_{\\text{耗散}}=-\\Delta E_p-\\Delta E_k$。结果必须非负；若算成负值，应检查符号、是否有外界供能，或是否漏了能量通道。"
+        },
+        {
+          "title": "能量式能回答什么",
+          "body": "能量差给出速率的平方，不能单独确定运动方向、过程时间或拉力随时间怎样变化。水平题给的是电机对物块做功，不是电机电能输入；没有效率或启动曲线，不能进一步推算耗电量、恒定牵引力或到达末速率所用时间。"
+        }
+      ],
+      "scope": [
+        "区分功、机械能、内能与热传递，能量账不遗漏、不重复。",
+        "用固定粗糙面的能量分配求末速率；用下落的机械能差求耗散。",
+        "能量账先写边界：先决定研究物块单独，还是物块与接触面组成的系统，再写初末状态。系统外可以通过做功和温差热传递交换能量；系统内可以在动能、势能和内能之间转化。总能量守恒不等于每个物体的动能守恒，也不等于受驱动系统的储能不变。",
+        "从动能定理接到总能量：质量不变的低速质点满足$\\sum W=\\Delta E_k$。只研究物块时电机的功与摩擦功都要计入；扩大到物块与固定面，摩擦成为内部作用，接触耗散改记为双方内能增加。两种账可以相互核对，不能在同一账里既扣摩擦功，又把同一次耗散再扣一遍。",
+        "内能增加与热传递不同：内能$U_{\\text{内}}$是系统内微观运动与相互作用能量的总和。温差导致跨边界的能量传递才叫热传递，记$Q_{\\text{传}}$；摩擦可以通过机械耗散使接触对内能增加，记$E_{\\text{耗散}}$。原解沿用“热量$Q$”的习惯记号，本讲解解释为摩擦转化的内能，不把它说成外界因温差输入的热量。",
+        "受驱动的系统不是孤立系统：在没有质量流入流出、未计储能或其他能量通道的模型内，$\\Delta(E_k+E_p+U_{\\text{内}})=W_{\\text{外}}+Q_{\\text{传}}$，两项均取传入为正。本课水平固定面模型忽略对外热传递，故外部电机功分配为动能增加与接触内能增加。若有显著对外散热，还要把这条输出单独列出。",
+        "摩擦看相对滑动：理想恒定干滑动摩擦中，耗散$E_{\\text{耗散}}=f s_{\\text{相对}}$。另一接触面固定时，相对路程等于物块滑行路程，块侧摩擦功$W_f=-fs$。换成运动板或带面，不能沿用这一步：两侧作用点位移不同，需另算双方功与相对路程。耗散总量也不告诉我们两侧各分得多少内能。",
+        "保守力的功只算一次：把物体与地球纳入系统后，重力功可写成$W_g=-\\Delta E_p$。若已经在能量式中计入重力势能减少，就不能再把同一重力功当额外输入。自由下落且忽略阻力时，重力势能转为动能，动能增大，两者之和才守恒；有阻力时还要追踪耗散去向。",
+        "由机械能差求耗散：无其他输入输出或储能形式变化时，重力势能的减少量等于动能增加量加耗散。因此下落题可以用$E_{\\text{耗散}}=-\\Delta E_p-\\Delta E_k$。结果必须非负；若算成负值，应检查符号、是否有外界供能，或是否漏了能量通道。",
+        "能量式能回答什么：能量差给出速率的平方，不能单独确定运动方向、过程时间或拉力随时间怎样变化。水平题给的是电机对物块做功，不是电机电能输入；没有效率或启动曲线，不能进一步推算耗电量、恒定牵引力或到达末速率所用时间。"
+      ],
+      "recap": [
+        "边界、初末状态、输入输出和内部储能逐项对应。",
+        "固定面母题50J=30J动能+20J内能；训练30J=22J动能+8J耗散。",
+        "只求题给信息能确定的量；示范后的原训练和检测不再算首次陌生题。"
+      ],
+      "pitfalls": [
+        "把摩擦导致的内能增加称为温差热传递，又作为外部输入加一次。",
+        "机械能减少不表示总能量消失；已写势能变化就不再重复添加对应保守力功。",
+        "运动接触面仍用固定面公式，或擅自把接触内能全分给物块。"
+      ],
+      "concept_review_question_ids": [
+        "PHY-MECH-0039-practice",
+        "PHY-MECH-0039-check",
+        "PHY-MECH-0034-practice",
+        "PHY-MECH-0037-practice",
+        "PHY-MECH-0037-check",
+        "PHY-MECH-0038-practice"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0034-practice",
+          "PHY-MECH-0038-practice",
+          "PHY-MECH-0031-check"
+        ],
+        [
+          "PHY-MECH-0039-practice",
+          "PHY-MECH-0039-check",
+          "PHY-MECH-0037-practice"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0039-practice",
+        "PHY-MECH-0039-check",
+        "PHY-MECH-0034-practice",
+        "PHY-MECH-0037-practice",
+        "PHY-MECH-0037-check",
+        "PHY-MECH-0038-practice",
+        "PHY-MECH-0031-check"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：ΣW=ΔK给合功与初末动能关系；未代本候选1kg、2到6m/s或给16J。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-practice",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "core-answer",
+          "detail": "直接回答自由下落时动能增大而K+Ep守恒，覆盖先修训练答案。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-check",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：运动接触面需另算两侧功；未直接完成无摩擦运动斜面支持力做功的检测论证。 部分边界提示：禁止运动接触面沿用固定面结论；未直接给无摩擦支持力的功。"
+        },
+        {
+          "question_id": "PHY-MECH-0038-practice",
+          "knowledge_id": "PHY-MECH-0038",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：固定面s相对=s与耗散fs、摩擦功−fs；本候选仍需代2N和5m，未给10J。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0034-practice",
+            "knowledge_id": "PHY-MECH-0034",
+            "scope": "partial-answer",
+            "detail": "部分方法曝光：用½mv²反解速率，提供同一动能定理方法；没有本候选16J答案。"
+          },
+          {
+            "question_id": "PHY-MECH-0038-practice",
+            "knowledge_id": "PHY-MECH-0038",
+            "scope": "partial-answer",
+            "detail": "部分方法曝光：固定面fs算耗散，候选参数不同，没有10J结果。"
+          },
+          {
+            "question_id": "PHY-MECH-0031-check",
+            "knowledge_id": "PHY-MECH-0031",
+            "scope": "core-answer",
+            "detail": "直接用垂直位移的重力/支持力功为零解释；候选合力同样垂直速度时可沿用这一核心判据。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0037-practice",
+            "knowledge_id": "PHY-MECH-0037",
+            "scope": "partial-answer",
+            "detail": "部分反例提示：下落动能增加22J，提示动能非单独守恒；这不是无阻力自由下落的全部论证。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：ΣW=ΔK给合功与初末动能关系；未代本候选1kg、2到6m/s或给16J。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-practice",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "core-answer",
+          "detail": "直接回答自由下落时动能增大而K+Ep守恒，覆盖先修训练答案。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-check",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：运动接触面需另算两侧功；未直接完成无摩擦运动斜面支持力做功的检测论证。 部分边界提示：禁止运动接触面沿用固定面结论；未直接给无摩擦支持力的功。"
+        },
+        {
+          "question_id": "PHY-MECH-0038-practice",
+          "knowledge_id": "PHY-MECH-0038",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：固定面s相对=s与耗散fs、摩擦功−fs；本候选仍需代2N和5m，未给10J。"
+        },
+        {
+          "question_id": "PHY-MECH-0031-check",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "core-answer",
+          "detail": "直接用垂直位移的重力/支持力功为零解释；候选合力同样垂直速度时可沿用这一核心判据。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0039-mother",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：先给该原题所用方程、边界或推理链条；本区尚未逐数值求出该题全部答案。",
+          "snapshot": {
+            "id": "PHY-MECH-0039-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0039",
+            "type": "open",
+            "prompt": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+            "context": "",
+            "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题完整示范",
+          "problem": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+          "question_preview": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+          "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：地面参考系；物块质量不变，水平面固定，滑动摩擦大小4N按题给恒定。；忽略其他机械耗散、声能储存与对外热传递；电机给物块的50J机械功，不是电源总输入。\n读取初末状态：质量$2\\,\\mathrm{kg}$，初速率0，水平移动$5\\,\\mathrm m$。水平位移使重力势能不变；重力和支持力均与位移垂直，其功为零。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "单块动能账中，电机做正功$W_{\\text{电机}}=50\\,\\mathrm J$。固定面上摩擦反对滑动，块侧摩擦功$W_f=-4\\times5=-20\\,\\mathrm J$。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "累计所有力的功：$\\Delta E_k=50-20=30\\,\\mathrm J$。50J不能直接全部算作末动能，因为有20J经接触耗散。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "把初速率0代入动能式：$\\frac12\\times2v^2=30$，解得末速率$v=\\sqrt{30}\\,\\mathrm{m/s}$，约$5.48\\,\\mathrm{m/s}$；取非负根，因为题问速率。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "扩大到物块与固定面组成的接触系统。固定面的宏观动能不变，内部摩擦耗散取相对滑动路程$5\\,\\mathrm m$，得$E_{\\text{耗散}}=4\\times5=20\\,\\mathrm J$。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "系统能量账为$50=30+20$：外部机械输入分成物块动能与接触对内能增加；固定面的摩擦机械功为零不代表它不能分得内能。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "原解析写“热量$Q=20\\,\\mathrm J$”，其数值保留。在这里它表示摩擦转化的接触内能；没有温差、热流或热容量条件，不能说外界传入20J热，也不能说全部20J留在物块。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "按原问题序给出末速率与内能转化量。该能量账没有给时间，不反推加速度或恒定电机拉力；电机效率也未给，不把50J当作耗电量。\n讲解结论：$v=\\sqrt{30}\\,\\mathrm{m/s}\\approx5.48\\,\\mathrm{m/s}$；摩擦转化为接触对内能的能量为$20\\,\\mathrm J$。\n检查：回代$\\frac12mv^2=30J$，加20J等于50J。；摩擦功−20J、耗散+20J符号不同；牛·米=焦耳，速率单位m/s。"
+            }
+          ],
+          "transfer": "改变系统时同步改变记账形式；若接触面运动，先重新计算相对滑动，不能把单侧摩擦功绝对值无条件当双方内能增加。",
+          "source_kind": "original-mother-example",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0039].examples[0]",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0039-mother",
+              "knowledge_id": "PHY-MECH-0039",
+              "scope": "core-answer",
+              "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+              "snapshot": {
+                "id": "PHY-MECH-0039-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0039",
+                "type": "open",
+                "prompt": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+                "context": "",
+                "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。"
+              }
+            }
+          ],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "功能关系与总能量守恒｜原母题：分析与结论",
+            "description": "【母题分析 stage-analysis-1】块侧摩擦功−4×5=−20J，净功30J。输入50J条长500；动能30J条长300、接触内能20J条长200，同尺分配50=30+20。\n【母题结论 stage-conclusion-1】½×2×v²=30，v=√30m/s；接触对内能增加20J。这是摩擦耗散，不是温差热传递，也不规定两侧各自分配。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0034-practice",
+              "PHY-MECH-0038-practice",
+              "PHY-MECH-0031-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m39-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练条件迁移示范",
+          "problem": "【原创训练题】物体下落损失重力势能$30\\,\\mathrm{J}$，动能增加$22\\,\\mathrm{J}$，阻力耗散多少？",
+          "question_preview": "【原创训练题】物体下落损失重力势能$30\\,\\mathrm{J}$，动能增加$22\\,\\mathrm{J}$，阻力耗散多少？",
+          "answer": "【答案与解析；作答后显示】在无其他能量通道时，耗散为$30-22=8\\,\\mathrm{J}$。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：训练是独立下落情况，不继承母题2kg、5m、4N或电机。；题给30J势能减少与22J动能增加；按原解析明确无其他能量通道，耗散去向纳入系统。\n题目直接给两个能量变化量，不需要质量、高度或时间。把“损失重力势能30J”写作$\\Delta E_p=-30\\,\\mathrm J$。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "把“动能增加22J”写作$\\Delta E_k=+22\\,\\mathrm J$。正负号说明能量变化方向，不能把两个“大小”都当正项相加。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "机械能变化$\\Delta E_{\\text{机械}}=\\Delta E_k+\\Delta E_p=22-30=-8\\,\\mathrm J$，机械能减少8J。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "按无其他通道的假设，减少的机械能转为阻力耗散，$E_{\\text{耗散}}=-\\Delta E_{\\text{机械}}=8\\,\\mathrm J$。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "改写为流向核对：$30=22+8$。势能释放一部分增加动能，余下部分转入内能等已纳入的耗散去向，总量没有消失。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "不能再把重力做的30J功加为额外输入：势能减少30J已经代表同一重力转化，重复加会得出错误账。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "结果为正符合阻力耗散的符号。没有说明阻力恒定或给路程，不能由8J求阻力大小，也不能确定物体与介质的内能分配。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "答案只在所声明无其他通道的模型中成立；若有电机供能或其他储能变化，先补完整能量账再求耗散，不能只做30−22。\n讲解结论：无其他能量通道时，阻力耗散$E_{\\text{耗散}}=30-22=8\\,\\mathrm J$。\n检查：势能减少30J=动能增加22J+耗散8J。；机械能变化−8J与耗散量+8J区分；能量守恒不意味着机械能或动能单独守恒。"
+            }
+          ],
+          "transfer": "从给定初末能量差计算耗散，不把能量差当作某个物体的温差热输入。",
+          "source_kind": "original-training-question",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0039].trainItems",
+          "reference_examples": [],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "功能关系与总能量守恒｜原训练：分析与结论",
+            "description": "【训练分析 stage-analysis-2】ΔE机械=22−30。势能释放条540、动能条396、耗散余段144，按18像素/J同尺；已计势能就不重复添加重力功。\n【训练结论 stage-conclusion-2】耗散8J，30J=22J+8J；能量未消失，不由这些能量差给出阻力、时间或内能分配。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0039-practice",
+              "PHY-MECH-0039-check",
+              "PHY-MECH-0037-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m39-e2-solution"
+            }
+          }
+        }
+      ],
+      "author_provenance": {
+        "head": "b800e3599355bd2d05a37608b5db075fd763eca7",
+        "batch": "physics-energy-orbits-power-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      },
+      "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0039-mother",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "core-answer",
+          "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+          "snapshot": {
+            "id": "PHY-MECH-0039-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0039",
+            "type": "open",
+            "prompt": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+            "context": "",
+            "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。"
+          }
+        }
+      ]
+    },
+    "PHY-MECH-0029": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0029",
+      "title": "升轨后的慢，与推进时的快",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-energy-orbits-power-five-20261005-v1",
+      "hook": "短时推进改变卫星在同一位置的速度，从而改变轨道；引力单独作用的后续飞行中机械能守恒。瞬时加速与最终高圆轨道速度较小并不矛盾。",
+      "reading_goal": "区别同一位置推进、无动力飞行和不同圆轨道初末比较。",
+      "prerequisites": [
+        "PHY-MECH-0026",
+        "PHY-MECH-0027",
+        "PHY-MECH-0039"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/lesson.json",
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "os-grav",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+          "locator": "§13.3 Gravitational Potential Energy beyond Earth；Escape velocity Eq13.6；Energy and gravitationally bound objects（网页31–49、85–98、125–133）",
+          "supports": [
+            "引力势能以无穷远为零与理想逃逸阈值",
+            "外部球对称/点质量模型和避免碰撞的边界"
+          ],
+          "limits": "不代表实际发射方案、燃料消耗或内区引力；碰撞与外部扰动需另论，原题跨轨能量差自行推导。",
+          "read": true
+        },
+        {
+          "id": "os-orbit",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+          "locator": "§13.4 Eq13.7–13.9；Energy in Circular Orbits（网页34–50、138–151）",
+          "supports": [
+            "圆轨道引力等于径向合力",
+            "圆轨道动能与总机械能关系"
+          ],
+          "limits": "限定无动力圆轨道及明确距离；不把圆轨公式用于任意椭圆点，双星总质量周期在本文重新推导。",
+          "read": true
+        },
+        {
+          "id": "os-energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+          "locator": "§8.3 Eq8.12–8.13；Problem-Solving Strategy；Example8.8；Systems with Several Particles（网页34–56、93–117、155–156）",
+          "supports": [
+            "系统、势能与非保守功的记账关系",
+            "阻力下机械能耗散仍有去向"
+          ],
+          "limits": "教材仅支持原理，原题数值与图独立推导；不指定摩擦发热在两物体间的分配或证明现实收率。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "三个过程分别提问",
+          "body": "先分清在同一位置的短时推进、只受引力的飞行、以及两个不同圆轨道的初末状态比较。推进能改变机械能，无动力段机械能守恒；初末圆轨速率的大小关系不直接决定任意一次推进该加速还是减速。"
+        },
+        {
+          "title": "先修：圆轨道的半径与速率",
+          "body": "在固定中心近似中，卫星质量$m$远小于中心质量$M$，$R$表示中心到卫星的距离，不是离表面高度。圆轨道只受引力时，$GMm/R^2=mv_c^2/R$，约去$m$得$v_c^2=GM/R$。圆轨速率随半径增大而减小；椭圆某点不能把到焦点距离直接当曲率半径套这条式。"
+        },
+        {
+          "title": "引力势能为何为负",
+          "body": "取无限远势能为零，点质量或球对称天体外部的势能为$E_p=-GMm/R$。向外移动时它由更负变为较不负，势能增大。这里只讨论外部低速经典模型，忽略其他天体、空气阻力，且轨道不与中心天体碰撞。"
+        },
+        {
+          "title": "圆轨道总能量由两项相加",
+          "body": "圆轨道$E_k=\\frac12mv_c^2=GMm/(2R)$，于是$E=E_k+E_p=-GMm/(2R)$。较高圆轨道动能较小，势能增大量却是动能减小量的两倍，因此总机械能增大。此式中的$R$只用于圆轨道；无动力椭圆的总能量用半长轴，不用任意瞬时距离替代。"
+        },
+        {
+          "title": "同点顺向推进与最终高轨",
+          "body": "在原圆轨道同一点短时顺向推进，位置几乎不变，势能不变，速率增大使动能及机械能增大。若尚未达到逃逸阈值，后续可进入外展椭圆；飞往远处时引力使动能减小、势能增大。在较高位置还需恰当调整，才形成高圆轨，不能把初末两个圆轨速率差当作一次同点速度增量。"
+        },
+        {
+          "title": "无动力段只换能量形式",
+          "body": "在只受引力的同一无动力轨道上，$E_k+E_p$保持不变。从近地点向远地点走，$R$增大使势能增大、速率降低；机械能没有因减速而减少。这里速率变化与曲率变化同时存在，不使用匀速圆周方程解释整段飞行。"
+        },
+        {
+          "title": "逃逸比较必须在同一位置",
+          "body": "在外部位置$R$，若此后无动力且能向外远离而不碰撞，最低逃逸阈值对应$E=0$，即$\\frac12mv_{esc}^2-GMm/R=0$。本课比较的是该位置逃逸速率与该位置圆轨速率，两者的距离相同；不能把$r$处逃逸与$2r$处圆轨混在同点比值中。"
+        },
+        {
+          "title": "净功的对象和边界",
+          "body": "对质量不变的卫星及固定引力势能模型，把引力功纳入势能后，外界非引力净机械功等于$\\Delta(E_k+E_p)$。两圆轨初末差只能给这个净功，不能给每次推进功、推进时刻、飞行时间或燃料消耗；实际火箭质量变化与损耗也不包含在题设模型中。"
+        }
+      ],
+      "scope": [
+        "区别同一位置推进、无动力飞行和不同圆轨道初末比较。",
+        "从引力、动能和势能推导圆轨道能量；求理想同点逃逸阈值。",
+        "三个过程分别提问：先分清在同一位置的短时推进、只受引力的飞行、以及两个不同圆轨道的初末状态比较。推进能改变机械能，无动力段机械能守恒；初末圆轨速率的大小关系不直接决定任意一次推进该加速还是减速。",
+        "先修：圆轨道的半径与速率：在固定中心近似中，卫星质量$m$远小于中心质量$M$，$R$表示中心到卫星的距离，不是离表面高度。圆轨道只受引力时，$GMm/R^2=mv_c^2/R$，约去$m$得$v_c^2=GM/R$。圆轨速率随半径增大而减小；椭圆某点不能把到焦点距离直接当曲率半径套这条式。",
+        "引力势能为何为负：取无限远势能为零，点质量或球对称天体外部的势能为$E_p=-GMm/R$。向外移动时它由更负变为较不负，势能增大。这里只讨论外部低速经典模型，忽略其他天体、空气阻力，且轨道不与中心天体碰撞。",
+        "圆轨道总能量由两项相加：圆轨道$E_k=\\frac12mv_c^2=GMm/(2R)$，于是$E=E_k+E_p=-GMm/(2R)$。较高圆轨道动能较小，势能增大量却是动能减小量的两倍，因此总机械能增大。此式中的$R$只用于圆轨道；无动力椭圆的总能量用半长轴，不用任意瞬时距离替代。",
+        "同点顺向推进与最终高轨：在原圆轨道同一点短时顺向推进，位置几乎不变，势能不变，速率增大使动能及机械能增大。若尚未达到逃逸阈值，后续可进入外展椭圆；飞往远处时引力使动能减小、势能增大。在较高位置还需恰当调整，才形成高圆轨，不能把初末两个圆轨速率差当作一次同点速度增量。",
+        "无动力段只换能量形式：在只受引力的同一无动力轨道上，$E_k+E_p$保持不变。从近地点向远地点走，$R$增大使势能增大、速率降低；机械能没有因减速而减少。这里速率变化与曲率变化同时存在，不使用匀速圆周方程解释整段飞行。",
+        "逃逸比较必须在同一位置：在外部位置$R$，若此后无动力且能向外远离而不碰撞，最低逃逸阈值对应$E=0$，即$\\frac12mv_{esc}^2-GMm/R=0$。本课比较的是该位置逃逸速率与该位置圆轨速率，两者的距离相同；不能把$r$处逃逸与$2r$处圆轨混在同点比值中。",
+        "净功的对象和边界：对质量不变的卫星及固定引力势能模型，把引力功纳入势能后，外界非引力净机械功等于$\\Delta(E_k+E_p)$。两圆轨初末差只能给这个净功，不能给每次推进功、推进时刻、飞行时间或燃料消耗；实际火箭质量变化与损耗也不包含在题设模型中。"
+      ],
+      "recap": [
+        "圆轨v随R增大而减小，圆轨E=−GMm/(2R)却增大。",
+        "r到2r：末/初速率1/√2，净外功+GMm/(4r)；同点逃逸/圆轨为√2。",
+        "无动力减速可伴势能增加，总机械能不变；题给初末差不决定推进方案。"
+      ],
+      "pitfalls": [
+        "把两个圆轨初末速率差当作同一点推进所需的速度增量。",
+        "只算动能，漏掉引力势能，或把负数绝对值更大叫能量更大。",
+        "无动力椭圆某点直接套圆轨v²=GM/R；推进阶段却强行让机械能守恒。"
+      ],
+      "concept_review_question_ids": [
+        "PHY-MECH-0029-practice",
+        "PHY-MECH-0029-check",
+        "PHY-MECH-0026-practice",
+        "PHY-MECH-0026-check",
+        "PHY-MECH-0027-check",
+        "PHY-MECH-0025-check",
+        "PHY-MECH-0023-practice",
+        "PHY-MECH-0023-check",
+        "PHY-MECH-0039-check",
+        "PHY-MECH-0037-practice",
+        "PHY-MECH-0034-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0029-check",
+          "PHY-MECH-0027-check",
+          "PHY-MECH-0025-check",
+          "PHY-MECH-0039-check"
+        ],
+        [
+          "PHY-MECH-0029-practice",
+          "PHY-MECH-0026-practice",
+          "PHY-MECH-0026-check",
+          "PHY-MECH-0023-practice",
+          "PHY-MECH-0037-practice"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0029-practice",
+        "PHY-MECH-0029-check",
+        "PHY-MECH-0026-practice",
+        "PHY-MECH-0026-check",
+        "PHY-MECH-0027-check",
+        "PHY-MECH-0025-check",
+        "PHY-MECH-0023-practice",
+        "PHY-MECH-0023-check",
+        "PHY-MECH-0039-check",
+        "PHY-MECH-0037-practice",
+        "PHY-MECH-0034-check"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0026-practice",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：vc²=GM/R；未给地表GM=gR²转换，未直接写√(gR)。"
+        },
+        {
+          "question_id": "PHY-MECH-0026-check",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "core-answer",
+          "detail": "核心方法提示：卫星质量m在径向方程约去，已曝光不能由圆轨速率/半径反求卫星质量的关键原因；未另推周期反求中心质量。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-check",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "core-answer",
+          "detail": "直接说椭圆某点不能把焦点距离当曲率半径，覆盖检测核心答案。 直接指出无动力椭圆点不能套圆轨公式，覆盖检测核心。"
+        },
+        {
+          "question_id": "PHY-MECH-0025-check",
+          "knowledge_id": "PHY-MECH-0025",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：点质量或球对称天体外部公式；未给内部质量分布/球壳推导。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-practice",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：径向mv²/R提供向心加速度v²/R关系，候选20m、10m/s未代入。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-check",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：非匀速曲线飞行不能整段套匀速圆周方程；未直接分解一般圆周切向合力。"
+        },
+        {
+          "question_id": "PHY-MECH-0039-check",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：把引力功纳入势能后非引力功才对应机械能差，提示避免重复记重力功。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-practice",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "部分能量方法提示：无动力引力运动K与Ep互换而总和保持；本段是轨道外飞，不直接叙述近地自由下落。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分反例方法提示：圆轨非零引力只作径向合力且速率固定，帮助区分零功与零力；未在本句直接写总功0。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0027-check",
+            "knowledge_id": "PHY-MECH-0027",
+            "scope": "partial-answer",
+            "detail": "部分边界提示：要求初末圆轨分别使用圆轨方程；没有在该步单独给椭圆曲率解释。"
+          },
+          {
+            "question_id": "PHY-MECH-0025-check",
+            "knowledge_id": "PHY-MECH-0025",
+            "scope": "partial-answer",
+            "detail": "部分边界提示：初末为外部圆轨并用对应方程；不直接解内部r趋0问题。"
+          },
+          {
+            "question_id": "PHY-MECH-0039-check",
+            "knowledge_id": "PHY-MECH-0039",
+            "scope": "core-answer",
+            "detail": "直接禁止在势能变化后再加引力功，覆盖本批另一课检测核心。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0026-practice",
+            "knowledge_id": "PHY-MECH-0026",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：先由引力得到圆轨速率，地表g转换仍未展示。"
+          },
+          {
+            "question_id": "PHY-MECH-0026-check",
+            "knowledge_id": "PHY-MECH-0026",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：圆轨速率最终不含m；未直接回答周期反推哪一个质量。"
+          },
+          {
+            "question_id": "PHY-MECH-0023-practice",
+            "knowledge_id": "PHY-MECH-0023",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：圆轨引力与mv²/R相等；没有本候选5m/s²结果。"
+          },
+          {
+            "question_id": "PHY-MECH-0037-practice",
+            "knowledge_id": "PHY-MECH-0037",
+            "scope": "partial-answer",
+            "detail": "训练结论替代文字说明无动力减速时动能与势能互换，总机械能不变；未完成近地自由下落中动能增大的方向判断。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0026-practice",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：vc²=GM/R；未给地表GM=gR²转换，未直接写√(gR)。"
+        },
+        {
+          "question_id": "PHY-MECH-0026-check",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "core-answer",
+          "detail": "核心方法提示：卫星质量m在径向方程约去，已曝光不能由圆轨速率/半径反求卫星质量的关键原因；未另推周期反求中心质量。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-check",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "core-answer",
+          "detail": "直接说椭圆某点不能把焦点距离当曲率半径，覆盖检测核心答案。 直接指出无动力椭圆点不能套圆轨公式，覆盖检测核心。"
+        },
+        {
+          "question_id": "PHY-MECH-0025-check",
+          "knowledge_id": "PHY-MECH-0025",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：点质量或球对称天体外部公式；未给内部质量分布/球壳推导。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-practice",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：径向mv²/R提供向心加速度v²/R关系，候选20m、10m/s未代入。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-check",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：非匀速曲线飞行不能整段套匀速圆周方程；未直接分解一般圆周切向合力。"
+        },
+        {
+          "question_id": "PHY-MECH-0039-check",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "core-answer",
+          "detail": "部分方法提示：把引力功纳入势能后非引力功才对应机械能差，提示避免重复记重力功。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-practice",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "部分能量方法提示：无动力引力运动K与Ep互换而总和保持；本段是轨道外飞，不直接叙述近地自由下落。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分反例方法提示：圆轨非零引力只作径向合力且速率固定，帮助区分零功与零力；未在本句直接写总功0。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0029-mother",
+          "knowledge_id": "PHY-MECH-0029",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：先给该原题所用方程、边界或推理链条；本区尚未逐数值求出该题全部答案。",
+          "snapshot": {
+            "id": "PHY-MECH-0029-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0029",
+            "type": "open",
+            "prompt": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+            "context": "",
+            "answer": "初末圆轨道速率比$v_f/v_i=1/\\sqrt2$。能量由$-GMm/(2r)$变为$-GMm/(4r)$，增加$GMm/(4r)>0$；因此外界须净做正功。该结论比较的是初末轨道，不表示每个推进阶段都在减速。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题完整示范",
+          "problem": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+          "question_preview": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+          "answer": "初末圆轨道速率比$v_f/v_i=1/\\sqrt2$。能量由$-GMm/(2r)$变为$-GMm/(4r)$，增加$GMm/(4r)>0$；因此外界须净做正功。该结论比较的是初末轨道，不表示每个推进阶段都在减速。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：同一中心天体$M$，卫星$m$不变且$m\\ll M$，圆轨半径为球心距离，两个轨道均在天体外部。；无限远势能为零；忽略阻力、扰动和其他能量通道；只比较初末圆轨，不指定实际转移方案。\n初轨半径$r$，末轨半径$2r$。这是两个不同位置的圆轨状态；先分别使用圆轨道引力方程，不把两状态想成一次原位置的推进前后。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "初速率$v_i=\\sqrt{GM/r}$，末速率$v_f=\\sqrt{GM/(2r)}$，相除得$v_f/v_i=1/\\sqrt2$。高圆轨最终更慢。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "初动能$E_{ki}=GMm/(2r)$、末动能$E_{kf}=GMm/(4r)$，故$\\Delta E_k=-GMm/(4r)$。只看到这一项就说要净做负功会漏掉势能。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "初势能$E_{pi}=-GMm/r$、末势能$E_{pf}=-GMm/(2r)$，所以$\\Delta E_p=+GMm/(2r)$。注意负数变得不那么负表示能量增加。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "相加得初总能量$E_i=-GMm/(2r)$、末总能量$E_f=-GMm/(4r)$；因此$\\Delta E=+GMm/(4r)$，势能增量大于动能减小量。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "把引力功已经记作势能变化，外界非引力净机械功为$W_{\\text{外,净}}=\\Delta E=GMm/(4r)>0$。不再另加一遍引力功，不把该净机械功叫电源或燃料总输入。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "在原位置顺向推进时速率通常增大，而此后无动力向外飞行速率可减小；到外轨圆化还须适当调整。本题不指定转移路线，不能推出每段都减速、每段都加速或一次速度增量等于$v_f-v_i$。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "用独立差额核对：$-GMm/(4r)+GMm/(2r)=+GMm/(4r)$。按原题回答末/初速率、初末机械能和是否需外界净正功，不求未给的时间和具体推进细节。\n讲解结论：$v_f/v_i=1/\\sqrt2$；$E_i=-GMm/(2r)$、$E_f=-GMm/(4r)$；外界净做正功$GMm/(4r)$。\n检查：总机械能增量=动能减量与势能增量的代数和。；GMm/r量纲为能量；速率比无量纲；两状态均为负能束缚圆轨，不是逃逸。"
+            }
+          ],
+          "transfer": "跨轨比较同时看动能和势能；同点推进先固定位置再判断速度和能量，不能混用两类比较。",
+          "source_kind": "original-mother-example",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0029].examples[0]",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0029-mother",
+              "knowledge_id": "PHY-MECH-0029",
+              "scope": "core-answer",
+              "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+              "snapshot": {
+                "id": "PHY-MECH-0029-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0029",
+                "type": "open",
+                "prompt": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+                "context": "",
+                "answer": "初末圆轨道速率比$v_f/v_i=1/\\sqrt2$。能量由$-GMm/(2r)$变为$-GMm/(4r)$，增加$GMm/(4r)>0$；因此外界须净做正功。该结论比较的是初末轨道，不表示每个推进阶段都在减速。"
+              }
+            }
+          ],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "变轨、逃逸与轨道能量｜原母题：分析与结论",
+            "description": "【母题分析 stage-analysis-1】令C=GMm/r，零能量横线下的初E条为−C/2、末E条为−C/4，长度110:55；净变化向上+C/4表示机械能增大。\n【母题结论 stage-conclusion-1】vf/vi=1/√2，ΔK=−C/4，ΔEp=+C/2，净外功+C/4=GMm/(4r)。跨轨最终速率低，不等于同一点推进应刹车。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0029-check",
+              "PHY-MECH-0027-check",
+              "PHY-MECH-0025-check",
+              "PHY-MECH-0039-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m29-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练条件迁移示范",
+          "problem": "【原创训练题】同一位置的逃逸速度与圆轨道速度之比是多少？",
+          "question_preview": "【原创训练题】同一位置的逃逸速度与圆轨道速度之比是多少？",
+          "answer": "【答案与解析；作答后显示】$v_{esc}/v_c=\\sqrt2$，假设忽略阻力且逃逸至无穷远末速可趋零。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：独立比较同一外部位置$R$，同一中心质量；训练不沿用母题两个半径r与2r的比较。；忽略阻力与扰动，逃逸至无限远末速可趋零，此后无动力并避免碰撞；两种速率均为理想阈值。\n把训练中的“同一位置”统一记为$R$。圆轨速率和逃逸阈值都必须在这个距离计算，不能分别代$r$与$2r$。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "圆轨时引力提供径向合力：$GMm/R^2=mv_c^2/R$，得$v_c=\\sqrt{GM/R}$。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "最低逃逸以无限远势能0且末动能趋0为边界；所需初机械能为0，而非圆轨的负能量。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "在出发位置列$\\frac12mv_{esc}^2-GMm/R=0$，整理得$v_{esc}=\\sqrt{2GM/R}$；这是避免其他损失的最低阈值。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "同点相除，$v_{esc}/v_c=\\sqrt{2GM/R}/\\sqrt{GM/R}=\\sqrt2$。不是母题高轨/低轨的$1/\\sqrt2$。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "能量校验：圆轨$E_c=-GMm/(2R)$；提高到逃逸阈值0需要增加机械能$GMm/(2R)$，与增大的动能相符。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "如果以高于阈值的速度向外无动力飞行，远处仍可剩下动能；本题只问最低阈值比，不计算末速，也不把任何朝向都视为一定能避开有限天体碰撞。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "给出无量纲比值并重申同一点、同中心、无损耗条件。这个理想速率不等于实际运载火箭每段发动机速度增量或现实发射要求。\n讲解结论：同一位置、理想无损耗最低逃逸条件下，$v_{esc}/v_c=\\sqrt2$。\n检查：比值中的M、m与R消去；圆轨E<0，阈值E=0。；若把两个位置混用，就不再是本训练的同点比较。"
+            }
+          ],
+          "transfer": "先核实被比较的是同一点还是不同轨道，再选择引力方程或能量阈值。",
+          "source_kind": "original-training-question",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0029].trainItems",
+          "reference_examples": [],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "变轨、逃逸与轨道能量｜原训练：分析与结论",
+            "description": "【训练分析 stage-analysis-2】圆轨vc²=GM/R；逃逸½mvesc²−GMm/R=0。速度条长170与170√2，同尺表示同点两种速率大小，不表示推进方向。\n【训练结论 stage-conclusion-2】vesc/vc=√2，圆轨E<0而最低逃逸E=0；无动力段减速时动能减小、势能增大，总机械能保持。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0029-practice",
+              "PHY-MECH-0026-practice",
+              "PHY-MECH-0026-check",
+              "PHY-MECH-0023-practice",
+              "PHY-MECH-0037-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m29-e2-solution"
+            }
+          }
+        }
+      ],
+      "author_provenance": {
+        "head": "b800e3599355bd2d05a37608b5db075fd763eca7",
+        "batch": "physics-energy-orbits-power-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      },
+      "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0029-mother",
+          "knowledge_id": "PHY-MECH-0029",
+          "scope": "core-answer",
+          "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+          "snapshot": {
+            "id": "PHY-MECH-0029-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0029",
+            "type": "open",
+            "prompt": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+            "context": "",
+            "answer": "初末圆轨道速率比$v_f/v_i=1/\\sqrt2$。能量由$-GMm/(2r)$变为$-GMm/(4r)$，增加$GMm/(4r)>0$；因此外界须净做正功。该结论比较的是初末轨道，不表示每个推进阶段都在减速。"
+          }
+        }
+      ]
+    },
+    "PHY-MECH-0030": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0030",
+      "title": "两颗星各有半径，共用一个周期",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-energy-orbits-power-five-20261005-v1",
+      "hook": "两颗质量不可相互忽略的天体在相互引力作用下可绕共同质心转动。圆轨道双星具有相同角速度，但各自轨道半径不同。",
+      "reading_goal": "区分两星间距与各自质心轨道半径；从质心和真实受力推导共同角速度。",
+      "prerequisites": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0023"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/lesson.json",
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "os-com",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+          "locator": "§9.6 Eq9.29–9.33；Earth-Moon System Example9.16（网页160–219）",
+          "supports": [
+            "质心坐标按质量加权及两体质心位置"
+          ],
+          "limits": "仅支持质心定义；共同圆轨角速度、周期与本题比例由牛顿引力/径向方程另推。",
+          "read": true
+        },
+        {
+          "id": "os-orbit",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+          "locator": "§13.4 Eq13.7–13.9；Energy in Circular Orbits（网页34–50、138–151）",
+          "supports": [
+            "圆轨道引力等于径向合力",
+            "圆轨道动能与总机械能关系"
+          ],
+          "limits": "限定无动力圆轨道及明确距离；不把圆轨公式用于任意椭圆点，双星总质量周期在本文重新推导。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "参考系选在共同质心",
+          "body": "理想孤立两星只相互吸引，质心在惯性系中匀速运动。可选择质心静止的惯性系，两星绕质心运动；“孤立”排除外界显著扰动，不能因为某颗较重就直接把它固定。"
+        },
+        {
+          "title": "三条距离不能混",
+          "body": "令两星质量为$m_1,m_2$，到质心距离分别$r_1,r_2$，两星间距为$d$。质心位于连线上，故$r_1+r_2=d$。引力使用两星中心之间的$d$，每星向心加速度使用该星自己的$r_i$。"
+        },
+        {
+          "title": "质心定义给半径分配",
+          "body": "在质心为原点的一维连线坐标中，两星位于相反方向。质量加权坐标和为零，得$m_1r_1=m_2r_2$。结合半径和，$r_1=m_2d/(m_1+m_2)$、$r_2=m_1d/(m_1+m_2)$；重星离质心更近。"
+        },
+        {
+          "title": "圆轨道共用角速度",
+          "body": "孤立圆轨双星的连线绕质心转过同一角度，且两星始终在质心两侧，因此角速度大小同为$\\omega$，周期同为$T=2\\pi/\\omega$。线速度大小分别为$v_i=\\omega r_i$，质量不同不意味着周期不同，线速度却可不同。"
+        },
+        {
+          "title": "引力不是额外向心力",
+          "body": "两星之间的相互引力大小相同$F=Gm_1m_2/d^2$，方向沿连线向对方，也指向各自轨道圆心。它本身提供所需径向合力，不再另画一个“向心力”。分别列$F=m_1\\omega^2r_1=m_2\\omega^2r_2$，每项对应同一颗星。"
+        },
+        {
+          "title": "用一个方程推出周期",
+          "body": "代入$r_1=m_2d/(m_1+m_2)$，第一星方程约去$m_1m_2$得$\\omega^2=G(m_1+m_2)/d^3$，所以$T=2\\pi\\sqrt{d^3/[G(m_1+m_2)]}$。总质量保持时$T\\propto d^{3/2}$；这里d仍是两星间距。"
+        },
+        {
+          "title": "不等质量与等质量要重读",
+          "body": "母题给$m$与$3m$，训练却另给等质量双星。训练不继承母题的质量比；等质量时两半径各为$d/2$，仍要把间距d放入周期式。只要各星质量不变，总质量不变，就可比较不同d下的周期。"
+        },
+        {
+          "title": "模型边界和轻卫星极限",
+          "body": "以上恒定半径与共同恒角速度关系限理想圆轨，点质量或球对称不相交天体且低速牛顿模型。若椭圆轨道，瞬时距离会变化，不能把某一d当圆轨周期半径。只有$m_1\\ll m_2$时重星轨道幅度才很小，可近似固定中心。"
+        }
+      ],
+      "scope": [
+        "区分两星间距与各自质心轨道半径；从质心和真实受力推导共同角速度。",
+        "求m与3m的轨道半径及周期，并迁移到等质量双星的间距比例。",
+        "参考系选在共同质心：理想孤立两星只相互吸引，质心在惯性系中匀速运动。可选择质心静止的惯性系，两星绕质心运动；“孤立”排除外界显著扰动，不能因为某颗较重就直接把它固定。",
+        "三条距离不能混：令两星质量为$m_1,m_2$，到质心距离分别$r_1,r_2$，两星间距为$d$。质心位于连线上，故$r_1+r_2=d$。引力使用两星中心之间的$d$，每星向心加速度使用该星自己的$r_i$。",
+        "质心定义给半径分配：在质心为原点的一维连线坐标中，两星位于相反方向。质量加权坐标和为零，得$m_1r_1=m_2r_2$。结合半径和，$r_1=m_2d/(m_1+m_2)$、$r_2=m_1d/(m_1+m_2)$；重星离质心更近。",
+        "圆轨道共用角速度：孤立圆轨双星的连线绕质心转过同一角度，且两星始终在质心两侧，因此角速度大小同为$\\omega$，周期同为$T=2\\pi/\\omega$。线速度大小分别为$v_i=\\omega r_i$，质量不同不意味着周期不同，线速度却可不同。",
+        "引力不是额外向心力：两星之间的相互引力大小相同$F=Gm_1m_2/d^2$，方向沿连线向对方，也指向各自轨道圆心。它本身提供所需径向合力，不再另画一个“向心力”。分别列$F=m_1\\omega^2r_1=m_2\\omega^2r_2$，每项对应同一颗星。",
+        "用一个方程推出周期：代入$r_1=m_2d/(m_1+m_2)$，第一星方程约去$m_1m_2$得$\\omega^2=G(m_1+m_2)/d^3$，所以$T=2\\pi\\sqrt{d^3/[G(m_1+m_2)]}$。总质量保持时$T\\propto d^{3/2}$；这里d仍是两星间距。",
+        "不等质量与等质量要重读：母题给$m$与$3m$，训练却另给等质量双星。训练不继承母题的质量比；等质量时两半径各为$d/2$，仍要把间距d放入周期式。只要各星质量不变，总质量不变，就可比较不同d下的周期。",
+        "模型边界和轻卫星极限：以上恒定半径与共同恒角速度关系限理想圆轨，点质量或球对称不相交天体且低速牛顿模型。若椭圆轨道，瞬时距离会变化，不能把某一d当圆轨周期半径。只有$m_1\\ll m_2$时重星轨道幅度才很小，可近似固定中心。"
+      ],
+      "recap": [
+        "r1+r2=d，m1r1=m2r2；两星共用ω和T，各自用ri算向心加速度。",
+        "m与3m：半径3d/4、d/4；总质量4m；线速度比3:1。",
+        "总质量不变的圆轨双星T∝d^(3/2)，d变4倍则T变8倍。"
+      ],
+      "pitfalls": [
+        "引力距离d与单星轨道半径ri混用，尤其不能各用ri计算不同大小的相互引力。",
+        "m与3m半径写成1:3，或误判两星周期不同。",
+        "训练等质量条件仍继承母题m与3m；未知转移过程擅自套机械能守恒。"
+      ],
+      "concept_review_question_ids": [
+        "PHY-MECH-0030-practice",
+        "PHY-MECH-0030-check",
+        "PHY-MECH-0023-practice",
+        "PHY-MECH-0023-check",
+        "PHY-MECH-0025-practice",
+        "PHY-MECH-0026-check",
+        "PHY-MECH-0027-practice",
+        "PHY-MECH-0027-check",
+        "PHY-MECH-0034-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0030-check",
+          "PHY-MECH-0023-practice",
+          "PHY-MECH-0031-check",
+          "PHY-MECH-0034-check"
+        ],
+        [
+          "PHY-MECH-0030-practice",
+          "PHY-MECH-0025-practice",
+          "PHY-MECH-0027-practice"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0030-practice",
+        "PHY-MECH-0030-check",
+        "PHY-MECH-0023-practice",
+        "PHY-MECH-0023-check",
+        "PHY-MECH-0025-practice",
+        "PHY-MECH-0026-check",
+        "PHY-MECH-0027-practice",
+        "PHY-MECH-0027-check",
+        "PHY-MECH-0034-check",
+        "PHY-MECH-0031-check"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0023-practice",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：径向合力=mω²r，结合v=ωr可得向心加速度；候选20m、10m/s未代入。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-check",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：恒定半径与共同恒角速度关系限圆轨；未完成一般非匀速圆周的切向合力分析。"
+        },
+        {
+          "question_id": "PHY-MECH-0025-practice",
+          "knowledge_id": "PHY-MECH-0025",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：引力质量乘积/d²，给相同反平方方法；未将行星质量/半径4倍/2倍代入g关系。 部分距离边界提示：引力取两中心间距；未给候选g比例运算。"
+        },
+        {
+          "question_id": "PHY-MECH-0026-check",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "partial-answer",
+          "detail": "部分模型提示：只有轻星远小于重星才可固定中心；不直接完成周期测量反求自身质量的问题。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-practice",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "partial-answer",
+          "detail": "部分指数方法提示：圆轨双星T∝d^(3/2)；候选椭圆半长轴用a且1:9，本文未给1:27或椭圆推导。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-check",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "partial-answer",
+          "detail": "核心边界提示：椭圆瞬时d不能当圆轨周期半径；未独立解释近地点曲率半径，属于部分曝光。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分反例提示：圆轨真实非零径向引力存在；结合恒速关系可知零功不推出零力，本句不直接给功为零。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0023-practice",
+            "knowledge_id": "PHY-MECH-0023",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：同一星径向力与自己的半径对应，未代候选并给5m/s²。"
+          },
+          {
+            "question_id": "PHY-MECH-0031-check",
+            "knowledge_id": "PHY-MECH-0031",
+            "scope": "core-answer",
+            "detail": "圆轨双星分析图画出沿连线的非零引力与切向速度，二者垂直；逐步推导的恒速圆轨条件给出该非零力做功为零的判据。"
+          },
+          {
+            "question_id": "PHY-MECH-0034-check",
+            "knowledge_id": "PHY-MECH-0034",
+            "scope": "core-answer",
+            "detail": "本示范的圆轨、共用恒角速度与非零径向引力/切向速度图合起来给出匀速圆周反例：合力非零而始终垂直速度，总功为零。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0025-practice",
+            "knowledge_id": "PHY-MECH-0025",
+            "scope": "partial-answer",
+            "detail": "部分比例提示：质量不变时距离4倍使引力1/16；候选同时改变质量与半径，需另代4/4。"
+          },
+          {
+            "question_id": "PHY-MECH-0027-practice",
+            "knowledge_id": "PHY-MECH-0027",
+            "scope": "partial-answer",
+            "detail": "部分比例方法提示：平方根与距离立方比，候选半长轴1:9未代入，椭圆模型仍需另判。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0023-practice",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：径向合力=mω²r，结合v=ωr可得向心加速度；候选20m、10m/s未代入。"
+        },
+        {
+          "question_id": "PHY-MECH-0023-check",
+          "knowledge_id": "PHY-MECH-0023",
+          "scope": "partial-answer",
+          "detail": "部分边界提示：恒定半径与共同恒角速度关系限圆轨；未完成一般非匀速圆周的切向合力分析。"
+        },
+        {
+          "question_id": "PHY-MECH-0025-practice",
+          "knowledge_id": "PHY-MECH-0025",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：引力质量乘积/d²，给相同反平方方法；未将行星质量/半径4倍/2倍代入g关系。 部分距离边界提示：引力取两中心间距；未给候选g比例运算。"
+        },
+        {
+          "question_id": "PHY-MECH-0026-check",
+          "knowledge_id": "PHY-MECH-0026",
+          "scope": "partial-answer",
+          "detail": "部分模型提示：只有轻星远小于重星才可固定中心；不直接完成周期测量反求自身质量的问题。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-practice",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "partial-answer",
+          "detail": "部分指数方法提示：圆轨双星T∝d^(3/2)；候选椭圆半长轴用a且1:9，本文未给1:27或椭圆推导。"
+        },
+        {
+          "question_id": "PHY-MECH-0027-check",
+          "knowledge_id": "PHY-MECH-0027",
+          "scope": "partial-answer",
+          "detail": "核心边界提示：椭圆瞬时d不能当圆轨周期半径；未独立解释近地点曲率半径，属于部分曝光。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "core-answer",
+          "detail": "部分反例提示：圆轨真实非零径向引力存在；结合恒速关系可知零功不推出零力，本句不直接给功为零。"
+        },
+        {
+          "question_id": "PHY-MECH-0031-check",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "core-answer",
+          "detail": "圆轨双星分析图画出沿连线的非零引力与切向速度，二者垂直；逐步推导的恒速圆轨条件给出该非零力做功为零的判据。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0030-mother",
+          "knowledge_id": "PHY-MECH-0030",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：先给该原题所用方程、边界或推理链条；本区尚未逐数值求出该题全部答案。 部分方法曝光：补充共同角速度与总质量周期公式，和质心分配合用即可计算母题。",
+          "snapshot": {
+            "id": "PHY-MECH-0030-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0030",
+            "type": "open",
+            "prompt": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+            "context": "",
+            "answer": "设小质量星半径$r_1$，有$mr_1=3mr_2$及$r_1+r_2=d$，得$r_1=3d/4$、$r_2=d/4$。总质量$4m$，故$T=2\\pi\\sqrt{d^3/(4Gm)}$；引力距离始终是$d$。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题完整示范",
+          "problem": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+          "question_preview": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+          "answer": "设小质量星半径$r_1$，有$mr_1=3mr_2$及$r_1+r_2=d$，得$r_1=3d/4$、$r_2=d/4$。总质量$4m$，故$T=2\\pi\\sqrt{d^3/(4Gm)}$；引力距离始终是$d$。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：孤立圆轨双星；两星大小相对d可忽略，不发生接触，忽略自转、外界扰动与相对论效应。；质心静止惯性系；r1对应质量m的星，r2对应质量3m的星；d是两星间距。\n依题序定义$r_1$为小质量$m$星的轨道半径，$r_2$为$3m$星的轨道半径。两星始终位于质心两侧，故$r_1+r_2=d$。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "由质心定义$mr_1=3mr_2$，约去$m$得$r_1=3r_2$。较轻星到质心的距离更大，不能把重星无条件固定。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "联立$3r_2+r_2=d$，得$r_2=d/4$，再得$r_1=3d/4$。将两值相加回到d，且质量加权乘积均为$3md/4$。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "相互引力取距离d：$F=Gm(3m)/d^2=3Gm^2/d^2$。这一个真实相互作用分别作用于两星，不以$r_1$或$r_2$代入引力的分母。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "对m星写$3Gm^2/d^2=m\\omega^2(3d/4)$，整理得$\\omega^2=4Gm/d^3$。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "对3m星独立校验：$3Gm^2/d^2=3m\\omega^2(d/4)$，同样得到$\\omega^2=4Gm/d^3$。两者共用角速度才使间距保持不变。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "周期$T=2\\pi/\\omega=2\\pi\\sqrt{d^3/(4Gm)}$，即由总质量4m控制。两个星各自绕质心转一周所用时间相同。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "附带比较线速度：$v_1:v_2=\\omega r_1:\\omega r_2=3:1$，轻星更快；两速度方向相反、相互引力大小相等，不把速度比误说成周期比。\n讲解结论：$r_{m}=3d/4$、$r_{3m}=d/4$；共同周期$T=2\\pi\\sqrt{d^3/(4Gm)}$。\n检查：半径和d；质量加权半径相等；两星独立径向方程给同一个ω。；d³/(Gm)量纲为s²；质量比1:3对应半径和速率比3:1，周期比1:1。"
+            }
+          ],
+          "transfer": "受力距离与曲率半径分别标注，周期先找共同角速度，再用总质量与间距表达。",
+          "source_kind": "original-mother-example",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0030].examples[0]",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0030-mother",
+              "knowledge_id": "PHY-MECH-0030",
+              "scope": "core-answer",
+              "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+              "snapshot": {
+                "id": "PHY-MECH-0030-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0030",
+                "type": "open",
+                "prompt": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+                "context": "",
+                "answer": "设小质量星半径$r_1$，有$mr_1=3mr_2$及$r_1+r_2=d$，得$r_1=3d/4$、$r_2=d/4$。总质量$4m$，故$T=2\\pi\\sqrt{d^3/(4Gm)}$；引力距离始终是$d$。"
+              }
+            }
+          ],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "双星系统与共同质心｜原母题：分析与结论",
+            "description": "【母题分析 stage-analysis-1】质心为共同圆心，轨道半径92与92/3保持3:1；轻星在左侧外圈、重星在右侧内圈，二者在质心两侧。rₘ=3d/4，r₃ₘ=d/4。下方引力箭头沿连线相反且箭长相同，仅示方向与等大关系；速度沿各自切线方向相反且箭长60:20；两星共用ω。引力F=3Gm²/d²。\n【母题结论 stage-conclusion-1】ω²=4Gm/d³，T=2π√[d³/(4Gm)]；共同周期相同，vₘ:v₃ₘ=3:1；引力距离始终是d。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0030-check",
+              "PHY-MECH-0023-practice",
+              "PHY-MECH-0031-check",
+              "PHY-MECH-0034-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m30-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练条件迁移示范",
+          "problem": "【原创训练题】等质量双星间距增为原来$4$倍，质量不变，周期变为几倍？",
+          "question_preview": "【原创训练题】等质量双星间距增为原来$4$倍，质量不变，周期变为几倍？",
+          "answer": "【答案与解析；作答后显示】$T\\propto d^{3/2}$，变为$8$倍。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：另一个等质量圆轨双星系统，每颗星质量记为μ且前后不变，总质量2μ不变。；初间距d，末间距4d；比较的是两种稳定圆轨状态，不解释改变轨道所需推进方案。\n训练明确“等质量”，不用母题$m:3m$。由质心关系，初态每星半径$d/2$，末态每星半径$4d/2=2d$，均增为4倍。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "用两星间距和总质量写初周期$T_i=2\\pi\\sqrt{d^3/(2G\\mu)}$。分母2μ是两颗星总质量。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "末周期$T_f=2\\pi\\sqrt{(4d)^3/(2G\\mu)}$。不把末间距4d又当作每星半径。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "相除时2π、G、2μ消去：$T_f/T_i=\\sqrt{(4d)^3/d^3}=\\sqrt{64}=8$。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "可用角速度交叉核对：$\\omega^2\\propto d^{-3}$，间距增4倍使角速度降到$1/8$，周期相应增8倍。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "从受力也能检查趋势：引力大小降到$1/16$，每星半径增4倍，由$F=\\mu\\omega^2r$得角速度平方降到$1/64$，与上一步一致。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "等质量使两星对称，但不是周期比例8的必要条件；比例8来自总质量保持与圆轨间距增4倍，不能说它因质量加倍或某星固定而出现。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "最终周期为原来的8倍。若题改总质量或轨道形状，应重新列模型；本题不给能量输入或转移时间，不额外求这些量。\n讲解结论：两颗星质量均不变的等质量圆轨双星，间距增至4倍后，周期增至8倍。\n检查：半径各增4倍，角速度降为1/8，两星周期共同增8倍。；只用比例，不需要G或质量数值；前后总质量相同是关键。"
+            }
+          ],
+          "transfer": "先读双星还是轻卫星、圆轨还是椭圆，再确认周期式用的距离和质量。",
+          "source_kind": "original-training-question",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0030].trainItems",
+          "reference_examples": [],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "双星系统与共同质心｜原训练：分析与结论",
+            "description": "【训练分析 stage-analysis-2】总质量2μ保持，T²∝d³，立方比64；两周期条长70与560按同尺。\n【训练结论 stage-conclusion-2】Tf/Ti=8，角速度比1/8；只比较两种圆轨状态，不决定变轨耗时。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0030-practice",
+              "PHY-MECH-0025-practice",
+              "PHY-MECH-0027-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m30-e2-solution"
+            }
+          }
+        }
+      ],
+      "author_provenance": {
+        "head": "b800e3599355bd2d05a37608b5db075fd763eca7",
+        "batch": "physics-energy-orbits-power-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      },
+      "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0030-mother",
+          "knowledge_id": "PHY-MECH-0030",
+          "scope": "core-answer",
+          "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+          "snapshot": {
+            "id": "PHY-MECH-0030-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0030",
+            "type": "open",
+            "prompt": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+            "context": "",
+            "answer": "设小质量星半径$r_1$，有$mr_1=3mr_2$及$r_1+r_2=d$，得$r_1=3d/4$、$r_2=d/4$。总质量$4m$，故$T=2\\pi\\sqrt{d^3/(4Gm)}$；引力距离始终是$d$。"
+          }
+        }
+      ]
+    },
+    "PHY-MECH-0032": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0032",
+      "title": "功率先问哪股力，再问哪个时段",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-energy-orbits-power-five-20261005-v1",
+      "hook": "功率表示做功快慢，平均功率对应一段时间，瞬时功率对应某一时刻的力与速度。效率比较有效输出能量与总输入能量。",
+      "reading_goal": "区分平均功率与瞬时功率，以及拉力功率与合力功率。",
+      "prerequisites": [
+        "PHY-MECH-0031"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/lesson.json",
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "os-power",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+          "locator": "§7.4 Eq7.10–7.12（网页31–49、71–76）",
+          "supports": [
+            "平均功率、瞬时功率及功率时间累计",
+            "力功率为指定力与同一受力点速度的点乘"
+          ],
+          "limits": "不把发动机额定功率视为全过程实际牵引功率；本题提升、效率和机车数值由原题独立计算，渐近性由本课方程推导。",
+          "read": true
+        },
+        {
+          "id": "os-energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+          "locator": "§8.3 Eq8.12–8.13；Problem-Solving Strategy；Example8.8；Systems with Several Particles（网页34–56、93–117、155–156）",
+          "supports": [
+            "系统、势能与非保守功的记账关系",
+            "阻力下机械能耗散仍有去向"
+          ],
+          "limits": "教材仅支持原理，原题数值与图独立推导；不指定摩擦发热在两物体间的分配或证明现实收率。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "功率是能量转移的快慢",
+          "body": "相同能量用不同时间转移，功率可不同。平均功率$\\bar P=W/\\Delta t$对应一段完整时间；瞬时功率$P=dW/dt$对应一个时刻。焦耳是能量，瓦是焦耳每秒，$1\\,\\mathrm{kW}=1000\\,\\mathrm W$，不能混代。"
+        },
+        {
+          "title": "指定力对应指定功率",
+          "body": "恒力功来自$W=\\vec F\\cdot\\vec s$，瞬时式$P_F=\\vec F\\cdot\\vec v=Fv\\cos\\theta$，力、受力点速度和参考系必须一致。向上拉物体时，拉力功率用拉力乘速度；合力功率用合力乘速度，二者一般不同。垂直速度的力瞬时功率为零。"
+        },
+        {
+          "title": "受力方程先求拉力",
+          "body": "取竖直向上为正，质量不变且忽略其他力时$F-mg=ma$，因此$F=m(g+a)$。向上加速时F比mg大；若只用ma，就是合力而非拉力。此时$P_F=Fv$，$P_{\\text{合}}=(F-mg)v=mav$，重力功率为$-mgv$。"
+        },
+        {
+          "title": "末时刻速度与平均速度",
+          "body": "从静止做同一恒加速度段，末速度$v_f=at$，位移$s=\\frac12at^2$，平均速度$s/t=at/2$。恒拉力与位移同向时$\\bar P_F=Fs/t=F\\bar v$；末时刻$P_F(t)=Fv_f$。仅有相同“3秒”字样不能把两者混成同一量。"
+        },
+        {
+          "title": "功率图下面积就是功",
+          "body": "指定力的$P-t$图有向面积累计为该力做功。由静止匀加速且拉力恒定，$P_F(t)=Fat$是过原点直线，面积为三角形，因此全程平均为末功率的一半。这是本段条件推得的结果，不是任意变力过程的通式；变功率要累计全过程再除时间。"
+        },
+        {
+          "title": "提升的拉力功分两份",
+          "body": "拉力做功既增加动能，又增加物体与地球的重力势能；无耗散时$W_F=\\Delta E_k+\\Delta E_p$。合力总功只等于动能变化。不能把只追踪动能的合力功率叫作设备的拉力输出功率，不能用势能增加替代全部拉力功。"
+        },
+        {
+          "title": "效率定义同一边界",
+          "body": "效率$\\eta=E_{\\text{有效}}/E_{\\text{输入}}$，输入与有效输出要对应同一过程和时间段。稳定过程可用同一时段功率比$\\eta=P_{\\text{有效}}/P_{\\text{输入}}$。额定功率大小不说明效率高低；非稳定时储能变化也要核算，不能随意用不同阶段瞬时功率相除。"
+        },
+        {
+          "title": "示范之后的能力边界",
+          "body": "母题求拉力功率，训练另给机器输入与稳定有效输出，没有给提升质量、速度或时间。两题分别读取条件，不能把训练的400W当母题拉力功率。先学会指出功率归属和区间，再自愿尝试新情境；已看过同题解析不能作为首次陌生题能力。"
+        }
+      ],
+      "scope": [
+        "区分平均功率与瞬时功率，以及拉力功率与合力功率。",
+        "用受力、运动和能量核对提升功率；按稳定输入输出边界求效率。",
+        "功率是能量转移的快慢：相同能量用不同时间转移，功率可不同。平均功率$\\bar P=W/\\Delta t$对应一段完整时间；瞬时功率$P=dW/dt$对应一个时刻。焦耳是能量，瓦是焦耳每秒，$1\\,\\mathrm{kW}=1000\\,\\mathrm W$，不能混代。",
+        "指定力对应指定功率：恒力功来自$W=\\vec F\\cdot\\vec s$，瞬时式$P_F=\\vec F\\cdot\\vec v=Fv\\cos\\theta$，力、受力点速度和参考系必须一致。向上拉物体时，拉力功率用拉力乘速度；合力功率用合力乘速度，二者一般不同。垂直速度的力瞬时功率为零。",
+        "受力方程先求拉力：取竖直向上为正，质量不变且忽略其他力时$F-mg=ma$，因此$F=m(g+a)$。向上加速时F比mg大；若只用ma，就是合力而非拉力。此时$P_F=Fv$，$P_{\\text{合}}=(F-mg)v=mav$，重力功率为$-mgv$。",
+        "末时刻速度与平均速度：从静止做同一恒加速度段，末速度$v_f=at$，位移$s=\\frac12at^2$，平均速度$s/t=at/2$。恒拉力与位移同向时$\\bar P_F=Fs/t=F\\bar v$；末时刻$P_F(t)=Fv_f$。仅有相同“3秒”字样不能把两者混成同一量。",
+        "功率图下面积就是功：指定力的$P-t$图有向面积累计为该力做功。由静止匀加速且拉力恒定，$P_F(t)=Fat$是过原点直线，面积为三角形，因此全程平均为末功率的一半。这是本段条件推得的结果，不是任意变力过程的通式；变功率要累计全过程再除时间。",
+        "提升的拉力功分两份：拉力做功既增加动能，又增加物体与地球的重力势能；无耗散时$W_F=\\Delta E_k+\\Delta E_p$。合力总功只等于动能变化。不能把只追踪动能的合力功率叫作设备的拉力输出功率，不能用势能增加替代全部拉力功。",
+        "效率定义同一边界：效率$\\eta=E_{\\text{有效}}/E_{\\text{输入}}$，输入与有效输出要对应同一过程和时间段。稳定过程可用同一时段功率比$\\eta=P_{\\text{有效}}/P_{\\text{输入}}$。额定功率大小不说明效率高低；非稳定时储能变化也要核算，不能随意用不同阶段瞬时功率相除。",
+        "示范之后的能力边界：母题求拉力功率，训练另给机器输入与稳定有效输出，没有给提升质量、速度或时间。两题分别读取条件，不能把训练的400W当母题拉力功率。先学会指出功率归属和区间，再自愿尝试新情境；已看过同题解析不能作为首次陌生题能力。"
+      ],
+      "recap": [
+        "平均用全程功/时间，瞬时用指定力·同刻速度。",
+        "母题拉力24N，末144W、平均72W；总功216J分为36J动能和180J势能。",
+        "训练效率80%；稳定、共同时间与输入输出边界必须同时明确。"
+      ],
+      "pitfalls": [
+        "求拉力功率却用ma作拉力，漏掉重力。",
+        "把第3秒末144W当作前3秒平均值，或在变力时任用末Fv。",
+        "效率单位写W，输入输出倒置，或用不同时间段功率相除。"
+      ],
+      "concept_review_question_ids": [
+        "PHY-MECH-0032-practice",
+        "PHY-MECH-0032-check",
+        "PHY-MECH-0031-check",
+        "PHY-MECH-0034-check",
+        "PHY-MECH-0034-practice",
+        "PHY-MECH-0031-practice",
+        "PHY-MECH-0033-practice",
+        "PHY-MECH-0013-practice"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0032-check",
+          "PHY-MECH-0034-practice",
+          "PHY-MECH-0031-practice",
+          "PHY-MECH-0033-practice",
+          "PHY-MECH-0013-practice"
+        ],
+        [
+          "PHY-MECH-0032-practice"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0032-practice",
+        "PHY-MECH-0032-check",
+        "PHY-MECH-0031-check",
+        "PHY-MECH-0034-check",
+        "PHY-MECH-0034-practice",
+        "PHY-MECH-0031-practice",
+        "PHY-MECH-0033-practice",
+        "PHY-MECH-0013-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0031-check",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "core-answer",
+          "detail": "直接给垂直速度的力功率为零，积分则功0，覆盖检测核心方法。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "core-answer",
+          "detail": "核心反例方法提示：力可非零且垂直速度而P=0，所以零功不推出零力；未单独展开匀速圆周例。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：合力总功只等于动能变化；候选两端速率的16J未给。"
+        },
+        {
+          "question_id": "PHY-MECH-0031-practice",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "partial-answer",
+          "detail": "部分几何方法提示：三角形面积累计功；图是P-t，候选是F-x，轴与具体6J仍需另算。"
+        },
+        {
+          "question_id": "PHY-MECH-0033-practice",
+          "knowledge_id": "PHY-MECH-0033",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：恒a与恒重力时F恒定、P=Fv；为候选恒a恒阻力的相同因果链提供线索，未写候选ma+f。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-practice",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "partial-answer",
+          "detail": "部分动力学方法提示：拉力减重力=ma，候选8N与3N需独立作代数合力，未给5m/s²。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0034-practice",
+            "knowledge_id": "PHY-MECH-0034",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：用½mv²算动能，候选质量/两端速率不同且16J未给。"
+          },
+          {
+            "question_id": "PHY-MECH-0031-practice",
+            "knowledge_id": "PHY-MECH-0031",
+            "scope": "partial-answer",
+            "detail": "部分面积方法提示：½底×高求功，候选F-x的2m与6N未代入。"
+          },
+          {
+            "question_id": "PHY-MECH-0033-practice",
+            "knowledge_id": "PHY-MECH-0033",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：本提升过程m、g、a不变故F恒定，与车辆候选受力形式相似。"
+          },
+          {
+            "question_id": "PHY-MECH-0013-practice",
+            "knowledge_id": "PHY-MECH-0013",
+            "scope": "partial-answer",
+            "detail": "部分动力学方法提示：两相反力先相减得到合力；候选1kg、8N、3N未代入。"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0031-check",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "core-answer",
+          "detail": "直接给垂直速度的力功率为零，积分则功0，覆盖检测核心方法。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "core-answer",
+          "detail": "核心反例方法提示：力可非零且垂直速度而P=0，所以零功不推出零力；未单独展开匀速圆周例。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "部分方法曝光：合力总功只等于动能变化；候选两端速率的16J未给。"
+        },
+        {
+          "question_id": "PHY-MECH-0031-practice",
+          "knowledge_id": "PHY-MECH-0031",
+          "scope": "partial-answer",
+          "detail": "部分几何方法提示：三角形面积累计功；图是P-t，候选是F-x，轴与具体6J仍需另算。"
+        },
+        {
+          "question_id": "PHY-MECH-0033-practice",
+          "knowledge_id": "PHY-MECH-0033",
+          "scope": "partial-answer",
+          "detail": "部分方法提示：恒a与恒重力时F恒定、P=Fv；为候选恒a恒阻力的相同因果链提供线索，未写候选ma+f。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-practice",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "partial-answer",
+          "detail": "部分动力学方法提示：拉力减重力=ma，候选8N与3N需独立作代数合力，未给5m/s²。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0032-mother",
+          "knowledge_id": "PHY-MECH-0032",
+          "scope": "core-answer",
+          "detail": "实际显示的pitfalls[1]给第3秒末144W，concepts[4]给全程平均为末值一半；合起来已给144W与72W完整母题答案。",
+          "snapshot": {
+            "id": "PHY-MECH-0032-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0032",
+            "type": "open",
+            "prompt": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+            "context": "",
+            "answer": "拉力$F=m(g+a)=24\\,\\mathrm{N}$。末速度$v=at=6\\,\\mathrm{m/s}$，瞬时功率$144\\,\\mathrm{W}$。位移$s=\\frac12at^2=9\\,\\mathrm{m}$，平均功率$Fs/t=72\\,\\mathrm{W}$；二者相差一倍。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题完整示范",
+          "problem": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+          "question_preview": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+          "answer": "拉力$F=m(g+a)=24\\,\\mathrm{N}$。末速度$v=at=6\\,\\mathrm{m/s}$，瞬时功率$144\\,\\mathrm{W}$。位移$s=\\frac12at^2=9\\,\\mathrm{m}$，平均功率$Fs/t=72\\,\\mathrm{W}$；二者相差一倍。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：地面惯性系，向上为正，物体质量2kg不变；只受拉力和重力，g=10m/s²。；从静止向上匀加速a=2m/s²，持续3s；按题意拉力与速度同向，忽略其他耗散。\n先看题求的是“拉力功率”。受力方程$F-mg=ma$，代入$F=2(10+2)=24\\,\\mathrm N$，全过程拉力恒定；合力只有4N。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "末速度$v_f=at=2\\times3=6\\,\\mathrm{m/s}$。这是第3秒末的速度，不是前3秒内平均速度。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "末时刻拉力功率$P_F(3)=Fv_f=24\\times6=144\\,\\mathrm W$，同向点乘为正。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "前3秒位移$s=\\frac12at^2=\\frac12\\times2\\times9=9\\,\\mathrm m$，故拉力总功$W_F=Fs=24\\times9=216\\,\\mathrm J$。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "全程平均拉力功率$\\bar P_F=W_F/3=216/3=72\\,\\mathrm W$。亦可用平均速度3m/s乘24N，不能用末速度6m/s代替。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "功率随时间$P_F(t)=24(2t)=48t$，0至3s是三角形面积$\\frac12\\times3\\times144=216\\,\\mathrm J$；平均线72W的矩形面积也为216J。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "能量核对：$\\Delta E_k=\\frac12\\times2\\times6^2=36\\,\\mathrm J$；$\\Delta E_p=mg s=2\\times10\\times9=180\\,\\mathrm J$；二者之和216J等于拉力功。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "若误用合力4N，会得末合力功率24W、平均合力功率12W，它们只对应动能改变。按原题回答拉力144W、72W，不把合力的正确数值当拉力答案。\n讲解结论：第3秒末拉力瞬时功率$144\\,\\mathrm W$；前3秒平均拉力功率$72\\,\\mathrm W$。\n检查：144W末值与72W平均值来自恒拉力、静止起步、匀加速三条件。；216J=36J动能+180J势能；P-t面积与Fs一致，N·m/s=W。"
+            }
+          ],
+          "transfer": "先确定哪个力或哪个设备的功率，再分别选择末速度与全程功；非恒功率过程不能用某一末值代平均。",
+          "source_kind": "original-mother-example",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0032].examples[0]",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0032-mother",
+              "knowledge_id": "PHY-MECH-0032",
+              "scope": "core-answer",
+              "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+              "snapshot": {
+                "id": "PHY-MECH-0032-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0032",
+                "type": "open",
+                "prompt": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+                "context": "",
+                "answer": "拉力$F=m(g+a)=24\\,\\mathrm{N}$。末速度$v=at=6\\,\\mathrm{m/s}$，瞬时功率$144\\,\\mathrm{W}$。位移$s=\\frac12at^2=9\\,\\mathrm{m}$，平均功率$Fs/t=72\\,\\mathrm{W}$；二者相差一倍。"
+              }
+            }
+          ],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "平均功率、瞬时功率与效率｜原母题：分析与结论",
+            "description": "【母题分析 stage-analysis-1】F=m(g+a)=24N，P_F(t)=48t。P_F-t图从(0,0)至(3s,144W)，水平平均线72W，三角形有向面积216J；明确纵轴是拉力功率，不是合力功率。右侧并列v-t图从(0,0)至(3s,6m/s)，平均速度线3m/s，三角形面积9m；两个横轴均为时间，不能把速率值当功率值。\n【母题结论 stage-conclusion-1】末拉力功率144W、平均72W；位移9m，总拉力功216J。动能36J与势能180J条长90:450保持1:5，相加216J。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0032-check",
+              "PHY-MECH-0034-practice",
+              "PHY-MECH-0031-practice",
+              "PHY-MECH-0033-practice",
+              "PHY-MECH-0013-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m32-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练条件迁移示范",
+          "problem": "【原创训练题】机器输入功率$500\\,\\mathrm{W}$、稳定有效输出$400\\,\\mathrm{W}$，效率是多少？",
+          "question_preview": "【原创训练题】机器输入功率$500\\,\\mathrm{W}$、稳定有效输出$400\\,\\mathrm{W}$，效率是多少？",
+          "answer": "【答案与解析；作答后显示】$\\eta=400/500=0.80=80\\%$。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：独立机器的输入功率500W，稳定有效输出400W，二者在同一运行时段和同一边界。；稳定时段无净储能累积；有效输出的定义按题给，不继承母题的提升参数。\n先定位输入与输出：500W属于总输入，400W属于有效输出，不能把大小顺序颠倒。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "效率本来是同一过程能量比。取任意共同时间$\\Delta t>0$，稳定输入能量为$500\\Delta t$，有效输出能量为$400\\Delta t$。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "同一时间消去，$\\eta=(400\\Delta t)/(500\\Delta t)=400/500=0.80$。功率单位同时为W，可以直接比。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "转换为百分数，$0.80\\times100\\%=80\\%$，无量纲；不能把0.80W写成效率。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "无储能累积时，非有效输出功率为$500-400=100\\,\\mathrm W$；它属于其他能量去向，不能说那100W消失。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "用同一时间能量账核验：$500\\Delta t=400\\Delta t+100\\Delta t$。缺少损失机制，不能指定它全部是摩擦或全部是某个部件的发热。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "若出现明显储能变化，需按实际全过程输入能量与有效输出能量核算；“稳定”使本题功率比可用，不据此推广到任意不同时刻比值。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "答案效率80%。它不由输入额定功率单独决定，也不给拉力、速度、质量或耗电费用，无需套母题的Fv计算。\n讲解结论：稳定、同边界的效率$\\eta=400/500=0.80=80\\%$。\n检查：效率介于0和1；有效输出400W小于输入500W。；无净储能时100W走其他能量通道；不指定具体损失形式。"
+            }
+          ],
+          "transfer": "效率先核输入、有效输出、共同时间与储能边界，数值功率大不等于效率高。",
+          "source_kind": "original-training-question",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0032].trainItems",
+          "reference_examples": [],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "平均功率、瞬时功率与效率｜原训练：分析与结论",
+            "description": "【训练分析 stage-analysis-2】共同Δt可约去；输入条600、有效输出480、其他去向120按500:400:100同尺。\n【训练结论 stage-conclusion-2】η=400/500=80%，单位消去。其他去向100W，没有机制条件不能指定全是某种发热。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0032-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m32-e2-solution"
+            }
+          }
+        }
+      ],
+      "author_provenance": {
+        "head": "b800e3599355bd2d05a37608b5db075fd763eca7",
+        "batch": "physics-energy-orbits-power-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      },
+      "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0032-mother",
+          "knowledge_id": "PHY-MECH-0032",
+          "scope": "core-answer",
+          "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+          "snapshot": {
+            "id": "PHY-MECH-0032-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0032",
+            "type": "open",
+            "prompt": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+            "context": "",
+            "answer": "拉力$F=m(g+a)=24\\,\\mathrm{N}$。末速度$v=at=6\\,\\mathrm{m/s}$，瞬时功率$144\\,\\mathrm{W}$。位移$s=\\frac12at^2=9\\,\\mathrm{m}$，平均功率$Fs/t=72\\,\\mathrm{W}$；二者相差一倍。"
+          }
+        }
+      ]
+    },
+    "PHY-MECH-0033": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0033",
+      "title": "功率不变，牵引力为什么会变",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-energy-orbits-power-five-20261005-v1",
+      "hook": "牵引设备受功率限制时，牵引力与速度互相制约。恒功率启动通常为变加速过程；恒加速度启动需要牵引功率随速度增加。",
+      "reading_goal": "在v>0的恒牵引功率段求瞬时加速度与稳态极限。",
+      "prerequisites": [
+        "PHY-MECH-0032",
+        "PHY-MECH-0013"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/lesson.json",
+        "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "os-power",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+          "locator": "§7.4 Eq7.10–7.12（网页31–49、71–76）",
+          "supports": [
+            "平均功率、瞬时功率及功率时间累计",
+            "力功率为指定力与同一受力点速度的点乘"
+          ],
+          "limits": "不把发动机额定功率视为全过程实际牵引功率；本题提升、效率和机车数值由原题独立计算，渐近性由本课方程推导。",
+          "read": true
+        },
+        {
+          "id": "os-energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+          "locator": "§8.3 Eq8.12–8.13；Problem-Solving Strategy；Example8.8；Systems with Several Particles（网页34–56、93–117、155–156）",
+          "supports": [
+            "系统、势能与非保守功的记账关系",
+            "阻力下机械能耗散仍有去向"
+          ],
+          "limits": "教材仅支持原理，原题数值与图独立推导；不指定摩擦发热在两物体间的分配或证明现实收率。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "先辨牵引功率与合力功率",
+          "body": "地面惯性系中，车辆向前、牵引力同向，实际牵引机械功率$P=Fv$。沿运动方向恒定阻力大小$f$，合力功率为$(F-f)v=P-fv$，它决定动能变化率；发动机额定功率、电能输入与实际牵引功率不是同一概念。"
+        },
+        {
+          "title": "恒功率段只在正速度使用",
+          "body": "如果P为正的恒定牵引功率且$v>0$，才可由$F=P/v$求牵引力。牛顿第二定律给$ma=P/v-f$。v改变导致F与a改变，因此不能把“功率恒定”读成“合力恒定”，不能全程套常加速度位移式。"
+        },
+        {
+          "title": "零速处不能除以零",
+          "body": "在v=0时，有限牵引力的机械功率Fv为0。将非零恒功率模型反写为P/0会产生不存在的无限力；严格静止起步需另给有限牵引力、控制阶段等实际条件。本题只给正速度时刻与恒功率段，没有最大牵引力或切换速度，不能自行补数值。"
+        },
+        {
+          "title": "增速区与减速区",
+          "body": "恒P、恒f且质量m不变时，$a(v)=(P/v-f)/m$，随v增大而减小。仅当$0<v<P/f$时a>0，速度才增长；$v>P/f$时a<0会减速，$v=P/f$时a=0。这些是同一功率受限模型的三种状态，不能说恒功率总会加速。"
+        },
+        {
+          "title": "极限速度是平衡状态",
+          "body": "f>0恒定时，稳态$F=f$给$v_*=P/f$。若从$0<v_0<v_*$进入恒功率段，速度逐渐逼近$v_*$，不是到某一有限秒突然停止加速。若最初恰好$v=v_*$，可以一直保持该稳态；原题“极限”不表示过程初速度。"
+        },
+        {
+          "title": "为什么只渐近达到",
+          "body": "对接近稳态的$v<v_*$，$dv/dt=f(v_*-v)/(mv)$。令$\\delta=v_*-v>0$，接近时满足$d\\delta/dt\\approx-[f/(mv_*)]\\delta$，偏差按指数趋势缩小，不在有限时间变零。也可看时间累计$dt=mv\\,dv/[f(v_*-v)]$，积分含对数且在$v\\to v_*$时发散。这是推导边界，无需用来解母题的瞬时量。"
+        },
+        {
+          "title": "恒加速度段的因果链",
+          "body": "若要求给定a恒定且阻力恒定，先由动力学$F=ma+f$知F恒定，再由$P=Fv$知实际牵引功率与v成正比。由静止开始有限F对应零机械功率，随后功率增长；到已知功率上限时才可能切换到恒功率段。没有a或力限数值，不能算具体切换速度。"
+        },
+        {
+          "title": "功率上限与能量累计",
+          "body": "若仅给最大功率P_max，实际功率未达到上限前不能用P_max乘总时间当全过程牵引功。恒功率且v>0的一个完整段可写$P\\Delta t=\\Delta E_k+f s$；其他阶段按实际功率累计。不同阶段边界必须重新读取，不凭能量式弥补缺失的零速启动模型。"
+        }
+      ],
+      "scope": [
+        "在v>0的恒牵引功率段求瞬时加速度与稳态极限。",
+        "区分恒功率和恒加速度启动；识别零速奇点及题中缺失的启动条件。",
+        "先辨牵引功率与合力功率：地面惯性系中，车辆向前、牵引力同向，实际牵引机械功率$P=Fv$。沿运动方向恒定阻力大小$f$，合力功率为$(F-f)v=P-fv$，它决定动能变化率；发动机额定功率、电能输入与实际牵引功率不是同一概念。",
+        "恒功率段只在正速度使用：如果P为正的恒定牵引功率且$v>0$，才可由$F=P/v$求牵引力。牛顿第二定律给$ma=P/v-f$。v改变导致F与a改变，因此不能把“功率恒定”读成“合力恒定”，不能全程套常加速度位移式。",
+        "零速处不能除以零：在v=0时，有限牵引力的机械功率Fv为0。将非零恒功率模型反写为P/0会产生不存在的无限力；严格静止起步需另给有限牵引力、控制阶段等实际条件。本题只给正速度时刻与恒功率段，没有最大牵引力或切换速度，不能自行补数值。",
+        "增速区与减速区：恒P、恒f且质量m不变时，$a(v)=(P/v-f)/m$，随v增大而减小。仅当$0<v<P/f$时a>0，速度才增长；$v>P/f$时a<0会减速，$v=P/f$时a=0。这些是同一功率受限模型的三种状态，不能说恒功率总会加速。",
+        "极限速度是平衡状态：f>0恒定时，稳态$F=f$给$v_*=P/f$。若从$0<v_0<v_*$进入恒功率段，速度逐渐逼近$v_*$，不是到某一有限秒突然停止加速。若最初恰好$v=v_*$，可以一直保持该稳态；原题“极限”不表示过程初速度。",
+        "为什么只渐近达到：对接近稳态的$v<v_*$，$dv/dt=f(v_*-v)/(mv)$。令$\\delta=v_*-v>0$，接近时满足$d\\delta/dt\\approx-[f/(mv_*)]\\delta$，偏差按指数趋势缩小，不在有限时间变零。也可看时间累计$dt=mv\\,dv/[f(v_*-v)]$，积分含对数且在$v\\to v_*$时发散。这是推导边界，无需用来解母题的瞬时量。",
+        "恒加速度段的因果链：若要求给定a恒定且阻力恒定，先由动力学$F=ma+f$知F恒定，再由$P=Fv$知实际牵引功率与v成正比。由静止开始有限F对应零机械功率，随后功率增长；到已知功率上限时才可能切换到恒功率段。没有a或力限数值，不能算具体切换速度。",
+        "功率上限与能量累计：若仅给最大功率P_max，实际功率未达到上限前不能用P_max乘总时间当全过程牵引功。恒功率且v>0的一个完整段可写$P\\Delta t=\\Delta E_k+f s$；其他阶段按实际功率累计。不同阶段边界必须重新读取，不凭能量式弥补缺失的零速启动模型。"
+      ],
+      "recap": [
+        "恒P段：v>0，F=P/v，a=(P/v−f)/m。",
+        "母题10m/s时a=1m/s²；极限20m/s从下方渐近，未给零速启动模型。",
+        "恒a段先得F=ma+f，再得P∝v；零速有限F时机械功率为0。"
+      ],
+      "pitfalls": [
+        "把恒功率当恒牵引力或恒加速度，跨阶段套匀变速公式。",
+        "把P/0当可用公式，或自行捏造最大牵引力和启动时间。",
+        "把从下方渐近的20m/s说成有限时刻必严格到达；把额定功率乘全过程时间。"
+      ],
+      "concept_review_question_ids": [
+        "PHY-MECH-0033-practice",
+        "PHY-MECH-0033-check",
+        "PHY-MECH-0032-check",
+        "PHY-MECH-0013-check",
+        "PHY-MECH-0013-practice"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0033-check",
+          "PHY-MECH-0013-practice"
+        ],
+        [
+          "PHY-MECH-0033-practice",
+          "PHY-MECH-0032-check",
+          "PHY-MECH-0013-check"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0033-practice",
+        "PHY-MECH-0033-check",
+        "PHY-MECH-0032-check",
+        "PHY-MECH-0013-check",
+        "PHY-MECH-0013-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0032-check",
+          "knowledge_id": "PHY-MECH-0032",
+          "scope": "partial-answer",
+          "detail": "部分全程累计方法提示：额定上限不能直接乘全过程时间，仍未完整推一般平均功率定义。 部分累计方法提示：禁止额定P乘全过程时间，不直接给一般末Fv平均定义。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-check",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "core-answer",
+          "detail": "核心反例方法提示：零速有限力仍可存在，零速度不能决定合力；本段没有单独给上抛最高点例。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-practice",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "partial-answer",
+          "detail": "部分牛顿第二定律方法提示：ma=牵引力−阻力，候选8N、3N、1kg未代入。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0013-practice",
+            "knowledge_id": "PHY-MECH-0013",
+            "scope": "partial-answer",
+            "detail": "部分方法提示：2000−1000先得合力，候选数字不同且5m/s²未给。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0032-check",
+            "knowledge_id": "PHY-MECH-0032",
+            "scope": "partial-answer",
+            "detail": "部分累计方法提示：不能用P_max乘前一段时间代实际牵引功；未单独给一般末Fv与平均公式。"
+          },
+          {
+            "question_id": "PHY-MECH-0013-check",
+            "knowledge_id": "PHY-MECH-0013",
+            "scope": "core-answer",
+            "detail": "直接给v=0而仍可a>0，覆盖零速不推出零合力的检测核心。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0032-check",
+          "knowledge_id": "PHY-MECH-0032",
+          "scope": "partial-answer",
+          "detail": "部分全程累计方法提示：额定上限不能直接乘全过程时间，仍未完整推一般平均功率定义。 部分累计方法提示：禁止额定P乘全过程时间，不直接给一般末Fv平均定义。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-check",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "core-answer",
+          "detail": "核心反例方法提示：零速有限力仍可存在，零速度不能决定合力；本段没有单独给上抛最高点例。"
+        },
+        {
+          "question_id": "PHY-MECH-0013-practice",
+          "knowledge_id": "PHY-MECH-0013",
+          "scope": "partial-answer",
+          "detail": "部分牛顿第二定律方法提示：ma=牵引力−阻力，候选8N、3N、1kg未代入。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0033-mother",
+          "knowledge_id": "PHY-MECH-0033",
+          "scope": "core-answer",
+          "detail": "核心方法曝光：稳态P/f与从下方渐近，未在概念区代入母题数值。",
+          "snapshot": {
+            "id": "PHY-MECH-0033-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0033",
+            "type": "open",
+            "prompt": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+            "context": "",
+            "answer": "此刻牵引力$F=20000/10=2000\\,\\mathrm{N}$，合力$1000\\,\\mathrm{N}$，$a=1\\,\\mathrm{m/s^2}$。极限稳态时$F=f$，$v_{\\max}=20000/1000=20\\,\\mathrm{m/s}$。该极限不代表有限时刻必严格达到。"
+          }
+        },
+        {
+          "question_id": "PHY-MECH-0039-mother",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "部分同模型方法曝光：PΔt=ΔEk+fs是水平输入功分成动能增加与摩擦耗散的能量账；本候选给总机械功而非恒P段，不能继承启动模型，未给候选20J或√30m/s。",
+          "snapshot": {
+            "id": "PHY-MECH-0039-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0039",
+            "type": "open",
+            "prompt": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+            "context": "",
+            "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题完整示范",
+          "problem": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+          "question_preview": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+          "answer": "此刻牵引力$F=20000/10=2000\\,\\mathrm{N}$，合力$1000\\,\\mathrm{N}$，$a=1\\,\\mathrm{m/s^2}$。极限稳态时$F=f$，$v_{\\max}=20000/1000=20\\,\\mathrm{m/s}$。该极限不代表有限时刻必严格达到。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：地面惯性系、水平直线车辆质量1000kg不变；恒定机械牵引功率20kW、阻力大小1000N按题给。；计算时速度10m/s>0，已处于恒功率段；不假定由静止全程恒功率，不补造最大牵引力。\n把功率统一为瓦：$20\\,\\mathrm{kW}=20000\\,\\mathrm W$。所求时刻速度$10\\,\\mathrm{m/s}$是正值，可以使用恒功率段关系。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "牵引功率由指定牵引力计算：$F=P/v=20000/10=2000\\,\\mathrm N$。这不是合力，仍需扣掉阻力。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "取前进为正，合力$F_{\\text{合}}=F-f=2000-1000=1000\\,\\mathrm N$；重力与支持力在水平车模型中不提供前进合力。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "由$a=F_{\\text{合}}/m$得$a=1000/1000=1\\,\\mathrm{m/s^2}$。这是v=10m/s瞬时加速度，不是整个恒功率段的恒定a。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "稳态极限要求a=0，即牵引力等于阻力：$P/v_*=f$，解得$v_*=20000/1000=20\\,\\mathrm{m/s}$。此时牵引仍做功，只是与阻力功率相平衡。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "10m/s低于20m/s，所以本时刻继续增速；增速使P/v减小，a随之减小。忽略额外条件时，速度从下方渐近20m/s，不给某个“达到最大速度的有限时刻”。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "功率交叉核对：牵引20000W、阻力功率$-1000\\times10=-10000W$，合力功率10000W等于$mav=1000\\times1\\times10$，区分三者。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "原问题序回答a和极限速度。没有给启动牵引力上限、初始正速度或阶段时长，不能继续算从静止到10m/s的时间、路程或切换点，也不令F=P/0。\n讲解结论：$v=10\\,\\mathrm{m/s}$时$a=1\\,\\mathrm{m/s^2}$；该恒P、恒f模型的稳态极限速率为$20\\,\\mathrm{m/s}$，从下方加速时渐近逼近。\n检查：20kW先换20000W；牵引2000N减阻力1000N后再除质量。；极限处P=fv*=20000W，合力功率0；10m/s时合力功率=mav=10000W。"
+            }
+          ],
+          "transfer": "恒功率段用正速率瞬时列式；极限来自稳态平衡，不代表已经发生有限时间抵达或给出完整启动过程。",
+          "source_kind": "original-mother-example",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0033].examples[0]",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0033-mother",
+              "knowledge_id": "PHY-MECH-0033",
+              "scope": "core-answer",
+              "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+              "snapshot": {
+                "id": "PHY-MECH-0033-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0033",
+                "type": "open",
+                "prompt": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+                "context": "",
+                "answer": "此刻牵引力$F=20000/10=2000\\,\\mathrm{N}$，合力$1000\\,\\mathrm{N}$，$a=1\\,\\mathrm{m/s^2}$。极限稳态时$F=f$，$v_{\\max}=20000/1000=20\\,\\mathrm{m/s}$。该极限不代表有限时刻必严格达到。"
+              }
+            }
+          ],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "机车恒功率与恒加速度启动｜原母题：分析与结论",
+            "description": "【母题分析 stage-analysis-1】曲线F=20000/v只绘5≤v≤25的正速率视窗，不是最大牵引力；v轴以0为原点，横线f=1000N，v=10处F=2000N，v=20处F=f。v=0处不能使用该模型，曲线未给零速值。\n【母题结论 stage-conclusion-1】a(10)=(2000−1000)/1000=1m/s²；稳态极限v*=20m/s。0<v<20时加速而a随v增大减小，从下方渐近20，不说有限时间必到。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0033-check",
+              "PHY-MECH-0013-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m33-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练条件迁移示范",
+          "problem": "【原创训练题】车辆保持$a$不变加速，若阻力恒定，牵引功率随速度怎样变化？",
+          "question_preview": "【原创训练题】车辆保持$a$不变加速，若阻力恒定，牵引功率随速度怎样变化？",
+          "answer": "【答案与解析；作答后显示】$F=ma+f$恒定，故$P=Fv$与速度成正比，直到达到功率上限。",
+          "steps": [
+            {
+              "title": "读取条件与模型",
+              "body": "适用条件：原训练独立要求车辆保持a不变加速，质量m不变、阻力f恒定。；此段不要求实际功率恒定；只讨论理想有限牵引力且未超过功率上限的范围，不赋a、力限或上限新数值。\n训练把控制条件改为“保持a不变”，不能沿用母题恒功率的$ma=P/v-f$后又把a当常量而不允许P变。"
+            },
+            {
+              "title": "建立物理关系",
+              "body": "对这段先列$F-f=ma$，整理$F=ma+f$。m、a、f均不变，所以需要的牵引力F恒定。"
+            },
+            {
+              "title": "逐项列式",
+              "body": "机械牵引功率$P=Fv=(ma+f)v$。括号内为恒定系数，故P与正速率v成正比，P-v图为过原点的直线。"
+            },
+            {
+              "title": "计算所求量",
+              "body": "若从静止进入此有限力段，v=0时P=F×0=0，车仍可有a>0。零机械功率不等于零牵引力或零加速度，不使用P/0。"
+            },
+            {
+              "title": "追踪能量或比例",
+              "body": "速度增大时所需P随之增加，因此“恒加速度”与“恒功率”不是同一段条件。未到上限时可以继续保持a。"
+            },
+            {
+              "title": "交叉核对",
+              "body": "若另有给定额定牵引功率上限P_max，则达到上限的速率满足$(ma+f)v_{\\text{切}}=P_{max}$。只有给出这些参数，才可定量算切换速度；本训练仅问变化关系。"
+            },
+            {
+              "title": "辨清易错边界",
+              "body": "切入恒功率后，F=P_max/v随v变化，a一般不再保持原值。不能把前一段常加速度公式跨到后一段，也不能以P_max乘前一段全部时间计算牵引功。"
+            },
+            {
+              "title": "按题序回答并检查",
+              "body": "答案为恒F与线性P-v关系，直到遇到功率上限。没有给启动力限，不画任意真实机车型号的最大牵引力曲线，也不把符号阶段当作确定实际启动方案。\n讲解结论：恒a且恒阻力时，$F=ma+f$恒定，实际牵引功率$P=(ma+f)v$与v成正比，直到达到已知功率上限。\n检查：有限F模型可在v=0写P=0，不出现除零。；P-v斜率为牵引力，单位W/(m/s)=N；到上限后需重新判定阶段。"
+            }
+          ],
+          "transfer": "控制量改变就重建动力学与功率关系；先检查题给信息，再决定能否算切换点。",
+          "source_kind": "original-training-question",
+          "source_locator": "js/data/physics.js → cards[PHY-MECH-0033].trainItems",
+          "reference_examples": [],
+          "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+          "diagram": {
+            "kind": "comparison",
+            "title": "机车恒功率与恒加速度启动｜原训练：分析与结论",
+            "description": "【训练分析 stage-analysis-2】F=ma+f恒定，P=(ma+f)v；P-v图过原点直线，斜率代表恒牵引力，坐标仅符号示意无指定数值。\n【训练结论 stage-conclusion-2】恒a恒f对应P∝v；有限F在v=0时机械功率P=0，仍可有a>0。达到已知功率上限才切换模型；未给参数，不求切换速度或最大牵引力。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0033-practice",
+              "PHY-MECH-0032-check",
+              "PHY-MECH-0013-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m33-e2-solution"
+            }
+          }
+        }
+      ],
+      "author_provenance": {
+        "head": "b800e3599355bd2d05a37608b5db075fd763eca7",
+        "batch": "physics-energy-orbits-power-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      },
+      "reference_examples_contract": "physics-energy-orbits-power-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0033-mother",
+          "knowledge_id": "PHY-MECH-0033",
+          "scope": "core-answer",
+          "detail": "完整同题答案及分步示范已展示，原母题/训练均不能作为首次陌生题。",
+          "snapshot": {
+            "id": "PHY-MECH-0033-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0033",
+            "type": "open",
+            "prompt": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+            "context": "",
+            "answer": "此刻牵引力$F=20000/10=2000\\,\\mathrm{N}$，合力$1000\\,\\mathrm{N}$，$a=1\\,\\mathrm{m/s^2}$。极限稳态时$F=f$，$v_{\\max}=20000/1000=20\\,\\mathrm{m/s}$。该极限不代表有限时刻必严格达到。"
+          }
+        },
+        {
+          "question_id": "PHY-MECH-0039-mother",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "部分同模型方法曝光：PΔt=ΔEk+fs是水平输入功分成动能增加与摩擦耗散的能量账；本候选给总机械功而非恒P段，不能继承启动模型，未给候选20J或√30m/s。",
+          "snapshot": {
+            "id": "PHY-MECH-0039-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0039",
+            "type": "open",
+            "prompt": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+            "context": "",
+            "answer": "固定地面模型下热量$Q=4\\times5=20\\,\\mathrm{J}$。能量平衡$50=\\frac12\\times2v^2+20$，得$v=\\sqrt{30}\\,\\mathrm{m/s}$。输入功不全等于动能增加，机械能损失也不是能量消失。"
+          }
+        }
+      ]
+    }
+  },
+  "sources": [
+    "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+    "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy",
+    "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+    "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass",
+    "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
+  ]
+}

@@ -1,0 +1,3916 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "MOCK2026",
+  "module_name": "MOCK2026",
+  "updated_at": "2026-11-22",
+  "questions": [
+    {
+      "id": "MOCK-WZMATH-2026-01",
+      "knowledge_id": "MATH-STAT-0006",
+      "secondary_ids": [],
+      "chapter": "统计与统计推断",
+      "section": "百分位数",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第1题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "1",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "百分位数",
+        "统计"
+      ],
+      "stem": "样本数据 $0, 10, 11, 12, 13, 14, 16, 100$ 的第 $75$ 百分位数为",
+      "options": [
+        "$22$",
+        "$15$",
+        "$14$",
+        "$12.5$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "共 $8$ 个有序数据，计算 $8 \\times 75\\% = 6$ 为整数，故第 $75$ 百分位数取第 $6$ 项与第 $7$ 项的算术平均数。",
+        "pitfall": "当 $n \\cdot p\\%$ 为整数时误取第 $6$ 项 $14$ 本身，而忘记取第 $6$、$7$ 两项平均值。"
+      },
+      "analysis": [
+        "样本数据共 $8$ 个，且已按从小到大排列：$0, 10, 11, 12, 13, 14, 16, 100$。",
+        "计算位置指标 $8 \\times 75\\% = 6$（为整数），因此第 $75$ 百分位数等于第 $6$ 个数 $14$ 与第 $7$ 个数 $16$ 的平均值，即 $\\frac{14 + 16}{2} = 15$，故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-02",
+      "knowledge_id": "MATH-LOGIC-0003",
+      "secondary_ids": [
+        "MATH-LOGIC-0001"
+      ],
+      "chapter": "集合与常用逻辑",
+      "section": "集合",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第2题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "2",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "集合",
+        "交集"
+      ],
+      "stem": "已知 $A = \\{-1, 1\\}$，$B = \\{a^2, 0\\}$，$A \\cap B \\neq \\varnothing$，则实数 $a$ 的值为",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$1$ 或 $-1$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "实数平方 $a^2 \\ge 0$ 不可能等于 $-1$，而 $0 \\notin A$，故两集合公共元素只能是 $1$，从而 $a^2 = 1$。",
+        "pitfall": "解 $a^2 = 1$ 时只取正根 $1$ 而漏掉负根 $-1$。"
+      },
+      "analysis": [
+        "因为 $a$ 为实数，所以 $a^2 \\ge 0$，元素 $-1$ 不可能在集合 $B = \\{a^2, 0\\}$ 中；又 $0 \\notin A = \\{-1, 1\\}$。",
+        "由 $A \\cap B \\neq \\varnothing$ 可得必有 $1 \\in B$，因此 $a^2 = 1$，解得 $a = 1$ 或 $a = -1$，故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-03",
+      "knowledge_id": "MATH-VEC-0005",
+      "secondary_ids": [
+        "MATH-VEC-0004"
+      ],
+      "chapter": "平面向量",
+      "section": "投影向量",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第3题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "3",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "投影向量",
+        "向量垂直"
+      ],
+      "stem": "已知非零向量 $\\vec{a}, \\vec{b}$ 满足 $(\\vec{a} - \\vec{b}) \\perp \\vec{a}$，则 $\\vec{b}$ 在 $\\vec{a}$ 方向上的投影向量为",
+      "options": [
+        "$\\vec{a}$",
+        "$2\\vec{a}$",
+        "$-\\vec{a}$",
+        "$-2\\vec{a}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "投影向量公式为 $\\frac{\\vec{b} \\cdot \\vec{a}}{|\\vec{a}|^2}\\vec{a}$；由 $(\\vec{a} - \\vec{b}) \\cdot \\vec{a} = 0$ 直接得到 $\\vec{b} \\cdot \\vec{a} = |\\vec{a}|^2$。",
+        "pitfall": "把投影向量的方向弄反，或错把 $(\\vec{a} - \\vec{b}) \\perp \\vec{a}$ 当成 $\\vec{b} = -\\vec{a}$。"
+      },
+      "analysis": [
+        "由 $(\\vec{a} - \\vec{b}) \\perp \\vec{a}$ 得 $(\\vec{a} - \\vec{b}) \\cdot \\vec{a} = |\\vec{a}|^2 - \\vec{b} \\cdot \\vec{a} = 0$，因此 $\\vec{b} \\cdot \\vec{a} = |\\vec{a}|^2$。",
+        "根据投影向量定义，$\\vec{b}$ 在 $\\vec{a}$ 方向上的投影向量为 $\\frac{\\vec{b} \\cdot \\vec{a}}{|\\vec{a}|^2}\\vec{a} = \\frac{|\\vec{a}|^2}{|\\vec{a}|^2}\\vec{a} = \\vec{a}$，故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-04",
+      "knowledge_id": "MATH-LOGIC-0004",
+      "secondary_ids": [
+        "MATH-ALG-0006"
+      ],
+      "chapter": "集合与常用逻辑",
+      "section": "逻辑",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第4题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "4",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "充要条件",
+        "基本不等式"
+      ],
+      "stem": "若 $x > 0$，则“$x + \\frac{a}{x} \\ge 4$”是“$a = 4$”的",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "分清逻辑方向：由 $a = 4$ 能推出对一切 $x > 0$ 恒有 $x + \\frac{4}{x} \\ge 4$；反之对一切 $x > 0$ 恒有 $x + \\frac{a}{x} \\ge 4$ 等价于 $a \\ge 4$，范围比 $a = 4$ 更大。",
+        "pitfall": "把“$x + \\frac{a}{x} \\ge 4$”误当成取等条件只能是 $a = 4$，或者把充分性与必要性的方向颠倒。"
+      },
+      "analysis": [
+        "必要性检验：当 $a = 4$ 时，因 $x > 0$，由基本不等式得 $x + \\frac{4}{x} \\ge 2\\sqrt{x \\cdot \\frac{4}{x}} = 4$，即由“$a = 4$”可推出“$x + \\frac{a}{x} \\ge 4$”。",
+        "充分性检验：取 $a = 5$，对任意 $x > 0$ 都有 $x + \\frac{5}{x} \\ge 2\\sqrt{5} > 4$，但此时 $a \\neq 4$，故充分性不成立。",
+        "因此“$x + \\frac{a}{x} \\ge 4$”是“$a = 4$”的必要不充分条件，故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-05",
+      "knowledge_id": "MATH-SEQ-0003",
+      "secondary_ids": [
+        "MATH-SEQ-0004"
+      ],
+      "chapter": "数列",
+      "section": "等差数列求和",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第5题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "5",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "等差数列",
+        "等比中项"
+      ],
+      "stem": "公差不为 $0$ 的等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $S_1, S_3, S_9$ 成等比数列，则 $\\frac{a_3}{a_1} =$",
+      "options": [
+        "$1$",
+        "$3$",
+        "$5$",
+        "$7$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "把 $S_1, S_3, S_9$ 均用 $a_1, d$ 表示，代入等比中项等式 $S_3^2 = S_1 S_9$ 消去 $a_1^2$，立即解出 $d = 2a_1$。",
+        "pitfall": "在约去 $d$ 时忘记题目条件“公差不为 $0$”，或将等比条件误列为 $2S_3 = S_1 + S_9$。"
+      },
+      "analysis": [
+        "设等差数列公差为 $d\\ (d \\neq 0)$，则 $S_1 = a_1$，$S_3 = 3a_1 + 3d$，$S_9 = 9a_1 + 36d$。",
+        "由 $S_1, S_3, S_9$ 成等比数列得 $S_3^2 = S_1 S_9$，即 $(3a_1 + 3d)^2 = a_1(9a_1 + 36d)$，展开化简得 $9d^2 - 18a_1 d = 0$。",
+        "因 $d \\neq 0$，得 $d = 2a_1$（且 $a_1 \\neq 0$），故 $\\frac{a_3}{a_1} = \\frac{a_1 + 2d}{a_1} = \\frac{a_1 + 4a_1}{a_1} = 5$，故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-06",
+      "knowledge_id": "MATH-AG-0013",
+      "secondary_ids": [
+        "MATH-AG-0012"
+      ],
+      "chapter": "平面解析几何",
+      "section": "圆锥曲线",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第6题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "6",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "抛物线",
+        "焦点弦",
+        "三角形重心"
+      ],
+      "stem": "过抛物线 $C: y^2 = 4x$ 焦点 $F$ 的直线交抛物线于 $A, B$ 两点，$O$ 为坐标原点，则 $\\triangle OAB$ 的重心不可能在",
+      "options": [
+        "直线 $x = \\frac{1}{2}$ 上",
+        "直线 $x = \\frac{2}{3}$ 上",
+        "直线 $x = 1$ 上",
+        "直线 $x = 2$ 上"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "重心横坐标为 $x_G = \\frac{0 + x_1 + x_2}{3}$；设过焦点 $F(1, 0)$ 的直线为 $x = ty + 1$ 联立抛物线，求得 $x_1 + x_2 = 2 + 4t^2 \\ge 2$，即得 $x_G \\ge \\frac{2}{3}$。",
+        "pitfall": "误把线段 $AB$ 中点横坐标 $\\frac{x_1 + x_2}{2} \\ge 1$ 当成重心横坐标，或将重心公式分母写成 $2$。"
+      },
+      "analysis": [
+        "抛物线 $y^2 = 4x$ 的焦点为 $F(1, 0)$。因直线与抛物线交于两点，直线不能为 $y = 0$，可设其方程为 $x = ty + 1\\ (t \\in \\mathbf{R})$。",
+        "联立 $x = ty + 1$ 与 $y^2 = 4x$ 得 $y^2 - 4ty - 4 = 0$（判别式 $\\Delta = 16t^2 + 16 > 0$），设 $A(x_1, y_1)$、$B(x_2, y_2)$，由韦达定理得 $y_1 + y_2 = 4t$。",
+        "从而 $x_1 + x_2 = t(y_1 + y_2) + 2 = 4t^2 + 2$。因此 $\\triangle OAB$ 的重心横坐标 $x_G = \\frac{0 + x_1 + x_2}{3} = \\frac{4t^2 + 2}{3} \\in \\left[\\frac{2}{3}, +\\infty\\right)$。",
+        "由于 $\\frac{1}{2} < \\frac{2}{3}$，重心不可能在直线 $x = \\frac{1}{2}$ 上，故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-07",
+      "knowledge_id": "MATH-GEO-0012",
+      "secondary_ids": [
+        "MATH-GEO-0017",
+        "MATH-GEO-0009"
+      ],
+      "chapter": "立体几何",
+      "section": "二面角",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第7题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "7",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "圆柱",
+        "表面积",
+        "二面角",
+        "空间向量"
+      ],
+      "stem": "如图，圆柱 $O_1O_2$ 的轴截面为 $ABCD$，其中 $AB$ 为 $\\odot O_1$ 的直径，且 $AB = \\sqrt{3}$，$BC = 1$，记经过 $AC$ 的平面 $\\alpha$ 与 $\\odot O_1, \\odot O_2$ 交除 $A, C$ 外另两点为 $E, F$，若四棱锥 $D-AECF$ 与 $E-ABCD$ 的表面积相等，则平面 $\\alpha$ 与平面 $ABCD$ 的夹角的余弦值等于",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{2\\sqrt{2}}{3}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-WZMATH-2026-07-fig1.png",
+          "title": "原卷第7题配图",
+          "caption": "圆柱 O1O2 轴截面 ABCD 及截面 AECF 几何示意图",
+          "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第7题；content/raw_papers/math/2026-wenzhou-mock-math/page-01.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "利用圆柱中心对称性：$E, F$ 关于 $AC$ 中点对称，比较两四棱锥侧面发现共有两面相同且另两对侧面分别全等，故“表面积相等”立刻简化为“底面积相等”：$S_{AECF} = S_{ABCD} = \\sqrt{3}$。",
+        "pitfall": "逐个算清两个四棱锥四个侧面的面积会陷入庞大无根号化简；建系后需排除 $E = B$（$s^2 = 3$）的退化情形。"
+      },
+      "analysis": [
+        "以 $A$ 为原点，$AB$、$AD$ 所在直线分别为 $x$ 轴、$z$ 轴建立空间直角坐标系，则 $A(0,0,0)$、$B(\\sqrt{3},0,0)$、$C(\\sqrt{3},0,1)$、$D(0,0,1)$。设 $E(x,y,0)$，由 $AB$ 为直径得 $x^2 + y^2 = \\sqrt{3}x\\ (y \\neq 0)$。",
+        "平面 $\\alpha$ 过圆柱中心（$AC$ 中点），故 $E, F$ 关于该中心对称，$F(\\sqrt{3} - x, -y, 1)$。记 $AE = s$、$BE = t$，则 $s^2 + t^2 = 3$，且 $AECF$ 为邻边长 $s$ 与 $\\sqrt{1 + t^2}$ 的矩形。",
+        "对比四棱锥 $D-AECF$ 与 $E-ABCD$ 的五个面：$\\triangle DAE$、$\\triangle DCE$ 为公共面；由中心对称性知 $\\triangle DFC \\cong \\triangle BEA$ 且 $\\triangle DFA \\cong \\triangle BEC$。故表面积相等等价于底面积相等：$s\\sqrt{1 + t^2} = \\sqrt{3}$。",
+        "代入 $t^2 = 3 - s^2$ 得 $s^2(4 - s^2) = 3$，解得 $s^2 = 1$ 或 $s^2 = 3$（舍去，此时 $E = B$ 退化）。故 $s^2 = 1$，$x = \\frac{s^2}{\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$，$y^2 = 1 - x^2 = \\frac{2}{3}$。",
+        "平面 $\\alpha$ 的法向量可取 $\\vec{n} = (y, -x, -\\sqrt{3}y)$（验证 $\\vec{n}\\cdot\\overrightarrow{AC} = 0$ 且 $\\vec{n}\\cdot\\overrightarrow{AE} = 0$），平面 $ABCD$ 法向量 $\\vec{m} = (0, 1, 0)$，所求夹角余弦值为 $\\frac{|\\vec{n}\\cdot\\vec{m}|}{|\\vec{n}||\\vec{m}|} = \\frac{|x|}{\\sqrt{x^2 + 4y^2}} = \\frac{1/\\sqrt{3}}{\\sqrt{1/3 + 8/3}} = \\frac{1}{3}$，故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-08",
+      "knowledge_id": "MATH-FUNC-0017",
+      "secondary_ids": [
+        "MATH-DER-0005",
+        "MATH-FUNC-0015"
+      ],
+      "chapter": "函数",
+      "section": "零点存在性与比较",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第8题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "8",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "函数零点",
+        "指对比较",
+        "中间值法"
+      ],
+      "stem": "正实数 $x_n\\ (n = 2, 3, 4)$ 满足 $n^{x_n} = nx_n + 1$，则下列值最大的是",
+      "options": [
+        "$1$",
+        "$\\frac{x_2}{2}$",
+        "$x_3$",
+        "$x_4$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "先发现 $4^{x_4} = 4x_4 + 1 \\iff 2^{2x_4} = 2(2x_4) + 1$，利用正零点唯一性得出 $\\frac{x_2}{2} = x_4$；再用中间值 $x = \\frac{3}{2}$ 比较 $x_3$ 与 $x_4$ 的大小。",
+        "pitfall": "没有看出 $x_2 = 2x_4$ 的倍角结构，或者不知道构造函数 $f_n(x) = n^x - nx - 1$ 判断零点唯一性及所在区间。"
+      },
+      "analysis": [
+        "构造函数 $f_n(x) = n^x - nx - 1\\ (n = 2, 3, 4)$，则 $f_n(0) = 0$，$f_n'(x) = n^x\\ln n - n$。因 $f_n''(x) = n^x(\\ln n)^2 > 0$ 且 $f_n'(0) = \\ln n - n < 0$，故 $f_n(x)$ 在 $(0, +\\infty)$ 上先减后增且当 $x \\to +\\infty$ 时 $f_n(x) \\to +\\infty$，从而存在唯一正零点 $x_n$，且 $0 < x < x_n$ 时 $f_n(x) < 0$，$x > x_n$ 时 $f_n(x) > 0$。",
+        "由 $4^{x_4} = 4x_4 + 1$ 得 $2^{2x_4} = 2(2x_4) + 1$，结合正零点唯一性可知 $x_2 = 2x_4$，即 $\\frac{x_2}{2} = x_4$。",
+        "又 $f_4(1) = 4 - 4 - 1 = -1 < 0$、$f_4\\left(\\frac{3}{2}\\right) = 8 - 6 - 1 = 1 > 0$，故 $1 < x_4 < \\frac{3}{2}$。",
+        "而 $f_3\\left(\\frac{3}{2}\\right) = 3\\sqrt{3} - \\frac{11}{2} = \\sqrt{27} - \\sqrt{30.25} < 0$，故 $x_3 > \\frac{3}{2} > x_4 = \\frac{x_2}{2} > 1$，最大值是 $x_3$，故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-09",
+      "knowledge_id": "MATH-COUNT-0007",
+      "secondary_ids": [
+        "MATH-COUNT-0006"
+      ],
+      "chapter": "计数原理与二项式定理",
+      "section": "二项式定理",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第9题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "9",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "二项式定理",
+        "赋值法",
+        "多选题"
+      ],
+      "stem": "已知 $(x - m)^7 = a_0 + a_1 x + a_2 x^2 + \\dots + a_7 x^7$，且 $a_0 + a_1 + a_2 + \\dots + a_7 = 0$，则下列结论正确的是",
+      "options": [
+        "$m = 1$",
+        "$a_0 = -1$",
+        "$a_4 = 35$",
+        "$a_1 + a_3 + a_5 + a_7 = 64$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ABD",
+      "thinking": {
+        "breakthrough": "依次赋值 $x = 1, 0, -1$ 求解参数 $m$、常数项 $a_0$ 与奇次项系数和，再用通项确定 $a_4$ 符号。",
+        "pitfall": "求 $(x - 1)^7$ 中 $x^4$ 系数时忘记 $(-1)^3 = -1$ 而把 $a_4$ 错算成正数 $35$，或在 D 中将两式相加而不是相减。"
+      },
+      "analysis": [
+        "在等式中令 $x = 1$，得 $(1 - m)^7 = a_0 + a_1 + \\dots + a_7 = 0$，解得 $m = 1$，A 正确。",
+        "令 $x = 0$，得 $a_0 = (0 - 1)^7 = -1$，B 正确。",
+        "$(x - 1)^7$ 展开式中含 $x^4$ 的项为 $\\mathrm{C}_7^3 x^4 (-1)^3 = -35x^4$，故 $a_4 = -35$，C 错误。",
+        "令 $x = -1$，得 $(-1 - 1)^7 = -128 = (a_0 + a_2 + a_4 + a_6) - (a_1 + a_3 + a_5 + a_7)$；结合 $x = 1$ 时的 $0 = (a_0 + a_2 + a_4 + a_6) + (a_1 + a_3 + a_5 + a_7)$，两式相减除以 $2$ 得 $a_1 + a_3 + a_5 + a_7 = 64$，D 正确。答案为 ABD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-10",
+      "knowledge_id": "MATH-CPLX-0002",
+      "secondary_ids": [
+        "MATH-CPLX-0001"
+      ],
+      "chapter": "复数",
+      "section": "复数的模与运算",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第10题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "10",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "复数",
+        "复数的模",
+        "多选题"
+      ],
+      "stem": "已知 $z_1, z_2$ 为复数，下列结论正确的是",
+      "options": [
+        "若 $z_1 \\cdot z_2 = 0$，则 $z_1 = 0$ 或 $z_2 = 0$",
+        "若 $z_1^2 + z_2^2 = 0$，则 $z_1 = 0$ 且 $z_2 = 0$",
+        "若 $|z_1| = |z_2|$，则 $z_1^2 = z_2^2$",
+        "若 $z_1^2 = z_2^2$，则 $|z_1| = |z_2|$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "AD",
+      "thinking": {
+        "breakthrough": "复数运算无零因子（取模 $|z_1||z_2| = 0$ 即证 A）；涉及复数平方性质与模长关系时，用反例 $z_1 = 1, z_2 = \\mathrm{i}$ 检验实数经验是否失效。",
+        "pitfall": "把实数中“$a^2 + b^2 = 0 \\Rightarrow a = b = 0$”和“$|a| = |b| \\Rightarrow a^2 = b^2$”盲目照搬到复数域。"
+      },
+      "analysis": [
+        "若 $z_1 \\cdot z_2 = 0$，两端取模得 $|z_1|\\cdot|z_2| = 0$，由非负实数性质得 $|z_1| = 0$ 或 $|z_2| = 0$，即 $z_1 = 0$ 或 $z_2 = 0$，A 正确。",
+        "取反例 $z_1 = 1$、$z_2 = \\mathrm{i}$，满足 $z_1^2 + z_2^2 = 1 + (-1) = 0$，但 $z_1, z_2$ 均不为 $0$，B 错误。",
+        "同样取 $z_1 = 1$、$z_2 = \\mathrm{i}$，有 $|z_1| = |z_2| = 1$，但 $z_1^2 = 1 \\neq -1 = z_2^2$，C 错误。",
+        "若 $z_1^2 = z_2^2$，两端取模并利用 $|z^2| = |z|^2$ 得 $|z_1|^2 = |z_2|^2$；由模的非负性即得 $|z_1| = |z_2|$，D 正确。答案为 AD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-11",
+      "knowledge_id": "MATH-AG-0007",
+      "secondary_ids": [
+        "MATH-AG-0006",
+        "MATH-SEQ-0009"
+      ],
+      "chapter": "平面解析几何",
+      "section": "圆",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第11题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "11",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "两圆外切",
+        "公切线",
+        "数列放缩",
+        "多选题"
+      ],
+      "stem": "无穷数列 $\\{x_n\\}$ 满足：$x_1 = 1$，$x_{n+1} > x_n\\ (n \\in \\mathbf{N}^*)$，圆 $C_n: (x - x_n)^2 + \\left(y - \\frac{1}{x_n}\\right)^2 = \\frac{1}{x_n^2}$，且对任意 $n \\in \\mathbf{N}^*$，圆 $C_{n+1}$ 与圆 $C_n$ 外切，记圆 $C_n$ 的面积为 $S_n$，则",
+      "options": [
+        "存在直线 $l$ 与所有的圆 $C_n$ 相切",
+        "存在直线 $l$ 与所有的圆 $C_n$ 相交",
+        "$x_{n+1} - \\frac{2}{x_{n+1}} > x_n$",
+        "$S_1^2 + S_2^2 + \\dots + S_n^2 < 2\\pi^2$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ACD",
+      "thinking": {
+        "breakthrough": "圆 $C_n$ 圆心 $\\left(x_n, \\frac{1}{x_n}\\right)$ 纵坐标恰好等于半径 $\\frac{1}{x_n}$，立见全部圆都与 $x$ 轴相切；再由两圆外切圆心距等于半径和化出 $x_{n+1} - x_n = \\frac{2}{\\sqrt{x_n x_{n+1}}}$ 以及 $x_{n+1}^2 - x_n^2 \\ge 4$。",
+        "pitfall": "两圆外切展开时把 $\\left(\\frac{1}{x_{n+1}} - \\frac{1}{x_n}\\right)^2$ 与 $\\left(\\frac{1}{x_{n+1}} + \\frac{1}{x_n}\\right)^2$ 移项符号弄反，或在 B 中忽略 $x_n \\to +\\infty$ 时半径趋于 $0$ 且圆心趋近 $x$ 轴。"
+      },
+      "analysis": [
+        "圆 $C_n$ 的圆心为 $\\left(x_n, \\frac{1}{x_n}\\right)$，半径 $r_n = \\frac{1}{x_n}$。圆心到 $x$ 轴（直线 $y = 0$）的距离等于半径 $\\frac{1}{x_n}$，故 $x$ 轴与所有圆 $C_n$ 相切，A 正确。",
+        "由圆 $C_{n+1}$ 与 $C_n$ 外切，得 $(x_{n+1} - x_n)^2 + \\left(\\frac{1}{x_{n+1}} - \\frac{1}{x_n}\\right)^2 = \\left(\\frac{1}{x_{n+1}} + \\frac{1}{x_n}\\right)^2$，移项化简得 $(x_{n+1} - x_n)^2 = \\frac{4}{x_n x_{n+1}}$，因 $x_{n+1} > x_n > 0$，故 $x_{n+1} - x_n = \\frac{2}{\\sqrt{x_n x_{n+1}}} > \\frac{2}{x_{n+1}}$，即 $x_{n+1} - \\frac{2}{x_{n+1}} > x_n$，C 正确。",
+        "进而 $x_{n+1}^2 - x_n^2 = \\frac{2(x_{n+1} + x_n)}{\\sqrt{x_n x_{n+1}}} \\ge 4$，故 $x_n^2 \\ge 4n - 3 \\ge n$，即 $x_n \\to +\\infty$。若直线 $ux + vy + w = 0$ 与所有圆 $C_n$ 相交，需 $|ux_n + \\frac{v}{x_n} + w| < \\frac{\\sqrt{u^2 + v^2}}{x_n}$ 对所有 $n$ 成立，令 $n \\to +\\infty$ 迫使 $u = 0$ 且 $w = 0$，此时直线退化为 $y = 0$（与所有圆相切而非相交），矛盾，B 错误。",
+        "圆面积 $S_k = \\frac{\\pi}{x_k^2} \\le \\frac{\\pi}{4k - 3} \\le \\frac{\\pi}{k}$，故 $\\sum_{k=1}^n S_k^2 \\le \\pi^2\\left(1 + \\sum_{k=2}^n \\frac{1}{k^2}\\right) < \\pi^2\\left(1 + \\sum_{k=2}^n \\frac{1}{k(k - 1)}\\right) = \\pi^2\\left(2 - \\frac{1}{n}\\right) < 2\\pi^2$（$n = 1$ 时 $S_1^2 = \\pi^2 < 2\\pi^2$ 也成立），D 正确。答案为 ACD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-12",
+      "knowledge_id": "MATH-AG-0010",
+      "secondary_ids": [],
+      "chapter": "平面解析几何",
+      "section": "双曲线",
+      "subject": "math",
+      "type": "fill",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第12题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "12",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "双曲线",
+        "焦点坐标",
+        "填空题"
+      ],
+      "stem": "双曲线 $\\frac{y^2}{4} - x^2 = 1$ 的焦点坐标是 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "(0, √5), (0, -√5)",
+      "accepted": [
+        "(0, √5), (0, -√5)",
+        "(0,√5),(0,-√5)",
+        "(0, ±√5)",
+        "(0,±√5)",
+        "(0, \\sqrt{5}), (0, -\\sqrt{5})",
+        "(0, \\pm\\sqrt{5})"
+      ],
+      "thinking": {
+        "breakthrough": "先根据 $y^2$ 项为正判断焦点在 $y$ 轴上，再由 $c^2 = a^2 + b^2 = 4 + 1 = 5$ 写出两个焦点坐标。",
+        "pitfall": "误以为焦点总在 $x$ 轴上而写成 $(\\pm\\sqrt{5}, 0)$，或把双曲线 $c^2 = a^2 + b^2$ 错记成椭圆的 $a^2 - b^2$。"
+      },
+      "analysis": [
+        "在双曲线标准方程 $\\frac{y^2}{4} - x^2 = 1$ 中，$y^2$ 的系数为正，故焦点位于 $y$ 轴上，且 $a^2 = 4$、$b^2 = 1$。",
+        "计算半焦距 $c = \\sqrt{a^2 + b^2} = \\sqrt{4 + 1} = \\sqrt{5}$，因此双曲线的焦点坐标为 $(0, \\sqrt{5})$ 和 $(0, -\\sqrt{5})$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-WZMATH-2026-14",
+      "knowledge_id": "MATH-TRIG-0013",
+      "secondary_ids": [
+        "MATH-TRIG-0012"
+      ],
+      "chapter": "三角函数与解三角形",
+      "section": "解三角形",
+      "subject": "math",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "sourced",
+      "source": "2026年浙江省温州市2027届高三第一次适应性考试数学第14题",
+      "source_year": 2026,
+      "region": "温州",
+      "source_kind": "mock",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_question": "14",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "温州一模",
+        "角平分线定理",
+        "余弦定理",
+        "解三角形",
+        "填空题"
+      ],
+      "stem": "在 $\\triangle ABC$ 中，$\\angle A = 90^\\circ$，$AB = 1$，$D, E$ 为线段 $BC$ 上的两点，满足 $CE = 2BE = 2$，$AE$ 平分 $\\angle DAC$，则 $\\frac{AD}{DE} =$ ______；$AD =$ ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "√2；2√2/3",
+      "accepted": [
+        "√2；2√2/3",
+        "√2; 2√2/3",
+        "√2, 2√2/3",
+        "√2，2√2/3",
+        "\\sqrt{2}；\\frac{2\\sqrt{2}}{3}"
+      ],
+      "thinking": {
+        "breakthrough": "由 $CE = 2BE = 2$ 得斜边 $BC = 3$、直角边 $AC = 2\\sqrt{2}$；在 $\\triangle DAC$ 中直接用内角平分线定理秒得 $\\frac{AD}{DE} = \\frac{AC}{CE} = \\sqrt{2}$，再设 $BD = x$ 在 $\\triangle ABD$ 中列一次余弦定理即解出 $AD$。",
+        "pitfall": "解二次方程 $3x^2 - 10x + 3 = 0$ 时不检验点 $D$ 在线段 $BE$ 上（$0 \\le x < 1$）而误收增根 $x = 3$。"
+      },
+      "analysis": [
+        "由 $CE = 2BE = 2$ 得 $BE = 1$、$BC = 3$。在 $\\text{Rt}\\triangle ABC$ 中，$\\angle A = 90^\\circ$、$AB = 1$，故 $AC = \\sqrt{BC^2 - AB^2} = 2\\sqrt{2}$，且 $\\cos B = \\frac{AB}{BC} = \\frac{1}{3}$。",
+        "因 $AE$ 平分 $\\angle DAC$，故点 $E$ 在线段 $DC$ 内部；在 $\\triangle DAC$ 中由角平分线定理得 $\\frac{AD}{DE} = \\frac{AC}{CE} = \\frac{2\\sqrt{2}}{2} = \\sqrt{2}$。",
+        "设 $BD = x$，由于 $D$ 在线段 $BE$ 上故 $0 \\le x < 1$，且 $DE = 1 - x$、$AD = \\sqrt{2}(1 - x)$。在 $\\triangle ABD$ 中由余弦定理得 $AD^2 = AB^2 + BD^2 - 2AB \\cdot BD\\cos B$，即 $2(1 - x)^2 = 1 + x^2 - \\frac{2}{3}x$。",
+        "整理得 $3x^2 - 10x + 3 = 0$，解得 $x = \\frac{1}{3}$ 或 $x = 3$（舍去）。从而 $AD = \\sqrt{2}\\left(1 - \\frac{1}{3}\\right) = \\frac{2\\sqrt{2}}{3}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "MOCK-FJMATH-2026-01",
+      "knowledge_id": "MATH-LOGIC-0003",
+      "secondary_ids": [
+        "MATH-LOGIC-0001"
+      ],
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "1",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "集合运算",
+        "补集与并集"
+      ],
+      "stem": "已知全集 $U = \\{x \\in \\mathbf{N}^* \\mid x \\le 6\\}$，集合 $A = \\{1, 3, 5\\}$，集合 $B = \\{2, 3, 4\\}$，则 $\\complement_U(A \\cup B) =$",
+      "options": [
+        "$\\{0, 6\\}$",
+        "$\\{6\\}$",
+        "$\\{3, 6\\}$",
+        "$\\{1, 3\\}$"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "先明确正整数集 $\\mathbf{N}^*$ 不含 $0$，写出全集 $U = \\{1, 2, 3, 4, 5, 6\\}$，再先后求并集与补集。",
+        "pitfall": "误把 $\\mathbf{N}^*$ 当成自然数集 $\\mathbf{N}$ 而将 $0$ 收入全集，从而误选 A。"
+      },
+      "analysis": [
+        "因为 $\\mathbf{N}^*$ 表示正整数集，所以全集 $U = \\{x \\in \\mathbf{N}^* \\mid x \\le 6\\} = \\{1, 2, 3, 4, 5, 6\\}$。",
+        "由并集定义得 $A \\cup B = \\{1, 3, 5\\} \\cup \\{2, 3, 4\\} = \\{1, 2, 3, 4, 5\\}$，故 $\\complement_U(A \\cup B) = \\{6\\}$，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第1题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "集合与常用逻辑",
+      "section": "集合·交、并、补及德摩根律"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-02",
+      "knowledge_id": "MATH-VEC-0003",
+      "secondary_ids": [
+        "MATH-VEC-0004"
+      ],
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "2",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "平面向量",
+        "向量共线",
+        "数量积"
+      ],
+      "stem": "已知向量 $\\boldsymbol{a} = (4, 2)$，$\\boldsymbol{b} = (x, 1)$，且 $\\boldsymbol{a} // \\boldsymbol{b}$，则 $\\boldsymbol{a} \\cdot \\boldsymbol{b} =$",
+      "options": [
+        "$10$",
+        "$8$",
+        "$6$",
+        "$4$"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "先用平面向量共线的坐标判据 $x_1 y_2 - x_2 y_1 = 0$ 求出 $x$，再代入数量积坐标公式计算。",
+        "pitfall": "把向量平行坐标条件与垂直坐标条件 $x_1 x_2 + y_1 y_2 = 0$ 混淆，误算出 $x = -\\frac{1}{2}$。"
+      },
+      "analysis": [
+        "因为 $\\boldsymbol{a} = (4, 2)$，$\\boldsymbol{b} = (x, 1)$，且 $\\boldsymbol{a} // \\boldsymbol{b}$，由向量平行的坐标条件得 $4 \\times 1 - 2x = 0$，解得 $x = 2$。",
+        "于是 $\\boldsymbol{b} = (2, 1)$，所以 $\\boldsymbol{a} \\cdot \\boldsymbol{b} = 4 \\times 2 + 2 \\times 1 = 10$，故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第2题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面向量",
+      "section": "向量·坐标运算与共线判据"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-03",
+      "knowledge_id": "MATH-DER-0004",
+      "secondary_ids": [
+        "MATH-FUNC-0005",
+        "MATH-FUNC-0001",
+        "MATH-FUNC-0003"
+      ],
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "3",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "换元法",
+        "导数切线斜率"
+      ],
+      "stem": "已知 $f(\\sqrt{x}) = x + 1$，则曲线 $y = f(x)$ 在点 $(1, f(1))$ 处的切线斜率为",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$4$"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "令 $t = \\sqrt{x} \\ge 0$ 先还原解析式 $f(x) = x^2 + 1$（$x \\ge 0$），再求导并代入 $x = 1$ 得切线斜率。",
+        "pitfall": "直接对等式 $f(\\sqrt{x}) = x + 1$ 两边关于 $x$ 求导时忘记链式法则因子 $\\frac{1}{2\\sqrt{x}}$，误算成斜率 $1$。"
+      },
+      "analysis": [
+        "令 $t = \\sqrt{x}$（$t \\ge 0$），则 $x = t^2$，代入得 $f(t) = t^2 + 1$（$t \\ge 0$），即 $f(x) = x^2 + 1$（$x \\ge 0$）。",
+        "在 $x > 0$ 上求导得 $f'(x) = 2x$，因此曲线 $y = f(x)$ 在点 $(1, f(1))$ 处的切线斜率为 $f'(1) = 2 \\times 1 = 2$，故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第3题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "导数及其应用",
+      "section": "导数·在某点与过某点的切线",
+      "tag_version": "v2"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-04",
+      "knowledge_id": "MATH-SEQ-0004",
+      "secondary_ids": [],
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "4",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "等比数列",
+        "公比"
+      ],
+      "stem": "在 $160$ 和 $-5$ 之间插入 $4$ 个数，使这 $6$ 个数成等比数列，则公比 $q$ 的值为",
+      "options": [
+        "$-\\frac{1}{2}$",
+        "$\\frac{1}{2}$",
+        "$-2$",
+        "$2$"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "插入 $4$ 个数后共 $6$ 项，首项 $a_1 = 160$、末项 $a_6 = -5$，由 $a_6 = a_1 q^5$ 即可求出 $q$。",
+        "pitfall": "误把项数当成插入个数 $4$ 而写成 $a_4 = a_1 q^3$，或忘记负号导致正负选反。"
+      },
+      "analysis": [
+        "设这 $6$ 个数构成的等比数列为 $\\{a_n\\}$，则 $a_1 = 160$，$a_6 = -5$。",
+        "由等比数列通项公式 $a_6 = a_1 q^5$，得 $-5 = 160 q^5$，即 $q^5 = -\\frac{5}{160} = -\\frac{1}{32} = \\left(-\\frac{1}{2}\\right)^5$，所以 $q = -\\frac{1}{2}$，选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第4题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "数列",
+      "section": "数列·等比定义、通项与符号"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-05",
+      "knowledge_id": "MATH-LOGIC-0004",
+      "secondary_ids": [
+        "MATH-FUNC-0008",
+        "MATH-TRIG-0007"
+      ],
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "5",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "充要条件",
+        "奇偶性",
+        "三角函数"
+      ],
+      "stem": "已知函数 $f(x) = 2\\sin(x + \\varphi)$．设甲：$f(x)$ 是奇函数，乙：$f(2) + f(-2) = 0$，则甲是乙的",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "很多人只凭“单点满足 $f(2) + f(-2) = 0$ 推不出函数为奇函数”的直觉选充分不必要条件；关键在于代入参数解析式 $2\\sin(2 + \\varphi) + 2\\sin(-2 + \\varphi) = 4\\sin\\varphi\\cos 2 = 0$，利用 $\\cos 2 \\ne 0$ 锁死 $\\sin\\varphi = 0$，从而逆推也成立。",
+        "pitfall": "脱离具体函数结构仅按一般抽象函数直觉判断必要性不成立，漏验 $\\cos 2 \\ne 0$ 这一关键条件而误选 A。"
+      },
+      "analysis": [
+        "充分性：若甲成立，即 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，则对任意 $x \\in \\mathbf{R}$ 有 $f(x) + f(-x) = 0$，取 $x = 2$ 即得 $f(2) + f(-2) = 0$，故乙成立。",
+        "必要性：若乙成立，则 $2\\sin(2 + \\varphi) + 2\\sin(-2 + \\varphi) = 0$。展开得 $2(\\sin 2\\cos\\varphi + \\cos 2\\sin\\varphi + \\sin(-2)\\cos\\varphi + \\cos(-2)\\sin\\varphi) = 4\\cos 2\\sin\\varphi = 0$。",
+        "因为弧度 $2 \\ne \\frac{\\pi}{2} + k\\pi$（$k \\in \\mathbf{Z}$），所以 $\\cos 2 \\ne 0$，从而 $\\sin\\varphi = 0$，即 $\\varphi = k\\pi$（$k \\in \\mathbf{Z}$）。此时 $f(x) = 2\\sin(x + k\\pi) = \\pm 2\\sin x$，在 $\\mathbf{R}$ 上为奇函数，故甲成立。因此甲是乙的充要条件，选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第5题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "集合与常用逻辑",
+      "section": "逻辑·充分条件、必要条件与充要条件"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-06",
+      "knowledge_id": "MATH-TRIG-0007",
+      "secondary_ids": [
+        "MATH-TRIG-0008"
+      ],
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "source_question": "6",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "两角和的正切",
+        "二倍角公式",
+        "三角恒等变换"
+      ],
+      "stem": "已知 $\\alpha, \\beta \\in \\left(0, \\frac{\\pi}{2}\\right)$，若 $\\frac{\\sin\\alpha + \\cos\\alpha}{\\cos\\alpha - \\sin\\alpha} = \\frac{1 + \\cos 2\\beta}{\\sin 2\\beta}$，则 $\\tan(\\alpha + \\beta) =$",
+      "options": [
+        "$1$",
+        "$\\sqrt{3}$",
+        "$-1$",
+        "$-\\sqrt{3}$"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "左侧分子分母同除 $\\cos\\alpha$ 化为 $\\tan\\left(\\alpha + \\frac{\\pi}{4}\\right)$，右侧用二倍角降幂化为 $\\cot\\beta = \\tan\\left(\\frac{\\pi}{2} - \\beta\\right)$，结合角范围直接得 $\\alpha + \\beta = \\frac{\\pi}{4}$。",
+        "pitfall": "在 $\\alpha, \\beta \\in (0, \\frac{\\pi}{2})$ 条件下把 $\\tan\\left(\\alpha + \\frac{\\pi}{4}\\right) = \\tan\\left(\\frac{\\pi}{2} - \\beta\\right)$ 的解误漏掉 $\\alpha + \\frac{\\pi}{4}$ 可能大于 $\\frac{\\pi}{2}$ 的情况，或通分展开后符号出错。"
+      },
+      "analysis": [
+        "由二倍角公式 $1 + \\cos 2\\beta = 2\\cos^2\\beta$ 及 $\\sin 2\\beta = 2\\sin\\beta\\cos\\beta$，且 $\\beta \\in \\left(0, \\frac{\\pi}{2}\\right)$ 时 $\\sin\\beta > 0$、$\\cos\\beta > 0$，得右边 $= \\frac{2\\cos^2\\beta}{2\\sin\\beta\\cos\\beta} = \\frac{\\cos\\beta}{\\sin\\beta} = \\frac{1}{\\tan\\beta}$。",
+        "因 $\\alpha \\in \\left(0, \\frac{\\pi}{2}\\right)$ 时 $\\cos\\alpha > 0$，将左边分子分母同除以 $\\cos\\alpha$，得 $\\frac{1 + \\tan\\alpha}{1 - \\tan\\alpha} = \\frac{1}{\\tan\\beta}$。交叉相乘整理得 $\\tan\\beta + \\tan\\alpha\\tan\\beta = 1 - \\tan\\alpha$，即 $\\tan\\alpha + \\tan\\beta = 1 - \\tan\\alpha\\tan\\beta$。",
+        "又因 $\\alpha, \\beta \\in \\left(0, \\frac{\\pi}{2}\\right)$，有 $\\tan\\alpha + \\tan\\beta > 0$，故 $1 - \\tan\\alpha\\tan\\beta \\ne 0$。由两角和的正切公式得 $\\tan(\\alpha + \\beta) = \\frac{\\tan\\alpha + \\tan\\beta}{1 - \\tan\\alpha\\tan\\beta} = 1$，故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第6题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "三角函数与解三角形",
+      "section": "三角·和差公式与角的重构"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-07",
+      "knowledge_id": "MATH-SEQ-0004",
+      "secondary_ids": [
+        "MATH-SEQ-0002",
+        "MATH-SEQ-0012",
+        "MATH-ALG-0002"
+      ],
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "7",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "等比数列",
+        "前n项积最值"
+      ],
+      "stem": "已知等比数列 $\\{a_n\\}$ 是递增数列，其前 $n$ 项积为 $T_n$，若 $-8a_{11}$，$a_{12}$，$a_{13}$ 成等差数列，$a_{14} = 32$，则当 $T_n$ 取最小值时，$n =$",
+      "options": [
+        "$9$",
+        "$15$",
+        "$13$",
+        "$11$"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "先由等差中项列公比 $q$ 的二次方程，再用“递增数列且 $a_{14} = 32 > 0$”舍去负公比得 $q = 4$；正项递增等比数列的前 $n$ 项积 $T_n$ 最小，等价于找出最后一个满足 $a_n < 1$ 的项。",
+        "pitfall": "没有舍去 $q = -2$，或把前 $n$ 项积最小值条件错记成“$a_n < 0$”而不是“$0 < a_n < 1$”。"
+      },
+      "analysis": [
+        "设等比数列 $\\{a_n\\}$ 的公比为 $q$。因为 $-8a_{11}, a_{12}, a_{13}$ 成等差数列，所以 $2a_{12} = -8a_{11} + a_{13}$，即 $2a_{11}q = -8a_{11} + a_{11}q^2$。由 $a_{14} = 32$ 知 $a_{11} \\ne 0$，故 $q^2 - 2q - 8 = 0$，解得 $q = 4$ 或 $q = -2$。",
+        "若 $q = -2$，则相邻两项异号，不可能为递增数列，故舍去，因此 $q = 4$。",
+        "结合 $a_{14} = 32 > 0$ 与 $q = 4 > 1$，数列所有项均为正数且单调递增。计算得 $a_{11} = \\frac{a_{14}}{q^3} = \\frac{32}{64} = \\frac{1}{2} < 1$，$a_{12} = \\frac{a_{14}}{q^2} = \\frac{32}{16} = 2 > 1$。",
+        "因此当 $n \\le 11$ 时 $0 < a_n < 1$，$T_n$ 随 $n$ 增大而减小；当 $n \\ge 12$ 时 $a_n > 1$，$T_n$ 随 $n$ 增大而增大。故当 $T_n$ 取最小值时 $n = 11$，选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第7题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "数列",
+      "section": "数列·等比定义、通项与符号",
+      "tag_version": "v2"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-08",
+      "knowledge_id": "MATH-FUNC-0009",
+      "secondary_ids": [
+        "MATH-FUNC-0008",
+        "MATH-FUNC-0007"
+      ],
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "source_question": "8",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "函数周期性",
+        "奇偶性",
+        "抽象函数"
+      ],
+      "stem": "已知定义在 $\\mathbf{R}$ 上的偶函数 $f(x)$ 在 $[0, 2]$ 上单调递增，且对任意 $x \\in \\mathbf{R}$，都有 $f(x + 2) = -f(x)$．设 $g(x) = f(x)f(x + a)$，其中 $0 \\le a \\le 2$．若 $g(x)$ 为奇函数，其最小正周期为 $T$，则 $a + T =$",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "先联立偶函数与反周期 $f(x + 2) = -f(x)$ 推出 $f(1) = 0$ 且 $f(x)$ 周期为 $4$；再利用奇函数条件 $g(0) = f(0)f(a) = 0$ 确定 $a = 1$，最后由 $g(x + 1) = -g(x)$ 检验 $T = 2$ 而非 $1$ 或 $4$。",
+        "pitfall": "误以为 $f(x)$ 的周期为 $4$ 就推出 $g(x)$ 的最小正周期也为 $4$，忽略乘积 $f(x)f(x + 1)$ 的半周期对称相消使周期缩半为 $2$。"
+      },
+      "analysis": [
+        "取 $x = -1$ 代入 $f(x + 2) = -f(x)$，并结合 $f(x)$ 为偶函数，得 $f(1) = -f(-1) = -f(1)$，故 $f(1) = 0$。因为 $f(x)$ 在 $[0, 2]$ 上单调递增且 $g(x)$ 存在最小正周期 $T$（故 $f(x)$ 不恒为零），所以 $f(0) < 0$，且 $1$ 是 $f(x)$ 在 $[0, 2]$ 内的唯一零点。",
+        "因为 $g(x) = f(x)f(x + a)$ 为奇函数且定义域为 $\\mathbf{R}$，所以 $g(0) = f(0)f(a) = 0$。由于 $f(0) < 0$ 且 $0 \\le a \\le 2$，必有 $f(a) = 0$，从而 $a = 1$。",
+        "当 $a = 1$ 时，$g(x) = f(x)f(x + 1)$。检验奇性：由 $f(x + 2) = -f(x)$ 与偶性得 $f(1 - x) = f(x - 1) = -f(x + 1)$，于是 $g(-x) = f(-x)f(1 - x) = -f(x)f(x + 1) = -g(x)$，符合奇函数条件。",
+        "再求最小正周期：由 $g(x + 1) = f(x + 1)f(x + 2) = -f(x + 1)f(x) = -g(x)$，可得 $g(x + 2) = -g(x + 1) = g(x)$，即 $2$ 是 $g(x)$ 的一个正周期。另一方面，$f(x)$ 的全部零点为 $x = 2k + 1$（$k \\in \\mathbf{Z}$），故 $g(x)$ 的全部零点恰好为全体整数；若 $P > 0$ 为 $g(x)$ 的周期，则 $g(P) = g(0) = 0$，故 $P$ 必为正整数。又 $g\\left(\\frac{1}{2}\\right) = f\\left(\\frac{1}{2}\\right)f\\left(\\frac{3}{2}\\right) < 0$ 而 $g\\left(\\frac{3}{2}\\right) = -g\\left(\\frac{1}{2}\\right) > 0$，故 $1$ 不是周期。因此 $T = 2$，$a + T = 1 + 2 = 3$，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第8题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "函数",
+      "section": "函数·周期与反周期关系"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-09",
+      "knowledge_id": "MATH-CPLX-0002",
+      "secondary_ids": [
+        "MATH-CPLX-0001"
+      ],
+      "type": "multi_mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "9",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "复数",
+        "共轭复数",
+        "复数的模",
+        "多选题"
+      ],
+      "stem": "设 $z = 3 + 4\\mathrm{i}$，则",
+      "options": [
+        "$\\overline{z} = 3 - 4\\mathrm{i}$",
+        "$|z| = 5$",
+        "$(2 + \\mathrm{i})^2 = z$",
+        "$\\frac{z + 3}{z - \\mathrm{i}} \\in \\mathbf{R}$"
+      ],
+      "answer": "ABC",
+      "thinking": {
+        "breakthrough": "直接逐项验证共轭复数定义、模长公式、复数平方展开以及分母实数化。",
+        "pitfall": "在 D 中误以为分子分母实部与虚部之比相等就能使商为实数，实际上 $(6 + 4\\mathrm{i})$ 与 $(3 + 3\\mathrm{i})$ 的实虚部不成比例。"
+      },
+      "analysis": [
+        "由共轭复数定义得 $\\overline{z} = 3 - 4\\mathrm{i}$，A 正确；由模长公式得 $|z| = \\sqrt{3^2 + 4^2} = 5$，B 正确。",
+        "展开 $(2 + \\mathrm{i})^2 = 4 + 4\\mathrm{i} + \\mathrm{i}^2 = 3 + 4\\mathrm{i} = z$，C 正确。",
+        "计算 $\\frac{z + 3}{z - \\mathrm{i}} = \\frac{6 + 4\\mathrm{i}}{3 + 3\\mathrm{i}} = \\frac{(6 + 4\\mathrm{i})(3 - 3\\mathrm{i})}{(3 + 3\\mathrm{i})(3 - 3\\mathrm{i})} = \\frac{30 - 6\\mathrm{i}}{18} = \\frac{5}{3} - \\frac{1}{3}\\mathrm{i} \\notin \\mathbf{R}$，D 错误。答案为 ABC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第9题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "复数",
+      "section": "复数·共轭、模与基本恒等式"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-10",
+      "knowledge_id": "MATH-DER-0010",
+      "secondary_ids": [
+        "MATH-FUNC-0010",
+        "MATH-FUNC-0019"
+      ],
+      "type": "multi_mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "source_question": "10",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "三次函数",
+        "极值与零点",
+        "复合方程根的个数",
+        "多选题"
+      ],
+      "stem": "已知函数 $f(x) = x^3 - 3x + 1$，则下列结论正确的是",
+      "options": [
+        "函数 $f(x)$ 的图象关于点 $(1, 0)$ 成中心对称",
+        "关于 $x$ 的方程 $f(x) = m$ 有三个不同实根的充要条件是 $m \\in (-1, 3)$",
+        "直线 $y = kx + 1$ 与曲线 $y = f(x)$ 有三个不同交点的充要条件是 $k > -3$",
+        "关于 $x$ 的方程 $f(f(x)) = 0$ 有 $6$ 个不同的实根"
+      ],
+      "answer": "BC",
+      "thinking": {
+        "breakthrough": "求导确定三次函数的单调性与极值点 $(-1, 3)$、$(1, -1)$ 后，A 看对称中心 $(0, 1)$，B 看水平线截距在两极值之间，C 把交点方程因式分解为 $x(x^2 - k - 3) = 0$，D 用外层零点所在区间逐层回代统计实根总数。",
+        "pitfall": "在 D 中误判最左零点 $\\alpha$ 落在 $(-1, 3)$ 内而多算根，或者在求导看极值时把 $f(-1) = 3$ 与 $f(1) = -1$ 算反。"
+      },
+      "analysis": [
+        "对 A：$f(-x) + f(x) = (-x^3 + 3x + 1) + (x^3 - 3x + 1) = 2$，故函数 $f(x)$ 的图象关于点 $(0, 1)$ 成中心对称（而 $f(1) = -1 \\ne 0$），A 错误。",
+        "对 B：$f'(x) = 3x^2 - 3 = 3(x + 1)(x - 1)$，故 $f(x)$ 在 $(-\\infty, -1)$ 和 $(1, +\\infty)$ 上单调递增，在 $(-1, 1)$ 上单调递减，极大值为 $f(-1) = 3$，极小值为 $f(1) = -1$。结合两端的无穷趋势，方程 $f(x) = m$ 有三个不同实根的充要条件是 $-1 < m < 3$，B 正确。",
+        "对 C：联立 $y = kx + 1$ 与 $y = x^3 - 3x + 1$，得 $x[x^2 - (k + 3)] = 0$。该方程有三个不同实根等价于 $x^2 = k + 3$ 有两个非零不等实根，即 $k + 3 > 0 \\iff k > -3$，C 正确。",
+        "对 D：由单调性及 $f(-2) = -1$、$f(-1) = 3$、$f(0) = 1$、$f(1) = -1$、$f(2) = 3$，知 $f(x) = 0$ 的三个实根 $\\alpha, \\beta, \\gamma$ 分别满足 $\\alpha \\in (-2, -1)$、$\\beta \\in (0, 1)$、$\\gamma \\in (1, 2)$。方程 $f(f(x)) = 0$ 等价于 $f(x) = \\alpha$ 或 $f(x) = \\beta$ 或 $f(x) = \\gamma$。因为 $\\alpha < -1$ 而 $\\beta, \\gamma \\in (-1, 3)$，由 B 知这三个方程分别有 $1, 3, 3$ 个不同实根且互不重合，共有 $1 + 3 + 3 = 7$ 个不同实根，D 错误。答案为 BC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第10题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "导数及其应用",
+      "section": "导数·极值结构与零点个数"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-11",
+      "knowledge_id": "MATH-GEO-0016",
+      "secondary_ids": [
+        "MATH-GEO-0006",
+        "MATH-GEO-0014",
+        "MATH-GEO-0011"
+      ],
+      "type": "multi_mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "source_question": "11",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "正方体",
+        "线面垂直",
+        "外接球",
+        "线面角",
+        "多选题"
+      ],
+      "stem": "如图，在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为 $AC$ 的中点，$F$ 为 $CC_1$ 的中点，$M$ 为 $A_1B_1$ 的中点，点 $N$ 为线段 $A_1C_1$ 上的动点（含端点），则下列说法正确的是",
+      "options": [
+        "$EF \\perp \\text{平面 } A_1BD$",
+        "三棱锥 $N-ACM$ 的体积不是定值",
+        "三棱锥 $B_1-BEM$ 的外接球的体积是 $\\sqrt{6}\\pi$",
+        "当直线 $NE$ 与平面 $A_1BD$ 所成角最大时，线段 $NE$ 的长为 $2$"
+      ],
+      "answer": "AC",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-FJMATH-2026-11-fig1.png",
+          "title": "原卷第11题配图",
+          "caption": "棱长为 2 的正方体 ABCD-A1B1C1D1，标有中点 E（AC 中点）、F（CC1 中点）、M（A1B1 中点）及线段 A1C1 上的动点 N",
+          "source": "MOCK-FJMATH-2026-11；content/raw_papers/math/2026-fujian-mock-math/paper.pdf#page=2"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "以正方体对角面 $ACC_1A_1$ 为主要剖面或直接建系（以 $D$ 为原点）：$\\overrightarrow{EF} = (-1, 1, 1)$ 与平面 $A_1BD$ 法向量平行，瞬间看清 A 与 D；B 中 $A_1C_1 // AC$ 使得 $N$ 到平面 $ACM$ 距离恒定；C 取 $AB$ 中点 $G$ 构造长方体 $E-MB_1BG$，外接球直径即为体对角线。",
+        "pitfall": "在 C 中误以为要解一般三棱锥球心坐标而陷入繁琐运算，实际上 $\\triangle B_1BM$ 所在面与 $GE$ 垂直；在 D 中误把 $N$ 位于 $A_1C_1$ 中点时的垂直线段 $NE = 2$ 当成线面角最大（此时 $NE$ 平行于 $AA_1$ 反而未垂直平面 $A_1BD$）。"
+      },
+      "analysis": [
+        "对 A：在平面 $ACC_1A_1$ 中，$A_1E = \\sqrt{2^2 + (\\sqrt{2})^2} = \\sqrt{6}$，$EF = \\sqrt{(\\sqrt{2})^2 + 1^2} = \\sqrt{3}$，$A_1F = \\sqrt{(2\\sqrt{2})^2 + 1^2} = 3$，满足 $A_1E^2 + EF^2 = A_1F^2$，故 $EF \\perp A_1E$。又 $BD \\perp AC$ 且 $BD \\perp CC_1$，所以 $BD \\perp \\text{平面 } ACC_1A_1$，从而 $BD \\perp EF$。因 $BD \\cap A_1E = E$，故 $EF \\perp \\text{平面 } A_1BD$，A 正确。",
+        "对 B：因为 $A_1C_1 // AC$，$A_1C_1 \\not\\subset \\text{平面 } ACM$，$AC \\subset \\text{平面 } ACM$，所以 $A_1C_1 // \\text{平面 } ACM$。点 $N$ 在线段 $A_1C_1$ 上运动时到平面 $ACM$ 的距离为定值，故三棱锥 $N-ACM$ 的体积是定值，B 错误。",
+        "对 C：取 $AB$ 中点 $G$，连接 $MG$、$GE$。四边形 $MB_1BG$ 是边长为 $2$ 和 $1$ 的矩形，且 $GE // BC$，而 $BC \\perp \\text{平面 } ABB_1A_1$，故 $GE \\perp \\text{平面 } MB_1BG$，且 $GE = 1$。因此三棱锥 $B_1-BEM$ 与以 $GE$、$GB$、$GM$ 为邻边的长方体共外接球，外接球半径 $R = \\frac{1}{2}\\sqrt{GE^2 + GB^2 + GM^2} = \\frac{1}{2}\\sqrt{1^2 + 1^2 + 2^2} = \\frac{\\sqrt{6}}{2}$，体积 $V = \\frac{4}{3}\\pi R^3 = \\sqrt{6}\\pi$，C 正确。",
+        "对 D：由 $BD \\perp \\text{平面 } ACC_1A_1$ 知平面 $A_1BD \\perp \\text{平面 } ACC_1A_1$，交线为 $A_1E$，故直线 $NE$ 与平面 $A_1BD$ 所成角即 $\\angle A_1EN$（或其补角，以锐角计）。由于 $N$ 在 $A_1C_1$ 上移动，当 $N$ 与 $C_1$ 重合时 $\\angle A_1EN$ 达到最大，此时 $A_1E^2 + C_1E^2 = 6 + 6 = 12 > 8 = A_1C_1^2$，故 $\\angle A_1EC_1$ 确为锐角，且最大角对应的线段长 $NE = C_1E = \\sqrt{(\\sqrt{2})^2 + 2^2} = \\sqrt{6} \\ne 2$，D 错误。答案为 AC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第11题",
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "立体几何与空间向量",
+      "section": "空间几何·折叠、动点与存在性"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-12",
+      "knowledge_id": "MATH-ALG-0007",
+      "secondary_ids": [
+        "MATH-ALG-0006"
+      ],
+      "type": "fill",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "12",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "基本不等式",
+        "1的代换",
+        "填空题"
+      ],
+      "stem": "设 $x > 0, y > 0$，若 $\\frac{1}{x} + \\frac{1}{y} = 3$，则 $4x + y$ 的最小值为 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "3",
+      "accepted": [
+        "3"
+      ],
+      "thinking": {
+        "breakthrough": "利用条件 $\\frac{1}{3}\\left(\\frac{1}{x} + \\frac{1}{y}\\right) = 1$ 对 $4x + y$ 进行“$1$ 的代换”，展开后对交叉项应用基本不等式。",
+        "pitfall": "把等式 $\\frac{1}{x} + \\frac{1}{y} = 3$ 当成 $\\frac{1}{x} + \\frac{1}{y} = 1$ 直接相乘而忘记乘以系数 $\\frac{1}{3}$，导致结果误算成 $9$。"
+      },
+      "analysis": [
+        "因为 $x > 0, y > 0$ 且 $\\frac{1}{x} + \\frac{1}{y} = 3$，所以 $4x + y = \\frac{1}{3}(4x + y)\\left(\\frac{1}{x} + \\frac{1}{y}\\right) = \\frac{1}{3}\\left(5 + \\frac{4x}{y} + \\frac{y}{x}\\right)$。",
+        "由基本不等式得 $\\frac{4x}{y} + \\frac{y}{x} \\ge 2\\sqrt{\\frac{4x}{y} \\cdot \\frac{y}{x}} = 4$，当且仅当 $\\frac{4x}{y} = \\frac{y}{x}$ 即 $y = 2x$（此时 $x = \\frac{1}{2}, y = 1$）时取等号。因此 $4x + y \\ge \\frac{1}{3}(5 + 4) = 3$，最小值为 $3$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第12题",
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "代数与不等式",
+      "section": "基本不等式·条件代换与配凑"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-13",
+      "knowledge_id": "MATH-FUNC-0007",
+      "secondary_ids": [
+        "MATH-FUNC-0004",
+        "MATH-FUNC-0014",
+        "MATH-FUNC-0002",
+        "MATH-MODEL-0001"
+      ],
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "source_question": "13",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "分段函数单调性",
+        "指对函数",
+        "填空题"
+      ],
+      "stem": "若 $a > 0$ 且 $a \\ne 1$，已知函数 $f(x) = \\begin{cases} (2 - a) \\times 2^x, & x < 2 \\\\ \\log_a x - 4a + 6, & x \\ge 2 \\end{cases}$ 是定义在 $\\mathbf{R}$ 上的单调函数，则实数 $a$ 的取值范围是 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "(1, √2]",
+      "accepted": [
+        "(1, √2]",
+        "(1,√2]",
+        "(1, \\sqrt{2}]",
+        "(1,\\sqrt{2}]",
+        "1<a≤√2",
+        "1 < a <= √2",
+        "1 < a \\le \\sqrt{2}"
+      ],
+      "thinking": {
+        "breakthrough": "分段函数在 $\\mathbf{R}$ 上单调必须满足两段同增或同减，且在分段点 $x = 2$ 处保持大小衔接；分类讨论 $0 < a < 1$ 与 $a > 1$ 后发现只有全段递增才可能成立。",
+        "pitfall": "忘记检验分段点 $x = 2$ 处的衔接不等式 $(2 - a) \\cdot 2^2 \\le \\log_a 2 - 4a + 6$，或误写为严格小于从而漏掉右端点 $\\sqrt{2}$。"
+      },
+      "analysis": [
+        "讨论 $0 < a < 1$：此时 $y = \\log_a x - 4a + 6$ 在 $[2, +\\infty)$ 上单调递减，而 $2 - a > 1 > 0$ 使 $y = (2 - a) \\times 2^x$ 在 $(-\\infty, 2)$ 上单调递增，两段单调性相反，不满足题意。",
+        "讨论 $a > 1$：此时 $y = \\log_a x - 4a + 6$ 在 $[2, +\\infty)$ 上单调递增，故 $f(x)$ 在 $\\mathbf{R}$ 上只能是单调递增函数。需同时满足左段递增（$2 - a > 0$）及分段点衔接条件 $\\lim_{x \\to 2^-} f(x) \\le f(2)$，即 $(2 - a) \\times 4 \\le \\log_a 2 - 4a + 6$。",
+        "联立不等式组得 $1 < a < 2$ 且 $8 - 4a \\le \\log_a 2 - 4a + 6$，化简为 $\\log_a 2 \\ge 2$。由于 $a > 1$，该式等价于 $a^2 \\le 2$ 即 $a \\le \\sqrt{2}$。综上，$a$ 的取值范围是 $(1, \\sqrt{2}]$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第13题",
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "函数",
+      "section": "函数·单调性的定义与区间",
+      "tag_version": "v2"
+    },
+    {
+      "id": "MOCK-FJMATH-2026-14",
+      "knowledge_id": "MATH-VEC-0006",
+      "secondary_ids": [
+        "MATH-VEC-0004",
+        "MATH-ALG-0003"
+      ],
+      "type": "fill",
+      "difficulty": "hard",
+      "cognitive_dimension": "multi_solution_agile",
+      "source_question": "14",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "百校联考",
+        "2026",
+        "平面向量",
+        "模的最值",
+        "恒成立问题",
+        "填空题"
+      ],
+      "stem": "已知非零向量 $\\boldsymbol{a}, \\boldsymbol{b}$ 的夹角为 $\\frac{\\pi}{3}$，若对任意的 $x, y \\in \\mathbf{R}$，不等式 $|x\\boldsymbol{a} + 2y\\boldsymbol{b}| \\ge 2x$ 恒成立，则 $|\\boldsymbol{a}|$ 的最小值为 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "4√3/3",
+      "accepted": [
+        "4√3/3",
+        "\\frac{4\\sqrt{3}}{3}",
+        "4\\sqrt{3}/3"
+      ],
+      "thinking": {
+        "breakthrough": "先区分 $x \\le 0$ 恒成立与 $x > 0$；对 $x > 0$ 两边同除 $x$ 并令 $t = \\frac{2y}{x} \\in \\mathbf{R}$，不等式化为 $|\\boldsymbol{a} + t\\boldsymbol{b}| \\ge 2$ 对任意 $t \\in \\mathbf{R}$ 恒成立——这在几何上就是向量 $\\boldsymbol{a}$ 终点到 $\\boldsymbol{b}$ 所在直线的距离 $|\\boldsymbol{a}|\\sin\\frac{\\pi}{3} \\ge 2$。",
+        "pitfall": "不加分类直接对 $|x\\boldsymbol{a} + 2y\\boldsymbol{b}| \\ge 2x$ 两边平方（需先说明 $x \\le 0$ 时不等式自动成立，否则无法保证同向平方等价），或在求二次函数判别式时漏掉向量夹角余弦 $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$。"
+      },
+      "analysis": [
+        "当 $x \\le 0$ 时，$|x\\boldsymbol{a} + 2y\\boldsymbol{b}| \\ge 0 \\ge 2x$ 恒成立；因此原不等式对任意 $x, y \\in \\mathbf{R}$ 恒成立，等价于对任意 $x > 0$ 和 $y \\in \\mathbf{R}$，都有 $|x\\boldsymbol{a} + 2y\\boldsymbol{b}| \\ge 2x$。",
+        "当 $x > 0$ 时，两边同除以 $x$ 并记 $t = \\frac{2y}{x} \\in \\mathbf{R}$，不等式化为 $|\\boldsymbol{a} + t\\boldsymbol{b}| \\ge 2$ 对任意 $t \\in \\mathbf{R}$ 恒成立。两边平方展开：$|\\boldsymbol{b}|^2 t^2 + 2(\\boldsymbol{a} \\cdot \\boldsymbol{b})t + |\\boldsymbol{a}|^2 - 4 \\ge 0$。",
+        "由 $\\boldsymbol{b} \\ne \\boldsymbol{0}$ 知 $|\\boldsymbol{b}|^2 > 0$，且 $\\boldsymbol{a} \\cdot \\boldsymbol{b} = |\\boldsymbol{a}||\\boldsymbol{b}|\\cos\\frac{\\pi}{3} = \\frac{1}{2}|\\boldsymbol{a}||\\boldsymbol{b}|$。该关于 $t$ 的二次不等式恒成立等价于判别式 $\\Delta = (|\\boldsymbol{a}||\\boldsymbol{b}|)^2 - 4|\\boldsymbol{b}|^2(|\\boldsymbol{a}|^2 - 4) = |\\boldsymbol{b}|^2(16 - 3|\\boldsymbol{a}|^2) \\le 0$，解得 $|\\boldsymbol{a}|^2 \\ge \\frac{16}{3}$，即 $|\\boldsymbol{a}| \\ge \\frac{4\\sqrt{3}}{3}$。故 $|\\boldsymbol{a}|$ 的最小值为 $\\frac{4\\sqrt{3}}{3}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "source": "2026年福建省高三模拟数学第14题",
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面向量",
+      "section": "向量·模的展开与参数最值"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-01",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "1",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第1题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-LOGIC-0003",
+      "secondary_ids": [
+        "MATH-ALG-0004",
+        "MATH-ALG-0003"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "集合交集",
+        "分式不等式"
+      ],
+      "stem": "已知集合 $A = \\{x \\in \\mathbf{Z} \\mid x^2 \\le 4\\}$，$B = \\left\\{x \\middle| \\frac{1}{x} < 1\\right\\}$，则 $A \\cap B =$",
+      "options": [
+        "$\\{-2, -1, 2\\}$",
+        "$\\{-2, -1\\}$",
+        "$[-2, 0) \\cup (1, 2]$",
+        "$[-2, 0) \\cup (0, 2]$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "先抓住 $A$ 中的整数限定 $x \\in \\mathbf{Z}$ 列出有限元素 $\\{-2, -1, 0, 1, 2\\}$，再逐个代入分式不等式 $\\frac{1}{x} < 1$（或先移项通分解出 $B$）即可快速锁定交集。",
+        "pitfall": "解 $\\frac{1}{x} < 1$ 时不分类讨论 $x$ 的正负而直接两边同乘 $x$，从而漏掉 $x < 0$ 这一半区间；或忽略 $x \\in \\mathbf{Z}$ 将交集误写成实数区间 C。"
+      },
+      "analysis": [
+        "先确定集合 $A$：由 $x^2 \\le 4$ 得 $-2 \\le x \\le 2$，结合 $x \\in \\mathbf{Z}$，列举得 $A = \\{-2, -1, 0, 1, 2\\}$。",
+        "再确定集合 $B$：将不等式 $\\frac{1}{x} < 1$ 移项通分得 $\\frac{1 - x}{x} < 0$，等价于 $x(x - 1) > 0$，解得 $x < 0$ 或 $x > 1$，即 $B = (-\\infty, 0) \\cup (1, +\\infty)$。",
+        "求交集 $A \\cap B$：在 $\\{-2, -1, 0, 1, 2\\}$ 中，$x = 0$ 不在分式定义域内，$x = 1$ 使 $\\frac{1}{x} = 1$ 不满足严格小于 $1$，而 $-2, -1, 2$ 均属于 $B$，故 $A \\cap B = \\{-2, -1, 2\\}$，选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "集合与常用逻辑",
+      "section": "集合·交、并、补及德摩根律"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-02",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "2",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第2题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-VEC-0002",
+      "secondary_ids": [
+        "MATH-VEC-0001",
+        "MATH-VEC-0007"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "平面向量",
+        "基底分解"
+      ],
+      "stem": "在平行四边形 $ABCD$ 中，$E$ 是 $CD$ 中点，$F$ 是 $BC$ 上靠近 $C$ 的三等分点，则",
+      "options": [
+        "$\\overrightarrow{EF} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AD}$",
+        "$\\overrightarrow{EF} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AD}$",
+        "$\\overrightarrow{EF} = \\frac{1}{2}\\overrightarrow{AB} - \\frac{1}{3}\\overrightarrow{AD}$",
+        "$\\overrightarrow{EF} = \\frac{1}{2}\\overrightarrow{AB} - \\frac{2}{3}\\overrightarrow{AD}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "以顶点 $C$ 为中转点分解 $\\overrightarrow{EF} = \\overrightarrow{EC} + \\overrightarrow{CF}$，再利用平行四边形对边向量相等的关系将 $\\overrightarrow{DC}$、$\\overrightarrow{CB}$ 转化为基底 $\\overrightarrow{AB}$、$\\overrightarrow{AD}$。",
+        "pitfall": "混淆 $\\overrightarrow{CF}$ 与 $\\overrightarrow{AD}$ 的方向（$\\overrightarrow{CB} = -\\overrightarrow{AD}$ 漏掉负号误选 A），或把“靠近 $C$ 的三等分点”误算成 $|CF| = \\frac{2}{3}|BC|$ 而误选 D。"
+      },
+      "analysis": [
+        "在平行四边形 $ABCD$ 中，对边平行且相等，故 $\\overrightarrow{DC} = \\overrightarrow{AB}$，$\\overrightarrow{BC} = \\overrightarrow{AD}$，从而 $\\overrightarrow{CB} = -\\overrightarrow{AD}$。",
+        "因为 $E$ 是 $CD$ 的中点，所以 $\\overrightarrow{EC} = \\frac{1}{2}\\overrightarrow{DC} = \\frac{1}{2}\\overrightarrow{AB}$；又因 $F$ 是 $BC$ 上靠近 $C$ 的三等分点，所以 $\\overrightarrow{CF} = \\frac{1}{3}\\overrightarrow{CB} = -\\frac{1}{3}\\overrightarrow{AD}$。",
+        "由向量加法的三角形法则得 $\\overrightarrow{EF} = \\overrightarrow{EC} + \\overrightarrow{CF} = \\frac{1}{2}\\overrightarrow{AB} - \\frac{1}{3}\\overrightarrow{AD}$，选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面向量",
+      "section": "向量·共线、基底与唯一分解"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-03",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "3",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第3题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-AG-0009",
+      "secondary_ids": [
+        "MATH-AG-0008"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "椭圆",
+        "离心率"
+      ],
+      "stem": "若椭圆 $C: \\frac{x^2}{m} + \\frac{y^2}{2} = 1\\ (m > 0)$ 的焦距为 $2\\sqrt{2}$，则 $C$ 的离心率为",
+      "options": [
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{\\sqrt{3}}{3}$",
+        "$\\frac{\\sqrt{6}}{3}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "焦距 $2c = 2\\sqrt{2}$ 给出 $c^2 = 2$；对焦点分别在 $x$ 轴和 $y$ 轴上分类讨论后，焦点在 $y$ 轴时会推出 $m = 2 - c^2 = 0$ 与 $m > 0$ 矛盾，因此焦点必在 $x$ 轴上且 $m = 4$。",
+        "pitfall": "误把焦距 $2\\sqrt{2}$ 当成半焦距 $c = 2\\sqrt{2}$，或未检验焦点在 $y$ 轴上是否成立就盲目代入 $a^2 = 2$。"
+      },
+      "analysis": [
+        "由椭圆的焦距 $2c = 2\\sqrt{2}$，得半焦距 $c = \\sqrt{2}$，即 $c^2 = 2$。",
+        "若焦点在 $y$ 轴上，则 $a^2 = 2$、$b^2 = m$，此时 $c^2 = a^2 - b^2 = 2 - m = 2$，解得 $m = 0$，与题设 $m > 0$ 矛盾，故此情形不成立。",
+        "因此焦点只能在 $x$ 轴上，此时 $a^2 = m$、$b^2 = 2$，由 $c^2 = a^2 - b^2$ 得 $m - 2 = 2$，解得 $m = 4$，故 $a = 2$。所以椭圆 $C$ 的离心率 $e = \\frac{c}{a} = \\frac{\\sqrt{2}}{2}$，选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面解析几何",
+      "section": "椭圆·几何性质与离心率"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-04",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "4",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第4题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-LOGIC-0004",
+      "secondary_ids": [
+        "MATH-GEO-0006",
+        "MATH-GEO-0004"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "充分必要条件",
+        "线面垂直",
+        "线面平行"
+      ],
+      "stem": "若 $l$，$m$ 是两条不同的直线，$m$ 平行于平面 $\\alpha$，则“$l \\perp m$”是“$l \\perp \\alpha$”的",
+      "options": [
+        "充分而不必要条件",
+        "必要而不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "分别检验两个方向的推出关系：由 $l \\perp \\alpha$ 与 $m \\parallel \\alpha$，借助线面平行的性质定理在 $\\alpha$ 内找 $m' \\parallel m$ 即可证得 $l \\perp m$；反之仅垂直于平面的一条平行线无法锁死直线与平面垂直（$l$ 可在 $\\alpha$ 内或斜交于 $\\alpha$）。",
+        "pitfall": "误以为“垂直于平面内（或平行于平面的）一条直线就能推出线面垂直”，忽略线面垂直判定定理要求垂直于平面内两条相交直线。"
+      },
+      "analysis": [
+        "检验充分性（“$l \\perp m$”能否推出“$l \\perp \\alpha$”）：取平面 $\\alpha$ 为水平面，直线 $m$ 在 $\\alpha$ 上方且沿东西方向（满足 $m \\parallel \\alpha$），取直线 $l$ 为平面 $\\alpha$ 内沿南北方向的直线，此时满足 $l \\perp m$，但 $l \\subset \\alpha$，不满足 $l \\perp \\alpha$，故充分性不成立。",
+        "检验必要性（“$l \\perp \\alpha$”能否推出“$l \\perp m$”）：因为 $m \\parallel \\alpha$，过直线 $m$ 作平面 $\\beta$ 与平面 $\\alpha$ 相交于直线 $m'$，由直线与平面平行的性质定理得 $m \\parallel m'$。又因为 $l \\perp \\alpha$ 且 $m' \\subset \\alpha$，所以 $l \\perp m'$，结合 $m \\parallel m'$ 可得 $l \\perp m$，故必要性成立。",
+        "综上，“$l \\perp m$”是“$l \\perp \\alpha$”的必要而不充分条件，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "集合与常用逻辑",
+      "section": "逻辑·充分条件、必要条件与充要条件"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-05",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "5",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第5题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-SEQ-0003",
+      "secondary_ids": [
+        "MATH-SEQ-0002"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "等差数列",
+        "片段和性质"
+      ],
+      "stem": "设 $S_n$ 是等差数列 $\\{a_n\\}$ 的前 $n$ 项和，若 $\\frac{S_3}{S_6} = \\frac{1}{4}$，则 $\\frac{S_6}{S_{12}} =$",
+      "options": [
+        "$\\frac{3}{10}$",
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{9}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "利用等差数列片段和性质：$S_3, S_6 - S_3, S_9 - S_6, S_{12} - S_9$ 仍成等差数列；设 $S_3 = k$ 立即递推出四段分别为 $k, 3k, 5k, 7k$，无需解首项与公差。",
+        "pitfall": "把 $S_3, S_6, S_9, S_{12}$ 本身误当成等差数列，或者把等比数列的公比递推关系套用到等差数列上。"
+      },
+      "analysis": [
+        "因为 $\\{a_n\\}$ 是等差数列，所以连续每 $3$ 项之和 $S_3$，$S_6 - S_3$，$S_9 - S_6$，$S_{12} - S_9$ 也构成等差数列。",
+        "由 $\\frac{S_3}{S_6} = \\frac{1}{4}$ 可设 $S_3 = k$（$k \\ne 0$），则 $S_6 = 4k$，从而 $S_6 - S_3 = 3k$。该片段和等差数列的公差为 $3k - k = 2k$。",
+        "依次求得 $S_9 - S_6 = 5k$，$S_{12} - S_9 = 7k$，累加得 $S_{12} = k + 3k + 5k + 7k = 16k$。因此 $\\frac{S_6}{S_{12}} = \\frac{4k}{16k} = \\frac{1}{4}$，选 C。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：片段和等差性质（多思少算）",
+          "steps": [
+            "设 $S_3 = k\\ (k \\ne 0)$，由 $\\frac{S_3}{S_6} = \\frac{1}{4}$ 得 $S_6 = 4k$，$S_6 - S_3 = 3k$；",
+            "由 $S_3, S_6 - S_3, S_9 - S_6, S_{12} - S_9$ 成等差数列得公差 $2k$，故四段依次为 $k, 3k, 5k, 7k$；",
+            "求和得 $S_{12} = 16k$，比值 $\\frac{S_6}{S_{12}} = \\frac{4k}{16k} = \\frac{1}{4}$。"
+          ],
+          "advantage": "避开 $a_1, d$ 联立运算，三行内口算得出比值。"
+        },
+        {
+          "name": "解法二：基本量 $a_1, d$ 代入法（通性通法）",
+          "steps": [
+            "写出 $S_3 = 3a_1 + 3d$，$S_6 = 6a_1 + 15d$；",
+            "代入 $4S_3 = S_6$ 得 $12a_1 + 12d = 6a_1 + 15d$，即 $d = 2a_1\\ (a_1 \\ne 0)$；",
+            "代回 $S_n = na_1 + \\frac{n(n-1)}{2} \\cdot 2a_1 = n^2 a_1$，故 $\\frac{S_6}{S_{12}} = \\frac{6^2}{12^2} = \\frac{1}{4}$。"
+          ],
+          "advantage": "直接揭示 $S_n$ 与 $n^2$ 成正比的二次结构，可顺便求出任意 $\\frac{S_m}{S_n}$。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "数列",
+      "section": "数列·等差求和与前项和最值"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-06",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "6",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第6题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-COUNT-0002",
+      "secondary_ids": [
+        "MATH-COUNT-0001"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "排列组合",
+        "有限制条件的选派"
+      ],
+      "stem": "世界第三届无人驾驶智能大赛在天津召开，现在要从小张、小赵、小李、小罗、小王五名志愿者中选派四人分别从事翻译、安保、礼仪、服务四项不同工作，若小张和小赵只能从事前两项工作，其余三人均能从事这四项工作，则不同的选派方案共有（　　）种．",
+      "options": [
+        "$120$",
+        "$60$",
+        "$24$",
+        "$36$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "“特殊位置优先”视角远优于按人分类：礼仪与服务两项工作只能由小李、小罗、小王三人中选两人来承担（$A_3^2$），排完后剩下的 $3$ 人对翻译与安保两项工作均无限制（$A_3^2$），一步乘法得 $36$。",
+        "pitfall": "按小张、小赵入选人数分类时漏掉“恰入选 $1$ 人”时需在翻译与安保两项中二选一的步骤，或误以为两人可以全不入选（$5$ 选 $4$ 至少入选 $1$ 人）。"
+      },
+      "analysis": [
+        "优先安排受限最严格的后两项工作（礼仪、服务）：由于小张和小赵只能从事翻译、安保前两项工作，因此礼仪、服务两项工作只能从其余三人（小李、小罗、小王）中选出 $2$ 人分别承担，共有 $A_3^2 = 3 \\times 2 = 6$ 种安排方法。",
+        "再安排前两项工作（翻译、安保）：上述 $2$ 人确定后，剩余的小张、小赵以及其余三人中未被选中的 $1$ 人共 $3$ 名志愿者均可胜任翻译和安保工作，从中选出 $2$ 人分别承担这两项工作，共有 $A_3^2 = 3 \\times 2 = 6$ 种安排方法。",
+        "由分步乘法计数原理，不同的选派方案共有 $6 \\times 6 = 36$ 种，选 D。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：特殊位置优先法（优选多思少算）",
+          "steps": [
+            "先从其余 $3$ 人中选 $2$ 人排入礼仪、服务两项工作，有 $A_3^2 = 6$ 种；",
+            "再从剩下的 $3$ 人中选 $2$ 人排入翻译、安保两项工作，有 $A_3^2 = 6$ 种；",
+            "分步相乘得 $6 \\times 6 = 36$ 种。"
+          ],
+          "advantage": "无需分类讨论，两步乘法直接得出结果，彻底避免重算漏算。"
+        },
+        {
+          "name": "解法二：按特殊元素入选人数分类法（通性通法）",
+          "steps": [
+            "因为共选 $4$ 人，小张、小赵至少有 $1$ 人入选，分两类：",
+            "第一类，两人均入选：安排两人做翻译、安保（$A_2^2 = 2$），其余 $3$ 人选 $2$ 人做礼仪、服务（$A_3^2 = 6$），共 $2 \\times 6 = 12$ 种；",
+            "第二类，恰有 $1$ 人入选：从两人中选 $1$ 人（$C_2^1 = 2$），分配到前两项工作之一（$A_2^1 = 2$），其余 $3$ 人全排列到剩下 $3$ 项工作（$A_3^3 = 6$），共 $2 \\times 2 \\times 6 = 24$ 种；",
+            "两类相加得 $12 + 24 = 36$ 种。"
+          ],
+          "advantage": "与位置优先法相互验算，验证结果完全一致。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "计数原理与二项式定理",
+      "section": "排列·顺序、位置与首位限制"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-07",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "7",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第7题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-AG-0011",
+      "secondary_ids": [
+        "MATH-AG-0010"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "双曲线",
+        "离心率",
+        "焦点三角形"
+      ],
+      "stem": "双曲线 $C: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1\\ (a > 0, b > 0)$ 的左、右焦点分别为 $F_1$、$F_2$，以 $F_1F_2$ 为直径的圆与 $C$ 在第二象限交于点 $P$，若坐标原点 $O$ 到直线 $PF_1$ 的距离为 $\\frac{3}{2}a$，则双曲线 $C$ 的离心率为",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$\\frac{\\sqrt{5}}{2}$",
+        "$\\frac{\\sqrt{10}}{2}$",
+        "$\\frac{\\sqrt{6}}{2}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "以 $F_1F_2$ 为直径的圆过点 $P$ 给出 $PF_1 \\perp PF_2$；作 $OH \\perp PF_1$ 后，$OH$ 即为直角三角形 $F_1PF_2$ 的中位线，瞬间得出 $|PF_2| = 2|OH| = 3a$，再结合双曲线左支定义求 $|PF_1|$ 并用勾股定理定 $e$。",
+        "pitfall": "误把 $O$ 到 $PF_1$ 的距离直接当成 $|PF_1|$ 的一半，或者忘记点 $P$ 在第二象限（双曲线左支）而把 $|PF_2| - |PF_1| = 2a$ 错写成 $|PF_1| - |PF_2| = 2a$（那样会算出 $|PF_1| = 5a$）。"
+      },
+      "analysis": [
+        "因为点 $P$ 在以 $F_1F_2$ 为直径的圆上，根据直径所对圆周角为直角，可得 $PF_1 \\perp PF_2$，即 $\\angle F_1PF_2 = 90^\\circ$。",
+        "过原点 $O$ 作 $OH \\perp PF_1$ 于点 $H$，则 $OH \\parallel PF_2$。因为 $O$ 是线段 $F_1F_2$ 的中点，所以 $OH$ 是 $\\triangle F_1PF_2$ 的中位线，故 $|PF_2| = 2|OH| = 2 \\times \\frac{3}{2}a = 3a$。",
+        "因为点 $P$ 位于第二象限，即在双曲线 $C$ 的左支上，由双曲线定义得 $|PF_2| - |PF_1| = 2a$，因此 $|PF_1| = |PF_2| - 2a = 3a - 2a = a$。",
+        "在 $\\text{Rt}\\triangle F_1PF_2$ 中，由勾股定理得 $|PF_1|^2 + |PF_2|^2 = |F_1F_2|^2$，即 $a^2 + (3a)^2 = (2c)^2$，整理得 $4c^2 = 10a^2$，故 $e^2 = \\frac{c^2}{a^2} = \\frac{5}{2}$，离心率 $e = \\frac{\\sqrt{10}}{2}$，选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面解析几何",
+      "section": "双曲线·渐近线与离心率"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-08",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "8",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第8题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-DER-0008",
+      "secondary_ids": [
+        "MATH-DER-0006",
+        "MATH-DER-0005"
+      ],
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "导数与单调性",
+        "穿根同零点",
+        "最值问题"
+      ],
+      "stem": "已知函数 $f(x) = (x - a - 1)\\mathrm{e}^x - (x - 2a)bx$ 是 $\\mathbf{R}$ 上的增函数，则 $ab$ 的最小值是",
+      "options": [
+        "$-\\frac{1}{\\mathrm{e}}$",
+        "$-\\frac{1}{2\\mathrm{e}}$",
+        "$-2\\mathrm{e}$",
+        "$-\\mathrm{e}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "先对 $f(x)$ 求导并提取公因式得 $f'(x) = (x - a)(\\mathrm{e}^x - 2b)$；两个单调递增因式的乘积在 $\\mathbf{R}$ 上恒非负，当且仅当它们的唯一变号零点完全重合，即 $\\mathrm{e}^a = 2b$，从而把二元最值 $ab$ 化为一元函数 $\\frac{1}{2}a\\mathrm{e}^a$ 的最小值。",
+        "pitfall": "对 $-(x - 2a)bx = -bx^2 + 2abx$ 求导时漏掉二次项系数 $2$ 而把因式误写成 $\\mathrm{e}^x - b$，从而误算出 $-\\frac{1}{\\mathrm{e}}$ 而选 A。"
+      },
+      "analysis": [
+        "将 $f(x)$ 展开整理后求导：$f(x) = (x - a - 1)\\mathrm{e}^x - bx^2 + 2abx$，故 $f'(x) = \\mathrm{e}^x + (x - a - 1)\\mathrm{e}^x - 2bx + 2ab = (x - a)\\mathrm{e}^x - 2b(x - a) = (x - a)(\\mathrm{e}^x - 2b)$。",
+        "因为 $f(x)$ 是 $\\mathbf{R}$ 上的增函数，所以 $f'(x) \\ge 0$ 对任意 $x \\in \\mathbf{R}$ 恒成立（且不在任何区间上恒为零）。若 $b \\le 0$，则对任意 $x \\in \\mathbf{R}$ 有 $\\mathrm{e}^x - 2b > 0$，此时取 $x < a$ 即有 $f'(x) < 0$，矛盾；故必有 $b > 0$。",
+        "当 $b > 0$ 时，因式 $x - a$ 与 $\\mathrm{e}^x - 2b$ 在 $\\mathbf{R}$ 上均严格递增，零点分别为 $x = a$ 与 $x = \\ln(2b)$。若 $a \\ne \\ln(2b)$，则当 $x$ 位于 $a$ 与 $\\ln(2b)$ 之间时两因式异号，导致 $f'(x) < 0$，与 $f'(x) \\ge 0$ 恒成立矛盾；因此必有 $a = \\ln(2b)$，即 $2b = \\mathrm{e}^a$，$b = \\frac{1}{2}\\mathrm{e}^a$（此时 $f'(x) = (x - a)(\\mathrm{e}^x - \\mathrm{e}^a) \\ge 0$ 且仅在 $x = a$ 处为零，$f(x)$ 确为 $\\mathbf{R}$ 上的增函数）。",
+        "于是 $ab = \\frac{1}{2}a\\mathrm{e}^a$。令 $g(a) = \\frac{1}{2}a\\mathrm{e}^a$，则 $g'(a) = \\frac{1}{2}(a + 1)\\mathrm{e}^a$。当 $a < -1$ 时 $g'(a) < 0$，$g(a)$ 单调递减；当 $a > -1$ 时 $g'(a) > 0$，$g(a)$ 单调递增。故 $g(a)$ 在 $a = -1$ 处取得最小值 $g(-1) = -\\frac{1}{2\\mathrm{e}}$，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "导数及其应用",
+      "section": "导数·含参数的全区间单调"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-09",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "9",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第9题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-SEQ-0005",
+      "secondary_ids": [
+        "MATH-SEQ-0004",
+        "MATH-SEQ-0012"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "正项等比数列",
+        "单调性",
+        "前n项和",
+        "多选题"
+      ],
+      "stem": "已知正项等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $S_3 = 6a_3 + 1$，$a_2 = 2$，则",
+      "options": [
+        "$q = \\frac{1}{2}$",
+        "数列 $\\{a_n\\}$ 有最小项",
+        "数列 $\\{a_n\\}$ 为递减数列",
+        "$a_n + S_n = 8$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ACD",
+      "thinking": {
+        "breakthrough": "以 $a_2 = 2$ 为枢纽写出 $a_1 = \\frac{2}{q}$ 与 $a_3 = 2q$，代入 $S_3 = 6a_3 + 1$ 解出正公比 $q = \\frac{1}{2}$；再结合 $a_n = 2^{3-n}$ 与 $S_n = 8\\left(1 - \\frac{1}{2^n}\\right)$ 逐项检验单调性、最小项存在性与和式恒等关系。",
+        "pitfall": "误以为下界为 $0$ 的正项递减数列就“有最小项”（实际上 $a_n$ 无限趋近于 $0$ 但永不取到最小值）；或解 $10q^2 - q - 2 = 0$ 时未根据“正项”条件舍去 $q = -\\frac{2}{5}$。"
+      },
+      "analysis": [
+        "设正项等比数列 $\\{a_n\\}$ 的公比为 $q$（$q > 0$）。由 $a_2 = 2$ 得 $a_1 = \\frac{2}{q}$，$a_3 = 2q$。代入 $S_3 = a_1 + a_2 + a_3 = 6a_3 + 1$，得 $\\frac{2}{q} + 2 + 2q = 12q + 1$，去分母整理得 $10q^2 - q - 2 = 0$，因式分解为 $(2q - 1)(5q + 2) = 0$。因为 $q > 0$，所以 $q = \\frac{1}{2}$，A 正确。",
+        "由此得 $a_1 = \\frac{2}{1/2} = 4$，通项公式为 $a_n = 4 \\cdot \\left(\\frac{1}{2}\\right)^{n-1} = 2^{3-n}$。对任意正整数 $n$，有 $a_{n+1} - a_n = -\\frac{1}{2}a_n < 0$，故数列 $\\{a_n\\}$ 为严格递减数列，C 正确。",
+        "由于数列 $\\{a_n\\}$ 严格递减且对任意 $n \\in \\mathbf{N}^*$ 总有 $a_{n+1} < a_n$，不存在任何一项小于或等于其余所有项，故数列 $\\{a_n\\}$ 没有最小项，B 错误。",
+        "由等比数列前 $n$ 项和公式得 $S_n = \\frac{4\\left[1 - \\left(\\frac{1}{2}\\right)^n\\right]}{1 - \\frac{1}{2}} = 8 - \\frac{8}{2^n} = 8 - 2^{3-n} = 8 - a_n$，因此 $a_n + S_n = 8$ 恒成立，D 正确。综上，选 ACD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "数列",
+      "section": "数列·等比求和与特殊公比"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-10",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "10",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第10题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-TRIG-0010",
+      "secondary_ids": [
+        "MATH-TRIG-0007",
+        "MATH-TRIG-0009",
+        "MATH-TRIG-0005"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "三角函数",
+        "和差化积",
+        "正弦型函数性质",
+        "多选题"
+      ],
+      "stem": "已知函数 $f(x) = \\sin\\left(3x + \\frac{5\\pi}{16}\\right) + \\sin\\left(3x - \\frac{3\\pi}{16}\\right)$，则下列说法正确的是",
+      "options": [
+        "$f(x)$ 的图象可由 $y = \\sin 3x$ 的图象向右平移 $\\frac{\\pi}{48}$ 个单位得到",
+        "$x = \\frac{7\\pi}{48}$ 是 $f(x)$ 的图象的一条对称轴",
+        "$x \\in \\left[-\\frac{5\\pi}{48}, \\frac{11\\pi}{48}\\right]$，$f(x)$ 的值域为 $[-1, \\sqrt{2}]$",
+        "$f(x)$ 在区间 $\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{8}\\right]$ 上单调"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BC",
+      "thinking": {
+        "breakthrough": "观察两相位差 $\\frac{5\\pi}{16} - \\left(-\\frac{3\\pi}{16}\\right) = \\frac{\\pi}{2}$ 且中点为 $\\frac{\\pi}{16}$，把两项写成 $\\sin\\left(u + \\frac{\\pi}{4}\\right) + \\sin\\left(u - \\frac{\\pi}{4}\\right) = \\sqrt{2}\\sin u$，一键化简为 $f(x) = \\sqrt{2}\\sin\\left(3x + \\frac{\\pi}{16}\\right)$ 后逐项检验。",
+        "pitfall": "在 A 中同时忽略振幅系数 $\\sqrt{2}$ 与“左加右减”方向；在 D 中只看端点函数值而忘记检查内部是否包含极值相位 $u = -\\frac{\\pi}{2}$（且区间长度 $\\frac{3\\pi}{8}$ 已超过半周期 $\\frac{\\pi}{3}$）。"
+      },
+      "analysis": [
+        "先化简解析式：令 $u = 3x + \\frac{\\pi}{16}$，则 $3x + \\frac{5\\pi}{16} = u + \\frac{\\pi}{4}$，$3x - \\frac{3\\pi}{16} = u - \\frac{\\pi}{4}$。由两角和差的正弦公式得 $f(x) = \\sin\\left(u + \\frac{\\pi}{4}\\right) + \\sin\\left(u - \\frac{\\pi}{4}\\right) = 2\\sin u\\cos\\frac{\\pi}{4} = \\sqrt{2}\\sin\\left(3x + \\frac{\\pi}{16}\\right)$。",
+        "对 A：$y = \\sin 3x$ 的图象向右平移 $\\frac{\\pi}{48}$ 个单位得到的是 $y = \\sin\\left[3\\left(x - \\frac{\\pi}{48}\\right)\\right] = \\sin\\left(3x - \\frac{\\pi}{16}\\right)$，不仅平移方向相反，且振幅为 $1 \\ne \\sqrt{2}$，A 错误。",
+        "对 B：当 $x = \\frac{7\\pi}{48}$ 时，$3x + \\frac{\\pi}{16} = \\frac{7\\pi}{16} + \\frac{\\pi}{16} = \\frac{\\pi}{2}$，此时 $f\\left(\\frac{7\\pi}{48}\\right) = \\sqrt{2}\\sin\\frac{\\pi}{2} = \\sqrt{2}$ 为函数最大值，故 $x = \\frac{7\\pi}{48}$ 是 $f(x)$ 图象的一条对称轴，B 正确。",
+        "对 C：当 $x \\in \\left[-\\frac{5\\pi}{48}, \\frac{11\\pi}{48}\\right]$ 时，相位 $u = 3x + \\frac{\\pi}{16} \\in \\left[-\\frac{\\pi}{4}, \\frac{3\\pi}{4}\\right]$。在此区间上 $\\sin u$ 的最小值为 $\\sin\\left(-\\frac{\\pi}{4}\\right) = -\\frac{\\sqrt{2}}{2}$，最大值为 $\\sin\\frac{\\pi}{2} = 1$，故 $f(x) = \\sqrt{2}\\sin u$ 的值域为 $[-1, \\sqrt{2}]$，C 正确。",
+        "对 D：当 $x \\in \\left[-\\frac{\\pi}{4}, \\frac{\\pi}{8}\\right]$ 时，相位 $u = 3x + \\frac{\\pi}{16} \\in \\left[-\\frac{11\\pi}{16}, \\frac{7\\pi}{16}\\right]$。因为 $-\\frac{11\\pi}{16} < -\\frac{\\pi}{2} < \\frac{7\\pi}{16}$，函数在 $u \\in \\left[-\\frac{11\\pi}{16}, -\\frac{\\pi}{2}\\right]$ 上单调递减，在 $u \\in \\left[-\\frac{\\pi}{2}, \\frac{7\\pi}{16}\\right]$ 上单调递增，因此在 $\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{8}\\right]$ 上不单调，D 错误。综上，选 BC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "三角函数与解三角形",
+      "section": "三角·正弦型函数参数与图象"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-11",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "11",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第11题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-FUNC-0005",
+      "secondary_ids": [
+        "MATH-ALG-0006",
+        "MATH-FUNC-0007"
+      ],
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "抽象函数",
+        "赋值法",
+        "数学归纳法",
+        "多选题"
+      ],
+      "stem": "定义在 $(0, +\\infty)$ 上的函数 $f(x)$ 满足下列条件：（1）$f\\left(\\frac{x}{y}\\right) = yf(x) - xf(y)$；（2）当 $x > 1$ 时，$f(x) > 0$，则",
+      "options": [
+        "$f(1) = 0$",
+        "当 $x \\in (0, 1)$ 时，$f(x) > 0$",
+        "$f\\left(\\frac{1}{2}\\right) = f(2)$",
+        "当 $x > 1$ 时，$f\\left(x^{2^n}\\right) > 2^n f(x)\\ (n \\in \\mathbf{N}^*)$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "AD",
+      "thinking": {
+        "breakthrough": "依次赋值 $x = y = 1$ 得 $f(1) = 0$，$x = 1$ 得 $f\\left(\\frac{1}{y}\\right) = -f(y)$，立判 A、B、C；再令 $y = \\frac{1}{x}$ 得到倍幂恒等式 $f(x^2) = \\left(x + \\frac{1}{x}\\right)f(x)$，结合 $x > 1$ 时 $x + \\frac{1}{x} > 2$ 与递推归纳即证 D（甚至可进一步推出通解 $f(x) = c\\left(x - \\frac{1}{x}\\right)$，$c > 0$）。",
+        "pitfall": "把函数方程错类比成对数函数 $f\\left(\\frac{x}{y}\\right) = f(x) - f(y)$ 而忽略右端乘出的系数 $y$ 与 $x$，从而误以为 $f(x^2) = 2f(x)$ 而漏选 D。"
+      },
+      "analysis": [
+        "对 A：在 $f\\left(\\frac{x}{y}\\right) = yf(x) - xf(y)$ 中令 $x = y = 1$，得 $f(1) = 1 \\cdot f(1) - 1 \\cdot f(1) = 0$，A 正确。",
+        "对 B、C：令 $x = 1$，对任意 $y > 0$ 得 $f\\left(\\frac{1}{y}\\right) = yf(1) - 1 \\cdot f(y) = -f(y)$。当 $x \\in (0, 1)$ 时，$\\frac{1}{x} > 1$，由条件（2）知 $f\\left(\\frac{1}{x}\\right) > 0$，故 $f(x) = -f\\left(\\frac{1}{x}\\right) < 0$，B 错误；取 $y = 2$ 得 $f\\left(\\frac{1}{2}\\right) = -f(2)$，又由 $2 > 1$ 知 $f(2) > 0$，故 $f\\left(\\frac{1}{2}\\right) \\ne f(2)$，C 错误。",
+        "对 D：对任意 $t > 1$，在条件（1）中令 $x = t$、$y = \\frac{1}{t}$，结合 $f\\left(\\frac{1}{t}\\right) = -f(t)$，得 $f(t^2) = f\\left(\\frac{t}{1/t}\\right) = \\frac{1}{t}f(t) - tf\\left(\\frac{1}{t}\\right) = \\left(t + \\frac{1}{t}\\right)f(t)$。因为 $t > 1$，由基本不等式且等号不成立知 $t + \\frac{1}{t} > 2$，又 $f(t) > 0$，故 $f(t^2) > 2f(t)$。",
+        "用数学归纳法验证对任意 $n \\in \\mathbf{N}^*$ 成立：当 $n = 1$ 时，$x > 1$ 推出 $f(x^2) > 2f(x)$ 成立；假设 $n = k$ 时 $f\\left(x^{2^k}\\right) > 2^k f(x)$ 成立，由于 $x^{2^k} > 1$，令 $t = x^{2^k}$ 得 $f\\left(x^{2^{k+1}}\\right) = f\\left((x^{2^k})^2\\right) > 2f\\left(x^{2^k}\\right) > 2^{k+1}f(x)$，归纳完成，D 正确。综上，选 AD。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：赋值反演与归纳法（通性通法）",
+          "steps": [
+            "赋 $x = y = 1$ 得 $f(1) = 0$，赋 $x = 1$ 得 $f(1/y) = -f(y)$；",
+            "赋 $y = 1/x$ 得 $f(x^2) = (x + 1/x)f(x) > 2f(x)$（$x > 1$）；",
+            "迭代 $n$ 次即得 $f(x^{2^n}) > 2^n f(x)$。"
+          ],
+          "advantage": "直接依托函数方程本身推导，无需猜测解析式。"
+        },
+        {
+          "name": "解法二：变量对换求出唯一解析式（本质洞察）",
+          "steps": [
+            "将 $(x, y)$ 换为 $(1/y, 1/x)$ 代入方程，结合 $f(1/u) = -f(u)$ 得 $f(x/y) = \\frac{1}{y}f(x) - \\frac{1}{x}f(y)$；",
+            "与原式联立得 $\\left(y - \\frac{1}{y}\\right)f(x) = \\left(x - \\frac{1}{x}\\right)f(y)$，取 $y = 2$ 解得 $f(x) = c\\left(x - \\frac{1}{x}\\right)$（其中 $c = \\frac{2}{3}f(2) > 0$）；",
+            "直接用解析式检验四个选项，并用 $x^{2^n} - x^{-2^n} = (x - x^{-1})\\prod_{j=0}^{n-1}(x^{2^j} + x^{-2^j}) > 2^n(x - x^{-1})$ 秒证 D。"
+          ],
+          "advantage": "一次性揭示满足该方程的全体函数类，所有性质一目了然。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "函数",
+      "section": "函数·换元与解析式确定"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-12",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "fill",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "12",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第12题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-CPLX-0002",
+      "secondary_ids": [
+        "MATH-CPLX-0001"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "复数的模",
+        "复数除法",
+        "虚部",
+        "填空题"
+      ],
+      "stem": "已知复数 $z$ 满足 $z(1 + 2\\mathrm{i}) = |3 - 4\\mathrm{i}|$（其中 $\\mathrm{i}$ 为虚数单位），则复数 $z$ 的虚部为 ______．",
+      "options": [],
+      "option_ids": [],
+      "answer": "-2",
+      "accepted": [
+        "-2"
+      ],
+      "thinking": {
+        "breakthrough": "先计算右边模长 $|3 - 4\\mathrm{i}| = 5$，再将等式化为 $z = \\frac{5}{1 + 2\\mathrm{i}}$ 并分子分母同乘共轭复数 $1 - 2\\mathrm{i}$ 化成标准形 $a + b\\mathrm{i}$。",
+        "pitfall": "把复数 $z = 1 - 2\\mathrm{i}$ 的虚部错写成带虚数单位的 $-2\\mathrm{i}$（虚部是实数 $-2$），或分母实数化时把 $(1 + 2\\mathrm{i})(1 - 2\\mathrm{i}) = 5$ 误算成 $1 - 4 = -3$。"
+      },
+      "analysis": [
+        "先求复数的模：$|3 - 4\\mathrm{i}| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$。",
+        "将方程化为 $z = \\frac{5}{1 + 2\\mathrm{i}}$，分子分母同乘 $1 - 2\\mathrm{i}$ 得 $z = \\frac{5(1 - 2\\mathrm{i})}{(1 + 2\\mathrm{i})(1 - 2\\mathrm{i})} = \\frac{5(1 - 2\\mathrm{i})}{1^2 + 2^2} = 1 - 2\\mathrm{i}$。",
+        "根据复数标准形式 $a + b\\mathrm{i}$（$a, b \\in \\mathbf{R}$）的定义，复数 $z$ 的虚部为 $-2$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "复数",
+      "section": "复数·共轭、模与基本恒等式"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-13",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "fill",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "13",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第13题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-FUNC-0013",
+      "secondary_ids": [
+        "MATH-ALG-0008",
+        "MATH-MODEL-0003"
+      ],
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "指数衰减模型",
+        "半衰期",
+        "分数指数幂",
+        "填空题"
+      ],
+      "stem": "设某死亡生物经过 $t$ 年后，其机体内碳 $14$ 所剩的质量 $C(t) = C_0\\left(\\frac{1}{2}\\right)^{\\frac{t}{5730}}$（$C_0$ 为碳 $14$ 的初始质量）．当该死亡生物经过 $11460$ 年，其机体内碳 $14$ 所剩质量与原有质量的比值为 ______；当其机体内碳 $14$ 所剩质量与原有质量的比值为 $\\frac{\\sqrt{2}}{4}$，则 $t =$ ______．",
+      "options": [],
+      "option_ids": [],
+      "answer": "1/4；8595",
+      "accepted": [
+        "1/4；8595",
+        "1/4; 8595",
+        "1/4, 8595",
+        "1/4，8595",
+        "0.25；8595",
+        "0.25; 8595",
+        "\\frac{1}{4}；8595"
+      ],
+      "thinking": {
+        "breakthrough": "将比值 $\\frac{C(t)}{C_0} = \\left(\\frac{1}{2}\\right)^{\\frac{t}{5730}}$ 直接写成同底数幂：第一空识别 $11460 = 2 \\times 5730$，第二空把 $\\frac{\\sqrt{2}}{4}$ 化为 $2^{\\frac{1}{2} - 2} = 2^{-\\frac{3}{2}} = \\left(\\frac{1}{2}\\right)^{\\frac{3}{2}}$，比较指数即得 $t$。",
+        "pitfall": "在第二空中把 $\\frac{\\sqrt{2}}{4} = \\frac{2^{1/2}}{2^2}$ 的指数误算成 $\\frac{1}{2} + 2 = \\frac{5}{2}$ 或误写成 $\\left(\\frac{1}{2}\\right)^{\\frac{5}{2}}$，从而把 $t$ 错算成 $14325$。"
+      },
+      "analysis": [
+        "第一空：所剩质量与原有质量的比值为 $\\frac{C(t)}{C_0} = \\left(\\frac{1}{2}\\right)^{\\frac{t}{5730}}$。代入 $t = 11460$，因 $\\frac{11460}{5730} = 2$，故比值为 $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$。",
+        "第二空：将 $\\frac{\\sqrt{2}}{4}$ 统一化为以 $\\frac{1}{2}$ 为底的幂：$\\frac{\\sqrt{2}}{4} = \\frac{2^{\\frac{1}{2}}}{2^2} = 2^{-\\frac{3}{2}} = \\left(\\frac{1}{2}\\right)^{\\frac{3}{2}}$。",
+        "由 $\\left(\\frac{1}{2}\\right)^{\\frac{t}{5730}} = \\left(\\frac{1}{2}\\right)^{\\frac{3}{2}}$ 及指数函数的单调性，得 $\\frac{t}{5730} = \\frac{3}{2}$，解得 $t = 5730 \\times \\frac{3}{2} = 8595$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "函数",
+      "section": "函数·指数函数与增长模型"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-14",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "fill",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "14",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第14题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-AG-0006",
+      "secondary_ids": [
+        "MATH-AG-0003",
+        "MATH-AG-0005",
+        "MATH-ALG-0005",
+        "MATH-FUNC-0011"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "绝对值曲线",
+        "圆的方程",
+        "点到直线距离",
+        "数形结合",
+        "填空题"
+      ],
+      "stem": "数学美的表现形式不同于自然美或艺术美那样直观，它蕴藏于特有的抽象概念、公式符号、推理论证、思维方法等之中，揭示了规律性，是一种科学的真实美．在平面直角坐标系中，曲线 $C: x^2 + y^2 = 2|x| + 2|y|$ 就是一条形状优美的曲线，若 $T(a, b)$ 是曲线 $C$ 上任意一点，$|4a + 3b - 18|$ 的最小值为 ______．",
+      "options": [],
+      "option_ids": [],
+      "answer": "11 - 5√2",
+      "accepted": [
+        "11 - 5√2",
+        "11-5√2",
+        "11 - 5\\sqrt{2}",
+        "11-5\\sqrt{2}"
+      ],
+      "thinking": {
+        "breakthrough": "按四个象限去绝对值，识别出曲线 $C$ 是以 $(\\pm 1, \\pm 1)$ 为圆心、$\\sqrt{2}$ 为半径的四段圆弧；再把目标 $|4a + 3b - 18|$ 改写为 $5 \\cdot \\frac{|4a + 3b - 18|}{\\sqrt{4^2 + 3^2}}$，转化为动点 $T$ 到直线 $l: 4x + 3y - 18 = 0$ 距离的 $5$ 倍，求出距离最近的第一象限圆弧对应的最小值，并核实取等点确实落在第一象限弧上。",
+        "pitfall": "算出点到直线最小距离 $\\frac{11}{5} - \\sqrt{2}$ 后忘记乘以分母 $\\sqrt{4^2 + 3^2} = 5$；或者未检验取等点是否在对应象限弧内（若直线法向指向该圆的无效弧段则不能直接减半径）。"
+      },
+      "analysis": [
+        "按坐标符号将曲线 $C: x^2 + y^2 = 2|x| + 2|y|$ 配方分解到四个象限：在第一象限（$x \\ge 0, y \\ge 0$）为 $(x - 1)^2 + (y - 1)^2 = 2$，是以 $C_1(1, 1)$ 为圆心、半径 $r = \\sqrt{2}$ 的圆弧；同理在第二、三、四象限分别为以 $C_2(-1, 1)$、$C_3(-1, -1)$、$C_4(1, -1)$ 为圆心、半径均为 $\\sqrt{2}$ 的圆弧。",
+        "引入直线 $l: 4x + 3y - 18 = 0$，则曲线 $C$ 上点 $T(a, b)$ 到直线 $l$ 的距离为 $d = \\frac{|4a + 3b - 18|}{\\sqrt{4^2 + 3^2}} = \\frac{|4a + 3b - 18|}{5}$，于是 $|4a + 3b - 18| = 5d$。",
+        "分别计算四个圆心到直线 $l$ 的距离：$d(C_1, l) = \\frac{|4 + 3 - 18|}{5} = \\frac{11}{5}$，$d(C_2, l) = \\frac{|-4 + 3 - 18|}{5} = \\frac{19}{5}$，$d(C_3, l) = \\frac{|-4 - 3 - 18|}{5} = 5$，$d(C_4, l) = \\frac{|4 - 3 - 18|}{5} = \\frac{17}{5}$。由于四个距离均大于半径 $r = \\sqrt{2}$（因 $\\frac{11}{5} = 2.2 > 1.42 > \\sqrt{2}$），曲线 $C$ 整体位于直线 $l$ 同侧且与 $l$ 相离。",
+        "圆心 $C_1(1, 1)$ 距直线 $l$ 最近，过 $C_1$ 沿直线 $l$ 的法向量方向 $(4, 3)$ 移动距离 $\\sqrt{2}$ 得到的最近点为 $T_0\\left(1 + \\frac{4\\sqrt{2}}{5}, 1 + \\frac{3\\sqrt{2}}{5}\\right)$，其横纵坐标均为正，确在曲线 $C$ 的第一象限圆弧上。此时 $d_{\\min} = \\frac{11}{5} - \\sqrt{2}$，故 $|4a + 3b - 18|$ 的最小值为 $5\\left(\\frac{11}{5} - \\sqrt{2}\\right) = 11 - 5\\sqrt{2}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：点线距离几何法（优选数形结合）",
+          "steps": [
+            "将曲线 $C$ 识别为四个圆心 $(\\pm 1, \\pm 1)$、半径 $\\sqrt{2}$ 的圆弧；",
+            "把 $|4a + 3b - 18|$ 转化为 $5d(T, l)$，比较四圆心到直线 $l: 4x + 3y - 18 = 0$ 的距离得最小圆心距 $\\frac{11}{5}$；",
+            "验证垂足方向点 $T_0$ 落在第一象限弧上，得最小值 $5\\left(\\frac{11}{5} - \\sqrt{2}\\right) = 11 - 5\\sqrt{2}$。"
+          ],
+          "advantage": "几何意义清晰直观，避免三角换元或分类讨论繁琐求导。"
+        },
+        {
+          "name": "解法二：柯西不等式代数法",
+          "steps": [
+            "由 $a^2 + b^2 = 2|a| + 2|b|$ 得 $(|a| - 1)^2 + (|b| - 1)^2 = 2$；",
+            "利用绝对值性质与柯西不等式：$4a + 3b \\le 4|a| + 3|b| = 4(|a| - 1) + 3(|b| - 1) + 7 \\le \\sqrt{4^2 + 3^2}\\sqrt{(|a| - 1)^2 + (|b| - 1)^2} + 7 = 5\\sqrt{2} + 7 < 18$；",
+            "故 $|4a + 3b - 18| = 18 - (4a + 3b) \\ge 11 - 5\\sqrt{2}$，当 $a = 1 + \\frac{4\\sqrt{2}}{5}$、$b = 1 + \\frac{3\\sqrt{2}}{5}$ 时取等号。"
+          ],
+          "advantage": "三行代数不等式一步放缩到位，直接同时覆盖全部四个象限。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面解析几何",
+      "section": "圆·直线位置、弦长与切线",
+      "tag_version": "v2"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-15",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "15",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第15题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-TRIG-0013",
+      "secondary_ids": [
+        "MATH-TRIG-0012",
+        "MATH-TRIG-0008",
+        "MATH-TRIG-0014"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "解三角形",
+        "正弦定理",
+        "余弦定理",
+        "角平分线",
+        "解答题"
+      ],
+      "stem": "记 $\\triangle ABC$ 的内角 $A$，$B$，$C$ 的对边分别为 $a$，$b$，$c$，$a\\sin\\frac{B}{2} = c - b\\cos A$．\n(1) 求 $B$；\n(2) 若 $\\angle ABC$ 的角平分线交 $AC$ 边于点 $D$，$BD = 2$，$b = 2\\sqrt{6}$，求 $\\triangle ABC$ 的周长．",
+      "options": [],
+      "answer": "(1) B = π/3（或 60°）；(2) △ABC 的周长为 4√3 + 2√6",
+      "thinking": {
+        "breakthrough": "第 (1) 问用正弦定理将边化为角，把 $\\sin C = \\sin(A + B)$ 展开消去 $\\sin B\\cos A$ 后两边约去 $\\sin A > 0$，再利用二倍角公式 $\\cos B = 1 - 2\\sin^2\\frac{B}{2}$ 化成关于 $\\sin\\frac{B}{2}$ 的一元二次方程；第 (2) 问将“角平分线等面积法”与“余弦定理整体配凑 $(a + c)^2 - 3ac = b^2$”联立，直接解出整体 $a + c$ 而无需单求 $a$ 与 $c$。",
+        "pitfall": "第 (1) 问未说明 $\\sin A > 0$ 就直接约去 $\\sin A$，或解 $2\\sin^2\\frac{B}{2} + \\sin\\frac{B}{2} - 1 = 0$ 时未说明 $\\frac{B}{2} \\in \\left(0, \\frac{\\pi}{2}\\right)$；第 (2) 问求出 $a + c = 4\\sqrt{3}$ 后忘记加上已知边 $b = 2\\sqrt{6}$ 导致只写了 $a + c$ 而非周长。"
+      },
+      "analysis": [
+        "第 (1) 问：由正弦定理，将 $a\\sin\\frac{B}{2} = c - b\\cos A$ 化为角的关系：$\\sin A\\sin\\frac{B}{2} = \\sin C - \\sin B\\cos A$。在 $\\triangle ABC$ 中，$C = \\pi - (A + B)$，故 $\\sin C = \\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$。",
+        "代入上式消去 $\\sin B\\cos A$，得 $\\sin A\\sin\\frac{B}{2} = \\sin A\\cos B$。因为 $A \\in (0, \\pi)$，所以 $\\sin A > 0$，两边同时除以 $\\sin A$ 得 $\\sin\\frac{B}{2} = \\cos B$。",
+        "由余弦二倍角公式 $\\cos B = 1 - 2\\sin^2\\frac{B}{2}$，得 $2\\sin^2\\frac{B}{2} + \\sin\\frac{B}{2} - 1 = 0$，因式分解为 $\\left(2\\sin\\frac{B}{2} - 1\\right)\\left(\\sin\\frac{B}{2} + 1\\right) = 0$。因为 $B \\in (0, \\pi)$，所以 $\\frac{B}{2} \\in \\left(0, \\frac{\\pi}{2}\\right)$，$\\sin\\frac{B}{2} \\in (0, 1)$，故 $\\sin\\frac{B}{2} = \\frac{1}{2}$，得 $\\frac{B}{2} = \\frac{\\pi}{6}$，即 $B = \\frac{\\pi}{3}$。",
+        "第 (2) 问：因为 $BD$ 是 $\\angle ABC$ 的角平分线且 $B = \\frac{\\pi}{3}$，所以 $\\angle ABD = \\angle CBD = \\frac{\\pi}{6}$。由面积分割关系 $S_{\\triangle ABC} = S_{\\triangle ABD} + S_{\\triangle CBD}$，得 $\\frac{1}{2}ac\\sin\\frac{\\pi}{3} = \\frac{1}{2}c \\cdot BD\\sin\\frac{\\pi}{6} + \\frac{1}{2}a \\cdot BD\\sin\\frac{\\pi}{6}$。代入 $BD = 2$、$\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{3}}{2}$、$\\sin\\frac{\\pi}{6} = \\frac{1}{2}$，整理得 $\\frac{\\sqrt{3}}{4}ac = \\frac{1}{2}(a + c)$，即 $3ac = 2\\sqrt{3}(a + c)$。",
+        "在 $\\triangle ABC$ 中由余弦定理得 $b^2 = a^2 + c^2 - 2ac\\cos\\frac{\\pi}{3} = a^2 + c^2 - ac = (a + c)^2 - 3ac$。将 $b = 2\\sqrt{6}$（即 $b^2 = 24$）与 $3ac = 2\\sqrt{3}(a + c)$ 代入，得 $(a + c)^2 - 2\\sqrt{3}(a + c) - 24 = 0$。",
+        "解该关于 $a + c$ 的一元二次方程：判别式 $\\Delta = (2\\sqrt{3})^2 + 4 \\times 24 = 108 = (6\\sqrt{3})^2$，故 $a + c = \\frac{2\\sqrt{3} \\pm 6\\sqrt{3}}{2}$。因为 $a + c > 0$，所以 $a + c = 4\\sqrt{3}$（此时 $ac = 8$，满足 $(a + c)^2 - 4ac = 16 > 0$ 且 $a + c = 4\\sqrt{3} > 2\\sqrt{6} = b$，三角形存在）。因此 $\\triangle ABC$ 的周长为 $a + b + c = 4\\sqrt{3} + 2\\sqrt{6}$。"
+      ],
+      "rubric": [
+        {
+          "point": "(1) 运用正弦定理与内角和公式 $\\sin C = \\sin(A + B)$ 化简并约去 $\\sin A > 0$，得到 $\\sin\\frac{B}{2} = \\cos B$",
+          "score": 3
+        },
+        {
+          "point": "(1) 利用二倍角公式化为 $2\\sin^2\\frac{B}{2} + \\sin\\frac{B}{2} - 1 = 0$，结合 $\\frac{B}{2} \\in \\left(0, \\frac{\\pi}{2}\\right)$ 准确求得 $B = \\frac{\\pi}{3}$",
+          "score": 3
+        },
+        {
+          "point": "(2) 结合角平分线利用等面积法 $S_{\\triangle ABC} = S_{\\triangle ABD} + S_{\\triangle CBD}$ 列出关系并化简得 $3ac = 2\\sqrt{3}(a + c)$（或 $ac = \\frac{2\\sqrt{3}}{3}(a + c)$）",
+          "score": 3
+        },
+        {
+          "point": "(2) 运用余弦定理配凑出 $(a + c)^2 - 3ac = b^2 = 24$，消元解得 $a + c = 4\\sqrt{3}$",
+          "score": 3
+        },
+        {
+          "point": "(2) 得出 $\\triangle ABC$ 的周长为 $4\\sqrt{3} + 2\\sqrt{6}$",
+          "score": 1
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "三角函数与解三角形",
+      "section": "解三角形·余弦定理与角型判断"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-16",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "16",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第16题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-GEO-0011",
+      "secondary_ids": [
+        "MATH-GEO-0006",
+        "MATH-GEO-0009"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "圆台",
+        "线面垂直",
+        "直线与平面所成角",
+        "空间向量",
+        "解答题"
+      ],
+      "stem": "如图，在圆台 $OO_1$ 中，$A$，$B$，$C$ 是下底面圆周上的三点，$AC$ 为下底面圆的直径，$M$ 为 $AB$ 的中点．\n(1) 证明：$AB \\perp \\text{平面 } O_1OM$；\n(2) 若 $OO_1 = OA = AB$，求直线 $AC$ 与平面 $O_1AB$ 所成角的正弦值．",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) 直线 AC 与平面 O₁AB 所成角的正弦值为 √21/7",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-NATMATH-2026-16-fig1.png",
+          "title": "原卷第16题配图",
+          "caption": "圆台 OO₁ 及其下底面圆周三点 A、B、C（AC 为直径，M 为 AB 中点）的立体几何示意图",
+          "source": "2026年全国高三模拟数学第16题；content/raw_papers/math/2026-national-mock-math/paper.docx"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "第 (1) 问抓住圆台旋转轴 $OO_1$ 垂直于下底面以及弦中点连心线 $OM \\perp AB$，两条相交线 $OO_1$、$OM$ 立证 $AB \\perp \\text{平面 } O_1OM$；第 (2) 问既可以 $O$ 为原点沿 $OM$、$AB$ 方向与 $OO_1$ 建正交坐标系求法向量，也可以直接承接 (1) 的面面垂直，在 $\\text{Rt}\\triangle O_1OM$ 中作高 $OH \\perp O_1M$ 秒得 $O$ 到平面 $O_1AB$ 的距离，再用 $\\sin\\theta = \\frac{OH}{OA}$ 一步出值。",
+        "pitfall": "证明线面垂直时漏写“$OO_1 \\cap OM = O$”及“$OO_1, OM \\subset \\text{平面 } O_1OM$”的判定定理要件；建系法计算线面角时误把直线方向向量与平面法向量的夹角余弦的绝对值写成了 $\\cos\\theta$ 而非 $\\sin\\theta$。"
+      },
+      "analysis": [
+        "第 (1) 问证明：在圆台 $OO_1$ 中，旋转轴 $OO_1$ 垂直于下底面圆所在的平面 $ABC$。因为 $AB \\subset \\text{平面 } ABC$，所以 $OO_1 \\perp AB$。",
+        "在下底面圆 $O$ 中，$OA = OB$ 均为下底面圆的半径，且 $M$ 为弦 $AB$ 的中点，由等腰三角形三线合一性质得 $OM \\perp AB$（也可由 $AC$ 为直径得 $BC \\perp AB$，再由中位线 $OM \\parallel BC$ 推出 $OM \\perp AB$）。",
+        "因为 $OO_1 \\subset \\text{平面 } O_1OM$，$OM \\subset \\text{平面 } O_1OM$，且 $OO_1 \\cap OM = O$，由直线与平面垂直的判定定理得 $AB \\perp \\text{平面 } O_1OM$。",
+        "第 (2) 问（空间向量法）：设 $OO_1 = OA = AB = 2$，则 $OA = OB = AB = 2$，$\\triangle OAB$ 为边长为 $2$ 的等边三角形，故 $OM = \\sqrt{3}$，$AM = MB = 1$。以点 $O$ 为坐标原点，以 $\\overrightarrow{OM}$ 的方向为 $x$ 轴正方向，过 $O$ 且与 $\\overrightarrow{BA}$ 同向的方向为 $y$ 轴正方向，$\\overrightarrow{OO_1}$ 的方向为 $z$ 轴正方向（由 (1) 知三轴两两垂直），建立空间直角坐标系 $O-xyz$。",
+        "写出各点坐标：$O(0, 0, 0)$，$O_1(0, 0, 2)$，$M(\\sqrt{3}, 0, 0)$，$A(\\sqrt{3}, 1, 0)$，$B(\\sqrt{3}, -1, 0)$。因为 $O$ 是直径 $AC$ 的中点，所以 $C(-\\sqrt{3}, -1, 0)$。从而 $\\overrightarrow{AC} = (-2\\sqrt{3}, -2, 0)$，$\\overrightarrow{AB} = (0, -2, 0)$，$\\overrightarrow{O_1A} = (\\sqrt{3}, 1, -2)$。",
+        "设平面 $O_1AB$ 的一个法向量为 $\\boldsymbol{n} = (x, y, z)$，则 \n$$\\begin{cases} \\boldsymbol{n} \\cdot \\overrightarrow{AB} = -2y = 0 \\\\ \\boldsymbol{n} \\cdot \\overrightarrow{O_1A} = \\sqrt{3}x + y - 2z = 0 \\end{cases}$$\n解得 $y = 0$，令 $x = 2$ 得 $z = \\sqrt{3}$，故可取 $\\boldsymbol{n} = (2, 0, \\sqrt{3})$。",
+        "设直线 $AC$ 与平面 $O_1AB$ 所成的角为 $\\theta$，则 $\\sin\\theta = |\\cos\\langle \\overrightarrow{AC}, \\boldsymbol{n} \\rangle| = \\frac{|\\overrightarrow{AC} \\cdot \\boldsymbol{n}|}{|\\overrightarrow{AC}| \\cdot |\\boldsymbol{n}|} = \\frac{|-4\\sqrt{3} + 0 + 0|}{\\sqrt{12 + 4} \\cdot \\sqrt{4 + 3}} = \\frac{4\\sqrt{3}}{4\\sqrt{7}} = \\frac{\\sqrt{21}}{7}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：空间直角坐标系法（通性通法）",
+          "steps": [
+            "设 $OO_1 = OA = AB = 2$，沿 $OM$、$BA$ 方向与 $OO_1$ 建系；",
+            "求得 $\\overrightarrow{AC} = (-2\\sqrt{3}, -2, 0)$ 及平面 $O_1AB$ 的法向量 $\\boldsymbol{n} = (2, 0, \\sqrt{3})$；",
+            "代入线面角公式 $\\sin\\theta = \\frac{|\\overrightarrow{AC} \\cdot \\boldsymbol{n}|}{|\\overrightarrow{AC}| |\\boldsymbol{n}|} = \\frac{\\sqrt{21}}{7}$。"
+          ],
+          "advantage": "程序化程度高，建系天然契合 (1) 中已证的两两垂直关系。"
+        },
+        {
+          "name": "解法二：几何垂直与点面距法（优选多思少算）",
+          "steps": [
+            "由 (1) 知 $AB \\perp \\text{平面 } O_1OM$，且 $AB \\subset \\text{平面 } O_1AB$，故 $\\text{平面 } O_1OM \\perp \\text{平面 } O_1AB$，交线为 $O_1M$；",
+            "在 $\\text{Rt}\\triangle O_1OM$ 中设 $OA = r$，则 $OO_1 = r$，$OM = \\frac{\\sqrt{3}}{2}r$，$O_1M = \\sqrt{r^2 + \\frac{3}{4}r^2} = \\frac{\\sqrt{7}}{2}r$；",
+            "过 $O$ 作 $OH \\perp O_1M$ 于 $H$，则 $OH \\perp \\text{平面 } O_1AB$，由等面积法得 $OH = \\frac{OO_1 \\cdot OM}{O_1M} = \\frac{\\sqrt{21}}{7}r$；",
+            "因点 $O$ 在直线 $AC$ 上、点 $A$ 在平面 $O_1AB$ 内，故直线 $AC$ 与平面 $O_1AB$ 所成角 $\\theta$ 满足 $\\sin\\theta = \\frac{OH}{OA} = \\frac{\\sqrt{21}}{7}$。"
+          ],
+          "advantage": "直接承接第 (1) 问结论，无需建系，四步即可算出精确值。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "(1) 指出圆台轴 $OO_1 \\perp \\text{下底面 } ABC$ 得到 $OO_1 \\perp AB$",
+          "score": 2
+        },
+        {
+          "point": "(1) 由 $OA = OB$ 且 $M$ 为 $AB$ 中点（或直径圆周角与中位线）证得 $OM \\perp AB$",
+          "score": 2
+        },
+        {
+          "point": "(1) 写齐 $OO_1, OM \\subset \\text{平面 } O_1OM$ 且 $OO_1 \\cap OM = O$，完整得出 $AB \\perp \\text{平面 } O_1OM$",
+          "score": 2
+        },
+        {
+          "point": "(2) 合理建系并写出 $A, B, C, O_1$ 坐标（或由面面垂直构造垂线段 $OH \\perp O_1M$）",
+          "score": 3
+        },
+        {
+          "point": "(2) 正确求得平面 $O_1AB$ 的法向量 $\\boldsymbol{n} = (2, 0, \\sqrt{3})$（或准确求得点面距 $OH = \\frac{\\sqrt{21}}{7}OA$）",
+          "score": 3
+        },
+        {
+          "point": "(2) 正确运用线面角公式算出 $\\sin\\theta = \\frac{\\sqrt{21}}{7}$",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "立体几何与空间向量",
+      "section": "空间向量·直线与平面所成角"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-17",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "17",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第17题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-PROB-0014",
+      "secondary_ids": [
+        "MATH-PROB-0010",
+        "MATH-PROB-0006",
+        "MATH-PROB-0008",
+        "MATH-PROB-0009"
+      ],
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "二项分布",
+        "随机变量分布列与期望",
+        "全概率公式",
+        "停止时间",
+        "解答题"
+      ],
+      "stem": "已知甲、乙两个袋子，其中甲袋内有 $1$ 个红球和 $3$ 个白球，乙袋内有 $2$ 个红球和 $2$ 个白球．根据下列规则进行连续有放回的摸球（每次只摸 $1$ 个球）：先随机选择一个袋子摸球．若选中甲袋，则后续每次均选择甲袋摸球；若选中乙袋，则后续再随机选择一个袋子摸球．\n(1) 按照上述规则摸球 $3$ 次．当第 $1$ 次选中的是甲袋，求摸到红球的个数 $X$ 的分布列及期望 $E(X)$；\n(2) 按照上述规则进行连续摸球，若摸到 $2$ 次红球则停止摸球．求 $3$ 次之内（含 $3$ 次）停止摸球的概率．",
+      "options": [],
+      "answer": "(1) X ~ B(3, 1/4)，P(X=0)=27/64，P(X=1)=27/64，P(X=2)=9/64，P(X=3)=1/64，期望 E(X) = 3/4；(2) 3 次之内（含 3 次）停止摸球的概率为 1/4",
+      "thinking": {
+        "breakthrough": "第 (1) 问看清吸收规则：只要第 $1$ 次选中甲袋，全部 $3$ 次摸球都在甲袋中有放回独立进行，直接识别 $X \\sim B\\left(3, \\frac{1}{4}\\right)$；第 (2) 问将“$3$ 次之内停止”拆分为互斥的“恰好第 $2$ 次停止（前两次皆红）”与“恰好第 $3$ 次停止（前两次一红一白且第 $3$ 次红）”，或按 $3$ 次摸球的 $4$ 种合法选袋路径（甲甲甲、乙甲甲、乙乙甲、乙乙乙）用全概率公式分别求“至少摸到 $2$ 次红球”的概率。",
+        "pitfall": "在“乙、甲、甲”路径中忘记“第 $2$ 次选中甲袋后第 $3$ 次必须继续选甲袋”的吸收规则而误列出“乙、甲、乙”这一非法路径；或在第 (2) 问第 $3$ 次停止情形中只算“红白红”而漏算“白红红”。"
+      },
+      "analysis": [
+        "第 (1) 问：由摸球规则，当第 $1$ 次选中的是甲袋时，第 $2$ 次与第 $3$ 次均继续选择甲袋有放回摸球。甲袋中有 $1$ 个红球和 $3$ 个白球，每次摸到红球的概率均为 $\\frac{1}{4}$，且各次摸球结果相互独立，故 $X \\sim B\\left(3, \\frac{1}{4}\\right)$，$X$ 的可能取值为 $0, 1, 2, 3$。",
+        "逐项计算概率：$P(X = 0) = \\mathrm{C}_3^0\\left(\\frac{1}{4}\\right)^0\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{64}$；$P(X = 1) = \\mathrm{C}_3^1\\left(\\frac{1}{4}\\right)^1\\left(\\frac{3}{4}\\right)^2 = \\frac{27}{64}$；$P(X = 2) = \\mathrm{C}_3^2\\left(\\frac{1}{4}\\right)^2\\left(\\frac{3}{4}\\right)^1 = \\frac{9}{64}$；$P(X = 3) = \\mathrm{C}_3^3\\left(\\frac{1}{4}\\right)^3\\left(\\frac{3}{4}\\right)^0 = \\frac{1}{64}$。检验概率之和为 $\\frac{27 + 27 + 9 + 1}{64} = 1$。",
+        "分布列为：$X = 0, 1, 2, 3$ 对应的概率依次为 $\\frac{27}{64}, \\frac{27}{64}, \\frac{9}{64}, \\frac{1}{64}$。由二项分布期望公式得 $E(X) = 3 \\times \\frac{1}{4} = \\frac{3}{4}$（直接计算 $0 \\times \\frac{27}{64} + 1 \\times \\frac{27}{64} + 2 \\times \\frac{9}{64} + 3 \\times \\frac{1}{64} = \\frac{48}{64} = \\frac{3}{4}$）。",
+        "第 (2) 问：记事件 $A$ 为“$3$ 次之内（含 $3$ 次）停止摸球”，即“恰好第 $2$ 次摸球后停止”（事件 $A_2$）与“恰好第 $3$ 次摸球后停止”（事件 $A_3$）的并，且 $A_2$ 与 $A_3$ 互斥。由题意，从甲袋摸得红球、白球的概率分别为 $\\frac{1}{4}$、$\\frac{3}{4}$；从乙袋摸得红球、白球的概率分别为 $\\frac{1}{2}$、$\\frac{1}{2}$。",
+        "先求 $P(A_2)$（前 $2$ 次均摸到红球）：前 $2$ 次的选袋路径共有三种——（甲，甲）概率为 $\\frac{1}{2}$，（乙，甲）概率为 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$，（乙，乙）概率为 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$。由全概率公式得 $P(A_2) = \\frac{1}{2} \\times \\frac{1}{4} \\times \\frac{1}{4} + \\frac{1}{4} \\times \\frac{1}{2} \\times \\frac{1}{4} + \\frac{1}{4} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{32} + \\frac{1}{32} + \\frac{2}{32} = \\frac{4}{32} = \\frac{1}{8}$。",
+        "再求 $P(A_3)$（前 $2$ 次恰摸到 $1$ 红 $1$ 白，且第 $3$ 次摸到红球）：$3$ 次摸球的合法选袋路径共有四种——（甲，甲，甲）概率为 $\\frac{1}{2}$，（乙，甲，甲）概率为 $\\frac{1}{4}$，（乙，乙，甲）概率为 $\\frac{1}{8}$，（乙，乙，乙）概率为 $\\frac{1}{8}$。分别计算各路径下发生“红白红”或“白红红”的概率：",
+        "①（甲，甲，甲）：$\\left(\\frac{1}{4} \\times \\frac{3}{4} + \\frac{3}{4} \\times \\frac{1}{4}\\right) \\times \\frac{1}{4} = \\frac{6}{64} = \\frac{3}{32}$；②（乙，甲，甲）：$\\left(\\frac{1}{2} \\times \\frac{3}{4} + \\frac{1}{2} \\times \\frac{1}{4}\\right) \\times \\frac{1}{4} = \\frac{4}{32} = \\frac{1}{8}$；③（乙，乙，甲）：$\\left(\\frac{1}{2} \\times \\frac{1}{2} + \\frac{1}{2} \\times \\frac{1}{2}\\right) \\times \\frac{1}{4} = \\frac{1}{8}$；④（乙，乙，乙）：$\\left(\\frac{1}{2} \\times \\frac{1}{2} + \\frac{1}{2} \\times \\frac{1}{2}\\right) \\times \\frac{1}{2} = \\frac{1}{4}$。",
+        "故 $P(A_3) = \\frac{1}{2} \\times \\frac{3}{32} + \\frac{1}{4} \\times \\frac{1}{8} + \\frac{1}{8} \\times \\frac{1}{8} + \\frac{1}{8} \\times \\frac{1}{4} = \\frac{3}{64} + \\frac{2}{64} + \\frac{1}{64} + \\frac{2}{64} = \\frac{8}{64} = \\frac{1}{8}$。因此 $P(A) = P(A_2) + P(A_3) = \\frac{1}{8} + \\frac{1}{8} = \\frac{1}{4}$。"
+      ],
+      "rubric": [
+        {
+          "point": "(1) 指出当第 $1$ 次选中甲袋后三次均从甲袋有放回摸球，识别 $X \\sim B\\left(3, \\frac{1}{4}\\right)$ 并写出 $X \\in \\{0, 1, 2, 3\\}$",
+          "score": 2
+        },
+        {
+          "point": "(1) 准确计算出 $P(X = 0) = \\frac{27}{64}$、$P(X = 1) = \\frac{27}{64}$、$P(X = 2) = \\frac{9}{64}$、$P(X = 3) = \\frac{1}{64}$ 并列出完整分布列",
+          "score": 3
+        },
+        {
+          "point": "(1) 正确求得数学期望 $E(X) = \\frac{3}{4}$",
+          "score": 2
+        },
+        {
+          "point": "(2) 正确拆分为第 $2$ 次停止与第 $3$ 次停止两个互斥事件（或等价转化为 $3$ 次摸球至少摸到 $2$ 个红球），列全合法选袋路径",
+          "score": 2
+        },
+        {
+          "point": "(2) 正确求得第 $2$ 次停止的概率 $P(A_2) = \\frac{1}{8}$",
+          "score": 2
+        },
+        {
+          "point": "(2) 正确求得第 $3$ 次停止的概率 $P(A_3) = \\frac{1}{8}$，相加得出最终概率 $\\frac{1}{4}$",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "概率与随机变量",
+      "section": "有限随机过程·停止规则与决策指标"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-18",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "18",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第18题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-AG-0020",
+      "secondary_ids": [
+        "MATH-AG-0012",
+        "MATH-AG-0013",
+        "MATH-AG-0014"
+      ],
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "抛物线",
+        "焦点弦",
+        "准线射影",
+        "斜率之积定值",
+        "解答题"
+      ],
+      "stem": "在直角坐标系 $xOy$ 中，设 $F$ 为抛物线 $C: y^2 = 2px\\ (p > 0)$ 的焦点，$M$ 为抛物线 $C$ 上位于第一象限内的点．当 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = 0$ 时，有 $|\\overrightarrow{FO} - \\overrightarrow{FM}| = \\sqrt{5}$．\n(1) 求抛物线 $C$ 的方程；\n(2) 设直线 $FM$ 与抛物线 $C$ 的另一个交点为 $N$，点 $M$，$N$ 在直线 $x = -1$ 上的射影分别为点 $M'$，$N'$，过点 $F$ 且与 $FM$ 垂直的直线与直线 $x = -1$ 相交于点 $P$，证明：$P$ 是线段 $M'N'$ 的中点；\n(3) 设过定点 $(6, -4)$ 的直线 $l$ 与抛物线 $C$ 交于 $A$，$B$ 两点．若 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = -3$，且 $A$，$B$ 两点的横坐标均与点 $M$ 的横坐标不相等，试判断直线 $MA$，$MB$ 的斜率之积是否为定值．如果是定值，请求出该定值；如果不是定值，请求出其取值范围．",
+      "options": [],
+      "answer": "(1) 抛物线 C 的方程为 y² = 4x；(2) 证明见解析；(3) 直线 MA、MB 的斜率之积是定值，该定值为 -2",
+      "thinking": {
+        "breakthrough": "第 (1) 问把 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = 0$ 翻译为 $M$ 的横坐标 $x_M = \\frac{p}{2}$，且 $\\overrightarrow{FO} - \\overrightarrow{FM} = \\overrightarrow{MO}$，一键用勾股定理定出 $p = 2$；第 (2)、(3) 问均将过定点的直线设为横截式 $x = my + 1$ 与 $x = ty + 4t + 6$，不仅自动涵盖垂直于 $x$ 轴的直线免去分类讨论，而且利用抛物线两点斜率化简 $k_{MA} = \\frac{4}{y_A + 4}$ 配合韦达定理使参数 $t$ 整体抵消。",
+        "pitfall": "设点斜式 $y = k(x - 1)$ 或 $y + 4 = k(x - 6)$ 时漏掉讨论直线斜率不存在（竖直直线）的情形；第 (3) 问用 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = -3$ 时把 $\\overrightarrow{FO} = (-1, 0)$ 的负号看反，误解出 $x_M = -2$。"
+      },
+      "analysis": [
+        "第 (1) 问：抛物线 $C: y^2 = 2px\\ (p > 0)$ 的焦点为 $F\\left(\\frac{p}{2}, 0\\right)$，则 $\\overrightarrow{FO} = \\left(-\\frac{p}{2}, 0\\right)$。设 $M(x_0, y_0)$（$x_0 > 0, y_0 > 0$），则 $\\overrightarrow{FM} = \\left(x_0 - \\frac{p}{2}, y_0\\right)$。由 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = 0$ 得 $-\\frac{p}{2}\\left(x_0 - \\frac{p}{2}\\right) = 0$，因 $p > 0$，故 $x_0 = \\frac{p}{2}$。代入 $y_0^2 = 2px_0 = p^2$ 且 $y_0 > 0$，得 $y_0 = p$。",
+        "又 $\\overrightarrow{FO} - \\overrightarrow{FM} = \\overrightarrow{MO} = \\left(-\\frac{p}{2}, -p\\right)$，由 $|\\overrightarrow{FO} - \\overrightarrow{FM}| = \\sqrt{5}$ 得 $\\sqrt{\\left(-\\frac{p}{2}\\right)^2 + (-p)^2} = \\frac{\\sqrt{5}}{2}p = \\sqrt{5}$，解得 $p = 2$。因此抛物线 $C$ 的方程为 $y^2 = 4x$。",
+        "第 (2) 问证明：由 (1) 知焦点 $F(1, 0)$，直线 $x = -1$ 即为抛物线 $C$ 的准线。因为点 $M$ 位于第一象限，所以直线 $FM$ 不与 $x$ 轴重合，可设直线 $FM$ 的方程为 $x = my + 1\\ (m \\in \\mathbf{R})$，设 $M(x_1, y_1)$、$N(x_2, y_2)$。",
+        "联立 \n$$\\begin{cases} x = my + 1 \\\\ y^2 = 4x \\end{cases}$$\n消去 $x$ 得 $y^2 - 4my - 4 = 0$。其判别式 $\\Delta = 16m^2 + 16 > 0$，由韦达定理得 $y_1 + y_2 = 4m$，$y_1y_2 = -4$。点 $M, N$ 在直线 $x = -1$ 上的射影分别为 $M'(-1, y_1)$、$N'(-1, y_2)$，故线段 $M'N'$ 的中点坐标为 $\\left(-1, \\frac{y_1 + y_2}{2}\\right) = (-1, 2m)$。",
+        "直线 $FM$（即 $x - my - 1 = 0$）的一个方向向量为 $(m, 1)$，因此过点 $F(1, 0)$ 且与 $FM$ 垂直的直线方程为 $m(x - 1) + 1 \\cdot (y - 0) = 0$，即 $y = -m(x - 1)$（当 $m = 0$ 时退化为 $y = 0$，同样成立）。令 $x = -1$ 得 $y_P = -m(-1 - 1) = 2m$，即 $P(-1, 2m)$，恰好与线段 $M'N'$ 的中点坐标重合，故 $P$ 是线段 $M'N'$ 的中点。",
+        "第 (3) 问：由 $\\overrightarrow{FO} = (-1, 0)$ 及 $\\overrightarrow{FM} = (x_0 - 1, y_0)$，代入 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = -3$ 得 $-(x_0 - 1) = -3$，解得 $x_0 = 4$。因 $M$ 在第一象限且 $y_0^2 = 4x_0 = 16$，故 $y_0 = 4$，即 $M(4, 4)$。",
+        "因为直线 $l$ 过定点 $(6, -4)$ 且与抛物线 $C: y^2 = 4x$ 交于两点 $A(x_A, y_A)$、$B(x_B, y_B)$，直线 $l$ 不能平行于 $x$ 轴（直线 $y = -4$ 与抛物线仅有唯一交点），故可设直线 $l$ 的方程为 $x - 6 = t(y + 4)$，即 $x = ty + 4t + 6\\ (t \\in \\mathbf{R})$。",
+        "联立 \n$$\\begin{cases} x = ty + 4t + 6 \\\\ y^2 = 4x \\end{cases}$$\n消去 $x$ 得 $y^2 - 4ty - 16t - 24 = 0$。其判别式 $\\Delta = 16t^2 + 4(16t + 24) = 16[(t + 2)^2 + 2] > 0$ 对任意 $t \\in \\mathbf{R}$ 恒成立，由韦达定理得 $y_A + y_B = 4t$，$y_Ay_B = -16t - 24$。",
+        "由题设 $x_A \\ne 4$ 且 $x_B \\ne 4$，故 $y_A \\ne \\pm 4$ 且 $y_B \\ne \\pm 4$，直线 $MA, MB$ 的斜率均存在。利用 $x_A = \\frac{y_A^2}{4}$、$x_B = \\frac{y_B^2}{4}$ 化简斜率：$k_{MA} = \\frac{y_A - 4}{\\frac{y_A^2}{4} - 4} = \\frac{4}{y_A + 4}$，$k_{MB} = \\frac{y_B - 4}{\\frac{y_B^2}{4} - 4} = \\frac{4}{y_B + 4}$。",
+        "计算斜率之积：$k_{MA} \\cdot k_{MB} = \\frac{16}{(y_A + 4)(y_B + 4)} = \\frac{16}{y_Ay_B + 4(y_A + y_B) + 16} = \\frac{16}{(-16t - 24) + 4(4t) + 16} = \\frac{16}{-8} = -2$。因此直线 $MA$，$MB$ 的斜率之积为定值 $-2$。"
+      ],
+      "rubric": [
+        {
+          "point": "(1) 由 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = 0$ 确定 $M\\left(\\frac{p}{2}, p\\right)$，并结合 $|\\overrightarrow{FO} - \\overrightarrow{FM}| = |\\overrightarrow{MO}| = \\sqrt{5}$ 求得 $p = 2$ 及抛物线方程 $y^2 = 4x$",
+          "score": 4
+        },
+        {
+          "point": "(2) 合理设直线 $FM: x = my + 1$（或分类讨论斜率），联立抛物线得 $y_1 + y_2 = 4m$ 并写出 $M'N'$ 中点纵坐标 $2m$",
+          "score": 3
+        },
+        {
+          "point": "(2) 正确写出过 $F$ 且垂直于 $FM$ 的直线方程 $y = -m(x - 1)$，求得交点 $P(-1, 2m)$ 完成中点证明",
+          "score": 3
+        },
+        {
+          "point": "(3) 由 $\\overrightarrow{FO} \\cdot \\overrightarrow{FM} = -3$ 求得 $M(4, 4)$",
+          "score": 2
+        },
+        {
+          "point": "(3) 设直线 $l: x = ty + 4t + 6$ 联立抛物线得韦达定理 $y_A + y_B = 4t$、$y_Ay_B = -16t - 24$（并验证 $\\Delta > 0$）",
+          "score": 2
+        },
+        {
+          "point": "(3) 将斜率化简为 $k_{MA} = \\frac{4}{y_A + 4}$、$k_{MB} = \\frac{4}{y_B + 4}$，代入韦达定理消去参数 $t$ 得出定值 $-2$",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "平面解析几何",
+      "section": "解析几何综合·定点、定值与对称代数"
+    },
+    {
+      "id": "MOCK-NATMATH-2026-19",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2026-national-mock-math",
+      "source_question": "19",
+      "source_kind": "mock",
+      "source": "2026年全国高三模拟数学第19题",
+      "source_year": 2026,
+      "region": "全国",
+      "answer_source": "ai_solved",
+      "verbatim": true,
+      "knowledge_id": "MATH-DER-0012",
+      "secondary_ids": [
+        "MATH-DER-0004",
+        "MATH-DER-0010",
+        "MATH-DER-0014",
+        "MATH-FUNC-0017"
+      ],
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "全国模拟",
+        "2026",
+        "导数压轴",
+        "切线方程",
+        "隐零点",
+        "极值点与零点",
+        "不等式证明",
+        "解答题"
+      ],
+      "stem": "已知函数 $f(x) = \\ln(1 + x) - a\\sin x$，其中 $a \\ge 1$．\n(1) 若 $a = 2$，求曲线 $y = f(x)$ 在点 $(0, f(0))$ 处的切线方程；\n(2) 证明：$f(x)$ 在区间 $(0, \\pi)$ 上存在唯一的极值点 $x_1$ 与唯一的零点 $x_2$；\n(3) 在 (2) 的条件下，证明：$\\ln(1 + x_2) > \\frac{2\\sin x_1}{1 + x_1}$．",
+      "options": [],
+      "answer": "(1) 切线方程为 y = -x（或 x + y = 0）；(2) 证明见解析；(3) 证明见解析",
+      "thinking": {
+        "breakthrough": "第 (2) 问切勿误判 $f'(x)$ 在 $(0, \\pi)$ 上单调，应将 $f'(x) = \\frac{1 - a(1 + x)\\cos x}{1 + x}$ 的分子剥离为 $h(x) = (1 + x)\\cos x$：在 $\\left(0, \\frac{\\pi}{2}\\right)$ 上 $h(x)$ 先增（恒大于 $1$，使 $f'(x) < 0$）后减至 $0$，从而锁定 $f'(x)$ 的唯一变号零点 $x_1 \\in \\left(0, \\frac{\\pi}{2}\\right)$；第 (3) 问的破局胜负手是把极值点方程 $\\frac{1}{1 + x_1} = a\\cos x_1$ 与零点方程 $\\ln(1 + x_2) = a\\sin x_2$ 联动，将目标改写为 $a\\sin x_2 > a\\sin(2x_1)$，再先定界 $\\frac{\\pi}{2} < x_2 < \\pi$ 与 $\\frac{\\pi}{2} < 2x_1 < \\pi$，利用正弦在 $\\left(\\frac{\\pi}{2}, \\pi\\right)$ 上单调递减把问题等价转化为证 $x_2 < 2x_1$，即证 $f(2x_1) > 0$。",
+        "pitfall": "第 (2) 问直接对 $f'(x)$ 求二阶导 $f''(x) = a\\sin x - \\frac{1}{(1 + x)^2}$ 后误以为 $f''(x) > 0$（实际在 $x$ 接近 $0^+$ 与 $\\pi^-$ 时 $f''(x) < 0$）；第 (3) 问把 $\\sin x_2 > \\sin(2x_1)$ 等价转化成 $x_2 < 2x_1$ 时忘记先证明 $x_2$ 和 $2x_1$ 均严格落在 $\\left(\\frac{\\pi}{2}, \\pi\\right)$ 内。"
+      },
+      "analysis": [
+        "第 (1) 问：当 $a = 2$ 时，$f(x) = \\ln(1 + x) - 2\\sin x$（$x > -1$），故 $f(0) = \\ln 1 - 2\\sin 0 = 0$。求导得 $f'(x) = \\frac{1}{1 + x} - 2\\cos x$，切线斜率为 $f'(0) = 1 - 2 = -1$。由点斜式得曲线在点 $(0, 0)$ 处的切线方程为 $y = -x$（或 $x + y = 0$）。",
+        "第 (2) 问（唯一极值点）：对 $f(x)$ 求导得 $f'(x) = \\frac{1}{1 + x} - a\\cos x = \\frac{1 - a(1 + x)\\cos x}{1 + x}$。分两个区间考察 $f'(x)$ 的符号：",
+        "① 当 $x \\in \\left[\\frac{\\pi}{2}, \\pi\\right)$ 时，$\\cos x \\le 0$ 且 $a \\ge 1 > 0$，故 $-a\\cos x \\ge 0$，又 $\\frac{1}{1 + x} > 0$，因此 $f'(x) > 0$ 恒成立。",
+        "② 当 $x \\in \\left(0, \\frac{\\pi}{2}\\right)$ 时，设 $h(x) = (1 + x)\\cos x$，则 $h'(x) = \\cos x - (1 + x)\\sin x$，$h''(x) = -2\\sin x - (1 + x)\\cos x < 0$。故 $h'(x)$ 在 $\\left[0, \\frac{\\pi}{2}\\right]$ 上单调递减。又 $h'(0) = 1 > 0$，$h'\\left(\\frac{\\pi}{2}\\right) = -\\left(1 + \\frac{\\pi}{2}\\right) < 0$，由零点存在定理知存在唯一 $x_0 \\in \\left(0, \\frac{\\pi}{2}\\right)$ 使 $h'(x_0) = 0$。",
+        "当 $x \\in (0, x_0)$ 时，$h'(x) > 0$，$h(x)$ 单调递增，故对任意 $x \\in (0, x_0]$ 有 $h(x) > h(0) = 1$，结合 $a \\ge 1$ 得 $1 - ah(x) < 1 - 1 = 0$，从而 $f'(x) < 0$；当 $x \\in \\left(x_0, \\frac{\\pi}{2}\\right)$ 时，$h'(x) < 0$，$h(x)$ 单调递减，从而 $1 - ah(x)$ 在 $\\left[x_0, \\frac{\\pi}{2}\\right]$ 上单调递增。又 $1 - ah(x_0) < 0$，$1 - ah\\left(\\frac{\\pi}{2}\\right) = 1 > 0$，由零点存在定理与严格单调性知存在唯一 $x_1 \\in \\left(x_0, \\frac{\\pi}{2}\\right)$ 使 $1 - ah(x_1) = 0$，即 $f'(x_1) = 0$。",
+        "综合①②：当 $x \\in (0, x_1)$ 时 $f'(x) < 0$，$f(x)$ 单调递减；当 $x \\in (x_1, \\pi)$ 时 $f'(x) > 0$，$f(x)$ 单调递增。因此 $f(x)$ 在 $(0, \\pi)$ 上存在唯一的极值点（极小值点）$x_1$，且 $x_1 \\in \\left(0, \\frac{\\pi}{2}\\right)$。",
+        "第 (2) 问（唯一零点）：因为 $f(0) = 0$ 且 $f(x)$ 在 $[0, x_1]$ 上严格单调递减，所以对任意 $x \\in (0, x_1]$ 有 $f(x) < f(0) = 0$，即 $f(x)$ 在 $(0, x_1]$ 上无零点且 $f(x_1) < 0$。在 $[x_1, \\pi]$ 上 $f(x)$ 连续且严格单调递增，且 $f(x_1) < 0$，$f(\\pi) = \\ln(1 + \\pi) - a\\sin\\pi = \\ln(1 + \\pi) > 0$。由零点存在定理与严格单调性，存在唯一的 $x_2 \\in (x_1, \\pi)$ 使 $f(x_2) = 0$。综上，$f(x)$ 在 $(0, \\pi)$ 上存在唯一的零点 $x_2$。",
+        "第 (3) 问证明：由 $f'(x_1) = 0$ 得 $\\frac{1}{1 + x_1} = a\\cos x_1$，两边同乘 $2\\sin x_1$ 得 $\\frac{2\\sin x_1}{1 + x_1} = 2a\\sin x_1\\cos x_1 = a\\sin(2x_1)$；由 $f(x_2) = 0$ 得 $\\ln(1 + x_2) = a\\sin x_2$。因为 $a \\ge 1 > 0$，要证 $\\ln(1 + x_2) > \\frac{2\\sin x_1}{1 + x_1}$，等价于证 $\\sin x_2 > \\sin(2x_1)$。",
+        "先定位 $2x_1$ 与 $x_2$ 的范围：因为 $\\pi > 3$，有 $\\left(1 + \\frac{\\pi}{4}\\right)\\cos\\frac{\\pi}{4} > \\frac{7}{4} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{7\\sqrt{2}}{8} = \\sqrt{\\frac{98}{64}} > 1$，结合 $a \\ge 1$ 得 $f'\\left(\\frac{\\pi}{4}\\right) = \\frac{1 - a\\left(1 + \\frac{\\pi}{4}\\right)\\cos\\frac{\\pi}{4}}{1 + \\frac{\\pi}{4}} < 0$。由 (2) 中 $f'(x)$ 的符号分布知 $\\frac{\\pi}{4} < x_1 < \\frac{\\pi}{2}$，于是 $\\frac{\\pi}{2} < 2x_1 < \\pi$。另一方面，因为 $\\pi < 3.2$，有 $1 + \\frac{\\pi}{2} < 2.6 < \\mathrm{e}$，故 $\\ln\\left(1 + \\frac{\\pi}{2}\\right) < 1 \\le a$，即 $f\\left(\\frac{\\pi}{2}\\right) = \\ln\\left(1 + \\frac{\\pi}{2}\\right) - a < 0 = f(x_2)$。因 $x_1 < \\frac{\\pi}{2} < \\pi$ 且 $f(x)$ 在 $(x_1, \\pi)$ 上严格递增，故 $\\frac{\\pi}{2} < x_2 < \\pi$。",
+        "再证 $f(2x_1) > 0$：构造辅助函数 $\\varphi(x) = \\ln(1 + 2x) - \\frac{2x}{1 + x}$（$x \\ge 0$），求导得 $\\varphi'(x) = \\frac{2}{1 + 2x} - \\frac{2}{(1 + x)^2} = \\frac{2x^2}{(1 + 2x)(1 + x)^2} > 0$（$x > 0$），故对任意 $x > 0$ 有 $\\varphi(x) > \\varphi(0) = 0$，即 $\\ln(1 + 2x) > \\frac{2x}{1 + x}$。又构造 $\\psi(x) = x - \\sin x$（$x \\ge 0$），其导数 $\\psi'(x) = 1 - \\cos x \\ge 0$ 且不恒为零，故对任意 $x > 0$ 有 $x > \\sin x$。",
+        "在 $x = x_1 > 0$ 处结合上述两个不等式与 $a\\sin(2x_1) = \\frac{2\\sin x_1}{1 + x_1}$，得 $f(2x_1) = \\ln(1 + 2x_1) - a\\sin(2x_1) = \\ln(1 + 2x_1) - \\frac{2\\sin x_1}{1 + x_1} > \\frac{2x_1}{1 + x_1} - \\frac{2\\sin x_1}{1 + x_1} = \\frac{2(x_1 - \\sin x_1)}{1 + x_1} > 0 = f(x_2)$。",
+        "因为 $x_2, 2x_1 \\in (x_1, \\pi)$ 且 $f(x)$ 在 $(x_1, \\pi)$ 上严格单调递增，由 $f(x_2) < f(2x_1)$ 得 $x_2 < 2x_1$。综上 $\\frac{\\pi}{2} < x_2 < 2x_1 < \\pi$，又 $y = \\sin x$ 在 $\\left(\\frac{\\pi}{2}, \\pi\\right)$ 上严格单调递减，所以 $\\sin x_2 > \\sin(2x_1)$，两边同乘 $a \\ge 1 > 0$ 即得 $\\ln(1 + x_2) = a\\sin x_2 > a\\sin(2x_1) = \\frac{2\\sin x_1}{1 + x_1}$，证毕。"
+      ],
+      "rubric": [
+        {
+          "point": "(1) 准确求得 $f(0) = 0$ 与 $f'(0) = -1$，写出切线方程 $y = -x$（或 $x + y = 0$）",
+          "score": 3
+        },
+        {
+          "point": "(2) 写出 $f'(x) = \\frac{1 - a(1 + x)\\cos x}{1 + x}$，分 $\\left(0, \\frac{\\pi}{2}\\right)$ 与 $\\left[\\frac{\\pi}{2}, \\pi\\right)$ 严密分析辅助函数 $h(x) = (1 + x)\\cos x$ 的单调性，证明 $f'(x)$ 在 $(0, \\pi)$ 上先负后正存在唯一极值点 $x_1 \\in \\left(0, \\frac{\\pi}{2}\\right)$",
+          "score": 4
+        },
+        {
+          "point": "(2) 结合 $f(0) = 0$、单调性及 $f(\\pi) = \\ln(1 + \\pi) > 0$，证明 $f(x)$ 在 $(0, x_1]$ 无零点且在 $(x_1, \\pi)$ 上存在唯一零点 $x_2$",
+          "score": 2
+        },
+        {
+          "point": "(3) 利用 $f'(x_1) = 0$ 与 $f(x_2) = 0$ 将待证不等式转化为 $\\sin x_2 > \\sin(2x_1)$",
+          "score": 2
+        },
+        {
+          "point": "(3) 通过判定 $f'\\left(\\frac{\\pi}{4}\\right) < 0$ 与 $f\\left(\\frac{\\pi}{2}\\right) < 0$ 严格证得 $2x_1 \\in \\left(\\frac{\\pi}{2}, \\pi\\right)$ 且 $x_2 \\in \\left(\\frac{\\pi}{2}, \\pi\\right)$",
+          "score": 3
+        },
+        {
+          "point": "(3) 构造辅助函数证得 $\\ln(1 + 2x_1) > \\frac{2x_1}{1 + x_1} > \\frac{2\\sin x_1}{1 + x_1}$ 即 $f(2x_1) > 0$，进而由单调性导出 $x_2 < 2x_1$ 与 $\\sin x_2 > \\sin(2x_1)$ 完成证明",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "导数及其应用",
+      "section": "导数·隐零点与极值表达式化简",
+      "tag_version": "v2"
+    },
+    {
+      "source_question": "15",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026届福建高三11月适应性练习（百校联考）数学参考答案第3页（answers.pdf / answer-03.png）",
+      "verbatim": true,
+      "stem": "已知函数 $f(x) = 2\\sin\\omega x\\cos\\omega x - 2\\cos^2\\omega x + 1\\ (\\omega > 0)$ 的最小正周期为 $\\pi$．\n(1) 求 $\\omega$ 及 $f(x)$ 的单调递增区间；\n(2) 若关于 $x$ 的方程 $f(x) = m$ 在 $[0, \\pi]$ 上恰有两个不同的实根，求实数 $m$ 的取值范围．",
+      "options": [],
+      "answer": "(1) $\\omega = 1$，单调递增区间为 $\\left[k\\pi - \\frac{\\pi}{8}, k\\pi + \\frac{3\\pi}{8}\\right]\\ (k \\in \\mathbf{Z})$；(2) $(-\\sqrt{2}, -1) \\cup (-1, \\sqrt{2})$",
+      "knowledge_id": "MATH-TRIG-0010",
+      "secondary_ids": [
+        "MATH-TRIG-0008",
+        "MATH-TRIG-0009",
+        "MATH-TRIG-0005",
+        "MATH-TRIG-0011",
+        "MATH-FUNC-0019"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "先利用二倍角公式与降幂公式将 $f(x)$ 化为单一正弦型函数 $\\sqrt{2}\\sin\\left(2\\omega x - \\frac{\\pi}{4}\\right)$；第 (2) 问将方程解的个数转化为水平线 $y = m$ 与 $f(x)$ 在 $[0, \\pi]$ 上图象的交点个数，特别注意端点值 $f(0) = f(\\pi) = -1$ 导致该高度处恰有三个交点。",
+        "pitfall": "在 $[0, \\pi]$ 上追踪相位 $\\theta = 2x - \\frac{\\pi}{4} \\in \\left[-\\frac{\\pi}{4}, \\frac{7\\pi}{4}\\right]$ 时，容易漏掉两个端点 $x = 0$ 与 $x = \\pi$ 均可取到函数值 $-1$（再加上中间单调递减段也有一解），从而忘记从 $(-\\sqrt{2}, \\sqrt{2})$ 中挖去 $m = -1$。"
+      },
+      "analysis": [
+        "第 (1) 问：利用二倍角公式与降幂公式化简函数表达式，$2\\sin\\omega x\\cos\\omega x = \\sin 2\\omega x$ 且 $2\\cos^2\\omega x - 1 = \\cos 2\\omega x$，因此 $f(x) = \\sin 2\\omega x - \\cos 2\\omega x$。",
+        "运用辅助角公式提取系数 $\\sqrt{1^2 + (-1)^2} = \\sqrt{2}$，得 $f(x) = \\sqrt{2}\\sin\\left(2\\omega x - \\frac{\\pi}{4}\\right)$。由最小正周期 $T = \\frac{2\\pi}{2\\omega} = \\pi$ 且 $\\omega > 0$，解得 $\\omega = 1$，即 $f(x) = \\sqrt{2}\\sin\\left(2x - \\frac{\\pi}{4}\\right)$。",
+        "令 $-\\frac{\\pi}{2} + 2k\\pi \\le 2x - \\frac{\\pi}{4} \\le \\frac{\\pi}{2} + 2k\\pi\\ (k \\in \\mathbf{Z})$，不等式各部分同时加 $\\frac{\\pi}{4}$ 后除以 $2$，得 $k\\pi - \\frac{\\pi}{8} \\le x \\le k\\pi + \\frac{3\\pi}{8}\\ (k \\in \\mathbf{Z})$，故 $f(x)$ 的单调递增区间为 $\\left[k\\pi - \\frac{\\pi}{8}, k\\pi + \\frac{3\\pi}{8}\\right]\\ (k \\in \\mathbf{Z})$。",
+        "第 (2) 问：当 $x \\in [0, \\pi]$ 时，相位 $\\theta = 2x - \\frac{\\pi}{4} \\in \\left[-\\frac{\\pi}{4}, \\frac{7\\pi}{4}\\right]$。对照正弦函数单调性：$f(x)$ 在 $\\left[0, \\frac{3\\pi}{8}\\right]$ 上单调递增，在 $\\left[\\frac{3\\pi}{8}, \\frac{7\\pi}{8}\\right]$ 上单调递减，在 $\\left[\\frac{7\\pi}{8}, \\pi\\right]$ 上单调递增。",
+        "计算各关键点函数值：$f(0) = f(\\pi) = -1$，极大值 $f\\left(\\frac{3\\pi}{8}\\right) = \\sqrt{2}$，极小值 $f\\left(\\frac{7\\pi}{8}\\right) = -\\sqrt{2}$。方程 $f(x) = m$ 在 $[0, \\pi]$ 上实根个数分段如下：当 $m > \\sqrt{2}$ 或 $m < -\\sqrt{2}$ 时有 $0$ 个实根；当 $m = \\pm\\sqrt{2}$ 时有 $1$ 个实根；当 $m = -1$ 时在 $x = 0$、$\\left(\\frac{3\\pi}{8}, \\frac{7\\pi}{8}\\right)$ 内某点及 $x = \\pi$ 处共取 $3$ 个实根；当 $-\\sqrt{2} < m < -1$ 或 $-1 < m < \\sqrt{2}$ 时恰有 $2$ 个不同实根。综上，实数 $m$ 的取值范围为 $(-\\sqrt{2}, -1) \\cup (-1, \\sqrt{2})$。"
+      ],
+      "rubric": [
+        {
+          "point": "化简得出 f(x) = √2 sin(2ωx - π/4) 并由周期 π 求得 ω = 1",
+          "score": 2
+        },
+        {
+          "point": "解不等式 -π/2 + 2kπ ≤ 2x - π/4 ≤ π/2 + 2kπ 求得单调递增区间 [kπ - π/8, kπ + 3π/8] (k ∈ Z)",
+          "score": 3
+        },
+        {
+          "point": "划分 x ∈ [0, π] 上的单调区间并求得端点及极值点值 f(0) = f(π) = -1、f(3π/8) = √2、f(7π/8) = -√2",
+          "score": 2
+        },
+        {
+          "point": "结合图象或单调段分类说明不同 m 对应的实根个数（含 m = -1 对应 3 根、m = ±√2 对应 1 根）",
+          "score": 4
+        },
+        {
+          "point": "得出实数 m 的取值范围 (-√2, -1) ∪ (-1, √2)",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "解答题",
+        "三角恒等变换",
+        "正弦型函数",
+        "根的个数"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "id": "MOCK-FJMATH-2026-15",
+      "source": "2026年福建省高三模拟数学第15题",
+      "chapter": "三角函数与解三角形",
+      "section": "三角·正弦型函数参数与图象"
+    },
+    {
+      "source_question": "16",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026届福建高三11月适应性练习（百校联考）数学参考答案第3-4页（answers.pdf / answer-03..04.png）",
+      "verbatim": true,
+      "stem": "在 $\\triangle ABC$ 中，内角 $A, B, C$ 所对的边分别为 $a, b, c$，且 $\\sin^2 A = \\sin^2 B + \\sin^2 C - \\sin B\\sin C$．\n(1) 求 $A$；\n(2) 若 $a = 3$，点 $D$ 在线段 $BC$ 上，$b = \\sqrt{3}AD$ 且 $BD = 1$，求 $\\triangle ABC$ 的周长．",
+      "options": [],
+      "answer": "(1) $A = \\frac{\\pi}{3}$；(2) $3 + 3\\sqrt{3}$",
+      "knowledge_id": "MATH-TRIG-0013",
+      "secondary_ids": [
+        "MATH-TRIG-0012",
+        "MATH-TRIG-0004",
+        "MATH-ALG-0002",
+        "MATH-VEC-0007"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第 (1) 问由正弦定理把正弦平方关系直接角化边，再利用余弦定理求出 $\\cos A$；第 (2) 问面对线段 $BC$ 上的分点 $D$（$BD = 1, CD = 2$），抓住互补角关系 $\\cos\\angle ADB + \\cos\\angle ADC = 0$（或用向量定比分点 $\\overrightarrow{AD} = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$ 两边平方）消去中间角并建立 $b, c$ 的齐次关系。",
+        "pitfall": "在 $\\triangle ABD$ 与 $\\triangle ACD$ 中分别应用余弦定理时，容易把 $BD = 1$ 和 $CD = 2$ 的位置代反，或者求出 $c = \\sqrt{3}$ 后代入 $b^2 + c^2 - bc = 9$ 时未舍去负根 $b = -\\sqrt{3}$。"
+      },
+      "analysis": [
+        "第 (1) 问：由正弦定理 $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R\\ (R > 0)$，将 $\\sin^2 A = \\sin^2 B + \\sin^2 C - \\sin B\\sin C$ 两边同乘 $(2R)^2$，角化边得 $a^2 = b^2 + c^2 - bc$。",
+        "由余弦定理得 $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{bc}{2bc} = \\frac{1}{2}$。因为 $A \\in (0, \\pi)$，所以 $A = \\frac{\\pi}{3}$。",
+        "第 (2) 问：将 $a = 3$ 代入 $a^2 = b^2 + c^2 - bc$，得 $b^2 + c^2 - bc = 9$。因为点 $D$ 在线段 $BC$ 上且 $BC = a = 3$，$BD = 1$，所以 $CD = 3 - 1 = 2$，且 $AD = \\frac{b}{\\sqrt{3}}$。",
+        "由于 $\\angle ADB + \\angle ADC = \\pi$，根据诱导公式有 $\\cos\\angle ADB + \\cos\\angle ADC = 0$。在 $\\triangle ADC$ 与 $\\triangle ABD$ 中分别应用余弦定理，得 $\\frac{AD^2 + CD^2 - AC^2}{2\\cdot AD\\cdot CD} + \\frac{AD^2 + BD^2 - AB^2}{2\\cdot AD\\cdot BD} = 0$，代入 $AD = \\frac{b}{\\sqrt{3}}$、$CD = 2$、$BD = 1$、$AC = b$、$AB = c$，化为 $\\frac{\\frac{b^2}{3} + 4 - b^2}{\\frac{4b}{\\sqrt{3}}} + \\frac{\\frac{b^2}{3} + 1 - c^2}{\\frac{2b}{\\sqrt{3}}} = 0$。",
+        "方程两边同乘 $\\frac{4b}{\\sqrt{3}}$，整理得 $\\left(4 - \\frac{2}{3}b^2\\right) + 2\\left(\\frac{b^2}{3} + 1 - c^2\\right) = 6 - 2c^2 = 0$，因 $c > 0$ 解得 $c = \\sqrt{3}$。将其代入 $b^2 + c^2 - bc = 9$ 得 $b^2 - \\sqrt{3}b - 6 = 0$，即 $(b - 2\\sqrt{3})(b + \\sqrt{3}) = 0$，由 $b > 0$ 得 $b = 2\\sqrt{3}$。故 $\\triangle ABC$ 的周长为 $a + b + c = 3 + 2\\sqrt{3} + \\sqrt{3} = 3 + 3\\sqrt{3}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：邻补角余弦定理消元法（参考答案通法）",
+          "steps": [
+            "由 $BD = 1, a = 3$ 得 $CD = 2$，在 $\\triangle ABD$ 与 $\\triangle ACD$ 中利用 $\\cos\\angle ADB + \\cos\\angle ADC = 0$ 列式；",
+            "化简方程发现 $b^2$ 项恰好消去，直接解出 $c = \\sqrt{3}$；",
+            "回代 $b^2 + c^2 - bc = 9$ 求出正根 $b = 2\\sqrt{3}$，相加得周长 $3 + 3\\sqrt{3}$。"
+          ],
+          "advantage": "直接依据互补角余弦相反，恰好消去 $b^2$ 一次求出 $c$。"
+        },
+        {
+          "name": "解法二：向量定比分点平方法（多思少算）",
+          "steps": [
+            "由 $\\overrightarrow{BD} = \\frac{1}{3}\\overrightarrow{BC}$ 得 $\\overrightarrow{AD} = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$；",
+            "两边平方代入 $AD^2 = \\frac{b^2}{3}$ 与 $\\cos A = \\frac{1}{2}$，得 $3b^2 = 4c^2 + b^2 + 2bc$，因式分解 $(2c - b)(c + b) = 0$ 得 $b = 2c$；",
+            "联立 $b^2 + c^2 - bc = 9$ 解得 $c = \\sqrt{3}, b = 2\\sqrt{3}$，周长为 $3 + 3\\sqrt{3}$。"
+          ],
+          "advantage": "绕开中间角 $\\angle ADB$，直接建立 $b, c$ 的齐次因式分解。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "利用正弦定理化角为边得 a^2 = b^2 + c^2 - bc",
+          "score": 2
+        },
+        {
+          "point": "利用余弦定理求得 cos A = 1/2，并结合 A ∈ (0, π) 得出 A = π/3",
+          "score": 4
+        },
+        {
+          "point": "求得 CD = 2 并利用 cos∠ADB + cos∠ADC = 0（或向量定比分点公式）建立关于 b, c 的方程",
+          "score": 4
+        },
+        {
+          "point": "解出 c = √3、b = 2√3（舍去负根）",
+          "score": 4
+        },
+        {
+          "point": "求得 △ABC 的周长为 3 + 3√3",
+          "score": 1
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "解答题",
+        "解三角形",
+        "正余弦定理",
+        "定比分点"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "id": "MOCK-FJMATH-2026-16",
+      "source": "2026年福建省高三模拟数学第16题",
+      "chapter": "三角函数与解三角形",
+      "section": "解三角形·余弦定理与角型判断"
+    },
+    {
+      "source_question": "17",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026届福建高三11月适应性练习（百校联考）数学参考答案第4-5页（answers.pdf / answer-04..05.png）",
+      "verbatim": true,
+      "stem": "已知三棱柱 $ABC-A_1B_1C_1$ 中，$\\angle ACB = 90^\\circ$，$A_1B \\perp AC_1$，$AC = AA_1 = 4$，$BC = 2$．\n(1) 求证：平面 $A_1ACC_1 \\perp$ 平面 $ABC$；\n(2) 若 $\\angle A_1AC = 60^\\circ$，点 $P$ 为线段 $AC$ 上的四等分点（靠近点 $A$），求二面角 $B-A_1P-C$ 的余弦值．",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\frac{3\\sqrt{30}}{20}$",
+      "knowledge_id": "MATH-GEO-0012",
+      "secondary_ids": [
+        "MATH-GEO-0007",
+        "MATH-GEO-0006",
+        "MATH-GEO-0008",
+        "MATH-GEO-0009"
+      ],
+      "tag_version": "v2",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-FJMATH-2026-17-fig1.png",
+          "title": "原卷第17题配图",
+          "caption": "三棱柱 ABC-A1B1C1 几何示意图，标明顶点 A、B、C、A1、B1、C1 及连线 A1B、AC1、A1C",
+          "source": "MOCK-FJMATH-2026-17；content/raw_papers/math/2026-fujian-mock-math/paper.pdf#page=3"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "第 (1) 问先由三棱柱侧面 $A_1ACC_1$ 邻边 $AC = AA_1 = 4$ 判定其为菱形从而对角线 $A_1C \\perp AC_1$，再结合 $A_1B \\perp AC_1$ 推出 $AC_1 \\perp$ 平面 $A_1BC$，进而得到 $AC_1 \\perp BC$，与 $\\angle ACB = 90^\\circ$（即 $BC \\perp AC$）联立证得 $BC \\perp$ 平面 $A_1ACC_1$；第 (2) 问由面面垂直与 $\\triangle A_1AC$ 为等边三角形确立 $A_1O \\perp$ 平面 $ABC$，以 $AC$ 中点 $O$ 建系。",
+        "pitfall": "第 (1) 问容易误以为只需用到 $A_1C \\perp AC_1$ 就能直接建系，忽略必须严格证明 $BC \\perp$ 平面 $A_1ACC_1$ 才能得到面面垂直；第 (2) 问取四等分点 $P$ 时易把靠近 $A$ 算成 $P(-1, 0, 0)$（若设 $A(2,0,0), C(-2,0,0)$，则 $AP = 1$ 对应 $P(1,0,0)$），以及未判断二面角 $B-A_1P-C$ 为锐二面角。"
+      },
+      "analysis": [
+        "第 (1) 问：在三棱柱 $ABC-A_1B_1C_1$ 中，四边形 $A_1ACC_1$ 为平行四边形，又 $AC = AA_1 = 4$，故四边形 $A_1ACC_1$ 为菱形，连接 $A_1C$，则菱形对角线互相垂直，即 $A_1C \\perp AC_1$。又已知 $A_1B \\perp AC_1$，且 $A_1C \\cap A_1B = A_1$，$A_1C, A_1B \\subset$ 平面 $A_1BC$，因此 $AC_1 \\perp$ 平面 $A_1BC$。",
+        "因为 $BC \\subset$ 平面 $A_1BC$，所以 $AC_1 \\perp BC$。又因为 $\\angle ACB = 90^\\circ$，即 $AC \\perp BC$，且 $AC \\cap AC_1 = A$，$AC, AC_1 \\subset$ 平面 $A_1ACC_1$，故 $BC \\perp$ 平面 $A_1ACC_1$。由于 $BC \\subset$ 平面 $ABC$，所以平面 $A_1ACC_1 \\perp$ 平面 $ABC$。",
+        "第 (2) 问：取 $AC$ 中点 $O$，连接 $A_1O$。因为 $\\angle A_1AC = 60^\\circ$ 且 $AA_1 = AC = 4$，所以 $\\triangle A_1AC$ 为等边三角形，故 $A_1O \\perp AC$ 且 $A_1O = 2\\sqrt{3}$。由 (1) 知平面 $A_1ACC_1 \\perp$ 平面 $ABC$，交线为 $AC$，且 $A_1O \\subset$ 平面 $A_1ACC_1$，因此 $A_1O \\perp$ 平面 $ABC$。",
+        "以 $O$ 为坐标原点，$\\overrightarrow{OA}$ 为 $x$ 轴正方向，过 $O$ 作平行于 $\\overrightarrow{CB}$ 的方向为 $y$ 轴正方向，$\\overrightarrow{OA_1}$ 为 $z$ 轴正方向建立空间直角坐标系。由 $AC = 4, BC = 2$ 得 $A(2, 0, 0)$，$C(-2, 0, 0)$，$B(-2, 2, 0)$，$A_1(0, 0, 2\\sqrt{3})$。因 $P$ 为线段 $AC$ 上靠近 $A$ 的四等分点，$AP = 1$，故 $P(1, 0, 0)$。",
+        "由此得 $\\overrightarrow{PA_1} = (-1, 0, 2\\sqrt{3})$，$\\overrightarrow{PB} = (-3, 2, 0)$。平面 $A_1PC$ 即平面 $A_1ACC_1$，其一个法向量可取 $\\boldsymbol{m} = (0, 1, 0)$。设平面 $BA_1P$ 的法向量为 $\\boldsymbol{n} = (x, y, z)$，则 \n$$\\begin{cases} \\boldsymbol{n}\\cdot\\overrightarrow{PA_1} = -x + 2\\sqrt{3}z = 0 \\\\ \\boldsymbol{n}\\cdot\\overrightarrow{PB} = -3x + 2y = 0 \\end{cases}$$\n令 $z = 1$ 得 $\\boldsymbol{n} = (2\\sqrt{3}, 3\\sqrt{3}, 1)$。计算夹角余弦 $\\cos\\langle \\boldsymbol{m}, \\boldsymbol{n} \\rangle = \\frac{\\boldsymbol{m}\\cdot\\boldsymbol{n}}{|\\boldsymbol{m}|\\,|\\boldsymbol{n}|} = \\frac{3\\sqrt{3}}{1 \\times \\sqrt{12 + 27 + 1}} = \\frac{3\\sqrt{3}}{\\sqrt{40}} = \\frac{3\\sqrt{30}}{20}$。由图形几何位置知二面角 $B-A_1P-C$ 为锐二面角，故其余弦值为 $\\frac{3\\sqrt{30}}{20}$。"
+      ],
+      "rubric": [
+        {
+          "point": "判定四边形 A_1ACC_1 为菱形得出 A_1C ⊥ AC_1，并结合 A_1B ⊥ AC_1 证得 AC_1 ⊥ 平面 A_1BC",
+          "score": 3
+        },
+        {
+          "point": "由 AC_1 ⊥ BC 与 AC ⊥ BC 证得 BC ⊥ 平面 A_1ACC_1，从而证明平面 A_1ACC_1 ⊥ 平面 ABC",
+          "score": 3
+        },
+        {
+          "point": "取 AC 中点 O 证明 A_1O ⊥ 平面 ABC 并建立正确的空间直角坐标系，写出 A_1, B, C, P 坐标",
+          "score": 4
+        },
+        {
+          "point": "正确求出平面 A_1PC 与平面 BA_1P 的法向量 m = (0, 1, 0) 与 n = (2√3, 3√3, 1)",
+          "score": 3
+        },
+        {
+          "point": "计算法向量夹角余弦并结合锐二面角取向得出 3√30/20",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": false,
+        "cross_module": true,
+        "anti_formulaic": false
+      },
+      "difficulty": "medium",
+      "tags": [
+        "解答题",
+        "立体几何",
+        "面面垂直",
+        "二面角",
+        "空间向量"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "id": "MOCK-FJMATH-2026-17",
+      "source": "2026年福建省高三模拟数学第17题",
+      "chapter": "立体几何与空间向量",
+      "section": "空间几何·二面角与法向取向"
+    },
+    {
+      "source_question": "18",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026届福建高三11月适应性练习（百校联考）数学参考答案第5页（answers.pdf / answer-05.png）",
+      "verbatim": true,
+      "stem": "已知数列 $\\{a_n\\}$ 和 $\\{b_n\\}$ 满足：$2a_{n+1} = \\frac{a_n^2}{b_n} + b_n$，$a_n > 0$，$b_n > 0$，$n \\in \\mathbf{N}^*$．\n(1) 设 $a_3 = 5$，$b_n = n$，求 $a_1$ 的值；\n(2) 设 $a_1 = \\sqrt{2}b_1$，$b_{n+1}^2 = a_{n+1}b_n$，求数列 $\\left\\{\\frac{a_n^2}{b_n^2}\\right\\}$ 的通项公式；\n(3) 设 $b_n = b_1 < a_1$，证明：$\\sum_{k=1}^n \\frac{a_1 - b_1}{a_k + b_k} < 1$．",
+      "options": [],
+      "answer": "(1) $a_1 = \\sqrt{7}$；(2) $\\frac{a_n^2}{b_n^2} = \\left(\\frac{1}{2}\\right)^{n-1} + 1$；(3) 证明见解析",
+      "knowledge_id": "MATH-SEQ-0009",
+      "secondary_ids": [
+        "MATH-SEQ-0007",
+        "MATH-SEQ-0004",
+        "MATH-SEQ-0012",
+        "MATH-ALG-0006",
+        "MATH-ALG-0001"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第 (2) 问将 $b_{n+1}^2 = a_{n+1}b_n$ 与递推式 $2a_{n+1} = \\frac{a_n^2}{b_n} + b_n$ 结合，同除 $b_n$ 后恰好把 $\\frac{a_{n+1}}{b_n}$ 转化为 $\\left(\\frac{a_{n+1}}{b_{n+1}}\\right)^2$，再通过减 $1$ 平移构造等比数列；第 (3) 问由 $2a_{n+1} - 2b_1 = \\frac{a_n^2 - b_1^2}{b_1}$ 取倒数并裂项，得到 $\\frac{1}{a_{n+1} - b_1} = \\frac{1}{a_n - b_1} - \\frac{1}{a_n + b_1}$，移项即现裂项相消结构。",
+        "pitfall": "第 (3) 问必须先利用基本不等式证明 $a_n \\ge a_1 > b_1$（从而保证 $a_n - b_1 > 0$ 分母不为零且递增），否则直接做倒数裂项缺少符号与非零依据。"
+      },
+      "analysis": [
+        "第 (1) 问：当 $b_n = n$ 时，取 $n = 2$ 得 $2a_3 = \\frac{a_2^2}{b_2} + b_2 = \\frac{a_2^2}{2} + 2$。代入 $a_3 = 5$ 得 $10 = \\frac{a_2^2}{2} + 2$，即 $a_2^2 = 16$，因为 $a_2 > 0$，所以 $a_2 = 4$。再取 $n = 1$ 得 $2a_2 = \\frac{a_1^2}{b_1} + b_1 = a_1^2 + 1$，代入 $a_2 = 4$ 得 $8 = a_1^2 + 1$，结合 $a_1 > 0$ 解得 $a_1 = \\sqrt{7}$。",
+        "第 (2) 问：由 $b_{n+1}^2 = a_{n+1}b_n$ 可得 $b_n = \\frac{b_{n+1}^2}{a_{n+1}}$。将其代入递推式两侧先同除 $b_n$ 得 $\\frac{2a_{n+1}}{b_n} = \\frac{a_n^2}{b_n^2} + 1$，注意到 $\\frac{a_{n+1}}{b_n} = \\frac{a_{n+1}^2}{b_{n+1}^2}$，故有 $2\\left(\\frac{a_{n+1}}{b_{n+1}}\\right)^2 = \\left(\\frac{a_n}{b_n}\\right)^2 + 1$。",
+        "两边同时除以 $2$ 并各自减 $1$ 进行平移构造：$\\frac{a_{n+1}^2}{b_{n+1}^2} - 1 = \\frac{1}{2}\\left(\\frac{a_n^2}{b_n^2} - 1\\right)$。由 $a_1 = \\sqrt{2}b_1$ 得首项 $\\frac{a_1^2}{b_1^2} - 1 = 2 - 1 = 1 \\neq 0$，故数列 $\\left\\{\\frac{a_n^2}{b_n^2} - 1\\right\\}$ 是以 $1$ 为首项、$\\frac{1}{2}$ 为公比的等比数列。因此 $\\frac{a_n^2}{b_n^2} - 1 = \\left(\\frac{1}{2}\\right)^{n-1}$，即 $\\frac{a_n^2}{b_n^2} = \\left(\\frac{1}{2}\\right)^{n-1} + 1$。",
+        "第 (3) 问：当 $b_n = b_1 < a_1$ 时，由 $a_n > 0, b_1 > 0$ 及基本不等式得 $2a_{n+1} = \\frac{a_n^2}{b_1} + b_1 \\ge 2\\sqrt{\\frac{a_n^2}{b_1}\\cdot b_1} = 2a_n$，即 $a_{n+1} \\ge a_n$。结合 $a_1 > b_1$，递推可得对所有 $n \\in \\mathbf{N}^*$ 均有 $a_{n+1} \\ge a_n \\ge a_1 > b_1$，从而 $a_n - b_1 > 0$ 且 $a_{n+1} - b_1 > 0$。",
+        "将原递推式 $2a_{n+1} = \\frac{a_n^2}{b_1} + b_1$ 两边同时减去 $2b_1$，得 $2(a_{n+1} - b_1) = \\frac{a_n^2 - b_1^2}{b_1} = \\frac{(a_n - b_1)(a_n + b_1)}{b_1}$。两边取倒数并整理为 $\\frac{1}{a_{n+1} - b_1} = \\frac{2b_1}{(a_n - b_1)(a_n + b_1)} = \\frac{(a_n + b_1) - (a_n - b_1)}{(a_n - b_1)(a_n + b_1)} = \\frac{1}{a_n - b_1} - \\frac{1}{a_n + b_1}$，移项得 $\\frac{1}{a_n + b_1} = \\frac{1}{a_n - b_1} - \\frac{1}{a_{n+1} - b_1}$。",
+        "对 $k = 1, 2, \\dots, n$ 求和进行裂项相消：$\\sum_{k=1}^n \\frac{1}{a_k + b_k} = \\sum_{k=1}^n \\frac{1}{a_k + b_1} = \\sum_{k=1}^n \\left(\\frac{1}{a_k - b_1} - \\frac{1}{a_{k+1} - b_1}\\right) = \\frac{1}{a_1 - b_1} - \\frac{1}{a_{n+1} - b_1}$。因为 $a_{n+1} - b_1 > 0$，所以 $\\frac{1}{a_{n+1} - b_1} > 0$，故 $\\sum_{k=1}^n \\frac{1}{a_k + b_k} < \\frac{1}{a_1 - b_1}$。两边同乘正数 $a_1 - b_1$，即证 $\\sum_{k=1}^n \\frac{a_1 - b_1}{a_k + b_k} < 1$。"
+      ],
+      "rubric": [
+        {
+          "point": "第 (1) 问依次代入 n=2 与 n=1 结合正数条件求得 a_2 = 4 与 a_1 = √7",
+          "score": 2
+        },
+        {
+          "point": "第 (2) 问由 b_{n+1}^2 = a_{n+1}b_n 消去下标差异，推出 (a_{n+1}/b_{n+1})^2 = (1/2)(a_n/b_n)^2 + 1/2",
+          "score": 4
+        },
+        {
+          "point": "证明 {a_n^2/b_n^2 - 1} 为首项 1、公比 1/2 的等比数列，写出通项公式",
+          "score": 3
+        },
+        {
+          "point": "第 (3) 问用基本不等式证得 a_{n+1} ≥ a_n ≥ a_1 > b_1（保证 a_n - b_1 > 0）",
+          "score": 3
+        },
+        {
+          "point": "通过 2(a_{n+1}-b_1) = (a_n^2 - b_1^2)/b_1 推导出裂项式 1/(a_n + b_1) = 1/(a_n - b_1) - 1/(a_{n+1} - b_1)",
+          "score": 3
+        },
+        {
+          "point": "裂项相消求和并放缩证明 ∑(a_1 - b_1)/(a_k + b_k) < 1",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "解答题",
+        "数列递推",
+        "裂项相消",
+        "等比构造",
+        "基本不等式"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "id": "MOCK-FJMATH-2026-18",
+      "source": "2026年福建省高三模拟数学第18题",
+      "chapter": "数列",
+      "section": "数列·裂项相消与边界项"
+    },
+    {
+      "source_question": "19",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "2026届福建高三11月适应性练习（百校联考）数学参考答案第5-6页（answers.pdf / answer-05..06.png）",
+      "verbatim": true,
+      "stem": "已知函数 $f(x) = x - \\ln x\\ (x > 0)$．若两个正数 $u, v$ 满足 $u < v$ 且 $f(u) = f(v)$，则称 $(u, v)$ 为 $f(x)$ 的一个“等值点对”．\n(1) 求 $f(x)$ 的单调区间及最小值；\n(2) 若 $(u, v)$ 为 $f(x)$ 的“等值点对”，证明：$u < 1 < v$ 且 $u + v > 2$；\n(3) 若对 $f(x)$ 的任意“等值点对” $(u, v)$，均有不等式 $(u + v)^2 \\ge 2(u + v) + k(v - u)^2$ 成立，求实数 $k$ 的最大值．",
+      "options": [],
+      "answer": "(1) 减区间为 $(0, 1)$，增区间为 $(1, +\\infty)$，最小值为 $1$；(2) 证明见解析；(3) $\\frac{1}{3}$",
+      "knowledge_id": "MATH-DER-0014",
+      "secondary_ids": [
+        "MATH-DER-0002",
+        "MATH-DER-0005",
+        "MATH-DER-0006",
+        "MATH-DER-0011",
+        "MATH-DER-0009",
+        "MATH-MODEL-0001",
+        "MATH-FUNC-0020"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第 (2)(3) 问是典型的极值点偏移问题：由 $u - \\ln u = v - \\ln v$ 得 $v - u = \\ln\\frac{v}{u}$，令比值换元 $t = \\frac{v}{u} > 1$ 可将 $u, v$ 的对称和与差全部表达成关于 $t$ 的单变量函数（或再用 $m = \\frac{t-1}{t+1} \\in (0, 1)$ 做双对称分式换元，把复杂指数对数化为 $\\ln\\frac{1+m}{1-m} \\ge \\frac{2m}{1 - km^2}$ 的对称形式）。",
+        "pitfall": "第 (3) 问讨论 $k > 0$ 时，在化出 $1 - km^2 \\ge \\frac{2m}{\\ln\\frac{m+1}{1-m}}$ 后，必须先说明 $1 - km^2 > 0$ 才能安全变形为 $\\ln\\frac{m+1}{1-m} - \\frac{2m}{1-km^2} \\ge 0$；同时对 $k > \\frac{1}{3}$ 需严格证明在右侧邻域 $(0, \\sqrt{\\frac{3k-1}{k^2+k}})$ 内存在使不等式反号的点（不能仅由二阶/三阶泰勒系数猜测）。"
+      },
+      "analysis": [
+        "第 (1) 问：函数 $f(x) = x - \\ln x$ 的定义域为 $(0, +\\infty)$，求导得 $f'(x) = 1 - \\frac{1}{x} = \\frac{x - 1}{x}$。当 $0 < x < 1$ 时 $f'(x) < 0$，故 $f(x)$ 在 $(0, 1)$ 上单调递减；当 $x > 1$ 时 $f'(x) > 0$，故 $f(x)$ 在 $(1, +\\infty)$ 上单调递增。因此 $f(x)$ 的减区间为 $(0, 1)$，增区间为 $(1, +\\infty)$，最小值为 $f(1) = 1$。",
+        "第 (2) 问：因为 $f(x)$ 在 $(0, 1)$ 与 $(1, +\\infty)$ 上各自严格单调，且 $u < v$ 与 $f(u) = f(v)$ 同时成立，所以 $u, v$ 必位于极小值点 $1$ 的两侧，即 $u < 1 < v$。由 $u - \\ln u = v - \\ln v$ 得 $\\ln\\frac{v}{u} = v - u$。设 $t = \\frac{v}{u} > 1$，则 $u(t - 1) = \\ln t$，从而 $u = \\frac{\\ln t}{t - 1}$，$v = \\frac{t\\ln t}{t - 1}$，$u + v = \\frac{(t + 1)\\ln t}{t - 1}$。要证 $u + v > 2$，等价于证明对任意 $t > 1$ 有 $\\ln t - \\frac{2(t - 1)}{t + 1} > 0$。",
+        "构造辅助函数 $g(x) = \\ln x - \\frac{2(x - 1)}{x + 1}\\ (x \\ge 1)$，求导得 $g'(x) = \\frac{1}{x} - \\frac{4}{(x + 1)^2} = \\frac{(x - 1)^2}{x(x + 1)^2}$。当 $x > 1$ 时 $g'(x) > 0$，所以 $g(x)$ 在 $[1, +\\infty)$ 上严格单调递增，从而当 $t > 1$ 时有 $g(t) > g(1) = 0$，即 $\\ln t > \\frac{2(t - 1)}{t + 1}$，因此 $u + v > 2$。",
+        "第 (3) 问：首先分析 $k \\le 0$ 的情形。由 (2) 知 $u + v > 2$，故 $(u + v)^2 > 2(u + v)$，且当 $k \\le 0$ 时 $k(v - u)^2 \\le 0$，于是 $(u + v)^2 > 2(u + v) + k(v - u)^2$ 恒成立，说明最大 $k$ 值必为正数。",
+        "接着考虑 $k > 0$ 的情形。不等式 $(u + v)^2 \\ge 2(u + v) + k(v - u)^2$ 两边同除 $(u + v)^2 > 0$，得 $1 \\ge \\frac{2}{u + v} + k\\left(\\frac{v - u}{u + v}\\right)^2$。代入 $u + v = \\frac{(t + 1)\\ln t}{t - 1}$ 与 $\\frac{v - u}{u + v} = \\frac{t - 1}{t + 1}$，不等式化为 $1 \\ge \\frac{2(t - 1)}{(t + 1)\\ln t} + k\\left(\\frac{t - 1}{t + 1}\\right)^2$。再作换元 $m = \\frac{t - 1}{t + 1}$，当 $t > 1$ 时 $m \\in (0, 1)$ 且 $t = \\frac{1 + m}{1 - m}$，上述不等式等价于 $1 - km^2 \\ge \\frac{2m}{\\ln\\frac{1 + m}{1 - m}}$ 对一切 $m \\in (0, 1)$ 恒成立。",
+        "由于当 $m \\in (0, 1)$ 时 $\\frac{1 + m}{1 - m} > 1$ 且 $2m > 0$，不等式右端 $\\frac{2m}{\\ln\\frac{1 + m}{1 - m}} > 0$，故不等式成立必先要求 $1 - km^2 > 0$，在此前提下可等价转化为 $\\ln\\frac{1 + m}{1 - m} - \\frac{2m}{1 - km^2} \\ge 0$ 对一切 $m \\in (0, 1)$ 恒成立。构造函数 $h(x) = \\ln\\frac{1 + x}{1 - x} - \\frac{2x}{1 - kx^2}\\ (0 \\le x < 1)$，求导得 $h'(x) = \\frac{2}{1 - x^2} - \\frac{2(1 + kx^2)}{(1 - kx^2)^2} = \\frac{2x^2\\left[(k^2 + k)x^2 + 1 - 3k\\right]}{(1 - x^2)(1 - kx^2)^2}$。",
+        "分情况讨论参数 $k$：当 $0 < k \\le \\frac{1}{3}$ 时，$1 - 3k \\ge 0$ 且 $k^2 + k > 0$，因此对一切 $x \\in (0, 1)$ 有 $1 - kx^2 > 1 - \\frac{1}{3} > 0$ 且 $h'(x) > 0$，所以 $h(x)$ 在 $[0, 1)$ 上单调递增，从而 $h(x) \\ge h(0) = 0$，原不等式恒成立；当 $k > \\frac{1}{3}$ 时，$1 - 3k < 0$，计算零点阈值满足 $\\frac{3k - 1}{k^2 + k} - 1 = -\\frac{(k - 1)^2}{k^2 + k} \\le 0$，且 $\\frac{3k - 1}{k^2 + k} - \\frac{1}{k} = \\frac{2k - 1}{k(k + 1)}$（注意无论 $1 - kx^2$ 是否在 $x_0 = \\sqrt{\\frac{3k - 1}{k^2 + k}} \\in (0, 1]$ 之前先到达 $x_1 = \\frac{1}{\\sqrt{k}}$，取区间 $(0, \\min\\{\\frac{1}{\\sqrt{k}}, x_0\\})$ 上的 $x$ 均有 $1 - kx^2 > 0$ 且 $(k^2 + k)x^2 + 1 - 3k < 0$），故在此右邻域内 $h'(x) < 0$，结合 $h(0) = 0$ 得存在 $m \\in (0, 1)$ 使得 $h(m) < 0$，即原不等式不成立。综上，实数 $k$ 的最大值为 $\\frac{1}{3}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第 (1) 问求导 f'(x) = (x-1)/x，准确给出单调减区间 (0, 1)、增区间 (1, +∞) 及最小值 f(1) = 1",
+          "score": 2
+        },
+        {
+          "point": "第 (2) 问由单调性推出 u < 1 < v，令 v = ut (t > 1) 导出 u + v = (t+1)ln t / (t-1)",
+          "score": 3
+        },
+        {
+          "point": "构造辅助函数 g(x) = ln x - 2(x-1)/(x+1) 求导证明单调递增，完成 u + v > 2 的证明",
+          "score": 3
+        },
+        {
+          "point": "第 (3) 问先排除 k ≤ 0（恒成立），再对 k > 0 结合换元 m = (t-1)/(t+1) ∈ (0, 1) 化出 ln((1+m)/(1-m)) ≥ 2m/(1-km^2)",
+          "score": 4
+        },
+        {
+          "point": "构造 h(x) 求导得到分子关键因子 (k^2+k)x^2 + 1 - 3k，并分 0 < k ≤ 1/3 与 k > 1/3 严格论证充分性与必要性",
+          "score": 4
+        },
+        {
+          "point": "得出实数 k 的最大值为 1/3",
+          "score": 1
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "解答题",
+        "导数综合",
+        "极值点偏移",
+        "构造辅助函数",
+        "分类讨论"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-fujian-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "福建",
+      "id": "MOCK-FJMATH-2026-19",
+      "source": "2026年福建省高三模拟数学第19题",
+      "chapter": "导数及其应用",
+      "section": "导数·构造辅助函数与精细比较"
+    },
+    {
+      "source_question": "15",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "浙江省温州市2027届高三第一次适应性考试数学参考答案第7-8页（answers.pdf / answer-07..08.png）",
+      "verbatim": true,
+      "stem": "已知函数 $f(x) = \\cos(\\omega x + \\varphi)\\ (0 < \\omega < 4, 0 < \\varphi < \\pi)$ 的最小正周期为 $T$，$f(T) = \\frac{\\sqrt{3}}{2}$，$f\\left(\\frac{\\pi}{6}\\right) = 0$．\n(1) 求函数 $f(x)$ 的解析式；\n(2) 将 $y = f(x)$ 的图象向右平移 $\\frac{\\pi}{3}$ 个单位，得到 $y = g(x)$ 的图象，求函数 $y = f(x)\\cdot g(x)$ 的对称轴方程．",
+      "options": [],
+      "answer": "(1) $f(x) = \\cos\\left(2x + \\frac{\\pi}{6}\\right)$；(2) $x = \\frac{\\pi}{12} + \\frac{k\\pi}{4}\\ (k \\in \\mathbf{Z})$",
+      "knowledge_id": "MATH-TRIG-0010",
+      "secondary_ids": [
+        "MATH-TRIG-0004",
+        "MATH-TRIG-0007",
+        "MATH-TRIG-0008",
+        "MATH-TRIG-0005"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第 (1) 问巧妙利用周期性质 $\\omega T = 2\\pi$ 直接消去 $\\omega$：由 $f(T) = \\cos(2\\pi + \\varphi) = \\cos\\varphi = \\frac{\\sqrt{3}}{2}$ 结合 $0 < \\varphi < \\pi$ 先定出 $\\varphi = \\frac{\\pi}{6}$，再由 $f\\left(\\frac{\\pi}{6}\\right) = 0$ 与 $0 < \\omega < 4$ 限制相位落在 $\\left(\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right)$ 内从而唯一确定 $\\omega = 2$；第 (2) 问由平移与诱导公式得 $g(x) = \\sin 2x$，再借助积化和差（或和差展开后二倍角降幂）化为 $\\frac{1}{2}\\sin\\left(4x + \\frac{\\pi}{6}\\right) - \\frac{1}{4}$。",
+        "pitfall": "第 (2) 问向右平移 $\\frac{\\pi}{3}$ 个单位时容易把 $x$ 误代成 $x + \\frac{\\pi}{3}$（左加右减，应代 $x - \\frac{\\pi}{3}$），以及最后求 $y = \\frac{1}{2}\\sin\\left(4x + \\frac{\\pi}{6}\\right) - \\frac{1}{4}$ 的对称轴时遗漏周期减半后 $k\\frac{\\pi}{4}$ 步长（只写了 $k\\frac{\\pi}{2}$）。"
+      },
+      "analysis": [
+        "第 (1) 问：函数 $f(x) = \\cos(\\omega x + \\varphi)$ 的最小正周期为 $T = \\frac{2\\pi}{\\omega}$，故 $\\omega T = 2\\pi$。代入 $f(T) = \\frac{\\sqrt{3}}{2}$ 得 $\\cos(\\omega T + \\varphi) = \\cos(2\\pi + \\varphi) = \\cos\\varphi = \\frac{\\sqrt{3}}{2}$。因为 $0 < \\varphi < \\pi$，所以 $\\varphi = \\frac{\\pi}{6}$。",
+        "再由 $f\\left(\\frac{\\pi}{6}\\right) = 0$ 得 $\\cos\\left(\\frac{\\omega\\pi}{6} + \\frac{\\pi}{6}\\right) = 0$。因为 $0 < \\omega < 4$，所以 $\\frac{\\pi}{6} < \\frac{(\\omega + 1)\\pi}{6} < \\frac{5\\pi}{6}$。在此开区间内使余弦值为 $0$ 的角唯一，即 $\\frac{(\\omega + 1)\\pi}{6} = \\frac{\\pi}{2}$，解得 $\\omega = 2$。因此 $f(x) = \\cos\\left(2x + \\frac{\\pi}{6}\\right)$。",
+        "第 (2) 问：将 $y = f(x)$ 的图象向右平移 $\\frac{\\pi}{3}$ 个单位，得 $g(x) = f\\left(x - \\frac{\\pi}{3}\\right) = \\cos\\left[2\\left(x - \\frac{\\pi}{3}\\right) + \\frac{\\pi}{6}\\right] = \\cos\\left(2x - \\frac{\\pi}{2}\\right) = \\sin 2x$。",
+        "利用余弦和角公式展开后逆用二倍角公式化简乘积函数：$f(x)g(x) = \\sin 2x\\cos\\left(2x + \\frac{\\pi}{6}\\right) = \\sin 2x\\left(\\frac{\\sqrt{3}}{2}\\cos 2x - \\frac{1}{2}\\sin 2x\\right) = \\frac{\\sqrt{3}}{4}\\sin 4x - \\frac{1}{4}(1 - \\cos 4x) = \\frac{1}{2}\\left(\\frac{\\sqrt{3}}{2}\\sin 4x + \\frac{1}{2}\\cos 4x\\right) - \\frac{1}{4} = \\frac{1}{2}\\sin\\left(4x + \\frac{\\pi}{6}\\right) - \\frac{1}{4}$。令 $4x + \\frac{\\pi}{6} = \\frac{\\pi}{2} + k\\pi\\ (k \\in \\mathbf{Z})$，解得对称轴方程为 $x = \\frac{\\pi}{12} + \\frac{k\\pi}{4}\\ (k \\in \\mathbf{Z})$。"
+      ],
+      "rubric": [
+        {
+          "point": "利用 ωT = 2π 化简 f(T) = cos φ = √3/2 并结合 φ ∈ (0, π) 求得 φ = π/6",
+          "score": 3
+        },
+        {
+          "point": "代入 f(π/6) = 0 并由 0 < ω < 4 确定 (ω+1)π/6 = π/2，求得 ω = 2 及解析式 f(x) = cos(2x + π/6)",
+          "score": 3
+        },
+        {
+          "point": "正确应用图象平移“左加右减”及诱导公式求出 g(x) = sin 2x",
+          "score": 2
+        },
+        {
+          "point": "利用三角恒等变换将 f(x)g(x) 化为 (1/2)sin(4x + π/6) - 1/4",
+          "score": 3
+        },
+        {
+          "point": "令 4x + π/6 = π/2 + kπ 求得对称轴方程 x = π/12 + kπ/4 (k ∈ Z)",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "解答题",
+        "三角函数",
+        "图象变换",
+        "三角恒等变换",
+        "对称轴"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "温州",
+      "id": "MOCK-WZMATH-2026-15",
+      "source": "2026年温州市高三模拟数学第15题",
+      "chapter": "三角函数与解三角形",
+      "section": "三角·正弦型函数参数与图象"
+    },
+    {
+      "source_question": "16",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "浙江省温州市2027届高三第一次适应性考试数学参考答案第8-9页（answers.pdf / answer-08..09.png；注：原 answers.txt 第16题摘要系笔误，已对照 answer-09.png 图像及独立推导核正为 7√7π/6）",
+      "verbatim": true,
+      "stem": "已知四棱锥 $P-ABCD$ 的底面是边长为 $2$ 的正方形，平面 $PAD \\perp$ 平面 $ABCD$，$\\triangle PAD$ 为正三角形，$E$ 是 $AD$ 中点，$F, G$ 分别是 $CD, BC$ 边上的点，满足 $EF \\perp FG$．\n(1) 求证：平面 $PEF \\perp$ 平面 $PFG$；\n(2) 当 $CG$ 最大时，求四面体 $PEFG$ 外接球的体积．",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) $\\frac{7\\sqrt{7}\\pi}{6}$",
+      "knowledge_id": "MATH-GEO-0014",
+      "secondary_ids": [
+        "MATH-GEO-0007",
+        "MATH-GEO-0006",
+        "MATH-GEO-0008",
+        "MATH-FUNC-0006"
+      ],
+      "tag_version": "v2",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-WZMATH-2026-16-fig1.png",
+          "title": "原卷第16题配图",
+          "caption": "四棱锥 P-ABCD 几何示意图，标明底面正方形 ABCD、AD 中点 E 及边 CD、BC 上的点 F、G",
+          "source": "MOCK-WZMATH-2026-16；content/raw_papers/math/2026-wenzhou-mock-math/page-03.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "第 (1) 问由正三角形 $PAD$ 与面面垂直性质推出 $PE \\perp$ 平面 $ABCD$，进而得 $PE \\perp FG$，结合已知 $EF \\perp FG$ 证出 $FG \\perp$ 平面 $PEF$；第 (2) 问设 $DF = t, CG = s$ 并用平面垂直关系 $EF \\perp FG$ 转化为二次函数 $s = 2t - t^2 \\le 1$ 确定 $G$ 为 $BC$ 中点，更关键的是利用 $PE \\perp EG$ 与 $PF \\perp FG$ 发现四面体 $PEFG$ 的四个顶点共以 $PG$ 为直径的球面，直接口算球半径 $R = \\frac{PG}{2} = \\frac{\\sqrt{7}}{2}$。",
+        "pitfall": "第 (2) 问若直接对四面体 $PEFG$ 设球心坐标联立四元方程计算极其繁琐；正确切入是观察到 $\\angle PEG = \\angle PFG = 90^\\circ$，因此公共斜边 $PG$ 的中点到 $P, E, F, G$ 四点距离相等，即 $PG$ 就是外接球直径。"
+      },
+      "analysis": [
+        "第 (1) 问：因为 $\\triangle PAD$ 为边长为 $2$ 的正三角形，$E$ 为 $AD$ 的中点，所以 $PE \\perp AD$ 且 $PE = \\sqrt{3}$。又平面 $PAD \\perp$ 平面 $ABCD$，两平面交线为 $AD$，$PE \\subset$ 平面 $PAD$，根据面面垂直的性质定理得 $PE \\perp$ 平面 $ABCD$。",
+        "因为 $FG \\subset$ 平面 $ABCD$，所以 $PE \\perp FG$。又已知 $EF \\perp FG$，且 $PE \\cap EF = E$，$PE, EF \\subset$ 平面 $PEF$，因此 $FG \\perp$ 平面 $PEF$。因为 $FG \\subset$ 平面 $PFG$，所以平面 $PEF \\perp$ 平面 $PFG$。",
+        "第 (2) 问：以 $E$ 为原点，分别以 $\\overrightarrow{ED}$ 的方向、平面 $ABCD$ 内垂直于 $AD$ 且指向 $BC$ 的方向、$\\overrightarrow{EP}$ 的方向为 $x$ 轴、$y$ 轴、$z$ 轴正方向建立空间直角坐标系，则 $P(0, 0, \\sqrt{3})$，$D(1, 0, 0)$，$C(1, 2, 0)$，$B(-1, 2, 0)$。设 $DF = t$，$CG = s$（$0 \\le t, s \\le 2$），则 $F(1, t, 0)$，$G(1 - s, 2, 0)$。",
+        "由 $EF \\perp FG$ 得 $\\overrightarrow{EF}\\cdot\\overrightarrow{FG} = (1, t, 0)\\cdot(-s, 2 - t, 0) = -s + 2t - t^2 = 0$，即 $s = 2t - t^2 = 1 - (t - 1)^2$。当 $t = 1$ 时 $s$ 取得最大值 $1$，此时 $CG = 1$，$G(0, 2, 0)$ 为 $BC$ 中点，故 $|EG| = 2$。",
+        "由 (1) 知 $FG \\perp$ 平面 $PEF$ 且 $PF \\subset$ 平面 $PEF$，所以 $FG \\perp PF$，即 $\\triangle PFG$ 是以 $PG$ 为斜边的直角三角形；又 $PE \\perp$ 平面 $ABCD$ 且 $EG \\subset$ 平面 $ABCD$，所以 $PE \\perp EG$，即 $\\triangle PEG$ 也是以 $PG$ 为斜边的直角三角形。由直角三角形斜边中线等于斜边一半可知，$PG$ 的中点到 $P, E, F, G$ 四点的距离均为 $\\frac{|PG|}{2}$，故该中点即为四面体 $PEFG$ 外接球的球心。在 $\\text{Rt}\\triangle PEG$ 中 $|PG| = \\sqrt{|PE|^2 + |EG|^2} = \\sqrt{3 + 4} = \\sqrt{7}$，于是外接球半径 $R = \\frac{\\sqrt{7}}{2}$，体积 $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi\\left(\\frac{\\sqrt{7}}{2}\\right)^3 = \\frac{7\\sqrt{7}\\pi}{6}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第 (1) 问由正三角形与面面垂直性质证出 PE ⊥ 平面 ABCD，得 PE ⊥ FG",
+          "score": 3
+        },
+        {
+          "point": "结合 EF ⊥ FG 证得 FG ⊥ 平面 PEF，从而证明平面 PEF ⊥ 平面 PFG",
+          "score": 3
+        },
+        {
+          "point": "第 (2) 问设参建系（或平面相似）由 EF ⊥ FG 导出 CG = 2t - t^2 并求出 CG 最大值为 1（此时 t = 1, EG = 2）",
+          "score": 4
+        },
+        {
+          "point": "利用 ∠PFG = ∠PEG = 90° 确定外接球直径为 PG，算得 R = √7/2",
+          "score": 3
+        },
+        {
+          "point": "计算外接球体积 V = (4/3)πR^3 = 7√7π/6",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "解答题",
+        "立体几何",
+        "面面垂直",
+        "外接球",
+        "最值问题"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "温州",
+      "id": "MOCK-WZMATH-2026-16",
+      "source": "2026年温州市高三模拟数学第16题",
+      "chapter": "立体几何与空间向量",
+      "section": "空间几何·球、截面圆与内外接球"
+    },
+    {
+      "source_question": "17",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "浙江省温州市2027届高三第一次适应性考试数学参考答案第9-10页（answers.pdf / answer-09..10.png；注：原 answers.txt 第17题摘要误抄为 x^2/2+y^2=1 及 3√3/4 或 2√3/3，已对照 answer-10.png 图像及独立推导核正）",
+      "verbatim": true,
+      "stem": "如图，矩形 $ABCD$ 的中心在原点 $O$，$|AB| = 4\\sqrt{2}$，$|BC| = 4$，$E, F, G, H$ 分别是矩形四条边的中点，$\\overrightarrow{BN} = \\lambda\\overrightarrow{BF}$，$\\overrightarrow{OM} = \\lambda\\overrightarrow{OF}$，直线 $EN$ 与直线 $GM$ 相交于点 $P$．\n(1) 求证：点 $P$ 在某一椭圆上，并写出椭圆的方程；\n(2) $PQ, PR$ 为椭圆 $\\frac{x^2}{2} + y^2 = 1$ 的两条切线，$Q, R$ 为切点，试问 $\\triangle PQR$ 的面积是否为定值？若是，求出该定值；若不是，请说明理由．",
+      "options": [],
+      "answer": "(1) 证明见解析，椭圆方程为 $\\frac{x^2}{8} + \\frac{y^2}{4} = 1$；(2) 是定值，$\\frac{3\\sqrt{6}}{4}$",
+      "knowledge_id": "MATH-AG-0019",
+      "secondary_ids": [
+        "MATH-AG-0008",
+        "MATH-AG-0002",
+        "MATH-AG-0018",
+        "MATH-AG-0020",
+        "MATH-AG-0006"
+      ],
+      "tag_version": "v2",
+      "figures": [
+        {
+          "asset": "assets/figures/math/MOCK-WZMATH-2026-17-fig1.png",
+          "title": "原卷第17题配图",
+          "caption": "以原点 O 为中心的矩形 ABCD 及四边中点 E、F、G、H，动点 M、N 及直线 EN 与 GM 的交点 P 示意图",
+          "source": "MOCK-WZMATH-2026-17；content/raw_papers/math/2026-wenzhou-mock-math/page-03.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "第 (1) 问写出参数 $\\lambda$ 下直线 $EN$ 与 $GM$ 的方程，求出交点 $P$ 的参数坐标并消参；第 (2) 问若直接联立切点弦方程硬算较为冗长，实施仿射伸缩变换 $u = \\frac{x}{\\sqrt{2}}, v = y$ 后，动点 $P'$ 落在半径为 $2$ 的同心圆 $u^2 + v^2 = 4$ 上，内椭圆变为单位圆 $u^2 + v^2 = 1$，瞬间利用圆的对称性与射影定理秒算 $\\triangle P'Q'R'$ 面积，再乘面积伸缩倍率 $\\sqrt{2}$ 即得定值。",
+        "pitfall": "第 (1) 问注意 $\\lambda = 0$ 时直线 $GM$ 为 $x = 0$（不能用斜截式），直接写为 $x = \\sqrt{2}\\lambda(y + 2)$ 可统一涵盖 $\\lambda = 0$ 得到点 $(0, 2)$；第 (2) 问伸缩变换 $u = \\frac{x}{\\sqrt{2}}, v = y$ 使 $(u, v)$ 平面面积缩小为 $(x, y)$ 平面面积的 $\\frac{1}{\\sqrt{2}}$，还原 $S_{\\triangle PQR}$ 时应乘以 $\\sqrt{2}$ 而非除以 $\\sqrt{2}$。"
+      },
+      "analysis": [
+        "第 (1) 问：由 $|AB| = 4\\sqrt{2}$、$|BC| = 4$ 且中心在原点 $O$，得 $B(2\\sqrt{2}, 2)$，$E(0, 2)$，$F(2\\sqrt{2}, 0)$，$G(0, -2)$。由 $\\overrightarrow{BN} = \\lambda\\overrightarrow{BF}$、$\\overrightarrow{OM} = \\lambda\\overrightarrow{OF}$，计算得 $N(2\\sqrt{2}, 2 - 2\\lambda)$，$M(2\\sqrt{2}\\lambda, 0)$。",
+        "直线 $EN$ 过点 $E(0, 2)$ 与 $N(2\\sqrt{2}, 2 - 2\\lambda)$，其方程为 $y = 2 - \\frac{\\lambda}{\\sqrt{2}}x$；直线 $GM$ 过点 $G(0, -2)$ 与 $M(2\\sqrt{2}\\lambda, 0)$，其方程可统一写为 $x = \\sqrt{2}\\lambda(y + 2)$。将 $x = \\sqrt{2}\\lambda(y + 2)$ 代入 $y = 2 - \\frac{\\lambda}{\\sqrt{2}}x$，得 $y = 2 - \\lambda^2(y + 2)$，即 $(1 + \\lambda^2)y = 2(1 - \\lambda^2)$，解得交点 $P$ 坐标为 $x = \\frac{4\\sqrt{2}\\lambda}{1 + \\lambda^2}$，$y = \\frac{2(1 - \\lambda^2)}{1 + \\lambda^2}$（当 $\\lambda = 0$ 时给出 $P(0, 2)$）。验证椭圆方程：$\\frac{x^2}{8} + \\frac{y^2}{4} = \\frac{32\\lambda^2}{8(1 + \\lambda^2)^2} + \\frac{4(1 - \\lambda^2)^2}{4(1 + \\lambda^2)^2} = \\frac{4\\lambda^2 + (1 - \\lambda^2)^2}{(1 + \\lambda^2)^2} = \\frac{(1 + \\lambda^2)^2}{(1 + \\lambda^2)^2} = 1$。因此点 $P$ 在椭圆 $\\frac{x^2}{8} + \\frac{y^2}{4} = 1$ 上（其中 $y = \\frac{2(1 - \\lambda^2)}{1 + \\lambda^2} > -2$，即不取下顶点 $(0, -2)$）。",
+        "第 (2) 问：作仿射伸缩变换 $u = \\frac{x}{\\sqrt{2}}$，$v = y$，将点 $P, Q, R$ 分别映射为 $P', Q', R'$。在此变换下，外椭圆 $\\frac{x^2}{8} + \\frac{y^2}{4} = 1$ 变为圆 $u^2 + v^2 = 4$（即 $|OP'| = 2$），内椭圆 $\\frac{x^2}{2} + y^2 = 1$ 变为单位圆 $u^2 + v^2 = 1$，且切线与切点关系保持不变，即 $P'Q', P'R'$ 为单位圆 $u^2 + v^2 = 1$ 的两条切线。",
+        "设 $T$ 为切点弦 $Q'R'$ 的中点，由切线对称性与圆的几何性质可知 $O, T, P'$ 共线且 $Q'T \\perp OP'$。在 $\\text{Rt}\\triangle OQ'P'$ 中，$|OQ'| = 1$，$|OP'| = 2$，由射影定理（或相似三角形）得 $|OT| = \\frac{|OQ'|^2}{|OP'|} = \\frac{1}{2}$，故 $|P'T| = 2 - \\frac{1}{2} = \\frac{3}{2}$，弦长 $|Q'R'| = 2\\sqrt{|OQ'|^2 - |OT|^2} = 2\\sqrt{1 - \\frac{1}{4}} = \\sqrt{3}$。于是 $S_{\\triangle P'Q'R'} = \\frac{1}{2}|Q'R'|\\cdot|P'T| = \\frac{1}{2} \\times \\sqrt{3} \\times \\frac{3}{2} = \\frac{3\\sqrt{3}}{4}$。由于变换 $x = \\sqrt{2}u, y = v$ 将横向长度放大为原来的 $\\sqrt{2}$ 倍而纵向长度不变，故面积放大为原来的 $\\sqrt{2}$ 倍，从而 $S_{\\triangle PQR} = \\sqrt{2}S_{\\triangle P'Q'R'} = \\frac{3\\sqrt{6}}{4}$ 为定值。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：仿射伸缩变换化归单位圆（参考答案优选，多思少算）",
+          "steps": [
+            "令 $u = \\frac{x}{\\sqrt{2}}, v = y$，将两相似椭圆分别化为同心圆 $u^2 + v^2 = 4$ 与 $u^2 + v^2 = 1$；",
+            "利用直角三角形射影定理求得 $|OT| = \\frac{1}{2}, |Q'R'| = \\sqrt{3}, |P'T| = \\frac{3}{2}$ 及 $S_{\\triangle P'Q'R'} = \\frac{3\\sqrt{3}}{4}$；",
+            "还原横向比例 $\\sqrt{2}$ 得 $S_{\\triangle PQR} = \\frac{3\\sqrt{6}}{4}$。"
+          ],
+          "advantage": "将两相似同心椭圆直接化为两同心圆，完全省去切点弦与直线联立韦达定理的繁复代数运算。"
+        },
+        {
+          "name": "解法二：切点弦方程与韦达定理通法",
+          "steps": [
+            "设 $P(x_0, y_0)$ 满足 $\\frac{x_0^2}{8} + \\frac{y_0^2}{4} = 1$，写出切点弦 $QR$ 的方程 $\\frac{x_0 x}{2} + y_0 y = 1$；",
+            "联立切点弦与椭圆 $\\frac{x^2}{2} + y^2 = 1$，利用弦长公式求 $|QR|$ 与点线距 $d(P, QR)$；",
+            "消去 $x_0, y_0$（用 $x_0^2 + 2y_0^2 = 8$）化简面积表达式得到定值 $\\frac{3\\sqrt{6}}{4}$。"
+          ],
+          "advantage": "标准解析代数通法，对非同心相似椭圆亦普适。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "第 (1) 问写出 E, F, G, B 坐标及动点 N, M 的参数坐标表达式",
+          "score": 2
+        },
+        {
+          "point": "列出直线 EN 与 GM 方程，联立求出交点 P 参数坐标（含 λ = 0 情形）",
+          "score": 3
+        },
+        {
+          "point": "消去参数 λ 证明点 P 在椭圆 x^2/8 + y^2/4 = 1 上",
+          "score": 2
+        },
+        {
+          "point": "第 (2) 问建立切点弦或实施仿射伸缩变换 u = x/√2, v = y 将两椭圆化为同心圆",
+          "score": 4
+        },
+        {
+          "point": "正确算出定值面积 S_{△PQR} = 3√6/4",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "解答题",
+        "解析几何",
+        "轨迹方程",
+        "椭圆切线",
+        "仿射变换"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "温州",
+      "id": "MOCK-WZMATH-2026-17",
+      "source": "2026年温州市高三模拟数学第17题",
+      "chapter": "平面解析几何",
+      "section": "轨迹方程·消元、范围与逆向构造"
+    },
+    {
+      "source_question": "18",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "浙江省温州市2027届高三第一次适应性考试数学参考答案第11-12页（answers.pdf / answer-11..12.png；注：原 answers.txt 第18题摘要误抄为 n=4，已对照 answer-12.png 图像及独立推导核正为 n=3）",
+      "verbatim": true,
+      "stem": "设 $n$ 为不小于 $2$ 的正整数．$A$ 袋中装有 $n$ 个球，标号分别为 $1, 3, \\dots, 2n - 1$，$B$ 袋中装有 $n$ 个球，标号分别为 $2, 4, \\dots, 2n$，各球除标号外完全相同．甲、乙两人进行摸球游戏，规则为：每局中，甲从 $A$ 袋随机摸出 $1$ 个球，记下标号 $X$ 后放回 $A$ 袋；乙从 $B$ 袋随机摸出 $1$ 个球，记下标号 $Y$ 后放回 $B$ 袋．若 $X > Y$，则甲获胜；否则，乙获胜，各局游戏相互独立．\n(1) 当 $n = 3$ 时，求 $X - Y$ 的分布列与数学期望；\n(2) 记每局游戏中甲获胜的概率为 $p$．\n(i) 求 $p$（用 $n$ 表示）；\n(ii) 连续进行 $3k\\ (k \\in \\mathbf{N}^*)$ 局游戏，记甲获胜的次数为 $\\xi_k\\ (\\xi_k = 0, 1, 2, \\dots, 3k)$，且对于任意正整数 $k$，$P(\\xi_k = i)\\ (i = 0, 1, \\dots, 3k)$ 当且仅当 $i = k$ 时取到最大值，求 $n$ 的值．",
+      "options": [],
+      "answer": "(1) $X - Y$ 的可能取值为 $-5, -3, -1, 1, 3$，对应概率依次为 $\\frac{1}{9}, \\frac{2}{9}, \\frac{3}{9}, \\frac{2}{9}, \\frac{1}{9}$，数学期望 $E(X - Y) = -1$；(2)(i) $p = \\frac{n - 1}{2n}$；(ii) $n = 3$",
+      "knowledge_id": "MATH-PROB-0008",
+      "secondary_ids": [
+        "MATH-PROB-0009",
+        "MATH-PROB-0002",
+        "MATH-PROB-0010",
+        "MATH-PROB-0001",
+        "MATH-SEQ-0012"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第 (2)(i) 问通过坐标编号映射 $X = 2a - 1, Y = 2b\\ (a, b \\in \\{1, 2, \\dots, n\\})$，把条件 $X > Y$ 瞬间等价翻译为严格不等式 $2a - 1 > 2b \\iff a > b$，于是有利结果数直接是组合数 $\\binom{n}{2} = \\frac{n(n-1)}{2}$；第 (2)(ii) 问将二项分布 $B(3k, p)$ 的唯一众数 $i = k$ 翻译为相邻项比值条件 $P(\\xi_k = k) > P(\\xi_k = k-1)$ 且 $P(\\xi_k = k) > P(\\xi_k = k+1)$，从而夹逼出 $\\frac{k}{3k+1} < p < \\frac{k+1}{3k+1}$ 对所有正整数 $k$ 恒成立，令 $k \\to \\infty$ 或直接代正整数即可唯一锁定 $p = \\frac{1}{3}$ 即 $n = 3$。",
+        "pitfall": "第 (2)(ii) 问容易把二项分布最大值条件记混为只能取 $p = \\frac{k}{3k}$ 而未写两侧严格不等式，或者把 $\\frac{n-1}{2n} = \\frac{1}{3}$ 错解成 $n = 4$（$n=4$ 时 $p=\\frac{3}{8}$，$k=4$ 时 $\\frac{5}{13} > \\frac{3}{8}$ 已破坏右侧不等式；代回检验 $n=3$ 得 $p=\\frac{1}{3}$ 才使 $(n-3)k + n - 1 > 0$ 且 $(n-3)k < n + 1$ 对一切 $k \\in \\mathbf{N}^*$ 恒成立）。"
+      },
+      "analysis": [
+        "第 (1) 问：当 $n = 3$ 时，$X \\in \\{1, 3, 5\\}$，$Y \\in \\{2, 4, 6\\}$，样本空间包含 $3 \\times 3 = 9$ 个等可能基本事件。分别统计 $X - Y$ 的可能取值：取 $-5$ 仅 $(1, 6)$ 共 $1$ 种；取 $-3$ 有 $(1, 4), (3, 6)$ 共 $2$ 种；取 $-1$ 有 $(1, 2), (3, 4), (5, 6)$ 共 $3$ 种；取 $1$ 有 $(3, 2), (5, 4)$ 共 $2$ 种；取 $3$ 仅 $(5, 2)$ 共 $1$ 种。故 $X - Y$ 的分布列为 $P(X - Y = -5) = \\frac{1}{9}$，$P(X - Y = -3) = \\frac{2}{9}$，$P(X - Y = -1) = \\frac{1}{3}$，$P(X - Y = 1) = \\frac{2}{9}$，$P(X - Y = 3) = \\frac{1}{9}$。数学期望 $E(X - Y) = \\frac{-5 \\times 1 - 3 \\times 2 - 1 \\times 3 + 1 \\times 2 + 3 \\times 1}{9} = -1$（也可直接由 $E(X) = 3, E(Y) = 4$ 得 $E(X - Y) = 3 - 4 = -1$）。",
+        "第 (2)(i) 问：记 $X = 2a - 1$，$Y = 2b$，其中 $a, b \\in \\{1, 2, \\dots, n\\}$。因为 $a, b$ 均为整数，不等式 $2a - 1 > 2b$ 等价于 $a > b$。在全部 $n^2$ 个等可能样本点 $(a, b)$ 中，满足 $a > b$ 的取法共有 $\\binom{n}{2} = \\frac{n(n - 1)}{2}$ 种，故每局甲获胜的概率 $p = \\frac{n(n - 1)}{2n^2} = \\frac{n - 1}{2n}$。",
+        "第 (2)(ii) 问：由各局独立同分布知 $\\xi_k \\sim B(3k, p)$，记 $a_i = P(\\xi_k = i) = \\binom{3k}{i}p^i(1 - p)^{3k - i}$。对 $i = 0, 1, \\dots, 3k - 1$，相邻概率之比为 $\\frac{a_{i+1}}{a_i} = \\frac{3k - i}{i + 1}\\cdot\\frac{p}{1 - p}$。注意到随 $i$ 增大，$\\frac{3k - i}{i + 1} = \\frac{3k + 1}{i + 1} - 1$ 严格递减，因此 $a_i$ 先增后减。",
+        "要使 $a_i$ 当且仅当 $i = k$ 时取得最大值，等价于同时满足 $a_k > a_{k-1}$ 与 $a_k > a_{k+1}$，即 $\\frac{3k - (k - 1)}{k}\\cdot\\frac{p}{1 - p} > 1$ 且 $\\frac{3k - k}{k + 1}\\cdot\\frac{p}{1 - p} < 1$。整理得 $\\frac{k}{3k + 1} < p < \\frac{k + 1}{3k + 1}$。将 $p = \\frac{n - 1}{2n}$ 代入并去分母，等价于对一切正整数 $k$ 恒有 $(n - 3)k + (n - 1) > 0$ 且 $(n - 3)k < n + 1$。若 $n = 2$，取 $k = 1$ 得第一式 $-1 + 1 = 0$ 不成立；若 $n \\ge 4$，则 $n - 3 \\ge 1$，取 $k = n + 1$ 得 $(n - 3)(n + 1) \\ge n + 1$，第二式不成立；当 $n = 3$ 时，两式化为 $2 > 0$ 与 $0 < 4$，对任意正整数 $k$ 恒成立。综上，$n = 3$。"
+      ],
+      "rubric": [
+        {
+          "point": "第 (1) 问准确写出 n=3 时 X-Y 的所有取值 -5, -3, -1, 1, 3 及其分布列",
+          "score": 4
+        },
+        {
+          "point": "正确求出期望 E(X - Y) = -1",
+          "score": 2
+        },
+        {
+          "point": "第 (2)(i) 问将 X > Y 等价转化为 a > b 并求得概率 p = (n-1)/(2n)",
+          "score": 4
+        },
+        {
+          "point": "第 (2)(ii) 问识别 ξ_k ~ B(3k, p) 并由相邻项比值列出唯一最大值充要条件 k/(3k+1) < p < (k+1)/(3k+1)",
+          "score": 4
+        },
+        {
+          "point": "代入 p = (n-1)/(2n) 结合任意正整数 k 恒成立条件论证排除 n = 2 与 n ≥ 4，得出 n = 3",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "解答题",
+        "概率统计",
+        "分布列与期望",
+        "二项分布",
+        "古典概型"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "温州",
+      "id": "MOCK-WZMATH-2026-18",
+      "source": "2026年温州市高三模拟数学第18题",
+      "chapter": "概率与随机变量",
+      "section": "离散随机变量·取值、分布列与事件映射"
+    },
+    {
+      "source_question": "19",
+      "type": "open",
+      "answer_source": "unofficial",
+      "answer_source_detail": "浙江省温州市2027届高三第一次适应性考试数学参考答案第12-13页（answers.pdf / answer-12..13.png；注：原 answers.txt 第19题摘要误抄为 (0, 2)，已对照 answer-13.png 图像及独立推导核正为 (0, 1]）",
+      "verbatim": true,
+      "stem": "若对于函数 $F(x)$ 定义域上的任意 $x_1, x_2\\ (x_1 \\neq x_2)$，当 $F(x_1) = F(x_2)$ 时，都有 $x_1 + x_2 > 0$，则称 $F(x)$ 具有“右偏性”．已知函数 $f(x) = x^4 + ax^3 + x^2\\ (0 < a < 2)$，$g(x) = \\frac{f(x)}{e^x}$，定义域均为 $(-1, 1)$．\n(1) 当 $a = 1$ 时，\n(i) 求 $f(x)$ 的极值点；\n(ii) 求证：$g(x)$ 在区间 $(0, 1)$ 上单调递增；\n(iii) 求证：$g(x)$ 具有“右偏性”；\n(2) 若 $g(x)$ 具有“右偏性”，求实数 $a$ 的取值范围．",
+      "options": [],
+      "answer": "(1)(i) 极小值点为 $x = 0$，无极大值点；(ii) 证明见解析；(iii) 证明见解析；(2) $(0, 1]$",
+      "knowledge_id": "MATH-MODEL-0002",
+      "secondary_ids": [
+        "MATH-DER-0003",
+        "MATH-DER-0005",
+        "MATH-DER-0006",
+        "MATH-DER-0014",
+        "MATH-FUNC-0017",
+        "MATH-MODEL-0001"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "新定义“右偏性”的几何本质是：若函数 $g(x)$ 在 $(-1, 0)$ 递减、在 $(0, 1)$ 递增且 $g(0) = 0$，则函数值相等的两点 $x_1 < 0 < x_2$ 满足 $x_1 + x_2 > 0$ 等价于对一切 $t \\in (0, 1)$ 有 $g(-t) > g(t)$。借助比值对数化构造 $H_a(t) = \\ln\\frac{g(-t)}{g(t)} = 2t + \\ln(t^2 - at + 1) - \\ln(t^2 + at + 1)$，利用零点导数 $H_a'(0) = 2(1 - a)$ 一举探明必要性边界 $a \\le 1$，再用多项式配凑证明 $0 < a \\le 1$ 的充分性。",
+        "pitfall": "第 (2) 问直接探求必要性时，切忌跳过“在 $t = 0$ 附近利用 $H_a'(0) < 0$ 得出 $g(-t) < g(t)$ 后，还需结合零点存在性（介值性）说明在 $(0, t)$ 内确实存在 $s$ 使 $g(s) = g(-t)$ 且 $-t + s < 0$”，否则逻辑链条未闭合；另外注意题干已限制 $0 < a < 2$，故最终范围为 $(0, 1]$ 而非 $(-\\infty, 1]$。"
+      },
+      "analysis": [
+        "第 (1)(i) 问：当 $a = 1$ 时，$f(x) = x^4 + x^3 + x^2$，求导得 $f'(x) = 4x^3 + 3x^2 + 2x = x(4x^2 + 3x + 2)$。对二次式配方得 $4x^2 + 3x + 2 = 4\\left(x + \\frac{3}{8}\\right)^2 + \\frac{23}{16} > 0$ 恒成立，故当 $x \\in (-1, 0)$ 时 $f'(x) < 0$，当 $x \\in (0, 1)$ 时 $f'(x) > 0$。因此 $x = 0$ 是 $f(x)$ 的极小值点，无极大值点。",
+        "第 (1)(ii) 问：当 $a = 1$ 时，$g(x) = (x^4 + x^3 + x^2)e^{-x}$，求导得 $g'(x) = (4x^3 + 3x^2 + 2x - x^4 - x^3 - x^2)e^{-x} = xe^{-x}(-x^3 + 3x^2 + 2x + 2) = xe^{-x}\\left[2(1 + x) + x^2(3 - x)\\right]$。当 $x \\in (0, 1)$ 时，$x > 0$、$e^{-x} > 0$、$1 + x > 0$ 且 $3 - x > 0$，故 $g'(x) > 0$，所以 $g(x)$ 在区间 $(0, 1)$ 上单调递增。",
+        "第 (1)(iii) 问：由 (ii) 中导数表达式，当 $x \\in (-1, 0)$ 时，$x < 0$ 且 $2(1 + x) + x^2(3 - x) > 0$，故 $g'(x) < 0$，即 $g(x)$ 在 $(-1, 0)$ 上单调递减。又 $g(0) = 0$ 且当 $x \\neq 0$ 时 $g(x) > 0$，因此若 $g(x_1) = g(x_2)\\ (x_1 \\neq x_2)$，两点必分居 $0$ 的两侧，可设 $x_1 = -t$，$x_2 = s$，其中 $t, s \\in (0, 1)$。对 $t \\in (0, 1)$，构造函数 $H(t) = \\ln\\frac{g(-t)}{g(t)} = 2t + \\ln(t^2 - t + 1) - \\ln(t^2 + t + 1)$，将其连续延拓至 $t = 0$ 有 $H(0) = 0$。求导得 $H'(t) = 2 + \\frac{2t - 1}{t^2 - t + 1} - \\frac{2t + 1}{t^2 + t + 1} = 2 - \\frac{2(1 - t^2)}{(t^2 + 1)^2 - t^2} = \\frac{2t^2(t^2 + 2)}{t^4 + t^2 + 1} > 0$，故对一切 $t \\in (0, 1)$ 有 $H(t) > H(0) = 0$，即 $g(-t) > g(t)$。由 $g(s) = g(-t) > g(t)$ 及 $g$ 在 $(0, 1)$ 上单调递增得 $s > t$，从而 $x_1 + x_2 = s - t > 0$，故 $g(x)$ 具有“右偏性”。",
+        "第 (2) 问：先证必要性 $a \\le 1$。对任意 $0 < a < 2$，均有 $t^2 - at + 1 = \\left(t - \\frac{a}{2}\\right)^2 + 1 - \\frac{a^2}{4} > 0$ 与 $t^2 + at + 1 > 0$，故对 $x \\neq 0$ 恒有 $g(x) > 0$。令 $H_a(t) = \\ln\\frac{g(-t)}{g(t)} = 2t + \\ln(t^2 - at + 1) - \\ln(t^2 + at + 1)\\ (t \\in [0, 1))$，则 $H_a(0) = 0$，求导得 $H_a'(t) = 2 + \\frac{2t - a}{t^2 - at + 1} - \\frac{2t + a}{t^2 + at + 1}$，特别地 $H_a'(0) = 2(1 - a)$。若 $a > 1$，则 $H_a'(0) < 0$，由导数的连续性可知存在充分小的 $t_0 \\in (0, 1)$ 使得 $H_a(t_0) < 0$，即 $0 < g(-t_0) < g(t_0)$。又 $g(0) = 0$ 且 $g$ 在 $[0, t_0]$ 上连续，由零点存在性定理可知存在 $s_0 \\in (0, t_0)$ 使得 $g(s_0) = g(-t_0)$，此时 $s_0 + (-t_0) < 0$，与“右偏性”矛盾，故必有 $a \\le 1$。",
+        "再证充分性 $0 < a \\le 1$。求导得 $g'(x) = xe^{-x}P_a(x)$，其中 $P_a(x) = -x^3 + (4 - a)x^2 + (3a - 1)x + 2$。当 $x \\in (0, 1)$ 时，$P_a(x) = (2 - x) + x^2(4 - x) + ax(3 - x) > 0$；当 $x \\in (-1, 0)$ 时，$P_a(x) = (-x^3 + 3x^2 + 2x + 2) + (a - 1)x(3 - x) = P_1(x) + (a - 1)x(3 - x)$。因为 $a - 1 \\le 0$ 且 $x < 0$、$3 - x > 0$，所以 $(a - 1)x(3 - x) \\ge 0$，而 $P_1(x) = 2(1 + x) + x^2(3 - x) > 0$，故 $P_a(x) > 0$。于是 $g(x)$ 在 $(-1, 0)$ 上严格递减、在 $(0, 1)$ 上严格递增。最后对任意 $t \\in (0, 1)$，由于 $(t^2 - at + 1)(t^2 + t + 1) - (t^2 + at + 1)(t^2 - t + 1) = 2(1 - a)t(t^2 + 1) \\ge 0$，结合 (1)(iii) 结论得 $\\frac{g(-t)}{g(t)} = e^{2t}\\frac{t^2 - at + 1}{t^2 + at + 1} \\ge e^{2t}\\frac{t^2 - t + 1}{t^2 + t + 1} > 1$。因此只要 $g(s) = g(-t)\\ (s, t \\in (0, 1))$，就有 $g(s) > g(t)$，由 $(0, 1)$ 上单调递增得 $s > t$，即 $s - t > 0$。综上，实数 $a$ 的取值范围为 $(0, 1]$。"
+      ],
+      "rubric": [
+        {
+          "point": "第 (1)(i) 问求导 f'(x) = x(4x^2+3x+2) 并证明二次因子恒正，得出唯一极小值点 x = 0 且无极大值点",
+          "score": 2
+        },
+        {
+          "point": "第 (1)(ii) 问求导 g'(x) = xe^{-x}[-x^3+3x^2+2x+2] 并放缩（或因式拆解）证明在 (0, 1) 上恒正",
+          "score": 3
+        },
+        {
+          "point": "第 (1)(iii) 问证明 g(x) 在 (-1, 0) 递减、构造 H(t) = ln(g(-t)/g(t)) 求导证得 g(-t) > g(t)，完成右偏性证明",
+          "score": 4
+        },
+        {
+          "point": "第 (2) 问由 H_a'(0) = 2(1-a) 结合零点存在性证明 a > 1 矛盾，推出必要性 a ≤ 1",
+          "score": 4
+        },
+        {
+          "point": "证明 0 < a ≤ 1 时 g(x) 左减右增且 g(-t)/g(t) ≥ g_1(-t)/g_1(t) > 1，得出最终范围 (0, 1]",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "tags": [
+        "解答题",
+        "导数综合",
+        "新定义",
+        "单调性与极值",
+        "分类讨论"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2026-wenzhou-mock-math",
+      "source_kind": "mock",
+      "source_year": 2026,
+      "region": "温州",
+      "id": "MOCK-WZMATH-2026-19",
+      "source": "2026年温州市高三模拟数学第19题",
+      "chapter": "数学思想与建模",
+      "section": "新定义运算·翻译、变换与不变量"
+    }
+  ]
+}

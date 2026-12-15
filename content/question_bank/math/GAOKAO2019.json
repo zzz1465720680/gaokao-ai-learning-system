@@ -1,0 +1,59 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "GAOKAO2019",
+  "module_name": "GAOKAO2019",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-MATH-LN-2019-07",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2019-liaoning-gaokao-math",
+      "source_question": "7",
+      "source_kind": "gaokao",
+      "source": "2019年辽宁省普通高考数学第7题",
+      "source_year": 2019,
+      "region": "辽宁",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "设 $\\alpha, \\beta$ 为两个平面，则 $\\alpha // \\beta$ 的充要条件是（　）",
+      "options": [
+        "$\\alpha$ 内有无数条直线与 $\\beta$ 平行",
+        "$\\alpha$ 内有两条相交直线与 $\\beta$ 平行",
+        "$\\alpha, \\beta$ 平行于同一条直线",
+        "$\\alpha, \\beta$ 垂直于同一平面"
+      ],
+      "answer": "B",
+      "knowledge_id": "MATH-GEO-0005",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "紧扣面面平行的判定定理与性质定理：“若一个平面内有两条相交直线都平行于另一个平面，则这两个平面平行”；同时逆向由面面平行必能推出平面 $\\alpha$ 内任意两条相交直线均平行于 $\\beta$，由此判定充要性。",
+        "pitfall": "注意区分“无数条直线”与“两条相交直线”：平面 $\\alpha$ 内可以有无数条互相平行的直线都平行于 $\\beta$（仅平行于交线），此时 $\\alpha$ 与 $\\beta$ 仍可相交，故 A 仅是必要非充分条件。"
+      },
+      "analysis": [
+        "（A）若 $\\alpha$ 与 $\\beta$ 相交于直线 $l$，则在 $\\alpha$ 内所有与 $l$ 平行的无数条直线都与 $\\beta$ 平行，故“无数条直线平行 $\\beta$”推不出 $\\alpha // \\beta$（必要不充分）。",
+        "（B）若 $\\alpha$ 内有两条相交直线都平行于 $\\beta$，由面面平行判定定理得 $\\alpha // \\beta$；反之若 $\\alpha // \\beta$，则 $\\alpha$ 内任意直线都平行于 $\\beta$，故存在两条相交直线与 $\\beta$ 平行，因此 B 是充要条件。",
+        "（C、D）平行于同一直线或垂直于同一平面的两平面均可能相交，均非充要条件。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

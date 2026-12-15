@@ -1,0 +1,160 @@
+{
+  "files": {
+    "tools/kbdata/writing.py": {
+      "before_sha256": "c8e553c5316d6bc19a55e9f0a84ebdbbb116c3d2a1daa467ac9dc28fc348cef9",
+      "after_sha256": "8a90838643d979c3f495a1cd86d305f5b492eb9c76be0415f28b409bf926f56b",
+      "hunks": [
+        {
+          "before_start": 1139,
+          "before_end": 1139,
+          "after_start": 1139,
+          "after_end": 1143,
+          "before": [],
+          "after": [
+            "\n",
+            "# WRITE-0005 task-led format conventions; original examples retained.\n",
+            "from content.writing_format import amend_author_entries as amend_format_entries\n",
+            "amend_format_entries(ENTRIES)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_kb.py": {
+      "before_sha256": "a4aa0ffb0bf67d35e6c8f343138409aeeb8a7c358387c92854d5132320b2f249",
+      "after_sha256": "aa94dee472f9b5644413adadfefd3977feaca832f379d627c31d7276a3b9c0ab",
+      "hunks": [
+        {
+          "before_start": 109,
+          "before_end": 109,
+          "after_start": 109,
+          "after_end": 111,
+          "before": [],
+          "after": [
+            "    from content.writing_format import carry_revisions as carry_format\n",
+            "    carry_format(entries)\n"
+          ]
+        },
+        {
+          "before_start": 393,
+          "before_end": 393,
+          "after_start": 395,
+          "after_end": 397,
+          "before": [],
+          "after": [
+            "    from content.writing_format import normalize_knowledge_source as normalize_format_source, project_kb as project_format_kb\n",
+            "    data = normalize_format_source(data)\n"
+          ]
+        },
+        {
+          "before_start": 443,
+          "before_end": 443,
+          "after_start": 447,
+          "after_end": 448,
+          "before": [],
+          "after": [
+            "    data = project_format_kb(data, True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_course_content.py": {
+      "before_sha256": "3523217e5c9162beb91346d14fc754809a7a3cf8acd27eee77d130ddca995f85",
+      "after_sha256": "f002973b0df495ce1ea60dd450fb495ca4fefda8e4820b64ddc7af11d17237b0",
+      "hunks": [
+        {
+          "before_start": 26,
+          "before_end": 26,
+          "after_start": 26,
+          "after_end": 27,
+          "before": [],
+          "after": [
+            "from content.writing_format import project_kb as project_format_kb, project_course as project_format_course\n"
+          ]
+        },
+        {
+          "before_start": 80,
+          "before_end": 81,
+          "after_start": 81,
+          "after_end": 82,
+          "before": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(project_logical_course(project_opinion_course(project_relative_course(project_adverbial_course(project_noun_course(project_inversion_course(project_emphasis_course(project_passive_course(project_transitions_course(project_opening_closing_course(project_emotion_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ],
+          "after": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(project_logical_course(project_opinion_course(project_relative_course(project_adverbial_course(project_noun_course(project_inversion_course(project_emphasis_course(project_passive_course(project_transitions_course(project_opening_closing_course(project_emotion_course(project_format_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ]
+        },
+        {
+          "before_start": 105,
+          "before_end": 105,
+          "after_start": 106,
+          "after_end": 107,
+          "before": [],
+          "after": [
+            "    final_kb=project_format_kb(final_kb,True);final_course=project_format_course(final_course,True)\n"
+          ]
+        },
+        {
+          "before_start": 113,
+          "before_end": 114,
+          "after_start": 115,
+          "after_end": 116,
+          "before": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(project_logical_kb(project_opinion_kb(project_relative_kb(project_adverbial_kb(project_noun_kb(project_inversion_kb(project_emphasis_kb(project_passive_kb(project_transitions_kb(project_opening_closing_kb(project_emotion_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ],
+          "after": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(project_logical_kb(project_opinion_kb(project_relative_kb(project_adverbial_kb(project_noun_kb(project_inversion_kb(project_emphasis_kb(project_passive_kb(project_transitions_kb(project_opening_closing_kb(project_emotion_kb(project_format_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ]
+        },
+        {
+          "before_start": 116,
+          "before_end": 117,
+          "after_start": 118,
+          "after_end": 119,
+          "before": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only','--refresh-logical-relations-only','--refresh-opinion-suggestion-only','--refresh-relative-clauses-only','--refresh-adverbial-clauses-only','--refresh-noun-clauses-only','--refresh-inversion-only','--refresh-emphasis-only','--refresh-passive-only','--refresh-transitions-only','--refresh-opening-closing-only','--refresh-emotion-only']):\n"
+          ],
+          "after": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only','--refresh-logical-relations-only','--refresh-opinion-suggestion-only','--refresh-relative-clauses-only','--refresh-adverbial-clauses-only','--refresh-noun-clauses-only','--refresh-inversion-only','--refresh-emphasis-only','--refresh-passive-only','--refresh-transitions-only','--refresh-opening-closing-only','--refresh-emotion-only','--refresh-format-only']):\n"
+          ]
+        },
+        {
+          "before_start": 166,
+          "before_end": 166,
+          "after_start": 168,
+          "after_end": 169,
+          "before": [],
+          "after": [
+            "    final_kb=project_format_kb(final_kb,True)\n"
+          ]
+        },
+        {
+          "before_start": 262,
+          "before_end": 262,
+          "after_start": 265,
+          "after_end": 266,
+          "before": [],
+          "after": [
+            "    data=project_format_course(data,True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_teaching_guides.py": {
+      "before_sha256": "da096e38b3c91299b62e60d800562f84998fbd3a09c7eac58d8317f118548052",
+      "after_sha256": "fdfac16a5e178db9ad3eacbe4bfb8e0fb56719cb1a5769b66b83f83ddee4bb4a",
+      "hunks": [
+        {
+          "before_start": 135,
+          "before_end": 135,
+          "after_start": 135,
+          "after_end": 137,
+          "before": [],
+          "after": [
+            "    from content.writing_format import project_teaching as project_format_teaching\n",
+            "    english=project_format_teaching(english,True)\n"
+          ]
+        }
+      ]
+    }
+  }
+}

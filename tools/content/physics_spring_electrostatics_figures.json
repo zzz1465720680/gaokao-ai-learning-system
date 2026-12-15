@@ -1,0 +1,417 @@
+{
+  "version": "physics-spring-electrostatics-five-20261006-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0046",
+    "PHY-EM-0001",
+    "PHY-EM-0002",
+    "PHY-EM-0003",
+    "PHY-EM-0004"
+  ],
+  "new_knowledge_ids": [],
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0046",
+      "index": 0,
+      "problem": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+      "given": "m46-e1-given",
+      "solution": "m46-e1-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0046",
+      "index": 1,
+      "problem": "【原创训练题】相同模型中两块初速度都为$u$且弹簧原长，会自行压缩吗？",
+      "given": "m46-e2-given",
+      "solution": "m46-e2-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0001",
+      "index": 0,
+      "problem": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+      "given": "em01-e1-given",
+      "solution": "em01-e1-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0001",
+      "index": 1,
+      "problem": "【原创训练题】物体得到$5\\times10^{10}$个电子，净电荷变化多少？",
+      "given": "em01-e2-given",
+      "solution": "em01-e2-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0002",
+      "index": 0,
+      "problem": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+      "given": "em02-e1-given",
+      "solution": "em02-e1-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0002",
+      "index": 1,
+      "problem": "【原创训练题】两电荷量都加倍、距离也加倍，力大小变为几倍？",
+      "given": "em02-e2-given",
+      "solution": "em02-e2-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0003",
+      "index": 0,
+      "problem": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+      "given": "em03-e1-given",
+      "solution": "em03-e1-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0003",
+      "index": 1,
+      "problem": "【原创训练题】某点场强向右$200\\,\\mathrm{N/C}$，放入$-3\\,\\mu\\mathrm C$电荷，电场力如何？",
+      "given": "em03-e2-given",
+      "solution": "em03-e2-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0004",
+      "index": 0,
+      "problem": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+      "given": "em04-e1-given",
+      "solution": "em04-e1-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    },
+    {
+      "knowledge_id": "PHY-EM-0004",
+      "index": 1,
+      "problem": "【原创训练题】等量异号点电荷连线中点，场强为零吗？",
+      "given": "em04-e2-given",
+      "solution": "em04-e2-solution",
+      "reason": "Given contains only original conditions; solution groups and exact stage fallback follow a successful durable contact."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0046-practice",
+      "prompt": "相同模型中两块初速度都为$u$且弹簧原长，会自行压缩吗？",
+      "context": "光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+      "given": "m46-e2-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-MECH-0046-check",
+      "prompt": "最大形变时能否说两物体加速度相同？",
+      "context": "光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+      "given": "m46-e1-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0001-practice",
+      "prompt": "物体得到$5\\times10^{10}$个电子，净电荷变化多少？",
+      "context": "两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+      "given": "em01-e2-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0001-check",
+      "prompt": "两个大小不同的金属球接触后，电荷一定平分吗？",
+      "context": "两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+      "given": "em01-e1-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0002-practice",
+      "prompt": "两电荷量都加倍、距离也加倍，力大小变为几倍？",
+      "context": "真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+      "given": "em02-e2-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0002-check",
+      "prompt": "把库仑公式代入正负电荷后得到负数，能说力的大小为负吗？",
+      "context": "真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+      "given": "em02-e1-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0003-practice",
+      "prompt": "某点场强向右$200\\,\\mathrm{N/C}$，放入$-3\\,\\mu\\mathrm C$电荷，电场力如何？",
+      "context": "两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+      "given": "em03-e2-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0003-check",
+      "prompt": "换用更小试探电荷，$F/q$为何仍可保持不变？",
+      "context": "两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+      "given": "em03-e1-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0004-practice",
+      "prompt": "等量异号点电荷连线中点，场强为零吗？",
+      "context": "正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+      "given": "em04-e2-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    },
+    {
+      "question_id": "PHY-EM-0004-check",
+      "prompt": "从一条带电粒子弯曲轨迹能唯一判断粒子正负吗？",
+      "context": "正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+      "given": "em04-e1-given",
+      "reason": "Preserve standalone prompt and inherited context; given stage only, no answer before its reference saves."
+    }
+  ],
+  "figures": {
+    "m46-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m46-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 弹簧连接双物体与最大压缩（题设）",
+      "description": "【stage-question-1】母题 · 题设 光滑面；两块m；左初速u、右0；原长轻弹簧k m m 光滑面 u 0 原长 k",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m46-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m46-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 弹簧连接双物体与最大压缩（分析与核对）",
+      "description": "【stage-analysis-1】母题 · 分析 最大压缩：共速u/2；整体动能仍为mu²/4 m m 光滑面 u/2 u/2 压缩 x K整体 U弹 各 mu²/4；总量 mu²/2\n【stage-conclusion-1】母题 · 结论 x最大 = u√(m/(2k))；瞬时共速≠共加速度 m m 光滑面 u/2 u/2 压缩 x K整体 U弹 各 mu²/4；总量 mu²/2",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m46-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m46-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 弹簧连接双物体与最大压缩（题设）",
+      "description": "【stage-question-2】训练 · 题设 两块初速同为u；弹簧原长；问是否自行压缩 m m 光滑面 u u 原长",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m46-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m46-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 弹簧连接双物体与最大压缩（分析与核对）",
+      "description": "【stage-analysis-2】训练 · 分析 相对速度0；原长弹力0；无外力差异 m m 光滑面 u u 原长\n【stage-conclusion-2】训练 · 结论 不自行压缩；间距不变，两块共同匀速 m m 光滑面 u u 原长",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em01-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em01-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 电荷、电荷守恒与起电方式（题设）",
+      "description": "【stage-question-1】母题 · 题设 相同孤立球；+6 nC 与 −2 nC；接触再分开 +6 −2 球1 / nC 球2 / nC 接触再分开",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em01-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em01-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 电荷、电荷守恒与起电方式（分析与核对）",
+      "description": "【stage-analysis-1】母题 · 分析 代数总量+4 nC；相同球、对称、无外场才平分 +2 +2 球1 / nC 球2 / nC 电子转移方向\n【stage-conclusion-1】母题 · 结论 各+2 nC；中和是代数抵消，不破坏电荷守恒 +2 +2 球1 / nC 球2 / nC 电子转移方向",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em01-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em01-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 电荷、电荷守恒与起电方式（题设）",
+      "description": "【stage-question-2】训练 · 题设 物体得到5×10¹⁰个电子；求净电荷变化 物体 qᵢ e− e− e− 得到 5×10¹⁰ 个电子；示意符号不按数量绘制",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em01-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em01-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 电荷、电荷守恒与起电方式（分析与核对）",
+      "description": "【stage-analysis-2】训练 · 分析 每个电子−e；Δq = −Ne；只求变化非末电荷 物体 qᵢ e− e− e− 得到 5×10¹⁰ 个电子；示意符号不按数量绘制\n【stage-conclusion-2】训练 · 结论 Δq = −8.0 nC；末电荷还需要初电荷 物体 qᵢ e− e− e− 得到 5×10¹⁰ 个电子；示意符号不按数量绘制",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em02-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em02-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 库仑定律与点电荷近似（题设）",
+      "description": "【stage-question-1】母题 · 题设 真空两点电荷；+2 μC、−3 μC；间距0.30 m +2 −3 r = 0.30 m μC μC",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em02-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em02-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 库仑定律与点电荷近似（分析与核对）",
+      "description": "【stage-analysis-1】母题 · 分析 F = k|q₁q₂|/r²；异号相吸；大小非负 +2 −3 r = 0.30 m 等大相吸\n【stage-conclusion-1】母题 · 结论 各受0.60 N、指向对方；作用对象不同 +2 −3 r = 0.30 m 等大相吸",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em02-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em02-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 库仑定律与点电荷近似（题设）",
+      "description": "【stage-question-2】训练 · 题设 两电荷量都加倍，距离也加倍；比较力大小 2q₁ 2q₂ r′ = 2r 比较新旧力大小",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em02-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em02-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 库仑定律与点电荷近似（分析与核对）",
+      "description": "【stage-analysis-2】训练 · 分析 电荷乘积4倍，距离平方4倍；比值4/4 2q₁ 2q₂ r′ = 2r 比较新旧力大小\n【stage-conclusion-2】训练 · 结论 力大小不变；点电荷模型仍须成立 2q₁ 2q₂ r′ = 2r 比较新旧力大小",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em03-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em03-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 电场强度的定义与叠加（题设）",
+      "description": "【stage-question-1】母题 · 题设 两等量+Q相距2a；中点P；再放小负试探电荷 +Q +Q P a a",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em03-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em03-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 电场强度的定义与叠加（分析与核对）",
+      "description": "【stage-analysis-1】母题 · 分析 单项场等大反向；E合 = kQ/a² − kQ/a² +Q +Q P a a E左 E右\n【stage-conclusion-1】母题 · 结论 E合 = 0；负试探电荷合电场力也0；单项场仍存在 +Q +Q P a a E左 E右",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em03-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em03-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 电场强度的定义与叠加（题设）",
+      "description": "【stage-question-2】训练 · 题设 给定向右场200 N/C；放−3 μC；问电场力 E = 200 N/C 向右 −3μC",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em03-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em03-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 电场强度的定义与叠加（分析与核对）",
+      "description": "【stage-analysis-2】训练 · 分析 Fₓ = qEₓ；负q使受力反向 E = 200 N/C 向右 −3μC F 向左\n【stage-conclusion-2】训练 · 结论 力大小6.0×10⁻⁴ N、向左；原场方向不变 E = 200 N/C 向右 −3μC F 向左",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "em04-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-em04-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 电场线、等量电荷场与轨迹辨析（题设）",
+      "description": "【stage-question-1】母题 · 题设 正粒子，仅电场力；轨迹向上凹，E竖直 P / q>0 v 切线 E竖直，方向待判",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "em04-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em04-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 电场线、等量电荷场与轨迹辨析（分析与核对）",
+      "description": "【stage-analysis-1】母题 · 分析 凹侧给向上法向加速度；q>0时力与E同向 P / q>0 v 切线 E ↑ 法向分量向凹侧\n【stage-conclusion-1】母题 · 结论 E竖直向上；轨迹切线给v，不能求E数值 P / q>0 v 切线 E ↑ 法向分量向凹侧",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "em04-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-em04-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 电场线、等量电荷场与轨迹辨析（题设）",
+      "description": "【stage-question-2】训练 · 题设 等量异号点电荷；连线中点P；求合场 +Q −Q P a a",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "em04-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-em04-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 电场线、等量电荷场与轨迹辨析（分析与核对）",
+      "description": "【stage-analysis-2】训练 · 分析 两项都由正指负，等大同向相加 +Q −Q P a a E+ E−\n【stage-conclusion-2】训练 · 结论 E合 = 2kQ/a²，非零；方向由正指负 +Q −Q P a a E+ E−",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "files": {
+    "js/core/subjects.js": {
+      "before_sha256": "4ea85240ffe607f8f3410a543f348d3046178301c55e5c1f94858e8ef8b945f6",
+      "after_sha256": "e26139dbf3ea8afd4eb6e8bbbad291ac0de0604fc4256cde2403a23d109434b2",
+      "hunks": [
+        {
+          "after_start": 245,
+          "after_end": 246,
+          "before": [],
+          "after": [
+            "    function guideUsesScopedReferences(id) { return sid === 'chemistry' && /^CHEM-ORGC-00(?:1[3-9]|20)$/.test(id) && !!guide(id); }\n"
+          ]
+        },
+        {
+          "after_start": 249,
+          "after_end": 250,
+          "before": [],
+          "after": [
+            "      if (guideUsesScopedReferences(id) && (!Object.prototype.hasOwnProperty.call(g, 'concept_review_question_ids') || !Object.prototype.hasOwnProperty.call(g, 'example_review_question_ids') || !g.diagram || !Object.prototype.hasOwnProperty.call(g.diagram, 'review_question_ids'))) return false;\n"
+          ]
+        },
+        {
+          "after_start": 254,
+          "after_end": 256,
+          "before": [],
+          "after": [
+            "      if (Object.prototype.hasOwnProperty.call(g, 'concept_review_question_ids') && (!g.diagram || !Object.prototype.hasOwnProperty.call(g.diagram, 'review_question_ids'))) return false;\n",
+            "      if (Object.prototype.hasOwnProperty.call(g, 'concept_review_question_ids') && (!rowValid(g.concept_review_question_ids) || g.concept_review_question_ids.some(function (qid) { return guideQuestions(id).indexOf(qid) < 0; }))) return false;\n"
+          ]
+        },
+        {
+          "after_start": 329,
+          "after_end": 341,
+          "before": [],
+          "after": [
+            "    function guideRegionQuestions(id, region) {\n",
+            "      var g = guide(id);\n",
+            "      if (!g || ['concept', 'diagram'].indexOf(region) < 0) return [];\n",
+            "      var row = region === 'concept' ? g.concept_review_question_ids : g.diagram && g.diagram.review_question_ids;\n",
+            "      return Array.isArray(row) ? row.slice() : [];\n",
+            "    }\n",
+            "    function exposeGuideRegion(id, region, round) {\n",
+            "      var g = guide(id);\n",
+            "      if (!g || !guideUsesScopedReferences(id) || !validGuideReferences(id) || ['concept', 'diagram'].indexOf(region) < 0) return { ok: false, reason: '展示区域的原题关联无效。' };\n",
+            "      var material = region === 'concept' ? {scope: g.scope, recap: g.recap, pitfalls: g.pitfalls, concept_review: g.concept_review} : g.diagram;\n",
+            "      return recordReference(id, guideRegionQuestions(id, region), 'guide-' + region + ':' + id, round, {region: region, material: material}, true);\n",
+            "    }\n"
+          ]
+        },
+        {
+          "after_start": 353,
+          "after_end": 354,
+          "before": [
+            "      setDraft: setDraft, setReflection: setReflection, examples: examples, exampleQuestions: exampleQuestions, guideQuestions: guideQuestions, guideNeedsReference: function (id) { return !!guide(id) && (!validGuideReferences(id) || guideQuestions(id).length > 0); }, expose: expose, exposeExample: exposeExample, exposeGuide: exposeGuide,\n"
+          ],
+          "after": [
+            "      setDraft: setDraft, setReflection: setReflection, examples: examples, exampleQuestions: exampleQuestions, guideQuestions: guideQuestions, guideNeedsReference: function (id) { return !!guide(id) && (!validGuideReferences(id) || guideQuestions(id).length > 0); }, expose: expose, exposeExample: exposeExample, exposeGuide: exposeGuide, guideUsesScopedReferences: guideUsesScopedReferences, guideRegionQuestions: guideRegionQuestions, exposeGuideRegion: exposeGuideRegion,\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-physics.js": {
+      "before_sha256": "f69749fa7cf2e35ad20f346284834b28a5ba40135ed00f2a677d8564bd139098",
+      "after_sha256": "f3db081c969d5119ecbeb686e15b04ad96fbbc3369c6cfb710142ef1c79ff323",
+      "hunks": [
+        {
+          "after_start": 123,
+          "after_end": 137,
+          "before": [
+            "    var declaredReview = api.guideNeedsReference(id), support = g ? h('div.science-deep-support', [\n"
+          ],
+          "after": [
+            "    var declaredReview = api.guideNeedsReference(id), support;\n",
+            "    if (g && api.guideUsesScopedReferences(id)) {\n",
+            "      var scopedSignature = JSON.stringify(g);\n",
+            "      function regionCurrent() { return current() && JSON.stringify((global.SCIENCE_GUIDES.guides || {})[id]) === scopedSignature; }\n",
+            "      function scopedPanel(region, label, content) {\n",
+            "        return reference(api, id, round, api.guideRegionQuestions(id, region), 'guide-' + region + ':' + id, label, content,\n",
+            "          regionCurrent, function () { return api.exposeGuideRegion(id, region, round); });\n",
+            "      }\n",
+            "      support = h('div.science-deep-support', [\n",
+            "        scopedPanel('concept', '展开深讲概念与条件', h('div.science-scope', [h('h3', {text: '这次深讲的范围'}), goalList(g.scope || []), goalList(g.recap || []), h('h3', {text: '深讲易错点'}), goalList(g.pitfalls || [])])),\n",
+            "        scopedPanel('diagram', '展开图解与完整文字说明', global.TeachingUI && g.diagram ? TeachingUI.diagram(g.diagram) : null)\n",
+            "      ]);\n",
+            "    } else {\n",
+            "    support = g ? h('div.science-deep-support', [\n"
+          ]
+        },
+        {
+          "after_start": 144,
+          "after_end": 145,
+          "before": [],
+          "after": [
+            "    }\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/teaching-diagrams.js": {
+      "before_sha256": "beb91a15013cb94dca081aa0f8c453dc656103c0581ab8ab1f7f0b8da473532a",
+      "after_sha256": "35d4b04a9dd338fb6e422788b6bf1e253249b6498416be70a07dab5033ba1da3",
+      "hunks": [
+        {
+          "after_start": 602,
+          "after_end": 622,
+          "before": [
+            "  global.TeachingDiagrams={render:function(v){if(!v)return null;if(v.kind==='organic-structure-evidence')return organicStructureEvidence(v);if(v.kind==='ester-hydrolysis-structure')return esterHydrolysisStructure(v);if(v.kind==='sequence-discrete-representations')return sequenceDiscreteRepresentations(v);if(v.kind==='spring-force-length')return springForceLength(v);if(v.kind==='weighted-geometric-cancellation')return weightedGeometricCancellation(v);if(v.kind==='finite-geometric-cancellation')return finiteGeometricCancellation(v);if(v.kind==='solution-preparation-ledger')return solutionPreparationLedger(v);if(v.kind==='biology-experimental-units')return biologyExperimentalUnits(v);if(v.kind==='sensor-divider-control')return sensorDividerControl(v);if(v.kind==='relative-future-timeline')return relativeFutureTimeline(v);if(v.kind==='bisection-workflow')return bisectionWorkflow(v);if(v.kind==='set-venn-regions')return setVennRegions(v);if(v.kind==='nucleic-chemical-connections')return nucleicChemicalConnections(v);if(v.kind==='conic-line-intersections')return conicIntersections(v);if(v.kind==='linkage-phase-products')return linkagePhaseProducts(v);return null;}};\n"
+          ],
+          "after": [
+            "  // Begin fixed reviewed organic-functional SVG registry; never render caller URLs or markup.\n",
+            "  function organicFunctionalReactions(v){\n",
+            "    var registry= {\n",
+            "      'CHEM-ORGC-0013':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0013.svg',height:1602,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0014':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0014.svg',height:1510,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0015':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0015.svg',height:2052,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0016':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0016.svg',height:2039,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0017':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0017.svg',height:2388,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0018':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0018.svg',height:1664,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0019':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0019.svg',height:2049,alt:'官能团反应条件与守恒图，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0020':{asset:'assets/diagrams/organic-functional-reactions-CHEM-ORGC-0020.svg',height:1501,alt:'官能团反应条件与守恒图，完整文字说明见正文。'}\n",
+            "    };\n",
+            "    if(v.source!=='fixed-collaborator-organic-functional-reactions' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;\n",
+            "    var item=registry[v.knowledge_id];\n",
+            "    if(v.asset!==item.asset)return null;\n",
+            "    var img=h('img',{src:item.asset,alt:item.alt,width:400,height:item.height,style:{width:'400px',minWidth:'400px',maxWidth:'none',height:'auto',display:'block'}});\n",
+            "    return h('div.organic-functional-reactions',[h('p.hint',{text:'结构图保持400像素宽；窄屏可在图内左右滑动。图片无法加载时，完整条件、原子账、计算与证据边界仍可从正文阅读。'}),h('div',{role:'region',tabindex:0,'aria-label':'有机结构与证据链图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);\n",
+            "  }\n",
+            "  // End fixed reviewed organic-functional SVG registry.\n",
+            "  global.TeachingDiagrams={render:function(v){if(!v)return null;if(v.kind==='organic-functional-reactions')return organicFunctionalReactions(v);if(v.kind==='organic-structure-evidence')return organicStructureEvidence(v);if(v.kind==='ester-hydrolysis-structure')return esterHydrolysisStructure(v);if(v.kind==='sequence-discrete-representations')return sequenceDiscreteRepresentations(v);if(v.kind==='spring-force-length')return springForceLength(v);if(v.kind==='weighted-geometric-cancellation')return weightedGeometricCancellation(v);if(v.kind==='finite-geometric-cancellation')return finiteGeometricCancellation(v);if(v.kind==='solution-preparation-ledger')return solutionPreparationLedger(v);if(v.kind==='biology-experimental-units')return biologyExperimentalUnits(v);if(v.kind==='sensor-divider-control')return sensorDividerControl(v);if(v.kind==='relative-future-timeline')return relativeFutureTimeline(v);if(v.kind==='bisection-workflow')return bisectionWorkflow(v);if(v.kind==='set-venn-regions')return setVennRegions(v);if(v.kind==='nucleic-chemical-connections')return nucleicChemicalConnections(v);if(v.kind==='conic-line-intersections')return conicIntersections(v);if(v.kind==='linkage-phase-products')return linkagePhaseProducts(v);return null;}};\n"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1145 @@
+{
+  "author_head": "fee2849f6994e6f210ab2582ef474fa082cc1ad7",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": []
+  },
+  "lessons": {
+    "CHEM-STRC-0014": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0014-APPLY-1",
+            "CHEM-STRC-0014-APPLY-2",
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "CO₂两条等价C—O键极性等大反向，合量为零，整体非极性；SO₂两条S—O键极性呈夹角，横向分量抵消但沿角平分线的分量同向，整体有极性。简单键偶极模型需结合整体电子分布。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "CCl₄四个等价C—Cl键沿正四面体方向排列，向量相加为零，非极性。CHCl₃仍近四面体，但一个Cl换为H，不再有四个等价键，通常有净偶极。不能仅凭近四面体三个字判非极性。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/concepts/2/body",
+              "excerpt": "CO₂两条等价C—O键极性等大反向",
+              "reason": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/concepts/1/body",
+              "excerpt": "CO₂中心C为两成键域、零孤对，线形",
+              "reason": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "CO₂线形抵消，SO₂折线保留合量。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "CCl₄四个等价键抵消；CHCl₃取代不等价。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/recap/0",
+              "excerpt": "CO₂线形抵消",
+              "reason": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "CO₂线形",
+              "reason": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0014-APPLY-1",
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "CO₂非极性；SO₂极性，先核构型再合成键偶极。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/examples/0/steps/2",
+              "excerpt": "两C—O键等价、极性箭头等大反向",
+              "reason": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/examples/0/steps/1",
+              "excerpt": "CO₂中心C有两成键域、无孤对，为线形",
+              "reason": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0014-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不能；CCl₄非极性，CHCl₃通常极性。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0014-APPLY-1",
+            "CHEM-STRC-0014-APPLY-2",
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "CO₂非极性；SO₂有极性",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "CCl₄非极性；CHCl₃通常有极性",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "等大反向，合量0",
+              "reason": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "CO₂线形",
+              "reason": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：CO₂非极性，SO₂极性；指单个分子而非取向平均。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：不能都判非极性；CCl₄非极性，CHCl₃极性。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "两C—O键等价、极性箭头等大反向",
+              "reason": "跨课完整答案：给出CO₂虽然有键极性但向量抵消、整体非极性的答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "CO₂中心C有两成键域、无孤对，为线形",
+              "reason": "partial-answer：给出CO₂的域数/构型或线形子结果；没有水的四域与折线完整对照。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0015": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0015-APPLY-1",
+            "CHEM-STRC-0015-APPLY-2",
+            "CHEM-STRC-0016-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "乙醇CH₃CH₂OH有O—H供氢位和O受体，可相互形成分子间氢键。二甲醚CH₃OCH₃有O受体，却没有常见N/O/F连H供体，不按乙醇方式自成同类网络；它仍可接受水的O—H氢键。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "比较沸点应同压并确认物质在该条件下可稳定汽化。内成氢键不必比不能内成氢键的异构体沸点高；需结合分子间作用、形状和数据。题目未指定分子，不能编一个确定沸点次序。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "可相互形成分子间氢键",
+              "reason": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "乙醇兼供受体；二甲醚为受体，能与水氢键。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "分子内成氢键不保证沸点更高。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "乙醇兼供受体",
+              "reason": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0015-APPLY-1",
+            "CHEM-STRC-0016-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "乙醇可自成常见分子间氢键；二甲醚无相应供体，但可接受水的氢键。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/examples/0/steps/1",
+              "excerpt": "一分子的O—H可与另一分子O相联系",
+              "reason": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不一定；内氢键可能减少分子间联系，尚需结构和数据。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0015-APPLY-1",
+            "CHEM-STRC-0015-APPLY-2",
+            "CHEM-STRC-0016-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "乙醇可自成网络；醚缺常见供氢位",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "沸点不一定更高",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "两乙醇之间点线为氢键",
+              "reason": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：乙醇有常见自成氢键网络能力；二甲醚只有此处的受体角色。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：不一定更高；不能由氢键一词直接排沸点。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "一分子的O—H可与另一分子O相联系",
+              "reason": "partial-answer：揭示乙醇可形成分子间氢键，是与烃跨类别比较的关键一侧；未给目标题完整比较过程。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0016": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0016-APPLY-1",
+            "CHEM-STRC-0016-APPLY-2",
+            "CHEM-STRC-0015-APPLY-1",
+            "CHEM-STRC-0021-APPLY-2",
+            "CHEM-STRC-0021-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0021",
+              "scope": "partial-answer",
+              "detail": "partial-answer：说明分子晶体熔化还看堆积，否定仅凭分子内共价键的单因素排序，未给具体材料次序。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0021",
+              "scope": "partial-answer",
+              "detail": "partial-answer：普通不分解相变保留分子的模型线索；没有干冰分子数与氧气误算的具体结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "乙醇除色散、偶极作用外，还可通过O—H与O形成分子间氢键；通常烃主要考虑色散。乙醇相对分子质量更小，仍不能断言其沸点必更低。未给具体烃及数据，也不能反过来断言乙醇必更高。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "locator": "/concepts/5/body",
+              "excerpt": "常见稀水溶液中，HCl向水转移质子：HCl+H₂O→H₃O⁺+Cl⁻。生成的离子受到水合稳定，水的氧端偏向正离子、氢端偏向负离子；这不等于仅有完整HCl分子靠极性相似混入。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "通过O—H与O形成分子间氢键",
+              "reason": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-2",
+              "locator": "/concepts/2/body",
+              "excerpt": "晶体熔化另受堆积影响",
+              "reason": "partial-answer：说明分子晶体熔化还看堆积，否定仅凭分子内共价键的单因素排序，未给具体材料次序。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-1",
+              "locator": "/concepts/0/body",
+              "excerpt": "保留分子内共价连接",
+              "reason": "partial-answer：普通不分解相变保留分子的模型线索；没有干冰分子数与氧气误算的具体结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "乙醇可氢键，跨物类不只按相对分子质量排沸点。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "HCl入水涉及质子转移和离子水合。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "乙醇可氢键",
+              "reason": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0016-APPLY-1",
+            "CHEM-STRC-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "不能；作用类型、形状与条件不同，缺少具体烃和数据。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/examples/0/steps/1",
+              "excerpt": "乙醇有O—H供体和O受体",
+              "reason": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0016-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不能完整解释；还包含HCl对水的质子转移和离子水合。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0016-APPLY-1",
+            "CHEM-STRC-0016-APPLY-2",
+            "CHEM-STRC-0015-APPLY-1",
+            "CHEM-STRC-0021-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1",
+            "CHEM-STRC-0021-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0015",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0021",
+              "scope": "partial-answer",
+              "detail": "partial-answer：区分普通相变与断分子内键的局部机制；图讲汽化，未直接作分子晶体熔点比较。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：stage5以Oδ−/两个Hδ+绘出折线水分子，揭示水的形状子结果；无四域与CO₂对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0021",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际给普通不分解相变保留分子的机制；未给干冰1mol分子计数或O₂判断。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0016",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "乙醇沸点不必更低",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "质子转移与水合都要考虑",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "色散+偶极+氢键",
+              "reason": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "非拆分子内键",
+              "reason": "partial-answer：区分普通相变与断分子内键的局部机制；图讲汽化，未直接作分子晶体熔点比较。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "Oδ−",
+              "reason": "partial-answer：stage5以Oδ−/两个Hδ+绘出折线水分子，揭示水的形状子结果；无四域与CO₂对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0021-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "普通汽化主要改分子间作用，非拆分子内键。",
+              "reason": "partial-answer：实际给普通不分解相变保留分子的机制；未给干冰1mol分子计数或O₂判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：不能断言乙醇沸点必更低，也不能无数据断言必更高。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0016-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：不完整；此模型解释作用类型，不提供题目未给的定量溶解度。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0015-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "乙醇有O—H供体和O受体",
+              "reason": "partial-answer：给出乙醇的氢键能力/供受体子结果；没给二甲醚及水的完整对照。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0017": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0017-APPLY-1",
+            "CHEM-STRC-0017-APPLY-2",
+            "CHEM-STRC-0012-APPLY-2",
+            "CHEM-STRC-0013-APPLY-2",
+            "CHEM-STRC-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出铵根四个成键连接，是与NH₃孤对构型对照中的铵根侧线索；没有完整四域/零孤对/三角锥解释。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "partial-answer",
+              "detail": "partial-answer：明确氨有孤对，是不能只数三个氢判sp²的关键局部依据；未直接给NH₃杂化结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出配体质子化首步，未给游离配体降低与配合平衡移动完整链。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "题给en=H₂N—CH₂—CH₂—NH₂，两个N均配位且配体中性。[M(en)₃]²⁺含3个en，贡献3×2=6个直接配位N，配位数6。由x+3×0=+2，M氧化数+2。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "[Fe(CN)₆]⁴⁻每个CN⁻形式电荷−1，六个共−6。令Fe氧化数x，则x−6=−4，得x=+2；验算+2−6=−4。配离子净电荷不是中心的氧化数。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "四个N—H键等效",
+              "reason": "partial-answer：给出铵根四个成键连接，是与NH₃孤对构型对照中的铵根侧线索；没有完整四域/零孤对/三角锥解释。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "NH₃向H⁺提供孤对",
+              "reason": "partial-answer：明确氨有孤对，是不能只数三个氢判sp²的关键局部依据；未直接给NH₃杂化结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "NH₃向H⁺提供孤对可形成NH₄⁺",
+              "reason": "partial-answer：给出配体质子化首步，未给游离配体降低与配合平衡移动完整链。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "en：3×2=6配位；中性配体使M为+2。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "铁氰配离子：x−6=−4，Fe为+2。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0017-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "配位数6；M氧化数+2。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "Fe氧化数+2，验算+2+6×(−1)=−4。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0017-APPLY-1",
+            "CHEM-STRC-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0017",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "配位数6",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "Fe氧化数+2",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：配位数6，金属氧化数+2；计数不额外确定所有几何细节。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0017-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：Fe为+2，不是−4；不得混同氧化数与配离子电荷。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0018": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0018-APPLY-1",
+            "CHEM-STRC-0018-APPLY-2",
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-STRC-0012-APPLY-2",
+            "CHEM-STRC-0013-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出AgCl自由离子积与饱和平衡条件；未代入目标数值算1.8×10⁻⁸。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "locator": "/concepts/1/body",
+              "excerpt": "每1mol指定银氨配合物结合2mol NH₃。形成0.010mol该配合物，就有2×0.010=0.020mol氨处于结合态。单位是mol，不是mol/L；没有体积不能换算浓度。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "NH₃+H₃O⁺⇌NH₄⁺+H₂O；酸促使游离NH₃质子化，减少可提供孤对的配体。在其他条件允许时，原配合平衡向解离移动，配合物可能减少；不能推广为酸对所有配体效果相同。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "若达到有固体剩余的饱和平衡才有Q=Ksp",
+              "reason": "partial-answer：给出AgCl自由离子积与饱和平衡条件；未代入目标数值算1.8×10⁻⁸。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "减少可提供孤对的配体",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "减少可提供孤对的配体",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "2×0.010mol=0.020mol仅为已结合氨。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "酸耗NH₃可能促解离；沉淀条件另核。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0018-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "至少结合0.020mol NH₃；不等于实际总投料足够。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0018-APPLY-2",
+            "CHEM-STRC-0012-APPLY-2",
+            "CHEM-STRC-0013-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "酸将NH₃质子化而减少游离配体，可促解离；沉淀需另验Q与Ksp。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/examples/1/steps/0",
+              "excerpt": "氨用N孤对与中心配位",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/examples/1/steps/0",
+              "excerpt": "氨用N孤对与中心配位",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0018-APPLY-1",
+            "CHEM-STRC-0018-APPLY-2",
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-STRC-0012-APPLY-2",
+            "CHEM-STRC-0013-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "partial-answer：展示自由Ag⁺和Cl⁻离子积形式这一计算线索；未给有固体饱和平衡等式或目标数值。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "core-answer",
+              "detail": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "至少结合0.020mol NH₃",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "质子化可促解离",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "Q=[Ag⁺][Cl⁻]",
+              "reason": "partial-answer：展示自由Ag⁺和Cl⁻离子积形式这一计算线索；未给有固体饱和平衡等式或目标数值。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：至少结合0.020mol NH₃；不能当作足够的操作投料或浓度。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "结论：加酸可能经配体质子化减少氨配合物，不能一概推出沉淀。",
+              "reason": "本区域展示本题结论或实际关键推导，记答案接触，不能据此判断独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "氨用N孤对与中心配位",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "氨用N孤对与中心配位",
+              "reason": "partial-answer：实际揭示NH₃存在可供配位孤对，是构型/杂化题的关键局部依据；未给NH₄⁺完整对照或sp³结论。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

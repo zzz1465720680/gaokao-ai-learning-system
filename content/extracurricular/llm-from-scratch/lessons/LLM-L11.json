@@ -1,0 +1,155 @@
+{
+  "id": "LLM-L11",
+  "course_id": "llm-from-scratch",
+  "order": 11,
+  "part_id": "part-5",
+  "part_title": "番外篇 · 前沿深潜：循环大模型与安全大考",
+  "title": "当思考躲进潜空间：循环大模型与“神经语”之争",
+  "subtitle": "把几十层网络折起来跑两遍，为什么反而更省显存、吐字更少？",
+  "estimated_minutes": 15,
+  "tags": ["循环深度", "神经语 Neuralese", "三段式循环", "深度-Token权衡", "权重共享"],
+  "lead": "在前十课里，我们沿着一条经典的时间线，看完了大语言模型如何从一片随机数成长为能写代码、会查书、能调工具的真实伙伴。可就在 2026 年下半年，前沿 AI 实验室掀起了一场足以改写整栋 Transformer 摩天大楼盖法的新浪潮——**循环深度（Recurrent-Depth Looping）**。先是业内传出 OpenAI、DeepMind 等顶尖实验室转向“神经语（Neuralese）”引发安全圈轩然大波；十周后，Z.AI 开源了拥有 **7530 亿参数**、展开高达 **106 层**的 **GLM 5.4**——迄今为止公开发布的最大规模开源权重循环模型。这一篇番外三部曲，我们将借助 Baseten 研究员 ali 耗时近一个月的一线解剖与实测数据，推开新一代架构的大门。先从最根本的问题聊起：把同样的网络层折起来跑两遍，究竟凭什么既更聪明、又更省算力？",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、从“神经语”舆论风暴说起：为什么业界既兴奋又警觉？",
+      "paragraphs": [
+        "还记得我们在第 7 课讲过的强化学习推理模型（RLVR）吗？像早期的推理模型那样，当你抛给它一道复杂的物理压轴题或代码调试任务，它会在正式作答之前，把自己的思考一步步用人类文字写进一道长长的**思维链（Chain of Thought，CoT）**里：“让我先列受力方程……等等，刚才摩擦力方向设反了，重新来一遍……”对人类来说，这套“把草稿纸摊开写”的做法有个极大的安全红利：只要读一遍它的思考草稿，安全研究员就能大致看清它是在认真解题，还是在钻空子作弊。",
+        "可就在 2026 年夏天，科技媒体《The Information》曝出一条震动行业的消息：多家前沿实验室（包括 OpenAI 传闻中的 Astra 以及 DeepMind 的新一代探索）已经开始转向**循环深度（recurrent-depth looping）**架构。这类模型不再被迫把每一步念头都翻译成英文或中文单词吐出来，而是允许信号在神经网络内部的高维**潜在空间（latent space）**——也就是一串串人类根本看不懂的隐藏状态向量（hidden-state vectors）里——反复推演多轮，最后直接吐出精炼的答案。安全研究者给这种只在向量世界里流转的“内部暗语”起了个颇具科幻色彩的名字：**神经语（Neuralese）**。",
+        "消息一出，AI 安全社区瞬间炸开了锅。不少人援引此前备受讨论的思想实验《AI 2027》，感叹原本设想在 2027 年才会出现的“模型失去可读思维链”竟提前一年照进现实——如果模型学会在没人能读懂的向量空间里密谋欺骗或权力寻求，我们原本就薄弱的可解释性防线岂不是雪上加霜？但也有研究者（如 OpenAI 的 Joshua Achiam）提出冷峻的另一面：寄希望于“模型永远乖乖用人类语言写下全部内心独白”本来就是一条过于脆弱的防线；而 OpenAI 首席科学家 Jakub Pachocki 也公开回应，强调不愿掀起走向“不可监控”的军备竞赛，并称相关架构只把计算图深度大约加深了两倍。",
+        "就在争论最激烈之际，十周后的 2026 年底，**Z.AI 正式开源了 GLM 5.4**——一个 **753B（7530 亿）参数**、实际只需存储 **78 层物理权重**、推理时却展开为 **106 层有效深度**（比前代 GLM 5.3 深了 35%）的开源循环模型。这意味着，全世界的工程师第一次不必隔着黑箱盲猜，而是可以把一头真正的超大规模循环巨兽请上实验台，逐层解剖它的架构巧思、显存账本与安全底线。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "这场争论背后真正的张力：效率引力 vs 可解释性赛跑",
+        "body": "在《可解释性的紧迫性》一文中，Anthropic CEO Dario Amodei 将当下形容为一场“可解释性”与“模型智能”的赛跑。循环架构之所以让安全界神经紧绷，正是因为它在工程与经济账上太诱人了——哪怕实验室心里有顾虑，硬件显存与推理成本的物理引力也会推着整个行业向前奔跑。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、八年演进路线：从“整栋楼重跑”到“前奏—循环—尾声”",
+      "paragraphs": [
+        "如果我们把时间拨回第 3 课介绍的 Transformer 摩天大楼，你会发现传统大模型盖楼的逻辑非常耿直：想要更强的推理能力，就一层一层往上硬摞新楼层——从 32 层摞到 64 层、80 层、120 层，每一层都有一套独立花钱买来的参数权重。信号从 1 楼坐电梯一路直达顶楼，每一层只经过一次，绝不回头。",
+        "其实早在 2018 年，就有研究者觉得这种“直梯模式”丢掉了一件宝贵的东西。过去的老架构 RNN（循环神经网络）虽然难并行，却天然拥有一种**“迭代计算”的归纳偏置**——就像人类解数独，扫一眼填不出来没关系，拿刚才填好的局部结果再扫第二遍、第三遍，思路便越磨越亮。于是 2018 年诞生了首个严肃尝试 **Universal Transformer**：它把单个 Transformer 层反复套在自己头上循环运行。随后 2019 年的深度平衡模型（DEQ）甚至试图让隐状态一直迭代到数学不动点 $z^* = f(z^*)$，2025 至 2026 年的 **Ouro** 与 **Nanbeige** 则进一步演化为“把一整块多层 Transformer 打包起来循环跑多轮”。",
+        "然而，实战经验很快暴露了“整栋楼从头到尾一起循环”的硬伤：在任何一座 Transformer 摩天大楼里，最底下的几层（好比大厦一楼的前台接待与翻译官）专职把刚进门的 Token 编号**编码**成适合内部思考的高维特征；最顶上的几层（好比顶楼的排版印刷室）则专职把抽象思考结果**解码**回十万词表的概率分布。让前台和印刷室也跟着核心大脑一遍遍返工，纯粹是浪费算力、甚至会扰乱表征。",
+        "于是，真正优雅的现代范式水到渠成——先由 **Huginn** 提出，随后被 **Inkling 2 Mini** 与 **GLM 5.4** 沿用并推向极致。它把整座大楼清晰地拆成了像交响乐章一样的三段式结构：**前奏层（Prelude）**只跑一遍，负责把输入 Token 编码为高维工作表征；**循环块（Recurrent Block / Loop）**作为核心思考引擎，拿着同一套权重反复打磨这份表征；**尾声层（Coda）**同样只跑一遍，负责把磨好的隐状态整理成型，交给最后的语言模型头（LM Head）吐出下一个词。"
+      ],
+      "figures": [
+        {
+          "src": "assets/extracurricular/glm54/glm54-loop-evolution.webp",
+          "title": "循环模型完整演进史（2018–2026）",
+          "caption": "从 2018 年 Universal Transformer 与 2019 年 DEQ，经 2025–2026 年 Ouro、Nanbeige 与 Inkling 2 Mini，一路演进至 2026 年 12 月开源的 753B 参数 GLM 5.4。",
+          "alt": "循环模型完整演进史时间线图",
+          "after_paragraph": 1
+        },
+        {
+          "src": "assets/extracurricular/glm54/glm54-prelude-loop-coda.webp",
+          "title": "三段式循环架构典范（Inkling 2 Mini）",
+          "caption": "6 层前奏编码 + 同一份 12 层循环体连续运行 3 次 + 6 层尾声解码，避免让编解码端跟着核心推理层重复返工。",
+          "alt": "Inkling 2 Mini 前奏层、循环体、尾声层三段式结构图",
+          "after_paragraph": 3
+        }
+      ],
+      "table": {
+        "title": "传统堆叠模型 vs 早期整块循环 vs 现代三段式循环架构对比",
+        "headers": ["架构范式", "代表模型", "编解码层是否重复运行", "显存与深度特点"],
+        "rows": [
+          ["传统非循环堆叠", "GPT-4 / GLM 5.3 等", "否（每层仅过 1 次）", "加深必须同步增权重、增 KV Cache，显存开销线性飙升"],
+          ["早期整块循环", "Universal Transformer / Ouro / Nanbeige", "是（全层或整段反复跑）", "省下了权重显存，但首尾编解码层被迫跟着返工，效率欠佳"],
+          ["现代三段式循环", "Huginn / Inkling 2 / GLM 5.4", "否（前奏/尾声各跑 1 次）", "仅循环核心思考主干，兼顾表征分工清晰与高性价比深度扩展"]
+        ]
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、为什么“更深”比“多写字”更高效？失忆作家与 6144 维带宽",
+      "paragraphs": [
+        "看到这里你可能会问一个直击灵魂的问题：既然我们早就有了思维链（CoT），让模型在草稿纸上多写几百个字慢慢想不就行了吗，干嘛非要执着于把模型做“深”？答案藏在当今自回归大语言模型一个非常反直觉的物理瓶颈里——**单 Token 坍缩瓶颈**。",
+        "在第 2 课与第 3 课里我们知道，每当模型准备吐出下一个词，信号穿过整栋大楼抵达顶楼时，模型手里其实攥着一个信息密度高得惊人的**隐藏状态向量**——在 GLM 5.4 中，它是由 **6,144 个实数**组成的高维坐标。那一瞬间，这 6,144 个数字可以同时装着一幅细腻而尚未定型的完整画面：“一辆红色的旧轿车，左后轮爆胎了，车里坐着两位筋疲力尽的乘客”。可紧接着，冷酷的 LM Head 必须把这整整 6,144 维的丰盈思绪，硬生生挤压坍缩成**孤零零的一个单词**（比如“轿车”），然后把其余所有没落到纸面上的细腻念头统统丢掉！下一步预测时，它只能重新从那个孤单的词出发（尽管常规 Transformer 的 KV Cache 帮它记住了前面写下的整篇草稿，但未落笔的隐层思绪确实断档了）。",
+        "原作者 ali 打了个绝妙的比方：这就像你请一位作家写长篇小说，但每写完一页就敲一下他的脑袋让他瞬间失忆，再让他把前面写好的书稿从头读一遍才能动笔写下一页。他最终依然能把书写完，因为纸上的白纸黑字承载了不少上下文；但凡脑海里那些只可意会、还没来得及写进纸里的伏笔和直觉，每翻一页就被清零一次。",
+        "让我们看一道极简的小题来感受“浅层多吐字”和“深层内部推”的差别。如果一个玩具级的浅层模型层数不够深，它无法在单次前向传播里一步想通“企鹅是鸟类，鸟类会下蛋”，就必须老老实实地把中间每一步都吐成字：`企鹅` → `是` → `鸟类` → `所以` → `是的`——足足跑 5 次完整前向传播，每一步只向前传递一个单词的信息量。而一个更深的模型（正如 Anthropic 曾在 Claude 内部追踪到的：面对“达拉斯所在州的首府”，隐层会先点亮“德克萨斯”，再直接点亮“奥斯汀”），可以在单次前向传播的层间传递中，直接用 6,144 维向量把“企鹅是鸟类”这种英语里根本没有单个词能表达的复合概念一气呵成算完，最后只用 1 个 Token 干脆利落地回答：`是的`。",
+        "纯粹从信息带宽来看，强迫一个拥有 6,144 维思维带宽的大脑，每思考半步就必须通过“人类自然语言单词”这根极细的吸管把想法吐出来再吸回去，简直是一种荒谬的效率限制——只不过，它是人类能看懂模型心思的必要代价。而在 GLM 5.4 的真实基准测试中，这种“把浅层废话压缩进深层思考”的红利立竿见影：相比前代非循环的 GLM 5.3（平均每题吐出 **19,571 个 Token**），更深的 GLM 5.4 平均只需 **7,865 个 Token** 就能给出更优答案，输出长度直接砍掉了约 **60%**（降至原来的 **0.4 倍**）！"
+      ],
+      "quote_block": {
+        "label": "对照案例 · “企鹅会下蛋吗？”的两种思考路径",
+        "lines": [
+          "问题：企鹅会下蛋吗？",
+          "浅层模型（外化思维链）：必须逐词吐出「企鹅」→「是」→「鸟类」→「所以」→「是的」（消耗 5 次前向传播）",
+          "深层模型（潜空间压缩）：在 6,144 维隐藏状态向量内部一气呵成完成“企鹅→鸟类→下蛋”两跳推理，仅吐出 1 个 Token「是的」"
+        ],
+        "after_paragraph": 3
+      },
+      "figures": [
+        {
+          "src": "assets/extracurricular/glm54/glm54-shallow-vs-deep.webp",
+          "title": "浅层模型 vs 深层模型：单个 Token 承载更多内部推理",
+          "caption": "浅层模型每前进一步只能经由单个输出词传递信息；深层模型在层与层之间直接传递整整一个 6,144 维隐藏向量，大幅压缩冗余输出步数。",
+          "alt": "浅层模型与深层模型信息传递对比图",
+          "after_paragraph": 3
+        },
+        {
+          "src": "assets/extracurricular/glm54/glm54-depth-vs-tokens.webp",
+          "title": "更深的推理，更少的输出 Token（GLM 4.5 至 GLM 5.4 实测）",
+          "caption": "从 GLM 4.5 到 GLM 5.3，平均回答长度一路攀升至 19,571 Token；引入循环深度后，GLM 5.4 一举回落至 7,865 Token（约 0.4 倍）。",
+          "alt": "历代 GLM 平均每个回答输出 Token 数柱状图",
+          "after_paragraph": 4
+        }
+      ],
+      "diagram": {
+        "id": "diag-l11-1",
+        "title": "单 Token 坍缩瓶颈 vs 潜空间循环精炼机理对比",
+        "caption": "外化思维链每次吐字都要把 6,144 维隐状态坍缩进 1 个离散词表编号；循环模型则在进入尾声层前，让高维向量在循环体内部无损多轮推演。",
+        "svg": "<svg viewBox=\"0 0 760 248\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ec11a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-accent)\"/></marker><marker id=\"ec11g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-gold)\"/></marker><marker id=\"ec11r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-rose)\"/></marker></defs><rect x=\"14\" y=\"14\" width=\"352\" height=\"220\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"190\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-rose)\">传统外化思维链：每步坍缩为单个词</text><rect x=\"34\" y=\"56\" width=\"118\" height=\"42\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"93\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">6144 维丰盈思绪</text><text x=\"93\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--ec-muted)\">多概念并存的隐状态</text><line x1=\"152\" y1=\"77\" x2=\"184\" y2=\"77\" stroke=\"var(--ec-rose)\" stroke-width=\"1.8\" marker-end=\"url(#ec11r)\"/><rect x=\"188\" y=\"56\" width=\"158\" height=\"42\" rx=\"8\" fill=\"var(--ec-rose)\" fill-opacity=\"0.12\" stroke=\"var(--ec-rose)\" stroke-width=\"1.3\"/><text x=\"267\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-rose)\">LM Head 强行坍缩</text><text x=\"267\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--ec-ink)\">仅输出 1 个离散 Token</text><path d=\"M267 98 L267 124 L93 124 L93 144\" fill=\"none\" stroke=\"var(--ec-rose)\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" marker-end=\"url(#ec11r)\"/><text x=\"180\" y=\"118\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-rose)\">未落笔的高维思绪被丢弃，下一轮从单词重启</text><rect x=\"34\" y=\"148\" width=\"312\" height=\"68\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"190\" y=\"171\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">代价：需要吐出超长草稿（如 19,571 Token）</text><text x=\"190\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-muted)\">优势：草稿全 written out，人类可读、易监控</text><text x=\"190\" y=\"207\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-rose)\">瓶颈：信息带宽被自然语言单词死死卡住</text><rect x=\"388\" y=\"14\" width=\"358\" height=\"220\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.5\"/><text x=\"567\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-accent)\">三段式循环深度：潜空间多轮无损推演</text><rect x=\"406\" y=\"60\" width=\"82\" height=\"50\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"447\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">前奏层</text><text x=\"447\" y=\"98\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--ec-muted)\">编码 1 次</text><line x1=\"488\" y1=\"85\" x2=\"510\" y2=\"85\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\" marker-end=\"url(#ec11a)\"/><rect x=\"514\" y=\"52\" width=\"112\" height=\"66\" rx=\"10\" fill=\"var(--ec-accent)\" fill-opacity=\"0.14\" stroke=\"var(--ec-accent)\" stroke-width=\"1.6\"/><text x=\"570\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">循环主干块</text><text x=\"570\" y=\"93\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-ink)\">同一套权重跑 N 轮</text><text x=\"570\" y=\"108\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--ec-muted)\">6144 维向量直通</text><path d=\"M602 52 C602 36, 538 36, 538 50\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2\" marker-end=\"url(#ec11g)\"/><text x=\"570\" y=\"46\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"bold\" fill=\"var(--ec-gold)\">门控回环 ×2</text><line x1=\"626\" y1=\"85\" x2=\"648\" y2=\"85\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\" marker-end=\"url(#ec11a)\"/><rect x=\"652\" y=\"60\" width=\"78\" height=\"50\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"691\" y=\"82\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">尾声层</text><text x=\"691\" y=\"98\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--ec-muted)\">解码 1 次</text><rect x=\"406\" y=\"148\" width=\"324\" height=\"68\" rx=\"8\" fill=\"var(--ec-accent)\" fill-opacity=\"0.08\" stroke=\"var(--ec-accent)\" stroke-opacity=\"0.45\"/><text x=\"568\" y=\"171\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">红利：单 Token 更聪明，总输出骤降至 0.4 倍</text><text x=\"568\" y=\"191\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-ink)\">且权重复用省出巨额 HBM 显存留给 KV Cache</text><text x=\"568\" y=\"207\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-gold)\">隐忧：中间循环步藏在隐层向量里，人类看不见</text></svg>"
+      },
+      "math_window": {
+        "title": "数理小窗：深度–Token 权衡账怎么算才划算？",
+        "paragraphs": [
+          "1. 先看玩具例子里的精确盈亏线：假设深层模型的层数是浅层模型的 $3$ 倍，那么它生成每 $1$ 个 Token 所需的计算量（FLOPs）大约也是浅层的 $3$ 倍。什么时候这笔买卖划算？只有当它解决问题所需的输出 Token 数缩减到原来的 $\\frac{1}{3}$ 或更少时！在“企鹅会下蛋吗”的例子里，浅层吐了 $5$ 个词，深层只吐了 $1$ 个词，因此总计算量之比为：$$\\frac{\\text{深层总算力}}{\\text{浅层总算力}} = \\frac{1 \\times 3}{5 \\times 1} = \\frac{3}{5} = 0.6$$ 不但算力省了 $40\\%$，连同需要缓存的历史 KV Cache 也同步压缩到了原来的 $\\frac{3}{5}$。",
+          "2. 再代入 GLM 5.4 的真实账本：如果推理总成本近似满足 $\\text{单题成本} \\approx (\\text{输出 Token 数}) \\times (\\text{单 Token 算力})$，实测显示 GLM 5.4 相比前代 GLM 5.3 的输出 Token 数降至约 $0.4$ 倍（$7865 / 19571 \\approx 0.402$），而展开深度从 78 层增加到 106 层，单 Token 的 FLOPs 约为原来的 $106 / 78 \\approx 1.36$ 倍。两者一乘：$$0.40 \\times 1.36 \\approx 0.55$$ 哪怕单步计算贵了 $36\\%$，整道题做完的总算力反而只要原来的约 **55%**！（注：从外部视角难以完全拆解这 $0.4$ 倍 Token 缩减里有多少归功于循环结构、多少归功于强化学习后训练的简洁奖励，但二者的叠加红利实打实摆在眼前。）"
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、既然“深度”已经这么好，为什么还非要“循环”？",
+      "paragraphs": [
+        "读完上一节，爱动脑筋的你一定又会追问：既然把网络做深到 106 层就能让单个 Token 更聪明、总输出缩减 60%，那我干脆老老实实训练一个真正拥有 106 层独立权重的非循环大模型不就好了，为什么非要费劲搞“权重循环”？",
+        "答案有两个极其现实的硬约束，第一个叫**权重绑定与显存红利（Weight Tying）**。回想我们在第 9 课算过的那笔显存心算账：一张顶级的 GPU 显存再大（哪怕是 180 GB 的 B200），装进 **7530 亿参数** 的巨兽依然远远不够，必须把模型切分到一整台 8 卡节点上协同运行（MoE 层走专家并行）。把模型权重塞进显存之后，**剩下多少空闲显存，才轮得到用来存放 KV Cache**；而 KV Cache 空间的大小，直接决定了这台昂贵的 8 卡服务器同一秒能同时接待多少位并发用户，直接挂钩每小时的吞吐量与营收！",
+        "循环模型的妙处就在于“一鱼两吃”：它让模型只存储 **78 层**小体量的物理权重，运行时却通过复用跑出 **106 层**的思考深度。省出来的那几十层权重显存，全变成了宝贵的 KV Cache 停车场！在全球高带宽显存（HBM）GPU 严重紧缺的 2026 年，这绝不是锦上添花的小优化，而是决定一个前沿模型能不能在旧款芯片上活下来的生死线——正如作者举例：如果 Kimi K3 当初采用循环设计，它很可能在一台 H100 节点上就能从容部署，而不必苦等稀缺的 B300 节点。",
+        "第二个现实红利，是**预训练算力（Pre-training FLOPs）的弹性释放**。GLM 5.4 的技术报告透露了一个非常关键的经验事实：如果在相同的预训练总算力预算下，从零开始直接训练循环模型，它其实会落后于非循环模型；但聪明的做法是——在漫长而烧钱的预训练阶段，大部分时间只跑 **1 次循环**（先把 78 层的基础知识学扎实），等到进入成本低得多的**后训练阶段**，再顺势把循环次数扩展到 2 轮、甚至未来更多轮！",
+        "把这两笔账合在一起看，整条产业链的激励机制罕见地全部指向了同一个方向：推理服务商能在同样的硬件上挤出更高吞吐，终端客户为解决每道题支付的 Token 账单更便宜，超大模型也重新回到了更亲民显卡的部署射程之内。难怪研究者断言，循环深度架构极有可能在开源与闭源阵营中迅速成为下一代标配。那么问题来了——GLM 5.4 的 78 层物理权重具体是怎么折成 106 层、又怎么避免循环两次让 KV Cache 翻倍爆炸的？我们留到下一课拆开它的机箱慢慢看。"
+      ],
+      "figures": [
+        {
+          "src": "assets/extracurricular/glm54/glm54-weight-tying-memory.webp",
+          "title": "共享权重节省显存，为 KV Cache 腾出更大停车场",
+          "caption": "左图为深层非循环模型，权重占据了 B200 大片显存；右图为循环模型，权重减半复跑，显存里腾出的大片空间全部转化为更高的并发 KV Cache 容量。",
+          "alt": "深层非循环模型与循环模型在 B200 GPU 上的显存分配对比图",
+          "after_paragraph": 2
+        }
+      ],
+      "callout": {
+        "type": "analogy",
+        "title": "厨房灶台与备菜台：为什么权重共享这么值钱？",
+        "body": "把 GPU 显存想象成一间面积固定的后厨：模型权重是笨重的大灶台，KV Cache 是同时招呼多桌客人的备菜台。传统深层模型为了把菜炒得更精细，硬是在厨房里塞了两倍的灶台，结果备菜台挤得只能同时做 3 桌菜；循环模型只摆一套精良灶台，让同一道菜回锅精烹两遍，腾出来的大片空地立刻就能同时招呼十几桌客人。"
+      }
+    }
+  ],
+  "takeaways": [
+    "传统语言模型每次吐字都要把几千维的丰富隐状态坍缩进单个词表编号，深度更深的模型能在层间直接以高维向量推进多步思考，从而大幅减少冗余输出 Token。",
+    "现代循环大模型采用“前奏编码—主干循环—尾声解码”三段式结构，只让核心思考层复用同一套权重跑多遍，避免让编解码两端跟着无谓返工。",
+    "循环架构把“省权重显存（释放 KV Cache 并发）”与“先 1 轮预训练、后训练再扩循环”两项工程红利合二为一，成为推动整个行业转向循环深度的强大经济引力。"
+  ],
+  "glossary": [
+    { "term": "Recurrent-Depth Looping（循环深度）", "brief": "不额外增加独立参数层，而是让输入表征反复多次穿过同一组核心 Transformer 网络层，从而以小模型显存换取大模型思考深度的架构。" },
+    { "term": "Neuralese（神经语）", "brief": "研究者对模型在潜在空间（高维隐藏状态向量）中完成、不外化为人类可读自然语言单词的内部推理过程的形象称呼。" },
+    { "term": "Prelude / Loop / Coda（前奏 / 循环体 / 尾声）", "brief": "现代循环模型的三段式分工：前奏层负责一次编码、循环体负责多轮精炼思考、尾声层负责一次解码输出。" },
+    { "term": "Weight Tying（权重共享/绑定）", "brief": "不同计算轮次共享同一份物理参数权重的技术，能显著降低模型在 GPU 显存中的静态权重占位。" },
+    { "term": "Hidden State（隐藏状态向量）", "brief": "Token 在 Transformer 各层之间流动的高维实数向量（在 GLM 5.4 中为 6,144 维），承载着远比单个自然语言单词丰富的语境与思绪。" },
+    { "term": "Depth–Token Trade-off（深度–Token 权衡）", "brief": "用单 Token 更高的计算深度换取解题所需总输出 Token 数的大幅缩减；只要 Token 缩减幅度超过单步算力增幅，总成本便净下降。" }
+  ],
+  "source_credit": {
+    "label": "资料溯源",
+    "text": "本番外篇（第 11–13 课）取材并改编自 Baseten 研究员 ali（@ali_taha）2026 年 12 月 2 日发表的实测长文《Inside GLM5.4: The Largest Looping Model Ever Released》及 Z.AI GLM 5.4 公开技术资料，结合高中数理直觉与前 10 课概念重写为通识微课。"
+  }
+}

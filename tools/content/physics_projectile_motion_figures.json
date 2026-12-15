@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "source_files": [
+    "js/data/physics.js"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0018",
+    "PHY-MECH-0019",
+    "PHY-MECH-0020",
+    "PHY-MECH-0021"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0018",
+    "PHY-MECH-0019",
+    "PHY-MECH-0020",
+    "PHY-MECH-0021"
+  ],
+  "figures": {
+    "m18-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m18-e1-given.svg",
+      "title": "小船渡河：分清题目的两个目标",
+      "description": "河宽120 m，船对水速率5 m/s，均匀水流速率3 m/s。水向右流，A为出发点，B为正对岸。题目分别求最短渡河时间和到达B的时间。图中不选择船头方向、不画航迹或合速度，也不显示待求时间。",
+      "width": 800,
+      "height": 625,
+      "stage": "given"
+    },
+    "m18-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m18-e1-solution.svg",
+      "title": "最短时间 24 s；到达正对岸需 30 s",
+      "description": "最短时间方案中船头垂岸，渡河时间120/5=24 s，下漂3×24=72 m，航迹的横向漂移与河宽按72比120绘制。正对岸方案中船对水速度的上游分量3 m/s抵消水流，垂岸分量4 m/s，时间30 s。右图蓝、橙、绿速度箭头分别为5、3、4 m/s，首尾相加构成3:4:5三角形。水流均向右。两目标不同，航迹与速度分开解释。",
+      "width": 800,
+      "height": 765,
+      "stage": "solution"
+    },
+    "m18-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m18-e2-given.svg",
+      "title": "船速 4 m/s，水速 5 m/s",
+      "description": "均匀平直河道中，船对水速率4 m/s，水速5 m/s向右。只标出发点A及正对岸B；没有继承母题河宽120 m、船速5 m/s或水速3 m/s。船头方向尚未选定，不画合速度或能否正对岸的结论。",
+      "width": 800,
+      "height": 585,
+      "stage": "given"
+    },
+    "m18-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m18-e2-solution.svg",
+      "title": "上游分速度不足，不能抵消水流",
+      "description": "为直达正对岸，沿岸合速度必须为零。即使船头完全朝上游，最大上游分速度也仅4 m/s，小于水速5 m/s，仍有1 m/s向下游的合速度。三个分列箭头按5:4:1绘制；它们不是首尾连续的一段运动。完全朝上游只是抵消能力的极限，本身不能横渡；任何具有横渡分量的航向更无法消除下漂。本题不使用母题河宽。",
+      "width": 800,
+      "height": 697,
+      "stage": "solution"
+    },
+    "m19-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m19-e1-given.svg",
+      "title": "收绳 2 m/s，求小车瞬时速度",
+      "description": "不可伸长绷紧绳经高处固定小滑轮，一端连接水平小车，另一自由端向下拉以收绳2 m/s。车到滑轮的直绳与水平夹角真实绘为60°，并与轮缘相切。图不画小车速度分解或车速答案，不把自由端速度直接赋给车。",
+      "width": 800,
+      "height": 685,
+      "stage": "given"
+    },
+    "m19-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m19-e1-solution.svg",
+      "title": "小车速度沿绳投影为 2 m/s",
+      "description": "小车水平向滑轮运动，速度v在车到滑轮绳方向的分量为v cos60°，等于自由端收绳速率2 m/s。因此v=4 m/s。蓝车速箭头水平向右，绿投影沿斜绳向右上，与蓝箭夹60°且长度为其一半；虚线连接速度端点以显示正交投影。绳与水平实际成60°。关系只在该瞬时成立，未将速度式直接用作加速度式。",
+      "width": 800,
+      "height": 780,
+      "stage": "solution"
+    },
+    "m19-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m19-e2-given.svg",
+      "title": "向上收绳 0.20 m，轮心上升多少",
+      "description": "理想动滑轮由两段竖直绳支承。左端在上方固定，绳向下绕过下方动滑轮，再向上到右侧自由端。已知自由端向上收绳0.20 m。图只示初始装置及自由端运动，不画轮心移动量、末位置或二倍关系；不继承母题固定滑轮和60°条件。",
+      "width": 800,
+      "height": 686,
+      "stage": "given"
+    },
+    "m19-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m19-e2-solution.svg",
+      "title": "以真实端点计量：自由端位移是轮心的两倍",
+      "description": "左右为同一装置运动前后，左上端固定，绳从轮下绕过，右自由端上移s=0.20 m，轮心上移x。绘图的自由端上移100像素而轮心上移50像素。按真实端点计量，左竖段缩短x，右段增长s−x，绕轮弧长不变；−x+(s−x)=0，所以x=s/2=0.10 m向上。左段缩短0.10 m，右段增长0.10 m。原解两支承段各缩短x只适用于固定上方参考截面以下的计量区；本图未把真实右段误画为缩短。",
+      "width": 800,
+      "height": 825,
+      "stage": "solution"
+    },
+    "m20-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m20-e1-given.svg",
+      "title": "从 20 m 高处以 10 m/s 水平抛出",
+      "description": "小球从高20 m的台边以10 m/s水平向右抛出，g=10 m/s²向下，地面水平。题设图只画已知高度、初速度和重力加速度方向，不画待求落点、轨迹、射程、落地时间或落地速度。",
+      "width": 800,
+      "height": 622,
+      "stage": "given"
+    },
+    "m20-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m20-e1-solution.svg",
+      "title": "下落 2 s，射程 20 m，落地速率 10√5 m/s",
+      "description": "下落20 m满足20=5t²，t=2 s；射程x=10t=20 m，vy=20 m/s，落地速率10√5 m/s。左图位移x=y=20 m，用相同比例绘制，位移向量与水平夹角β=45°，轨迹是准确二次曲线。右图单独合成速度，水平10与向下20按1:2比例，合速度与水平夹角α约63.4°，不能混同位移角45°。",
+      "width": 800,
+      "height": 781,
+      "stage": "solution"
+    },
+    "m20-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m20-e2-given.svg",
+      "title": "平抛经过 x = 8 m、y = 4 m 的位置",
+      "description": "以抛出点O为原点、水平向右x、竖直向下y为正，P点坐标为8 m、4 m，两轴按相同比例绘制。图只画坐标辅助线，不画轨迹、位移对角线、速度切线或待求角度，不继承母题10 m/s初速度、20 m高度或数值g。",
+      "width": 800,
+      "height": 634,
+      "stage": "given"
+    },
+    "m20-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m20-e2-solution.svg",
+      "title": "速度夹角 45°，位移夹角约 26.6°",
+      "description": "平抛中x=v₀t、y=gt²/2，速度比vy/vx=gt/v₀=2y/x=1，因此P点速度向水平下方45°。位移角仅满足tanβ=y/x=1/2，β约26.6°。图中x:y=8:4=2:1，轨迹准确为二次曲线，P点绿速度箭头为真实45°切线，蓝位移对角线为26.565°。没有假定本题初速、g数值或落地高度。",
+      "width": 800,
+      "height": 800,
+      "stage": "solution"
+    },
+    "m21-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m21-e1-given.svg",
+      "title": "从斜面顶端水平抛出：斜面倾角为 θ",
+      "description": "小球以水平速度v₀从向下延伸的光滑斜面顶端O抛出，忽略阻力。按本模型明确v₀>0、0<θ<90°，斜面足够长且飞行途中无遮挡。图只示意任意锐角斜面，不给θ数值、不画轨迹或再次撞击点。θ标在水平向前方向与下倾斜面之间，不误作初速度抛射角。",
+      "width": 800,
+      "height": 676,
+      "stage": "given"
+    },
+    "m21-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m21-e1-solution.svg",
+      "title": "轨迹与斜面联立，排除起点零根",
+      "description": "取x水平向前、y竖直向下，平抛x=v₀t、y=gt²/2，斜面y=x tanθ。联立t(gt/2−v₀tanθ)=0，排除抛出时t=0，得再次相交时间2v₀tanθ/g。图形是任意锐角斜面的示意，轨迹为准确二次曲线，在O和P与直线相交，O到P之间轨迹在斜面上方；斜面画到P之后。有效条件为v₀>0、0<θ<90°、斜面足长且无遮挡。",
+      "width": 800,
+      "height": 817,
+      "stage": "solution"
+    },
+    "m21-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m21-e2-given.svg",
+      "title": "初速 20 m/s，以 30° 斜抛后同高落下",
+      "description": "同高起落的斜抛运动，初速度20 m/s，与水平向上夹角30°，g=10 m/s²。图中初速度箭头实际夹角30°，等高虚线表示终点的高度约束，未预定水平射程或具体落点。不画待求时间、轨迹、竖直分速度或最高点。默认忽略空气阻力且飞行无遮挡。",
+      "width": 800,
+      "height": 659,
+      "stage": "given"
+    },
+    "m21-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m21-e2-solution.svg",
+      "title": "同高起落：竖直方向求得飞行时间 2 s",
+      "description": "初速度20 m/s、抛角30°，竖直初速度10 m/s。取竖直向上y为正，y=10t−5t²；同高落点y=0，排除t=0得T=2 s，上升与下降各1 s。轨迹是准确的同高抛物线，初始切线斜率对应30°，顶点位于水平中点。蓝初速度箭头20 m/s，橙竖直分量10 m/s长度为其一半，终点与起点同高；未混入斜面母题。",
+      "width": 800,
+      "height": 819,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0018",
+      "index": 0,
+      "problem": "【原创母题】河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+      "given": "m18-e1-given",
+      "solution": "m18-e1-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0018",
+      "index": 1,
+      "problem": "【原创训练题】船速$4\\,\\mathrm{m/s}$、水速$5\\,\\mathrm{m/s}$，能在均匀水流中直达正对岸吗？",
+      "given": "m18-e2-given",
+      "solution": "m18-e2-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0019",
+      "index": 0,
+      "problem": "【原创母题】绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+      "given": "m19-e1-given",
+      "solution": "m19-e1-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0019",
+      "index": 1,
+      "problem": "【原创训练题】理想动滑轮由两段竖直绳支承，自由端向上收绳$0.20\\,\\mathrm{m}$，轮心上升多少？",
+      "given": "m19-e2-given",
+      "solution": "m19-e2-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。训练是动滑轮，真实端点变化−x与s−x，不能复用母题固定滑轮；题设图仅画初态和自由端运动。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0020",
+      "index": 0,
+      "problem": "【原创母题】小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+      "given": "m20-e1-given",
+      "solution": "m20-e1-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0020",
+      "index": 1,
+      "problem": "【原创训练题】平抛物体在某点有$x=8\\,\\mathrm{m}$、$y=4\\,\\mathrm{m}$，速度与水平方向夹角是多少？",
+      "given": "m20-e2-given",
+      "solution": "m20-e2-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0021",
+      "index": 0,
+      "problem": "【原创母题】小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+      "given": "m21-e1-given",
+      "solution": "m21-e1-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0021",
+      "index": 1,
+      "problem": "【原创训练题】同高起落，初速$20\\,\\mathrm{m/s}$、抛角$30^\\circ$，$g=10$，飞行时间多少？",
+      "given": "m21-e2-given",
+      "solution": "m21-e2-solution",
+      "reason": "题设图只含本题已知条件；所求时间、速率、轨迹、速度分解与结论均仅在solution图。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0018-practice",
+      "prompt": "船速$4\\,\\mathrm{m/s}$、水速$5\\,\\mathrm{m/s}$，能在均匀水流中直达正对岸吗？",
+      "context": "河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+      "given": "m18-e2-given",
+      "reason": "图仅按本题prompt绘制，不把母题context的参数、装置、边界移入训练题。"
+    },
+    {
+      "question_id": "PHY-MECH-0018-check",
+      "prompt": "水流增快但仍按最短时间方向驾驶，渡河时间必然增加吗？",
+      "context": "河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+      "given": null,
+      "reason": "本检测问改变水速后最短时间是否必增；未给新的数值，直接画垂岸速度不变会提示结论，故不配图。"
+    },
+    {
+      "question_id": "PHY-MECH-0019-practice",
+      "prompt": "理想动滑轮由两段竖直绳支承，自由端向上收绳$0.20\\,\\mathrm{m}$，轮心上升多少？",
+      "context": "绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+      "given": "m19-e2-given",
+      "reason": "图仅按本题prompt绘制，不把母题context的参数、装置、边界移入训练题。"
+    },
+    {
+      "question_id": "PHY-MECH-0019-check",
+      "prompt": "已知瞬间$u=v\\cos\\theta$，可直接写$a_u=a_v\\cos\\theta$吗？",
+      "context": "绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+      "given": null,
+      "reason": "本检测问速度约束能否直接推广为加速度约束；缺少角度随时变化的数据，不配固定60°图，避免增加条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0020-practice",
+      "prompt": "平抛物体在某点有$x=8\\,\\mathrm{m}$、$y=4\\,\\mathrm{m}$，速度与水平方向夹角是多少？",
+      "context": "小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+      "given": "m20-e2-given",
+      "reason": "图仅按本题prompt绘制，不把母题context的参数、装置、边界移入训练题。"
+    },
+    {
+      "question_id": "PHY-MECH-0020-check",
+      "prompt": "同一抛出点落到不同斜面位置的两次平抛，下落时间还一定相同吗？",
+      "context": "小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+      "given": null,
+      "reason": "本检测比较不同斜面落点的下落时间，未给具体两次几何；不复用平地或某一固定落点图。"
+    },
+    {
+      "question_id": "PHY-MECH-0021-practice",
+      "prompt": "同高起落，初速$20\\,\\mathrm{m/s}$、抛角$30^\\circ$，$g=10$，飞行时间多少？",
+      "context": "小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+      "given": "m21-e2-given",
+      "reason": "图仅按本题prompt绘制，不把母题context的参数、装置、边界移入训练题。"
+    },
+    {
+      "question_id": "PHY-MECH-0021-check",
+      "prompt": "从高台斜抛落至低处，能用同高射程公式吗？",
+      "context": "小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+      "given": null,
+      "reason": "本检测为高台斜抛至低处，不能复用同高图或平抛斜面图；原题未给高度与角度，故不添图。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "individual_png_directory": "physics-projectile-motion-review/figure-png",
+    "individual_inspection_report": "physics-projectile-motion-review/projectile-motion-figures-verification.json",
+    "notes": "All 16 SVGs rasterized with Inkscape and individually inspected through actual PNG pixels. Six targeted layout/scale fixes were rerendered and viewed again. AI author review passed; browser integration is outside this figure worker scope.",
+    "human_reviewed": false
+  }
+}

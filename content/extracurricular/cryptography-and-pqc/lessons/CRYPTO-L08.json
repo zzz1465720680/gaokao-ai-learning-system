@@ -1,0 +1,139 @@
+{
+  "id": "CRYPTO-L08",
+  "course_id": "cryptography-and-pqc",
+  "order": 8,
+  "part_id": "part-4",
+  "part_title": "第四篇 · 风暴复盘与后量子重建：证据边界、格密码与空中换引擎",
+  "title": "拨开 2026 年 12 月风暴迷雾：三层证据边界、AI + Lean 4 与银河算法",
+  "subtitle": "用证据分级手术刀还原 11.30–12.03 七十二小时真相，读懂机器形式化证明如何重塑安全节奏",
+  "estimated_minutes": 16,
+  "tags": ["三层证据边界", "CIRG审查组", "银河算法", "Lean4形式化", "PQC与QKD"],
+  "lead": "带着前七课练就的密码学 X 光眼，现在让我们正式杀回 2026 年 11 月 30 日至 12 月 3 日这场让全网真假难辨的风暴现场。短短七十二小时里，前沿 AI 格密码论文、美国政府三方联合声明、八大科技巨头联署、云安全巨头高管的删帖警示以及加密市场的闪崩撞在了一起，演变成一场信息噪声极高的舆论海啸。面对“AI 已经一秒破解 RSA-2048”“后量子必须更换量子光纤硬件”等漫天传言，一位真正具备科学素养的思考者，必须先掏出一把冷峻的手术刀，把铺天盖地的信息严格切分为三层：一手可查的实锤事实、一线专家基于蛛丝马迹的谨慎推论，以及应当直接丢进回收站的恐慌泡沫。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、信息去噪手术刀：把 2026.11.30–12.03 风暴严格切分三层证据",
+      "paragraphs": [
+        "回看 2026 年 11 月底至 12 月初那令人窒息的七十二小时，之所以连许多一线软件工程师都被绕得晕头转向，核心原因只有一个：**两条原本独立的事件线索，在相隔不到四十八小时的时间窗口里迎面相撞**，随后又经由社交平台的层层转述被强行拧成了一则耸人听闻的末日传说。想要看清真相，必须像法庭核验物证一样，先画清三道严密的证据边界。",
+        "**第一层：白纸黑字、有公开一手文件可查的实锤事实（唯一客观锚点）**。\n① **11 月 30 日，Anthropic 格密码研究仓库公开**：Anthropic 在 GitHub 公开仓库 `anthropics/formal-math` 中一次性发布了四篇总计逾 500 页的理论数学论文，并附带完整的 **Lean 4 机器形式化证明**（包含 132 条主定理陈述与 190 条中间引理，仅依赖 `propext`、`Classical.choice` 与 `Quot.sound` 三条标准基础公理），核心思路与形式化过程由一款尚未公开发布的内部研究版 Claude 模型辅助完成。其中长达 283 页的主论文《*Galactic quasi-polynomial quantum algorithms for integral and module lattices*》提出了一种针对固定秩模块格（Module-LWE / Module-SIS）的准多项式时间量子算法；另外三篇伴随论文则聚焦于更紧的最坏情况到平均情况归约、对偶攻击的量子逆定理以及来自 GapSVP 的经典归约。很快，由丹·博内（Dan Boneh）、马修·格林（Matthew Green）等 21 位国际权威密码学者临时组建的**密码事件审查组（CIRG, Cryptography Incident Review Group）**独立审读后明确给出了科学定论：该量子算法在现行 `ML-KEM` 与 `ML-DSA` 标准参数上需要耗费远超 **$2^{1000}$ 次量子操作**，纯属理论渐近发现，**对现役后量子标准不构成任何现实威胁**。\n② **12 月 2 日，NSA 技术通告 `PP-26-4956` 与 ONCD / NSA / CISA 三方联合声明**：联邦三部门正式确认，部分美国前沿超级智能（SI）企业已向政府负责任地披露了最新数学研究成果——前沿 AI 模型解决了长期悬而未决的数学难题，相关进展“影响了部分现役密码系统的安全性”；但三方声明同时给出了冷静的底线评估——**“当前不构成立即且广泛的威胁”**。同日发布的 NSA 通告 `PP-26-4956` 则锚定第 14412 号行政令与 2027 年 1 月 1 日 CNSA 2.0 采购合规红线，要求立刻盘点资产、将 TLS 升级至 TLS 1.3 并启用合规加密配置、优先加固长周期硬件信任根与固件签名。\n③ **12 月 2 日，八家科技巨头联合声明**：Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 罕见联署两句话简短声明，全力支持政府指导并加速向 NIST 后量子标准迁移。",
+        "**第二层：高度值得重视、但尚未获官方解密证实的一线专家推断**。\n在收到闭门安全简报后，Cloudflare 首席执行官 Matthew Prince 在社交平台公开警示：他听取的保密简报是一件“大事”，并**明确切割此事与 Anthropic 两天前公开的格密码论文不是同一件事**；他建议行业从“后量子（post-quantum）”视角升级为“**后 AI（post-AI）**”视角，并提醒大家先保守假设所有依赖 RSA 或椭圆曲线（ECC）的系统都在受影响清单内。面对网友追问 RSA-2048 是否已被破译时，他曾回了一句“There are things worse than that”，随后为避免引发无谓恐慌而删除了该条回复，并强调研究者很负责任、全网仍有窗口期按指南有序迁移，但“这不再是一次演习”。\n紧接着，Go 语言密码库核心维护者 Filippo Valsorda 对 NSA 通告清单的措辞进行了显微镜般的拆解：通告对 **256 位椭圆曲线（P-256、X25519、Ed25519）** 释放了最严厉的清理信号，却将 **P-384** 与 **RSA-3072** 留作过渡期缓冲垫。他据此做出了严密而谨慎的技术推断——尚未公开的数学突破（经典或 AI 辅助），或许率先让 256 位椭圆曲线面临比预期更早的安全弱化。必须清醒标明的是：这一分析逻辑极其严密，但截至 2026 年 12 月初，**全球公开网络上没有任何一行可运行破译代码、没有任何一把被分解的 RSA-2048 密钥，也没有任何学术论文证实 RSA-2048 或常见曲线已被实战攻破**。",
+        "**第三层：彻底偏离事实的社媒谣言与市场踩踏泡沫**。\n在短视频、匿名群聊与杠杆交易员的二次加工里，“Anthropic 格密码论文”“Prince 删帖”和“NSA 加速迁移”被粗暴搅拌成了一句惊悚谣言：“Claude 昨晚一秒钟破译了 RSA-2048 和所有比特币私钥，明晚全网银行裸奔！”叠加多个沉睡十七年的早期 P2PK 地址连夜避险迁往 SegWit 地址的链上动态，直接引爆了 12 月 3 日加密市场的恐慌抛压。把这三层边界划得清清楚楚，你就能在任何科技与金融风波里站稳理性高地。"
+      ],
+      "quote_block": {
+        "label": "一手权威定论对照 · 避免被标题党裹挟",
+        "after_paragraph": 1,
+        "lines": [
+          "CIRG（21 位独立密码学家联合审查组）：Anthropic 主论文算法在现行 ML-KEM / ML-DSA 参数上需要远超 2¹⁰⁰⁰ 次量子操作，纯属“银河级”理论成果，绝不应因此暂停向 NIST 后量子标准的迁移。",
+          "ONCD / NSA / CISA 联合声明：前沿 AI 披露的数学进展影响部分现役密码的长期安全评估，但当前不构成立即且广泛的破译威胁；当务之急是有序盘点并加速迁移。"
+        ]
+      },
+      "diagram": {
+        "id": "diag-crypto-l08-1",
+        "title": "2026 年 12 月密码风暴“三层证据分级漏斗”",
+        "caption": "面对高噪声突发安全事件，务必剥除顶层情绪谣言，将中层专家推论明确标注为“未证实预警”，仅以底层公开文件与独立同行评审作为客观事实基座。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='36' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>科学去噪标尺：2026.11.30 – 12.03 密码风暴三层证据边界</text><rect x='34' y='52' width='692' height='56' rx='8' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.3'/><text x='50' y='73' font-size='11.8' font-weight='bold' fill='var(--ec-rose)'>第三层 · 误传与市场恐慌泡沫（直接过滤）</text><text x='50' y='94' font-size='10.2' fill='var(--ec-ink)'>“Claude 破译了 RSA-2048 / 银行与 HTTPS 明晚裸奔 / 升级后量子必须买昂贵量子光纤设备”</text><rect x='34' y='120' width='692' height='64' rx='8' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1.3'/><text x='50' y='141' font-size='11.8' font-weight='bold' fill='var(--ec-gold)'>第二层 · 一线专家推论与保密简报警示（高度警惕，但标注“未获公开证实”）</text><text x='50' y='160' font-size='10' fill='var(--ec-ink)'>• Prince：进入“post-AI”时代，假定 RSA/ECC 受影响，且明确切割其简报与 Anthropic 论文无关</text><text x='50' y='176' font-size='10' fill='var(--ec-muted)'>• Valsorda：从 NSA 清单收紧推断 256 位 ECC 或更早弱化；截至 12 月初尚无任何公开实破代码或密钥</text><rect x='34' y='196' width='692' height='56' rx='8' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1.4'/><text x='50' y='217' font-size='11.8' font-weight='bold' fill='var(--ec-accent)'>第一层 · 一手可查客观实锤（唯一决策基座）</text><text x='50' y='238' font-size='10' fill='var(--ec-ink)'>Anthropic 4 篇银河级格论文 + Lean 4（CIRG 评 &gt;2¹⁰⁰⁰ 无现实威胁）；NSA PP-26-4956；三方声明“非立即广泛威胁”；八巨头联署</text></svg>"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、击碎三大流行认知误区：从“银河算法”到“后量子不是买量子硬件”",
+      "paragraphs": [
+        "理清了事件真相，顺手把舆论场里传播最广、坑人最深的三个密码学认知误区彻底拆穿。",
+        "**误区一：一看见论文标题写着“准多项式量子算法攻破模块格”，就以为 NIST 刚定好的 `ML-KEM` 已经报废。** 计算机理论界有一个带点冷幽默的专业术语，叫做**“银河算法（Galactic Algorithm）”**（由传奇计算机科学家理查德·利普顿提出）。它专门形容那些在数学渐近无穷大（$n \\to \\infty$）时确实比传统算法快得多、可隐藏在公式前面的常数系数或指数级启动门槛荒谬到突破天际的算法——哪怕你把整个银河系的物质全部造作计算机内存，在现实世界部署的几百维参数规模上，它依然比最笨的经典暴力搜索慢上几百个数量级！Anthropic 主论文作者极其诚实，甚至直接把 *Galactic* 这个词写进了论文标题第一词。正如 CIRG 审查组核实的那样，在 `ML-KEM-768` 的实用维度上它需要超过 $2^{1000}$ 次量子操作——相比之下，地球上连 $2^{128}$ 都远不可及！",
+        "**误区二：一听“后量子密码（PQC）”，就以为单位机房要花天价买量子计算机或铺设专用量子通信光纤。** 这是中文“量子”二字最容易造成的字面错觉。请务必把两个风马牛不相及的领域彻底分开：**量子密钥分发（QKD, Quantum Key Distribution）** 是物理硬件通信工程，靠单光子不可克隆的量子力学特性在专用光纤或卫星链路上检测窃听；而今天 NSA、NIST 与八大巨头齐声催促迁移的 **后量子密码（PQC, Post-Quantum Cryptography）**，是**百分之百跑在现有普通经典电脑、手机芯片与互联网光缆上的纯数学软件算法**！无论是 `ML-KEM`、`ML-DSA` 还是 `SLH-DSA`，全都是几千行 C / Go / Rust 代码——你不需要买任何量子硬件，只需升级操作系统、OpenSSL、浏览器和业务代码版本就能瞬间拥抱后量子防护！",
+        "**误区三：以为前沿超级 AI 已经强到“对着密文瞪一眼就能直接猜出明文”。** 信息论的物理法则不会因为神经网络参数翻倍而失效。面对第一篇拆解过的 **AES-256-GCM** 与 **SHA-256**，十四轮非线性混淆把密文搅成了一锅毫无代数规律的纯粹混沌，AI 参数再多一万倍，面对随机比特流照样抓瞎。AI 真正颠覆的不是“暴力猜密码”，而是**作为超级数学研究助手，在富含精巧代数结构的传统公钥与高维格理论空间里，以人类百倍的速度搜索新定理、新归约路径，并借形式化证明编译器当场验真**！"
+      ],
+      "table": {
+        "title": "2026 年 12 月密码风暴三大流行误区 vs 科学真相速查表",
+        "headers": ["流行误区说法", "产生误解的根源", "密码学客观真相"],
+        "rows": [
+          ["Anthropic 论文破解了 RSA / 废掉了 ML-KEM", "把相隔两天的两拨事件混为一谈，且忽略“银河算法”边界", "Anthropic 论文研究结构化格而非 RSA；对现行 ML-KEM 需 $>2^{1000}$ 步，无现实威胁"],
+          ["“后量子迁移”等于花巨资换量子光纤硬件", "字面混淆了纯软件算法“PQC”与物理通信“QKD”", "NIST 后量子标准（FIPS 203/204/205）全为经典 CPU 纯软件数学算法，直接跑在现有互联网上"],
+          ["超级 AI 将导致一切加密手段同时崩溃", "把传统公钥的“代数脆性”错误泛化到整座密码学大厦", "AES-256、ChaCha20、SHA-256 与纯哈希签名 SLH-DSA 无脆性代数结构，稳如磐石"]
+        ]
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、历史性的时代拐点：当“AI 数学直觉引擎”牵手“Lean 4 铁面裁判”",
+      "paragraphs": [
+        "虽然 2026 年 12 月并没有上演“互联网一夜裸奔”的好莱坞灾难片，但为什么全球顶级安全架构师依然把这一周视作载入密码学史的**分水岭**？因为全人类第一次在聚光灯下见证了一种足以改写未来三十年攻防节奏的新物种——**前沿大模型（SI）+ 形式化证明验证器（Lean 4）**的双引擎合体！",
+        "在 AI 出现之前，大模型虽然很早就擅长写散文和普通代码，但在攻克前沿密码学与高阶数论难题时一直卡在一个死穴上——**幻觉跳步**。一篇长达两百页的数论证明里，哪怕在第 137 页悄悄漏掉了一个不起眼的边界条件或除零特例，整座定理大楼就会轰然倒塌；人类顶级数学家审完这样一篇复杂论文，常常要闭关啃上大半年甚至一两年。",
+        "**Lean 4** 的出现彻底补上了最后一块拼图。你可以把 Lean 4 想象成数学世界里最冷酷无情的**“逻辑编译器”**——它建立在严格的依赖类型论之上，要求你把每一个定义、每一条引理和每一步逻辑推导都写成严丝合缝的形式化程序代码。只要中间少了一丝推导依据，或者 AI 偷偷塞进了一句“显而易见”的糊弄话，Lean 4 编译器立刻亮红灯报错，绝不放行！反过来，只要全部 132 条主定理与 190 条引理在标准公理下亮起绿灯，全地球的数学家不用苦熬两年逐页挑刺，几秒钟就能百分百确信：**整篇五百页的数学逻辑零漏洞、无懈可击！**",
+        "这套“AI 负责天马行空并行试错找灵感 + 编译器负责铁面无私做裁判”的黄金组合，不仅极大加快了纯数学密码分析的发现速度，也同步在工程安全领域掀起了一场风暴：2026 年以来，借助 AI 驱动的深度自动化代码审计与模糊测试，连像 PostgreSQL 这样素以代码严谨稳健闻名的老牌开源基础设施，单年度被挖出并集中修复的高危安全漏洞（CVE）数量都呈现出数倍乃至十倍级的井喷（单轮集中安全更新便一口气修补数十个 CVE）。密码与软件安全的世界从此变了天：**过去一套算法或一套基础库可以悠闲地服役三四十年才考虑换代；在“后 AI 时代”，防御节奏必须彻底从“百年一修”升级为“随时可换、常年演练”！**"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l08-2",
+        "title": "AI + Lean 4 双引擎闭环：为什么它彻底改写了密码分析与漏洞挖掘的节奏？",
+        "caption": "前沿大模型解决“灵感搜索慢”，Lean 4 形式化内核解决“AI 推导易幻觉”——两者咬合形成自动化数学发现与零误报验真的高速飞轮，迫使防御体系进入高频演进时代。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='36' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>“后 AI 时代”数学发现与密码分析的双引擎高速飞轮</text><rect x='34' y='60' width='208' height='122' rx='9' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.4'/><text x='138' y='84' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>引擎 A · 前沿大模型 (SI)</text><text x='138' y='106' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>并行探索海量代数构造</text><text x='138' y='124' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>生成候选引理与归约策略</text><text x='138' y='142' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>跨分支拼接冷门数论工具</text><rect x='50' y='152' width='176' height='20' rx='4' fill='var(--ec-rose)' fill-opacity='0.15'/><text x='138' y='166' text-anchor='middle' font-size='9.3' fill='var(--ec-rose)'>单飞短板：长链推导易现幻觉跳步</text><path d='M 244 96 L 314 96' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='312,91 321,96 312,101' fill='var(--ec-accent)'/><text x='282' y='88' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>提交形式化证明</text><path d='M 321 146 L 251 146' stroke='var(--ec-rose)' stroke-width='2' stroke-dasharray='4 3'/><polygon points='253,141 244,146 253,151' fill='var(--ec-rose)'/><text x='282' y='162' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-rose)'>报错打回重写</text><rect x='323' y='60' width='204' height='122' rx='9' fill='var(--ec-gold)' fill-opacity='0.13' stroke='var(--ec-gold)' stroke-width='1.4'/><text x='425' y='84' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-gold)'>引擎 B · Lean 4 裁判内核</text><text x='425' y='106' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>依赖类型论逐行严苛验算</text><text x='425' y='124' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>仅凭 3 条标准公理把关</text><text x='425' y='142' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>彻底封杀一切“显而易见”漏洞</text><rect x='339' y='152' width='172' height='20' rx='4' fill='var(--ec-accent)' fill-opacity='0.18'/><text x='425' y='166' text-anchor='middle' font-size='9.3' font-weight='bold' fill='var(--ec-accent)'>绿灯通过 = 100% 逻辑严密</text><path d='M 529 121 L 560 121' stroke='var(--ec-accent)' stroke-width='2.2'/><polygon points='558,116 567,121 558,126' fill='var(--ec-accent)'/><rect x='569' y='60' width='158' height='122' rx='9' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='648' y='84' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>安全世界的新常态</text><text x='648' y='108' text-anchor='middle' font-size='9.8' fill='var(--ec-ink)'>① 数论/格分析大幅提速</text><text x='648' y='128' text-anchor='middle' font-size='9.8' fill='var(--ec-ink)'>② 软件 CVE 发现率井喷</text><text x='648' y='148' text-anchor='middle' font-size='9.8' fill='var(--ec-accent)'>③ 倒逼全网建设</text><text x='648' y='165' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-accent)'>“密码敏捷性”</text><rect x='34' y='198' width='693' height='44' rx='7' fill='var(--ec-accent)' fill-opacity='0.09' stroke='var(--ec-accent)' stroke-width='1'/><text x='380' y='217' text-anchor='middle' font-size='10.3' font-weight='bold' fill='var(--ec-accent)'>双刃剑平衡：同一套 AI + 形式化工具，也在防守端用于自动化验证密码库代码“零内存越界、零侧信道漏洞”！</text><text x='380' y='234' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>关键不在于恐惧 AI，而在于让自己的基础设施更新速度跑赢漏洞挖掘速度。</text></svg>"
+      },
+      "callout": {
+        "type": "insight",
+        "title": "形式化验证的奇妙对称性：进攻者用它找捷径，防守者用它铸金钟罩",
+        "body": "AI 加 Lean 4 绝不是进攻者的独门暗器！过去编写毫无漏洞、严格恒定时间防侧信道的底层密码库代码极其昂贵；如今防守方同样可以用形式化验证去证明某段 `ML-KEM` 或 `AES-GCM` 汇编代码在数学上“绝对不存在缓冲区溢出或分支时间泄露”。这是一场双方工具同时跃升的军备演进。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、为什么科学家不恐慌，却绝不轻视一道“银河级理论裂纹”？",
+      "paragraphs": [
+        "学完前面三节，你已经拥有了一份既冷静又清醒的判断力：一方面，CIRG 审查组证实 Anthropic 的格密码算法离现实威胁隔着几百个数量级，ONCD/NSA/CISA 也明确强调没有“立即且广泛的崩溃”；可另一方面，为什么国际密码学界依然对那篇 283 页的“银河算法”论文报以最高规格的学术关注？",
+        "因为密码学史上刻着一条历经两百年从未失效的铁律——**“攻击永远只会越来越好，绝不会变差（Attacks only get better; they never get worse）。”** 1980 年代刚诞生的数域筛法最初也显得笨重不堪，经过两代数学家不断打磨低阶项、削减常数、优化矩阵筛选，最终把 512 位和 768 位 RSA 陆续送进了历史博物馆；MD5 和 SHA-1 从第一道理论微裂纹出现到实战伪造出碰撞 PDF，也正是沿着“先有理论突破 → 再被不断削薄常数 → 最终变成实用攻击”的轨迹演进的。",
+        "因此，Anthropic 11 月 30 日那组论文留给全人类最宝贵的启示，绝不是“别用后量子密码了”，而恰恰相反：**① 传统 RSA 和 ECC 已经明确站在退场倒计时里，向 NIST 后量子标准迁移一刻也不能放慢；② 与此同时，全人类绝不能像过去四十年押注整数分解与椭圆曲线那样，把后量子时代的全部鸡蛋再次押在“结构化格”这唯一一只篮子里！** 我们必须在结构化格之外，同时手握纯哈希签名（`SLH-DSA`）、非结构化格与纠错码等完全正交的数学防线。"
+      ],
+      "callout": {
+        "type": "caution",
+        "title": "警惕两种极端心态：“末日恐慌”与“事不关己”",
+        "body": "听到风声就恐慌抛售、断言“明天互联网裸奔”是情绪失控；可看到“银河算法暂不构成现实威胁”就松一口气、决定“再等十年看情况”同样危险——别忘了第六课的 Mosca 不等式（$Y + M > T$），留给复杂基础设施平稳过渡的工程窗口期，永远比人们想象的要紧迫得多。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、推开后量子新世界的大门：新地基究竟长什么样？",
+      "paragraphs": [
+        "迷雾已经彻底拨开。你现在清清楚楚地知道：2026 年 12 月的风暴并不是密码学大厦的末日，而是给服役近半个世纪的第一代传统公钥密码（RSA / DH / ECC）敲响了加速交棒的钟声。",
+        "那么，即将接过历史火炬的新一代后量子密码——**NIST 三剑客 `ML-KEM`、`ML-DSA` 与 `SLH-DSA`**——究竟藏着怎样的数学奇观？它们凭什么既能挡住量子 Shor 算法的周期探测，又能以短短 1 KB 左右的精巧体量跑进全球每一台手机和服务器？下一课，让我们从高中熟悉的平面向量与二元一次方程组出发，亲手走进高维格密码与“加一点噪声就解不开”的 LWE 魔法殿堂！"
+      ],
+      "math_window": {
+        "title": "数理小窗：渐近复杂度与“交叉点倒挂”——银河算法为何追不上现实参数？",
+        "paragraphs": [
+          "1. **大 O 符号背后隐藏的“巨兽常数”**：在理论计算机科学中，如果算法 $A$ 的渐近复杂度为准多项式或多项式，而已知通用格筛法 $B$ 为指数级 $T_B(n) \\approx 2^{0.292 n}$，那么数学定理保证了**存在某个足够大的阈值 $n_0$**，只要维度 $n > n_0$，曲线 $T_A(n)$ 必定跌到 $T_B(n)$ 下方。",
+          "2. **现实工作点上的剧烈倒挂**：问题在于这个理论交叉点 $n_0$ 究竟有多大！举一个直观的对比模型：在现实部署的 `ML-KEM-768` 中，核心格维度尺度约为 $n = 768$，传统最佳格筛法所需的经典运算步数约为：$$T_B(768) \\approx 2^{0.292 \\times 768} \\approx 2^{224} \\approx 2.7 \\times 10^{67}$$而 CIRG 审查组评估 Anthropic 11.30 银河级量子算法在相同实用参数下所需的操作量超过 **$2^{1000} \\approx 1.07 \\times 10^{301}$**！对比一下两个数字的量级鸿沟：$$\\frac{T_A(768)}{T_B(768)} > \\frac{2^{1000}}{2^{224}} = 2^{776} \\approx 4 \\times 10^{233}$$哪怕把全宇宙所有粒子全变成原子钟并运转到热寂，也连它零头的零头都跑不完！只有当人为把问题维度推高到远超地球物理极限的“银河尺度”时，渐近优势才会显山露水。",
+          "3. **为什么它依然是重要科学里程碑**：它证明了“模块格（结构化格）”在理论复杂度谱系上的确比“一般无结构格”多出了一道特殊的代数结构入口。记录下这道理论边界、同时保持多数学路线冗余，正是顶级密码工程的理性智慧。"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "复盘 2026 年 12 月风暴须严守三层证据边界：Anthropic 银河级格密码论文（CIRG 评定需 >2¹⁰⁰⁰ 步无现实威胁）与 ONCD/NSA/CISA 声明是实锤，256 位 ECC 弱化是审慎推论，“RSA-2048 已实破”属误传。",
+    "后量子密码（PQC）是跑在现有普通 CPU 与网络上的纯数学软件标准，绝非昂贵的量子通信物理光纤（QKD）；且 AES-256 与 SHA-256 完全不受此轮代数冲击影响。",
+    "前沿 AI 与 Lean 4 形式化验证器的结合开启了“零幻觉高速数学探索”时代，加速了理论分析与漏洞挖掘，使密码多样性与基础设施敏捷演进成为必然。"
+  ],
+  "glossary": [
+    {
+      "term": "银河算法（Galactic Algorithm）",
+      "brief": "渐近复杂度理论上优于现有方法、但因隐藏常数或高次幂门槛过于庞大而在一切现实参数下均远慢于传统算法的理论算法。"
+    },
+    {
+      "term": "CIRG（密码事件审查组）",
+      "brief": "Cryptography Incident Review Group，2026 年 12 月由 Dan Boneh、Matthew Green 等 21 位权威密码学家组成的独立评审小组，核实 Anthropic 论文暂不威胁现行 NIST 标准。"
+    },
+    {
+      "term": "Lean 4 形式化证明",
+      "brief": "基于依赖类型论的定理证明语言与机器验证内核，能逐行校验数学推导逻辑，彻底消除 AI 证明中的“幻觉跳步”。"
+    },
+    {
+      "term": "PQC vs QKD",
+      "brief": "PQC（后量子密码）是运行在普通经典电脑上的抗量子数学软件算法；QKD（量子密钥分发）是依赖单光子器件与专用光纤的物理硬件通信技术。"
+    },
+    {
+      "term": "CNSA 2.0",
+      "brief": "美国国家安全局发布的商用国家安全算法套件 2.0，规定了向 ML-KEM、ML-DSA、LMS/XMSS 等抗量子算法过渡的时间表（2027 年起新采购强制合规）。"
+    },
+    {
+      "term": "攻击单调递增律",
+      "brief": "密码分析界著名经验铁律（Attacks only get better）：理论裂纹虽当下实用成本极高，但常随后续研究持续压缩常数，故须提前部署多元防线。"
+    }
+  ]
+}

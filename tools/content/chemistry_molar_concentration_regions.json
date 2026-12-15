@@ -1,0 +1,1363 @@
+{
+  "author_head": "62718fccc97a37ed0b517ad4958b68ee237ca893",
+  "mapping_policy": "Exact displayed concept+other_text, each indexed example, and full SVG+fallback; no topic-based inference or precision correction to frozen original.",
+  "lessons": {
+    "CHEM-BASE-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0023-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0023",
+              "scope": "partial-answer",
+              "detail": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "11.7/(58.5)=0.200",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "算式数值25.0 g",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "5个H₂O",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "reason": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "excerpt": "n=m/M或m=nM",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            },
+            {
+              "excerpt": "0.200 mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "盐量0.10 mol需晶体0.10 mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "5H₂O",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "reason": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/recap/2",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "excerpt": "11.7 g÷58.5 g/mol=0.200 mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "本区部分方法：从c与最终V求n；没有展示稀释前后同组分守恒或25mL完整数值答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.200 mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "excerpt": "n=m/M",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            },
+            {
+              "excerpt": "先从指定c和最终体积求n",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "本区部分方法：从c与最终V求n；没有展示稀释前后同组分守恒或25mL完整数值答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0023-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0023",
+              "scope": "partial-answer",
+              "detail": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "理论称量数值25 g",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "五份H₂O",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "reason": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0023-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0023",
+              "scope": "partial-answer",
+              "detail": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "n=11.7/58.5=0.200 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "源题表示25.0 g",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "5份H₂O计入",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "reason": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "excerpt": "m=0.10 mol×250 g/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "excerpt": "n=11.7/58.5=0.200 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            },
+            {
+              "excerpt": "结论1为0.200 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "源题写25.0 g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "五个水组成符号",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0023-APPLY-2",
+              "reason": "部分给出候选的结晶水数5及CuSO₄·5H₂O结果，但本课水合物是已知，未展示其2.50/1.60g失水实验推断。"
+            },
+            {
+              "excerpt": "m/M的量纲",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分关键方法m=nM已接触；未给该题0.05000 mol、2.925 g称量或操作全解。"
+            },
+            {
+              "excerpt": "m/M的量纲",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：质量与mol的m/M或m=nM换算环节已接触；未给NaOH密度/质量分数链或6.0 mol/L答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0007-APPLY-1",
+            "CHEM-BASE-0007-APPLY-2",
+            "CHEM-BASE-0008-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0008",
+              "scope": "partial-answer",
+              "detail": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.100 mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0007-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能补1 atm",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=pV/(RT)",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            },
+            {
+              "excerpt": "0.100 mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0007-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能唯一求n",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "6.02×10²²",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0007-APPLY-1",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0007-APPLY-2",
+            "CHEM-BASE-0008-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0008",
+              "scope": "partial-answer",
+              "detail": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能直接得到0.10 mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "n=pV/(RT)",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0007-APPLY-1",
+            "CHEM-BASE-0007-APPLY-2",
+            "CHEM-BASE-0008-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0008",
+              "scope": "partial-answer",
+              "detail": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "=0.100 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0007-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能唯一求n",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=pV/(RT)",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            },
+            {
+              "excerpt": "n=0.100 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0007-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能唯一求n",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=pV/RT",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "极有限前提：理想气体状态方程n=pV/RT可用于密度推导；本区未给ρ比=M比或44 g/mol结论。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0008-APPLY-1",
+            "CHEM-BASE-0008-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2",
+            "CHEM-BASE-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "core-answer",
+              "detail": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0007",
+              "scope": "partial-answer",
+              "detail": "极有限前提：理想气体状态方程提示求n需状态量；本区未分析25°C、2.24 L缺压强的题设或给其条件不足结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "得44 g/mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "平均32 g/mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0008-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "M̄=Σx_iM_i",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "excerpt": "在28与44之间",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            },
+            {
+              "excerpt": "pV=nRT",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "极有限前提：理想气体状态方程提示求n需状态量；本区未分析25°C、2.24 L缺压强的题设或给其条件不足结论。"
+            },
+            {
+              "excerpt": "44 g/mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "32 g/mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0008-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "摩尔分数非负且和为1",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "excerpt": "在28与44之间",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0008-APPLY-1",
+            "CHEM-BASE-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0007",
+              "scope": "partial-answer",
+              "detail": "极有限前提：理想气体状态方程提示求n需状态量；本区未分析25°C、2.24 L缺压强的题设或给其条件不足结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "M=44 g/mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "pV=nRT",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0007-APPLY-2",
+              "reason": "极有限前提：理想气体状态方程提示求n需状态量；本区未分析25°C、2.24 L缺压强的题设或给其条件不足结论。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0008-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "core-answer",
+              "detail": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "32 g/mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0008-APPLY-2",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "由x与1−x作同样加权",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "excerpt": "若平均值越出组分端点",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0008-APPLY-1",
+            "CHEM-BASE-0008-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "core-answer",
+              "detail": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "M=22×2.0=44 g/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "M̄=128 g/4 mol=32 g/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0008-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "M̄=Σx_iM_i",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "excerpt": "平均不能越端点",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            },
+            {
+              "excerpt": "得44 g/mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0008-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "平均32 g/mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0008-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "84 g+44 g=128 g、总4 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "部分关键方法：按摩尔分数加权、和为1；未给He/O₂的4/32/18或x=0.50完整数值答案。"
+            },
+            {
+              "excerpt": "不能越出端点",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "核心范围判断已接触：已给N₂/CO₂两端28与44和越界不可能判据，支持否定26；未给实际测量26或负比例解。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0009": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0005",
+              "scope": "core-answer",
+              "detail": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.80 mol/L",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能直接写c(H⁺)=0.10 mol/L",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不称独立Na₂SO₄分子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "excerpt": "强弱与浓稀是两维",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "excerpt": "反求n=cV",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "excerpt": "反求n=cV",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "excerpt": "c_B=n_B/V溶液",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            },
+            {
+              "excerpt": "0.80 mol/L",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能写c(H⁺)=0.10 mol/L",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "2Na⁺/式单位",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "excerpt": "电离比例不同于实际离子浓度",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "/recap/0",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "excerpt": "c=n/V",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0005",
+              "scope": "core-answer",
+              "detail": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.80 mol/L",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "每式单位给2Na⁺",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "excerpt": "n=cV关系闭合",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "excerpt": "n=cV关系闭合",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "excerpt": "c盐=0.20 mol/0.500 L",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-BASE-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "局部接触：醋酸部分电离与形式/实际微粒浓度的区分；该摘录未直接比较电离比例、不同溶液离子浓度或迁移能力，未给候选的电导判断完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能直接写同一数值",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "每种实际微粒浓度相等",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "局部接触：醋酸部分电离与形式/实际微粒浓度的区分；该摘录未直接比较电离比例、不同溶液离子浓度或迁移能力，未给候选的电导判断完整结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-BASE-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0005",
+              "scope": "core-answer",
+              "detail": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0010",
+              "scope": "partial-answer",
+              "detail": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.80 mol/L",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "弱电离；缺Ka等条件",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "2份Na⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "excerpt": "电离比例≠实际离子浓度",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "excerpt": "c(Na⁺)=0.40/0.500=0.80 mol/L",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            },
+            {
+              "excerpt": "c=0.80 mol/L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "不能直接写0.10 mol/L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "每式单位2Na⁺、1SO₄²⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "核心实体判断与2:1组成计数已接触，未用该候选0.10 mol晶体求0.20N_A/0.10N_A完整个数。"
+            },
+            {
+              "excerpt": "电离比例不同于实际浓度",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "部分关键区分：电离比例不等于实际离子浓度；未分析迁移能力/相对电导事实或给该题不能推翻的完整结论。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分方法：n=cV，未给候选理论称量2.925g或精度/配液操作全解。"
+            },
+            {
+              "excerpt": "可反求n=cV",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分方法：n=cV及最终体积概念，未展开c₁V₁=c₂V₂稀释守恒或25mL数值答案。"
+            },
+            {
+              "excerpt": "c=n/V可反求n=cV",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "部分方法：c=n/V的最终浓度环节已接触；未给NaOH密度/质量分数/质量转换或6.0 mol/L完整答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0010": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0010-APPLY-1",
+            "CHEM-BASE-0010-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "6.0 mol/L",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "w=两质量比不变",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0010-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=cV及m=nM",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "excerpt": "c=n/V",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "excerpt": "n=cV",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            },
+            {
+              "excerpt": "6.0 mol/L",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "w不变",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0010-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=cV、m=nM",
+              "locator": "/recap/1",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "excerpt": "m=nM",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "excerpt": "6.0 mol→6.0 mol/L",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "excerpt": "n=cV",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0010-APPLY-1",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "6.0 mol/L",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            },
+            {
+              "excerpt": "先求n=cV再m=nM",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "excerpt": "n溶质=m溶质/M",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "excerpt": "n溶质=m溶质/M",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "excerpt": "c=n/V",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "excerpt": "先求n=cV",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "质量分数w不变",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0010-APPLY-2",
+              "reason": "完整数值/结论与该题关键依据已接触。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0010-APPLY-1",
+            "CHEM-BASE-0010-APPLY-2",
+            "CHEM-EXPT-0008-APPLY-1",
+            "CHEM-BASE-0006-APPLY-1",
+            "CHEM-BASE-0006-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0006",
+              "scope": "partial-answer",
+              "detail": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "c=6.0 mol/1.00 L=6.0 mol/L",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "c↓、ρ↓；w不变",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0010-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=cV，m=nM",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "excerpt": "240 g÷40 g/mol→6.0 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "excerpt": "240 g÷40 g/mol→6.0 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "excerpt": "c=6.0 mol/1.00 L=6.0 mol/L",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "excerpt": "n=cV，m=nM",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            },
+            {
+              "excerpt": "c=6.0 mol/L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0010-APPLY-1",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "c与ρ下降、w不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0010-APPLY-2",
+              "reason": "本区域给出该题的关键方法或答案；不再视为陌生题。"
+            },
+            {
+              "excerpt": "n=cV、m=nM",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0008-APPLY-1",
+              "reason": "部分称量链方法n=cV再m=nM已给；本题为NaOH质量分数换算，未给NaCl候选2.925g、0.05000mol或操作全解。"
+            },
+            {
+              "excerpt": "240 g÷40 g/mol→6.0 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0006-APPLY-1",
+              "reason": "部分质量↔mol方法已接触；未给NaCl题11.7/58.5或0.200 mol答案。"
+            },
+            {
+              "excerpt": "240 g÷40 g/mol→6.0 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0006-APPLY-2",
+              "reason": "部分质量↔mol方法已接触；未给水合晶体1:1与5个结晶水条件或25.0g称量答案。"
+            },
+            {
+              "excerpt": "除1.00 L",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分c=n/V方法已接触；未给Na₂SO₄→2Na⁺系数或0.80 mol/L数值答案。"
+            },
+            {
+              "excerpt": "反向可用n=cV",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "部分n=cV方法已接触；未给稀释前后同组分守恒或25mL完整答案。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" role="img" aria-label="系统边界划定决定外力与内力转换及动量守恒判据对比图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .hdr-pill-red { fill: #fdf1ef; stroke: #e5b8b0; stroke-width: 1; }
+      .hdr-pill-teal { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .hdr-txt-teal { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .bound-red { fill: #fdf1ef; fill-opacity: 0.45; stroke: #b84a39; stroke-width: 1.8; stroke-dasharray: 6 4; }
+      .bound-teal { fill: #edf5f1; fill-opacity: 0.48; stroke: #245f52; stroke-width: 1.8; stroke-dasharray: 6 4; }
+      .earth-out { fill: #f5f3ec; stroke: #8aa39a; stroke-width: 1.4; }
+      .earth-in { fill: #dcebe4; stroke: #245f52; stroke-width: 1.4; }
+      .lbl-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #b84a39; dominant-baseline: central; }
+      .lbl-teal { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .lbl-muted { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .tag-red { fill: #fdf1ef; stroke: #b84a39; stroke-width: 1.2; }
+      .tag-teal { fill: #edf5f1; stroke: #245f52; stroke-width: 1.2; }
+      .conc-txt-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .conc-txt-teal { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-red-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#b84a39"/>
+    </marker>
+    <marker id="arr-teal-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-amber-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#c48b2e"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="412" rx="10"/>
+
+  <!-- 左卡：方案 ① 仅圈小球 -->
+  <rect class="card" x="22" y="16" width="348" height="340" rx="10"/>
+  <rect class="hdr-pill-red" x="56" y="26" width="280" height="28" rx="14"/>
+  <text class="hdr-txt-red" x="196" y="40">选法 ①：仅选「小球」为系统</text>
+
+  <!-- 虚线边界只圈小球 -->
+  <rect class="bound-red" x="108" y="68" width="156" height="76" rx="38"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#b84a39" x="278" y="92">系统边界</text>
+  <line x1="264" y1="90" x2="275" y2="88" stroke="#b84a39" stroke-width="1.2"/>
+
+  <!-- 小球 -->
+  <circle cx="186" cy="106" r="21" fill="#ffffff" stroke="#245f52" stroke-width="1.8"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#25302e" x="186" y="106" text-anchor="middle" dominant-baseline="central">小球</text>
+
+  <!-- 穿界重力箭头 -->
+  <line x1="186" y1="128" x2="186" y2="206" stroke="#b84a39" stroke-width="2.6" marker-end="url(#arr-red-d)"/>
+  <text class="lbl-red" x="200" y="162">重力 mg</text>
+  <rect x="198" y="176" width="156" height="28" rx="6" fill="#fdf1ef" stroke="#e5b8b0" stroke-width="1"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#b84a39" x="276" y="190" text-anchor="middle" dominant-baseline="central">穿过边界 → 属外力</text>
+
+  <!-- 界外地球 -->
+  <rect class="earth-out" x="62" y="220" width="256" height="48" rx="10"/>
+  <text class="lbl-muted" x="190" y="244">地球（在边界外，属外界环境）</text>
+
+  <!-- 左卡结论 -->
+  <rect class="tag-red" x="36" y="284" width="320" height="54" rx="8"/>
+  <text class="conc-txt-red" x="196" y="301">合外力 F<tspan baseline-shift="sub" font-size="10.5">外</tspan> = mg ≠ 0</text>
+  <text class="conc-txt-red" x="196" y="322">⇒ 小球系统动量不守恒</text>
+
+  <!-- 右卡：方案 ② 合圈小球 + 地球 -->
+  <rect class="card" x="390" y="16" width="348" height="340" rx="10"/>
+  <rect class="hdr-pill-teal" x="420" y="26" width="288" height="28" rx="14"/>
+  <text class="hdr-txt-teal" x="564" y="40">选法 ②：合圈「小球 + 地球」</text>
+
+  <!-- 扩大的虚线边界框住小球与地球 -->
+  <rect class="bound-teal" x="412" y="66" width="304" height="206" rx="22"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#245f52" x="646" y="86" text-anchor="middle">扩大系统边界</text>
+
+  <!-- 小球 -->
+  <circle cx="512" cy="106" r="21" fill="#ffffff" stroke="#245f52" stroke-width="1.8"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#25302e" x="512" y="106" text-anchor="middle" dominant-baseline="central">小球</text>
+
+  <!-- 界内成对内力（等大反向） -->
+  <line x1="512" y1="128" x2="512" y2="164" stroke="#245f52" stroke-width="2.4" marker-end="url(#arr-teal-d)"/>
+  <line x1="512" y1="216" x2="512" y2="178" stroke="#c48b2e" stroke-width="2.4" marker-end="url(#arr-amber-d)"/>
+  <text class="lbl-teal" x="526" y="144">F<tspan baseline-shift="sub" font-size="10.5">地→球</tspan></text>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#8f5d14" x="526" y="196" dominant-baseline="central">F<tspan baseline-shift="sub" font-size="10.5">球→地</tspan></text>
+
+  <rect x="588" y="136" width="114" height="54" rx="7" fill="#ffffff" stroke="#c6dcd3" stroke-width="1"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#245f52" x="645" y="154" text-anchor="middle">界内成对内力</text>
+  <text font-family="'Cambria Math', serif" font-size="14.5" font-weight="700" fill="#8f5d14" x="645" y="176" text-anchor="middle">∑F<tspan baseline-shift="sub" font-size="10.5">内</tspan> = 0</text>
+
+  <!-- 界内地球 -->
+  <rect class="earth-in" x="434" y="218" width="260" height="42" rx="10"/>
+  <text font-family="'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#245f52" x="564" y="239" text-anchor="middle" dominant-baseline="central">地球（纳入系统内部）</text>
+
+  <!-- 右卡结论 -->
+  <rect class="tag-teal" x="404" y="284" width="320" height="54" rx="8"/>
+  <text class="conc-txt-teal" x="564" y="301">∑F<tspan baseline-shift="sub" font-size="10.5">外</tspan> = 0（忽略他星）</text>
+  <text class="conc-txt-teal" x="564" y="322">⇒ 系统总动量严格守恒</text>
+
+  <!-- 底部总结带 -->
+  <rect class="foot-bar" x="22" y="368" width="716" height="32" rx="8"/>
+  <text class="foot-txt" x="38" y="384">判据：<tspan class="foot-em">界外施力为外力</tspan>；扩大边界可把外力转为内力（<tspan class="foot-em">∑F<tspan baseline-shift="sub" font-size="10.5">内</tspan> = 0</tspan> 不改总动量）</text>
+</svg>

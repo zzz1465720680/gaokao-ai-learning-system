@@ -1,0 +1,839 @@
+{
+  "science_sha256": "12afb75496a4d741befdc2431da0cfb3ff79a42111317c1b1f164bacd43aa49c",
+  "science_version": "merged-science-e92460d-20261001-v1+nucleic-chemistry-20261002-v1+math-venn-20261002-v1+math-bisection-20261002-v1+physics-sensor-control-20261002-v1+biology-experimental-units-20261002-v1+chemistry-solution-preparation-20261002-v1+math-finite-geometric-sum-20261002-v1",
+  "science_meta": {
+    "lessons": 40,
+    "worked_examples": 80,
+    "worked_steps": 426,
+    "native_diagrams": 10,
+    "unsupported_native_diagrams": 4,
+    "human_reviewed": false,
+    "recovery_scope": "24 verified e92460d authored guides plus the 9 unchanged current guides; scope adapters reuse exact source wording. Not the prior full corpus. Later outline addition: one authored chemistry nucleic-acid lesson, not historical recovery. Later outline deepening: Venn explanations for an existing set topic; no new knowledge point or questions. Later outline deepening: existing bisection examples, stopping branches and a fixed four-halving demonstration. Existing physics sensor topic gains two worked control/verification examples and one fixed circuit/flow visual; original card and questions are unchanged, and real experiment completion is not inferred from simulation. Existing biology experimental-unit topic gains two worked design/data examples and one fixed fictional hierarchy visual; original cards and questions remain unchanged, and diagram use is not evidence of actual experimentation. Existing chemistry solution-preparation topic gains two complete examples and a fixed procedure/n-over-V visual; original card and questions remain unchanged. Models do not certify an actual solution or completion of the required experiment. Existing finite geometric-sum topic gains two fully explained examples and one exponent-aligned visual; original card, definition prerequisite and questions remain unchanged. Finite-sum branches do not certify the entire sequence unit.",
+    "outline_added_ids": [
+      "CHEM-ORGC-0033"
+    ],
+    "outline_deepened_ids": [
+      "MATH-LOGIC-0003",
+      "MATH-FUNC-0018",
+      "PHY-EXP-0023",
+      "BIO-EXPT-0007",
+      "CHEM-EXPT-0008",
+      "MATH-SEQ-0005"
+    ]
+  },
+  "science_sources": [
+    {
+      "subject": "physics",
+      "title": "OpenStax Physics 2.4 — Velocity vs. Time Graphs",
+      "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs",
+      "supports": [
+        "PHY-MECH-0004"
+      ],
+      "scope": "速度—时间图像的斜率与位移面积；原创数据和逐差算例由代数独立核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 1, 6.1 — Solving Problems with Newton’s Laws",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "supports": [
+        "PHY-MECH-0014"
+      ],
+      "scope": "研究对象、隔离受力图与连接体的牛顿第二定律；原创摩擦参数单独核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Intermediate Algebra 2e, 7.6 — Solve Rational Inequalities",
+      "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities",
+      "supports": [
+        "MATH-ALG-0004"
+      ],
+      "scope": "分式不等式的定义域、关键点与区间判号。基本不等式指南另给出平方非负的自包含依据与等号检查。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry, 4.3 — Reaction Stoichiometry",
+      "url": "https://openstax.org/books/chemistry/pages/4-3-reaction-stoichiometry",
+      "supports": [
+        "CHEM-BASE-0012"
+      ],
+      "scope": "配平方程式的摩尔计量关系；原创建模明确完全反应与限量条件。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry, 17.1 — Balancing Oxidation-Reduction Reactions",
+      "url": "https://openstax.org/books/chemistry/pages/17-1-balancing-oxidation-reduction-reactions",
+      "supports": [
+        "CHEM-BASE-0013"
+      ],
+      "scope": "氧化失电子、还原得电子与半反应电子配平。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology, 3.4 — Proteins",
+      "url": "https://openstax.org/books/biology/pages/3-4-proteins",
+      "supports": [
+        "BIO-CELL-0008"
+      ],
+      "scope": "氨基酸残基、肽键与脱水连接的结构关系；线性/环状计数和给定质量由原创条件推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 12.3 — Laws of Inheritance",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "supports": [
+        "BIO-GENE-0006"
+      ],
+      "scope": "分离定律、独立分配和遗传概率；原创条件筛选与致死模型已写明全部假设。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 1, 6.3 — Centripetal Force",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "supports": [
+        "PHY-MECH-0024"
+      ],
+      "scope": "径向加速度与实际力的合成；绳与杆的约束、强度区间及有限时间边界由本指南在明确模型下推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 2, 8.1 — Capacitors and Capacitance",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+      "supports": [
+        "PHY-EM-0011"
+      ],
+      "scope": "平行板电容、几何结构、场强与电荷面密度关系；原创恒压和孤立电荷守恒分支另行核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Calculus Volume 1, 4.5 — Derivatives and the Shape of a Graph",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "supports": [
+        "MATH-DER-0008"
+      ],
+      "scope": "由导数符号判断区间单调性；原创参数范围、必要性反例和边界立方改写均在解答中自包含证明。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e, 3.3 — Two Basic Rules of Probability",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability",
+      "supports": [
+        "MATH-PROB-0007"
+      ],
+      "scope": "条件概率的乘法与互斥事件加法；原创三来源归一化、无放回抽球和第三次预测由这些关系推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 13.4 — Equilibrium Calculations",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations",
+      "supports": [
+        "CHEM-PRIN-0017"
+      ],
+      "scope": "初始—变化—平衡的组织方式、反应方向和结果核验；本题平衡常数是明确给定的教学条件，非实际温度数据引用。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 14.3 — Relative Strengths of Acids and Bases",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+      "supports": [
+        "CHEM-PRIN-0024"
+      ],
+      "scope": "酸电离平衡、小电离近似与比例检查；本指南将 5% 明确为题目精度约定，并独立检查水电离。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 46.2 — Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "supports": [
+        "BIO-CELL-0028"
+      ],
+      "scope": "总初级生产与扣除生产者呼吸后的净量关系；分段 CO₂ 与明暗瓶 O₂ 场景为原创，暗呼吸替代及全天外推均另列假设。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 11.1 — The Process of Meiosis",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+      "supports": [
+        "BIO-GENE-0002"
+      ],
+      "scope": "减一同源分离、减二姐妹分离及两次分裂间无再次复制；原创染色体与核 DNA 质量计数固定对象和 n/C 基准。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Calculus Volume 1, 4.5 — Derivatives and the Shape of a Graph",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "supports": [
+        "MATH-DER-0010"
+      ],
+      "scope": "导数符号、单调分支与极值；本指南的三次函数参数分类、受限对数方程值域和临界去重均另行完整推导，不引用教材例题。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 2, 13.3 — Motional Emf",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf",
+      "supports": [
+        "PHY-EM-0042"
+      ],
+      "scope": "动生电动势、导杆电流与安培力以及机械功率和焦耳热的关系；原创非稳态功率、阻值分热和累计电荷计算在明确模型下推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 15.1 — Precipitation and Dissolution",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+      "supports": [
+        "CHEM-PRIN-0031"
+      ],
+      "scope": "溶度积、离子积、共离子浓度与选择性沉淀判据；原创建模金属及常数为题设数据，去除标准与允许损失的交集另行计算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 45.3 — Environmental Limits to Population Growth",
+      "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+      "supports": [
+        "BIO-ECO-0005"
+      ],
+      "scope": "经典逻辑斯谛模型、环境容纳量和数量超过 K 时的负净增长；原创参数反推、配方极值与两情景的条件改变均由给定方程核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e · 4.3 Binomial Distribution",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution",
+      "supports": [
+        "MATH-PROB-0010"
+      ],
+      "scope": "仅核对二项模型的固定次数、独立、同概率条件及均值/方差公式；两组题设、数值、推导和图解为原创。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e · 4.5 Hypergeometric Distribution",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-5-hypergeometric-distribution",
+      "supports": [
+        "MATH-PROB-0010"
+      ],
+      "scope": "仅核对有限总体不放回抽样的依赖关系；本指南的组合概率、两种方差对比均按原创题设另行推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax College Physics 2e, 8.5 — Inelastic Collisions in One Dimension",
+      "url": "https://openstax.org/books/college-physics-2e/pages/8-5-inelastic-collisions-in-one-dimension",
+      "supports": [
+        "PHY-MECH-0044"
+      ],
+      "scope": "完全非弹性碰撞的共同速度、动量与动能的区别；相向车与碰后摩擦滑行的数字、分段推导和图示均为原创，不照搬教材题目。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 17.7 — Electrolysis",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+      "supports": [
+        "CHEM-PRIN-0037"
+      ],
+      "scope": "电荷、法拉第常数与半反应的电子计量；库存耗尽切换、副反应份额和串联参数是本指南明确给出的原创模型条件。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "IUPAC Gold Book — current efficiency (C01458)",
+      "url": "https://goldbook.iupac.org/terms/view/C01458",
+      "supports": [
+        "CHEM-PRIN-0037"
+      ],
+      "scope": "目标电极反应电流与总电流的比值及其与产率的关系；本题只含同向阴极还原反应，无金属再溶解，按题设阶段使用恒定电流效率。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 46.2 — Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "supports": [
+        "BIO-ECO-0012"
+      ],
+      "scope": "支持食物网中的能量流、呼吸耗散及生物量与能量流的区别；该书另以生产量比定义 TLTE，本指南不将其等同于题设的同化量比。本文公式口径、简化收支、份额与效率区间均在题目内单独定义。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "普通高中化学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%889%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+      "printed_pages": [
+        49,
+        51
+      ],
+      "pdf_pages": [
+        52,
+        54
+      ],
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "选择性必修有机化学基础：核酸组成、结构、功能；磷酯键识别与氢键配对。",
+      "original_standard_term": "磷酯键"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.1 — Nucleotides and Nucleic Acids",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-1-nucleotides-and-nucleic-acids",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "核苷/核苷酸、2′糖差异和3′/5′磷酸二酯连接。仅核对基础事实，以下题目、文字与图为原创。",
+      "accessed": "2026-10-02"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.2 — Base Pairing in DNA",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-2-base-pairing-in-dna",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "反向平行、互补配对与常见碱基间氢键模型；计数案例原创。",
+      "accessed": "2026-10-02"
+    },
+    {
+      "title": "普通高中数学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        15
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "scope": "已有集合知识点的Venn图形表达；一则原例扩展图解，一则原创人数情境，不新增刷题。",
+      "subject": "math",
+      "supports": [
+        "MATH-LOGIC-0003"
+      ]
+    },
+    {
+      "title": "普通高中数学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        22
+      ],
+      "pdf_pages": [
+        25
+      ],
+      "scope": "已有二分法知识点的程序框图、区间更新和误差控制；不新增卡片或练习题。",
+      "subject": "math",
+      "supports": [
+        "MATH-FUNC-0018"
+      ]
+    },
+    {
+      "title": "2025物理课标：传感器与简单自动控制实验",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%888%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "bd3df92fb779dbac6ce5bbc55dd4f5f0c9cecd45d34a14b99245739db88ab559",
+      "printed_pages": [
+        29,
+        42
+      ],
+      "pdf_pages": [
+        32,
+        45
+      ],
+      "subject": "physics",
+      "supports": [
+        "PHY-EXP-0023"
+      ],
+      "scope": "传感器与学生必做实验的学习流程支持；示范和图不等于实际实验完成。",
+      "principle_sources": [
+        {
+          "title": "OpenStax University Physics Volume2 §10.2",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+          "supports": "串并联、分压与输入负载原则，原创数值另行核算。"
+        },
+        {
+          "title": "Texas Instruments: CIRCUIT060076 overview",
+          "url": "https://www.ti.com/tool/CIRCUIT060076",
+          "supports": "仅阈值附近噪声与滞回边界；未照搬其反相电路或参数。"
+        }
+      ]
+    },
+    {
+      "id": "biology-experimental-units-20261002",
+      "title": "2025生物学课标：探究设计、如实记录与定量解释",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%8810%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "printed_pages": [
+        6,
+        51,
+        52,
+        57,
+        75
+      ],
+      "pdf_pages": [
+        9,
+        54,
+        55,
+        60,
+        78
+      ],
+      "scope": "Inquiry and evidence requirements; fictional values and unit-count examples are authored teaching models, not official sample-size requirements or completed experiments.",
+      "human_reviewed": false
+    },
+    {
+      "id": "chemistry-solution-preparation-20261002",
+      "title": "2025化学课标：必修配液实验与完整过程",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%889%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "printed_pages": [
+        12,
+        104
+      ],
+      "pdf_pages": [
+        15,
+        107
+      ],
+      "scope": "Required solution-preparation experiment; authored classroom models explain operations and n/V but do not certify real preparation or replace supervised practical work.",
+      "human_reviewed": false
+    },
+    {
+      "id": "math-finite-geometric-sum-20261002",
+      "title": "2025数学课标：探索有限等比数列前n项和",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "scope": "Explore finite geometric sums and applications; current course retains nonzero-term/nonzero-ratio definition. This does not claim all sequence representations or optional induction are covered.",
+      "human_reviewed": false
+    }
+  ],
+  "math_sha256": "eaabdf29d62ead776b19b3dbf6df478d42c5d5ddf944fc66f5b5347d0beb6d67",
+  "math_card": {
+    "id": "MATH-SEQ-0011",
+    "module": "SEQ",
+    "kb": "mathematics",
+    "nameCn": "数列·错位相减求和",
+    "nameEn": "",
+    "level": 3,
+    "importance": "high",
+    "prereq": [
+      "MATH-SEQ-0005",
+      "MATH-SEQ-0010"
+    ],
+    "skillIds": [
+      "MATH-SEQ-S0011"
+    ],
+    "unitIds": [
+      "MATH-SEQ-U03"
+    ],
+    "what": "当通项是一次下标因子乘等比项时，将总和乘公比后错位相减，可把一次系数的差转为常数。",
+    "why": "推导中最容易遗漏首项或最后的额外项，必须对齐相同幂次。",
+    "rules": [
+      "写出原和与乘公比后的和。",
+      "按同一幂次相减，边界单独保留。",
+      "先处理公比为一的退化情况，其他情况再除以$1-q$。"
+    ],
+    "conditions": [
+      "本卡处理有限和；公比可为负但须注意符号。"
+    ],
+    "formula": "$\\sum_{k=1}^n kq^{k-1}=\\frac{1-(n+1)q^n+nq^{n+1}}{(1-q)^2}$，$q\\ne1$。",
+    "positives": [
+      "$\\sum_{k=1}^n k2^{k-1}=(n-1)2^n+1$。"
+    ],
+    "negatives": [
+      "把末尾$nq^n$项与不存在的原和项相消。",
+      "直接记公式却不核对指数从$k$还是$k-1$开始。"
+    ],
+    "examples": [
+      {
+        "en": "",
+        "zh": "【原创母题】求$S_n=1+2\\cdot2+3\\cdot2^2+\\cdots+n2^{n-1}$。",
+        "analysis": "作$2S_n-S_n$，同幂次系数相减后得到$S_n=n2^n-(1+2+\\cdots+2^{n-1})=(n-1)2^n+1$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求$T_n=\\sum_{k=1}^n k/2^k$。",
+        "analysis": "代入有限和公式或作$T_n-(1/2)T_n$，得$T_n=2-(n+2)/2^n$。验$n=1$为$1/2$，一致。"
+      }
+    ],
+    "examHow": [
+      "等差乘等比结构求和。",
+      "变式系数拆分后合并有限和。"
+    ],
+    "examTraps": [
+      "首尾漏项。",
+      "指数偏移或差的方向导致符号错。"
+    ],
+    "pitfalls": [
+      "错位后的最末项没有配对，必须保留。",
+      "两者相差整体因子$q$，先检查首项。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "普通等比和",
+        "diff": "普通等比和的系数相同；错位相减处理随下标线性变化的系数。"
+      }
+    ],
+    "typicalErrors": [
+      "把末尾$nq^n$项与不存在的原和项相消。 → 错位后的最末项没有配对，必须保留。",
+      "直接记公式却不核对指数从$k$还是$k-1$开始。 → 两者相差整体因子$q$，先检查首项。"
+    ],
+    "trainItems": [
+      "【Q-MATH-SEQ-0011-TR-01】求$1+4+12+32$。\n【答案与解析；作答后显示】对应$n=4$，$(4-1)2^4+1=49$。",
+      "【Q-MATH-SEQ-0011-TR-02】公比$q=1$时$\\sum_{k=1}^n kq^{k-1}$是多少？\n【答案与解析；作答后显示】$n(n+1)/2$，不可套含零分母公式。",
+      "【Q-MATH-SEQ-0011-TR-03】$\\sum kq^k$与$\\sum kq^{k-1}$关系是什么？\n【答案与解析；作答后显示】前者为后者的$q$倍。"
+    ],
+    "testItems": [
+      "【Q-MATH-SEQ-0011-TE-01】求$\\sum_{k=1}^5 k/2^k$。\n【答案与解析；作答后显示】$2-7/32=57/32$。",
+      "【Q-MATH-SEQ-0011-TE-02】求$\\sum_{k=1}^n(2k-1)2^{k-1}$。\n【答案与解析；作答后显示】拆为$2\\sum k2^{k-1}-\\sum2^{k-1}$，结果为$(2n-3)2^n+3$。"
+    ],
+    "mastery": "能独立列出两行错位式、保留边界项，并以首项检查公式。；两个检测题须独立完成且理由正确；条件识别、方法选择、推理运算、结论检验各计一项，四项均通过才记为本次掌握。至少间隔一天再次无提示检索通过，才标为稳定；看过答案后的复答不充当独立证据。",
+    "related": [
+      "MATH-SEQ-0005",
+      "MATH-SEQ-0010"
+    ],
+    "reviewRule": "建议默认复习日为学习后的第1、3、7、14、30、60天，可由个人表现调整；先闭卷提取公式和适用条件，再做未见答案的变式。猜对、依赖提示或只记住答案不升级；错误缩短间隔并定位前置缺口；连续两次同类错误进入REINFORCEMENT。间隔是工程配置，不是保证最优的研究结论。",
+    "domain": "数列",
+    "topic": "数列",
+    "learning_objectives": [
+      "能独立列出两行错位式、保留边界项，并以首项检查公式。",
+      "能解释本卡公式的适用条件，并用反例否定过度推广。",
+      "能在不同题面中识别同一数学结构，完整写出母题的推理链。"
+    ],
+    "memory_tips": "同幂对齐，首尾不丢。",
+    "question_ids": [
+      "Q-MATH-SEQ-0011-TR-01",
+      "Q-MATH-SEQ-0011-TR-02",
+      "Q-MATH-SEQ-0011-TR-03",
+      "Q-MATH-SEQ-0011-TE-01",
+      "Q-MATH-SEQ-0011-TE-02"
+    ],
+    "source_refs": [
+      "MATH-SRC-CURR2020",
+      "MATH-SRC-CURR2025-BIBLIO",
+      "MATH-SRC-SCOPE",
+      "MATH-SRC-ORIGINAL",
+      "MATH-SRC-SCHEMA"
+    ],
+    "verification_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+  },
+  "math_lesson": {
+    "id": "MATH-SEQ-0011",
+    "subject": "math",
+    "title": "数列·错位相减求和",
+    "module": "SEQ",
+    "topic": "数列",
+    "objectives": [
+      "能独立列出两行错位式、保留边界项，并以首项检查公式。",
+      "能解释本卡公式的适用条件，并用反例否定过度推广。",
+      "能在不同题面中识别同一数学结构，完整写出母题的推理链。"
+    ],
+    "prerequisites": [
+      "MATH-SEQ-0005",
+      "MATH-SEQ-0010"
+    ],
+    "related": [
+      "MATH-SEQ-0005",
+      "MATH-SEQ-0010"
+    ],
+    "question_ids": [
+      "Q-MATH-SEQ-0011-TR-01",
+      "Q-MATH-SEQ-0011-TE-01"
+    ],
+    "extension_ids": [
+      "Q-MATH-SEQ-0011-TR-02",
+      "Q-MATH-SEQ-0011-TR-03",
+      "Q-MATH-SEQ-0011-TE-02"
+    ],
+    "worked_examples": [
+      {
+        "en": "",
+        "zh": "【原创母题】求$S_n=1+2\\cdot2+3\\cdot2^2+\\cdots+n2^{n-1}$。",
+        "analysis": "作$2S_n-S_n$，同幂次系数相减后得到$S_n=n2^n-(1+2+\\cdots+2^{n-1})=(n-1)2^n+1$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求$T_n=\\sum_{k=1}^n k/2^k$。",
+        "analysis": "代入有限和公式或作$T_n-(1/2)T_n$，得$T_n=2-(n+2)/2^n$。验$n=1$为$1/2$，一致。"
+      }
+    ],
+    "minutes": 35,
+    "completion": "两道核心题各标记“学会了”或“有疑惑”，自动保存本课进度并安排复习。",
+    "tasks": [
+      {
+        "title": "理解概念与条件",
+        "minutes": 7,
+        "goal": "能独立列出两行错位式、保留边界项，并以首项检查公式。"
+      },
+      {
+        "title": "完成两道核心题",
+        "minutes": 25,
+        "goal": "先独立思考，再展开参考；解释所用规律，并逐题标记学会或疑惑。"
+      },
+      {
+        "title": "检查易错点与知识联系",
+        "minutes": 3,
+        "goal": "用一条易错点检查思路；有疑惑的内容留在记录中，按到期日期复习。"
+      }
+    ]
+  },
+  "math_questions": {
+    "Q-MATH-SEQ-0011-TR-01": {
+      "id": "Q-MATH-SEQ-0011-TR-01",
+      "knowledge_id": "MATH-SEQ-0011",
+      "subject": "math",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "求$1+4+12+32$。",
+      "context": "",
+      "answer": "对应$n=4$，$(4-1)2^4+1=49$。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "数学工程包原创题库",
+      "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+    },
+    "Q-MATH-SEQ-0011-TR-02": {
+      "id": "Q-MATH-SEQ-0011-TR-02",
+      "knowledge_id": "MATH-SEQ-0011",
+      "subject": "math",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "公比$q=1$时$\\sum_{k=1}^n kq^{k-1}$是多少？",
+      "context": "",
+      "answer": "$n(n+1)/2$，不可套含零分母公式。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "数学工程包原创题库",
+      "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+    },
+    "Q-MATH-SEQ-0011-TR-03": {
+      "id": "Q-MATH-SEQ-0011-TR-03",
+      "knowledge_id": "MATH-SEQ-0011",
+      "subject": "math",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "$\\sum kq^k$与$\\sum kq^{k-1}$关系是什么？",
+      "context": "",
+      "answer": "前者为后者的$q$倍。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "数学工程包原创题库",
+      "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+    },
+    "Q-MATH-SEQ-0011-TE-01": {
+      "id": "Q-MATH-SEQ-0011-TE-01",
+      "knowledge_id": "MATH-SEQ-0011",
+      "subject": "math",
+      "type": "open",
+      "stage": "assessment",
+      "prompt": "求$\\sum_{k=1}^5 k/2^k$。",
+      "context": "",
+      "answer": "$2-7/32=57/32$。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "数学工程包原创题库",
+      "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+    },
+    "Q-MATH-SEQ-0011-TE-02": {
+      "id": "Q-MATH-SEQ-0011-TE-02",
+      "knowledge_id": "MATH-SEQ-0011",
+      "subject": "math",
+      "type": "open",
+      "stage": "assessment",
+      "prompt": "求$\\sum_{k=1}^n(2k-1)2^{k-1}$。",
+      "context": "",
+      "answer": "拆为$2\\sum k2^{k-1}-\\sum2^{k-1}$，结果为$(2n-3)2^n+3$。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "数学工程包原创题库",
+      "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+    }
+  },
+  "definition_card": {
+    "id": "MATH-SEQ-0004",
+    "module": "SEQ",
+    "kb": "mathematics",
+    "nameCn": "数列·等比定义、通项与符号",
+    "nameEn": "",
+    "level": 1,
+    "importance": "must",
+    "prereq": [
+      "MATH-ALG-0008",
+      "MATH-SEQ-0001"
+    ],
+    "skillIds": [
+      "MATH-SEQ-S0004"
+    ],
+    "unitIds": [
+      "MATH-SEQ-U01"
+    ],
+    "what": "等比数列的相邻非零项之比恒为非零常数；指数中的间隔数控制各项变化。",
+    "why": "负公比会交替变号，从平方关系反推时常出现符号分支。",
+    "rules": [
+      "按常用定义各项非零且公比非零。",
+      "通项指数为$n-1$。",
+      "下标和相同的两项积相同，但由积恢复中项时需保留正负可能。"
+    ],
+    "conditions": [
+      "零数列不按本卡非零项定义归入等比数列；题目另给广义定义时依题意。"
+    ],
+    "formula": "$a_n=a_1q^{n-1}$；$a_m a_n=a_p a_q\\ (m+n=p+q)$。",
+    "positives": [
+      "$1,-2,4,-8,\\ldots$公比为$-2$。"
+    ],
+    "negatives": [
+      "等比数列各项必须为正。",
+      "由$a_2^2=a_1a_3$就取正平方根。"
+    ],
+    "examples": [
+      {
+        "en": "",
+        "zh": "【原创母题】等比列$a_1=3,a_3=12$，求可能公比。",
+        "analysis": "$3q^2=12$，所以$q=\\pm2$；没有正项条件时两者均成立。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】等比列$a_2=6,a_5=-48$，求通项。",
+        "analysis": "$q^3=-8$得$q=-2$；$a_1=6/(-2)=-3$，通项$a_n=-3(-2)^{n-1}$。"
+      }
+    ],
+    "examHow": [
+      "隔项比求公比。",
+      "负公比与中项正负分支。"
+    ],
+    "examTraps": [
+      "开偶次方漏负根。",
+      "零项与常用等比定义冲突。"
+    ],
+    "pitfalls": [
+      "负公比可使符号交替，负首项也可保持全负。",
+      "中项可能为负，需结合其他条件判号。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "指数函数",
+        "diff": "正公比等比列可看作指数函数在整数上的取值；负公比不直接对应实数域指数函数。"
+      }
+    ],
+    "typicalErrors": [
+      "等比数列各项必须为正。 → 负公比可使符号交替，负首项也可保持全负。",
+      "由$a_2^2=a_1a_3$就取正平方根。 → 中项可能为负，需结合其他条件判号。"
+    ],
+    "trainItems": [
+      "【Q-MATH-SEQ-0004-TR-01】$a_1=2,q=3$，求$a_4$。\n【答案与解析；作答后显示】$2\\times3^3=54$。",
+      "【Q-MATH-SEQ-0004-TR-02】$1,-1,1,-1$公比是什么？\n【答案与解析；作答后显示】$-1$。",
+      "【Q-MATH-SEQ-0004-TR-03】非零常数列是等比列吗？\n【答案与解析；作答后显示】是，公比为$1$。"
+    ],
+    "testItems": [
+      "【Q-MATH-SEQ-0004-TE-01】等比列$a_1=1,a_4=8$，求$q$。\n【答案与解析；作答后显示】$q^3=8$，实数公比唯一为$2$。",
+      "【Q-MATH-SEQ-0004-TE-02】正项等比列$a_1=2,a_3=18$，求$a_2$。\n【答案与解析；作答后显示】$a_2^2=36$且正项，故$a_2=6$。"
+    ],
+    "mastery": "能准确计算间隔幂并按条件保留或排除公比符号分支。；两个检测题须独立完成且理由正确；条件识别、方法选择、推理运算、结论检验各计一项，四项均通过才记为本次掌握。至少间隔一天再次无提示检索通过，才标为稳定；看过答案后的复答不充当独立证据。",
+    "related": [
+      "MATH-ALG-0008",
+      "MATH-SEQ-0001"
+    ],
+    "reviewRule": "建议默认复习日为学习后的第1、3、7、14、30、60天，可由个人表现调整；先闭卷提取公式和适用条件，再做未见答案的变式。猜对、依赖提示或只记住答案不升级；错误缩短间隔并定位前置缺口；连续两次同类错误进入REINFORCEMENT。间隔是工程配置，不是保证最优的研究结论。",
+    "domain": "数列",
+    "topic": "数列",
+    "learning_objectives": [
+      "能准确计算间隔幂并按条件保留或排除公比符号分支。",
+      "能解释本卡公式的适用条件，并用反例否定过度推广。",
+      "能在不同题面中识别同一数学结构，完整写出母题的推理链。"
+    ],
+    "memory_tips": "隔几项，乘几次公比。",
+    "question_ids": [
+      "Q-MATH-SEQ-0004-TR-01",
+      "Q-MATH-SEQ-0004-TR-02",
+      "Q-MATH-SEQ-0004-TR-03",
+      "Q-MATH-SEQ-0004-TE-01",
+      "Q-MATH-SEQ-0004-TE-02"
+    ],
+    "source_refs": [
+      "MATH-SRC-CURR2020",
+      "MATH-SRC-CURR2025-BIBLIO",
+      "MATH-SRC-SCOPE",
+      "MATH-SRC-ORIGINAL",
+      "MATH-SRC-SCHEMA"
+    ],
+    "verification_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING"
+  },
+  "math_source_sha256": "45d637423394743b176c7cfb05b5cf4de3677054315a11a4ceaa7cc0759a2247",
+  "unchanged_files": {
+    "js/ui/app.js": "d474a8b6034bd34b645c26a725a5c20141f90d80f584d2c7e55d1a88c4069d89",
+    "js/ui/dom.js": "e2a73f8a5d8b215f256fb31fca9d3a35333fd588acaf1c9f01288e3b85d44dae",
+    "js/ui/pages-courses.js": "efafb35a3acf01d30d972f262db7b79cba172f7caa97693ef4f5a7a20eba22d0",
+    "js/ui/pages-dashboard.js": "c195c8fb06ae0ea542d61d96e156593b4859e29c2e62bf1847174c63f2807265",
+    "js/ui/pages-kb.js": "383be3cd88eba1dfc3e57082a7a3b6531864b78f6f6caaed99a49dd00910de34",
+    "js/ui/pages-learning.js": "d06c81d8b49d50f0dfa7f60204428c4a4526a34e66d898979f1f86412773d2ae",
+    "js/ui/pages-lesson.js": "a0574b60905ec1255e705c89b883f1e84d777f34ffe2fccebc6da7ef3ce1f06e",
+    "js/ui/pages-library.js": "2367c46e7cd86ff28776499b4d2fe749b84601602c020a249a5277fe92a49b17",
+    "js/ui/pages-modules.js": "11f034b1cf44f2863858c203f0ca700ff1b6fec0c1d50db424c937c232a0d726",
+    "js/ui/pages-papers.js": "70ef477776b26d28d81d46074345d5f3a65b6ac909a0e790f4f5b0385c03d894",
+    "js/ui/pages-physics.js": "e836251a7611657d59c66c94807b702d23ecb9d7fb65a4d2f114bc86bcae520c",
+    "js/ui/pages-plan.js": "564d57c20dc689edc34a4a87f14bbcf95a0173d1496ce28fdefc22fc397ef3f8",
+    "js/ui/pages-records.js": "4834efecea0508fc6d48191696870ea04e7e399c910448c3f7bf12dff1bc4a95",
+    "js/ui/pages-study-flow.js": "5fb2056d20092ed965f60ef02fede1f714a63b53aa83ec6a915d8ec40ba9735c",
+    "js/ui/pages-teaching.js": "325396add4a530c625fa612332539e2ba5709ea1fd15f76e0c3bdd2d5e747f94",
+    "js/ui/reference-panels.js": "44412ea6fd2a8d56a7ddc74913cbc9fcd0e5868e3a5909fa220eb5724cd9cf5c",
+    "js/core/ai.js": "2dfe176ebeee391e4f2b9d92a7eec9a52d6230735cba1330caa4835f506b5b1b",
+    "js/core/course_content.js": "0880c737cc42462a5e8b247759d1ea1973a5bd31f088a8a3e65382db53366b0e",
+    "js/core/curriculum_runtime.js": "100969347253037034374f50b9992cab25442e87e8282829cd000de41b0ef668",
+    "js/core/engine.js": "37d20f88a8e5c342576cab9147c640b72a8a3ef5a1f963f0b56375430839ab74",
+    "js/core/learning_checks.js": "4239310af3bcd110ac6774e28abaa7452d5bd40382a3f463eae1eabcd2903381",
+    "js/core/lesson.js": "16a8b22f03d5537f7e7eb00d95b9df20babf1d6e7bd2d7bd0258888546627869",
+    "js/core/lesson_contract.js": "c8f09201d9171a6e3faf46bfd958a160b9616625d980051d0752a34f06d9399e",
+    "js/core/papers.js": "e57d5c7bd71b3a8480a2dd6511bbf63a58255a9f6257dee248502cda98fc9302",
+    "js/core/question_engine.js": "04e67cd17a817b8a4ddcc22def3e575145de7ea371f43d133cc7a3dc8f015813",
+    "js/core/remediation.js": "0dbc415382a0485bb8b9a716a37927fc6a07a52258247386e0506942a82bd60b",
+    "js/core/storage_db.js": "2cb8f7e504495aae0f62c487bcdcdaf2d7c01947d001737bd238217345353706",
+    "js/core/store.js": "235ebaa4fd97796ac521a8257f8c87a8998de8eb6924343af32d2553303ae180",
+    "js/core/study_flow.js": "701498199070c85276e39d83f34c27538542264e826fdb1991f2c29963bc5197",
+    "js/core/subjects.js": "d911b79b0b2c91f461d3a1c4421f854f5d55ccbc47c639e8ce2981085280eb59",
+    "js/data/biology.js": "6b05735c01deae50f96e01669966b077f0f76ba6d024604ee840832e68fa1169",
+    "js/data/chemistry.js": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc",
+    "js/data/course.js": "2f6e94e2d0632e67ace50fad91a9a7321caf5475cd7ba2fd8b1cd26b52250097",
+    "js/data/courseContent.js": "cc83d6808ccfb72052225b39807f7ea275e447a3982621ae670687c74e0c8bf8",
+    "js/data/dailyPlans.js": "eb00aaa55f31e65d57c589ec2a5a2775928f5459f1f2404e8bd60e74d5f00c32",
+    "js/data/importedPapers.js": "fd7ee53c95642e447dbdfdbc5c703bc969d9cdbe5a2898ef420eb24d1f245972",
+    "js/data/knowledgeBase.js": "1bab100195d2ddd3a1e713114fa8b73c882264edb3d79962e9ad84812bdf9adc",
+    "js/data/learningMaterials.js": "9dff8d655f74f2c3c47a905a88521bb3096cd70280d76c7c5be66b6406dcbac0",
+    "js/data/math.js": "4bc344f13a378bbe19974cd10b122eba25b4ada3ccbdbeccd43eaca55e027a05",
+    "js/data/physics.js": "12271221f1944ed195866857d7f24ec73e06ed70e87a001b45ddac3059b2db12",
+    "js/data/physicsChecks.js": "823f4a0905fa3f0474bddbc6743679b336430d81292296c1e6c9b0a168b3b25b",
+    "js/data/questionBank.js": "5bb6c9edc7c4f0b39c03991c77293c181dd1d8f1a14a7e91a4936d283461fc66",
+    "js/data/sources.js": "72b17839662e2990f10593854f9ed797a9b3545c51411d91ee1c5e539c002048",
+    "js/data/subjectConnections.js": "4be2a951d91fddd5ceaf405f60952ed4bb6288b84356b99fabc70d91a3b2a6dc",
+    "js/data/taskContracts.js": "80ee877cabd5a588afa439f19f8dac8354660619b4d0578ab6f840543863815e",
+    "js/data/teachingGuides.js": "2d1c1e3f0dcfbeef25463956e251ac6489991884fa1806a13a3fea876e70b9b1",
+    "js/data/wordList.js": "efbf110f3c095c69d66c3c03dea0851a4c5e6c257e1b73421d5987f6cc283c26",
+    "js/data/wordList3500.js": "5915fcb79286a55564c85701182bb973f6c34898eda398250579a3976de07b51"
+  },
+  "renderer_before_sha256": "be4fc24409221446aa8dd7ab41a1ee372fee9bc9d5bc00e8de1e260660f3498d",
+  "renderer_after_sha256": "25afb4aae1a461783510089bbed7a63441cd11d4a19cc0b1d025feeee7005346",
+  "visual_fragment_sha256": "c2f2d1b6b81d62b75980cd5fe810b3f05493927f4ab47c693735aa1520f8bf19"
+}

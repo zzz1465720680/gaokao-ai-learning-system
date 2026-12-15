@@ -1,0 +1,140 @@
+{
+  "id": "CRYPTO-L07",
+  "course_id": "cryptography-and-pqc",
+  "order": 7,
+  "part_id": "part-3",
+  "part_title": "第三篇 · 互联网信任底座与现代密码奇迹：TLS、区块链与零知识",
+  "title": "超越加密本身：端到端通信、区块链签名与零知识证明",
+  "subtitle": "从 Signal 双棘轮与比特币链上公钥危机，到“不露底牌自证清白”的零知识逻辑魔法",
+  "estimated_minutes": 16,
+  "tags": ["端到端加密", "双棘轮协议", "比特币BIP-360", "零知识证明", "同态加密"],
+  "lead": "很多人以为密码学的全部本事就是“把一段话锁进信封发给服务器”。其实在过去十几年里，密码学早已远远跨越了“点对点保密通信”的边界，成长为一套在互不信任的陌生人之间凭空锻造秩序的“数字信任操作系统”。当你连聊天软件公司的服务器都不愿托付隐私时，Signal 双棘轮协议让每一条消息都自带一把一次性进化钥匙；当比特币把数万亿美元财富直接系在一串椭圆曲线公钥上时，2026 年 12 月的风暴立刻照出了去中心化账本比传统银行脆弱十倍的结构软肋；而最令人拍案叫绝的零知识证明，甚至能让你一字不露底牌，就让最怀疑你的裁判百分百折服！",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、连服务器也看不见的私密对话：端到端加密与 Signal“双棘轮”奇迹",
+      "paragraphs": [
+        "先澄清一个许多人常年混淆的认知误区：你用普通聊天软件发消息时，哪怕全程开启了上一课讲的 HTTPS / TLS 1.3，那保护的也只是**“你的手机 ↔ 软件公司服务器”**这一段网线。你的消息一进公司机房，服务器就必须用 TLS 会话密钥把它解成明文，存进数据库或做审核转发，然后再重新加密发给你的朋友——这意味着软件公司自身、或者攻破了它机房的黑客，原则上能看见每一句聊天内容。",
+        "**端到端加密（End-to-End Encryption, E2EE）** 彻底改写了这套规则：消息在离开你手机键盘的那一毫秒，就已经用只有你和好友两部手机握有的秘密钥匙锁死；聊天软件的服务器彻底退化成一名“蒙着眼睛的邮差”，只负责搬运一包包完全读不懂的乱码信封，哪怕整个机房被拖库，流出去的也全是天书！",
+        "但端到端加密在工程上藏着两道极难伺候的鬼门关：第一，半夜三点我给好友发消息时，他的手机关机断网了，怎么在不在线的情况下做 Diffie-Hellman 握手？第二，万一今天我的手机不小心中了木马，当前聊天密钥被黑客偷走了一秒，难道过去三年的历史记录和未来十年的新对话就全都完蛋了吗？",
+        "由密码学家 Trevor Perrin 与 Moxie Marlinspike 打造的 **Signal 协议**（如今不仅驱动 Signal，也被 WhatsApp、Apple iMessage 后量子升级版 `PQ3` 等广泛借鉴）给出了堪称艺术品的双绝招：\n• 第一招叫 **X3DH（扩展三重 Diffie-Hellman）**：好友离线前会提前把一批用完即删的“一次性预置公钥（One-Time Prekeys）”寄存在服务器上；你半夜发消息时随手取走一把，混合对方的长期身份公钥与自己刚生成的临时密钥，瞬间拼出共享密钥（如今更已叠加 `ML-KEM` 升级成抗量子的 **PQXDH**）！\n• 第二招就是享誉密码学界的 **双棘轮算法（Double Ratchet）**！机械里的“棘轮”有一个迷人特性——齿轮只能单向咔哒往前转，绝对倒不回去。在双棘轮通信里，第一根“对称哈希棘轮”保证**每发一条消息，密钥就经过一次单向 SHA-256 链条咔哒往前跳一格并立刻销毁旧钥匙**——这样哪怕此刻密钥失窃，黑客也绝对算不回一分钟前的旧消息（**前向保密**）；而每当你和好友一来一回切换说话权时，第二根“Diffie-Hellman 棘轮”又会顺手夹带一对全新的临时椭圆曲线公钥，把一股新鲜的真随机血液注入密钥池！这意味着哪怕黑客今天偷偷复制了你手机里的当前状态，只要你俩正常互发两句消息，棘轮咔哒一转，**信道就会像拥有免疫系统一样自动“自愈”**，把偷窥者彻底甩出局外（**后向保密 / 破损后恢复**）！"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l07-1",
+        "title": "普通 TLS 中转 vs 端到端加密（E2EE）与 Signal 双棘轮自愈机制",
+        "caption": "左图对比传统 TLS 与 E2EE 的信任边界差异；右图演示双棘轮如何通过“逐条单向哈希链 + 往返 DH 注入新鲜随机性”，同时锁死历史（前向保密）并甩开窃听者（后向自愈）。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='344' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='184' y='35' text-anchor='middle' font-size='12.2' font-weight='bold' fill='var(--ec-ink)'>信任边界对比：普通 TLS vs 端到端 E2EE</text><rect x='28' y='52' width='312' height='84' rx='8' fill='var(--ec-gold)' fill-opacity='0.11' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='42' y='72' font-size='10.8' font-weight='bold' fill='var(--ec-gold)'>普通 HTTPS / TLS（仅保传输链路）</text><rect x='38' y='84' width='64' height='26' rx='4' fill='var(--ec-chip)' stroke='var(--ec-border)'/><text x='70' y='101' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>你 (手机)</text><text x='118' y='101' text-anchor='middle' font-size='9.5' fill='var(--ec-accent)'>🔒TLS</text><rect x='136' y='84' width='96' height='26' rx='4' fill='var(--ec-rose)' fill-opacity='0.18' stroke='var(--ec-rose)'/><text x='184' y='101' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-rose)'>服务器可见明文</text><text x='248' y='101' text-anchor='middle' font-size='9.5' fill='var(--ec-accent)'>🔒TLS</text><rect x='266' y='84' width='64' height='26' rx='4' fill='var(--ec-chip)' stroke='var(--ec-border)'/><text x='298' y='101' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>好友手机</text><text x='184' y='126' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>消息在服务器机房解密后再重新加密转发</text><rect x='28' y='150' width='312' height='98' rx='8' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='42' y='170' font-size='10.8' font-weight='bold' fill='var(--ec-accent)'>端到端加密 E2EE（服务器全程瞎眼）</text><rect x='38' y='184' width='64' height='26' rx='4' fill='var(--ec-accent)' fill-opacity='0.2' stroke='var(--ec-accent)'/><text x='70' y='201' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>你 (锁信)</text><rect x='136' y='184' width='96' height='26' rx='4' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-dasharray='3 2'/><text x='184' y='201' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>邮差仅见乱码</text><rect x='266' y='184' width='64' height='26' rx='4' fill='var(--ec-accent)' fill-opacity='0.2' stroke='var(--ec-accent)'/><text x='298' y='201' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>好友 (拆信)</text><path d='M 70 212 Q 184 236 298 212' fill='none' stroke='var(--ec-accent)' stroke-width='1.8'/><text x='184' y='238' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>🔒 全程端到端密文，拖库服务器也零泄露</text><rect x='372' y='12' width='376' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='560' y='35' text-anchor='middle' font-size='12.2' font-weight='bold' fill='var(--ec-ink)'>Signal 双棘轮：密钥“单向演进 + 遇盗自愈”</text><rect x='392' y='54' width='92' height='42' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)'/><text x='438' y='72' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-ink)'>链密钥 CK₁</text><text x='438' y='88' text-anchor='middle' font-size='9' fill='var(--ec-muted)'>→ 加密消息 1</text><line x1='486' y1='75' x2='510' y2='75' stroke='var(--ec-accent)' stroke-width='1.8'/><polygon points='508,70 516,75 508,80' fill='var(--ec-accent)'/><rect x='518' y='54' width='92' height='42' rx='6' fill='var(--ec-rose)' fill-opacity='0.14' stroke='var(--ec-rose)'/><text x='564' y='72' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-rose)'>链密钥 CK₂</text><text x='564' y='88' text-anchor='middle' font-size='9' fill='var(--ec-rose)'>⚠ 此刻被盗！</text><line x1='612' y1='75' x2='636' y2='75' stroke='var(--ec-accent)' stroke-width='1.8'/><polygon points='634,70 642,75 634,80' fill='var(--ec-accent)'/><rect x='644' y='54' width='88' height='42' rx='6' fill='var(--ec-accent)' fill-opacity='0.14' stroke='var(--ec-accent)'/><text x='688' y='72' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-accent)'>新 DH 注入</text><text x='688' y='88' text-anchor='middle' font-size='9' fill='var(--ec-accent)'>CK₃ 彻底自愈</text><rect x='392' y='112' width='340' height='62' rx='7' fill='var(--ec-accent)' fill-opacity='0.09' stroke='var(--ec-accent)' stroke-width='1.1'/><text x='406' y='132' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>棘轮 1（对称哈希单向链）→ 锁死过去</text><text x='406' y='150' font-size='9.6' fill='var(--ec-ink)'>CK₂ = KDF(CK₁)，发完消息 1 立刻销毁 CK₁</text><text x='406' y='165' font-size='9.3' fill='var(--ec-muted)'>黑客偷到 CK₂ 也绝无法倒推 CK₁ 解读历史消息</text><rect x='392' y='186' width='340' height='62' rx='7' fill='var(--ec-gold)' fill-opacity='0.12' stroke='var(--ec-gold)' stroke-width='1.1'/><text x='406' y='206' font-size='10.5' font-weight='bold' fill='var(--ec-gold)'>棘轮 2（往返临时 DH 换血）→ 治愈未来</text><text x='406' y='224' font-size='9.6' fill='var(--ec-ink)'>好友回复时携带全新临时 DH 公钥，重新混合根密钥</text><text x='406' y='239' font-size='9.3' fill='var(--ec-muted)'>下一回合起密钥彻底脱离被盗分支，自动踢出窃听者！</text></svg>"
+      },
+      "callout": {
+        "type": "analogy",
+        "title": "像一把“走一步毁一步、转个弯就换锁芯”的神奇保险箱",
+        "body": "普通加密像用同一把钥匙守一整年家门，钥匙丢了全年全毁；Signal 双棘轮则相当于你每说一句话就顺手烧掉刚才那把钥匙（保护过去），而且只要对方一接话，门锁立刻自动重铸一套连昨天的小偷都摸不着头脑的新锁芯（治愈未来）。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、当财富直接系在公钥上：为什么 2026 年 12 月比特币比银行更紧张？",
+      "paragraphs": [
+        "现在，把目光转回 2026 年 12 月 3 日那场震撼全球金融市场的剧烈反差：面对同一轮 NSA 后量子警报与前沿 AI 数学突破的传闻，传统商业银行波澜不惊，比特币却单日急挫 7% 至 10%、一度失守 54,000 美元防线，更有多个沉睡近十七年的早期矿工地址连夜转移数百枚 BTC。拆开密码学底层，你一眼就能看清这对冰火两重天的结构根源。",
+        "传统商业银行其实拥有两道深厚的**中心化护城河**。第一，你在银行里的存款并不是靠一条公开暴露在互联网上的椭圆曲线公钥来确权的，而是由受法律保护的中心化实名账本 + 短信/U盾/风控系统多重守护；银行对外的 TLS 证书与加密套件每两三个月就可以由运维团队在后台静悄悄统一轮换，储户毫无感知。第二，哪怕最坏的黑天鹅突然降临，银行也有紧急熔断按钮、人工核验与交易回滚能力，能够迅速止损。",
+        "而以比特币为代表的公有区块链，天生就是一座由 **SHA-256（工作量证明与 Merkle 交易树）** 与 **256 位椭圆曲线 `secp256k1`（资产所有权签名）** 直接焊死而成的无中心机器——**没有银行柜台，没有客服挂失，也没有撤回按钮，谁能拿私钥盖出合法的椭圆曲线签名，谁就是这笔巨款的绝对主人**！",
+        "更让链上持币者坐立难安的，是比特币账本上截然不同的**公钥暴露宿命**：\n• **早期“中本聪时代”的 P2PK（Pay-to-Public-Key）地址**：2009 至 2010 年最早挖出的区块奖励，设计者直接把原始 `secp256k1` 公钥赤裸裸地刻进了公开区块链！这些地址的公钥已经在全球几十万个节点硬盘里静静躺了十七年，毫无哈希遮挡——一旦 256 位椭圆曲线遭到攻破，它们就是第一批被瞬间扫空的“明牌肥羊”。这也正是 2026 年 12 月 3 日链上警报捕捉到多个沉睡十七年的古董 P2PK 地址突然苏醒、连夜将数百枚 BTC 迁往新型隔离见证（SegWit）地址的真正原因——**不是抛售，而是紧急把赤裸的公钥重新藏进哈希盾牌后面**！\n• **现代 P2PKH / SegWit 地址（及重复使用的风险）**：较新的比特币地址本质上是原始公钥经过 SHA-256 与 RIPEMD-160 两道哈希压缩后的“指纹”。只要这个地址里的币**从未花出过**，全网只看得到它的哈希指纹，看不到原始公钥，暂时还有坚固的第二支柱（哈希）替你站岗；**可一旦你从这个地址哪怕花出过一分钱，或者习惯性复用旧地址收款**，为了向全网矿工证明你有权花钱，你必须在交易里公开亮出原始公钥——从此该地址的公钥永久暴露在账本上！（注：2021 年激活的 Taproot / P2TR 地址出于效率设计，也默认将调整后的公钥直接编码在输出中，因此同样面临长暴露隐患。）",
+        "最后一道坎，是**去中心化协议升级的惊人惯性**。银行换密码库只需架构委员会拍板发版；比特币要想转向抗量子签名（例如由 Hunter Beast 与 Ethan Heilman 等人共同起草的 **BIP-360 / Pay-to-Merkle-Root（P2MR）** 提案——它提议引入新型输出类型，剔除标准 Taproot 里易暴露的 key-path 路径，为逐步接入抗量子脚本铺路），不仅要直面后量子签名体积暴涨几十倍（从 64 字节飙升至数千字节）对每个区块容量的剧烈挤压，还得说服全球互不隶属的矿工、节点、交易所与持币人达成软分叉共识，并让每一位用户亲自签名迁币。至于那数百万枚早已丢失私钥、永远没人再来迁徙的早期“僵尸币”（包括传说中中本聪名下的约百万枚 BTC），到底该任由未来量子或数学算力把它们“挖走”砸盘，还是破例通过社区共识冻结它们——这已不再只是数学题，更是一场直击区块链信仰根基的哲学大考。"
+      ],
+      "table": {
+        "title": "面对公钥危机：传统商业银行 vs 公有区块链（以比特币为例）结构性对照",
+        "headers": ["关键维度", "传统银行与中心化平台", "公有区块链（比特币 / 以太坊）"],
+        "rows": [
+          ["资产所有权最终锚点", "法律保障的中心化实名账本 + 多重风控", "纯数学私钥签名（`secp256k1`），丢钥或被算破即永久易主"],
+          ["公钥暴露风险面", "TLS 证书定期轮换，历史会话不暴露账户私钥", "早期 P2PK、Taproot 及任何已花出/复用地址公钥永久刻在公开链上"],
+          ["密码升级决策与执行", "技术团队后台统一静默升级，储户零操作", "须全网共识软分叉 + 解决大体积签名区块瓶颈 + 持币人手动迁币"],
+          ["极端突发危机止损", "可秒级冻结、人工核实或清算回滚", "交易上链确认即不可逆，无任何中心化“暂停键”"],
+          ["2026 现实防卫动作", "立刻开启 TLS 混合密钥交换防 HNDL", "严禁复用地址，把 P2PK 资产迁入哈希隐匿地址，推进 BIP-360（P2MR）"]
+        ]
+      },
+      "callout": {
+        "type": "caution",
+        "title": "哪怕平时未暴露公钥，转账广播的那十分钟也存在“短暴露窗口”",
+        "body": "即使你把币稳妥地藏在未花过的 SegWit 哈希地址里，等到你真正发起转账的那一刻，原始公钥依然必须广播进全网内存池（Mempool）等待矿工打包出块（平均约 10 分钟）。今天当然无人能在十分钟内算破 `secp256k1`，但一旦未来出现能几分钟内逆推椭圆曲线私钥的高速量子机，攻击者甚至能直接在内存池里“半路截胡”抢发一笔手续费更高的盗币交易！因此长远来看，引入抗量子签名方案势在必行。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、把密码学变成“逻辑魔术”：不露底牌自证清白的零知识证明（ZKP）",
+      "paragraphs": [
+        "聊完了让人绷紧神经的威胁与攻防，让我们来看密码学皇冠上最令人拍案叫绝、甚至带着几分哲学诗意的明珠——**零知识证明（Zero-Knowledge Proof, ZKP）**。",
+        "先问你一个看似违背人类日常直觉的脑筋急转弯：**我手里握着一个绝密答案，我要向一个极其多疑的裁判证明“我确实知道这个答案”，可全过程结束之后，裁判除了“他确实知道答案”这一句话之外，连关于答案本身的半个字、半个比特的额外信息都套不出来——这在逻辑上可能吗？**",
+        "在日常生活中，这几乎像天方夜谭：你想证明自己成年了，通常得掏出身份证把姓名、住址、精确出生年月日全亮给门口保安看；你想证明自己知道微信密码，通常得把密码输给服务器核对。可 1985 年，三位图灵奖得主 Shafi Goldwasser、Silvio Micali 与 Charles Rackoff 证明：**借助随机挑战与交互数学，这件事不仅可能，而且严密得滴水不漏！**",
+        "最经典的入门故事叫做**“阿里巴巴的魔法山洞”**。想象一座环形的奇异山洞，入口处分叉出左路 A 和右路 B，山洞最深处有一扇厚重的魔法石门把两条路连成闭环——唯有念出绝密咒语的人，才能咔哒推开石门从 A 侧穿到 B 侧。你（证明者 Peggy）声称自己掌握了咒语，想卖给多疑的买家（验证者 Victor），却又怕念出咒语后对方赖账白嫖。",
+        "你们只需按如下剧本演上一场小游戏：\n1. Victor 先背过身站在洞口外，你独自悄悄溜进山洞，**随机**挑一条路（A 或 B）走到石门前站定。\n2. Victor 走到分叉口，**随机抛硬币**大喊一声：“请从 A 路走出来！”（或者“从 B 路走出来！”）。\n3. 如果你真的知道咒语，不管刚才走的是哪边，都能轻松念咒穿门，稳稳从 Victor 指定的那条路微笑走出来！如果其实你是个骗子根本不懂咒语，那你只能祈祷自己刚才瞎蒙选的那条路碰巧撞上了 Victor 喊的方向——单轮蒙混过关的概率恰好是 $50\\%$。\n4. 把这个游戏连续重复 **20 轮**！如果你每次都百发百中，骗子连续二十次蒙对的概率只有 $(1/2)^{20} < 10^{-6}$（不到百万分之一）；重复 **40 轮**，作弊概率跌破万亿分之一！Victor 彻底折服了——可回头一想，刚才他亲眼看到的全部画面，不过是你一次次从洞口微笑着走出来，他连咒语的第一个音节都没听见，甚至连拿摄像机录下来发给第三个人看都证明不了什么（因为外人会以为你俩早就串通好演双簧呢）！",
+        "这就是零知识证明最神圣的三大支柱：**完备性**（真知者必能说服诚实裁判）、**可靠性**（骗子几乎不可能蒙混过关）、**零知识性**（裁判除了命题为真，学不到半比特额外秘密）。而在现代密码工程里，科学家更用哈希随机挑战把这种来回喊话改造成了**非交互式零知识证明（zk-SNARK / zk-STARK）**：你可以把几万笔复杂转账或隐私身份校验压缩成一枚只有几百字节的纯数学证明，验证者几毫秒一验即知真假，既保护了隐私（比如不暴露精确年龄与余额即可证明“已满 18 岁且存款足够”），又成了以太坊 **ZK-Rollup** 扩容的核心引擎（其中基于纯哈希构造的 **zk-STARK** 更是天然抗量子！）。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l07-2",
+        "title": "零知识证明经典模型：阿里巴巴魔法山洞与欺骗概率指数清零",
+        "caption": "左图还原山洞随机挑战闭环：真知咒语者每次必从指定出口现身，却从未泄露咒语本身；右图呈现骗子连续蒙对概率按 (1/2)ᵏ 指数级坠入零点，辅以三大黄金性质总结。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='364' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='194' y='35' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>阿里巴巴魔法山洞：不念咒语，如何自证会开门？</text><circle cx='194' cy='152' r='74' fill='none' stroke='var(--ec-accent)' stroke-width='2.4'/><rect x='176' y='52' width='36' height='34' fill='var(--ec-surface)'/><line x1='176' y1='64' x2='176' y2='82' stroke='var(--ec-accent)' stroke-width='2.4'/><line x1='212' y1='64' x2='212' y2='82' stroke='var(--ec-accent)' stroke-width='2.4'/><rect x='156' y='214' width='76' height='22' rx='5' fill='var(--ec-rose)' fill-opacity='0.18' stroke='var(--ec-rose)' stroke-width='1.5'/><text x='194' y='229' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-rose)'>魔法石门（需咒语）</text><text x='102' y='156' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-accent)'>左路 A</text><text x='286' y='156' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-accent)'>右路 B</text><circle cx='194' cy='58' r='10' fill='var(--ec-gold)' fill-opacity='0.25' stroke='var(--ec-gold)' stroke-width='1.3'/><text x='254' y='62' font-size='10' font-weight='bold' fill='var(--ec-gold)'>裁判 Victor 随机喊 A/B</text><circle cx='138' cy='198' r='6' fill='var(--ec-accent)'/><text x='90' y='204' font-size='9.5' font-weight='bold' fill='var(--ec-ink)'>证明者先随机藏身</text><text x='194' y='148' text-anchor='middle' font-size='10' fill='var(--ec-muted)'>真知者：随时穿门而出</text><text x='194' y='164' text-anchor='middle' font-size='10' fill='var(--ec-rose)'>骗子：单轮仅 50% 蒙对</text><text x='194' y='252' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>全程未露一字咒语，却把诚实度验得明明白白</text><rect x='390' y='12' width='358' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='569' y='35' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>骗子蒙混过关概率随轮次 k 指数崩塌</text><text x='412' y='68' font-size='10' fill='var(--ec-ink)'>k = 1 轮</text><rect x='474' y='56' width='180' height='15' rx='3' fill='var(--ec-rose)' fill-opacity='0.55'/><text x='662' y='68' font-size='9.8' font-weight='bold' fill='var(--ec-rose)'>50%</text><text x='412' y='94' font-size='10' fill='var(--ec-ink)'>k = 5 轮</text><rect x='474' y='82' width='46' height='15' rx='3' fill='var(--ec-gold)' fill-opacity='0.65'/><text x='528' y='94' font-size='9.8' fill='var(--ec-gold)'>3.125%</text><text x='412' y='120' font-size='10' fill='var(--ec-ink)'>k = 20 轮</text><rect x='474' y='108' width='8' height='15' rx='2' fill='var(--ec-accent)'/><text x='490' y='120' font-size='9.8' font-weight='bold' fill='var(--ec-accent)'>0.000095%（&lt; 百万分之一）</text><text x='412' y='146' font-size='10' fill='var(--ec-ink)'>k = 40 轮</text><rect x='474' y='134' width='3' height='15' rx='1' fill='var(--ec-accent)'/><text x='486' y='146' font-size='9.8' font-weight='bold' fill='var(--ec-accent)'>&lt; 万亿分之一（≈ 0）</text><rect x='408' y='164' width='322' height='84' rx='8' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='422' y='184' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>① 完备性：真知答案，必能 100% 通过校验</text><text x='422' y='204' font-size='10.5' font-weight='bold' fill='var(--ec-gold)'>② 可靠性：不懂答案，几乎绝无可能蒙混过关</text><text x='422' y='224' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>③ 零知识：裁判除“为真”外，零比特秘密泄露</text><text x='422' y='241' font-size='9.3' fill='var(--ec-muted)'>延伸：zk-STARK 仅依赖哈希函数，天然免疫量子攻击</text></svg>"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、密码学的星辰大海：同态加密与多方安全计算一瞥",
+      "paragraphs": [
+        "如果说零知识证明已经够颠覆常识，那现代密码学前沿还有两项听起来宛如科幻小说的能力，正在悄悄重塑云计算与人工智能的隐私边界：一个是**全同态加密（Fully Homomorphic Encryption, FHE）**，另一个是**多方安全计算（MPC）**。",
+        "想象你把一块贵重金块锁进一只装有橡皮手套的透明防弹玻璃箱里，交到外包工匠手里——工匠可以把手伸进手套里，隔着箱子把金块雕琢成精美的戒指，**可他自始至终碰不到、也拿不走哪怕一毫克金子**！全同态加密（恰恰也广泛建筑在下一篇要学的**格密码 LWE** 之上！）让云服务器能在**完全不解密**的情况下，直接对加密后的医疗影像或财务数据做加法、乘法乃至神经网络推理，算完把依然上着锁的诊断密文发回给你，只有握着私钥的你才能打开看答案。而多方安全计算则能让几家互为竞争对手的医院，在不互相暴露各自病人名单的前提下，联手算出跨院联合统计均值——比如在著名的“百万富翁问题”里，两位富豪不必亮出具体存款数字，就能只算出一句话：“到底谁更有钱？”",
+        "一路看到这里，你对密码学的眼光已经彻底蜕变：它不再只是谍战片里贴在电报机上的枯燥乱码，而是整个数字文明最深沉的契约语言——用纯粹的数学，把“只能靠人品和权威担保的信任”，锻造成了可验证、可组合、跨越山海的硬核逻辑。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "格密码的隐藏彩蛋：它不只是后量子替补，还是全同态加密的底座",
+        "body": "许多人以为格密码（LWE）只是因为量子计算机逼近才临时找来的 RSA 替代品。其实早在这波后量子迁移之前，格密码就已经凭着它独特的线性加噪结构，催生了密码学界苦寻三十年的圣杯——全同态加密（FHE）！第九课走进高维格世界时，你会再次惊叹于这套数学底座的深邃。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、带着全景 X 光眼，正式杀回 2026 年 12 月的风暴现场",
+      "paragraphs": [
+        "从古典词频分析到香农完美保密，从 AES-GCM 与 SHA-256 到 Diffie-Hellman、RSA 与椭圆曲线，再到 TLS 1.3 握手、PKI 信任链、Signal 双棘轮、比特币公钥暴露与零知识证明——至此，你已经手握一部完整立体的现代密码学 X 光机。",
+        "现在，是时候完成第一课立下的首尾呼应之约了！在接下来的压轴第四篇三课里，我们正式杀回 2026 年 11 月 30 日至 12 月 3 日这场席卷科技圈与金融界的风暴中心：先拿证据分级手术刀把官宣实锤、一线专家推断与社交谣言剥得干干净净，直面 AI + Lean 4 形式化验证与“银河算法”的真实边界；接着亲手走进高维格密码、LWE 噪声方程与 NIST 后量子三剑客的数学殿堂；最后站在工程师的机房一线，见证全人类如何借“混合握手”、Merkle 树轻证书与“密码敏捷性”，给狂奔不止的互联网完成一场零停机的“空中换引擎”。"
+      ],
+      "math_window": {
+        "title": "数理小窗：用三步高中模幂，亲手跑通一次“Schnorr 零知识身份证明”",
+        "paragraphs": [
+          "1. **如何不亮出私钥 $x$，却让对方 100% 相信我知道 $x$？** 设公开大素数 $p$ 与底数 $g$，你的私钥是保密整数 $x$，公开的公钥是 $y = g^x \\bmod p$。现在你和裁判 Victor 演一场三步数学魔术（这就是著名的 **Schnorr 协议**）：\n• **第一步（承诺）**：你随机挑一个一次性秘密数 $r$，算出公开承诺 $t = g^r \\bmod p$ 发给 Victor。\n• **第二步（随机挑战）**：Victor 抛硬币挑一个公开随机挑战整数 $c$ 发给你。\n• **第三步（应答与验算）**：你把秘密藏进一次性面具 $r$ 里，算出单个数字 $s = r + c \\cdot x$（对群阶取模）发给 Victor。Victor 根本不知道 $r$ 也不知道 $x$，他只需用公开的 $g, t, y, c, s$ 核对一道高中同底数幂等式：$$g^s \\stackrel{?}{\\equiv} t \\cdot y^c \\pmod p$$",
+          "2. **验证三大性质为何严丝合缝**：\n• **完备性（真知必过）**：如果你真知道 $x$，则 $g^s = g^{r + cx} = g^r \\cdot (g^x)^c \\equiv t \\cdot y^c \\pmod p$，等式永远成立！\n• **可靠性（骗子难蒙）**：假若骗子不懂 $x$，却能对同一承诺 $t$ 应付 Victor 的**两个不同挑战** $c_1 \\neq c_2$ 给出合法应答 $s_1, s_2$，那么立刻推出 $g^{s_1 - s_2} \\equiv y^{c_1 - c_2} = g^{x(c_1 - c_2)}$，从而可直接反算出私钥 $x = (s_1 - s_2)(c_1 - c_2)^{-1}$——也就是说，**除非骗子心里本来就握着 $x$，否则他在事先猜不中挑战 $c$ 时几乎不可能蒙对**！\n• **零知识性（零泄露）**：因为 $r$ 是每次彻底崭新均匀随机的“一次性遮罩”，就像一次性密码本一样，公开数字 $s = r + cx$ 的分布完全均匀随机，彻底掩盖了 $x$ 的任何痕迹！（把第二步裁判随机选 $c$ 换成公开哈希 $c = \\text{SHA-256}(g \\parallel y \\parallel t \\parallel \\text{消息})$，这就是极优雅的 **Schnorr 数字签名**——比特币 Taproot 升级采用的正是它！）"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "端到端加密让服务器退化为盲眼邮差；Signal 双棘轮结合“单向哈希链”与“往返临时 DH 换血”，同步实现了锁死历史的前向保密与遇盗自愈的后向保密。",
+    "比特币等公有链因早期 P2PK 及已消费地址的 `secp256k1` 公钥永久刻在公开账本上、且无中心化止损按钮与一键热升级通道，在公钥危机面前远比传统银行敏感。",
+    "零知识证明靠随机挑战与概率衰减实现了“不露底牌自证清白”，与全同态加密、多方安全计算共同把密码学拓展为构建数字信任的通用底座。"
+  ],
+  "glossary": [
+    {
+      "term": "端到端加密（E2EE）",
+      "brief": "仅通信两端设备掌握加解密密钥、连中转服务器也无法读取明文内容的强隐私通信架构。"
+    },
+    {
+      "term": "Signal 双棘轮（Double Ratchet）",
+      "brief": "结合对称单向哈希链与往返临时 DH 密钥协商的会话演进协议，每条消息更换密钥，兼具前向保密与破损后自动自愈能力。"
+    },
+    {
+      "term": "P2PK vs SegWit 哈希隐匿",
+      "brief": "比特币早期 P2PK 直接将原始公钥暴露在链上；现代 SegWit 地址在资金未花出前仅公开公钥的哈希指纹，但一旦花出或复用地址即永久暴露公钥。"
+    },
+    {
+      "term": "BIP-360（P2MR）",
+      "brief": "由 Hunter Beast 与 Ethan Heilman 等起草的比特币抗量子改进提案（Pay-to-Merkle-Root），旨在移除 Taproot 易暴露公钥的 key-path 路径并铺垫后量子脚本迁移。"
+    },
+    {
+      "term": "零知识证明（ZKP / zk-STARK）",
+      "brief": "满足完备性、可靠性与零知识性的密码学协议，允许证明者在不泄露秘密本身的前提下向验证者证实陈述为真；纯哈希构造的 zk-STARK 天然抗量子。"
+    },
+    {
+      "term": "全同态加密（FHE）",
+      "brief": "允许在无需解密的情况下直接对密文执行任意计算且解密后结果与明文计算一致的前沿密码技术，多以格密码 LWE 为底座。"
+    }
+  ]
+}

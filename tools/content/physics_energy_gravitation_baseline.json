@@ -1,0 +1,745 @@
+{
+  "base_commit": "fb2e4cfd499ec278dd82d2efa3dfadf58dce8c6e",
+  "base_tree": "f3741057a5c16449a8c3f7b83935c9c11e755d97",
+  "physics_counts": [
+    196,
+    196,
+    392
+  ],
+  "science_version": "merged-science-e92460d-20261001-v1+nucleic-chemistry-20261002-v1+math-venn-20261002-v1+math-bisection-20261002-v1+physics-sensor-control-20261002-v1+biology-experimental-units-20261002-v1+chemistry-solution-preparation-20261002-v1+math-finite-geometric-sum-20261002-v1+math-weighted-geometric-20261002-v1+physics-spring-process-20261002-v1+math-sequence-representation-20261002-v1+ester-hydrolysis-20261003+organic-structure-evidence-20261003-v1+organic-functional-reactions-20261003-v1+organic-accepted-batch-20261003-v1+organic-ester-polymers-three-20261004-v1+organic-synthesis-separation-five-20261004-v1+math-logic-foundations-four-20261004-v1+math-logic-algebra-four-20261004-v1+math-algebra-foundations-four-20261004-v1+experiment-eleven-20261004-v1+math-powers-roots-complex-four-20261004-v1+math-complex-functions-four-20261004-v1+math-function-properties-four-20261004-v1+math-function-symmetry-four-20261004-v1+math-power-exponential-logarithm-four-20261004-v1+chemistry-ten-20261004-v1+math-inverse-zeroes-parameters-four-20261004-v1+math-derivative-foundations-four-20261004-v1+math-derivative-applications-four-20261004-v1+math-derivative-synthesis-four-20261004-v1+math-sequence-foundations-four-20261004-v1+math-sequence-methods-four-20261004-v1+math-sequence-trig-foundations-four-20261004-v1+math-trig-graphs-identities-four-20261004-v1+math-trig-transformations-four-20261004-v1+math-triangle-vectors-four-20261004-v1+chemistry-process-thirteen-20261004-v1+math-vector-foundations-four-20261004-v1+math-vector-applications-four-20261004-v1+math-space-geometry-four-20261004-v1+math-space-perpendicularity-four-20261004-v1+math-space-angles-distance-four-20261004-v1+math-space-models-four-20261004-v1+math-geometry-coordinates-four-20261004-v1+math-circle-geometry-four-20261004-v1+math-conic-definitions-four-20261004-v1+math-parabola-chords-four-20261004-v1+math-conic-methods-four-20261004-v1+math-counting-foundations-four-20261004-v1+math-binomial-probability-four-20261004-v1+math-probability-foundations-four-20261004-v1+math-probability-distributions-four-20261004-v1+math-probability-models-four-20261004-v1+math-statistics-foundations-four-20261004-v1+math-statistics-regression-four-20261004-v1+math-inference-modeling-four-20261004-v1+math-exploration-final-20261004-v1+physics-foundations-four-20261004-v1+physics-kinematics-four-20261005-v1+physics-mechanics-four-20261005-v1+physics-friction-dynamics-four-20261005-v1+physics-newton-dynamics-four-20261005-v1+physics-projectile-motion-four-20261005-v1+physics-circular-work-four-20261005-v1",
+  "science_counts": [
+    289,
+    578,
+    4041
+  ],
+  "source_cards": {
+    "PHY-MECH-0035": {
+      "id": "PHY-MECH-0035",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "重力势能、零势面与保守力功",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0031"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "近地面重力势能描述物体与地球相互作用的能量，数值依赖零势面选择，但同一过程的势能变化与重力功不依赖零势面。",
+      "why": "负势能不意味着不能运动或没有能量；解题关键通常是高度差而非绝对势能值。",
+      "rules": [
+        "重力功只由起终点高度差决定，与路径无关。",
+        "上升时重力做负功、重力势能增加；下降反之。",
+        "改变零势面只给各状态势能加同一个常数，不改变能量差和预测。"
+      ],
+      "conditions": [
+        "近地面$g$可视为常量时使用$mgh$。",
+        "跨度接近天体半径时应使用万有引力势能模型。"
+      ],
+      "formula": "$E_p=mgh$；$W_g=mg(h_1-h_2)=-\\Delta E_p$。",
+      "positives": [
+        "物体位于所选零势面以下时，重力势能可以为负。"
+      ],
+      "negatives": [
+        "重力势能为负的物体不可能有正动能。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+          "analysis": "$W_g=2\\times10\\times(5-2)=60\\,\\mathrm{J}$。原势能从$100$变$40\\,\\mathrm{J}$；新零面下从$40$变$-20\\,\\mathrm{J}$，变化仍为$-60\\,\\mathrm{J}$，重力功不变。"
+        }
+      ],
+      "examHow": [
+        "零势面选择、轨迹独立性和高差计算。"
+      ],
+      "examTraps": [
+        "用斜面长度代替竖直高度差。"
+      ],
+      "pitfalls": [
+        "将零势面变更当成真实能量输入。",
+        "势能增量与重力功同号。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "功的路径依赖",
+          "diff": "重力是保守力，功不依赖路径；摩擦等力的功一般依赖具体路径与相对运动。"
+        }
+      ],
+      "typicalErrors": [
+        "“上升重力做正功”→重力向下、位移向上，所以重力做负功。"
+      ],
+      "trainItems": [
+        "【原创训练题】物体水平搬运后回到原高度，重力做功多少？",
+        "【答案与解析；作答后显示】重力总功为零，即使实际路径包含升降。"
+      ],
+      "testItems": [
+        "【闭卷检测题】“重力势能是物体独有的能量”这一说法严格吗？",
+        "【答案与解析；作答后显示】不严格。它属于物体与地球构成的相互作用系统；在地球近似固定时常简写为物体的重力势能。",
+        "【评价要点】能处理任意零势面并由高度差计算重力功与势能变化；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能处理任意零势面并由高度差计算重力功与势能变化；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-EM-0005",
+        "PHY-THERM-0003",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "功与能",
+      "learning_objectives": [
+        "解释重力势能、零势面与保守力功的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能处理任意零势面并由高度差计算重力功与势能变化。"
+      ],
+      "memory_tips": "高度差定重力功，零面只改账面数。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0036": {
+      "id": "PHY-MECH-0036",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "弹性势能与弹簧做功",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0008",
+        "PHY-MECH-0031"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "理想弹簧在弹性形变中储存弹性势能，其数值与形变量平方成正比。弹簧力一般随位置变化，不能按末弹力乘全位移算功。",
+      "why": "拉伸和压缩相同长度具有相同弹性势能，但弹力方向相反，需分别判断能量增减。",
+      "rules": [
+        "以原长状态的弹性势能为零，拉伸和压缩势能均非负。",
+        "弹簧对连接物体所做功等于弹性势能的减少量。",
+        "缓慢拉伸时外力近似等于弹力，外力功为力—形变量图像面积。"
+      ],
+      "conditions": [
+        "理想轻弹簧、劲度系数恒定且不超过弹性限度。",
+        "若有弹簧内部耗散或塑性变形，不能把全部外力功当作可恢复弹性势能。"
+      ],
+      "formula": "$E_{p,s}=\\frac12kx^2$；$W_s=\\frac12kx_1^2-\\frac12kx_2^2$。",
+      "positives": [
+        "同一弹簧压缩$2\\,\\mathrm{cm}$与伸长$2\\,\\mathrm{cm}$时弹性势能相同。"
+      ],
+      "negatives": [
+        "弹簧从原长拉长$x$时，外力功等于$kx^2$。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+          "analysis": "初势能$\\frac12\\times200\\times0.10^2=1.0\\,\\mathrm{J}$，末势能$0.16\\,\\mathrm{J}$。弹簧势能减少$0.84\\,\\mathrm{J}$，所以弹簧做正功$0.84\\,\\mathrm{J}$。不能用任一端点弹力乘缩短长度。"
+        }
+      ],
+      "examHow": [
+        "弹簧能量、压缩极值、力—形变图像面积。"
+      ],
+      "examTraps": [
+        "把最终弹力当全过程平均力。"
+      ],
+      "pitfalls": [
+        "压缩形变量为负就把势能算成负值。",
+        "忽略初始已有的弹性势能。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "弹力大小",
+          "diff": "弹力与形变量一次方相关，势能与平方相关，二者比例关系不同。"
+        }
+      ],
+      "typicalErrors": [
+        "“弹力做功等于$F_{\\text{末}}x$”→变力需取面积或势能差。"
+      ],
+      "trainItems": [
+        "【原创训练题】同一弹簧形变量从$x$变为$2x$，势能增为几倍？",
+        "【答案与解析；作答后显示】增为原来的$4$倍，增加量为原势能的$3$倍。"
+      ],
+      "testItems": [
+        "【闭卷检测题】弹簧从压缩$x$变为伸长$x$，弹力全程总功多少？",
+        "【答案与解析；作答后显示】初末弹性势能相同，总功为零；中间先释放势能再储能，并不表示各阶段功都为零。",
+        "【评价要点】能由形变量计算势能并判断不同阶段弹簧功的正负；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能由形变量计算势能并判断不同阶段弹簧功的正负；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0008",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-MECH-0046",
+        "PHY-WAVE-0003",
+        "PHY-SYN-0003",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "功与能",
+      "learning_objectives": [
+        "解释弹性势能与弹簧做功的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能由形变量计算势能并判断不同阶段弹簧功的正负。"
+      ],
+      "memory_tips": "弹力看一次方，势能看平方。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0037": {
+      "id": "PHY-MECH-0037",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "机械能守恒的系统与条件",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0034",
+        "PHY-MECH-0035",
+        "PHY-MECH-0036",
+        "PHY-BASE-0005"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "机械能是动能与所选相互作用势能之和。只有相关非保守作用不改变系统机械能时，才可把初末机械能直接相等。",
+      "why": "“光滑”是常见线索而非唯一条件；有外力也可能守恒，有弹簧也不代表只对单物体守恒。",
+      "rules": [
+        "先确定系统是否包含地球和弹簧等势能载体。",
+        "重力或弹力做功通过势能变化内部结算；其他力若总功为零，机械能可以守恒。",
+        "支持力是否做功要看接触点运动，运动斜面上的支持力不一定不做功。"
+      ],
+      "conditions": [
+        "只考虑所纳入系统的相关势能，忽略未计入的阻力、形变损耗等。",
+        "可对整个过程或分段使用，但碰撞与摩擦阶段须重新检验。"
+      ],
+      "formula": "$E_{k1}+E_{p1}=E_{k2}+E_{p2}$；一般形式$\\Delta E_{\\text{机械}}=W_{\\text{非保守}}$，需边界定义一致。",
+      "positives": [
+        "固定光滑轨道上滑块，支持力不做功，重力势能与动能互相转化。"
+      ],
+      "negatives": [
+        "只要物体只受重力和支持力，不管支承是否运动都必定机械能守恒。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+          "analysis": "取球与地球为系统，固定轨道支持力始终垂直速度，不做功。取最低点为零势面，初态$mgh$，末态$\\frac12mv^2$，所以$v=\\sqrt{2gh}$。结果与轨道形状无关，但要求确能沿轨道到达且途中不脱离改变路径。"
+        }
+      ],
+      "examHow": [
+        "固定轨道、摆、弹簧与系统选择。"
+      ],
+      "examTraps": [
+        "“光滑”被误当作任何单物体机械能守恒的充分条件。"
+      ],
+      "pitfalls": [
+        "初末零势面不一致。",
+        "漏计系统中某物体的动能。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "总能量守恒",
+          "diff": "有摩擦时总能量仍守恒，但一部分机械能转化为内能，机械能不一定守恒。"
+        }
+      ],
+      "typicalErrors": [
+        "“支持力永不做功”→固定表面约束下常不做功，运动边界须单独检查。"
+      ],
+      "trainItems": [
+        "【原创训练题】小球自由下落时，它的动能单独守恒吗？",
+        "【答案与解析；作答后显示】不守恒，动能增加；球与地球的重力势能减少，与动能之和守恒。"
+      ],
+      "testItems": [
+        "【闭卷检测题】滑块与运动斜面系统没有摩擦，能直接说滑块自身机械能守恒吗？",
+        "【答案与解析；作答后显示】不能。斜面支持力可能对滑块做功，滑块与斜面间有能量交换；应选择合适的整体系统再判断。",
+        "【评价要点】能明确系统和零势面并逐项检验机械能守恒条件；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能明确系统和零势面并逐项检验机械能守恒条件；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0034",
+        "PHY-MECH-0035",
+        "PHY-MECH-0036",
+        "PHY-BASE-0005",
+        "PHY-MECH-0024",
+        "PHY-MECH-0038",
+        "PHY-MECH-0039",
+        "PHY-MECH-0046",
+        "PHY-MECH-0031",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "功与能",
+      "learning_objectives": [
+        "解释机械能守恒的系统与条件的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能明确系统和零势面并逐项检验机械能守恒条件。"
+      ],
+      "memory_tips": "先圈系统，再查非保守功。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0025": {
+      "id": "PHY-MECH-0025",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "万有引力、重力与高度关系",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0013"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "万有引力是有质量物体之间的吸引。把球对称天体的外部引力等效为其质量集中于球心时，距离必须从球心计。",
+      "why": "表面高度与到天体中心距离混淆，会使重力加速度、卫星速率等结果系统性出错。",
+      "rules": [
+        "均匀球或球对称天体对外部质点可使用质点引力形式。",
+        "忽略天体自转等影响时，近表面重力近似等于万有引力。",
+        "随高度增大，引力加速度按中心距离平方反比减小。"
+      ],
+      "conditions": [
+        "研究天体外部；深入天体内部时不能仍把全部质量集中于球心直接使用同一式。",
+        "地表精细重力与引力存在自转等差别，本卡常用球对称、忽略自转近似。"
+      ],
+      "formula": "$F=GMm/r^2$；$g(r)=GM/r^2$；$g_h=g_0[R/(R+h)]^2$；$GM=g_0R^2$。",
+      "positives": [
+        "距地面高度等于地球半径时，到地心距离为$2R$。"
+      ],
+      "negatives": [
+        "距地面高度为$h$，引力就是$GMm/h^2$。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+          "analysis": "中心距离$r=R+h=2R$，所以$g_h=GM/(2R)^2=g_0/4$。失重卫星中的物体也仍受此引力，不可因为悬浮而置零。"
+        }
+      ],
+      "examHow": [
+        "天体质量密度估算、不同高度重力比较和中心距离辨析。"
+      ],
+      "examTraps": [
+        "高度、轨道半径与天体半径在同一题中混用。"
+      ],
+      "pitfalls": [
+        "地表重力加速度直接用于很高轨道。",
+        "误认为引力只存在于大气层内。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "质量与重量",
+          "diff": "质量反映惯性不因所处高度改变；重量与当地引力加速度有关。"
+        }
+      ],
+      "typicalErrors": [
+        "“上天后不受重力”→轨道运动通常正由引力提供向心作用。"
+      ],
+      "trainItems": [
+        "【原创训练题】某行星质量为地球的$4$倍、半径为地球的$2$倍，表面重力加速度与地球之比多少？",
+        "【答案与解析；作答后显示】$g'/g=(M'/M)/(R'/R)^2=4/4=1$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】把地球内部某点的引力写成$GM/r^2$并令$r\\to0$，得到无穷大合理吗？",
+        "【答案与解析；作答后显示】不合理，外部等效公式被用到了内部。内部引力需考虑球壳作用及半径内的质量分布，不能照搬总质量公式。",
+        "【评价要点】能明确球心距离并正确进行质量半径高度比例计算；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能明确球心距离并正确进行质量半径高度比例计算；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0013",
+        "PHY-MECH-0026",
+        "PHY-MECH-0027",
+        "PHY-MECH-0030",
+        "PHY-MECH-0028"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "万有引力与航天",
+      "learning_objectives": [
+        "解释万有引力、重力与高度关系的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能明确球心距离并正确进行质量半径高度比例计算。"
+      ],
+      "memory_tips": "引力的距离，从中心量起。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    }
+  },
+  "source_lessons": {
+    "PHY-MECH-0035": {
+      "id": "PHY-MECH-0035",
+      "subject": "physics",
+      "title": "重力势能、零势面与保守力功",
+      "module": "MECH",
+      "topic": "功与能",
+      "objectives": [
+        "解释重力势能、零势面与保守力功的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能处理任意零势面并由高度差计算重力功与势能变化。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0031"
+      ],
+      "related": [
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-EM-0005",
+        "PHY-THERM-0003",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "question_ids": [
+        "PHY-MECH-0035-practice",
+        "PHY-MECH-0035-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0036": {
+      "id": "PHY-MECH-0036",
+      "subject": "physics",
+      "title": "弹性势能与弹簧做功",
+      "module": "MECH",
+      "topic": "功与能",
+      "objectives": [
+        "解释弹性势能与弹簧做功的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能由形变量计算势能并判断不同阶段弹簧功的正负。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0008",
+        "PHY-MECH-0031"
+      ],
+      "related": [
+        "PHY-MECH-0008",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-MECH-0046",
+        "PHY-WAVE-0003",
+        "PHY-SYN-0003",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "question_ids": [
+        "PHY-MECH-0036-practice",
+        "PHY-MECH-0036-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0037": {
+      "id": "PHY-MECH-0037",
+      "subject": "physics",
+      "title": "机械能守恒的系统与条件",
+      "module": "MECH",
+      "topic": "功与能",
+      "objectives": [
+        "解释机械能守恒的系统与条件的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能明确系统和零势面并逐项检验机械能守恒条件。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0034",
+        "PHY-MECH-0035",
+        "PHY-MECH-0036",
+        "PHY-BASE-0005"
+      ],
+      "related": [
+        "PHY-MECH-0034",
+        "PHY-MECH-0035",
+        "PHY-MECH-0036",
+        "PHY-BASE-0005",
+        "PHY-MECH-0024",
+        "PHY-MECH-0038",
+        "PHY-MECH-0039",
+        "PHY-MECH-0046",
+        "PHY-MECH-0031",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "question_ids": [
+        "PHY-MECH-0037-practice",
+        "PHY-MECH-0037-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0025": {
+      "id": "PHY-MECH-0025",
+      "subject": "physics",
+      "title": "万有引力、重力与高度关系",
+      "module": "MECH",
+      "topic": "万有引力与航天",
+      "objectives": [
+        "解释万有引力、重力与高度关系的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能明确球心距离并正确进行质量半径高度比例计算。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0013"
+      ],
+      "related": [
+        "PHY-MECH-0013",
+        "PHY-MECH-0026",
+        "PHY-MECH-0027",
+        "PHY-MECH-0030",
+        "PHY-MECH-0028"
+      ],
+      "question_ids": [
+        "PHY-MECH-0025-practice",
+        "PHY-MECH-0025-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    }
+  },
+  "source_questions": {
+    "PHY-BASE-0004-check": {
+      "id": "PHY-BASE-0004-check",
+      "knowledge_id": "PHY-BASE-0004",
+      "type": "open",
+      "stage": "check",
+      "prompt": "弹簧$F-x$图为过原点直线，斜率为$100\\,\\mathrm{N/m}$。从伸长$0$到$0.10\\,\\mathrm{m}$，曲线下面积多少，表示什么？",
+      "context": "某电源端电压$U-I$图经过$(0,3.0\\,\\mathrm{V})$和$(1.0\\,\\mathrm{A},2.5\\,\\mathrm{V})$。写直线关系并解释截距、斜率。",
+      "answer": "三角形面积$\\frac12\\times100\\times0.10^2=0.50\\,\\mathrm{J}$，表示准静态拉伸时外力做功及弹性势能增加量。",
+      "plain_explanation": "先认轴，再找式，最后解释图。",
+      "rubric": [
+        "能从方程解释斜率、截距和面积，而不是只背图像口令；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0012-check": {
+      "id": "PHY-MECH-0012-check",
+      "knowledge_id": "PHY-MECH-0012",
+      "type": "open",
+      "stage": "check",
+      "prompt": "宇航员在失重舱内的惯性是否消失？",
+      "context": "$1000\\,\\mathrm{kg}$汽车与$100\\,\\mathrm{kg}$小车相互碰撞，某瞬间接触力大小为$2000\\,\\mathrm{N}$，忽略其他水平方向力。两车加速度大小如何？",
+      "answer": "没有。质量未改变，改变其运动状态仍需要力；失重指支持力等减小或为零，不是质量消失。",
+      "plain_explanation": "一对作用分两物，平衡诸力在一物。",
+      "rubric": [
+        "能正确配对相互作用力并解释等大力产生不同加速度；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0015-check": {
+      "id": "PHY-MECH-0015-check",
+      "knowledge_id": "PHY-MECH-0015",
+      "type": "open",
+      "stage": "check",
+      "prompt": "空间站内宇航员悬浮，能推出该处万有引力为零吗？",
+      "context": "质量$60\\,\\mathrm{kg}$的人站在电梯秤上，电梯以$2\\,\\mathrm{m/s^2}$的加速度减速下降。取$g=10\\,\\mathrm{m/s^2}$，秤示力是多少？",
+      "answer": "不能。宇航员与空间站共同绕地球自由落体，重力提供轨道加速度，支持力近似为零。",
+      "plain_explanation": "超失重看加速度，不看升降。",
+      "rubric": [
+        "能从运动描述或图像确定加速度并计算测力计读数；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0025-practice": {
+      "id": "PHY-MECH-0025-practice",
+      "knowledge_id": "PHY-MECH-0025",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "某行星质量为地球的$4$倍、半径为地球的$2$倍，表面重力加速度与地球之比多少？",
+      "context": "忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+      "answer": "$g'/g=(M'/M)/(R'/R)^2=4/4=1$。",
+      "plain_explanation": "引力的距离，从中心量起。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0025-check": {
+      "id": "PHY-MECH-0025-check",
+      "knowledge_id": "PHY-MECH-0025",
+      "type": "open",
+      "stage": "check",
+      "prompt": "把地球内部某点的引力写成$GM/r^2$并令$r\\to0$，得到无穷大合理吗？",
+      "context": "忽略地球自转，地表重力加速度为$g_0$。距地表高度为$R$处，引力加速度是多少？",
+      "answer": "不合理，外部等效公式被用到了内部。内部引力需考虑球壳作用及半径内的质量分布，不能照搬总质量公式。",
+      "plain_explanation": "引力的距离，从中心量起。",
+      "rubric": [
+        "能明确球心距离并正确进行质量半径高度比例计算；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0027-check": {
+      "id": "PHY-MECH-0027-check",
+      "knowledge_id": "PHY-MECH-0027",
+      "type": "open",
+      "stage": "check",
+      "prompt": "卫星在椭圆轨道近地点能用$GM/r^2=v^2/r$求速率吗？",
+      "context": "卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "answer": "不能一般使用该式。椭圆的曲率半径不等于到焦点的距离，且圆轨道速率关系不适用于任意椭圆点。",
+      "plain_explanation": "焦点定中心，面积定快慢，半长轴定周期。",
+      "rubric": [
+        "能区分椭圆几何参数并用面积和周期定律作定量比较；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0035-practice": {
+      "id": "PHY-MECH-0035-practice",
+      "knowledge_id": "PHY-MECH-0035",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "物体水平搬运后回到原高度，重力做功多少？",
+      "context": "$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+      "answer": "重力总功为零，即使实际路径包含升降。",
+      "plain_explanation": "高度差定重力功，零面只改账面数。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0035-check": {
+      "id": "PHY-MECH-0035-check",
+      "knowledge_id": "PHY-MECH-0035",
+      "type": "open",
+      "stage": "check",
+      "prompt": "“重力势能是物体独有的能量”这一说法严格吗？",
+      "context": "$2\\,\\mathrm{kg}$物体从距地面$5\\,\\mathrm{m}$移至$2\\,\\mathrm{m}$处，路径曲折，取$g=10$。求重力功，并说明改以$3\\,\\mathrm{m}$高处为零势面是否改变答案。",
+      "answer": "不严格。它属于物体与地球构成的相互作用系统；在地球近似固定时常简写为物体的重力势能。",
+      "plain_explanation": "高度差定重力功，零面只改账面数。",
+      "rubric": [
+        "能处理任意零势面并由高度差计算重力功与势能变化；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0036-practice": {
+      "id": "PHY-MECH-0036-practice",
+      "knowledge_id": "PHY-MECH-0036",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "同一弹簧形变量从$x$变为$2x$，势能增为几倍？",
+      "context": "劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+      "answer": "增为原来的$4$倍，增加量为原势能的$3$倍。",
+      "plain_explanation": "弹力看一次方，势能看平方。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0036-check": {
+      "id": "PHY-MECH-0036-check",
+      "knowledge_id": "PHY-MECH-0036",
+      "type": "open",
+      "stage": "check",
+      "prompt": "弹簧从压缩$x$变为伸长$x$，弹力全程总功多少？",
+      "context": "劲度系数$200\\,\\mathrm{N/m}$的弹簧由伸长$0.10\\,\\mathrm{m}$变为伸长$0.04\\,\\mathrm{m}$。弹簧对物体做功多少？",
+      "answer": "初末弹性势能相同，总功为零；中间先释放势能再储能，并不表示各阶段功都为零。",
+      "plain_explanation": "弹力看一次方，势能看平方。",
+      "rubric": [
+        "能由形变量计算势能并判断不同阶段弹簧功的正负；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0037-practice": {
+      "id": "PHY-MECH-0037-practice",
+      "knowledge_id": "PHY-MECH-0037",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "小球自由下落时，它的动能单独守恒吗？",
+      "context": "小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+      "answer": "不守恒，动能增加；球与地球的重力势能减少，与动能之和守恒。",
+      "plain_explanation": "先圈系统，再查非保守功。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0037-check": {
+      "id": "PHY-MECH-0037-check",
+      "knowledge_id": "PHY-MECH-0037",
+      "type": "open",
+      "stage": "check",
+      "prompt": "滑块与运动斜面系统没有摩擦，能直接说滑块自身机械能守恒吗？",
+      "context": "小球从高度$h$由静止沿任意形状的固定光滑轨道下滑至最低点，忽略空气阻力，求最低点速率。",
+      "answer": "不能。斜面支持力可能对滑块做功，滑块与斜面间有能量交换；应选择合适的整体系统再判断。",
+      "plain_explanation": "先圈系统，再查非保守功。",
+      "rubric": [
+        "能明确系统和零势面并逐项检验机械能守恒条件；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0039-check": {
+      "id": "PHY-MECH-0039-check",
+      "knowledge_id": "PHY-MECH-0039",
+      "type": "open",
+      "stage": "check",
+      "prompt": "同一方程已写$mg\\Delta h$为重力势能减少，还能再把重力功加作额外输入吗？",
+      "context": "电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+      "answer": "不能，那会把同一能量转化算两次。选用动能定理或系统能量形式时须保持记账一致。",
+      "plain_explanation": "能量不丢失，去向要写清。",
+      "rubric": [
+        "能为多能量通道建立不遗漏不重复的能量账；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-EXP-0009-practice": {
+      "id": "PHY-EXP-0009-practice",
+      "knowledge_id": "PHY-EXP-0009",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "真实阻力做负功时，动能增加与重力势能减少哪个更小？",
+      "context": "某段下落高度差$0.40\\,\\mathrm m$，初末速度分别为$1.0\\,\\mathrm{m/s}$与$3.0\\,\\mathrm{m/s}$，取$g=10\\,\\mathrm{m/s^2}$。每千克重物的势能减少与动能增加各多少？",
+      "answer": "动能增加更小，差额对应机械能向内能等转化；需排除计时和位置偏差再作定量归因。",
+      "plain_explanation": "速度独立测，初态别假定，差额先查损耗。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    }
+  },
+  "knowledge_ids": [
+    "PHY-MECH-0035",
+    "PHY-MECH-0036",
+    "PHY-MECH-0037",
+    "PHY-MECH-0025"
+  ]
+}

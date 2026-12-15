@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),katex=require('../../assets/vendor/katex/katex.min.js');
+const root=path.resolve(__dirname,'../..'),errors=[],controls=[];let count=0;
+function check(value,loc){if(typeof value==='string'){if(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(value))controls.push(loc);const matches=[...value.matchAll(/\$([^$]+)\$/g)];for(const m of matches){count++;try{katex.renderToString(m[1],{throwOnError:true,strict:'error'});}catch(e){errors.push({loc,formula:m[1],error:String(e)});}}}else if(Array.isArray(value))value.forEach((v,i)=>check(v,loc+'['+i+']'));else if(value&&typeof value==='object')for(const[k,v]of Object.entries(value))check(v,loc+'.'+k);}
+for(const file of ['tools/content/physics_mechanics_four_revision.json','tools/content/physics_mechanics_figures.json'])check(JSON.parse(fs.readFileSync(path.join(root,file),'utf8')),file);
+const result={expressions:count,errors,control_character_paths:controls,passed:!errors.length&&!controls.length,scope:'New four guide strings plus four-lesson fixed-figure catalog; no all-bank audit'};console.log(JSON.stringify(result,null,2));if(!result.passed)process.exitCode=1;

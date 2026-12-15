@@ -1,0 +1,946 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-22",
+  "schema_standard": "chinese-content-v1",
+  "title": "高考语文底层能力重构结构化内容库总目录",
+  "description": "跨学科深度阅读与归纳、非形式逻辑学与深度写作、文言文与古诗沉浸伴读、文学潜台词与细节细读四大板块",
+  "taxonomy": {
+    "deep_reading_domains": [
+      {
+        "code": "D01",
+        "name": "建筑与空间美学",
+        "focus": "工程结构约束向空间体验的因果推演"
+      },
+      {
+        "code": "D02",
+        "name": "音乐学与声学审美",
+        "focus": "抽象形式背后的结构秩序提炼"
+      },
+      {
+        "code": "D03",
+        "name": "视觉艺术与观看之道",
+        "focus": "时空哲学与认识论差异对比"
+      },
+      {
+        "code": "D04",
+        "name": "地球科学与自然地理",
+        "focus": "复杂非线性反馈与阈值效应"
+      },
+      {
+        "code": "D05",
+        "name": "历史地理与文明演进",
+        "focus": "多变量历史归因与充分/必要条件辨析"
+      },
+      {
+        "code": "D06",
+        "name": "科学哲学与认识论",
+        "focus": "概念边界与可证伪性推演"
+      },
+      {
+        "code": "D07",
+        "name": "经济人类学与制度",
+        "focus": "实证反驳常识假说的反直觉推导"
+      },
+      {
+        "code": "D08",
+        "name": "认知科学与心理学",
+        "focus": "实验设计证据链与机理解释"
+      },
+      {
+        "code": "D09",
+        "name": "生物演化与复杂系统",
+        "focus": "分析层级转换与博弈悖论消解"
+      },
+      {
+        "code": "D10",
+        "name": "技术史与媒介理论",
+        "focus": "媒介工具隐性规训机制剖析"
+      },
+      {
+        "code": "D11",
+        "name": "法学哲学与社会博弈",
+        "focus": "跳出二元对立引入第三维制度变量"
+      },
+      {
+        "code": "D12",
+        "name": "战略辩证与政论经典",
+        "focus": "动态矛盾消长与条件转化链条"
+      },
+      {
+        "code": "D13",
+        "name": "计算神经与人工智能",
+        "focus": "类脑记忆巩固、慢波睡眠仿生、反事实梦境演练、克服灾难性遗忘与自组织智能演进"
+      },
+      {
+        "code": "D14",
+        "name": "免疫学与疫苗持久性",
+        "focus": "免疫记忆四室协同分工、mRNA 双相衰减、病毒潜伏期窗与外周血机制盲区"
+      },
+      {
+        "code": "D15",
+        "name": "古生态学与再野化",
+        "focus": "晚第四纪体型选择性灭绝归因检验、营养级联重塑、逆重力养分搬运与营养级再野化边界"
+      },
+      {
+        "code": "D16",
+        "name": "农学与种业系统韧性",
+        "focus": "经验品信任秩序、农家反周期脆弱性与正式系统商业悖论、参与式育种与双轨互补"
+      },
+      {
+        "code": "D17",
+        "name": "光伏材料与热稳定性工程",
+        "focus": "钙钛矿有机阳离子热挥发逐层剥蚀、空穴传输层掺杂反叛及 HOMO 能带错配的界面破局"
+      },
+      {
+        "code": "D18",
+        "name": "天体生物与行星探测",
+        "focus": "红矮星光谱限制与非生物氧假阳性排假、极耐受微生物破除地球模板偏见及高压冰金属隔离边界"
+      },
+      {
+        "code": "D19",
+        "name": "科学哲学与可重复性",
+        "focus": "可重复性危机认识论底线辩护、贝叶斯基率谬误与发表偏倚、反驳价值负载浮动调阈"
+      },
+      {
+        "code": "D20",
+        "name": "计算传播学与回音室",
+        "focus": "交互同质性与偏向传播双维操作化度量、跨平台双极与单极分岔及黑箱算法放大机制"
+      },
+      {
+        "code": "D21",
+        "name": "认知语言与思维差异",
+        "focus": "自我移动与时间移动双视角分岔、语族/情绪人格/时空节奏三层“软组装”融合概念化"
+      },
+      {
+        "code": "D22",
+        "name": "算法公平与机器学习伦理",
+        "focus": "数据—算法—用户三元反馈闭环、间接代理歧视挫败抹除、公平定义互斥不可能性与实质衡平"
+      },
+      {
+        "code": "D23",
+        "name": "气候系统与临界级联",
+        "focus": "19 条临界交互拓扑、AMOC 停摆跨半球冰火张力、古气候跳变印证与长尺局域级联审慎定界"
+      },
+      {
+        "code": "D24",
+        "name": "人工智能对齐与治理",
+        "focus": "RICE 四原则与前向—后向对齐循环、弱监强与模型弹性反弹、安全洗白批判及开源社会技术共治"
+      },
+      {
+        "code": "D25",
+        "name": "遗产保护与微气候风险",
+        "focus": "绝湿差扩散物理推翻遇冷结露、洞窟结构体量脆序、降雨强度线性关联与精准通风防盐红线"
+      },
+      {
+        "code": "D26",
+        "name": "政治经济学与产业升级",
+        "focus": "战略定性与传统—新兴—未来三层产业载体协同"
+      },
+      {
+        "code": "D27",
+        "name": "考古实证与社会学方法",
+        "focus": "多学科实证探源“中国方案”与社会学概念提炼范式对比"
+      }
+    ],
+    "logic_writing_curriculum": [
+      {
+        "code": "L01",
+        "title": "概念界定：动笔前先把“靶心”框死",
+        "integrated_use": "并列不当/种属交叉病句、下定义限字"
+      },
+      {
+        "code": "L02",
+        "title": "拆解隐含前提：看穿话语背后的默认假设",
+        "integrated_use": "逻辑补写题（主语一致/因果过渡）"
+      },
+      {
+        "code": "L03",
+        "title": "因果机制链：别拿“贴古人例子”冒充讲道理",
+        "integrated_use": "强加因果/关联词病句排查"
+      },
+      {
+        "code": "L04",
+        "title": "钢人正反论证法：怎么把正反两面写深刻",
+        "integrated_use": "转折让步复句严密衔接"
+      },
+      {
+        "code": "L05",
+        "title": "破除虚假二元对立：在矛盾中引入“第三变量”",
+        "integrated_use": "近三年高考二元命题立意破局"
+      },
+      {
+        "code": "L06",
+        "title": "四大高频逻辑谬误排雷：滑坡、幸存者偏差、偷换概念与循环论证",
+        "integrated_use": "两面配一面/否定失当/句式杂糅"
+      },
+      {
+        "code": "L07",
+        "title": "高密度语言表达：砍掉废话与精准立论",
+        "integrated_use": "长短句变换/压缩语段/消除冗余"
+      },
+      {
+        "code": "L08",
+        "title": "800字深度文章的起承转合：准学术论文结构全流程",
+        "integrated_use": "准学术论文结构实战写作"
+      }
+    ],
+    "classical_poetry_series": [
+      {
+        "id": "series_1",
+        "series_id": "series_1",
+        "name": "人物传奇与历史博弈",
+        "target_count": 10
+      },
+      {
+        "id": "series_poetry",
+        "series_id": "series_poetry",
+        "name": "古代诗歌鉴赏真题",
+        "target_count": 2
+      }
+    ],
+    "literature_subtext_themes": [
+      {
+        "id": "theme_actions_silence",
+        "theme_id": "theme_actions_silence",
+        "name": "反常动作、克制叙述与弦外之音",
+        "target_count": 8
+      }
+    ]
+  },
+  "modules": {
+    "deep_reading": {
+      "directory": "deep_reading",
+      "total_items": 27,
+      "items": [
+        {
+          "id": "CHI-DEEP-D01",
+          "file": "deep_reading/CHI-DEEP-D01.json",
+          "domain_code": "D01",
+          "domain_name": "建筑与空间美学",
+          "title": "哥特式教堂的力学革命：飞扶壁如何重塑中世纪的光线与神圣空间",
+          "word_count": 2180,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D02",
+          "file": "deep_reading/CHI-DEEP-D02.json",
+          "domain_code": "D02",
+          "domain_name": "音乐学与声学审美",
+          "title": "巴赫〈赋格的艺术〉：当复调音乐变成精密的数学对称与时间建筑",
+          "word_count": 2240,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D03",
+          "file": "deep_reading/CHI-DEEP-D03.json",
+          "domain_code": "D03",
+          "domain_name": "视觉艺术与观看之道",
+          "title": "散点透视与焦点透视：为什么中国山水画不需要一个固定的“消失点”？",
+          "word_count": 2220,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D04",
+          "file": "deep_reading/CHI-DEEP-D04.json",
+          "domain_code": "D04",
+          "domain_name": "地球科学与自然地理",
+          "title": "大洋传送带与格陵兰冰芯：深海温盐环流如何撬动地球气候的突变开关",
+          "word_count": 2260,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D05",
+          "file": "deep_reading/CHI-DEEP-D05.json",
+          "domain_code": "D05",
+          "domain_name": "历史地理与文明演进",
+          "title": "季风、黄土与治水共同体：地理禀赋如何塑造早期东亚的制度路径",
+          "word_count": 2280,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D06",
+          "file": "deep_reading/CHI-DEEP-D06.json",
+          "domain_code": "D06",
+          "domain_name": "科学哲学与认识论",
+          "title": "波普尔的“可证伪性”：为什么一个永远不会错的理论算不上科学？",
+          "word_count": 2240,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D07",
+          "file": "deep_reading/CHI-DEEP-D07.json",
+          "domain_code": "D07",
+          "domain_name": "经济人类学与制度",
+          "title": "从太平洋石币到现代账本：货币的本质究竟是稀有实物，还是可转让的信用记忆？",
+          "word_count": 2260,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D08",
+          "file": "deep_reading/CHI-DEEP-D08.json",
+          "domain_code": "D08",
+          "domain_name": "认知科学与心理学",
+          "title": "记忆不是录像机：人类大脑为何在每次回忆时都在隐秘地“篡改”过去？",
+          "word_count": 2240,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D09",
+          "file": "deep_reading/CHI-DEEP-D09.json",
+          "domain_code": "D09",
+          "domain_name": "生物演化与复杂系统",
+          "title": "“自私的基因”与利他悖论：自然选择为何会演化出牺牲自我的群体协作？",
+          "word_count": 2260,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D10",
+          "file": "deep_reading/CHI-DEEP-D10.json",
+          "domain_code": "D10",
+          "domain_name": "技术史与媒介理论",
+          "title": "印刷术、机械钟表与现代人的时间感：工具如何反过来重塑人类的思维结构",
+          "word_count": 2240,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D11",
+          "file": "deep_reading/CHI-DEEP-D11.json",
+          "domain_code": "D11",
+          "domain_name": "法学哲学与社会博弈",
+          "title": "公地悲剧与奥斯特罗姆的破局：除了私有化与强权管制，人类如何自发守护公共资源？",
+          "word_count": 2260,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D12",
+          "file": "deep_reading/CHI-DEEP-D12.json",
+          "domain_code": "D12",
+          "domain_name": "战略辩证与政论经典",
+          "title": "矛盾转化与战略主动：〈论持久战〉如何用辩证法粉碎“唯武器论”与“速胜论”？",
+          "word_count": 2280,
+          "difficulty": 4,
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D13",
+          "domain_code": "D13",
+          "domain_name": "计算神经与人工智能",
+          "title": "语言模型也需要睡眠：从类脑记忆巩固到自组织智能演进",
+          "author": "Ali Behrouz / Farnoosh Hashemi / Adel Javanmard / Vahab Mirrokni",
+          "source": "Google Research & Cornell University / arXiv:2606.03979 (2026)",
+          "word_count": 2808,
+          "difficulty": "五星",
+          "core_competencies": [
+            "计算认知科学",
+            "类脑记忆巩固",
+            "仿生算法设计",
+            "反事实推理",
+            "认识论反思"
+          ],
+          "file": "deep_reading/CHI-DEEP-D13.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D14",
+          "domain_code": "D14",
+          "domain_name": "免疫学与疫苗持久性",
+          "title": "为何一针难求“终身保护”：疫苗免疫记忆的四重隔室与衰减谜题",
+          "author": "Andrea-Clemencia Pineda-Peña et al.",
+          "source": "npj Vaccines (2025) / doi:10.1038/s41541-025-01302-x / CC BY-NC-ND 4.0（仅限本机个人学习）",
+          "word_count": 2086,
+          "difficulty": "五星",
+          "core_competencies": [
+            "复杂因果链拆分",
+            "免疫隔室功能辨析",
+            "数据趋势与反常识转折解读",
+            "科学观测局限反思"
+          ],
+          "file": "deep_reading/CHI-DEEP-D14.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D15",
+          "domain_code": "D15",
+          "domain_name": "古生态学与再野化",
+          "title": "失去巨兽的世界：晚第四纪大型动物灭绝、因果争辩与营养级再野化",
+          "author": "Jens-Christian Svenning et al.",
+          "source": "Cambridge Prisms: Extinction (2024) / doi:10.1017/ext.2024.4 / CC BY 4.0",
+          "word_count": 2050,
+          "difficulty": "四星",
+          "core_competencies": [
+            "竞争假说排他性验证",
+            "古生态数据与基因组证据互证",
+            "生态因果链与物理改造辨析",
+            "环境修复边界理性评估"
+          ],
+          "file": "deep_reading/CHI-DEEP-D15.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D16",
+          "domain_code": "D16",
+          "domain_name": "农学与种业系统韧性",
+          "title": "信任、法律与粮仓底线：双轨种业系统的互补逻辑与韧性重构",
+          "author": "Niels P. Louwaars & Gigi Manicad",
+          "source": "Seeds, 1(4), 316–329 (2022) / doi:10.3390/seeds1040028 / CC BY 4.0",
+          "word_count": 2012,
+          "difficulty": "四星",
+          "core_competencies": [
+            "经济学物品属性推导制度安排",
+            "二元对立批判与综合范式建构",
+            "制度失灵归因剖析",
+            "跨领域证据整合"
+          ],
+          "file": "deep_reading/CHI-DEEP-D16.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D17",
+          "domain_code": "D17",
+          "domain_name": "光伏材料与热稳定性工程",
+          "title": "光电奇迹背后的热脆弱链：钙钛矿太阳能电池降解机制与工程破局",
+          "author": "Arghya Paul et al.",
+          "source": "arXiv:2509.13700 (2025) / arXiv 非独占许可（仅限本机个人学习）",
+          "word_count": 2033,
+          "difficulty": "五星",
+          "core_competencies": [
+            "工程瓶颈多节点归因",
+            "物理化学反应链路拆解",
+            "材料设计权衡悖论理解",
+            "系统性防护策略整合"
+          ],
+          "file": "deep_reading/CHI-DEEP-D17.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D18",
+          "domain_code": "D18",
+          "domain_name": "天体生物与行星探测",
+          "title": "走出地球模板的偏见：系外行星大气多样性与地外生命探测边界",
+          "author": "Sara Seager, William Bains & Janusz J. Petkowski",
+          "source": "arXiv:2506.11690v1 / Phil. Trans. R. Soc. B (2025) / CC BY 4.0",
+          "word_count": 2144,
+          "difficulty": "五星",
+          "core_competencies": [
+            "地球中心偏见破除与边界推演",
+            "天文观测信号限制推理",
+            "实验室微生物反例迁移",
+            "假阳性排假辨析"
+          ],
+          "file": "deep_reading/CHI-DEEP-D18.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D19",
+          "domain_code": "D19",
+          "domain_name": "科学哲学与可重复性",
+          "title": "实验为何屡屡“不灵了”：可重复性危机、统计幻象与无偏见理想保卫战",
+          "author": "Robert Hudson",
+          "source": "Journal for General Philosophy of Science (2021) / doi:10.1007/s10838-020-09548-w / CC BY 4.0",
+          "word_count": 2154,
+          "difficulty": "五星",
+          "core_competencies": [
+            "哲学认识论辩论拆解",
+            "贝叶斯基率谬误推理",
+            "科学社会学激励批判",
+            "价值负载边界思辨"
+          ],
+          "file": "deep_reading/CHI-DEEP-D19.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D20",
+          "domain_code": "D20",
+          "domain_name": "计算传播学与回音室",
+          "title": "算法镜厅还是自选孤岛：跨社交媒体平台“回音室效应”的定量拆解",
+          "author": "Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Quattrociocchi & Michele Starnini",
+          "source": "PNAS, 118(9), e2023301118 (2021) / doi:10.1073/pnas.2023301118 / CC BY 4.0",
+          "word_count": 1991,
+          "difficulty": "四星",
+          "core_competencies": [
+            "抽象概念双维操作化测量",
+            "跨平台对比控制变量思辨",
+            "网络结构与扩散动力学联动解构",
+            "技术架构机制归因"
+          ],
+          "file": "deep_reading/CHI-DEEP-D20.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D21",
+          "domain_code": "D21",
+          "domain_name": "认知语言与思维差异",
+          "title": "时间为何在身上转弯：一句日常歧义句揭开的认知隐喻“软组装”真相",
+          "author": "Michele I. Feist & Sarah E. Duffy",
+          "source": "Frontiers in Psychology, 14, 1213719 (2023) / doi:10.3389/fpsyg.2023.1213719 / CC BY 4.0",
+          "word_count": 1986,
+          "difficulty": "四星",
+          "core_competencies": [
+            "跨文化实证比较推理",
+            "认知心理学实验归因",
+            "隐喻动态生成观把握",
+            "静态机械映射误区纠正"
+          ],
+          "file": "deep_reading/CHI-DEEP-D21.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D22",
+          "domain_code": "D22",
+          "domain_name": "算法公平与机器学习伦理",
+          "title": "代码里真的没有偏见吗？算法不公的循环机制、定义冲突与伦理困境",
+          "author": "Ninareh Mehrabi, Fred Morstatter, Nripsuta Saxena, Kristina Lerman & Aram Galstyan",
+          "source": "ACM Computing Surveys, 54(6) / arXiv:1908.09635 (2021) / arXiv 非独占许可（仅限本机个人学习）",
+          "word_count": 2070,
+          "difficulty": "五星",
+          "core_competencies": [
+            "算法中立神话破除",
+            "闭环反馈模型构建",
+            "数学公平定义互斥辨析",
+            "均等与衡平价值审视"
+          ],
+          "file": "deep_reading/CHI-DEEP-D22.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D23",
+          "domain_code": "D23",
+          "domain_name": "气候系统与临界级联",
+          "title": "地球的多米诺开关：气候临界要素的跨半球联动与级联失稳风险",
+          "author": "Nico Wunderling, Anna S. von der Heydt, Yevgeny Aksenov et al.",
+          "source": "Earth System Dynamics, 15, 41–74 (2024) / doi:10.5194/esd-15-41-2024 / CC BY 4.0",
+          "word_count": 2013,
+          "difficulty": "五星",
+          "core_competencies": [
+            "非对称因果网络拓扑解读",
+            "跨尺度气候反馈正负辨析",
+            "模式分辨率局限识别",
+            "极端风险与低概率审慎平衡"
+          ],
+          "file": "deep_reading/CHI-DEEP-D23.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D24",
+          "domain_code": "D24",
+          "domain_name": "人工智能对齐与治理",
+          "title": "当机器比人类更会“察言观色”：AI 对齐的 RICE 蓝图与闭环挑战",
+          "author": "Jiaming Ji, Tianyi Qiu, Boyuan Chen et al.",
+          "source": "arXiv:2310.19852v6 (2023) / arXiv 非独占许可（仅限本机个人学习）",
+          "word_count": 2046,
+          "difficulty": "五星",
+          "core_competencies": [
+            "大型综述顶层框架建构",
+            "目标错位与博弈失灵归因",
+            "安全测评去伪存真分辨",
+            "社会—技术共治思维统筹"
+          ],
+          "file": "deep_reading/CHI-DEEP-D24.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D25",
+          "domain_code": "D25",
+          "domain_name": "遗产保护与微气候风险",
+          "title": "大漠暴雨中的数字防线：敦煌莫高窟壁画盐害与洞窟微气候的科学博弈",
+          "author": "Hongli Liu, Bo Zhang, Yuhong Feng, Hongtao Zhan, Yuxuan Wu & Wenlong Wang",
+          "source": "Heritage Science, 11, 200 (2023) / doi:10.1186/s40494-023-01019-x / CC BY 4.0",
+          "word_count": 2017,
+          "difficulty": "四星",
+          "core_competencies": [
+            "物理扩散机制阐释",
+            "多变量非线性关联辨析",
+            "对照组脆弱排序建构",
+            "文化遗产精细治理迁移"
+          ],
+          "file": "deep_reading/CHI-DEEP-D25.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D26",
+          "domain_code": "D26",
+          "domain_name": "政治经济学与产业升级",
+          "title": "2025福建适应性卷 · 新质生产力的战略定位与现代化产业体系",
+          "author": "魏崇辉 / 周文、何雨晴",
+          "source": "2025届高中毕业班适应性练习卷（福建）现代文阅读 I（摘编自魏崇辉、周文、何雨晴论文）",
+          "word_count": 1744,
+          "difficulty": "四星",
+          "core_competencies": [
+            "政论文本因果与层级结构梳理",
+            "传统产业、战略性新兴产业与未来产业三层辨析",
+            "权威引证论证特点剖析",
+            "跨材料策论归纳与实践路径提炼"
+          ],
+          "file": "deep_reading/CHI-DEEP-D26.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        },
+        {
+          "id": "CHI-DEEP-D27",
+          "domain_code": "D27",
+          "domain_name": "考古实证与社会学方法",
+          "title": "2026武昌实验适应性卷 · 《在文明探源中探寻“何以中国”》与《乡土中国》",
+          "author": "王巍（访谈）/ 费孝通",
+          "source": "2026届武昌实验中学高三高考适应性考试现代文阅读 I",
+          "word_count": 1937,
+          "difficulty": "四星",
+          "core_competencies": [
+            "访谈文本对话逻辑与问题补写推导",
+            "实证考古研究与社会学概念提炼的范式比较",
+            "文明判断“中国方案”与文化包容创新链条拆解",
+            "跨文本研究对象与方法差异精准提炼"
+          ],
+          "file": "deep_reading/CHI-DEEP-D27.json",
+          "has_feynman_model": true,
+          "has_confrontation_model": true
+        }
+      ]
+    },
+    "logic_writing": {
+      "directory": "logic_writing",
+      "total_lessons": 8,
+      "prompt_bank_file": "logic_writing/prompts_800w.json",
+      "lessons": [
+        {
+          "id": "CHI-LOGIC-L01",
+          "file": "logic_writing/CHI-LOGIC-L01.json",
+          "lesson_no": 1,
+          "code": "L01",
+          "title": "概念界定：动笔前先把“靶心”框死",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L02",
+          "file": "logic_writing/CHI-LOGIC-L02.json",
+          "lesson_no": 2,
+          "code": "L02",
+          "title": "拆解隐含前提：看穿话语背后的默认假设",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L03",
+          "file": "logic_writing/CHI-LOGIC-L03.json",
+          "lesson_no": 3,
+          "code": "L03",
+          "title": "因果机制链：别拿“贴古人例子”冒充讲道理",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L04",
+          "file": "logic_writing/CHI-LOGIC-L04.json",
+          "lesson_no": 4,
+          "code": "L04",
+          "title": "钢人正反论证法：怎么把正反两面写深刻",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L05",
+          "file": "logic_writing/CHI-LOGIC-L05.json",
+          "lesson_no": 5,
+          "code": "L05",
+          "title": "破除虚假二元对立：在矛盾中引入“第三变量”",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L06",
+          "file": "logic_writing/CHI-LOGIC-L06.json",
+          "lesson_no": 6,
+          "code": "L06",
+          "title": "四大高频逻辑谬误排雷：滑坡、幸存者偏差、偷换概念与循环论证",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L07",
+          "file": "logic_writing/CHI-LOGIC-L07.json",
+          "lesson_no": 7,
+          "code": "L07",
+          "title": "高密度语言表达：砍掉废话与精准立论",
+          "practice_count": 2
+        },
+        {
+          "id": "CHI-LOGIC-L08",
+          "file": "logic_writing/CHI-LOGIC-L08.json",
+          "lesson_no": 8,
+          "code": "L08",
+          "title": "800字深度文章的起承转合：准学术论文结构全流程",
+          "practice_count": 2
+        }
+      ]
+    },
+    "classical_poetry": {
+      "directory": "classical_poetry",
+      "total_items": 14,
+      "vocabulary_index_file": "classical_poetry/vocabulary_index.json",
+      "items": [
+        {
+          "id": "CHI-CLASSIC-C01",
+          "file": "classical_poetry/CHI-CLASSIC-C01.json",
+          "code": "C01",
+          "title": "李陵之祸与陇西名将之困",
+          "source": "《汉书·李陵传》与《报任安书》选段",
+          "sentence_count": 18,
+          "keyword_card_count": 10
+        },
+        {
+          "id": "CHI-CLASSIC-C02",
+          "file": "classical_poetry/CHI-CLASSIC-C02.json",
+          "code": "C02",
+          "title": "苏秦合纵说六国与世态炎凉",
+          "source": "《战国策·秦策一》",
+          "sentence_count": 20,
+          "keyword_card_count": 10
+        },
+        {
+          "id": "CHI-CLASSIC-C03",
+          "file": "classical_poetry/CHI-CLASSIC-C03.json",
+          "code": "C03",
+          "title": "廉蔺交欢与国家理性",
+          "source": "《史记·廉颇蔺相如列传》精选",
+          "sentence_count": 19,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C04",
+          "file": "classical_poetry/CHI-CLASSIC-C04.json",
+          "code": "C04",
+          "title": "烛之武退秦师的游说利害",
+          "source": "《左传·僖公三十年》",
+          "sentence_count": 18,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C05",
+          "file": "classical_poetry/CHI-CLASSIC-C05.json",
+          "code": "C05",
+          "title": "汉武帝与汲黯廷争之度",
+          "source": "《史记·汲郑列传》",
+          "sentence_count": 18,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C06",
+          "file": "classical_poetry/CHI-CLASSIC-C06.json",
+          "code": "C06",
+          "title": "唐太宗君臣论治与创业守成",
+          "source": "《资治通鉴·唐纪》精选",
+          "sentence_count": 18,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C07",
+          "file": "classical_poetry/CHI-CLASSIC-C07.json",
+          "code": "C07",
+          "title": "鲁仲连义不帝秦的天下大义",
+          "source": "《战国策·赵策三》",
+          "sentence_count": 20,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C08",
+          "file": "classical_poetry/CHI-CLASSIC-C08.json",
+          "code": "C08",
+          "title": "信陵君窃符救赵的人情与国家",
+          "source": "《史记·魏公子列传》",
+          "sentence_count": 20,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C09",
+          "file": "classical_poetry/CHI-CLASSIC-C09.json",
+          "code": "C09",
+          "title": "范蠡功成泛舟与文种之死",
+          "source": "《史记·越王勾践世家》",
+          "sentence_count": 19,
+          "keyword_card_count": 10
+        },
+        {
+          "id": "CHI-CLASSIC-C10",
+          "file": "classical_poetry/CHI-CLASSIC-C10.json",
+          "code": "C10",
+          "title": "淝水之战谢安棋局定乾坤",
+          "source": "《晋书·谢安传》与《资治通鉴》",
+          "sentence_count": 19,
+          "keyword_card_count": 11
+        },
+        {
+          "id": "CHI-CLASSIC-C11",
+          "file": "classical_poetry/CHI-CLASSIC-C11.json",
+          "code": "C11",
+          "title": "《天工开物·舟车》：明代五地因水制船之理",
+          "source": "2025届高中毕业班适应性练习卷（福建）文言文阅读（节选自宋应星《天工开物·舟车》）",
+          "sentence_count": 29,
+          "keyword_card_count": 10
+        },
+        {
+          "id": "CHI-CLASSIC-C12",
+          "file": "classical_poetry/CHI-CLASSIC-C12.json",
+          "code": "C12",
+          "title": "范仲淹生平功业与庆历新政得失考论（四则）",
+          "source": "2026届武昌实验中学高三高考适应性考试文言文阅读（四则史料合编）",
+          "sentence_count": 28,
+          "keyword_card_count": 10
+        },
+        {
+          "id": "CHI-CLASSIC-C13",
+          "file": "classical_poetry/CHI-CLASSIC-C13.json",
+          "code": "C13",
+          "title": "陆游《燕堂春夜》：孤灯药裹间的报国初心",
+          "source": "2025届高中毕业班适应性练习卷（福建）古代诗歌阅读（宋·陆游《燕堂春夜》）",
+          "sentence_count": 4,
+          "keyword_card_count": 5
+        },
+        {
+          "id": "CHI-CLASSIC-C14",
+          "file": "classical_poetry/CHI-CLASSIC-C14.json",
+          "code": "C14",
+          "title": "谢枋得《武夷山中》与邵定《山中》：山居双境比较鉴赏",
+          "source": "2026届武昌实验中学高三高考适应性考试古代诗歌阅读（宋诗比较阅读）",
+          "sentence_count": 4,
+          "keyword_card_count": 6
+        }
+      ]
+    },
+    "literature_subtext": {
+      "directory": "literature_subtext",
+      "total_items": 10,
+      "items": [
+        {
+          "id": "CHI-SUBTEXT-S01",
+          "file": "literature_subtext/CHI-SUBTEXT-S01.json",
+          "code": "S01",
+          "title": "徐则臣《放牛记》：沉默河流上的成人仪式",
+          "author": "徐则臣",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S02",
+          "file": "literature_subtext/CHI-SUBTEXT-S02.json",
+          "code": "S02",
+          "title": "鲁迅《孔乙己》：咸亨酒店的哄笑与冰冷看客",
+          "author": "鲁迅",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S03",
+          "file": "literature_subtext/CHI-SUBTEXT-S03.json",
+          "code": "S03",
+          "title": "史铁生《我与地坛》：古园空旷处的轻缓脚步与克制深情",
+          "author": "史铁生",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S04",
+          "file": "literature_subtext/CHI-SUBTEXT-S04.json",
+          "code": "S04",
+          "title": "汪曾祺《受戒》：芦花荡水声里的懵懂情愫与诗意民俗",
+          "author": "汪曾祺",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S05",
+          "file": "literature_subtext/CHI-SUBTEXT-S05.json",
+          "code": "S05",
+          "title": "沈从文《边城》：茶峒渡口上的孤寂守望与生命留白",
+          "author": "沈从文",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S06",
+          "file": "literature_subtext/CHI-SUBTEXT-S06.json",
+          "code": "S06",
+          "title": "契诃夫《装在套子里的人》：灰色套子与沙皇专制阴影下的病态恐惧",
+          "author": "契诃夫",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S07",
+          "file": "literature_subtext/CHI-SUBTEXT-S07.json",
+          "code": "S07",
+          "title": "老舍《断魂枪》：火器喧嚣夜色里的枪影与绝艺悲歌",
+          "author": "老舍",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S08",
+          "file": "literature_subtext/CHI-SUBTEXT-S08.json",
+          "code": "S08",
+          "title": "孙犁《荷花淀》：枪林弹雨后的水乡笑语与诗意战争",
+          "author": "孙犁",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S09",
+          "file": "literature_subtext/CHI-SUBTEXT-S09.json",
+          "code": "S09",
+          "title": "雪克《血战古洋河》：枪林中的担当抉择与白描留白",
+          "author": "雪克",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        },
+        {
+          "id": "CHI-SUBTEXT-S10",
+          "file": "literature_subtext/CHI-SUBTEXT-S10.json",
+          "code": "S10",
+          "title": "贺捷生《去看一棵大树》与《红》：伤痕古樟下的历史朝圣",
+          "author": "贺捷生 / 宋耀珍",
+          "subtext_annotations_count": 4,
+          "contrastive_analyses_count": 2,
+          "reading_questions_count": 2
+        }
+      ]
+    }
+  }
+}

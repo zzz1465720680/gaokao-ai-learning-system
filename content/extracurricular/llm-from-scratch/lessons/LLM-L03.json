@@ -1,0 +1,152 @@
+{
+  "id": "LLM-L03",
+  "course_id": "llm-from-scratch",
+  "order": 3,
+  "part_id": "part-1",
+  "part_title": "第一篇 · 筑基：语言如何进入芯片",
+  "title": "Transformer：大模型的大脑是如何思考的",
+  "subtitle": "从自注意力的深夜鸡尾酒会、RoPE 旋转指针到 MoE 混合专家摩天大楼",
+  "estimated_minutes": 18,
+  "tags": ["Transformer", "自注意力机制", "RoPE位置编码", "MoE混合专家", "残差连接"],
+  "lead": "在前两课里，人类五千年的文字已经被洗净切碎成 Token 积木，又在词嵌入（Embedding）的帮助下，化作了几千维语义星空里闪烁的坐标向量。然而，孤立的星星还不能思考：同样的“它”字，在不同语境下可能指代截然不同的对象；同样的三个字，“我打你”和“你打我”意思更是天差地别。这一课，我们将走进现代大语言模型真正的心脏——2017 年诞生的 Transformer 架构。从一场为词语举办的“深夜鸡尾酒会”出发，看清 Q、K、V 三张卡片如何碰撞出跨距离的理解力，再顺着旋转的表盘指针、前馈档案库、混合专家路由器与层层直通电梯，亲手看懂一座拥有数百层楼的 AI 思维摩天大楼是如何搭建起来的。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、告别“用吸管看画”：为什么 Transformer 改变了时代",
+      "paragraphs": [
+        "在 2017 年之前，人工智能阅读和理解文字的方式，其实很像一个人拿着一根细细的吸管去看一幅辽阔的山水长卷。那时候语言模型的主流架构叫循环神经网络（RNN）以及它的改良版长短期记忆网络（LSTM）。无论是多长的一篇文章，它们都必须严格遵循从左到右的顺序逐字读入：先读第一个词，把对它的印象塞进一个随身携带的小记忆兜里；接着读第二个词，拿新词去更新一下小兜里的记忆；然后再读第三个词、第四个词……",
+        "这种“步步为营”的串行阅读模式，在面对现代大规模语料时暴露出了两个天然的硬伤。第一是算得太慢。现代显卡（GPU）的威力在于拥有成千上万个可以同时开工的计算核心，就像一支浩浩荡荡的施工队；可 RNN 偏偏规定必须等前一个字算完，才能算下一个字，成千上万个核心只能排成一队干瞪眼，根本无法发挥硬件的并行算力。第二是极易忘事。那个用来装记忆的小兜容量有限，句子稍微长一点，等模型好不容易读到第两百个字的时候，开头第一句话里留下的线索在兜里早已被后面的词语稀释得七零八落，前文后理很难真正打通。",
+        "转折点发生在 2017 年。谷歌的研究人员发表了一篇名字起得极其霸气、后来彻底改写整个人工智能历史走向的论文——《Attention Is All You Need》（你所需要的，全都是注意力）。在这篇论文里，科学家们正式推出了 Transformer 架构。",
+        "Transformer 做了一件极其大胆的革新：它把那个慢吞吞的“逐字阅读循环”彻底扔进了历史垃圾堆。当你把一段几千字甚至几万字的话喂给它时，它不再像拿吸管一样一个字一个字地啃，而是一瞬间把整段话的所有词同时铺开在宽阔的桌面上，一眼全看进去。不仅千军万马般的显卡核心可以同时开动，而且哪怕两个词在文章里隔着上千字，它们之间也能直接建立起毫无衰减的联系。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "核心范式跃迁：从“时间串行”到“空间并行”",
+        "body": "RNN 把句子当成一条必须一步步走完的时间长廊，信息每往前传一步就会损耗一点；Transformer 则把整段话一次性展开成一张二维平面地图，任意两个词之间的直线距离永远只有一步。正是这一步跨越，为后来吞吐万亿级语料的超级大模型打开了算力大门。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、Self-Attention：一场发生在词语间的深夜鸡尾酒会",
+      "paragraphs": [
+        "所有词同时铺开在桌面上固然爽快，但一个紧迫的问题立刻摆在了面前：它们彼此之间怎么交流信息，怎么知道谁和谁有关系呢？不妨来看一个中文里再常见不过的句子：“那只小猫跳上了桌子，因为它太高了，所以它摔了下来。”",
+        "这句话里先后出现了两个“它”。凭着生活常识，人类一眼就能分辨出来：第一个“它”指的是静态的“桌子”（因为桌子太高），而第二个“它”指的则是刚才跳上去的“小猫”（所以最后摔了下来）。可对于一串刚刚走进芯片的数字向量而言，两个“它”在词嵌入阶段领到的初始坐标是完全一模一样的。模型究竟是靠什么魔力，在没有人为编写语法规则的情况下，让第二个“它”准确领悟到自己指代的是“小猫”呢？",
+        "答案，就是 Transformer 真正的心脏——自注意力机制（Self-Attention）。为了看清这套机制在数学背后究竟干了什么，我们可以把这句话想象成一场正在进行的鸡尾酒会。整句话里的每一个词，都是酒会现场的一位客人。进门之前，每个词都根据自己的基础向量，通过三套不同的线性变换矩阵，分别印制了三张随身卡片。在论文里，这三张卡片被称为 Q（Query，查询）、K（Key，键）与 V（Value，值）。",
+        "第一张卡片叫 Query（查询），上面写着“我现在最想打听什么信息”。比如第二个“它”，手里举着的 Query 卡片上就仿佛写着：“我是一个孤零零的代词，后面紧跟着‘摔了下来’，我现在急着想知道，前文里到底谁是一个会跳、又会摔下来的活物？”",
+        "第二张卡片叫 Key（键），上面写着“我是什么身份，我能提供哪方面的线索”。比如“小猫”手里亮出的 Key 卡片写着：“我是小动物，刚才执行了跳的动作”；而“桌子”手里的 Key 卡片写着：“我是一件很高的家具，不会自己动”；至于逗号和句号，它们的 Key 卡片几乎没什么实质语义线索。",
+        "第三张卡片叫 Value（值），上面装着的才是这个词“真正包含的丰富内容与核心语义”。",
+        "音乐响起，酒会上的“社交匹配”在一瞬间同时发生。每一个词都会拿着自己的 Query 卡片，主动去和房间里其他所有词的 Key 卡片碰一碰——在数学上，这个“碰一碰”的动作非常朴素，就是计算两个向量的点积相似度。如果 Query 和 Key 非常对脾气，两个向量方向高度一致，点积碰出来的分数就极高；如果风马牛不相及，分数就会很小甚至接近于零。",
+        "回到我们的例子：当第二个“它”拿着 Query 去碰“小猫”的 Key 时，叮咚一声，算出了极高的匹配分；去碰“跳上了”的 Key，也有一定的动作关联分；而去碰“桌子”的 Key 时，分数就低得多；去碰标点符号时，分数几乎可以忽略不计。接下来，模型利用 Softmax 函数把这一排匹配分数做一次归一化，换算成一组加起来恰好等于 $100\\%$ 的注意力权重比例——比如把 $85\\%$ 的注意力分给“小猫”，$10\\%$ 分给“跳上了”，$3\\%$ 分给“桌子”，剩下 $2\\%$ 零星分给其余词汇和标点。",
+        "最后一步最为精彩：第二个“它”按照刚才算出的这组百分比权重，把全场所有词的 Value 卡片按比例加权融合进自己的脑子里。经过这一轮鸡尾酒会式的深度交流，原本空洞模糊的代词“它”瞬间就吸收了 $85\\%$ 来自“小猫”的语义灵魂与 $10\\%$ 的跳跃动作线索。此时模型再看这个位置上的向量，心里已经门儿清：这里谈论的，正是那只刚刚跃上桌面又跌落下来的小猫。"
+      ],
+      "diagram": {
+        "id": "diag-l03-1",
+        "title": "Self-Attention 鸡尾酒会 Q / K / V 匹配与语义融合示例",
+        "caption": "第二个“它”用自身的 Query 卡片与全场词汇的 Key 卡片做点积碰撞，经 Softmax 归一化得到注意力权重后，加权融合各词的 Value 卡片完成消歧。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"756\" height=\"256\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"var(--ec-muted)\">例句：那只小猫跳上了桌子，因为它太高了，所以 [它] 摔了下来。</text><rect x=\"20\" y=\"42\" width=\"198\" height=\"184\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"2\"/><rect x=\"34\" y=\"54\" width=\"96\" height=\"22\" rx=\"6\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"1\"/><text x=\"82\" y=\"69\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">查询词：第二个「它」</text><text x=\"34\" y=\"96\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">Query (Q) 卡片</text><text x=\"34\" y=\"118\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">“我是代词，后接「摔了</text><text x=\"34\" y=\"135\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">下来」，正在寻找前文里</text><text x=\"34\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">谁是会跳、会摔的活物？”</text><line x1=\"34\" y1=\"172\" x2=\"202\" y2=\"172\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"34\" y=\"192\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-accent)\">点积匹配：Q · Kᵀ / √d_k</text><text x=\"34\" y=\"210\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">→ 经 Softmax 归一化打分</text><path d=\"M 218 114 C 254 114, 254 58, 286 58\" fill=\"none\" stroke=\"var(--ec-accent)\" stroke-width=\"4\"/><polygon points=\"282,53 292,58 282,63\" fill=\"var(--ec-accent)\"/><path d=\"M 218 128 C 254 128, 254 114, 286 114\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2.2\"/><polygon points=\"283,110 292,114 283,118\" fill=\"var(--ec-gold)\"/><path d=\"M 218 142 C 254 142, 254 170, 286 170\" fill=\"none\" stroke=\"var(--ec-muted)\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><polygon points=\"284,167 291,170 284,173\" fill=\"var(--ec-muted)\"/><path d=\"M 218 156 C 254 156, 254 224, 286 224\" fill=\"none\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><rect x=\"294\" y=\"36\" width=\"230\" height=\"44\" rx=\"8\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"2\"/><text x=\"306\" y=\"55\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">「小猫」</text><text x=\"306\" y=\"71\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">Key：小动物 / 刚才执行了跳</text><rect x=\"468\" y=\"46\" width=\"46\" height=\"24\" rx=\"6\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"1\"/><text x=\"491\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-accent)\">85%</text><rect x=\"294\" y=\"92\" width=\"230\" height=\"44\" rx=\"8\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.5\"/><text x=\"306\" y=\"111\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">「跳上了」</text><text x=\"306\" y=\"127\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">Key：动作动词 / 向上跃起</text><rect x=\"468\" y=\"102\" width=\"46\" height=\"24\" rx=\"6\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1\"/><text x=\"491\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-gold)\">10%</text><rect x=\"294\" y=\"148\" width=\"230\" height=\"44\" rx=\"8\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\"/><text x=\"306\" y=\"167\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">「桌子」</text><text x=\"306\" y=\"183\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10.5\" fill=\"var(--ec-muted)\">Key：很高、不会动的家具</text><rect x=\"468\" y=\"158\" width=\"46\" height=\"24\" rx=\"6\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"491\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-muted)\">3%</text><rect x=\"294\" y=\"204\" width=\"230\" height=\"38\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"306\" y=\"227\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">「其余词 / 标点」关联极弱</text><text x=\"491\" y=\"227\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">2%</text><path d=\"M 524 58 C 550 58, 550 118, 574 118\" fill=\"none\" stroke=\"var(--ec-accent)\" stroke-width=\"3.5\"/><path d=\"M 524 114 C 550 114, 550 130, 574 130\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2\"/><path d=\"M 524 170 C 550 170, 550 142, 574 142\" fill=\"none\" stroke=\"var(--ec-muted)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><path d=\"M 524 223 C 550 223, 550 154, 574 154\" fill=\"none\" stroke=\"var(--ec-border)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><polygon points=\"571,132 580,136 571,140\" fill=\"var(--ec-accent)\"/><rect x=\"582\" y=\"62\" width=\"158\" height=\"148\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"2\"/><text x=\"661\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-accent)\">Value 加权融合输出</text><line x1=\"596\" y1=\"98\" x2=\"726\" y2=\"98\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"598\" y=\"118\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">0.85 × V(小猫)</text><text x=\"598\" y=\"138\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">+ 0.10 × V(跳上了)</text><text x=\"598\" y=\"158\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">+ 0.03 × V(桌子) + …</text><rect x=\"596\" y=\"174\" width=\"130\" height=\"24\" rx=\"6\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.2\"/><text x=\"661\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-gold)\">→ 吸收「小猫」灵魂</text></svg>"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、多头注意力、缩放因子与平方级计算瓶颈",
+      "paragraphs": [
+        "现实中的语言往往是多维立体的。如果模型每次只戴一副眼镜、只开一场酒会，很容易顾此失彼。因此，Transformer 采用了多头注意力机制（Multi-Head Attention）。你可以想象在同一瞬间，大脑里并行摆开了 32 组甚至 128 组鸡尾酒会，每一组被称为一个“注意力头”（Head），各自佩戴着完全不同的滤镜去审视同一段话。",
+        "其中，一号头可能专门盯着语法主谓宾的搭配，二号头专门负责追踪代词的跨句指代，三号头敏锐捕捉整段文字的情感色彩是讽刺还是赞美，四号头则在阅读程序代码时紧紧盯住左括号与右括号的配对、以及变量名的前后呼应。最后，模型把这几十上百个平行视角收集到的情报拼接汇总，融合成一份立体而通透的语义理解。",
+        "写到这里，我们必须停下来，认真看一眼《Attention Is All You Need》论文里那个广为流传的核心数学公式：",
+        "$$\\text{Attention}(Q, K, V) = \\text{Softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$$",
+        "公式里的每一步几乎都在刚才的鸡尾酒会里对上了号：$QK^T$ 是所有词的 Query 与 Key 两两碰撞算出的点积相似度矩阵；$\\text{Softmax}$ 把分数归一化为总和 $100\\%$ 的注意力分布；再乘以 $V$ 完成语义加权融合。但很多初学者都会产生一个疑问：为什么括号里面一定要多此一举，除以一个 $\\sqrt{d_k}$（单个注意力头向量的维度开平方）呢？",
+        "这绝不是多余的装饰，而是一道至关重要的数值保险丝。假设每个向量的维度 $d_k$ 等于 $128$，而向量中每个分量的均值是 $0$、方差是 $1$。当你把两个 $128$ 维的随机向量相乘再求和（也就是算点积）时，虽然平均值依然接近 $0$，但方差却会暴涨 $128$ 倍，标准差放大为 $\\sqrt{128} \\approx 11.3$。这意味着算出来的相似度分数动辄就会飙升到 $+30$ 或跌落到 $-30$。一旦把这样极端悬殊的数值喂给带有指数运算的 $\\text{Softmax}$ 函数，指数放大效应会瞬间把最高分推向 $0.999999$，把其余选项全部压成几乎等于 $0$ 的死水。概率分布一旦塌缩成这种“非 $0$ 即 $1$”的死板尖峰，反向传播时的梯度就会跌近于零——模型直接陷入“梯度消失”的僵死状态，参数再也学不动了。除以 $\\sqrt{d_k}$，恰恰能把点积结果的方差精准拉回到 $1$ 附近，让注意力既分得清主次，又保持温和灵敏的学习梯度。",
+        "与此同时，这组优雅的公式也给大模型带来了一个著名的代价——$O(n^2)$ 的平方级计算与显存瓶颈。因为自注意力要求序列里的每一个词都要和包括自己在内的所有词“两两握手”计算一次相似度，如果一段文本的长度是 $n$ 个 Token，那么整场酒会总共需要进行的握手次数就是 $n \\times n = n^2$ 次。对于只有几百个词的短对话，这轻而易举；可当你把一份 $10$ 万字（$n = 10^5$）的长文档直接扔进对话框时，模型仅在单层注意力矩阵上就要执行 $10^5 \\times 10^5 = 100$ 亿次点积交互！这也是为什么大模型阅读超长文档时显存消耗和等待时间会急剧攀升，从而催生了后续 FlashAttention 工程优化、分组查询注意力（GQA）以及上下文价格阶梯的核心原因。"
+      ],
+      "table": {
+        "title": "序列长度 $n$ 增长时自注意力“两两握手”交互次数的平方级膨胀",
+        "headers": ["上下文长度（Token 数 $n$）", "大致对应文本规模", "单头单层握手次数（$n^2$）", "直观算力与显存感受"],
+        "rows": [
+          ["$512$", "约 300~400 汉字短文", "$262,144$ 次（约 26 万）", "毫秒级瞬间完成"],
+          ["$4,096$", "约 3,000 字长文章", "$16,777,216$ 次（约 1,678 万）", "日常流畅对话区间"],
+          ["$32,768$", "约两万余字中篇报告", "$1,073,741,824$ 次（约 10.7 亿）", "显存压力明显上升"],
+          ["$100,000$", "约十万级 Token 长书稿", "$10,000,000,000$ 次（100 亿）", "需借助 FlashAttention 等工程优化"]
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、位置编码与 RoPE：分清“我打你”和“你打我”的旋转指针",
+      "paragraphs": [
+        "敏锐的你一定已经察觉到了一个潜在的漏洞：既然 Transformer 是一瞬间把整段话同时铺在桌面上，并且让所有词两两碰撞计算相似度，那么在酒会眼里，“我打你”和“你打我”包含的是完全一模一样的三个词，连每个词的初始向量都完全相同。如果不做任何额外手脚，模型岂不是根本分不清到底是谁打了谁？",
+        "没错。正因为自注意力天生对词序“盲视”，科学家必须专门为每个词的向量注入“位置信息”，这就是位置编码（Position Encoding）。",
+        "早期 2017 年版的 Transformer 采用的是正弦余弦绝对位置编码。打个比方，它就像户籍民警沿街给每家每户钉上一块绝对门牌号：“你是第 1 号，你是第 2 号，你是第 3 号……”。这种方法虽然也能区分先后顺序，却存在一个明显短板：模型在训练时如果只见过最长 2048 号门牌，一旦遇到第 5000 号门牌的陌生位置，就容易手足无措；而且在语义理解中，词与词之间“隔了多远”（相对距离），往往比它们“各自坐在文章第几个字”（绝对位置）重要得多。",
+        "于是，今天几乎所有主流的开源与闭源大模型——包括 Llama、DeepSeek、Qwen、Gemma 等——不约而同地转向了一种极其优雅的设计：旋转位置编码（RoPE，Rotary Position Embedding）。",
+        "理解 RoPE 不需要死记复杂的矩阵，你只需要把每个词的向量想象成钟表表盘上的一根指针。模型规定：排在句子第 $1$ 个位置的词，把它的指针顺时针旋转 $1$ 个小角度；第 $2$ 个位置的词，旋转 $2$ 个小角度；第 $m$ 个位置的词，就旋转 $m\\theta$ 的角度。注意，这一转并不改变指针本身的长度，只是让向量在二维平面分组里优雅地拨动了一个角度。",
+        "奇迹发生在自注意力机制计算相似度的时候：当位置 $m$ 的 Query 指针去和位置 $n$ 的 Key 指针做点积碰撞时，数学推导证明，它们的匹配结果天然只取决于两根指针之间的“角度差”，也就是它们的相对距离 $m - n$！不管“我打你”这三个字出现在文章开头的第 1 行，还是隐藏在整本书第五万字之后，“我”和紧跟在后面的“打”以及“你”之间的相对旋转夹角永远丝毫不差。这种将绝对旋转编码巧妙转化为相对位置感知的机制，让现代大模型处理数万乃至数十万字超长文本的能力实现了质的飞跃。"
+      ],
+      "math_window": {
+        "title": "数理小窗：用高中三角函数看穿 RoPE 为何只依赖相对距离 $m - n$",
+        "paragraphs": [
+          "我们可以把高维向量拆成许多对二维平面坐标 $(x, y)$，看看最简单的一对二维指针在 RoPE 里发生了什么。设位置 $m$ 的查询向量由原始向量 $(q_1, q_2)$ 旋转了角度 $m\\theta$，位置 $n$ 的键向量由 $(k_1, k_2)$ 旋转了角度 $n\\theta$。如果它们原本都指向角度 $\\alpha$ 与 $\\beta$，旋转后便分别指向 $m\\theta + \\alpha$ 与 $n\\theta + \\beta$。",
+          "在高中平面向量知识里，两个向量的点积等于“长度之积乘以夹角余弦”。旋转不会改变向量的长度，而两根指针的新夹角恰好是 $(m\\theta + \\alpha) - (n\\theta + \\beta) = (m - n)\\theta + (\\alpha - \\beta)$！",
+          "用三角函数和差角公式展开来看，若取基本单位向量 $(\\cos m\\theta, \\sin m\\theta)$ 与 $(\\cos n\\theta, \\sin n\\theta)$ 做点积，结果正是：",
+          "$$\\cos(m\\theta)\\cos(n\\theta) + \\sin(m\\theta)\\sin(n\\theta) = \\cos\\big((m - n)\\theta\\big)$$",
+          "请看等号右边：单独的绝对位置 $m$ 和 $n$ 神奇地双双消失了，最终留下的只有两者的相对距离 $(m - n)$！这就是“以绝对位置的旋转操作，自动实现相对位置计算”的数学魔法。"
+        ]
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、FFN 与 MoE：从圆桌会议到混合专家摩天大楼",
+      "paragraphs": [
+        "看懂了注意力层，我们只看到了单层 Transformer 大脑的一半。紧跟在自注意力层后面的，是每一层里的另一半核心结构——前馈神经网络（FFN，Feed-Forward Network）。",
+        "如果说刚才的 Self-Attention 就像一场热烈的“圆桌会议”，负责让句子里的所有词互相串门、互通有无、搞清楚上下文指代与句法联系；那么会议散场后，每个词的向量还要回到各自的“工位”，独自走进 FFN 进行深度消化、非线性加工与“查阅个人知识档案”。近年来，学术界大量可解释性研究发现了一个迷人的事实：大模型死记硬背下来的海量世界知识——比如“法国的首都是巴黎”、“水在标准大气压下 100 摄氏度沸腾”、“鲁迅原名周树人”——很大一部分正是悄无声息地储存在这一层层密密麻麻的 FFN 权重矩阵之中。",
+        "说到 FFN，就不得不提这两年彻底引爆大模型效率革命的一项架构演进：混合专家模型（MoE，Mixture of Experts）。",
+        "在早期的“稠密模型”（Dense Model）里，每一层都只有一座巨无霸级别的 FFN。哪怕你只是随口问它一句再简单不过的“你好”，模型也必须把整座大楼里所有的 FFN 神经元全部叫醒，老老实实做完一遍海量乘法，既费电又拖慢回复速度。而 MoE 架构采取了极聪明的“分科挂号”策略：它把原本庞大臃肿的一整座 FFN 拆成了几十个甚至上百个精干小巧的“专家网络”，并在大门入口处安排了一位轻巧敏捷的“路由器”（Router）。",
+        "每次有一个 Token 走进这一层，路由器只需极低的计算开销扫一眼它的特征：“哦，这是一个正在写 Python 异步并发代码的词，那就只唤醒 3 号编程专家和 17 号逻辑专家起来干活，剩下的几十位历史、诗词、医学专家继续安心睡觉！”这样一来，整个模型的总参数量可以做到数千亿乃至上万亿之巨，把人类百科全书稳稳装进仓库；但每次生成回答时实际被激活参与计算的专家参数却只有寥寥几百亿，真正实现了“脑容量极大，跑起来却身轻如燕”。",
+        "现在，我们把“自注意力层”和“FFN / MoE 层”组合在一起，并在外面贴心地包上两套保护整个深层网络不至于崩溃的工程装置：",
+        "第一套叫残差连接（Residual Connection）。它就像沿着摩天大楼外墙修筑的高速直通电梯，允许每一层输入时的原始信息跳过内部复杂的矩阵计算，直接与加工后的输出相加并传向下一层。即便整座大楼叠到上百层高，微弱的信号与梯度也能顺着直通电梯畅通无阻地上下贯通，不会在层层传递中彻底失真。",
+        "第二套叫归一化层，现代大模型普遍使用均方根归一化（RMSNorm）。它就像精密电网里的稳压器，在信号进入注意力层和 FFN 之前，把向量里各个数字的整体幅度稳稳拉回到温和可控的标准区间，防止数字经过几十层连乘后越滚越大直接溢出，或者越来越小彻底归零。",
+        "把这样一组“RMSNorm → 多头注意力 + 残差电梯 → RMSNorm → FFN / MoE + 残差电梯”的完整单元当成一楼，像搭积木一样往上连续叠加 32 层、80 层甚至 120 层，一座巍峨壮观的 Transformer 摩天大楼便拔地而起。目前绝大多数主流大语言模型——无论是 GPT 系列、Claude、Gemini，还是 Llama、DeepSeek、Qwen——采用的都是仅保留了“解码器（Decoder-only）”的建筑图纸，并在注意力矩阵里铺上了一道叫做“因果掩码（Causal Mask）”的挡板：严格规定排在前面的词绝不允许偷看后面还没出现的词，迫使每个位置只能依靠已经出现的上文去老老实实推测下一刻的未来。"
+      ],
+      "diagram": {
+        "id": "diag-l03-2",
+        "title": "单层 Decoder-only Transformer Block 内部结构解剖图",
+        "caption": "每层包含“自注意力圆桌会议”与“FFN/MoE 专家工位”两大核心，外侧各绕行一条残差直通电梯，并由 RMSNorm 稳压器守护数值稳定。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"756\" height=\"256\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.2\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">单层 Transformer 解码器模块（叠 32 ~ 120 层构成摩天大楼）</text><rect x=\"16\" y=\"135\" width=\"54\" height=\"40\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1.5\"/><text x=\"43\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">输入</text><text x=\"43\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">x_in</text><line x1=\"70\" y1=\"155\" x2=\"100\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"155\" r=\"4\" fill=\"var(--ec-gold)\"/><path d=\"M 85 151 L 85 64 L 357 64 L 357 136\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2\"/><polygon points=\"353,134 357,142 361,134\" fill=\"var(--ec-gold)\"/><text x=\"221\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-gold)\">残差直通电梯 1（保留原始信息，防深层失真）</text><rect x=\"102\" y=\"128\" width=\"74\" height=\"54\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"139\" y=\"151\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">RMSNorm</text><text x=\"139\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">稳压器</text><line x1=\"176\" y1=\"155\" x2=\"188\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><polygon points=\"186,151 193,155 186,159\" fill=\"var(--ec-ink)\"/><rect x=\"194\" y=\"118\" width=\"138\" height=\"74\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"2\"/><text x=\"263\" y=\"139\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">Masked Multi-Head</text><text x=\"263\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">自注意力 + RoPE</text><text x=\"263\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">因果掩码（禁偷看下文）</text><line x1=\"332\" y1=\"155\" x2=\"343\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><circle cx=\"357\" cy=\"155\" r=\"13\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\"/><text x=\"357\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ec-gold)\">+</text><line x1=\"370\" y1=\"155\" x2=\"404\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><circle cx=\"387\" cy=\"155\" r=\"4\" fill=\"var(--ec-gold)\"/><path d=\"M 387 151 L 387 64 L 675 64 L 675 136\" fill=\"none\" stroke=\"var(--ec-gold)\" stroke-width=\"2\"/><polygon points=\"671,134 675,142 679,134\" fill=\"var(--ec-gold)\"/><text x=\"531\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-gold)\">残差直通电梯 2（直通下一层）</text><rect x=\"406\" y=\"128\" width=\"74\" height=\"54\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"443\" y=\"151\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">RMSNorm</text><text x=\"443\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">稳压器</text><line x1=\"480\" y1=\"155\" x2=\"492\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><polygon points=\"490,151 497,155 490,159\" fill=\"var(--ec-ink)\"/><rect x=\"498\" y=\"110\" width=\"152\" height=\"90\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-rose)\" stroke-width=\"2\"/><text x=\"574\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-rose)\">FFN / MoE 混合专家</text><text x=\"574\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-muted)\">工位思考与世界知识库</text><rect x=\"510\" y=\"156\" width=\"42\" height=\"32\" rx=\"5\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"531\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-ink)\">路由</text><rect x=\"562\" y=\"156\" width=\"24\" height=\"32\" rx=\"5\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\" stroke-width=\"1\"/><text x=\"574\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" fill=\"var(--ec-muted)\">E1</text><rect x=\"590\" y=\"156\" width=\"24\" height=\"32\" rx=\"5\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-rose)\" stroke-width=\"1.5\"/><text x=\"602\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"var(--ec-rose)\">E3✓</text><rect x=\"618\" y=\"156\" width=\"24\" height=\"32\" rx=\"5\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-rose)\" stroke-width=\"1.5\"/><text x=\"630\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"var(--ec-rose)\">E7✓</text><line x1=\"650\" y1=\"155\" x2=\"661\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><circle cx=\"675\" cy=\"155\" r=\"13\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\"/><text x=\"675\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"var(--ec-gold)\">+</text><line x1=\"688\" y1=\"155\" x2=\"700\" y2=\"155\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\"/><polygon points=\"697,151 704,155 697,159\" fill=\"var(--ec-ink)\"/><rect x=\"705\" y=\"135\" width=\"42\" height=\"40\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.5\"/><text x=\"726\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">输出</text><text x=\"726\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"var(--ec-accent)\">x_out</text><text x=\"380\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" fill=\"var(--ec-muted)\">底层偏重词法与局部搭配，中高层逐步提炼抽象推理，最终输出预测下一词的语义状态</text></svg>"
+      },
+      "callout": {
+        "type": "insight",
+        "title": "通往下一篇的伏笔：大楼盖好了，里面还是一片漆黑",
+        "body": "此刻，这座拥有几百亿甚至几千亿个可调节旋钮（权重参数）的 Transformer 摩天大楼已经全部竣工。但刚出厂时，里面所有旋钮的刻度都是随机乱拧的——如果你现在问它“中国的首都是哪里”，它只会胡乱吐出一串毫无意义的乱码。下一课，我们将走进最震撼也最烧钱的“预训练”现场，看梯度下降如何在黑夜浓雾里把这几百亿个旋钮拧出智慧的光芒。"
+      }
+    }
+  ],
+  "takeaways": [
+    "Transformer 扔掉了逐字串行阅读的 RNN 吸管，将整段文本同时铺开并行处理，通过 Self-Attention 的 Q/K/V 鸡尾酒会碰撞与 Multi-Head 多视角融合，跨越长距离精准消歧；公式中的 1/√d_k 保险丝能避免 Softmax 塌缩，而两两握手也带来了 O(n²) 的计算瓶颈。",
+    "RoPE 旋转位置编码把词向量视为表盘指针，让两个词的点积天然只取决于它们的旋转角度差（相对距离 m−n），彻底分清“我打你”与“你打我”并显著增强长文外推能力。",
+    "每一层 Transformer Block 由“自注意力圆桌会议”与“FFN / MoE 专家档案库”联手组成，外加残差直通电梯、RMSNorm 稳压器与防偷看因果掩码，层层叠加便构成了现代大语言模型的思维摩天大楼。"
+  ],
+  "glossary": [
+    {
+      "term": "Self-Attention（自注意力机制）",
+      "brief": "让同一序列中的所有 Token 通过 Query、Key、Value 三组向量两两计算相似度并按 Softmax 权重融合语义的核心机制。"
+    },
+    {
+      "term": "Multi-Head Attention（多头注意力）",
+      "brief": "并行运行几十到上百组独立的注意力头，分别捕捉语法、指代、情感、代码结构等不同维度的上下文关系。"
+    },
+    {
+      "term": "RoPE（旋转位置编码）",
+      "brief": "将词向量按位置角度旋转，使点积匹配分数天然只依赖相对距离 m−n 的主流位置编码方法。"
+    },
+    {
+      "term": "FFN 与 MoE（前馈网络与混合专家）",
+      "brief": "位于注意力层之后的独立加工与知识存储单元；MoE 将大型 FFN 拆分为多个小专家网络，由路由器每次仅唤醒少数专家，兼顾大模型容量与高推理速度。"
+    },
+    {
+      "term": "残差连接与 RMSNorm",
+      "brief": "深层网络的两大保护装置：残差连接跨层直通传递原始信号防退化，RMSNorm 稳定数值幅度防溢出。"
+    },
+    {
+      "term": "Causal Mask（因果掩码）",
+      "brief": "Decoder-only 模型在注意力计算时遮蔽后续词的机制，保证预测下一词时只能看到前文而不能偷看未来答案。"
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "version": "question-tags-20261002-v1",
+  "knowledge_id": "GRAM-0016",
+  "insert_after": "GRAM-0013",
+  "record": {
+    "version": "question-tags-20261002-v1",
+    "knowledge_ids": [
+      "GRAM-0016"
+    ],
+    "source": {
+      "title": "2025英语课标：附加疑问句（单星必修）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "supports": [
+        "GRAM-0016"
+      ],
+      "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+      "grammar_references": [
+        {
+          "title": "British Council: Question tags",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+          "read_scope": "Grammar explanation正文；不用学习者评论"
+        },
+        {
+          "title": "Cambridge English Grammar Today: Tags",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+          "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+        }
+      ]
+    },
+    "human_reviewed": false,
+    "independent_ai_content_review": "passed",
+    "new_formal_assessment_questions": 0,
+    "practice_status": "EXPLANATION_ONLY",
+    "history_policy": "Append a new lesson without modifying old IDs, questions, daily bindings, progress or snapshots."
+  },
+  "card": {
+    "id": "GRAM-0016",
+    "module": "B",
+    "kb": "grammar",
+    "nameCn": "附加疑问句：判断与回应",
+    "nameEn": "Question tags",
+    "level": 2,
+    "importance": "must",
+    "prereq": [
+      "GRAM-0001",
+      "GRAM-0005"
+    ],
+    "skillIds": [
+      "B1.1.2"
+    ],
+    "unitIds": [
+      "B-001"
+    ],
+    "what": "在陈述后加一个短问句，请对方核实判断；先理解交流目的，再核对主语、助动词与句法肯否，并按事实回答。",
+    "why": "读懂对话里说话者的判断和对方的回应；避免只背肯否口诀，却选错主语或把Yes/No的事实关系读反。",
+    "rules": [
+      "常见确认型先提出判断再求核实；陈述在句法上肯定时通常接否定tag，否定时通常接肯定tag。此处不概括所有tag语用。",
+      "先找主语，用适合的代词回指；尾部用be、已有助动词或情态动词；一般现在/过去时实义动词需要do/does/did。",
+      "nobody、never等可使陈述带句法否定；unhappy之类形容词的否定词义不自动使is unhappy成为否定句。",
+      "回答看事实：肯定事实用肯定完整短答，否定事实用否定完整短答；问话者原先的判断可能被纠正。",
+      "I am肯定陈述的常见否定tag是aren’t I；I am not的常见确认型尾部是am I。回应时还要追踪I/you各指谁。"
+    ],
+    "conditions": [
+      "本课先处理说明了交流目的的常见确认型陈述，不把相反肯否口诀当作所有语境的唯一规则。",
+      "同向tag、祈使句请求、复杂主从句与少见变体仍需另作语境判断；当前未提供这些范围的完整练习。"
+    ],
+    "formula": "陈述的句法肯否 → 找主语/回指代词 → 找助动词或do支持 → 选择本确认语境的相反肯否；回答另据事实。",
+    "positives": [
+      "The library closes at five on Saturdays, doesn’t it?",
+      "Mira hasn’t emailed the form yet, has she?",
+      "Nobody has returned the key yet, have they?",
+      "I’m in the right room, aren’t I?"
+    ],
+    "negatives": [
+      "在本课普通确认语境中：The library closes at five, isn’t it? → doesn’t it?（主句是实义动词closes）",
+      "Nobody has returned the key, haven’t they? → have they?（Nobody已含否定意义）"
+    ],
+    "examples": [
+      {
+        "en": "The library closes at five on Saturdays, doesn’t it?",
+        "zh": "图书馆周六五点关门，对吗？",
+        "analysis": "The library closes at five on Saturdays, doesn’t it?\n主语The library→it；一般现在时实义动词closes→does；本确认语境前肯后否→doesn’t it。"
+      },
+      {
+        "en": "Mira hasn’t emailed the form yet, has she?",
+        "zh": "Mira还没有发送表格，是吗？",
+        "analysis": "常见确认型尾部：has she?\nA已发送：Yes, she has.\nB未发送：No, she hasn’t.\n回答依实际发送情况，而不是机械照抄问句的否定词。"
+      },
+      {
+        "en": "Nobody has returned the key yet, have they?",
+        "zh": "还没有人归还钥匙，是吗？",
+        "analysis": "Nobody has returned the key yet, have they?\n否定意义来自Nobody；主句Nobody配has，尾部they配have；尾部肯定与主句否定对应。"
+      },
+      {
+        "en": "I’m in the right room, aren’t I?",
+        "zh": "我到的是正确的教室，对吗？",
+        "analysis": "I’m in the right room, aren’t I?\n老师确认：Yes, you are.\n老师否定：No, you aren’t.\nI’m not late, am I?则使用肯定尾部。"
+      }
+    ],
+    "examHow": [
+      "理解书面对话中说话人的预期与实际回应；不凭单句声称能测口语语调。",
+      "用于句子改写和表达核对；本课未提供正式独立检测题。"
+    ],
+    "examTraps": [
+      "漏看nobody/never的否定意义，或把unhappy按否定句处理。",
+      "把回答的Yes/No机械等同赞同/反对问话者整句。"
+    ],
+    "pitfalls": [
+      "只看有没有not，漏掉nobody或never的否定意义。",
+      "用时间/地点短语中的名词替代真正主语。",
+      "把has→have误解为时态改变，而没看尾部they。",
+      "否定问句一律答No，或把Yes当成赞同整句否定判断。",
+      "把常见确认型口诀扩成所有tag语境的唯一形式。",
+      "把四则已讲示范算成独立检测成绩。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "直接一般疑问句",
+        "diff": "Does the library close at five?直接提问；陈述加tag先提出自己的判断再请回应。"
+      },
+      {
+        "name": "陈述句成分基础",
+        "diff": "主语和助动词基础支持本课，但识别成分不等于已经学过tag的交流目的与回答。"
+      }
+    ],
+    "typicalErrors": [
+      "普通确认语境The library closes..., isn’t it? → doesn’t it?；先识别实义动词，不套is。",
+      "Nobody has..., haven’t they? → have they?；主句的Nobody已带否定意义。"
+    ],
+    "trainItems": [
+      "对照示范1，说明does的来源和it的回指对象；属于跟例复述。",
+      "对照示范2的两种事实，解释完整短答Yes, she has与No, she hasn’t；属于跟例复述。",
+      "对照示范3，说出主句Nobody与尾部they为何分别配has/have；属于跟例复述。"
+    ],
+    "testItems": [
+      "自检说明nobody与unhappy为什么不能按同一种句法否定处理；只记录自评，非独立检测。",
+      "自检说明I’m ready与I’m not late的常见tag为何不同；只记录自评，非独立检测。"
+    ],
+    "mastery": "能解释四例中的主语、助动词、句法肯否与事实回应，先记为自评理解；独立检测题尚未提供，不自动生成正式掌握分。",
+    "related": [
+      "GRAM-0001",
+      "GRAM-0005",
+      "GRAM-0013"
+    ],
+    "reviewRule": "按需要回看示范与疑惑；重复示范属于巩固，不当作新题。正式未见检测另行补充。",
+    "domain": "Grammar",
+    "topic": "基本句型与成分",
+    "learning_objectives": [
+      "在陈述后加一个短问句，请对方核实判断；先理解交流目的，再核对主语、助动词与句法肯否，并按事实回答。",
+      "解释四则示范中的主语、助动词、肯否与事实回应。",
+      "记录自己的理解和疑惑；本课暂无配套独立练习或正式检测。"
+    ],
+    "memory_tips": "先分句法肯否，再找主语与助动词；回答另据事实。",
+    "question_ids": [],
+    "source_refs": [
+      "SR-AI1"
+    ],
+    "verification_status": "STRUCTURE_OK",
+    "practice_status": "EXPLANATION_ONLY",
+    "outline_source": {
+      "title": "2025英语课标：附加疑问句（单星必修）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+      "printed_page": 134,
+      "pdf_page": 137,
+      "supports": [
+        "GRAM-0016"
+      ],
+      "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+      "grammar_references": [
+        {
+          "title": "British Council: Question tags",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+          "read_scope": "Grammar explanation正文；不用学习者评论"
+        },
+        {
+          "title": "Cambridge English Grammar Today: Tags",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+          "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+        }
+      ]
+    },
+    "question_tags_extension": {
+      "version": "question-tags-20261002-v1",
+      "knowledge_ids": [
+        "GRAM-0016"
+      ],
+      "source": {
+        "title": "2025英语课标：附加疑问句（单星必修）",
+        "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+        "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+        "printed_page": 134,
+        "pdf_page": 137,
+        "supports": [
+          "GRAM-0016"
+        ],
+        "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+        "grammar_references": [
+          {
+            "title": "British Council: Question tags",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+            "read_scope": "Grammar explanation正文；不用学习者评论"
+          },
+          {
+            "title": "Cambridge English Grammar Today: Tags",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+            "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+          }
+        ]
+      },
+      "human_reviewed": false,
+      "independent_ai_content_review": "passed",
+      "new_formal_assessment_questions": 0,
+      "practice_status": "EXPLANATION_ONLY",
+      "history_policy": "Append a new lesson without modifying old IDs, questions, daily bindings, progress or snapshots."
+    }
+  },
+  "lesson": {
+    "id": "GRAM-0016",
+    "title": "附加疑问句：判断与回应",
+    "module": "grammar",
+    "level": 2,
+    "prerequisites": [
+      "GRAM-0001",
+      "GRAM-0005"
+    ],
+    "unit_ids": [
+      "B-001"
+    ],
+    "objectives": [
+      "在陈述后加一个短问句，请对方核实判断；先理解交流目的，再核对主语、助动词与句法肯否，并按事实回答。",
+      "解释四则示范中的主语、助动词、肯否与事实回应。",
+      "记录自己的理解和疑惑；本课暂无配套独立练习或正式检测。"
+    ],
+    "what": "在陈述后加一个短问句，请对方核实判断；先理解交流目的，再核对主语、助动词与句法肯否，并按事实回答。",
+    "why": "读懂对话里说话者的判断和对方的回应；避免只背肯否口诀，却选错主语或把Yes/No的事实关系读反。",
+    "rules": [
+      "常见确认型先提出判断再求核实；陈述在句法上肯定时通常接否定tag，否定时通常接肯定tag。此处不概括所有tag语用。",
+      "先找主语，用适合的代词回指；尾部用be、已有助动词或情态动词；一般现在/过去时实义动词需要do/does/did。",
+      "nobody、never等可使陈述带句法否定；unhappy之类形容词的否定词义不自动使is unhappy成为否定句。",
+      "回答看事实：肯定事实用肯定完整短答，否定事实用否定完整短答；问话者原先的判断可能被纠正。",
+      "I am肯定陈述的常见否定tag是aren’t I；I am not的常见确认型尾部是am I。回应时还要追踪I/you各指谁。"
+    ],
+    "conditions": [
+      "本课先处理说明了交流目的的常见确认型陈述，不把相反肯否口诀当作所有语境的唯一规则。",
+      "同向tag、祈使句请求、复杂主从句与少见变体仍需另作语境判断；当前未提供这些范围的完整练习。"
+    ],
+    "formula": "陈述的句法肯否 → 找主语/回指代词 → 找助动词或do支持 → 选择本确认语境的相反肯否；回答另据事实。",
+    "examples": [
+      {
+        "en": "The library closes at five on Saturdays, doesn’t it?",
+        "zh": "图书馆周六五点关门，对吗？",
+        "analysis": "The library closes at five on Saturdays, doesn’t it?\n主语The library→it；一般现在时实义动词closes→does；本确认语境前肯后否→doesn’t it。"
+      },
+      {
+        "en": "Mira hasn’t emailed the form yet, has she?",
+        "zh": "Mira还没有发送表格，是吗？",
+        "analysis": "常见确认型尾部：has she?\nA已发送：Yes, she has.\nB未发送：No, she hasn’t.\n回答依实际发送情况，而不是机械照抄问句的否定词。"
+      },
+      {
+        "en": "Nobody has returned the key yet, have they?",
+        "zh": "还没有人归还钥匙，是吗？",
+        "analysis": "Nobody has returned the key yet, have they?\n否定意义来自Nobody；主句Nobody配has，尾部they配have；尾部肯定与主句否定对应。"
+      },
+      {
+        "en": "I’m in the right room, aren’t I?",
+        "zh": "我到的是正确的教室，对吗？",
+        "analysis": "I’m in the right room, aren’t I?\n老师确认：Yes, you are.\n老师否定：No, you aren’t.\nI’m not late, am I?则使用肯定尾部。"
+      }
+    ],
+    "pitfalls": [
+      "只看有没有not，漏掉nobody或never的否定意义。",
+      "用时间/地点短语中的名词替代真正主语。",
+      "把has→have误解为时态改变，而没看尾部they。",
+      "否定问句一律答No，或把Yes当成赞同整句否定判断。",
+      "把常见确认型口诀扩成所有tag语境的唯一形式。",
+      "把四则已讲示范算成独立检测成绩。"
+    ],
+    "comparisons": [
+      {
+        "name": "直接一般疑问句",
+        "diff": "Does the library close at five?直接提问；陈述加tag先提出自己的判断再请回应。"
+      },
+      {
+        "name": "陈述句成分基础",
+        "diff": "主语和助动词基础支持本课，但识别成分不等于已经学过tag的交流目的与回答。"
+      }
+    ],
+    "positive_examples": [
+      "The library closes at five on Saturdays, doesn’t it?",
+      "Mira hasn’t emailed the form yet, has she?",
+      "Nobody has returned the key yet, have they?",
+      "I’m in the right room, aren’t I?"
+    ],
+    "negative_examples": [
+      "在本课普通确认语境中：The library closes at five, isn’t it? → doesn’t it?（主句是实义动词closes）",
+      "Nobody has returned the key, haven’t they? → have they?（Nobody已含否定意义）"
+    ],
+    "question_ids": [],
+    "material_ids": [],
+    "extension_material_ids": [],
+    "practice_goal": "本课先提供四则完整示范与句块图。可以只学讲解并记录自评；配套独立练习和正式检测尚待补充。",
+    "practice_status": "EXPLANATION_ONLY",
+    "practice_gap": "本课暂未配套独立练习。可以回看四则完整示范、辨清易错点并记录自己的理解；这些记录不会当作正式掌握分。",
+    "reflection_prompt": "选一则示范，说明主语、助动词、句法肯否与回应事实；再记一个仍不确定的点。",
+    "review_plan": "按需要回看示范与疑惑；重复示范属于巩固，不当作新题。正式未见检测另行补充。",
+    "source": "2025课标单星范围内原创讲解；经独立AI窄内容复核，未经教师审校。",
+    "status": "EXPLANATION_ONLY",
+    "version": "content-20260920-v1+english-foundation-conditions-20261001-v1+knowledge-consistency-20261002-v1+english-eight-patterns-20261002-v1+english-future-past-20261002-v1+question-tags-20261002-v1",
+    "human_reviewed": false,
+    "correction_note": "",
+    "question_tags_extension": {
+      "version": "question-tags-20261002-v1",
+      "knowledge_ids": [
+        "GRAM-0016"
+      ],
+      "source": {
+        "title": "2025英语课标：附加疑问句（单星必修）",
+        "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+        "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+        "printed_page": 134,
+        "pdf_page": 137,
+        "supports": [
+          "GRAM-0016"
+        ],
+        "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+        "grammar_references": [
+          {
+            "title": "British Council: Question tags",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+            "read_scope": "Grammar explanation正文；不用学习者评论"
+          },
+          {
+            "title": "Cambridge English Grammar Today: Tags",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+            "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+          }
+        ]
+      },
+      "human_reviewed": false,
+      "independent_ai_content_review": "passed",
+      "new_formal_assessment_questions": 0,
+      "practice_status": "EXPLANATION_ONLY",
+      "history_policy": "Append a new lesson without modifying old IDs, questions, daily bindings, progress or snapshots."
+    }
+  },
+  "guide": {
+    "hook": "“The library closes at five.”先说一个判断；加上“doesn’t it?”，是在请别人核实。先理解交流目的，再看主语、助动词和肯否。",
+    "concepts": [
+      {
+        "title": "把附加问句与整句直接提问分开",
+        "body": "一般疑问句可以直接问Does the library close at five?；附加问句先给出陈述，再用一个短问句请对方回应。本课先讲希望核实自己判断的常见用法，不把所有疑问句都塞进同一模板。"
+      },
+      {
+        "title": "四步选择尾部形式",
+        "body": "①判断陈述在句法上是否否定（含nobody/never等否定词）；②找主语及可回指它的代词；③选be、已有助动词或情态动词，没有时按一般现在/过去时用do/does/did；④在本课确认语境中采用相反肯否。每一步都能说明依据，不只背“前肯后否”。"
+      },
+      {
+        "title": "be、助动词和情态动词各有入口",
+        "body": "Lena is ready对应isn’t she?；The team has finished对应hasn’t it?（按本课把team当单数单位）；They can help对应can’t they?。动词后还有什么成分，不改变先找承载时态/情态的动词这一步。"
+      },
+      {
+        "title": "回答依据事实，最好先说完整短答",
+        "body": "问话者可能先说否定判断，但回答者若知道事实为肯定，就用肯定短答。把Yes, she has.和No, she hasn’t.作为完整意义单位理解，不机械套中文“对/不对”。"
+      },
+      {
+        "title": "只把口诀用在已经说明的语境里",
+        "body": "英语也有肯定陈述接肯定tag等用法，可能是在接收新信息后追问；不能一律判错。常见确认型的声调也随确信程度变化，书面问号本身不能显示说话人所有态度。本课先掌握确认型，不进行听力或发音训练。"
+      },
+      {
+        "title": "这节课怎样算先理解了",
+        "body": "能指明陈述主语、肯否与助动词来源；能解释hasn’t...has she?的完整肯定/否定回答；能说清Nobody has...have they?中两个主语为何配不同形式。以上是自评目标，示范看懂不自动证明已独立掌握。"
+      }
+    ],
+    "examples": [
+      {
+        "title": "没有现成助动词，怎样补出doesn’t it？",
+        "problem": "Kai记得图书馆周六五点关门，想向管理员确认目前的安排。他先说出自己的理解，再请对方核实：\nThe library closes at five on Saturdays, doesn’t it?\n先一起看这句话如何构成，不急着填空。",
+        "steps": [
+          {
+            "title": "先确定说话目的",
+            "body": "Kai不是完全不知道关门时间，而是带着“五点关门”这个判断来确认。前半句提出判断，逗号后的小问句邀请对方回应。一般疑问句Does the library close at five?可以直接提问；附加问句会先把说话人的判断摆出来。"
+          },
+          {
+            "title": "找到主语，选指回它的代词",
+            "body": "主语是The library，指一座图书馆；附加部分用it指回它。不要把时间短语on Saturdays里的复数词Saturdays当成主语。"
+          },
+          {
+            "title": "找到承载时态的动词形式",
+            "body": "closes是一般现在时第三人称单数的实义动词，前面没有现成的助动词。构成这种简短问句需要借助does；用does不是因为句子有地点，而是因为主语和一般现在时形式。"
+          },
+          {
+            "title": "按本课的确认型模式改变肯否",
+            "body": "前半句是肯定判断，因此这里用否定的doesn’t，再接it：doesn’t it? 附加问句省略了重复的close at five on Saturdays，不再写closes。"
+          },
+          {
+            "title": "核实事实后再回答",
+            "body": "如果现行表确实写五点，可以答Yes, it does.；如果已经改成四点，可以答No, it closes at four now. 题句本身只是Kai的判断，不能证明图书馆一定五点关门。"
+          }
+        ],
+        "answer": "The library closes at five on Saturdays, doesn’t it?\n主语The library→it；一般现在时实义动词closes→does；本确认语境前肯后否→doesn’t it。",
+        "transfer": "若改说两家图书馆The two libraries close at five，常见确认型尾部是don’t they?；若回顾昨天The library closed at five yesterday，则是didn’t it?。先核主语和时态，再选助动词。",
+        "sentence_maps": [
+          {
+            "sentence": "The library closes at five on Saturdays, doesn’t it?",
+            "meaning": "图书馆周六五点关门，对吗？",
+            "parts": [
+              {
+                "text": "The library ",
+                "role": "陈述部分主语",
+                "note": "一座图书馆，是it的指代对象。"
+              },
+              {
+                "text": "closes ",
+                "role": "陈述部分谓语",
+                "note": "一般现在时第三人称单数的实义动词。"
+              },
+              {
+                "text": "at five on Saturdays, ",
+                "role": "时间状语",
+                "note": "说明关门安排，复数Saturdays不决定主语人称。"
+              },
+              {
+                "text": "doesn’t ",
+                "role": "附加部分助动词",
+                "note": "本确认语境用否定形式，保留一般现在时和第三人称单数信息。"
+              },
+              {
+                "text": "it?",
+                "role": "附加部分主语",
+                "note": "指回The library；后面的重复动词内容省略。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "前半句是否定，回答为什么仍可能是Yes？",
+        "problem": "两人正在核对报名邮件。Bo以为Mira还没发送，问：\nMira hasn’t emailed the form yet, has she?\n情境A：收件箱中有她五分钟前发来的邮件。\n情境B：她说明表格还在草稿箱，尚未发送。\n分别跟着证据理解两种回答。",
+        "steps": [
+          {
+            "title": "先还原正在核对的事实",
+            "body": "讨论的是“她是否已发送表格”。Bo的hasn’t说明他以为尚未发送，但这个预期可能被新的证据纠正。不要先把中文的“是啊/不是”套到Yes/No上。"
+          },
+          {
+            "title": "沿用现有助动词",
+            "body": "hasn’t emailed是现在完成时的否定形式，has承担助动词作用；尾部继续使用has，不改用does，也不重复emailed。Mira用she指回。"
+          },
+          {
+            "title": "构成常见确认型尾部",
+            "body": "前半句有hasn’t，是否定判断，因此这里接肯定的has she?。前后保持同一个完成时间视角，不因尾部肯定就换成一般现在时。"
+          },
+          {
+            "title": "情境A按肯定事实回答",
+            "body": "已发送成功，所以可说Yes, she has. I received it five minutes ago. 这里Yes和she has共同肯定“已发送”；它是在纠正Bo原先的否定判断，并不是赞同“尚未发送”。"
+          },
+          {
+            "title": "情境B按否定事实回答",
+            "body": "尚未发送，可说No, she hasn’t. It is still in her drafts. No与hasn’t一起说明发送没有完成。完整短答比只背一个Yes或No更清楚。"
+          }
+        ],
+        "answer": "常见确认型尾部：has she?\nA已发送：Yes, she has.\nB未发送：No, she hasn’t.\n回答依实际发送情况，而不是机械照抄问句的否定词。",
+        "transfer": "如果改成Mira has emailed the form, hasn’t she?，A/B两种实际事实对应的完整短答仍分别是Yes, she has.和No, she hasn’t.。问话者的预期变了，事实和短答的肯否没有随之反转。",
+        "sentence_maps": [
+          {
+            "sentence": "Mira hasn’t emailed the form yet, has she?",
+            "meaning": "Mira还没有发送表格，是吗？",
+            "parts": [
+              {
+                "text": "Mira ",
+                "role": "陈述部分主语",
+                "note": "尾部用she回指她。"
+              },
+              {
+                "text": "hasn’t ",
+                "role": "否定助动词",
+                "note": "has not，表达说话人当前的否定判断。"
+              },
+              {
+                "text": "emailed ",
+                "role": "过去分词",
+                "note": "与has组成现在完成时的动词部分。"
+              },
+              {
+                "text": "the form ",
+                "role": "宾语",
+                "note": "发送的对象。"
+              },
+              {
+                "text": "yet, ",
+                "role": "时间副词",
+                "note": "这里与否定完成时配合，表示到现在尚未。"
+              },
+              {
+                "text": "has ",
+                "role": "附加部分助动词",
+                "note": "本确认语境改用肯定has。"
+              },
+              {
+                "text": "she?",
+                "role": "附加部分主语",
+                "note": "指回Mira。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "没有not，也可能已经是否定判断",
+        "problem": "活动管理员暂时没在盒子里看见备用钥匙，向同伴确认是否有人归还：\nNobody has returned the key yet, have they?\n只看has前面没有not，容易把这个尾部写反。",
+        "steps": [
+          {
+            "title": "读整个主语的意义",
+            "body": "Nobody表示“没有人”，所以前半句整体是否定判断。是否定不只看有没有not：never也会使相应陈述带否定意义。"
+          },
+          {
+            "title": "保持原陈述的主谓一致",
+            "body": "陈述部分Nobody通常按单数配has。这一部分仍是Nobody has returned，不因为尾部出现they就改写成Nobody have returned。"
+          },
+          {
+            "title": "用合适的代词回指不定的人",
+            "body": "尾部常用they回指nobody所涉及的不确定的人，不凭空指定he或she。这里的they不意味着主句突然出现了一群已经归还钥匙的人。"
+          },
+          {
+            "title": "同时处理肯否与代词一致",
+            "body": "前半句整体否定，常见确认型尾部用肯定；完成时助动词配尾部主语they，成为have they?。has→have的变化来自尾部主语形式，不是完成时变成别的时态。"
+          },
+          {
+            "title": "用后续事实检查判断",
+            "body": "如果确实无人归还，可答No, nobody has.；如果Mei已经交给前台，可以明确说Actually, Mei has. She left it at reception. 管理员“没在盒子里看见”只是作判断的线索，不必然证明没有人归还。"
+          }
+        ],
+        "answer": "Nobody has returned the key yet, have they?\n否定意义来自Nobody；主句Nobody配has，尾部they配have；尾部肯定与主句否定对应。",
+        "transfer": "对照Mira is unhappy, isn’t she?：unhappy虽是意思上“不高兴”的形容词，句子语法仍是肯定的is，因此常见确认型尾部用isn’t she。不要把“词义不开心”当成not那样的句法否定。",
+        "sentence_maps": [
+          {
+            "sentence": "Nobody has returned the key yet, have they?",
+            "meaning": "还没有人归还钥匙，是吗？",
+            "parts": [
+              {
+                "text": "Nobody ",
+                "role": "带否定意义的主语",
+                "note": "没有人；陈述部分按单数配has。"
+              },
+              {
+                "text": "has returned ",
+                "role": "陈述部分动词",
+                "note": "现在完成时；这里没有not仍不等于整体肯定。"
+              },
+              {
+                "text": "the key ",
+                "role": "宾语",
+                "note": "归还的对象。"
+              },
+              {
+                "text": "yet, ",
+                "role": "时间副词",
+                "note": "到现在尚未。"
+              },
+              {
+                "text": "have ",
+                "role": "附加部分助动词",
+                "note": "肯定形式，与尾部they搭配。"
+              },
+              {
+                "text": "they?",
+                "role": "附加部分主语",
+                "note": "常见回指不定的人；不据此改变主句Nobody has。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "I am的常见尾部，以及回答时人称怎样换",
+        "problem": "Rui看见门口课程名称与自己的报名表相同，想向老师确认：\nI’m in the right room, aren’t I?\n老师随后检查课程编号：相同则确认，不同则说明去了另一间教室。",
+        "steps": [
+          {
+            "title": "先把缩写展开",
+            "body": "I’m就是I am。陈述中的am是系动词，in the right room说明所在位置；它不是一般现在时实义动词，因此不能机械改成don’t I?。"
+          },
+          {
+            "title": "看这次确认语境的肯否",
+            "body": "I am in the right room是肯定判断，本课常见确认型需要否定尾部。一般规则提示否定，但I am还需记住标准常用搭配。"
+          },
+          {
+            "title": "采用通常使用的aren’t I",
+            "body": "I am的否定附加问句通常用aren’t I?，这是常见惯用形式，不要靠把am与n’t机械拼接来造本课要求的表达。正式语气中也可能见am I not?；并非英语只有一种语体。"
+          },
+          {
+            "title": "分清问句主语与回答者视角",
+            "body": "Rui说I指自己。老师对Rui回答时改用you：编号相同，Yes, you are.；编号不同，No, you aren’t. This class is in Room 204. 不因为问句里有I，就要求老师也回答I am。"
+          },
+          {
+            "title": "对比本身已否定的陈述",
+            "body": "若Rui说I’m not late, am I?，前半句已有not，常见确认型尾部是肯定am I?。aren’t I不是看到任何I am都自动套用。"
+          }
+        ],
+        "answer": "I’m in the right room, aren’t I?\n老师确认：Yes, you are.\n老师否定：No, you aren’t.\nI’m not late, am I?则使用肯定尾部。",
+        "transfer": "将主语改成We’re in the right room时，常见确认型是aren’t we?；老师回答Yes, you are.。先追踪每个代词指谁，再谈形式是否一致。",
+        "sentence_maps": [
+          {
+            "sentence": "I’m in the right room, aren’t I?",
+            "meaning": "我到的是正确的教室，对吗？",
+            "parts": [
+              {
+                "text": "I",
+                "role": "陈述部分主语",
+                "note": "Rui说话时指自己。"
+              },
+              {
+                "text": "’m ",
+                "role": "系动词am的缩写",
+                "note": "I am的肯定形式。"
+              },
+              {
+                "text": "in the right room, ",
+                "role": "位置说明",
+                "note": "说明所在的房间。"
+              },
+              {
+                "text": "aren’t ",
+                "role": "常见否定尾部",
+                "note": "与I am对应的通常确认型形式。"
+              },
+              {
+                "text": "I?",
+                "role": "附加部分主语",
+                "note": "仍指Rui；老师回应时通常改用you。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "contrasts": [
+      {
+        "left": "Does the library close at five?",
+        "right": "The library closes at five, doesn’t it?",
+        "rule": "都可核实时间；右边先说判断再邀请确认，交流起点不同。"
+      },
+      {
+        "left": "Nobody has returned the key...",
+        "right": "Mira is unhappy...",
+        "rule": "Nobody使整个陈述带否定意义；unhappy作为形容词不等于句法否定。"
+      },
+      {
+        "left": "I’m ready, aren’t I?",
+        "right": "I’m not late, am I?",
+        "rule": "先判前半句肯否；I am肯定陈述常用aren’t I，否定陈述的常见尾部为am I。"
+      }
+    ],
+    "pitfalls": [
+      "只看有没有not，漏掉nobody或never的否定意义。",
+      "用时间/地点短语中的名词替代真正主语。",
+      "把has→have误解为时态改变，而没看尾部they。",
+      "否定问句一律答No，或把Yes当成赞同整句否定判断。",
+      "把常见确认型口诀扩成所有tag语境的唯一形式。",
+      "把四则已讲示范算成独立检测成绩。"
+    ],
+    "recap": [
+      "先理解在核实什么，再找主语、肯否、助动词。",
+      "尾部形式与回应内容是两件需要分别判断的事；回应看事实。",
+      "阅读示范、理解自评和独立检测分别记录。"
+    ],
+    "anatomy": [],
+    "human_reviewed": false,
+    "source": "2025课标单星范围内原创讲解；经独立AI窄内容复核，未经教师审校。",
+    "scope": "课标单星必修的附加疑问句，先学常见确认型；四个完整示范用于理解，不是未见检测。",
+    "not_yet_covered": [
+      "祈使句后的will you、Let’s后的shall we等请求/建议用法",
+      "复杂主从句中的tag附着与说话立场",
+      "have作实义动词时的英美变体、其他少见tag语体",
+      "一般/特殊/选择疑问句的完整独立课程及subject-wh例外",
+      "正式独立检测题及教师审校"
+    ],
+    "question_tags_extension": {
+      "version": "question-tags-20261002-v1",
+      "knowledge_ids": [
+        "GRAM-0016"
+      ],
+      "source": {
+        "title": "2025英语课标：附加疑问句（单星必修）",
+        "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+        "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+        "printed_page": 134,
+        "pdf_page": 137,
+        "supports": [
+          "GRAM-0016"
+        ],
+        "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+        "grammar_references": [
+          {
+            "title": "British Council: Question tags",
+            "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+            "read_scope": "Grammar explanation正文；不用学习者评论"
+          },
+          {
+            "title": "Cambridge English Grammar Today: Tags",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+            "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+          }
+        ]
+      },
+      "human_reviewed": false,
+      "independent_ai_content_review": "passed",
+      "new_formal_assessment_questions": 0,
+      "practice_status": "EXPLANATION_ONLY",
+      "history_policy": "Append a new lesson without modifying old IDs, questions, daily bindings, progress or snapshots."
+    }
+  },
+  "source": {
+    "title": "2025英语课标：附加疑问句（单星必修）",
+    "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%884%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E8%8B%B1%E8%AF%AD%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+    "pdf_sha256": "4d2d0f33e511dc0d239d2cdc53fe16f38a107afde9bd1ae557cec9ce7bb1bba0",
+    "printed_page": 134,
+    "pdf_page": 137,
+    "supports": [
+      "GRAM-0016"
+    ],
+    "scope": "确认附加疑问句属于必修范围；新例与句块原创，不是官方试题。",
+    "grammar_references": [
+      {
+        "title": "British Council: Question tags",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags",
+        "read_scope": "Grammar explanation正文；不用学习者评论"
+      },
+      {
+        "title": "Cambridge English Grammar Today: Tags",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/tags",
+        "read_scope": "官方搜索索引正文核对两类tag边界；直接页面403，未声称获取实时全文"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2558 @@
+{
+  "author_head": "325574b7fd808581bf1fa61fd7530d77fa77d542",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback; core/partial labels are specific to each actually displayed region. No frozen question corrections. The authored frozen-project-model limits are additionally rendered under concept scope; limits contain no additional answer.",
+  "lessons": {
+    "CHEM-PRIN-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "core-answer",
+              "detail": "实际给液态/气态水不同状态与换态需相变信息，覆盖目标不能直接相消及应补状态转换的核心依据；目标未给h，不要求虚构相变热数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际无遗漏热容/散热且反应量已知时才能对应热量的局部成立条件；未比较漏热正项、温升偏低或负焓较不负的误差方向。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。；实际不同物态不可当同一状态、物态不能省的局部前提；本区未给相变热接续方法或数值，更没有目标气相平均键能计数、431或−183。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "放出的热量大小572kJ",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "ΔᵣH=+572kJ/mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "系数比约束消耗/生成量",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "系数比约束消耗/生成量",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "先逆写",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "excerpt": "需相变焓信息",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际H₂O(l)/H₂O(g)物态不同与须补相变的关键前提；本区未具体展示两方程式消去过程或给未知相变热数值。"
+            },
+            {
+              "excerpt": "正溶液吸热与负反应热",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "excerpt": "某个过渡态势垒",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "excerpt": "ΔH<0",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "excerpt": "没有给反应时间",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "excerpt": "不能据放热就认无需活化或瞬间完成",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "excerpt": "再全式乘2",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "excerpt": "无遗漏热容/散热且反应量已知",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "实际无遗漏热容/散热且反应量已知时才能对应热量的局部成立条件；未比较漏热正项、温升偏低或负焓较不负的误差方向。"
+            },
+            {
+              "excerpt": "需相变焓信息",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            },
+            {
+              "excerpt": "放热大小572kJ",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "ΔᵣH+572kJ/mol新进度",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "系数对应反应变化量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "系数对应反应变化量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "逆写并乘2",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "excerpt": "H₂O(l)/H₂O(g)不同",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际H₂O(l)/H₂O(g)不同、须保留物态的关键状态差前提；本区未给相变热接续方法、汽化/凝结热数值或完整目标式组合，不称已教补相变步骤。"
+            },
+            {
+              "excerpt": "环境得到572kJ",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "excerpt": "焓端点差不提供活化势垒",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "excerpt": "ΔH过程−572kJ，放热大小572kJ",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "excerpt": "不提供活化势垒或快慢",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "excerpt": "焓端点差不提供活化势垒或快慢",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "excerpt": "逆写并乘2",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "excerpt": "H₂O(l)/H₂O(g)不同",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际不同物态不可当同一状态、物态不能省的局部前提；本区未给相变热接续方法或数值，更没有目标气相平均键能计数、431或−183。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "放出572kJ",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "每原式1mol进度生成1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "每原式1mol进度生成1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "体系/环境热流异号",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "excerpt": "过程ΔH=−572kJ",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "excerpt": "不包含反应时间",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "excerpt": "不据放热量推瞬间完成",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "本例transfer只提示不同物态不能当同一状态相消，没有在本例给补相变的接续路径，故只记局部状态差提示；作者该处理由提到须补相变较实际例文更强，原理由/定位保留。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "+572kJ/mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "ΔᵣH反号",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "excerpt": "不同物态不能当同一状态相消",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际H₂O(l)/H₂O(g)物态不同与须补相变的关键前提；本区未具体展示两方程式消去过程或给未知相变热数值。"
+            },
+            {
+              "excerpt": "ΔᵣH反号为+286",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "excerpt": "不同物态不能当同一状态相消",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "core-answer",
+              "detail": "实际给液态/气态水不同状态与换态需相变信息，覆盖目标不能直接相消及应补状态转换的核心依据；目标未给h，不要求虚构相变热数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "放出572kJ；过程ΔH−572kJ",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "ΔᵣH=+572kJ/mol新进度",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "2H₂(g) + O₂(g)",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "2H₂(g) + O₂(g)",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "逆写：ΔᵣH由−286变为+286kJ/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "excerpt": "换成H₂O(g)需相变信息",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际H₂O(l)/H₂O(g)物态不同与须补相变的关键前提；本区未具体展示两方程式消去过程或给未知相变热数值。"
+            },
+            {
+              "excerpt": "环境吸热",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "excerpt": "不是时间曲线或活化势垒",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "excerpt": "放出572kJ；过程ΔH−572kJ",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "excerpt": "不是时间曲线或活化势垒",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "excerpt": "不是时间曲线或活化势垒",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "excerpt": "全式乘2",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "excerpt": "换成H₂O(g)需相变信息",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            },
+            {
+              "excerpt": "放出572kJ",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "ΔᵣH+572kJ/mol新进度",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "2:1:2份",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "2:1:2份",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数/反应进度与变化mol关系的局部计量方法；第1题水反应有2:1:2关键式，但本区未比较3/2与2/1、未给3mol水/.5mol剩氧，第2题A/B限量及.5mol结果也未给。"
+            },
+            {
+              "excerpt": "先逆写ΔᵣH+286",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区给反向变号、倍乘热量同步的局部方程式代数前提；未完成C/CO两式消去、氧系数或−111kJ/mol目标结果。"
+            },
+            {
+              "excerpt": "H₂O(g)需相变信息",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际H₂O(l)/H₂O(g)物态不同与须补相变的关键前提；本区未具体展示两方程式消去过程或给未知相变热数值。"
+            },
+            {
+              "excerpt": "环境吸热+572kJ",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际反应体系负热/环境正吸热及恒压仅体积功的关键符号/条件前提；未给目标mcΔT数据运算、0.040mol归一或−52结果。"
+            },
+            {
+              "excerpt": "无时间/速率/活化势垒含义",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际区分焓端点差和活化势垒的局部读图前提；没有共同过渡态80/−20/100图或目标逆势垒计算。"
+            },
+            {
+              "excerpt": "放出572kJ、过程ΔH−572",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际放热对应负焓差的符号定义局部提示；没有读温度/K数据或给20→5的平衡吸放热推断。"
+            },
+            {
+              "excerpt": "无时间/速率/活化势垒含义",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应不提供时间/快慢的局部热力学与动力学边界；未判断高温短时产物实验、验证平台或实际两组平衡。"
+            },
+            {
+              "excerpt": "无时间/速率/活化势垒含义",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际热效应/焓端点不能证明反应瞬间完成的局部动力学前提；未给目标标准G、当前Q或任何组成方向的完整判断。"
+            },
+            {
+              "excerpt": "先逆写ΔᵣH+286",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际逆写/全式倍乘时同步改变参数的式子结构方法；这里是焓反号/同比，不给K倒数/开方规律或目标1/3答案，不能把焓倍乘规律直接套K。"
+            },
+            {
+              "excerpt": "H₂O(g)需相变信息",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际H₂O液/气状态不同、换态须补能量条件的局部物态前提；未教目标气相平均键能的断成键计数、431或−183，不能把水的热参数直接用于HCl。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0002": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "本区域以逆写变号和同计量口径线性/倍乘同步的方法覆盖目标逆写再倍乘；不声称本区已写出目标水方程式、新进度+572或未知相变h数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "概念区给过程总焓变乘实际进度、向环境放热大小取正的完整方法，足以应用目标题给摩尔焓与水量；未重复572不改变该方法已接触。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际焓固定端点与具体路径势垒的局部区别；没有题给80/−20模型或逆向100数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际Hess计算路线不提供真实机理/速率的局部边界，不能据热路线认瞬间完成；未给标准G、当前Q/K或所有组成方向，不扩到没有速率文字的其他区。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−111kJ/mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能直接约去",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "逆写变号、倍乘同比",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际逆写变号、全式倍乘焓参数的局部规则；没有H₂O逆式+572kJ/mol新进度或其完整计量口径答案。"
+            },
+            {
+              "excerpt": "总焓变再乘实际进度",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "excerpt": "中间物在净式中消去",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "excerpt": "目标式的线性组合",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "excerpt": "逆写变号、倍乘同比",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "excerpt": "活化势垒涉及具体路径",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际焓固定端点与具体路径势垒的局部区别；没有题给80/−20模型或逆向100数值。"
+            },
+            {
+              "excerpt": "H₂O(l)与H₂O(g)",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "excerpt": "过程总焓变再乘实际进度",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "过程总焓变再乘实际进度",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "只约去两侧完全相同的物种/物态/状态约定",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "excerpt": "过程总焓变再乘实际进度",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "excerpt": "向环境放热的大小取正",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            },
+            {
+              "excerpt": "不代表真实机理或速率",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际Hess计算路线不提供真实机理/速率的局部边界，不能据热路线认瞬间完成；未给标准G、当前Q/K或所有组成方向，不扩到没有速率文字的其他区。"
+            },
+            {
+              "excerpt": "ΔᵣH−111kJ/mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能直接约去",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "逆写与倍乘同步",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际逆写变号、全式倍乘焓参数的局部规则；没有H₂O逆式+572kJ/mol新进度或其完整计量口径答案。"
+            },
+            {
+              "excerpt": "目标系数与实际进度另核",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "excerpt": "同状态物种才相消",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "excerpt": "同状态物种才相消",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "excerpt": "逆写与倍乘同步",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "excerpt": "计算路线不是实际机理/速率",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际焓固定端点与具体路径势垒的局部区别；没有题给80/−20模型或逆向100数值。"
+            },
+            {
+              "excerpt": "未知相变h须保留",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "excerpt": "目标系数与实际进度另核",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "目标系数与实际进度另核",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "同状态物种才相消",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "excerpt": "目标系数与实际进度另核",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "excerpt": "ΔᵣH−111kJ/mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            },
+            {
+              "excerpt": "计算路线不是实际机理/速率",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际Hess计算路线不提供真实机理/速率的局部边界，不能据热路线认瞬间完成；未给标准G、当前Q/K或所有组成方向，不扩到没有速率文字的其他区。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "本区域以逆写变号和同计量口径线性/倍乘同步的方法覆盖目标逆写再倍乘；不声称本区已写出目标水方程式、新进度+572或未知相变h数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−111kJ/mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "线性组合与相消",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际逆写变号、全式倍乘焓参数的局部规则；没有H₂O逆式+572kJ/mol新进度或其完整计量口径答案。"
+            },
+            {
+              "excerpt": "消去同状态CO₂",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "excerpt": "消去同状态CO₂",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "excerpt": "得C(s)+½O₂(g)→CO(g)",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "得C(s)+½O₂(g)→CO(g)",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "消去同状态CO₂并约两侧½O₂",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "excerpt": "ΔᵣH=−111kJ/mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-PRIN-0004-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能直接约",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "每mol参数直接作全部热量",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "excerpt": "反向气→液−h",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "excerpt": "补液→气h",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "excerpt": "不能用每mol参数直接作全部热量",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0002-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "本区域以逆写变号和同计量口径线性/倍乘同步的方法覆盖目标逆写再倍乘；不声称本区已写出目标水方程式、新进度+572或未知相变h数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−394−(−283)=−111kJ/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能直接约去；补汽化/凝结焓",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "R目标=R₁−R₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际逆写变号、全式倍乘焓参数的局部规则；没有H₂O逆式+572kJ/mol新进度或其完整计量口径答案。"
+            },
+            {
+              "excerpt": "水量倍乘时相变量也同比",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "excerpt": "计算路线，不作实际机理",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "excerpt": "R目标+R₂=R₁",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "excerpt": "逆相变为−h",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "excerpt": "H₂O(l)/H₂O(g)不能直接约",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "excerpt": "水量倍乘时相变量也同比",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "水量倍乘时相变量也同比",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "R目标=R₁−R₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "excerpt": "水量倍乘时相变量也同比",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "excerpt": "ΔᵣH−111kJ/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            },
+            {
+              "excerpt": "ΔᵣH−111kJ/mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0002-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "H₂O(l)/H₂O(g)不能直接约",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "逆R₂与R₁相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际逆写变号、全式倍乘焓参数的局部规则；没有H₂O逆式+572kJ/mol新进度或其完整计量口径答案。"
+            },
+            {
+              "excerpt": "水量倍乘相变量同比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际区分反应参数kJ/mol和实际进度/总焓及放热大小的局部方法；未给2mol水的−572/572kJ答案。"
+            },
+            {
+              "excerpt": "消同状态CO₂及半O₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际同物种同状态在净式相消的局部方程式检查；本课是假想Hess计算路径，不证明实际催化剂后续再生或给催化身份完整答案。"
+            },
+            {
+              "excerpt": "R目标+R₂=R₁",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "实际两式组合与中间物消去的局部净式代数方法；焓线性求和不能照搬为平衡常数求和，本区未给K₁K₂规则或4×5=20答案。"
+            },
+            {
+              "excerpt": "反向凝结为−h",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "实际反向与系数倍乘必须同步变换对应参数、同温状态约定的局部结构方法；没有K取倒数/开方规则或1/3目标结果，不能把ΔH变号当K变号。"
+            },
+            {
+              "excerpt": "H₂O(l)/H₂O(g)不能直接约",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "实际热参数需明确物态且气/液转换补能量的局部条件；没有氢氯键数、题给431或−183平均键能计算。"
+            },
+            {
+              "excerpt": "水量倍乘相变量同比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "水量倍乘相变量同比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际方程式系数约束反应变化量、总量随实际进度同比的局部计量前提；未比较目标投料/系数、求限量/剩氧或A/B的0.5mol完整结果。"
+            },
+            {
+              "excerpt": "消同状态CO₂及半O₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "实际两侧同状态物种相消得到净式的局部代数前提；Hess路线的CO₂/O₂消去不提供CaCO₃、H⁺、Cl⁻的离子物种/介质判断，也不证明实际旁观身份或完整离子方程式。"
+            },
+            {
+              "excerpt": "水量倍乘相变量同比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际过程能量与每mol参数、对应反应/产物系数和实际量一致的局部换算前提；未给mcΔT、反应/溶液热异号、0.040mol水或−52量热结果。"
+            },
+            {
+              "excerpt": "ΔᵣH−111kJ/mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际所给目标−111负焓符号及正文向环境放热大小的局部热效应前提；其他区只给同一负焓数，未教目标K随温度变的判据、20→5或完整吸放热推断。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "实际给每段从紧邻局部前态到该段峰顶量垂直势垒的完整读图方法，足以按目标两段数据计算；不把未复写60/70当未接触，也不扩称已判完整控速、真实机理或严格Arrhenius参数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际反向端点焓差反号的局部前提；同峰逆势垒100不能当反应焓，未给水反应逆写乘2的+572参数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−183kJ/mol反应进度",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "80−(−20)=100",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "紧邻的局部前态到本段峰顶",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际从本段起点到峰顶量垂直势垒的关键读图方法；本图为另一个单峰80/−20，未给目标两峰60/30、局部中间体−40或60/70的完整两步答案。"
+            },
+            {
+              "excerpt": "液/固相还可能需相变",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "excerpt": "逆向焓差为+20",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-2",
+              "reason": "实际反向端点焓差反号的局部前提；同峰逆势垒100不能当反应焓，未给水反应逆写乘2的+572参数。"
+            },
+            {
+              "excerpt": "生成2mol HCl对应此口径",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "excerpt": "方程式系数×每分子的该类键数",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "方程式系数×每分子的该类键数",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "不证明反应每一步都放热或瞬间完成",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "excerpt": "不证明反应每一步都放热或瞬间完成",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "excerpt": "生成2mol HCl对应此口径",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "excerpt": "负号表示在此口径下端点焓降低",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            },
+            {
+              "excerpt": "−183kJ/mol进度",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "100kJ/mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "各段从局部前态到峰顶量势垒",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际从本段起点到峰顶量垂直势垒的关键读图方法；本图为另一个单峰80/−20，未给目标两峰60/30、局部中间体−40或60/70的完整两步答案。"
+            },
+            {
+              "excerpt": "液/固相和不同路径须补条件",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "excerpt": "kJ/mol进度",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "excerpt": "H—Cl键2份",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "H—Cl键2份",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "不证明一步一步都放热或快慢",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "excerpt": "放热不证明",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "excerpt": "kJ/mol进度",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "excerpt": "−183kJ/mol进度",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−183kJ/mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "遇液/固相",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "excerpt": "kJ/mol进度",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "excerpt": "H—Cl2mol",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "H—Cl2mol",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "不能推断所有步骤",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "excerpt": "反应实际速度",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "excerpt": "kJ/mol进度",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "excerpt": "−183kJ/mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "实际给每段从紧邻局部前态到该段峰顶量垂直势垒的完整读图方法，足以按目标两段数据计算；不把未复写60/70当未接触，也不扩称已判完整控速、真实机理或严格Arrhenius参数。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "100kJ/mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "紧邻的本段起点",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际从本段起点到峰顶量垂直势垒的关键读图方法；本图为另一个单峰80/−20，未给目标两峰60/30、局部中间体−40或60/70的完整两步答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0003-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0002-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "实际给每段从紧邻局部前态到该段峰顶量垂直势垒的完整读图方法，足以按目标两段数据计算；不把未复写60/70当未接触，也不扩称已判完整控速、真实机理或严格Arrhenius参数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0002",
+              "scope": "partial-answer",
+              "detail": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "partial-answer",
+              "detail": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0004",
+              "scope": "partial-answer",
+              "detail": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "ΔᵣH≈−183kJ/mol进度",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "逆向势垒100kJ/mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "多峰先量局部前态到该峰",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际从本段起点到峰顶量垂直势垒的关键读图方法；本图为另一个单峰80/−20，未给目标两峰60/30、局部中间体−40或60/70的完整两步答案。"
+            },
+            {
+              "excerpt": "液/固相须另补能量信息",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "excerpt": "此口径生成2mol HCl",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "excerpt": "成2mol H—Cl",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "成2mol H—Cl",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "未给实际速率",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "excerpt": "未给实际速率",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "excerpt": "此口径生成2mol HCl",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "excerpt": "ΔᵣH≈−183kJ/mol进度",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            },
+            {
+              "excerpt": "ΔᵣH≈−183kJ/mol进度",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "逆100kJ/mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "局部前态到该峰",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际从本段起点到峰顶量垂直势垒的关键读图方法；本图为另一个单峰80/−20，未给目标两峰60/30、局部中间体−40或60/70的完整两步答案。"
+            },
+            {
+              "excerpt": "液/固相能量信息另补",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0002-APPLY-2",
+              "reason": "实际气相平均模型遇液/固相须补能量条件的局部物态前提；未展开H₂O两态不能约去的完整Hess修正或未知h循环。"
+            },
+            {
+              "excerpt": "此口径生成2mol HCl",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际按反应进度/产物系数说明kJ/mol参数口径的局部计量前提；没有水反应2mol的总热572kJ或恒压热对应完整计算。"
+            },
+            {
+              "excerpt": "成2mol HCl",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "成2mol HCl",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际按方程式系数×对象份数计量的局部方法；这里HCl键数不提供水反应限量比较/剩氧或A/B限量的完整数值。"
+            },
+            {
+              "excerpt": "未给实测速率",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际速率受具体路径势垒而端点热效应不证明瞬间完成的局部动力学前提；未给标准/实际G与Q修正或所有组成方向的完整判断。"
+            },
+            {
+              "excerpt": "未给实测速率",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热效应与路径速率分开的局部前提；没有高温短时产物比较、实际两组平衡或验证平台结论。"
+            },
+            {
+              "excerpt": "此口径生成2mol HCl",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "实际每mol反应口径、过程能量与产物系数对应的局部换算前提；此处每mol进度生成2mol HCl，不给水量、mcΔT、反应/溶液热关系或−52量热结果。"
+            },
+            {
+              "excerpt": "ΔᵣH≈−183kJ/mol进度",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际气相模型负焓/端点焓降低的局部符号前提；部分区只显示负的−183模型值，不称各区都已解释放热。未给K温变判据、20→5或目标完整吸放热推断。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0004-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "实际给恒压仅体积功条件、反应与环境热异号以及按生成水mol归一的关系，反向代数即覆盖目标摩尔焓乘水量并取放热大小的完整方法；不声称本区域已给目标−286或572数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际负焓不独断自发方向/完成程度/速度的局部边界；不等于已教标准G、当前Q/K或所有组成的完整判断，其他区没有该话语不登记。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "约−52kJ/mol水",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "负的归一焓值较不负",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "q反应对应ΔH过程",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际恒压/只体积功下过程热对应焓、环境热与反应热符号及总热按mol归一的局部方法；未给目标水生成反应−286参数或2mol的572kJ完整计算。"
+            },
+            {
+              "excerpt": "反应放出的热",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            },
+            {
+              "excerpt": "负焓不说明自发方向、完成程度或速度",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际负焓不独断自发方向/完成程度/速度的局部边界；不等于已教标准G、当前Q/K或所有组成的完整判断，其他区没有该话语不登记。"
+            },
+            {
+              "excerpt": "约−52kJ/mol水",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "负焓较不负",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "恒压/只体积功才对应焓",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际恒压/只体积功下过程热对应焓、环境热与反应热符号及总热按mol归一的局部方法；未给目标水生成反应−286参数或2mol的572kJ完整计算。"
+            },
+            {
+              "excerpt": "过程热−2.090kJ",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "实际给恒压仅体积功条件、反应与环境热异号以及按生成水mol归一的关系，反向代数即覆盖目标摩尔焓乘水量并取放热大小的完整方法；不声称本区域已给目标−286或572数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "−52kJ/mol水",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "该过程的热与溶液热符号相反",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际恒压/只体积功下过程热对应焓、环境热与反应热符号及总热按mol归一的局部方法；未给目标水生成反应−286参数或2mol的572kJ完整计算。"
+            },
+            {
+              "excerpt": "q反应=−q溶液",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "负焓较不负",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0004-APPLY-1",
+            "CHEM-PRIN-0004-APPLY-2",
+            "CHEM-PRIN-0001-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0001",
+              "scope": "core-answer",
+              "detail": "实际给恒压仅体积功条件、反应与环境热异号以及按生成水mol归一的关系，反向代数即覆盖目标摩尔焓乘水量并取放热大小的完整方法；不声称本区域已给目标−286或572数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "估算约−52kJ/mol生成水",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "负焓较不负；代数值偏大",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "q反应=−q溶液",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际恒压/只体积功下过程热对应焓、环境热与反应热符号及总热按mol归一的局部方法；未给目标水生成反应−286参数或2mol的572kJ完整计算。"
+            },
+            {
+              "excerpt": "反应过程q反应<0",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            },
+            {
+              "excerpt": "约−52kJ/mol水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0004-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "负焓较不负、代数值偏大",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0004-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "q反应=−q溶液",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0001-APPLY-1",
+              "reason": "实际恒压/只体积功下过程热对应焓、环境热与反应热符号及总热按mol归一的局部方法；未给目标水生成反应−286参数或2mol的572kJ完整计算。"
+            },
+            {
+              "excerpt": "化学反应过程q反应<0",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-1",
+              "reason": "实际题给量热过程反应放热、负焓符号的局部前提；没有目标K温变数据/判据、20→5比较或完整吸放热推断。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0005": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0005-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0013-APPLY-1",
+            "CHEM-PRIN-0013-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "T>400K",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "标准G负不能跳过当前Q",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "Q<K有ΔᵣG<0",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "Q<K有ΔᵣG<0",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "不等于观察时间内快速",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "excerpt": "不等于反应物全部用完",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "不等于反应物全部用完",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "T>400K",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0005-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不推出所有组成正向或瞬间完成",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "Q<K正向、Q>K逆向",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "Q<K正向、Q>K逆向",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "自发趋势不保证瞬间完成",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "T>400K",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0005-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0013-APPLY-1",
+            "CHEM-PRIN-0013-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "Q<K为正向有利，Q>K逆向有利",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "Q<K为正向有利，Q>K逆向有利",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "不能推出瞬间完成",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全部用完",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全部用完",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0005-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0013-APPLY-1",
+            "CHEM-PRIN-0013-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0013",
+              "scope": "partial-answer",
+              "detail": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给第一题Q=1、第二题Q=9，K=4（这里不是分数1/9）的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "按题给模型T>400K",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能推所有组成正向且瞬间完成",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "Q<K，w<0",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "Q<K，w<0",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "方向有利不等于快",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全用完",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全用完",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "T>400K",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能推出所有组成正向或瞬间完成",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生题独立能力。"
+            },
+            {
+              "excerpt": "Q<K则z/w负",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0013-APPLY-1",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "Q<K则z/w负",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0013-APPLY-2",
+              "reason": "实际Q与K比较决定当前方向的关键判断规则：Q<K正向、Q>K逆向、Q=K平衡；未代入目标H₂/I₂/HI浓度或给Q=1/9、K=4的完整数值比较，活度关系与目标浓度近似口径还需核。"
+            },
+            {
+              "excerpt": "动力学势垒和具体速率另需证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际热力学方向与观察速度不能等同的局部前提；未讨论目标高温短时产物与两组平衡是否到达、K温变或吸放热的完整判断。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全部用完",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            },
+            {
+              "excerpt": "平衡不等于反应物全部用完",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际可逆平衡/完成程度不等于全部耗尽的局部边界；目标题另给完全/不可逆条件，不能把本处平衡断言直接套其结果。未给候选系数、投料限量比较或产水/剩氧/A剩量完整数值。"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "integration_decisions": {
+    "core_answer_policy": "Complete method for all required parts of actual target prompt counts as core without repeating its final numbers. Missing concentration-quotient construction or another required condition remains partial.",
+    "core_regions": [
+      {
+        "knowledge_id": "CHEM-PRIN-0001",
+        "question_id": "CHEM-PRIN-0002-APPLY-2",
+        "regions": [
+          "concept",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0002",
+        "question_id": "CHEM-PRIN-0001-APPLY-1",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0002",
+        "question_id": "CHEM-PRIN-0001-APPLY-2",
+        "regions": [
+          "concept",
+          "example0",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0003",
+        "question_id": "CHEM-PRIN-0010-APPLY-1",
+        "regions": [
+          "concept",
+          "example1",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0004",
+        "question_id": "CHEM-PRIN-0001-APPLY-1",
+        "regions": [
+          "concept",
+          "example0",
+          "diagram"
+        ]
+      }
+    ],
+    "source_reason_caveats": [
+      "PRIN1 example1 only notes unequal states; effective detail does not claim a phase-change construction absent from that example.",
+      "PRIN2 core methods do not claim the target water equation or+572 is printed.",
+      "PRIN3 local-barrier method is not a claim of complete rate determination or a measured mechanism.",
+      "PRIN5 target Q=1/9 author shorthand means first targetQ=1 and secondQ=9, not a fraction; details clarify it without editing source."
+    ],
+    "source_limits_visibility": "Exact frozen-project-model, thermal/calorimetry/Gibbs and official-scope limitations are rendered under expandable concept scope; these add no answer contact."
+  }
+}

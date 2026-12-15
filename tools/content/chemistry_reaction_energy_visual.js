@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryReactionEnergy(v){
+    var registry={"CHEM-PRIN-0001": {"asset": "assets/diagrams/reaction-energy-models-five-CHEM-PRIN-0001.svg", "width": 900, "height": 3130, "alt": "反应能量模型完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0002": {"asset": "assets/diagrams/reaction-energy-models-five-CHEM-PRIN-0002.svg", "width": 900, "height": 3020, "alt": "反应能量模型完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0003": {"asset": "assets/diagrams/reaction-energy-models-five-CHEM-PRIN-0003.svg", "width": 900, "height": 3040, "alt": "反应能量模型完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0004": {"asset": "assets/diagrams/reaction-energy-models-five-CHEM-PRIN-0004.svg", "width": 900, "height": 3020, "alt": "反应能量模型完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0005": {"asset": "assets/diagrams/reaction-energy-models-five-CHEM-PRIN-0005.svg", "width": 900, "height": 3180, "alt": "反应能量模型完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-reaction-energy' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-reaction-energy',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'反应能量模型完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

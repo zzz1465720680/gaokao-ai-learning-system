@@ -1,0 +1,908 @@
+{
+  "knowledge_ids": [
+    "BIO-GENE-0001",
+    "BIO-GENE-0003",
+    "BIO-GENE-0004",
+    "BIO-GENE-0005",
+    "BIO-GENE-0007"
+  ],
+  "lessons": {
+    "BIO-GENE-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01",
+            "BIO-CELL-0032-APPLY",
+            "BIO-GENE-0002-APPLY",
+            "Q-BIO-GENE-0002-T01",
+            "BIO-GENE-0003-APPLY",
+            "BIO-GENE-0027-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：减一分开同源染色体；本题关键推理或条件边界已讲解。；/pitfalls/0：减一分同源，减二分姐妹；两次之间通常无再复制。；回顾/易错直接提供关键方法或答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：四对同源联会时有4个四分体；本题关键推理或条件边界已讲解。；/recap/0：4对→4四分体→减一每个子细胞4条/8核DNA。；回顾/易错直接提供关键方法或答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不能只看细胞里出现两组；分离对象而非两组运动的判据，提供局部辨别方法。"
+            },
+            {
+              "question_id": "BIO-GENE-0002-APPLY",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：减二之前通常不再复制DNA；context局部：减二计数的复制/着丝粒口径，未给12条题的全答案。；/pitfalls/0：两次之间通常无再复制；context局部：减二计数的复制/着丝粒口径，未给12条题的全答案。；/recap/1：染色体按着丝粒口径数；context局部：减二计数的复制/着丝粒口径，未给12条题的全答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0002-T01",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：各仍通常含两姐妹，合8个核DNA；四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。；/recap/0：4条/8核DNA；四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。"
+            },
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/title：独立排列；context局部：个体理论配子组合的独立取向机制，不给单次与个体8/2全对比。；/concepts/4/body：不同同源对的取向还可独立变化；context局部：个体理论配子组合的独立取向机制，不给单次与个体8/2全对比。"
+            },
+            {
+              "question_id": "BIO-GENE-0027-APPLY",
+              "knowledge_id": "BIO-GENE-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：同源非姐妹染色单体间发生互换；四分体内同源非姐妹互换的关键局部，用于与非同源易位区分。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0001-APPLY",
+            "BIO-CELL-0032-APPLY",
+            "Q-BIO-GENE-0001-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：符合减数第一次分裂后期：同源分开而姐妹仍相连。关键是分离对象与每条结构，不是单凭两组运动。；完整原题及新增分步解答已展示，原参考答案对象保留。；e1-question/exposures：原题摘要；完整题目及context仍需保留。；e1-analysis/exposures：本题分步推理或结论。；e1-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-question/exposures：减一姐妹仍在同一条染色体上的结构局部，不给四对计数。；e1-analysis/exposures：减一姐妹仍在同一条染色体上的结构局部，不给四对计数。；e1-conclusion/exposures：减一姐妹仍在同一条染色体上的结构局部，不给四对计数。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：若姐妹已经分开；分离对象而非两组运动的判据，提供局部辨别方法。；/examples/0/steps/4：不是仅凭两极各有一组；分离对象而非两组运动的判据，提供局部辨别方法。；/examples/0/transfer：阶段判断用结构和过程证据；分离对象而非两组运动的判据，提供局部辨别方法。；e1-analysis/exposures：分离对象而非两组运动的判据，提供局部辨别方法。；e1-conclusion/exposures：分离对象而非两组运动的判据，提供局部辨别方法。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0001-T01",
+            "Q-BIO-GENE-0002-T01",
+            "BIO-GENE-0001-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：联会时4个四分体；正常减一结束每个子细胞4条染色体，各仍通常有两条姐妹，共8个核DNA分子。；完整原题及新增分步解答已展示，原参考答案对象保留。；e2-question/exposures：原题摘要；完整题目及context仍需保留。；e2-analysis/exposures：本题分步推理或结论。；e2-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：四分体与染色体的换算，不给三个四分体原数字。；e2-conclusion/exposures：context局部：四分体与染色体的换算，不给三个四分体原数字。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0002-T01",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：4条染色体，各仍通常有两条姐妹；四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。；/examples/1/steps/3：每个子细胞核DNA为4×2=8；四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。；e2-analysis/exposures：四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。；e2-conclusion/exposures：四对同源减一后每个子细胞4条8DNA为减二中期同数模型的关键局部。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0001-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0003-APPLY",
+            "Q-BIO-GENE-0003-T01",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01",
+            "Q-BIO-GENE-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：去重后三种；本题关键推理或条件边界已讲解。；/pitfalls/1：Aa与aA不是两个单基因型。；回顾/易错直接提供关键方法或答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0003-T01",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：答ABC、abc、abc；本题关键推理或条件边界已讲解。；/recap/1：四格结合去重三型；ABC同次其余ABC、abc、abc。；回顾/易错直接提供关键方法或答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；Aa自交基因型比例是条件概率的局部基础，未补亲本显性前提。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；context局部：自交基因型比例是显性后代携带者条件分布的基础，未算2/3和下代1/3。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；自交基因型比例的关键局部，未完成筛选显性及测交。"
+            },
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；context局部：连续自交第一代的比例，未给两代加权结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；逐代自交的第一步比例局部，未给四代公式。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：比例1:2:1；提供Aa双亲后代1:2:1的原始分布局部，尚未排除aa并归一化，也未判断未知配偶的后代概率。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0003-APPLY",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01",
+            "Q-BIO-GENE-0013-T01",
+            "Q-BIO-GENE-0003-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：四格中母A父a和母a父A虽然来源方式不同，但都是Aa；基因型去重为AA、Aa、aa三种，比例1:2:1。；完整原题及新增分步解答已展示，原参考答案对象保留。；e1-question/exposures：原题摘要；完整题目及context仍需保留。；e1-analysis/exposures：本题分步推理或结论。；e1-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0003-T01",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；Aa自交基因型比例是条件概率的局部基础，未补亲本显性前提。；e1-analysis/exposures：Aa自交基因型比例是条件概率的局部基础，未补亲本显性前提。；e1-conclusion/exposures：Aa自交基因型比例是条件概率的局部基础，未补亲本显性前提。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；context局部：自交基因型比例是显性后代携带者条件分布的基础，未算2/3和下代1/3。；e1-analysis/exposures：context局部：自交基因型比例是显性后代携带者条件分布的基础，未算2/3和下代1/3。；e1-conclusion/exposures：context局部：自交基因型比例是显性后代携带者条件分布的基础，未算2/3和下代1/3。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；自交基因型比例的关键局部，未完成筛选显性及测交。；e1-analysis/exposures：自交基因型比例的关键局部，未完成筛选显性及测交。；e1-conclusion/exposures：自交基因型比例的关键局部，未完成筛选显性及测交。"
+            },
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；context局部：连续自交第一代的比例，未给两代加权结果。；e1-analysis/exposures：context局部：连续自交第一代的比例，未给两代加权结果。；e1-conclusion/exposures：context局部：连续自交第一代的比例，未给两代加权结果。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；逐代自交的第一步比例局部，未给四代公式。；e1-analysis/exposures：逐代自交的第一步比例局部，未给四代公式。；e1-conclusion/exposures：逐代自交的第一步比例局部，未给四代公式。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：比例1:2:1；提供Aa双亲后代1:2:1的原始分布局部，尚未排除aa并归一化，也未判断未知配偶的后代概率。；e1-analysis/exposures：提供Aa双亲后代1:2:1的原始分布局部，尚未排除aa并归一化，也未判断未知配偶的后代概率。；e1-conclusion/exposures：提供Aa双亲后代1:2:1的原始分布局部，尚未排除aa并归一化，也未判断未知配偶的后代概率。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0003-T01",
+            "BIO-GENE-0003-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0003-T01",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：在无互换、无突变、正常分离且同次可追溯前提下，其余为一个ABC和两个abc。个体其他次减数分裂仍可产生其他组合。；完整原题及新增分步解答已展示，原参考答案对象保留。；e2-question/exposures：原题摘要；完整题目及context仍需保留。；e2-analysis/exposures：本题分步推理或结论。；e2-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：单次四产物只有两类，个体理论类型另算。；e2-conclusion/exposures：context局部：单次四产物只有两类，个体理论类型另算。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0003-APPLY",
+            "Q-BIO-GENE-0003-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0003-T01",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0003-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0004-APPLY",
+            "Q-BIO-GENE-0004-T01",
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0004-APPLY",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：含a的次级细胞减二异常；本题关键推理或条件边界已讲解。；/recap/0：减一不分离典型Aa、Aa、O、O；减二一支异常可A、A、aa、O。；回顾/易错直接提供关键方法或答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0004-T01",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：两个正常产物；本题关键推理或条件边界已讲解。；/pitfalls/2：互换或不可追溯产物会削弱单个位点的唯一定位。；回顾/易错直接提供关键方法或答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：减一同源A与a未分开；正常减一应分开同源的对照机制局部。；/concepts/2/body：减一正常分成含A和含a两支；正常减一应分开同源的对照机制局部。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：减一正常分成含A和含a两支；减一分配同源的局部，不给四对具体计数。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0004-APPLY",
+            "Q-BIO-GENE-0004-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0004-APPLY",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：最简解释为减一正常，含a的次级细胞在减二姐妹不分离，形成aa和O；另一含A支正常形成A、A。结论依赖同次、无互换和其余过程正常。；完整原题及新增分步解答已展示，原参考答案对象保留。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e1-question/exposures：原题摘要；完整题目及context仍需保留。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e1-analysis/exposures：本题分步推理或结论。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e1-conclusion/exposures：本题分步推理或结论。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0004-T01",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "core-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e1-analysis/exposures：两题共享同次产物与减二一支异常定位，当前图面直接给关键机制。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e1-conclusion/exposures：两题共享同次产物与减二一支异常定位，当前图面直接给关键机制。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0004-T01",
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01",
+            "BIO-GENE-0004-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0004-T01",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：支持减一正常，而某个次级细胞减二姐妹染色单体不分离。需保留同次产物可追溯、无互换及其余过程正常的假设。；完整原题及新增分步解答已展示，原参考答案对象保留。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e2-question/exposures：原题摘要；完整题目及context仍需保留。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e2-analysis/exposures：本题分步推理或结论。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e2-conclusion/exposures：本题分步推理或结论。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。"
+            },
+            {
+              "question_id": "BIO-GENE-0004-APPLY",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "core-answer",
+              "detail": "e2-analysis/exposures：两题共享同次产物与减二一支异常定位，当前图面直接给关键机制。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。；e2-conclusion/exposures：两题共享同次产物与减二一支异常定位，当前图面直接给关键机制。；运行时实际显示核对：两题图文均完整给出同次A、A、aa、O及减二姐妹不分离定位，另一题为该观察的等价描述。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：正常减一应分开同源的对照机制局部。；e2-conclusion/exposures：正常减一应分开同源的对照机制局部。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：减一分配同源的局部，不给四对具体计数。；e2-conclusion/exposures：减一分配同源的局部，不给四对具体计数。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0004-APPLY",
+            "Q-BIO-GENE-0004-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0004-APPLY",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0004-T01",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0004-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0004-APPLY",
+              "knowledge_id": "BIO-GENE-0004",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0005": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0005-APPLY",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0030-APPLY",
+            "Q-BIO-GENE-0030-T01",
+            "BIO-EXPT-0014-APPLY",
+            "Q-BIO-GENE-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0005-APPLY",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：(1/2)^4=1/16；本题关键推理或条件边界已讲解。；/recap/0：Aa×aa四个全显性：1/16。；回顾/易错直接提供关键方法或答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：若亲本表型未知；本题关键推理或条件边界已讲解。；/recap/1：显性亲本自交见隐性→Aa；另三个全显性27/64，未知表型须保留aa分支。；回顾/易错直接提供关键方法或答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：后代Aa和aa理论各半；已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。；/concepts/2/body：每个后代为Aa的概率1/2；已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：后代Aa和aa理论各半；已知Aa测交概率局部，未筛选显性后代亲本。；/concepts/2/body：每个后代为Aa的概率1/2；已知Aa测交概率局部，未筛选显性后代亲本。"
+            },
+            {
+              "question_id": "BIO-GENE-0030-APPLY",
+              "knowledge_id": "BIO-GENE-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：显性不等于纯合；显性表型不证明纯合与后代/分子验证的关键局部，不给双位点育种全推导。；/concepts/2/body：全显性小样本不能逻辑上排除杂合亲本；显性表型不证明纯合与后代/分子验证的关键局部，不给双位点育种全推导。；/concepts/5/body：更大可靠样本或分子证据；显性表型不证明纯合与后代/分子验证的关键局部，不给双位点育种全推导。；/pitfalls/0：全显性小样本不排除Aa；显性表型不证明纯合与后代/分子验证的关键局部，不给双位点育种全推导。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0030-T01",
+              "knowledge_id": "BIO-GENE-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：显性不等于纯合；显性不等于纯合的关键局部，未给双优筛选的完整验证设计。；/concepts/2/body：全显性小样本不能逻辑上排除杂合亲本；显性不等于纯合的关键局部，未给双优筛选的完整验证设计。；/concepts/5/body：更大可靠样本或分子证据；显性不等于纯合的关键局部，未给双优筛选的完整验证设计。；/pitfalls/0：全显性小样本不排除Aa；显性不等于纯合的关键局部，未给双优筛选的完整验证设计。"
+            },
+            {
+              "question_id": "BIO-EXPT-0014-APPLY",
+              "knowledge_id": "BIO-EXPT-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：约1:1是模型下频率预期；context/主问题局部：理论比例不要求样本精确相等，未给卡方或160的期望数。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：亲本类型未知时须先按候选亲本分支；亲本候选未知时不能擅自合并成唯一后代概率的方法局部，适用于未知配偶分支；未给携带者2/3。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0005-APPLY",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-EXPT-0014-APPLY",
+            "Q-BIO-GENE-0005-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0005-APPLY",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：概率为1/16，条件是Aa×aa、完全显性且四个后代形成独立。全显性小样本不排除杂合亲本。；完整原题及新增分步解答已展示，原参考答案对象保留。；e1-question/exposures：原题摘要；完整题目及context仍需保留。；e1-analysis/exposures：本题分步推理或结论。；e1-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：Aa给A或a各1/2，aa只给a；已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。；/examples/0/steps/1：每个后代显性Aa的概率为1/2；已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。；e1-analysis/exposures：已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。；e1-conclusion/exposures：已知杂合亲本测交概率的局部；context携带者条件分布仍未计算。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：Aa给A或a各1/2，aa只给a；已知Aa测交概率局部，未筛选显性后代亲本。；/examples/0/steps/1：每个后代显性Aa的概率为1/2；已知Aa测交概率局部，未筛选显性后代亲本。；e1-analysis/exposures：已知Aa测交概率局部，未筛选显性后代亲本。；e1-conclusion/exposures：已知Aa测交概率局部，未筛选显性后代亲本。"
+            },
+            {
+              "question_id": "BIO-EXPT-0014-APPLY",
+              "knowledge_id": "BIO-EXPT-0014",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：理论概率允许小样本偏离；context/主问题局部：理论比例不要求样本精确相等，未给卡方或160的期望数。；e1-conclusion/exposures：context/主问题局部：理论比例不要求样本精确相等，未给卡方或160的期望数。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0005-T01",
+            "Q-BIO-GENE-0013-T01",
+            "BIO-GENE-0003-APPLY",
+            "BIO-GENE-0005-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：若亲本本身显性，则为Aa，三个独立后代全显性概率27/64。原题未明示亲本显性；若其表型未知，aa也相容且该分支概率0，不能唯一判Aa或给无条件27/64。；完整原题及新增分步解答已展示，原参考答案对象保留。；e2-question/exposures：此阶段已明确指出源题关键条件缺口，属于局部方法提示，不仅是原题文字接触。；e2-analysis/exposures：本题分步推理或结论。；e2-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0005-APPLY",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：从显性亲本见隐性后代反推杂合的条件边界；不混淆自交/测交数值。；e2-conclusion/exposures：context局部：从显性亲本见隐性后代反推杂合的条件边界；不混淆自交/测交数值。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/1/checks/1：是否在没有候选亲本概率时强行合并两个分支；亲本候选未知时不能擅自合并成唯一后代概率的方法局部，适用于未知配偶分支；未给携带者2/3。；e2-analysis/exposures：未知亲本候选不能擅自平均的方法局部，用于配偶基因型未知时的非唯一性。；e2-conclusion/exposures：未知亲本候选不能擅自平均的方法局部，用于配偶基因型未知时的非唯一性。"
+            },
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：四格自交模型提供局部，但需要有具体基因型格才涉及方式去重。；e2-conclusion/exposures：四格自交模型提供局部，但需要有具体基因型格才涉及方式去重。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0005-APPLY",
+            "Q-BIO-GENE-0005-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0005-APPLY",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0005-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0005-APPLY",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01",
+            "BIO-GENE-0003-APPLY",
+            "Q-BIO-GENE-0005-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0010-APPLY",
+            "Q-BIO-GENE-0010-T01",
+            "BIO-GENE-0032-APPLY",
+            "Q-BIO-GENE-0032-T01",
+            "Q-BIO-GENE-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：1/4、1/2、1/4；本题关键推理或条件边界已讲解。；/pitfalls/1：个体自交不能用全群体随机配子相乘代替。；回顾/易错直接提供关键方法或答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：两纯合各15/32；本题关键推理或条件边界已讲解。；/recap/0：Hn=2的负n次方；四代1/16，纯合各15/32。；回顾/易错直接提供关键方法或答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0003-APPLY",
+              "knowledge_id": "BIO-GENE-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：Aa自交后代1/4AA、1/2Aa、1/4aa；自交三型比例的局部，未解释四种来源方式去重。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0005-T01",
+              "knowledge_id": "BIO-GENE-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：Aa自交后代1/4AA、1/2Aa、1/4aa；Aa条件分支的单次基因型概率局部，未补原题亲本表型条件。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：剩下AA与Aa原份数1/4与1/2；context关键局部：排除aa后显性群体中携带者2/3，未乘后代测交概率。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：剩下AA与Aa原份数1/4与1/2；选择/筛选后Aa为2/3的局部，未给测交后代总概率。"
+            },
+            {
+              "question_id": "BIO-GENE-0010-APPLY",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/title：选择后必须重新归一化；context局部：存活或选择后群体需要重定分母，未给AA致死的具体比例。；/pitfalls/2：淘汰后先归一化；context局部：存活或选择后群体需要重定分母，未给AA致死的具体比例。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0010-T01",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/title：选择后必须重新归一化；选择后按保留份数归一化的局部方法，未给1/2存活率加权。；/pitfalls/2：淘汰后先归一化；选择后按保留份数归一化的局部方法，未给1/2存活率加权。"
+            },
+            {
+              "question_id": "BIO-GENE-0032-APPLY",
+              "knowledge_id": "BIO-GENE-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：f(AA)+f(Aa)/2；context局部：二倍体频率计数，未给性别分层X位点分母。；/concepts/2/body：A频率=15/32+(1/16)/2；context局部：二倍体频率计数，未给性别分层X位点分母。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0032-T01",
+              "knowledge_id": "BIO-GENE-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：f(AA)+f(Aa)/2；等位基因频率计数及随机模型条件的关键局部，未算200人样本。；/concepts/2/body：A频率=15/32+(1/16)/2；等位基因频率计数及随机模型条件的关键局部，未算200人样本。；/concepts/4/body：随机配子模型是前提；等位基因频率计数及随机模型条件的关键局部，未算200人样本。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：剩下AA与Aa原份数1/4与1/2；排除aa后AA1/3、Aa2/3直接提供正常子代携带者2/3的关键局部；未确定配偶基因型。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：自交仍AA和aa各半、没有Aa；随机交配且配子贡献可比时为AA:Aa:aa=1:2:1。A、a频率同为各半并不保证不同繁殖方式得到相同基因型结构。；完整原题及新增分步解答已展示，原参考答案对象保留。；e1-question/exposures：原题摘要；完整题目及context仍需保留。；e1-analysis/exposures：本题分步推理或结论。；e1-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0007-T01",
+            "BIO-GENE-0010-APPLY",
+            "Q-BIO-GENE-0010-T01",
+            "BIO-GENE-0032-APPLY",
+            "Q-BIO-GENE-0032-T01",
+            "BIO-GENE-0006-APPLY",
+            "Q-BIO-GENE-0006-T01",
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：四代无选择自交后Aa=1/16，AA=aa=15/32；A频率仍1/2。条件是全Aa起点、正常分离且各谱系贡献可比。；完整原题及新增分步解答已展示，原参考答案对象保留。；e2-question/exposures：原题摘要；完整题目及context仍需保留。；e2-analysis/exposures：本题分步推理或结论。；e2-conclusion/exposures：本题分步推理或结论。"
+            },
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：连续自交递推方法已展示，不给两代完整计算文字。；e2-conclusion/exposures：context局部：连续自交递推方法已展示，不给两代完整计算文字。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0010-APPLY",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：先更新繁殖群体与分母；context局部：存活或选择后群体需要重定分母，未给AA致死的具体比例。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0010-T01",
+              "knowledge_id": "BIO-GENE-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：先更新繁殖群体与分母；选择后按保留份数归一化的局部方法，未给1/2存活率加权。"
+            },
+            {
+              "question_id": "BIO-GENE-0032-APPLY",
+              "knowledge_id": "BIO-GENE-0032",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：A频率=15/32+1/32；context局部：二倍体频率计数，未给性别分层X位点分母。；e2-analysis/exposures：context局部：二倍体频率计数，未给性别分层X位点分母。；e2-conclusion/exposures：context局部：二倍体频率计数，未给性别分层X位点分母。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0032-T01",
+              "knowledge_id": "BIO-GENE-0032",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：A频率=15/32+1/32；等位基因频率计数及随机模型条件的关键局部，未算200人样本。；e2-analysis/exposures：等位基因频率计数及随机模型条件的关键局部，未算200人样本。；e2-conclusion/exposures：等位基因频率计数及随机模型条件的关键局部，未算200人样本。"
+            },
+            {
+              "question_id": "BIO-GENE-0006-APPLY",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context关键局部：排除aa后显性群体中携带者2/3，未乘后代测交概率。；e2-conclusion/exposures：context关键局部：排除aa后显性群体中携带者2/3，未乘后代测交概率。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0006-T01",
+              "knowledge_id": "BIO-GENE-0006",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：选择/筛选后Aa为2/3的局部，未给测交后代总概率。；e2-conclusion/exposures：选择/筛选后Aa为2/3的局部，未给测交后代总概率。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0013-T01",
+              "knowledge_id": "BIO-GENE-0013",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：同类正常子代条件分布的基因型比例/排除aa局部，未确定配偶与后代概率。；e2-conclusion/exposures：同类正常子代条件分布的基因型比例/排除aa局部，未确定配偶与后代概率。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0007-APPLY",
+            "Q-BIO-GENE-0007-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0007-T01",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0007-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0007-APPLY",
+              "knowledge_id": "BIO-GENE-0007",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

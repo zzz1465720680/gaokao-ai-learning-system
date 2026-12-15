@@ -1,0 +1,839 @@
+{
+  "author_head": "84d98344f7218a4b2199dce0a9c6f8273b04f35b",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": [
+      {
+        "knowledge_id": "CHEM-STRC-0027",
+        "region": "example1",
+        "question_id": "CHEM-STRC-0027-APPLY-1",
+        "scope": "core-answer",
+        "detail": "本例比较两题组成均1:1和局部配位4/6，沿用4个骨架阴离子且当前阳离子为4，明确重复题1计数/组成完整结果，按已接触保存。"
+      }
+    ]
+  },
+  "lessons": {
+    "CHEM-STRC-0024": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0024-APPLY-1",
+            "CHEM-STRC-0024-APPLY-2",
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0026-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出FCC晶胞4球这个堆积率推导中间量，未给接触边长或η；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出面心立方每胞4原子，未换算400pm、求质量或密度；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "甲:乙=1:1，最简式AB",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/concepts/2/body",
+              "excerpt": "12/4+1=4",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出FCC晶胞4球这个堆积率推导中间量，未给接触边长或η；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出面心立方每胞4原子，未换算400pm、求质量或密度；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "甲与乙各折合1个，甲:乙=1:1，最简组成式AB。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "十二棱中点贡献3个，体心贡献1个，总计4个。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0024-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "甲与乙各折合1个，甲:乙=1:1，最简组成式AB。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "十二棱中点贡献3个，体心贡献1个，总计4个。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0024-APPLY-1",
+            "CHEM-STRC-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "甲:乙 = 1:1，最简式 AB",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "十二棱中点＋体心共折合4个",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "甲与乙各折合1个，甲:乙=1:1，最简组成式AB。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "十二棱中点贡献3个，体心贡献1个，总计4个。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0025": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0025-APPLY-2",
+            "CHEM-STRC-0026-APPLY-1",
+            "CHEM-STRC-0026-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出BCC每胞2原子的候选计数；没有由题给ρ反推Z，且该题不预设BCC；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "π/(3√2)，约0.740",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "r=√3a/4",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/concepts/1/body",
+              "excerpt": "面心立方N=4",
+              "reason": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-2",
+              "locator": "/concepts/1/body",
+              "excerpt": "体心立方N=2",
+              "reason": "partial-answer：给出BCC每胞2原子的候选计数；没有由题给ρ反推Z，且该题不预设BCC；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "a=2√2r；η=π/(3√2)≈0.740。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "r=√3a/4；相切方向是体对角线，棱端球不相切，因此不是a/2。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0026-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "a=2√2r；η=π/(3√2)≈0.740。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/examples/0/steps/0",
+              "excerpt": "共4球",
+              "reason": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0025-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "r=√3a/4；相切方向是体对角线，棱端球不相切，因此不是a/2。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0025-APPLY-2",
+            "CHEM-STRC-0026-APPLY-1",
+            "CHEM-STRC-0026-APPLY-2",
+            "CHEM-STRC-0024-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出BCC每胞2原子的候选计数；没有由题给ρ反推Z，且该题不预设BCC；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出八顶点贡献1及体心贡献1，但未分别命名甲乙或写其最简组成；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "η = π/(3√2) ≈ 0.740",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "BCC：r = √3a/4，不是a/2",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "N = 4",
+              "reason": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "N = 8/8 + 1 = 2",
+              "reason": "partial-answer：给出BCC每胞2原子的候选计数；没有由题给ρ反推Z，且该题不预设BCC；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "N = 8/8 + 1 = 2",
+              "reason": "partial-answer：给出八顶点贡献1及体心贡献1，但未分别命名甲乙或写其最简组成；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "a=2√2r；η=π/(3√2)≈0.740。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "r=√3a/4；相切方向是体对角线，棱端球不相切，因此不是a/2。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "N=4",
+              "reason": "partial-answer：提供FCC四原子的关键计数，未给密度题单位换算与数值6.25；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "N=2",
+              "reason": "partial-answer：给出BCC每胞2原子的候选计数；没有由题给ρ反推Z，且该题不预设BCC；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0027": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0027-APPLY-1",
+            "CHEM-STRC-0027-APPLY-2",
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0026-APPLY-1",
+            "CHEM-STRC-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "阳离子=8×1/2=4，阳:阴=4:4=1:1",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "全占时阳离子4，阳:阴=1:1；每个阳离子周围6个骨架近邻",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/concepts/0/body",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/concepts/0/body",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "12/4+1=4",
+              "reason": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "阳离子4个，阳:阴=1:1；所占四面体空隙给阳离子配位数4。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "阳离子4个，阳:阴=1:1，阳离子配位数6；同组成可以有不同局部结构。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0027-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "阳离子4个，阳:阴=1:1；所占四面体空隙给阳离子配位数4。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0027-APPLY-2",
+            "CHEM-STRC-0024-APPLY-2",
+            "CHEM-STRC-0027-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "本例比较两题组成均1:1和局部配位4/6，沿用4个骨架阴离子且当前阳离子为4，明确重复题1计数/组成完整结果，按已接触保存。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "阳离子4个，阳:阴=1:1，阳离子配位数6；同组成可以有不同局部结构。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/examples/1/steps/1",
+              "excerpt": "12条棱中点×1/4+体心1=4",
+              "reason": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0027-APPLY-1",
+            "CHEM-STRC-0027-APPLY-2",
+            "CHEM-STRC-0025-APPLY-1",
+            "CHEM-STRC-0026-APPLY-1",
+            "CHEM-STRC-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0025",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0026",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0024",
+              "scope": "core-answer",
+              "detail": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0027",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "半占四面体：4阳离子，1:1，配位4",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "全占八面体：4阳离子，1:1，配位6",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "8/8 + 6/2 = 4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "8/8 + 6/2 = 4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "12/4 + 1 = 4个空隙",
+              "reason": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "阳离子4个，阳:阴=1:1；所占四面体空隙给阳离子配位数4。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0027-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "阳离子4个，阳:阴=1:1，阳离子配位数6；同组成可以有不同局部结构。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0025-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0026-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "8/8+6/2=4",
+              "reason": "partial-answer：给出FCC骨架4粒子这个中间量；未给本目标题的半径几何、体积分数或密度计算；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0024-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "12/4+1=4",
+              "reason": "full-answer-cross：虽然本处计空隙，位置恰为原题的十二棱中点及体心，给出相同完整共享计数4；属跨课答案曝光。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0028": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0028-APPLY-1",
+            "CHEM-STRC-0028-APPLY-2",
+            "CHEM-STRC-0019-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0019-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0019",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出不能只凭一性质唯一判结构的结论部分；没有解释熔融导电如何支持离子模型；未给该题其余所求或完整推导，不能当完整答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "三条线索不能推出各方向强度、导电率相同",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "少量金属空位不必推翻整个框架",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0019-APPLY-2",
+              "locator": "/concepts/1/body",
+              "excerpt": "一条性质都不能无条件定完整结构",
+              "reason": "partial-answer：给出不能只凭一性质唯一判结构的结论部分；没有解释熔融导电如何支持离子模型；未给该题其余所求或完整推导，不能当完整答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "层内强连接支持面内较强结构；层间弱作用支持剪切下易滑移；可移动离域电子支持相应方向导电，不能推出各向同性。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "不必整体否认；可提出保留框架的平均占位和电荷补偿模型，再用独立数据检验，不能直接确定价态或具体缺陷机制。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0028-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "层内强连接支持面内较强结构；层间弱作用支持剪切下易滑移；可移动离域电子支持相应方向导电，不能推出各向同性。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0028-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不必整体否认；可提出保留框架的平均占位和电荷补偿模型，再用独立数据检验，不能直接确定价态或具体缺陷机制。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0028-APPLY-1",
+            "CHEM-STRC-0028-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0028",
+              "scope": "core-answer",
+              "detail": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "面内强结构、层间易滑移、相应方向导电",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "不由本式直接确定价态、电子或缺陷机制",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "层内强连接支持面内较强结构；层间弱作用支持剪切下易滑移；可移动离域电子支持相应方向导电，不能推出各向同性。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0028-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "不必整体否认；可提出保留框架的平均占位和电荷补偿模型，再用独立数据检验，不能直接确定价态或具体缺陷机制。",
+              "reason": "full-answer：本实际区域给出该题完整结论及关键理由，只记录讲解答案接触，不表示独立掌握。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

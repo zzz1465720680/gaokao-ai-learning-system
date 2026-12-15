@@ -1,0 +1,95 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "chemistry",
+  "module": "PRIN",
+  "module_name": "化学反应原理",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-CHEM-PRIN-ORIG01",
+      "knowledge_id": "CHEM-PRIN-0033",
+      "chapter": "化学反应原理",
+      "section": "电化学",
+      "subject": "chemistry",
+      "type": "open",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（固态锂硫电池充放电原理综合探究）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "锂硫电池",
+        "前沿新能源",
+        "跨模块融合",
+        "一题多解",
+        "Rubric量规"
+      ],
+      "stem": "厦门某新能源研究院研制出一种高能量密度固态锂硫电池。该电池以多孔炭负载单质硫（$\\text{S}_8$）为正极，金属锂片为负极，固态聚合物电解质传导 $\\text{Li}^+$。放电时总反应为：$16\\text{Li} + \\text{S}_8 \\rightarrow 8\\text{Li}_2\\text{S}$。\n(1) 写出该电池放电时的正极电极反应式；\n(2) 在充电过程中，负极与外接直流电源的 ______ 极相连，简述阳极发生的反应；\n(3) 理论计算：若正极消耗 $1\\text{ mol}\\text{ }\\text{S}_8$，外电路转移电子的物质的量为多少？若已知金属锂的摩尔质量为 $7\\text{ g/mol}$，法拉第常数为 $F = 96500\\text{ C/mol}$，该电池每消耗 $1\\text{ kg}$ 负极活性材料锂，理论上能输出的电荷量为多少安时（$\\text{Ah}$）？（结果保留整数）。",
+      "answer": "(1) S_8 + 16Li^+ + 16e^- = 8Li_2S; (2) 负极接直流电源负极，阳极发生 Li_2S 失电子生成 S_8 和 Li^+ 的氧化反应: 8Li_2S - 16e^- = S_8 + 16Li^+; (3) 转移 16 mol 电子; 输出电量约 3829 Ah",
+      "thinking": {
+        "breakthrough": "放电时负极锂失电子氧化（$\\text{Li} - \\text{e}^- = \\text{Li}^+$），正极硫得电子还原生成硫化物；充电时是放电的逆过程。电荷量计算紧扣 $Q = n(e^-) \\times F$，再换算为 $\\text{A}\\cdot\\text{h}$（$1\\text{ A}\\cdot\\text{h} = 3600\\text{ C}$）。",
+        "pitfall": "误将硫分子写成单原子 $\\text{S}$；单位换算时忽略安时与库仑的 $3600$ 倍率。"
+      },
+      "analysis": [
+        "第一步（正极反应方程式书写）：放电时正极发生还原反应。单质硫分子为 $\\text{S}_8$，在锂离子存在下吸收电子还原为硫化锂 $\\text{Li}_2\\text{S}$。硫元素化合价由 0 价降至 -2 价，每个 $\\text{S}_8$ 吸收 16 个电子：$\\text{S}_8 + 16\\text{Li}^+ + 16\\text{e}^- = 8\\text{Li}_2\\text{S}$。",
+        "第二步（充电极性判断与阳极反应）：充电时，原电池的负极转变为电解池的阴极，必须与外接电源的负极相连，发生得电子还原反应补充锂单质。充电时的阳极即原电池正极，发生氧化反应：$8\\text{Li}_2\\text{S} - 16\\text{e}^- = \\text{S}_8 + 16\\text{Li}^+$。",
+        "第三步（理论容量计算）：由总反应式 $16\\text{Li} + \\text{S}_8 = 8\\text{Li}_2\\text{S}$ 可知，每消耗 $1\\text{ mol}\\text{ }\\text{S}_8$，外电路转移电子物质的量为 $16\\text{ mol}$。$1\\text{ kg} = 1000\\text{ g}$ 金属锂的物质的量为 $n(\\text{Li}) = \\frac{1000\\text{ g}}{7\\text{ g/mol}} = \\frac{1000}{7}\\text{ mol}$。每摩尔锂失 $1\\text{ mol}$ 电子，故总电荷量为 $Q = n(\\text{Li}) \\times F = \\frac{1000}{7} \\times 96500\\text{ C} \\approx 1.3786 \\times 10^7\\text{ C}$。换算为安时：$1\\text{ A}\\cdot\\text{h} = 3600\\text{ A}\\cdot\\text{s} = 3600\\text{ C}$。理论比容量为 $C = \\frac{1.3786 \\times 10^7}{3600} \\approx 3829\\text{ Ah}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：微观化学计量与法拉第电量公式（标准通法）",
+          "steps": [
+            "由化合价求出电子转移数 $n(e^-) = 16\\text{ mol}$；",
+            "利用摩尔质量求锂摩尔数 $n = 1000/7\\text{ mol}$；",
+            "代入 $Q = nF$ 求得总库仑数，除以 3600 换算为 $\\text{Ah}$。"
+          ],
+          "advantage": "量纲闭环，概念清晰，适用于各类二次化学电池比容量核算。"
+        },
+        {
+          "name": "解法二：比容量直接折算因数法（工程师快速法）",
+          "steps": [
+            "计算每克金属锂提供的容量：$C_g = \\frac{F}{3600 \\times M} = \\frac{96500}{3600 \\times 7} \\approx 3.8294\\text{ Ah/g}$；",
+            "直接乘以 $1000\\text{ g}$，瞬间得出 $3829\\text{ Ah}$。"
+          ],
+          "advantage": "先求材料单位质量比容量，乘法一步定解，规避冗长科学计数法运算。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "正确书写正极电极反应式 S_8 + 16Li^+ + 16e^- = 8Li_2S",
+          "score": 3
+        },
+        {
+          "point": "正确指出充电时负极与电源负极相接，并写出阳极氧化反应式",
+          "score": 3
+        },
+        {
+          "point": "正确计算正极消耗 1 mol S_8 转移 16 mol 电子",
+          "score": 2
+        },
+        {
+          "point": "准确应用法拉第常数并完成 Ah 单位换算，求出 3829 Ah",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "options": [],
+      "secondary_ids": [
+        "CHEM-PRIN-0035",
+        "CHEM-BASE-0019"
+      ]
+    }
+  ]
+}

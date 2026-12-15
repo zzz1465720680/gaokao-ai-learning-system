@@ -1,0 +1,117 @@
+{
+  "version": "physics-momentum-notes-20261008-v1",
+  "base_commit": "3d324112e944887d63204fb72549b6e6c7ed151f",
+  "operation": "revise-existing-guide",
+  "knowledge_id": "PHY-MECH-0042",
+  "concept_review_append": [
+    {
+      "title": "人船位移关系来自全程守恒，不只是初末静止",
+      "body": "设人质量$m$、船质量$M$，初始一起对岸静止；船只作水平平移，忽略水平方向外力，取向右为正。每个时刻都有$mv_{\\text{人}}+Mv_{\\text{船}}=0$。在同一段时间内把速度累加成有向位移，得到$m\\Delta x_{\\text{人}}+M\\Delta x_{\\text{船}}=0$。人可先加速后减速，不必匀速；但只有初末总动量相等而中途受外冲量，不能保证该位移关系。"
+    },
+    {
+      "title": "船长约束用相对位移，对地位移不能直接写成船长",
+      "body": "人从船的左端走到右端，相对船走过水平距离$L$。几何关系为$\\Delta x_{\\text{人}}-\\Delta x_{\\text{船}}=L$。与质量加权位移式联立，得$\\Delta x_{\\text{人}}=ML/(M+m)$、$\\Delta x_{\\text{船}}=-mL/(M+m)$。若用大小记船向左移动$s$，则人的对地位移为$L-s$，不是$L$；两个对地位移大小之和才等于$L$。"
+    },
+    {
+      "title": "用原创数值反查两个约束",
+      "body": "设$m=50\\,\\mathrm{kg}$、$M=150\\,\\mathrm{kg}$、$L=4.0\\,\\mathrm m$，人向右对地移动$3.0\\,\\mathrm m$，船向左移动$1.0\\,\\mathrm m$。质量加权位移为$50\\times3+150\\times(-1)=0$，相对位移为$3-(-1)=4\\,\\mathrm m$。人走动的能量来自体内储能，单凭水平动量守恒不应另加机械能守恒。若船被岸绳拉住或水阻不能忽略，先处理水平外力，不能使用上述反向位移比例。"
+    }
+  ],
+  "diagram": {
+    "kind": "comparison",
+    "title": "人船模型：两个参考位移与全程守恒",
+    "description": "原来船的两端在x=0和4米，人从左端到右端。最终船两端在x=-1和3米，人到x=3米；人对岸位移+3米、船对岸位移-1米，人相对船位移4米。",
+    "nodes": [
+      {
+        "label": "参考系与边界",
+        "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+      },
+      {
+        "label": "原题条件与未知量",
+        "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+      },
+      {
+        "label": "推理与核对",
+        "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+      }
+    ],
+    "review_question_ids": [
+      "PHY-MECH-0042-check",
+      "PHY-MECH-0042-practice",
+      "PHY-MECH-0040-check",
+      "PHY-MECH-0044-practice",
+      "PHY-MECH-0044-check",
+      "PHY-BASE-0005-practice"
+    ],
+    "visual": {
+      "kind": "physics-kinematics",
+      "source": "fixed-physics-kinematics",
+      "key": "momentum-notes-m42-concept-solution"
+    }
+  },
+  "source_ref_append": "用户提供《高考学霸笔记·物理手写版》（2015版），PDF第54页／书第46页：人船模型。原创重述并补足系统和参考系条件；不据此声明现行考试范围。",
+  "supplement_revision": {
+    "version": "physics-momentum-notes-20261008-v1",
+    "base_knowledge_id": "PHY-MECH-0042",
+    "source_pages": [
+      {
+        "pdf_page": 54,
+        "printed_page": 46
+      }
+    ],
+    "human_reviewed": false,
+    "scope": "只追加必要概念推理与原创概念图；保留原例题、题库、顺序及学习身份"
+  },
+  "figure": {
+    "momentum-notes-m42-concept-solution": {
+      "asset": "assets/diagrams/physics-kinematics-momentum-notes-m42-concept-solution.svg",
+      "stage": "solution",
+      "title": "人船模型：两个参考位移与全程守恒",
+      "description": "原来船的两端在x=0和4米，人从左端到右端。最终船两端在x=-1和3米，人到x=3米；人对岸位移+3米、船对岸位移-1米，人相对船位移4米。",
+      "width": 960,
+      "height": 650
+    }
+  },
+  "diagram_exposure_fields": {
+    "diagram_same_question_exposures": [
+      {
+        "question_id": "PHY-MECH-0042-check",
+        "knowledge_id": "PHY-MECH-0042",
+        "scope": "core-answer",
+        "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/0/body：同时选两个碰撞物体时，它们彼此的接触力是内力；只选被撞物体时，另一物体的接触力就是外力并产生明显冲量。后一对象的动量通常不守恒。系统定义不能在方程中途换成其中一部分。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/pitfalls/0：单独选被撞物体时，接触力是外力，通常不满足动量守恒。"
+      },
+      {
+        "question_id": "PHY-MECH-0042-practice",
+        "knowledge_id": "PHY-MECH-0042",
+        "scope": "core-answer",
+        "detail": "[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/3/body：无水平外力给$I_{\\text{外},x}=0$，于是$P_{x,f}=P_{x,i}$。竖直受重力并不能推出竖直合冲量也为零；须检查支持力等是否抵消。若无竖直抵消，$\\Delta P_y=-Mg\\Delta t$，通常不能用竖直动量守恒。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/1：x方向零外冲量不自动给出y方向守恒；近似需要相对量级。"
+      }
+    ],
+    "diagram_cross_question_exposures": [
+      {
+        "question_id": "PHY-MECH-0040-check",
+        "knowledge_id": "PHY-MECH-0040",
+        "scope": "core-answer",
+        "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+      },
+      {
+        "question_id": "PHY-MECH-0044-practice",
+        "knowledge_id": "PHY-MECH-0044",
+        "scope": "core-answer",
+        "detail": "[core-answer] 关于共速的计算方法只部分提示；等质量等速反向粘连共速零的明确反例给出核心答案。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+      },
+      {
+        "question_id": "PHY-MECH-0044-check",
+        "knowledge_id": "PHY-MECH-0044",
+        "scope": "core-answer",
+        "detail": "[core-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/concepts/7/body：先写对象和边界，再给初末时刻、参考系与正轴，然后验外冲量，最后写动量和粘连等附加信息。若过程包含碰撞后上升，要另为后续过程验能量条件，不能把两段合并为一次机械能守恒。\n[partial-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/pitfalls/1：动量守恒并不保证粘连过程动能守恒；先求共速再另记能量。"
+      },
+      {
+        "question_id": "PHY-BASE-0005-practice",
+        "knowledge_id": "PHY-BASE-0005",
+        "scope": "partial-answer",
+        "detail": "[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/concepts/1/body：完整定质量系统有$\\vec P_f-\\vec P_i=\\vec I_{\\text{外}}$。对选定区间若净外冲量为零，初末总动量相等；若只在区间内正负冲量抵消，总量中途仍可变。不要把端点相等误说为每一时刻都不变。\n[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/scope/0：固定包含全部所选物体的系统，明确同一惯性参考系、关心方向和过程起止状态，再检验对应外冲量。"
+      }
+    ]
+  }
+}

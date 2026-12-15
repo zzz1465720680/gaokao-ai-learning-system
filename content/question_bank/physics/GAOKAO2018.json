@@ -1,0 +1,339 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "GAOKAO2018",
+  "module_name": "GAOKAO2018",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-PHY-JS-2018-05",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2018-jiangsu-gaokao-physics",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2018年江苏省普通高考物理第5题",
+      "source_year": 2018,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，水平金属板 $A$、$B$ 分别与电源两极相连，带电油滴处于静止状态。现将 $B$ 板右端向下移动一小段距离，两金属板表面仍均为等势面，则该油滴（　）",
+      "options": [
+        "仍然保持静止",
+        "竖直向下运动",
+        "向左下方运动",
+        "向右下方运动"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-SYN-0006",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "抓住两板始终与电源两极相连（板间电压 $U$ 恒定）且金属板面为等势面、电场线垂直于等势面，判断移动后板间距增大、等势面倾斜导致的场强大小与方向变化。",
+        "pitfall": "极易忽略极板转动引起的等势面倾斜，只看到间距增大而误以为油滴仅竖直向下运动（误选 B）。"
+      },
+      "analysis": [
+        "两极板与电源相连，板间电压 $U$ 不变；初始油滴静止，可知油滴所受电场力竖直向上与重力平衡。",
+        "$B$ 板右端向下移动后，板间距整体增大导致场强大小减小（或沿极板连线间距变大、等势面倾角变化），电场力在竖直方向的分量减小，不足以平衡重力，油滴获得向下的加速度。",
+        "由于导体表面为等势面且电场线大致垂直等势面指向电势降低方向，倾斜后油滴处电场线方向大致偏向右下方（或左下方，对应负/正电荷受力均指向极板张开宽处一侧的反方向/斜向右上方），对负电油滴（上板正、下板负，或反之对称分析），垂直倾斜 $B$ 板的电场力向斜右上方偏转，与重力合成后合力斜向右下方，故油滴向右下方运动，选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-JS-2018-05-fig1.png",
+          "title": "水平平行板电容器B板右端下移示意图",
+          "caption": "A、B板接入恒压U，油滴初始悬停板间，B板右端向下偏转至虚线位置。",
+          "source": "GAOKAO-PHY-JS-2018-05；content/raw_papers/physics/2018-jiangsu-gaokao-physics/q05.png"
+        }
+      ]
+    },
+    {
+      "id": "GAOKAO-PHY-2018-15",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2018-fujian-gaokao-physics",
+      "source_question": "15",
+      "source_kind": "gaokao",
+      "source": "2018年福建省普通高考物理第15题",
+      "source_year": 2018,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图，轻弹簧的下端固定在水平桌面上，上端放有物块P，系统处于静止状态，现用一竖直向上的力F作用在P上，使其向上做匀加速直线运动，以x表示P离开静止位置的位移，在弹簧恢复原长前，下列表示F和x之间关系的图像可能正确的是（　　）",
+      "options": [
+        "F随x线性增大的倾斜直线且在F轴有正截距（见图2选项A）",
+        "平行于x轴的水平直线且在F轴有正截距（见图2选项B）",
+        "过坐标原点的倾斜直线（见图2选项C）",
+        "由两段过原点的折线组成的锯齿形图像（见图2选项D）"
+      ],
+      "answer": "A",
+      "knowledge_id": "PHY-SYN-0003",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "设静止平衡位置弹簧压缩量为 x_0（满足 kx_0 = mg），在位移为 x 且弹簧未恢复原长前，压缩量为 (x_0 - x)，直接对 P 列牛顿第二定律。",
+        "pitfall": "忘记静止时已有初始压缩量 x_0 且 mg = kx_0 相互抵消，误以为 F-x 图像过原点（错选 C）或以为重力与弹力抵消导致 F 恒定（错选 B）。"
+      },
+      "analysis": [
+        "步骤1（平衡条件与位移表达）：系统静止时弹簧压缩量 x_0 满足 kx_0 = mg。当 P 向上运动位移 x（弹簧恢复原长前，即 x ≤ x_0）时，弹簧仍处于压缩状态，弹力竖直向上，大小为 F_N = k(x_0 - x)。",
+        "步骤2（列牛顿第二定律求 F-x 函数）：向上做匀加速运动，合力恒为 ma，故 F + k(x_0 - x) - mg = ma。代入 kx_0 = mg 化简得 F = ma + kx。可见 F 是 x 的一次函数，斜率 k > 0，x = 0 时纵截距为 ma > 0，对应图像 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cognitive_dimension": "multi_solution_agile",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2018-15-fig1.png",
+          "title": "原卷第15题弹簧与物块P受力示意图",
+          "caption": "轻弹簧下端固定在水平桌面上，上端放有物块P，现用竖直向上的拉力F拉动P向上运动。",
+          "source": "2018年全国卷I（福建适用）物理第15题；content/raw_papers/physics/2018-fujian-gaokao-physics/gaokao-detail-249.json"
+        },
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-2018-15-fig2.png",
+          "title": "原卷第15题 A～D 四个选项的 F-x 图像",
+          "caption": "A为斜向上且纵截距为正的倾斜直线；B为纵截距为正的水平直线；C为过原点的倾斜直线；D为含虚线跳变的两段折线。",
+          "source": "2018年全国卷I（福建适用）物理第15题；content/raw_papers/physics/2018-fujian-gaokao-physics/gaokao-detail-249.json"
+        }
+      ],
+      "chapter": "综合建模",
+      "section": "竖直弹簧接触：平衡点、脱离点与最高点"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2018-23",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2018-beijing-gaokao-physics",
+      "source_question": "23",
+      "source_kind": "gaokao",
+      "source": "2018年北京市普通高考物理第23题",
+      "source_year": 2018,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图1所示，用电动势为E、内阻为r的电源，向滑动变阻器R供电。改变变阻器R的阻值，路端电压U与电流I均随之变化。\n（1）以U为纵坐标，I为横坐标，在图2中画出变阻器阻值R变化过程中U-I图像的示意图，并说明U-I图像与两坐标轴交点的物理意义。\n（2）a．请在图2画好的U-I关系图线上任取一点，画出带网格的图形，以其面积表示此时电源的输出功率；\nb．请推导该电源对外电路能够输出的最大电功率及条件。\n（3）请写出电源电动势定义式，并结合能量守恒定律证明：电源电动势在数值上等于内、外电路电势降落之和。",
+      "options": [],
+      "answer": "（1）U-I图像为从纵轴截距(0, E)到横轴截距(E/r, 0)的倾斜直线；纵轴交点坐标值表示电源电动势E，横轴交点坐标值表示短路电流I_短=E/r。\n（2）a．在图线上任取一点(I_R, U_R)，过该点分别向U轴和I轴作垂线，与两坐标轴围成的带网格矩形面积即表示电源输出功率P=U_R·I_R；\nb．电源输出电功率P=I²R=[E/(R+r)]²R=E²/[(R-r)²/R + 4r]，当外电路电阻R=r时，电源输出功率最大，最大值为P_max=E²/(4r)。\n（3）电源电动势定义式为E=W/q（W为非静电力搬运电荷量q所做的功）。根据能量守恒定律，非静电力做功W产生的电能等于外电路和内电路产生的电热之和，即W=I²Rt+I²rt=U_外·It+U_内·It=q(U_外+U_内)，结合W=qE两边同除以q得E=U_外+U_内，即电源电动势在数值上等于内、外电路电势降落之和。",
+      "knowledge_id": "PHY-EM-0022",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "以闭合电路路端电压 U = E - Ir 作图并识别轴交点，面积 UI 表征输出功率，并用完全平方配方法求解 P = E²R/(R+r)² 的极大值及能量守恒推导出 E = U_外 + U_内。",
+        "pitfall": "配方法漏写 R = r 时最大输出功率为 E²/(4r)，或混淆电源输出功率 P = UI（对应与坐标轴围成矩形面积）与总功率 EI；证明题中需先写出定义式 E = W/q 再结合焦耳热和 Q = It 推导。"
+      },
+      "analysis": [
+        "步骤1（U-I图像与轴交点）：由闭合电路欧姆定律 U = E - Ir 可知 U-I 图像是一条向下倾斜的直线。当 I = 0（外电路断路）时 U = E，故纵轴截距表示电源电动势 E；当 U = 0（外电路短路）时 I_短 = E/r，故横轴截距表示短路电流。",
+        "步骤2（输出功率面积表达与极值推导）：在图线上任取一点 (I_R, U_R)，其与两坐标轴围成矩形面积为 U_R·I_R，即电源输出功率 P_出。将 I = E/(R+r) 代入 P = I²R = E²R/(R+r)² = E²/[(R-r)²/R + 4r]，由 (R-r)² ≥ 0 可得当 R = r 时分母最小，最大输出功率 P_max = E²/(4r)。",
+        "步骤3（电动势与内外电势降落证明）：电源电动势定义式 E = W/q。在时间 t 内通过截面电荷量 q = It，非静电力做功 W = qE = EIt；纯电阻闭合电路中总电能全部转化为内外电路焦耳热 W = I²Rt + I²rt = U_外It + U_内It = q(U_外 + U_内)，消去 q 即证 E = U_外 + U_内。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "cognitive_dimension": "cross_module_synthesis",
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-BJ-2018-23-fig1.png",
+          "title": "原卷第23题供电电路图与U-I坐标系示意图",
+          "caption": "图1为电动势E、内阻r的电源与开关S、滑动变阻器R组成的闭合电路；图2为待作图的U-I直角坐标系（纵轴U、横轴I）。",
+          "source": "2018年北京市普通高考物理第23题；content/raw_papers/physics/2018-beijing-gaokao-physics/gaokao-detail-278.json"
+        }
+      ],
+      "chapter": "电磁学",
+      "section": "电源输出功率最大值与效率"
+    },
+    {
+      "id": "GAOKAO-PHY-BJ-2018-14",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2018-beijing-gaokao-physics",
+      "source_question": "14",
+      "source_kind": "gaokao",
+      "source": "2018年北京市普通高考物理第14题",
+      "source_year": 2018,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "关于分子动理论，下列说法正确的是（　　）",
+      "options": [
+        "气体扩散的快慢与温度无关",
+        "布朗运动是液体分子的无规则运动",
+        "分子间同时存在着引力和斥力",
+        "分子间的引力总是随分子间距增大而增大"
+      ],
+      "answer": "C",
+      "knowledge_id": "PHY-THERM-0002",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "紧扣分子动理论基本观点：扩散快慢与温度正相关；布朗运动是悬浮微粒运动、间接反映液体分子热运动；分子间引力与斥力同时存在且均随距离增大而减小。",
+        "pitfall": "把“布朗运动是液体分子的无规则运动”当真（正确说法是悬浮固体微粒的无规则运动），或混淆引力和斥力各自随距离增大的变化趋势（两者均减小，只是斥力减小得更快）。"
+      },
+      "analysis": [
+        "步骤1（逐项甄别）：A 错，温度越高分子热运动越剧烈，扩散越快；B 错，布朗运动观察到的是悬浮固体微粒的运动，并非液体分子本身的直接运动；D 错，分子间引力和斥力都随分子间距的增大而减小（只是斥力减小的速率比引力更快）。",
+        "步骤2（确认正解）：分子之间同时存在着相互作用的引力和斥力，宏观上表现为两者的合力（分子力），故 C 正确。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cognitive_dimension": "concept_essential",
+      "chapter": "热学",
+      "section": "扩散、布朗运动与热运动"
+    },
+    {
+      "id": "GAOKAO-PHY-NATB-2018-34",
+      "source_question": "34",
+      "type": "fill",
+      "knowledge_id": "PHY-WAVE-0015",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "stem": "声波在空气中的传播速度为 340 m/s，在钢铁中的传播速度为 4900 m/s。一平直桥由钢铁制成，某同学用锤子敲击一下桥的一端发出声音，分别经空气和桥传到另一端的时间之差为 1.00 s。桥的长度为_______m，若该波在空气中的波长为 λ，则它在钢铁中波长为 λ 的_______倍。",
+      "answer": "365；245/17（或 14.4）",
+      "answer_source": "unofficial",
+      "thinking": {
+        "breakthrough": "两路传播路程均为桥长 L，由时间差 L/v_空气 - L/v_钢 = Δt 解出 L；同一声源在不同介质中频率相同，波长比等于波速比 λ_钢/λ_空气 = v_钢/v_空气。",
+        "pitfall": "求时间差时把较慢的空气传播时间与较快的钢铁传播时间减反，或在求波长比时误把波速比取倒数。"
+      },
+      "analysis": [
+        "步骤1（求桥长 L）：设桥长为 L，声波在空气和钢铁中的传播时间分别为 t₁ = L/v₁、t₂ = L/v₂，其中 v₁ = 340 m/s，v₂ = 4900 m/s。由时间差 t₁ - t₂ = 1.00 s，即 L(1/340 - 1/4900) = 1.00，解得 L = (340 × 4900) / (4900 - 340) = 1666000 / 4560 ≈ 365 m。",
+        "步骤2（求波长倍数）：声波由空气进入钢铁传播时频率 f 不变，由 v = λf 可得 λ₂ / λ₁ = v₂ / v₁ = 4900 / 340 = 245 / 17 ≈ 14.4，即它在钢铁中的波长为空气中波长 λ 的 245/17（或 14.4）倍。"
+      ],
+      "raw_paper_id": "2018-national_2-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2018,
+      "region": "全国卷II",
+      "source": "2018年全国卷II省普通高考物理第34题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "振动与波",
+      "section": "机械波的反射、折射与边界相位"
+    },
+    {
+      "id": "GAOKAO-PHY-TJ-2018-21",
+      "source_question": "21",
+      "type": "open",
+      "knowledge_id": "PHY-EXP-0006",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "stem": "某研究小组做“验证力的平行四边形定则”实验，所用器材有：方木板一块，白纸，量程为 5 N 的弹簧测力计两个，橡皮条（带两个较长的细绳套），刻度尺，图钉（若干个）。\n①具体操作前，同学们提出了如下关于实验操作的建议，其中正确的有______。\nA．橡皮条应和两绳套夹角的角平分线在一条直线上\nB．重复实验再次进行验证时，结点 O 的位置可以与前一次不同\nC．使用测力计时，施力方向应沿测力计轴线；读数时视线应正对测力计刻度\nD．用两个测力计互成角度拉橡皮条时的拉力必须都小于只用一个测力计时的拉力\n②该小组的同学用同一套器材做了四次实验，白纸上留下的标注信息有结点位置 O，力的标度、分力和合力的大小及表示力的作用线的点，如下图所示。其中对于提高实验精度最有利的是_____。",
+      "answer": "①BC；②B",
+      "answer_source": "unofficial",
+      "rubric": [
+        {
+          "point": "第①问选对 BC",
+          "score": 3
+        },
+        {
+          "point": "第②问选对 B 并能依据标度合适、力值适中、描点距 O 较远说明理由",
+          "score": 3
+        }
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-TJ-2018-21-fig1.png",
+          "title": "四次验证力的平行四边形定则实验记录图",
+          "caption": "2018年天津卷物理第21(2)题四次实验的结点 O、力的标度、分力与合力及描点位置对比图",
+          "source": "2018年天津高考物理第21题原卷配图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "验证平行四边形定则的核心是“同一次实验中结点 O 必须重合以保证等效替代”，而不同次重复实验的 O 点可改变；提高作图精度需同时满足三点：两描点与 O 距离足够远（减小方向误差）、拉力大小在量程内适当偏大（减小相对读数误差）、标度合适使图示够大且不出界。",
+        "pitfall": "误把“同一次实验 O 点固定”当成“重复实验 O 点也不能变”而漏选 B；或忽视标度（A、D 标度 3.0 N 过粗导致图示过小）与力值过小（C 中分力仅 1.0 N、1.6 N 相对误差大）。"
+      },
+      "analysis": [
+        "步骤1（分析第①问）：橡皮条拉伸方向只需与合力共线，两分力不必等大，橡皮条无需在两绳套角平分线上，A 错；同一次验证须保持结点 O 位置不变以实现等效替代，但重新开始下一次重复实验时结点 O 位置可以改变，B 对；使用弹簧测力计时施力沿轴线避免摩擦、视线正对刻度减小视差，C 对；由平行四边形定则，两分力夹角较大时分力完全可以大于合力，D 错。故①选 BC。",
+        "步骤2（分析第②问）：比较四图可知，图 A 中描点距结点 O 过近且标度 3.0 N 偏大，确定方向误差大且力的图示过短；图 D 标度仍为 3.0 N 偏大且两分力夹角偏小；图 C 标度虽为 0.5 N 但分力仅 1.0 N、1.6 N 偏小，测力计读数相对误差大；图 B 标度为 0.5 N 适中、两分力 2.8 N 与 3.0 N 接近量程中上部且夹角适中、描点距 O 较远，最有利于提高实验精度，故②选 B。"
+      ],
+      "raw_paper_id": "2018-tianjin-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2018,
+      "region": "天津",
+      "source": "2018年天津省普通高考物理第21题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "验证力的平行四边形定则"
+    }
+  ]
+}

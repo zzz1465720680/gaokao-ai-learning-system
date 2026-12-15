@@ -1,0 +1,390 @@
+/* ==========================================================================
+   course-content.css — 英语课程目录、精讲正文与练习作答区
+   延续「山岚宣纸 · 暗夜书桌」书刊排印层次，去嵌套厚框，突出清透阅读与清晰作答反馈。
+   ========================================================================== */
+
+.course-page,
+.course-study {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+}
+
+/* ---------- 课程库顶览横幅 ---------- */
+.course-hero {
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse 80% 42% at 50% 0%, color-mix(in srgb, var(--accent-soft) 45%, transparent) 0%, transparent 72%),
+    var(--surface);
+  box-shadow: var(--shadow);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .course-hero {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(221, 183, 112, 0.055) 0%, transparent 72%),
+    var(--surface);
+}
+
+.course-hero h2 {
+  font-family: var(--font-display, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif);
+  font-size: clamp(24px, 2.3vw, 29px);
+  font-weight: 700;
+  margin: 6px 0 12px;
+  line-height: 1.35;
+  letter-spacing: 0.015em;
+  color: var(--text);
+}
+
+.course-hero > p {
+  max-width: 68ch;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--text-2);
+  margin: 0;
+}
+
+.course-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+.course-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.course-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.course-metrics strong {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.course-metrics span {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+/* ---------- 筛选工具条与课程列表 ---------- */
+.course-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 20px 0 14px;
+}
+
+.course-toolbar input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.course-toolbar input[type=search] {
+  min-height: 40px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm, 8px);
+  padding: 8px 12px;
+  background: var(--surface);
+  color: var(--text);
+  transition:
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.course-toolbar input[type=search]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.course-toolbar select {
+  max-width: 196px;
+  min-height: 40px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.course-tile {
+  border: 1px solid var(--border);
+  border-radius: var(--radius, 12px);
+  padding: 22px 24px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  transition:
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    transform var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.course-tile:hover {
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.course-tile h3 {
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.45;
+  color: var(--text);
+  margin: 0 0 10px;
+}
+
+.course-tile > p {
+  font-size: 14px;
+  line-height: 1.82;
+  color: var(--text-2);
+  margin-top: 0;
+}
+
+.course-tile-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 68%, transparent);
+}
+
+.course-tile-foot > span {
+  font-size: 12.5px;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 正文、例句与练习题流（发丝分隔，拆掉卡片套卡片） ---------- */
+.course-prose p,
+.course-example p,
+.course-study li {
+  line-height: 1.94;
+  overflow-wrap: anywhere;
+}
+
+.course-english {
+  font-size: 17px;
+  font-family: var(--font-display, Georgia, "Noto Serif SC", "Songti SC", serif);
+  line-height: 1.85;
+  color: var(--text);
+}
+
+.course-example {
+  border-left: 3px solid var(--accent);
+  padding: 4px 0 4px 18px;
+  margin: 18px 0;
+  background: color-mix(in srgb, var(--surface-mist, var(--surface-2)) 55%, transparent);
+  border-radius: 0 8px 8px 0;
+}
+
+.course-detail {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.course-detail > summary {
+  cursor: pointer;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.course-question {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.course-question:last-child {
+  border-bottom: 0;
+}
+
+.course-prompt {
+  font-size: 15.5px;
+  line-height: 1.92;
+  color: var(--text);
+  margin: 10px 0 14px;
+}
+
+.course-options {
+  border: 0;
+  padding: 0;
+  margin: 14px 0 16px;
+  min-width: 0;
+}
+
+.course-options legend {
+  font-size: 12.5px;
+  color: var(--text-3);
+  margin-bottom: 6px;
+}
+
+/* 清晰克制的选项交互态（悬浮轻亮、选中深竹青锁定） */
+.course-options .answer-option,
+.science-study .answer-option,
+.paper-question .answer-option,
+.question-single .answer-option {
+  padding: 12px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.78;
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.course-options .answer-option:hover,
+.science-study .answer-option:hover,
+.paper-question .answer-option:hover,
+.question-single .answer-option:hover {
+  background: color-mix(in srgb, var(--accent-soft) 42%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 44%, var(--border));
+}
+
+.course-options .answer-option:has(input:checked),
+.science-study .answer-option:has(input:checked),
+.paper-question .answer-option:has(input:checked),
+.question-single .answer-option:has(input:checked) {
+  background: color-mix(in srgb, var(--accent-soft) 78%, var(--surface));
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .course-options .answer-option:hover,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .science-study .answer-option:hover,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .paper-question .answer-option:hover,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .question-single .answer-option:hover {
+  background: color-mix(in srgb, var(--accent-soft) 52%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .course-options .answer-option:has(input:checked),
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .science-study .answer-option:has(input:checked),
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .paper-question .answer-option:has(input:checked),
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .question-single .answer-option:has(input:checked) {
+  background: color-mix(in srgb, var(--accent-soft) 84%, var(--surface));
+  border-color: var(--accent);
+}
+
+.course-options .answer-option input,
+.science-study .answer-option input,
+.paper-question .answer-option input,
+.question-single .answer-option input {
+  accent-color: var(--accent);
+}
+
+.course-question textarea,
+.course-study textarea {
+  width: 100%;
+  box-sizing: border-box;
+  line-height: 1.82;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  transition:
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.course-question textarea:focus,
+.course-study textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.course-feedback {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 16px 18px;
+  border-radius: 12px;
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.85;
+}
+
+.course-read {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 18px 2px;
+}
+
+.course-audio {
+  margin: 16px 0;
+}
+
+.course-audio label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--text-2);
+}
+
+.course-audio select {
+  width: 112px;
+}
+
+.course-study .btn {
+  margin-right: 8px;
+  margin-top: 8px;
+  white-space: normal;
+  text-align: left;
+}
+
+.course-study progress {
+  height: 8px;
+  accent-color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .course-grid { grid-template-columns: 1fr; }
+  .course-hero { padding: 22px 20px; }
+  .course-hero h2 { font-size: 23px; }
+  .course-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .course-toolbar select { max-width: 100%; flex: 1; }
+  .course-tile { padding: 18px; }
+  .course-tile-foot { flex-wrap: wrap; }
+  .course-study { max-width: 100%; overflow-wrap: anywhere; }
+  .course-options .answer-option { align-items: flex-start; }
+  .course-options .answer-option span { min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .course-tile,
+  .course-toolbar input[type=search],
+  .course-options .answer-option,
+  .science-study .answer-option,
+  .paper-question .answer-option,
+  .question-single .answer-option,
+  .course-question textarea,
+  .course-study textarea {
+    transition: none !important;
+  }
+}

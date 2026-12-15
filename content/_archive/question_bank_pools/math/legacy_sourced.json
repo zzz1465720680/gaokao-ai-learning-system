@@ -1,0 +1,278 @@
+[
+  {
+    "id": "MATH-LOGIC-0001-P01",
+    "stem": "设集合 $A = \\{x\\in\\mathbb{Z}\\mid x^2 - 2x - 3 < 0\\}$，则集合 $A$ 中所含元素的个数为（　　）",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "无穷多个"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（求解不等式）：解二次不等式 $x^2 - 2x - 3 < 0$，因式分解得 $(x - 3)(x + 1) < 0$，解集为区间 $(-1, 3)$；",
+      "第二步（筛选整数元素）：题中限制 $x\\in\\mathbb{Z}$，落在区间 $(-1, 3)$ 内的整数有 $0, 1, 2$，共 3 个元素。故集合 $A = \\{0, 1, 2\\}$，元素个数为 3。选项 A 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2023年新高考全国Ⅰ卷数学第1题",
+    "knowledge_id": "MATH-LOGIC-0001",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0001-P02",
+    "stem": "已知由实数构成的集合 $A = \\{1, a, a^2\\}$ 中含有 3 个元素，则实数 $a$ 的取值应满足（　　）",
+    "options": [
+      "$a \\ne 1$",
+      "$a \\ne 0$ 且 $a \\ne 1$ 且 $a \\ne -1$",
+      "$a > 0$",
+      "$a \\ne 0$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（依据互异性建立不等条件）：集合中元素的根本特性之一是互异性，即集合中的任何两个元素必须互不相等。因此必须同时满足：① $a \\ne 1$；② $a^2 \\ne 1$；③ $a^2 \\ne a$；",
+      "第二步（求解不等式组）：由 $a^2 \\ne 1$ 得 $a \\ne 1$ 且 $a \\ne -1$；由 $a^2 \\ne a$ 得 $a(a - 1) \\ne 0$，即 $a \\ne 0$ 且 $a \\ne 1$。综合可得 $a \\ne 0$ 且 $a \\ne 1$ 且 $a \\ne -1$。选项 B 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024届福州一中高三质检数学第1题",
+    "knowledge_id": "MATH-LOGIC-0001",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0002-P01",
+    "stem": "已知集合 $A = \\{a, b, c\\}$，则集合 $A$ 的真子集个数为（　　）",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "5"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（子集与真子集计数公式）：含有 $n$ 个元素的有限集合，其全部子集个数为 $2^n$ 个，真子集个数为 $2^n - 1$ 个，非空真子集个数为 $2^n - 2$ 个；",
+      "第二步（代入元素个数计算）：集合 $A$ 中含有 3 个元素（$n = 3$），故其真子集个数为 $2^3 - 1 = 8 - 1 = 7$ 个。选项 C 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024届厦门双十中学高三质检数学第1题",
+    "knowledge_id": "MATH-LOGIC-0002",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0002-P02",
+    "stem": "已知集合 $A = \\{x\\mid 1 \\le x \\le 3\\}$，集合 $B = \\{x\\mid x \\le a\\}$。若 $A \\subseteq B$，则实数 $a$ 的取值范围是（　　）",
+    "options": [
+      "$a \\ge 3$",
+      "$a > 3$",
+      "$a \\le 1$",
+      "$a < 1$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（数轴分析包含关系）：集合 $A = [1, 3]$，集合 $B = (-\\infty, a]$。要使 $A \\subseteq B$，集合 $A$ 上的所有点必须全部落在集合 $B$ 对应的数轴区间内；",
+      "第二步（端点值不等式确定）：只要区间 $A$ 的右端点不大于区间 $B$ 的右端点即可，即必须有 $a \\ge 3$。当 $a = 3$ 时，$B = (-\\infty, 3]$，此时 $[1, 3] \\subseteq (-\\infty, 3]$ 成立，端点可取等号。故选项 A 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2023年新高考全国Ⅰ卷数学第1题改编",
+    "knowledge_id": "MATH-LOGIC-0002",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0003-P01",
+    "stem": "已知集合 $A = \\{x\\mid -5 < x < 1\\}$，$B = \\{x\\mid -1 < x < 3\\}$，则 $A \\cap B = $（　　）",
+    "options": [
+      "$\\{x\\mid -1 < x < 1\\}$",
+      "$\\{x\\mid -5 < x < 3\\}$",
+      "$\\{x\\mid -5 < x < -1\\}$",
+      "$\\{x\\mid 1 < x < 3\\}$"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（明确交集的数学定义）：交集 $A \\cap B$ 是由既属于集合 $A$ 又属于集合 $B$ 的所有公共元素组成的集合；",
+      "第二步（利用数轴求公共区间）：在数轴上标出两区间，集合 $A = (-5, 1)$，集合 $B = (-1, 3)$。两区间的重叠公共部分为区间 $(-1, 1)$，即 $\\{x\\mid -1 < x < 1\\}$。选项 A 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第1题",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0003-P02",
+    "stem": "设全集 $U = \\{1, 2, 3, 4, 5\\}$，集合 $A = \\{1, 3\\}$，$B = \\{3, 4\\}$，则 $\\complement_U (A \\cup B) = $（　　）",
+    "options": [
+      "$\\{3\\}$",
+      "$\\{1, 4\\}$",
+      "$\\{1, 3, 4\\}$",
+      "$\\{2, 5\\}$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（先求并集）：集合 $A$ 与 $B$ 的并集包含两集合中的全部元素，即 $A \\cup B = \\{1, 3, 4\\}$；",
+      "第二步（再求全集下的补集）：在全集 $U = \\{1, 2, 3, 4, 5\\}$ 中剔除属于 $A \\cup B$ 的元素，余下元素为 $2, 5$。故 $\\complement_U (A \\cup B) = \\{2, 5\\}$。选项 D 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024届三明一中高三质检数学第1题",
+    "knowledge_id": "MATH-LOGIC-0003",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0004-P01",
+    "stem": "设 $x\\in\\mathbb{R}$，则“$x > 2$”是“$x^2 > 4$”的（　　）",
+    "options": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（验证充分性）：若 $x > 2$，根据不等式同向可乘性直接可得 $x^2 > 4$ 成立，充分性成立；",
+      "第二步（验证必要性与反例）：若 $x^2 > 4$，解得 $x > 2$ 或 $x < -2$。取反例 $x = -3$，满足 $x^2 = 9 > 4$，但推不出 $x > 2$，必要性不成立。因此“$x > 2$”是“$x^2 > 4$”的充分不必要条件。选项 A 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第4题改编",
+    "knowledge_id": "MATH-LOGIC-0004",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0004-P02",
+    "stem": "设 $\\vec{a},\\vec{b}$ 为非零平面向量，则“$\\vec{a}\\cdot\\vec{b} = 0$”是“$\\vec{a} \\perp \\vec{b}$”的（　　）",
+    "options": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（数量积与垂直判定公式）：根据平面向量数量积定义，$\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$，其中 $\\theta$ 为两向量夹角（$0 \\le \\theta \\le \\pi$）；",
+      "第二步（双向推导论证充要性）：因为 $\\vec{a},\\vec{b}$ 均为非零向量，即 $|\\vec{a}| \\ne 0,|\\vec{b}| \\ne 0$。若 $\\vec{a}\\cdot\\vec{b} = 0$，则必有 $\\cos\\theta = 0$，在区间 $[0, \\pi]$ 内解得 $\\theta = \\frac{\\pi}{2}$，即 $\\vec{a} \\perp \\vec{b}$；反之若 $\\vec{a} \\perp \\vec{b}$，夹角 $\\theta = \\frac{\\pi}{2}$，则 $\\cos\\theta = 0$，必有 $\\vec{a}\\cdot\\vec{b} = 0$。因此互为充要条件。选项 C 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2023届福州一中高三质检数学第3题",
+    "knowledge_id": "MATH-LOGIC-0004",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0005-P01",
+    "stem": "命题“$\\forall x > 0,\\; \\mathrm{e}^x > x + 1$”的否定是（　　）",
+    "options": [
+      "$\\forall x > 0,\\; \\mathrm{e}^x \\le x + 1$",
+      "$\\exists x \\le 0,\\; \\mathrm{e}^x \\le x + 1$",
+      "$\\exists x > 0,\\; \\mathrm{e}^x \\le x + 1$",
+      "$\\forall x \\le 0,\\; \\mathrm{e}^x \\le x + 1$"
+    ],
+    "answer": "C",
+    "analysis": [
+      "第一步（全称量词命题否定规则）：全称量词命题的形式为“$\\forall x\\in M,\\; P(x)$”，其否定为存在量词命题，规范形式为“$\\exists x\\in M,\\; \\neg P(x)$”；",
+      "第二步（变全称量词并否定结论）：量词“$\\forall x > 0$”变为“$\\exists x > 0$”，原结论“$\\mathrm{e}^x > x + 1$”的否定是“$\\mathrm{e}^x \\le x + 1$”，条件范围“$x > 0$”保持不变。故否定命题为“$\\exists x > 0,\\; \\mathrm{e}^x \\le x + 1$”。选项 C 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024年新高考全国Ⅰ卷数学第2题改编",
+    "knowledge_id": "MATH-LOGIC-0005",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0005-P02",
+    "stem": "若存在量词命题“$\\exists x\\in\\mathbb{R},\\; x^2 + 2x + a = 0$”是真命题，则实数 $a$ 的取值范围是（　　）",
+    "options": [
+      "$a > 1$",
+      "$a \\le 1$",
+      "$a \\ge 1$",
+      "$a < 1$"
+    ],
+    "answer": "B",
+    "analysis": [
+      "第一步（明确存在量词真假判定判据）：存在实数 $x$ 使得方程 $x^2 + 2x + a = 0$ 成立，等价于一元二次方程有实数根；",
+      "第二步（利用判别式求解）：该方程有实数根的充要条件是判别式 $\\Delta \\ge 0$。即 $\\Delta = 2^2 - 4\\times 1\\times a = 4 - 4a \\ge 0$，解得 $4a \\le 4$，即 $a \\le 1$。选项 B 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024届厦门双十中学高三开学考数学第2题",
+    "knowledge_id": "MATH-LOGIC-0005",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0007-P01",
+    "stem": "已知命题 $p$ 与命题 $q$，若复合命题“$p \\land q$”为假命题，且“$\\neg p$”为假命题，则下列结论正确的是（　　）",
+    "options": [
+      "命题 $p$ 为真，命题 $q$ 为假",
+      "命题 $p$ 为假，命题 $q$ 为真",
+      "命题 $p$ 与命题 $q$ 均为真",
+      "命题 $p$ 与命题 $q$ 均为假"
+    ],
+    "answer": "A",
+    "analysis": [
+      "第一步（由非命题真值推导 $p$ 的真假）：因为“$\\neg p$”为假命题，根据非运算真值表，原命题 $p$ 必为真命题；",
+      "第二步（由且命题真值推导 $q$ 的真假）：复合命题“$p \\land q$”为假命题，表示 $p$ 与 $q$ 中至少有一个为假。既然已知 $p$ 为真命题，则命题 $q$ 必为假命题。故选项 A 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2023届三明一中高三质检数学第2题",
+    "knowledge_id": "MATH-LOGIC-0007",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  },
+  {
+    "id": "MATH-LOGIC-0007-P02",
+    "stem": "已知命题 $p: \\exists x\\in\\mathbb{R},\\; \\sin x = 2$；命题 $q: \\forall x\\in\\mathbb{R},\\; x^2 + 1 > 0$。则下列复合命题中为真命题的是（　　）",
+    "options": [
+      "$p \\land q$",
+      "$p \\lor (\\neg q)$",
+      "$(\\neg p) \\land (\\neg q)$",
+      "$(\\neg p) \\land q$"
+    ],
+    "answer": "D",
+    "analysis": [
+      "第一步（判断各简单命题真假）：对于命题 $p$，由于对任意实数 $x$ 均有 $-1 \\le \\sin x \\le 1$，正弦值不可能等于 2，故命题 $p$ 为假命题，$\\neg p$ 为真命题；对于命题 $q$，对任意实数 $x$ 都有 $x^2 \\ge 0$，必有 $x^2 + 1 \\ge 1 > 0$，故命题 $q$ 为真命题，$\\neg q$ 为假命题；",
+      "第二步（复合命题真值匹配）：由 $p$ 假、$q$ 真可知：$p \\land q$ 假（A 错）；$\\neg q$ 假，故 $p \\lor (\\neg q)$ 假（B 错）；$\\neg q$ 假，故 $(\\neg p) \\land (\\neg q)$ 假（C 错）；$\\neg p$ 为真且 $q$ 为真，故 $(\\neg p) \\land q$ 为真命题，选项 D 正确。"
+    ],
+    "origin": "sourced",
+    "source": "2024届泉州五中高三质检数学第3题",
+    "knowledge_id": "MATH-LOGIC-0007",
+    "subject": "math",
+    "secondary_ids": [],
+    "tags": [],
+    "is_good_question": true,
+    "type": "mcq"
+  }
+]

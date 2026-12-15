@@ -1,0 +1,171 @@
+{
+  "initial_scope_sha256": "ea5b0e578253b5b2abb89900719ebe549b528cb4fee816ef3d1c297f44ecba30",
+  "files": {
+    "js/ui/pages-teaching.js": {
+      "before_sha256": "325396add4a530c625fa612332539e2ba5709ea1fd15f76e0c3bdd2d5e747f94",
+      "after_sha256": "d68c8dbac6e2fe79232dfeced408eb164f4f6b8a742f1a5b7e0f54f248c51b05",
+      "hunks": [
+        {
+          "after_start": 44,
+          "after_end": 73,
+          "before": [],
+          "after": [
+            "  // Explicit per-example mappings opt a guide into durable reference exposure.\n",
+            "  // Render reference text and maps lazily: not even hidden answer DOM precedes saving.\n",
+            "  function reviewedWorked(id, ex, number, total, current) {\n",
+            "    var g=guide(id);\n",
+            "    if(!g || !Object.prototype.hasOwnProperty.call(g,'example_review_question_ids'))return worked(ex,number,total);\n",
+            "    function mapping() {\n",
+            "      var live=guide(id), lesson=C.lesson(id), rows=live && live.examples, refs=live && live.review_question_ids, maps=live && live.example_review_question_ids;\n",
+            "      if(!lesson || !Array.isArray(rows) || !Array.isArray(refs) || !refs.length || !Array.isArray(maps) || maps.length!==rows.length || refs.length!==(lesson.question_ids || []).length || rows[number]!==ex)return null;\n",
+            "      if(refs.some(function(qid,i){var q=C.data.questions[qid];return typeof qid!=='string' || refs.indexOf(qid)!==i || (lesson.question_ids || []).indexOf(qid)<0 || !q || q.id!==qid || (q.knowledge_id || q.primary_knowledge_id)!==id;}))return null;\n",
+            "      if(maps.some(function(ids){return !Array.isArray(ids) || ids.some(function(qid,i){return refs.indexOf(qid)<0 || ids.indexOf(qid)!==i;});}))return null;\n",
+            "      if(refs.some(function(qid){return !maps.some(function(ids){return ids.indexOf(qid)>=0;});}))return null;\n",
+            "      return {ids:maps[number],fingerprint:JSON.stringify([live,refs.map(function(qid){return LearningEvidence.exposureSnapshot(C.data.questions[qid]);})])};\n",
+            "    }\n",
+            "    var expected=mapping();\n",
+            "    if(!expected)return p('示范与原题的对应关系尚未核对，暂不展开参考。','hint');\n",
+            "    if(!expected.ids.length)return worked(ex,number,total);\n",
+            "    var round=C.context('K:'+id).round, body=h('div'), panel=h('details.study-details.worked-reference',[h('summary',{text:'查看原题参考示范（将记录为已接触）'}),body]);\n",
+            "    function valid(){var live=mapping();return !!live && live.fingerprint===expected.fingerprint && C.context('K:'+id).round===round && (!current || !!current());}\n",
+            "    CourseUI.bindMaterialPanel(panel,function(){\n",
+            "      if(!valid())return {ok:false,reason:'示范或学习位置已变化，请重新进入'};\n",
+            "      for(var i=0;i<expected.ids.length;i++){var result=C.exposeQuestion('K:'+id,expected.ids[i]);if(!result || !result.ok)return result;}\n",
+            "      return {ok:true};\n",
+            "    },function(){\n",
+            "      if(!valid())return false;\n",
+            "      UI.clear(body);body.appendChild(worked(ex,number,total));return true;\n",
+            "    });\n",
+            "    return panel;\n",
+            "  }\n",
+            "\n"
+          ]
+        },
+        {
+          "after_start": 79,
+          "after_end": 80,
+          "before": [
+            "      return h('div', [examples.length ? worked(examples[index], index, examples.length) : p('本课暂无额外例题，可以回看原有讲解。'),\n"
+          ],
+          "after": [
+            "      return h('div', [examples.length ? reviewedWorked(id, examples[index], index, examples.length) : p('本课暂无额外例题，可以回看原有讲解。'),\n"
+          ]
+        },
+        {
+          "after_start": 104,
+          "after_end": 105,
+          "before": [
+            "        level>=2?h('div.teaching-callout',[h('span.keypoint-label',{text:'提示 2 · 回看本课示范'}),examples.length?worked(examples[index],index,examples.length):l?list(l.rules):p('按材料中的线索逐项核对。'),\n"
+          ],
+          "after": [
+            "        level>=2?h('div.teaching-callout',[h('span.keypoint-label',{text:'提示 2 · 回看本课示范'}),examples.length?reviewedWorked(q.knowledge_id,examples[index],index,examples.length,currentQuestion):l?list(l.rules):p('按材料中的线索逐项核对。'),\n"
+          ]
+        },
+        {
+          "after_start": 289,
+          "after_end": 290,
+          "before": [
+            "  global.TeachingUI={examples:function(id){var l=C.lesson(id);return l?examplesFor(id,l,guide(id)):[];},guide:guide,state:state,explanation:explanation,primer:primer,anatomy:anatomy,worked:worked,diagram:diagram,listeningPrep:listeningPrep,listeningReference:listeningReference};\n"
+          ],
+          "after": [
+            "  global.TeachingUI={examples:function(id){var l=C.lesson(id);return l?examplesFor(id,l,guide(id)):[];},guide:guide,state:state,explanation:explanation,primer:primer,anatomy:anatomy,worked:worked,reviewedWorked:reviewedWorked,diagram:diagram,listeningPrep:listeningPrep,listeningReference:listeningReference};\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-learning.js": {
+      "before_sha256": "a3b24ade698083c1fa9812de3f10e6a98b08495b7bcd221c7fc27bb8d3b728b2",
+      "after_sha256": "5b8308c60178c99ad0efa3344f0e9a6aec534e79444375d6cfcb2bd7675d7c4b",
+      "hunks": [
+        {
+          "after_start": 104,
+          "after_end": 105,
+          "before": [
+            "          examples.length && global.TeachingUI?TeachingUI.worked(examples[index],index,examples.length):h('p',{text:'可以回看讲解中的判断步骤。'}),\n"
+          ],
+          "after": [
+            "          examples.length && global.TeachingUI?TeachingUI.reviewedWorked(kid,examples[index],index,examples.length,currentStep):h('p',{text:'可以回看讲解中的判断步骤。'}),\n"
+          ]
+        }
+      ]
+    },
+    "js/core/course_content.js": {
+      "before_sha256": "25c23ba358ec1f393ca41fe86372be49425c49edbe75685e08eae82774ebf023",
+      "after_sha256": "a8e489ecc7b85f680de6b1fedda9dcd3acff555b815aa1fddd1139e3e00c399b",
+      "hunks": [
+        {
+          "after_start": 40,
+          "after_end": 50,
+          "before": [],
+          "after": [
+            "  // Additional references are declared by the new guide, never inferred from text.\n",
+            "  function materialReview(mid) {\n",
+            "    var guides=global.TEACHING_GUIDES && TEACHING_GUIDES.guides || {}, owners=Object.keys(guides).filter(function(kid){var maps=guides[kid].material_review_question_ids;return maps && Object.prototype.hasOwnProperty.call(maps,mid);});\n",
+            "    if(!owners.length)return {ok:true,mapped:false};\n",
+            "    var kid=owners[0],g=guides[kid],ids=g.material_review_question_ids[mid],l=byLesson[kid],m=D.materials[mid],refs=g.review_question_ids;\n",
+            "    if(owners.length!==1 || !l || !m || (l.material_ids || []).indexOf(mid)<0 || !Array.isArray(ids) || !Array.isArray(refs) || ids.length!==refs.length || ids.length!==(l.question_ids || []).length || !ids.length ||\n",
+            "      ids.some(function(qid,i){var q=D.questions[qid];return typeof qid!=='string' || ids.indexOf(qid)!==i || refs.indexOf(qid)<0 || l.question_ids.indexOf(qid)<0 || !q || q.id!==qid || (q.knowledge_id || q.primary_knowledge_id)!==kid;}) ||\n",
+            "      (m.question_ids || []).some(function(qid){return ids.indexOf(qid)<0;}))return {ok:false,reason:'材料与原题的对应关系尚未核对'};\n",
+            "    return {ok:true,mapped:true,ids:ids.slice(),fingerprint:JSON.stringify([kid,ids,refs,m,ids.map(function(qid){return exposureSnapshot(D.questions[qid]);})])};\n",
+            "  }\n"
+          ]
+        },
+        {
+          "after_start": 53,
+          "after_end": 54,
+          "before": [],
+          "after": [
+            "    var review=materialReview(mid);if(!review.ok)return review;\n"
+          ]
+        },
+        {
+          "after_start": 55,
+          "after_end": 56,
+          "before": [
+            "      m.question_ids.forEach(function(qid){if(D.questions[qid])recordExposure(c,qid,D.questions[qid],3,now);});return {ok:true};});\n"
+          ],
+          "after": [
+            "      (review.mapped?review.ids:m.question_ids).forEach(function(qid){if(D.questions[qid])recordExposure(c,qid,D.questions[qid],3,now);});return {ok:true};});\n"
+          ]
+        },
+        {
+          "after_start": 189,
+          "after_end": 190,
+          "before": [
+            "  global.CourseContent={data:D,needsDailyPolicyRefresh:needsDailyPolicyRefresh,planKnowledgeIds:planKnowledgeIds,unplannedLessons:unplannedLessons,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ],
+          "after": [
+            "  global.CourseContent={data:D,needsDailyPolicyRefresh:needsDailyPolicyRefresh,planKnowledgeIds:planKnowledgeIds,unplannedLessons:unplannedLessons,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,materialReview:materialReview,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-courses.js": {
+      "before_sha256": "efafb35a3acf01d30d972f262db7b79cba172f7caa97693ef4f5a7a20eba22d0",
+      "after_sha256": "e58e9cf3d9b55a31974a7dba105c55453e9c45c2050768afe9afdb45b3eda7f8",
+      "hunks": [
+        {
+          "after_start": 12,
+          "after_end": 13,
+          "before": [
+            "   if(/^DAY:/.test(id || ''))return Store.transaction(function(){return onHint && onHint()!==false?{ok:true}:{ok:false,reason:'每日材料的学习位置已变化'};});\n"
+          ],
+          "after": [
+            "   if(/^DAY:/.test(id || ''))return Store.transaction(function(){var review=C.materialReview(mid);if(!review.ok)return review;if(!onHint || onHint()===false)return {ok:false,reason:'每日材料的学习位置已变化'};return review.mapped?C.exposeMaterial('M:'+mid,mid):{ok:true};});\n"
+          ]
+        },
+        {
+          "after_start": 48,
+          "after_end": 50,
+          "before": [
+            "     function current(){return onHint && onHint.current?onHint.current():!material || JSON.stringify(D.materials[c.material_id])===fingerprint;}\n"
+          ],
+          "after": [
+            "     var mapped=c.material_id && C.materialReview(c.material_id),reviewSignature=JSON.stringify(mapped);\n",
+            "     function current(){if(mapped && (mapped.mapped || !mapped.ok)){var live=C.materialReview(c.material_id);if(!live.ok || JSON.stringify(live)!==reviewSignature)return false;}return onHint && onHint.current?onHint.current():!material || JSON.stringify(D.materials[c.material_id])===fingerprint;}\n"
+          ]
+        }
+      ]
+    }
+  }
+}

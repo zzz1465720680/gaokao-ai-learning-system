@@ -1,0 +1,1547 @@
+/* ==========================================================================
+   scratchpad.css — 上课无限草稿纸与原题透明批注（宣纸白板 · GPU 漫游 · 统一层级）
+   严格延续「宣纸竹青 · 暗夜书桌」视觉语言与 cubic-bezier(.22,1,.36,1) 克制缓动。
+   ========================================================================== */
+
+[hidden],
+#scratchpadBtn[hidden],
+#annotateBtn[hidden],
+.scratchpad-panel[hidden],
+.scratchpad-snap-guide[hidden],
+.scratchpad-annot-strip[hidden],
+.scratchpad-annot-canvas[hidden],
+.scratchpad-annot-svg[hidden],
+.scratchpad-annot-bar[hidden],
+.scratchpad-annot-count[hidden],
+.scratchpad-compact-btn[hidden],
+.scratchpad-compact-dot[hidden],
+.scratchpad-hint[hidden],
+.scratchpad-eraser-ring[hidden],
+.scratchpad-sel-actions[hidden],
+.scratchpad-locate-btn[hidden],
+.scratchpad-pill-btn[hidden],
+.scratchpad-tool-btn[hidden] {
+  display: none !important;
+}
+
+/* 顶栏入口按钮激活态与原题已有笔迹轻提示 */
+#scratchpadBtn.is-active,
+#annotateBtn.is-active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  color: var(--accent);
+  font-weight: 650;
+}
+
+#annotateBtn.has-marks {
+  position: relative;
+}
+
+#annotateBtn.has-marks::after {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-left: 4px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+/* ---------- 课程主区同频让位（零遮挡正文与题目） ---------- */
+#app {
+  transition:
+    margin-right .26s cubic-bezier(.22, 1, .36, 1),
+    padding-bottom .26s cubic-bezier(.22, 1, .36, 1);
+}
+
+body.scratchpad-open.scratchpad-shift.scratchpad-dock-right #app {
+  margin-right: var(--scratchpad-width, 460px);
+}
+
+/* 专注模式下计入右侧浮岛纸笺 14px 外边距 + 10px 呼吸缝 */
+body.focus-mode-active.scratchpad-open.scratchpad-shift.scratchpad-dock-right #app {
+  margin-right: calc(var(--scratchpad-width, 460px) + 24px);
+}
+
+body.scratchpad-open.scratchpad-shift.scratchpad-dock-right .teaching-layout {
+  grid-template-columns: 1fr;
+}
+
+/* 底部抽屉分屏：底部预留滚动空间，最后一题也可滚到草稿纸上方完整阅读 */
+body.scratchpad-open.scratchpad-dock-bottom #app {
+  padding-bottom: calc(var(--scratchpad-height, 320px) + 24px);
+}
+
+body.focus-mode-active.scratchpad-open.scratchpad-dock-bottom #app {
+  padding-bottom: calc(var(--scratchpad-height, 320px) + 38px);
+}
+
+/* 拖拽调尺寸期间禁用过渡，确保 1:1 绝对跟手 */
+body.scratchpad-resizing,
+body.scratchpad-resizing * {
+  user-select: none !important;
+}
+
+body.scratchpad-resizing.scratchpad-dock-right {
+  cursor: col-resize;
+}
+
+body.scratchpad-resizing.scratchpad-dock-bottom {
+  cursor: row-resize;
+}
+
+body.scratchpad-resizing .scratchpad-panel,
+body.scratchpad-resizing #app {
+  transition: none !important;
+}
+
+/* ---------- 草稿纸主面板（默认右侧浮岛纸笺 / 支持切换底部抽屉） ---------- */
+@keyframes scratchpadSlideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(18px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes scratchpadSlideInBottom {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.994);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.scratchpad-panel {
+  position: fixed;
+  z-index: 178;
+  z-index: var(--z-ink-scratchpad, 178);
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 92% 26% at 50% 0%, rgba(245, 199, 107, 0.11) 0%, rgba(245, 199, 107, 0) 70%),
+    color-mix(in srgb, var(--surface) 95%, #f6f2e8);
+  transition:
+    width .24s cubic-bezier(.22, 1, .36, 1),
+    height .24s cubic-bezier(.22, 1, .36, 1),
+    top .24s cubic-bezier(.22, 1, .36, 1),
+    right .24s cubic-bezier(.22, 1, .36, 1),
+    bottom .24s cubic-bezier(.22, 1, .36, 1),
+    left .24s cubic-bezier(.22, 1, .36, 1),
+    border-radius .24s cubic-bezier(.22, 1, .36, 1),
+    box-shadow .24s ease;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-panel {
+  background:
+    radial-gradient(ellipse 90% 26% at 50% 0%, rgba(245, 199, 107, 0.08) 0%, rgba(245, 199, 107, 0) 68%),
+    rgba(29, 31, 30, 0.94);
+}
+
+/* 右侧分屏形态 */
+.scratchpad-panel.is-dock-right {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--scratchpad-width, 460px);
+  max-width: 92vw;
+  border-left: 1px solid color-mix(in srgb, var(--accent) 18%, var(--border-strong));
+  box-shadow:
+    -12px 0 36px rgba(18, 34, 30, 0.09),
+    -2px 0 8px rgba(18, 34, 30, 0.04);
+  animation: scratchpadSlideInRight .24s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-panel.is-dock-right {
+  border-left-color: rgba(122, 184, 163, 0.17);
+  box-shadow:
+    -16px 0 44px rgba(0, 0, 0, 0.44),
+    -2px 0 10px rgba(0, 0, 0, 0.22);
+}
+
+/* 专注模式 · 右侧「浮岛草稿纸笺」 */
+body.focus-mode-active .scratchpad-panel.is-dock-right {
+  top: 14px;
+  right: 14px;
+  bottom: 14px;
+  max-width: calc(100vw - 28px);
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+  box-shadow:
+    0 24px 56px rgba(18, 34, 30, 0.15),
+    0 4px 14px rgba(18, 34, 30, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) body.focus-mode-active .scratchpad-panel.is-dock-right {
+  border-color: rgba(122, 184, 163, 0.20);
+  box-shadow:
+    0 28px 66px rgba(0, 0, 0, 0.54),
+    0 6px 18px rgba(0, 0, 0, 0.30),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* 底部抽屉分屏形态 */
+.scratchpad-panel.is-dock-bottom {
+  left: var(--scratchpad-bottom-left, 0px);
+  right: 0;
+  bottom: 0;
+  height: var(--scratchpad-height, 320px);
+  max-height: 76vh;
+  border-top: 1px solid color-mix(in srgb, var(--accent) 20%, var(--border-strong));
+  border-radius: 18px 18px 0 0;
+  box-shadow:
+    0 -14px 40px rgba(18, 34, 30, 0.12),
+    0 -2px 8px rgba(18, 34, 30, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  animation: scratchpadSlideInBottom .24s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-panel.is-dock-bottom {
+  border-top-color: rgba(122, 184, 163, 0.18);
+  box-shadow:
+    0 -18px 48px rgba(0, 0, 0, 0.50),
+    0 -3px 10px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* 专注模式 · 底部「浮岛草稿纸笺」 */
+body.focus-mode-active .scratchpad-panel.is-dock-bottom {
+  left: 14px !important;
+  right: 14px;
+  bottom: 14px;
+  max-height: calc(100vh - 76px);
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+}
+
+/* ---------- 拖拽调尺寸胶囊手柄 ---------- */
+.scratchpad-resizer {
+  position: absolute;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+.scratchpad-panel.is-dock-right .scratchpad-resizer {
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 13px;
+  cursor: col-resize;
+}
+
+.scratchpad-panel.is-dock-bottom .scratchpad-resizer {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 13px;
+  cursor: row-resize;
+}
+
+.scratchpad-resizer::after {
+  content: '';
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 28%, var(--border-strong));
+  opacity: .56;
+  transition: opacity .18s ease, width .18s cubic-bezier(.22, 1, .36, 1), height .18s cubic-bezier(.22, 1, .36, 1), background-color .18s ease, box-shadow .18s ease;
+}
+
+.scratchpad-panel.is-dock-right .scratchpad-resizer::after {
+  width: 3.5px;
+  height: 40px;
+}
+
+.scratchpad-panel.is-dock-bottom .scratchpad-resizer::after {
+  width: 52px;
+  height: 3.5px;
+}
+
+.scratchpad-resizer:hover::after,
+.scratchpad-resizer:focus-visible::after,
+body.scratchpad-resizing .scratchpad-resizer::after {
+  opacity: 1;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.scratchpad-panel.is-dock-right .scratchpad-resizer:hover::after,
+.scratchpad-panel.is-dock-right .scratchpad-resizer:focus-visible::after,
+body.scratchpad-resizing .scratchpad-panel.is-dock-right .scratchpad-resizer::after {
+  height: 74px;
+  width: 4px;
+}
+
+.scratchpad-panel.is-dock-bottom .scratchpad-resizer:hover::after,
+.scratchpad-panel.is-dock-bottom .scratchpad-resizer:focus-visible::after,
+body.scratchpad-resizing .scratchpad-panel.is-dock-bottom .scratchpad-resizer::after {
+  width: 88px;
+  height: 4px;
+}
+
+.scratchpad-resizer.is-collapse-zone::after {
+  opacity: 1;
+  background: var(--bad);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 20%, transparent);
+}
+
+.scratchpad-resizer:focus-visible {
+  outline: none;
+}
+
+/* ---------- 头部栏（极简标题 + 上下文归属 + 布局切换 + 关闭） ---------- */
+.scratchpad-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px 10px 18px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+  background: color-mix(in srgb, var(--surface) 52%, transparent);
+  flex: 0 0 auto;
+}
+
+.scratchpad-panel.is-dock-bottom .scratchpad-head {
+  padding: 14px 16px 9px 18px;
+}
+
+.scratchpad-head-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.scratchpad-head-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.scratchpad-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 15px;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+  margin: 0;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.scratchpad-head h2::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  flex: 0 0 7px;
+}
+
+.scratchpad-kbd {
+  display: inline-flex;
+  align-items: center;
+  height: 19px;
+  padding: 0 6px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-3);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.scratchpad-head-sub {
+  margin: 2px 0 0 14px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scratchpad-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.scratchpad-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 29px;
+  height: 29px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface-2) 86%, transparent);
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .14s ease;
+}
+
+.scratchpad-pill-btn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  color: var(--accent);
+}
+
+.scratchpad-pill-btn:disabled {
+  opacity: .42;
+  cursor: default;
+}
+
+.scratchpad-pill-btn.is-accent {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  color: var(--accent);
+}
+
+.scratchpad-pill-btn.is-accent:hover:not(:disabled) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--nav-on-accent, #fffefa);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-pill-btn.is-accent:hover:not(:disabled) {
+  color: #12201b;
+}
+
+.scratchpad-pill-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* ---------- 紧凑手绘工具栏（两行或自适应换行，不挤占画布） ---------- */
+.scratchpad-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  padding: 8px 14px 8px 18px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 75%, transparent);
+  background: color-mix(in srgb, var(--surface-2) 55%, transparent);
+  flex: 0 0 auto;
+}
+
+.scratchpad-tool-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface) 76%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+}
+
+.scratchpad-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease, border-color .14s ease, transform .12s ease;
+}
+
+.scratchpad-tool-btn svg {
+  width: 15px;
+  height: 15px;
+  pointer-events: none;
+}
+
+.scratchpad-tool-btn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.scratchpad-tool-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--nav-on-accent, #fffefa);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-tool-btn.is-active {
+  color: #12201b;
+}
+
+.scratchpad-tool-btn:disabled {
+  opacity: .36;
+  cursor: default;
+}
+
+.scratchpad-tool-btn.is-danger:hover:not(:disabled) {
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+
+/* 颜色圆点 */
+.scratchpad-color-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  transition: transform .14s ease, border-color .14s ease;
+}
+
+.scratchpad-color-btn:hover {
+  transform: scale(1.1);
+}
+
+.scratchpad-color-btn.is-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.scratchpad-color-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.16);
+}
+
+/* 笔触粗细点 */
+.scratchpad-size-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color .14s ease, border-color .14s ease;
+}
+
+.scratchpad-size-btn:hover {
+  background: var(--accent-soft);
+}
+
+.scratchpad-size-btn.is-active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+}
+
+.scratchpad-size-dot {
+  border-radius: 50%;
+  background: var(--text);
+  transition: background-color .14s ease;
+}
+
+.scratchpad-size-btn.is-active .scratchpad-size-dot {
+  background: var(--accent);
+}
+
+/* 纸纹选择器 */
+.scratchpad-paper-btn {
+  height: 26px;
+  min-height: 26px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease;
+}
+
+.scratchpad-paper-btn:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.scratchpad-paper-btn.is-active {
+  background: var(--surface);
+  border-color: color-mix(in srgb, var(--accent) 26%, var(--border));
+  color: var(--accent);
+  box-shadow: 0 1px 3px rgba(24, 38, 34, 0.08);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-paper-btn.is-active {
+  background: var(--accent-soft);
+  border-color: rgba(122, 184, 163, 0.28);
+}
+
+.scratchpad-tool-spacer {
+  flex: 1 1 auto;
+}
+
+/* ---------- 宣纸手绘画布舞台（CSS 底纹 + GPU 零重绘平移缩放 + 双层增量画布） ---------- */
+.scratchpad-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  background: #fbf8f1;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-stage {
+  background: #1a1c1b;
+}
+
+.scratchpad-paper-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  --wb-dot-color: rgba(38, 72, 62, 0.16);
+  --wb-grid-color: rgba(38, 72, 62, 0.09);
+  --wb-line-color: rgba(38, 72, 62, 0.11);
+  background-repeat: repeat;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-paper-layer {
+  --wb-dot-color: rgba(122, 184, 163, 0.16);
+  --wb-grid-color: rgba(122, 184, 163, 0.09);
+  --wb-line-color: rgba(122, 184, 163, 0.10);
+}
+
+.scratchpad-paper-layer[data-paper="dots"] {
+  background-image: radial-gradient(circle at 1.2px 1.2px, var(--wb-dot-color) 1.05px, transparent 1.15px);
+}
+
+.scratchpad-paper-layer[data-paper="grid"] {
+  background-image:
+    linear-gradient(to right, var(--wb-grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--wb-grid-color) 1px, transparent 1px);
+}
+
+.scratchpad-paper-layer[data-paper="lined"] {
+  background-image: linear-gradient(to bottom, var(--wb-line-color) 1px, transparent 1px);
+}
+
+.scratchpad-paper-layer[data-paper="blank"] {
+  background-image: none;
+}
+
+.scratchpad-viewport {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+.scratchpad-canvas,
+.scratchpad-live-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+
+.scratchpad-canvas {
+  z-index: 1;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.scratchpad-live-canvas {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.scratchpad-canvas.is-eraser {
+  cursor: crosshair;
+}
+
+.scratchpad-canvas.is-lasso {
+  cursor: crosshair;
+}
+
+.scratchpad-canvas.is-pan,
+.scratchpad-canvas.is-pan-ready {
+  cursor: grab;
+}
+
+.scratchpad-canvas.is-panning {
+  cursor: grabbing !important;
+}
+
+/* 套索选区快捷操作浮条（宣纸竹青 · 暗夜书桌） */
+@keyframes scratchpadFloatPop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.scratchpad-sel-actions {
+  position: absolute;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 5px 0 10px;
+  border-radius: 999px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 85% 60% at 50% 0%, rgba(245, 199, 107, 0.12) 0%, rgba(245, 199, 107, 0) 72%),
+    color-mix(in srgb, var(--surface) 94%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border-strong));
+  box-shadow:
+    0 10px 26px rgba(18, 34, 30, 0.14),
+    0 2px 6px rgba(18, 34, 30, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  animation: scratchpadFloatPop .16s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-sel-actions {
+  background:
+    radial-gradient(ellipse 85% 60% at 50% 0%, rgba(245, 199, 107, 0.09) 0%, rgba(245, 199, 107, 0) 72%),
+    rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.28);
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.48),
+    0 2px 8px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.scratchpad-sel-count {
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.scratchpad-sel-del-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .14s ease, color .14s ease, border-color .14s ease;
+}
+
+.scratchpad-sel-del-btn svg {
+  width: 12.5px;
+  height: 12.5px;
+  pointer-events: none;
+}
+
+.scratchpad-sel-del-btn:hover {
+  background: var(--bad-soft);
+  border-color: color-mix(in srgb, var(--bad) 36%, transparent);
+  color: var(--bad);
+}
+
+/* 视野滚出笔迹时自动浮出的「回到笔迹」轻盈胶囊 */
+.scratchpad-locate-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px 0 10px;
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.13) 0%, rgba(245, 199, 107, 0) 74%),
+    color-mix(in srgb, var(--surface) 94%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border-strong));
+  box-shadow:
+    0 12px 28px rgba(18, 34, 30, 0.14),
+    0 2px 6px rgba(18, 34, 30, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.74);
+  animation: scratchpadFloatPop .18s cubic-bezier(.22, 1, .36, 1);
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s cubic-bezier(.22, 1, .36, 1);
+}
+
+.scratchpad-locate-btn svg {
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.scratchpad-locate-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--nav-on-accent, #fffefa);
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-locate-btn {
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.10) 0%, rgba(245, 199, 107, 0) 74%),
+    rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.30);
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.50),
+    0 2px 8px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-locate-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #12201b;
+}
+
+/* 空画布轻盈水印提示（开始第一笔立即消失，零干扰） */
+.scratchpad-empty-hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px;
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+  color: var(--text-3);
+  opacity: .72;
+  transition: opacity .18s ease;
+}
+
+.scratchpad-empty-hint[hidden] {
+  display: none !important;
+}
+
+.scratchpad-empty-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.scratchpad-empty-sub {
+  font-size: 11.5px;
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+/* ---------- 底部轻盈状态、多页翻页与无限画板视图控制栏 ---------- */
+.scratchpad-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  padding: 7px 14px 8px 18px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+  background: color-mix(in srgb, var(--surface) 64%, transparent);
+  flex: 0 0 auto;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.scratchpad-view-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 9px;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  background: color-mix(in srgb, var(--surface-2) 84%, transparent);
+  flex-shrink: 0;
+}
+
+.scratchpad-view-btn,
+.scratchpad-view-pct {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  min-height: 22px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease, border-color .14s ease;
+}
+
+.scratchpad-view-btn {
+  width: 22px;
+  padding: 0;
+}
+
+.scratchpad-view-btn.is-icon svg {
+  width: 13px;
+  height: 13px;
+  pointer-events: none;
+}
+
+.scratchpad-view-pct {
+  min-width: 42px;
+  padding: 0 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.scratchpad-view-btn:hover:not(:disabled),
+.scratchpad-view-pct:hover:not(:disabled) {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  color: var(--accent);
+}
+
+.scratchpad-view-btn:disabled,
+.scratchpad-view-pct:disabled {
+  opacity: .36;
+  cursor: default;
+}
+
+.scratchpad-pages {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.scratchpad-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 7px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .14s ease, border-color .14s ease, color .14s ease;
+}
+
+.scratchpad-page-btn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+  color: var(--accent);
+}
+
+.scratchpad-page-btn:disabled {
+  opacity: .38;
+  cursor: default;
+}
+
+.scratchpad-page-ind {
+  min-width: 44px;
+  text-align: center;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+.scratchpad-status {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- 白板内嵌「左题右纸」原题批注联动条 ---------- */
+.scratchpad-annot-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 14px 6px 18px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+  background: color-mix(in srgb, var(--surface) 74%, transparent);
+  flex: 0 0 auto;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+
+.scratchpad-annot-strip.is-drawing {
+  background: color-mix(in srgb, var(--accent-soft) 52%, var(--surface));
+  border-bottom-color: color-mix(in srgb, var(--accent) 26%, var(--border));
+}
+
+.scratchpad-annot-strip-info {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 11.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scratchpad-annot-strip.is-drawing .scratchpad-annot-strip-info {
+  color: var(--accent);
+  font-weight: 560;
+}
+
+.scratchpad-annot-strip-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.scratchpad-pill-btn.is-annot-toggle {
+  min-height: 26px;
+  height: 26px;
+  padding: 0 9px;
+  font-size: 11.5px;
+}
+
+.scratchpad-pill-btn.is-annot-toggle.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--nav-on-accent, #fffefa);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-pill-btn.is-annot-toggle.is-active {
+  color: #12201b;
+}
+
+.scratchpad-pill-btn.is-danger-subtle {
+  min-height: 26px;
+  height: 26px;
+  padding: 0 8px;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.scratchpad-pill-btn.is-danger-subtle:hover:not(:disabled) {
+  background: var(--bad-soft);
+  border-color: color-mix(in srgb, var(--bad) 36%, var(--border));
+  color: var(--bad);
+}
+
+.scratchpad-tool-btn.is-muted {
+  opacity: .56;
+}
+
+/* ---------- 跨画布连续橡皮光圈（平滑跟随指针跨越批注、答题纸与草稿纸，尺寸严格对齐 eraserRadius*2） ---------- */
+.scratchpad-eraser-ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 1.5px solid color-mix(in srgb, var(--bad) 72%, var(--text));
+  background: color-mix(in srgb, var(--bad) 10%, transparent);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  z-index: 225;
+  z-index: var(--z-ink-eraser-ring, 225);
+  will-change: transform;
+  contain: layout style;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-eraser-ring {
+  border-color: rgba(242, 124, 117, 0.85);
+  background: rgba(242, 124, 117, 0.12);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45);
+}
+
+.scratchpad-eraser-ring.is-active {
+  background: color-mix(in srgb, var(--bad) 22%, transparent);
+  border-color: var(--bad);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 18%, transparent);
+}
+
+/* ---------- 原题透明批注文档流矢量层（挂在 #view 内，GPU 原生同频滚动零漂移） ---------- */
+.scratchpad-annot-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 26;
+  z-index: var(--z-ink-annot-svg, 26);
+  display: block;
+  pointer-events: none;
+  overflow: visible;
+  contain: layout style;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ---------- 原题透明批注实时交互画布（仅落笔热绘制与指针捕获，不遮顶栏/侧栏/白板） ---------- */
+.scratchpad-annot-canvas {
+  position: fixed;
+  z-index: 145;
+  z-index: var(--z-ink-annot-canvas, 145);
+  display: block;
+  background: transparent;
+  pointer-events: none;
+  contain: strict;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.scratchpad-annot-canvas.is-dual-desk,
+body.hw-dual-open .scratchpad-annot-canvas {
+  z-index: var(--z-ink-annot-canvas-dual, 150);
+}
+
+.scratchpad-annot-canvas.is-drawing {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+.scratchpad-annot-canvas.is-drawing.is-quick-stroke {
+  box-shadow: none !important;
+}
+
+.scratchpad-annot-canvas.is-drawing.is-eraser {
+  cursor: crosshair;
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--bad) 34%, transparent);
+}
+
+/* ---------- 原题批注悬浮胶囊工具条（宣纸竹青 · 暗夜书桌） ---------- */
+@keyframes scratchpadAnnotRise {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@keyframes scratchpadAnnotPop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.scratchpad-annot-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 174;
+  z-index: var(--z-ink-annot-bar, 174);
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-width: calc(100vw - 32px);
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 84% 58% at 50% 0%, rgba(245, 199, 107, 0.13) 0%, rgba(245, 199, 107, 0) 72%),
+    color-mix(in srgb, var(--surface) 93%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--border-strong));
+  box-shadow:
+    0 18px 44px rgba(18, 34, 30, 0.16),
+    0 4px 12px rgba(18, 34, 30, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.76);
+  animation: scratchpadAnnotRise .22s cubic-bezier(.22, 1, .36, 1);
+  transition: border-color .18s ease, box-shadow .18s ease, opacity .18s ease;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-annot-bar {
+  background:
+    radial-gradient(ellipse 84% 58% at 50% 0%, rgba(245, 199, 107, 0.10) 0%, rgba(245, 199, 107, 0) 72%),
+    rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.24);
+  box-shadow:
+    0 22px 52px rgba(0, 0, 0, 0.54),
+    0 4px 14px rgba(0, 0, 0, 0.30),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.scratchpad-annot-bar.is-custom-pos {
+  bottom: auto;
+  transform: none;
+  animation: scratchpadAnnotPop .18s cubic-bezier(.22, 1, .36, 1);
+}
+
+.scratchpad-annot-bar.is-dragging {
+  transition: none !important;
+  user-select: none;
+}
+
+.scratchpad-annot-bar.is-passthrough {
+  border-color: var(--border-strong);
+  opacity: .86;
+}
+
+.scratchpad-annot-bar.is-passthrough:hover,
+.scratchpad-annot-bar.is-passthrough:focus-within {
+  opacity: 1;
+}
+
+.scratchpad-annot-bar.is-space-hold {
+  border-color: color-mix(in srgb, #d48617 58%, var(--border-strong));
+  box-shadow:
+    0 18px 44px rgba(18, 34, 30, 0.16),
+    0 0 0 2px rgba(212, 134, 23, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.76);
+}
+
+/* 闲置自动变淡，鼠标靠近或悬停立刻恢复 */
+.scratchpad-annot-bar.is-idle {
+  opacity: .34;
+}
+
+.scratchpad-annot-bar.is-idle:hover,
+.scratchpad-annot-bar.is-idle:focus-within,
+.scratchpad-annot-bar.is-dragging {
+  opacity: 1;
+}
+
+.scratchpad-annot-expanded {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.scratchpad-annot-bar.is-collapsed {
+  padding: 4px 8px 4px 6px;
+  gap: 4px;
+}
+
+.scratchpad-annot-bar.is-collapsed .scratchpad-annot-expanded {
+  display: none;
+}
+
+.scratchpad-compact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0 10px 0 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--border));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-soft) 72%, transparent);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+
+.scratchpad-compact-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.scratchpad-compact-btn svg {
+  width: 13.5px;
+  height: 13.5px;
+  pointer-events: none;
+}
+
+.scratchpad-compact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.scratchpad-annot-bar.is-passthrough .scratchpad-compact-icon {
+  color: var(--text-2);
+}
+
+.scratchpad-compact-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--surface) 88%, transparent);
+  flex-shrink: 0;
+}
+
+.scratchpad-key-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  margin-left: 1px;
+  border-radius: 5px;
+  border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* 快捷键轻提示胶囊（顶部居中，高于专注暂停遮罩与模态框，绝不静默失败） */
+.scratchpad-hint {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translate(-50%, -6px);
+  z-index: 245;
+  z-index: var(--z-ink-toast, 245);
+  pointer-events: none;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.14) 0%, rgba(245, 199, 107, 0) 74%),
+    color-mix(in srgb, var(--surface) 94%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border-strong));
+  box-shadow:
+    0 14px 32px rgba(18, 34, 30, 0.16),
+    0 2px 8px rgba(18, 34, 30, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.74);
+  opacity: 0;
+  transition: opacity .18s cubic-bezier(.22, 1, .36, 1), transform .18s cubic-bezier(.22, 1, .36, 1);
+}
+
+.scratchpad-hint.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-hint {
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.11) 0%, rgba(245, 199, 107, 0) 74%),
+    rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.28);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.56),
+    0 2px 10px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.scratchpad-annot-count {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.scratchpad-annot-drag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-3);
+  cursor: grab;
+  touch-action: none;
+  transition: color .14s ease, background-color .14s ease;
+}
+
+.scratchpad-annot-drag:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.scratchpad-annot-bar.is-dragging .scratchpad-annot-drag {
+  cursor: grabbing;
+  color: var(--accent);
+}
+
+.scratchpad-annot-drag svg {
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.scratchpad-mode-group {
+  border-radius: 999px;
+  padding: 2px;
+}
+
+.scratchpad-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.scratchpad-mode-btn svg {
+  width: 13.5px;
+  height: 13.5px;
+  pointer-events: none;
+}
+
+.scratchpad-mode-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.scratchpad-mode-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--nav-on-accent, #fffefa);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .scratchpad-mode-btn.is-active {
+  color: #12201b;
+}
+
+@media (max-width: 980px) {
+  .scratchpad-annot-bar {
+    border-radius: 18px;
+    padding: 8px 10px;
+  }
+}
+
+/* 上课/做题纯净页（calm）批注悬浮条与草稿纸去除实时 backdrop-filter 模糊，保宣纸/暗墨高质感同时彻底消除滚屏模糊回读 */
+body[data-scene-mode="calm"] .scratchpad-panel,
+body[data-scene-mode="calm"] .scratchpad-annot-bar,
+body[data-scene-mode="calm"] .scratchpad-sel-actions,
+body[data-scene-mode="calm"] .scratchpad-locate-btn,
+body[data-scene-mode="calm"] .scratchpad-hint {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body[data-scene-mode="calm"] .scratchpad-annot-bar {
+  background:
+    radial-gradient(ellipse 84% 58% at 50% 0%, rgba(245, 199, 107, 0.12) 0%, rgba(245, 199, 107, 0) 72%),
+    color-mix(in srgb, var(--surface) 97%, #f6f2e8);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) body[data-scene-mode="calm"] .scratchpad-annot-bar {
+  background:
+    radial-gradient(ellipse 84% 58% at 50% 0%, rgba(245, 199, 107, 0.10) 0%, rgba(245, 199, 107, 0) 72%),
+    rgba(29, 31, 30, 0.97);
+}
+
+/* 减弱动态效果完整降级 */
+@media (prefers-reduced-motion: reduce) {
+  .scratchpad-panel,
+  .scratchpad-viewport,
+  .scratchpad-annot-bar,
+  .scratchpad-sel-actions,
+  .scratchpad-locate-btn {
+    animation: none !important;
+    transition: none !important;
+  }
+  #app,
+  .scratchpad-resizer::after,
+  .scratchpad-pill-btn,
+  .scratchpad-tool-btn,
+  .scratchpad-color-btn,
+  .scratchpad-mode-btn,
+  .scratchpad-compact-btn,
+  .scratchpad-hint,
+  .scratchpad-annot-drag,
+  .scratchpad-annot-strip,
+  .scratchpad-annot-canvas,
+  .scratchpad-eraser-ring,
+  .scratchpad-sel-del-btn,
+  .scratchpad-view-btn,
+  .scratchpad-view-pct {
+    transition: none !important;
+  }
+}

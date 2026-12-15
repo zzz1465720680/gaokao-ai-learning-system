@@ -1,0 +1,367 @@
+{
+  "schema_version": "routed-v2",
+  "subject": "math",
+  "description": "从前排基础课静态迁出的跨考点/后置综合题，保留原题目 ID 与完整多考点标签，按最晚解锁课自动编排。",
+  "questions": [
+    {
+      "id": "MATH-LOGIC-0001-P04",
+      "type": "mcq",
+      "stem": "已知集合 $A = \\{y \\mid y = x^2 - 1, x \\in \\mathbb{R}\\}$，集合 $B = \\{(x, y) \\mid y = x^2 - 1, x \\in \\mathbb{R}\\}$，则下列说法正确的是（　　）",
+      "options": [
+        "$A = B$",
+        "$A \\cap B = \\{(0, -1)\\}$",
+        "$0 \\in A$ 且 $(1, 0) \\in B$",
+        "$A \\subseteq B$"
+      ],
+      "answer": "C",
+      "analysis": [
+        "拆解两集合的代表元类型：\n① 集合 $A$ 的代表元是实数 $y$，由于 $x^2 - 1 \\ge -1$，故 $A$ 是值域数集 $[-1, +\\infty)$；\n② 集合 $B$ 的代表元是有序数对 $(x, y)$，表示抛物线 $y = x^2 - 1$ 上所有点构成的点集。",
+        "逐项验证并排查错项：\n① 数集 $A$ 与点集 $B$ 的元素种类不同，故 $A \\ne B$、$A \\not\\subseteq B$ 且 $A \\cap B = \\varnothing$，A、B、D 均错误；\n② 因为 $0 \\ge -1$ 所以 $0 \\in A$，且当 $x = 1$ 时 $y = 1^2 - 1 = 0$ 所以 $(1, 0) \\in B$，选项 C 正确。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0001",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "MATH-LOGIC-0001",
+        "MATH-LOGIC-0002",
+        "MATH-LOGIC-0003"
+      ],
+      "route_reason": "选项 B 与 D 使用了交集符号与子集包含符号，移至 MATH-LOGIC-0003 学完后解锁。"
+    },
+    {
+      "id": "MATH-LOGIC-0003-P03",
+      "type": "open",
+      "stem": "设全集 $U = \\mathbb{R}$，集合 $A = \\{x\\mid x^2 - 3x - 4 \\le 0\\}$，集合 $B = \\{x\\mid x > 2\\}$。试求：(1) $A \\cap B$；(2) $(\\complement_U A) \\cap B$。",
+      "answer": "(1) $A \\cap B = \\{x\\mid 2 < x \\le 4\\}$；(2) $(\\complement_U A) \\cap B = \\{x\\mid x > 4\\}$。",
+      "rubric": [
+        "解不等式 $x^2 - 3x - 4 \\le 0$ 正确求得 $A = [-1, 4]$（2分）",
+        "结合 $B = (2, +\\infty)$ 正确求得第 (1) 问 $A \\cap B = (2, 4]$（2分）",
+        "写出 $\\complement_U A = (-\\infty, -1) \\cup (4, +\\infty)$ 并求得第 (2) 问 $(\\complement_U A) \\cap B = (4, +\\infty)$（2分）"
+      ],
+      "max_score": 6,
+      "analysis": [
+        "化简集合 $A$：由 $x^2 - 3x - 4 \\le 0$ 得 $(x - 4)(x + 1) \\le 0$，解得 $-1 \\le x \\le 4$，即 $A = [-1, 4]$。",
+        "求第 (1) 问交集：集合 $B = (2, +\\infty)$，在数轴上取两区间的公共部分得 $A \\cap B = (2, 4]$，即 $\\{x \\mid 2 < x \\le 4\\}$。",
+        "求第 (2) 问补集与交集：全集 $U = \\mathbb{R}$ 下 $\\complement_U A = (-\\infty, -1) \\cup (4, +\\infty)$，端点开闭反转；再与 $B = (2, +\\infty)$ 求交集，得 $(\\complement_U A) \\cap B = (4, +\\infty)$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0003",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "MATH-LOGIC-0003",
+        "MATH-ALG-0003"
+      ],
+      "route_reason": "需完整求解连续区间一元二次不等式再作交补运算，涉及第 11 课 MATH-ALG-0003。"
+    },
+    {
+      "id": "MATH-LOGIC-0003-P06",
+      "type": "mcq",
+      "stem": "已知集合 $A = \\left\\{\\sin\\frac{7\\pi}{6}, \\cos\\frac{5\\pi}{3}, \\tan\\frac{5\\pi}{4}\\right\\}$，$B = \\left\\{-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}, 1\\right\\}$，则 $A \\cap B =$（　　）",
+      "options": [
+        "$\\left\\{-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}\\right\\}$",
+        "$\\left\\{-\\frac{\\sqrt{3}}{2}, 1\\right\\}$",
+        "$\\left\\{-\\frac{1}{2}, 1\\right\\}$",
+        "$\\left\\{-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}, 1\\right\\}$"
+      ],
+      "answer": "C",
+      "analysis": [
+        "第一步（用诱导公式计算集合 $A$ 中的各个元素）：$\\sin\\frac{7\\pi}{6} = \\sin\\left(\\pi + \\frac{\\pi}{6}\\right) = -\\frac{1}{2}$；$\\cos\\frac{5\\pi}{3} = \\cos\\left(2\\pi - \\frac{\\pi}{3}\\right) = \\frac{1}{2}$；$\\tan\\frac{5\\pi}{4} = \\tan\\left(\\pi + \\frac{\\pi}{4}\\right) = 1$。因此集合 $A = \\left\\{-\\frac{1}{2}, \\frac{1}{2}, 1\\right\\}$。",
+        "第二步（求交集并排查错项）：对比集合 $B = \\left\\{-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}, 1\\right\\}$，两集合共有的元素为 $-\\frac{1}{2}$ 和 $1$，故 $A \\cap B = \\left\\{-\\frac{1}{2}, 1\\right\\}$。选项 A、B 误将 $\\sin\\frac{7\\pi}{6}$ 或 $\\cos\\frac{5\\pi}{3}$ 算成 $-\\frac{\\sqrt{3}}{2}$，选项 D 多算了非公共元素，选 C。"
+      ],
+      "origin": "sourced",
+      "source": "2026年全国新高考I卷数学第3题",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0003",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "MATH-LOGIC-0003",
+        "MATH-TRIG-0001",
+        "MATH-TRIG-0004"
+      ],
+      "qbank_ref": "GAOKAO-MATH-2026-03",
+      "route_reason": "集合元素需用弧度制与三角函数诱导公式求值，涉及第 42 课 MATH-TRIG-0004。"
+    },
+    {
+      "id": "MATH-LOGIC-0004-P04",
+      "type": "mcq",
+      "stem": "记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，设甲：$\\{a_n\\}$ 为等差数列；乙：$\\{\\frac{S_n}{n}\\}$ 为等差数列，则（　　）",
+      "options": [
+        "甲是乙的充分条件但不是必要条件",
+        "甲是乙的必要条件但不是充分条件",
+        "甲是乙的充要条件",
+        "甲既不是乙的充分条件也不是乙的必要条件"
+      ],
+      "answer": "C",
+      "analysis": [
+        "验证充分性（甲 $\\Rightarrow$ 乙）：若 $\\{a_n\\}$ 为公差为 $d$ 的等差数列，则 $S_n = n a_1 + \\frac{n(n - 1)}{2}d$，两边同除 $n$ 得 $\\frac{S_n}{n} = a_1 + (n - 1) \\cdot \\frac{d}{2}$，它是以 $\\frac{d}{2}$ 为公差的等差数列。",
+        "验证必要性（乙 $\\Rightarrow$ 甲）：若 $\\{\\frac{S_n}{n}\\}$ 是公差为 $D$ 的等差数列，设 $\\frac{S_n}{n} = c + (n - 1)D$，则 $S_n = cn + n(n - 1)D$；当 $n \\ge 2$ 时 $a_n = S_n - S_{n - 1} = c + 2(n - 1)D$，且 $n = 1$ 时 $a_1 = S_1 = c$ 也符合该通项公式，故 $\\{a_n\\}$ 必为等差数列。",
+        "综合结论并排查错项：双向推导均成立，故甲是乙的充要条件；选项 A、B 错判了其中一侧推导（常在反推时漏验 $n = 1$），选项 D 双向皆误，选 C。"
+      ],
+      "origin": "sourced",
+      "source": "2023年全国新高考I卷数学第7题",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0004",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "MATH-LOGIC-0004",
+        "MATH-SEQ-0002",
+        "MATH-SEQ-0003"
+      ],
+      "qbank_ref": "GAOKAO-MATH-2023-07",
+      "route_reason": "考查等差数列及其前 n 项和性质的充要关系，涉及第 66 课 MATH-SEQ-0003。"
+    },
+    {
+      "id": "MATH-LOGIC-0004-P02",
+      "type": "mcq",
+      "stem": "设 $\\vec{a},\\vec{b}$ 为非零平面向量，则“$\\vec{a}\\cdot\\vec{b} = 0$”是“$\\vec{a} \\perp \\vec{b}$”的（　　）",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "analysis": [
+        "用数量积公式双向论证：已知 $\\vec{a}, \\vec{b}$ 均为非零向量，其模 $|\\vec{a}| > 0$ 且 $|\\vec{b}| > 0$，数量积 $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$（$0 \\le \\theta \\le \\pi$）。",
+        "判定充要性并排查错项：$\\vec{a} \\cdot \\vec{b} = 0 \\iff \\cos\\theta = 0 \\iff \\theta = \\frac{\\pi}{2} \\iff \\vec{a} \\perp \\vec{b}$，两方向推导完全等价；选项 A、B、D 均未把握非零向量的前提，选 C。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0004",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "MATH-LOGIC-0004",
+        "MATH-VEC-0004"
+      ],
+      "route_reason": "考查平面向量数量积为零与向量垂直的充要关系，涉及第 56 课 MATH-VEC-0004。"
+    },
+    {
+      "id": "MATH-LOGIC-0004-P03",
+      "type": "open",
+      "stem": "已知命题 $p: x^2 - 4x - 5 \\le 0$；命题 $q: 1 - m \\le x \\le 1 + m\\,(m > 0)$。若 $p$ 是 $q$ 的必要不充分条件，求实数 $m$ 的取值范围。",
+      "answer": "实数 $m$ 的取值范围是 $0 < m \\le 2$。",
+      "rubric": [
+        "解二次不等式正确求出 $p$ 对应的集合 $A = [-1, 5]$（2分）",
+        "将“$p$ 是 $q$ 的必要不充分条件”转化为真子集关系 $B \\subsetneqq A$（2分）",
+        "列出端点不等式 $1 - m \\ge -1$ 且 $1 + m \\le 5$ 并结合 $m > 0$ 求得 $0 < m \\le 2$（2分）"
+      ],
+      "max_score": 6,
+      "analysis": [
+        "求两命题的解集：解 $x^2 - 4x - 5 \\le 0$ 得 $(x - 5)(x + 1) \\le 0$，即集合 $A = [-1, 5]$；命题 $q$ 对应集合 $B = [1 - m, 1 + m]$，由 $m > 0$ 知 $B$ 非空。",
+        "转化逻辑关系为集合包含关系：$p$ 是 $q$ 的必要不充分条件意味着 $q \\Rightarrow p$ 且 $p \\not\\Rightarrow q$，即 $B \\subsetneqq A$。",
+        "解端点不等式组并检验临界值：要使 $[1 - m, 1 + m] \\subseteq [-1, 5]$，需 $1 - m \\ge -1$ 且 $1 + m \\le 5$，解得 $m \\le 2$；当 $m = 2$ 时 $B = [-1, 3] \\subsetneqq [-1, 5]$，满足真子集要求，结合 $m > 0$ 得 $0 < m \\le 2$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0004",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "MATH-LOGIC-0004",
+        "MATH-LOGIC-0002",
+        "MATH-ALG-0003"
+      ],
+      "route_reason": "命题 p 需先求解一元二次不等式，涉及第 11 课 MATH-ALG-0003，移至学完后解锁。"
+    },
+    {
+      "id": "MATH-LOGIC-0007-P03",
+      "type": "open",
+      "stem": "已知命题 $p: |x - 1| \\le 2$；命题 $q: x^2 - 2x - 8 \\le 0$。求使复合命题“$p \\lor q$”为真命题且“$p \\land q$”为假命题的实数 $x$ 的取值范围。",
+      "answer": "实数 $x$ 的取值范围为 $[-2, -1) \\cup (3, 4]$。",
+      "rubric": [
+        "正确解出命题 $p$ 对应集合 $A = [-1, 3]$ 与命题 $q$ 对应集合 $B = [-2, 4]$（2分）",
+        "依据“$p \\lor q$ 真且 $p \\land q$ 假”得出 $p, q$ 恰有一真一假（2分）",
+        "结合区间关系正确求得解集 $[-2, -1) \\cup (3, 4]$（2分）"
+      ],
+      "max_score": 6,
+      "analysis": [
+        "分别求解两命题对应集合：由 $|x - 1| \\le 2$ 得 $-1 \\le x \\le 3$，记 $A = [-1, 3]$；由 $(x - 4)(x + 2) \\le 0$ 得 $-2 \\le x \\le 4$，记 $B = [-2, 4]$。",
+        "翻译复合命题真假条件：“$p \\lor q$”为真说明至少一真，“$p \\land q$”为假说明不能全真，故 $p$ 与 $q$ 必一真一假。",
+        "分两种情况取并集：若 $p$ 真 $q$ 假，因 $A \\subseteq B$ 无解；若 $p$ 假 $q$ 真，则 $x \\in B$ 且 $x \\notin A$，得 $[-2, -1) \\cup (3, 4]$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0007",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "MATH-LOGIC-0007",
+        "MATH-ALG-0003",
+        "MATH-ALG-0005"
+      ],
+      "route_reason": "需分别解绝对值不等式与一元二次不等式，涉及后置课 MATH-ALG-0003 与 MATH-ALG-0005，移至学完后解锁。"
+    },
+    {
+      "id": "MATH-LOGIC-0006-P06",
+      "type": "open",
+      "stem": "已知集合 $A = \\{x \\mid x^2 - 4x - 5 \\le 0\\}$，$B = \\{x \\mid m - 1 < x < 2m + 3\\}$。(1) 当 $m = 2$ 时，求 $(\\complement_{\\mathbb{R}} A) \\cap B$；(2) 若 $B \\subseteq A$，求实数 $m$ 的取值范围。",
+      "answer": "(1) $(5, 7)$；(2) $m \\le -4$ 或 $0 \\le m \\le 1$。",
+      "rubric": [
+        "正确解不等式得出 $A = [-1, 5]$ 与 $\\complement_{\\mathbb{R}} A = (-\\infty, -1) \\cup (5, +\\infty)$（2分）",
+        "第 (1) 问代入 $m = 2$ 得 $B = (1, 7)$，求得 $(\\complement_{\\mathbb{R}} A) \\cap B = (5, 7)$（2分）",
+        "第 (2) 问优先讨论 $B = \\varnothing$ 分支，由 $m - 1 \\ge 2m + 3$ 解得 $m \\le -4$（2分）",
+        "讨论 $B \\ne \\varnothing$ 分支，列 $m - 1 \\ge -1$ 且 $2m + 3 \\le 5$ 解得 $0 \\le m \\le 1$，并汇总答案（2分）"
+      ],
+      "max_score": 8,
+      "analysis": [
+        "先化简集合 $A$：由 $x^2 - 4x - 5 \\le 0$ 即 $(x - 5)(x + 1) \\le 0$，得 $A = [-1, 5]$，其补集 $\\complement_{\\mathbb{R}} A = (-\\infty, -1) \\cup (5, +\\infty)$。",
+        "第 (1) 问求交集：当 $m = 2$ 时 $B = (1, 7)$，在数轴上取 $\\complement_{\\mathbb{R}} A$ 与 $B$ 的公共部分，得 $(\\complement_{\\mathbb{R}} A) \\cap B = (5, 7)$。",
+        "第 (2) 问先考虑 $B = \\varnothing$：当 $m - 1 \\ge 2m + 3$ 即 $m \\le -4$ 时，$B = \\varnothing \\subseteq A$ 恒成立。",
+        "再考虑 $B \\ne \\varnothing$ 并合并结果：当 $m > -4$ 时，由开区间 $(m - 1, 2m + 3) \\subseteq [-1, 5]$ 得 $m - 1 \\ge -1$ 且 $2m + 3 \\le 5$（端点重合时开区间仍含于闭区间），解得 $0 \\le m \\le 1$；综合得 $m \\le -4$ 或 $0 \\le m \\le 1$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "math",
+      "origin_lesson_id": "MATH-LOGIC-0006",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "MATH-LOGIC-0006",
+        "MATH-LOGIC-0003",
+        "MATH-ALG-0003"
+      ],
+      "route_reason": "集合 A 需先求解一元二次不等式，涉及后置课 MATH-ALG-0003，移至学完后解锁。"
+    },
+    {
+      "id": "MATH-LOGIC-0002-P17",
+      "type": "fill",
+      "knowledge_ids": [
+        "MATH-LOGIC-0002",
+        "MATH-COUNT-0001"
+      ],
+      "pattern": "doubling-closed-chain-subset-count-fill",
+      "stem": "设全集 $I = \\{1, 2, 3, 4, 5, 6\\}$，若非空子集 $S \\subseteq I$ 满足“对任意 $x \\in S$，只要 $2x \\in I$，就必有 $2x \\in S$”，则符合该条件的非空子集 $S$ 的个数为 ______。",
+      "answer": "23",
+      "accepted": [
+        "23",
+        "$23$",
+        "23个"
+      ],
+      "rubric": [
+        "按倍增依赖关系将 $I$ 拆分为互不相交的三条独立链：$1 \\to 2 \\to 4$、$3 \\to 6$ 与孤立元素 $5$",
+        "分别算出三条链的合法选法（含空集）为 $4, 3, 2$ 种，相乘扣去空集得 $4 \\times 3 \\times 2 - 1 = 23$"
+      ],
+      "hints": [
+        "把元素之间的“选了 $x$ 就必须选 $2x$”连成箭头，看看 $I$ 会自然拆成几条互不影响的独立链。",
+        "分别数出每条链中合法的选法数（允许一条链里一个都不选），全部相乘后扣掉空集即可。"
+      ],
+      "analysis": [
+        "按倍增依赖关系将全集拆分为三条互不干扰的独立链：\n在 $I = \\{1, 2, 3, 4, 5, 6\\}$ 中，“若 $x \\in S$ 且 $2x \\in I$ 则 $2x \\in S$”将元素自然划为三组独立链：\n① 链 $1 \\to 2 \\to 4$：若选 $1$ 必选 $2, 4$，若选 $2$ 必选 $4$，故合法选法（含空集）有 $\\varnothing, \\{4\\}, \\{2, 4\\}, \\{1, 2, 4\\}$ 共 $4$ 种；\n② 链 $3 \\to 6$：若选 $3$ 必选 $6$，合法选法有 $\\varnothing, \\{6\\}, \\{3, 6\\}$ 共 $3$ 种；\n③ 孤立元素 $5$（$2 \\times 5 = 10 \\notin I$）：可选可不选，有 $\\varnothing, \\{5\\}$ 共 $2$ 种。",
+        "由分步乘法原理合并并扣除空集：\n三条链互不干扰，含空集的合法子集总数为 $4 \\times 3 \\times 2 = 24$ 个；扣除空集 $\\varnothing$（三链均选空），得非空子集个数为 $24 - 1 = 23$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "origin_lesson_id": "MATH-LOGIC-0002",
+      "origin_role": "retest",
+      "tier": "extension",
+      "route_reason": "倍增闭链子集计数需按独立链做分步乘法计数，待 MATH-COUNT-0001 学完后自动解锁"
+    },
+    {
+      "id": "MATH-LOGIC-0004-P08",
+      "type": "open",
+      "max_score": 10,
+      "stem": "（1）设 $A, B, C$ 为非空集合。证明：“$A \\cup C = B \\cup C$ 且 $A \\cap C = B \\cap C$”是“$A = B$”的充要条件；并举出一组具体有限集合 $A, B, C$，说明仅凭“$A \\cup C = B \\cup C$”不能推出 $A = B$；\n（2）求“关于 $x$ 的一元二次方程 $x^2 - ax + a + 3 = 0$ 有两个不相等的实数根，且两根均大于 $2$”的充要条件。",
+      "answer": "（1）证明见解析；反例如 $A = \\{1\\}$，$B = \\{2\\}$，$C = \\{1, 2\\}$，满足 $A \\cup C = B \\cup C = \\{1, 2\\}$，但 $A \\ne B$。\n（2）实数 $a$ 的取值范围为 $(6, 7)$（即 $6 < a < 7$）。",
+      "rubric": [
+        "第（1）问说明必要性（$A = B$ 直接得两等式），并在充分性证明中按 $x \\in C$ 与 $x \\notin C$ 分类证得 $A \\subseteq B$ 及对称地 $B \\subseteq A$，得出 $A = B$（4 分）",
+        "第（1）问给出合理有限集反例（如 $A = \\{1\\}, B = \\{2\\}, C = \\{1, 2\\}$），满足并集相等而 $A \\ne B$（1 分）",
+        "第（2）问完整列出充要不等式组 $\\Delta = a^2 - 4(a + 3) > 0$、$(x_1 - 2) + (x_2 - 2) = a - 4 > 0$、$(x_1 - 2)(x_2 - 2) = 7 - a > 0$（或对应二次函数 $\\Delta > 0$、对称轴 $> 2$、$f(2) > 0$）（3 分）",
+        "第（2）问准确联立求解并得出充要范围 $6 < a < 7$（2 分）"
+      ],
+      "analysis": [
+        "第一步（第（1）问：证明必要性与充分性）：\n必要性：若 $A = B$，直接代入即得 $A \\cup C = B \\cup C$ 且 $A \\cap C = B \\cap C$。\n充分性：任取元素 $x \\in A$，按 $x$ 是否属于 $C$ 分两种情形讨论：\n若 $x \\in C$，则 $x \\in A \\cap C = B \\cap C \\implies x \\in B$；\n若 $x \\notin C$，因 $x \\in A \\cup C = B \\cup C$ 且 $x \\notin C \\implies x \\in B$。\n故 $A \\subseteq B$。交换 $A$ 与 $B$ 的角色，按完全相同的分类讨论可得 $B \\subseteq A$，因此 $A = B$。",
+        "第二步（第（1）问：构造反例）：取 $A = \\{1\\}$，$B = \\{2\\}$，$C = \\{1, 2\\}$，此时 $A \\cup C = \\{1, 2\\} = B \\cup C$，但 $A \\ne B$，说明缺少交集相等约束时并集相等不构成充分条件。",
+        "第三步（第（2）问：建立两不等实根均大于 $2$ 的严格充要转化）：设方程两根为 $x_1, x_2$。仅写 $x_1 + x_2 > 4$ 且 $x_1 x_2 > 4$ 存在经典漏洞（例如 $x_1 = 1, x_2 = 5$ 满足和为 $6$、积为 $5$，但有一根小于 $2$）。两不等实根均大于 $2$ 等价于 $x_1 - 2 > 0$ 且 $x_2 - 2 > 0$（且两根不等），即：\n$$\n\\begin{cases}\n\\Delta = (-a)^2 - 4(a + 3) = (a - 6)(a + 2) > 0 \\\\\n(x_1 - 2) + (x_2 - 2) = a - 4 > 0 \\\\\n(x_1 - 2)(x_2 - 2) = x_1 x_2 - 2(x_1 + x_2) + 4 = (a + 3) - 2a + 4 = 7 - a > 0\n\\end{cases}\n$$\n等价地，对 $f(x) = x^2 - ax + a + 3$ 要求 $\\Delta > 0$、对称轴 $\\frac{a}{2} > 2$、$f(2) = 7 - a > 0$。",
+        "第四步（第（2）问：联立求解）：\n$$\n\\begin{cases}\na < -2 \\text{ 或 } a > 6 \\\\\na > 4 \\\\\na < 7\n\\end{cases}\n\\implies 6 < a < 7\n$$\n故充要条件为 $6 < a < 7$（即 $(6, 7)$）。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "knowledge_ids": [
+        "MATH-LOGIC-0004",
+        "MATH-LOGIC-0003",
+        "MATH-LOGIC-0002",
+        "MATH-ALG-0002",
+        "MATH-ALG-0003"
+      ],
+      "pattern": "set-cup-cap-iff-and-root-dist",
+      "origin_lesson_id": "MATH-LOGIC-0004",
+      "origin_role": "retest",
+      "tier": "extension",
+      "route_reason": "第（2）问考查一元二次方程两根分布与判别式/韦达定理，待 MATH-ALG-0002/0003 学完后自动解锁"
+    },
+    {
+      "id": "MATH-LOGIC-0005-P07",
+      "type": "fill",
+      "stem": "若对任意 $t \\in (0, 2)$，不等式 $x^2 - tx - t - 1 > 0$ 恒成立，则实数 $x$ 的取值范围是 ______。",
+      "answer": "$(-\\infty, -1) \\cup [3, +\\infty)$",
+      "accepted": [
+        "$(-\\infty, -1) \\cup [3, +\\infty)$",
+        "(-∞, -1) ∪ [3, +∞)",
+        "(-∞, -1)∪[3, +∞)",
+        "x < -1 或 x >= 3",
+        "x < -1 或 x ≥ 3",
+        "$x < -1$ 或 $x \\ge 3$"
+      ],
+      "rubric": [
+        "主元互换构造关于 $t$ 的一次函数 $g(t) = -(x + 1)t + (x^2 - 1)$，利用开区间 $(0, 2)$ 端点非负条件 $g(0) \\ge 0$ 与 $g(2) \\ge 0$ 得 $x \\le -1$ 或 $x \\ge 3$",
+        "代回检验临界点：$x = -1$ 时 $g(t) \\equiv 0$ 须剔除，$x = 3$ 时 $g(t) = 4(2 - t) > 0$ 成立须保留，得 $(-\\infty, -1) \\cup [3, +\\infty)$"
+      ],
+      "hints": [
+        "不等式关于 $t$ 是一次式，尝试以 $t$ 为自变量构造线段 $g(t)$；特别注意题干给出的是开区间 $(0, 2)$ 而非闭区间。",
+        "开区间上的线段恒严格大于零，端点处可以等于零，但要单独检验两端点同时为零（恒零水平线）是否合法。"
+      ],
+      "analysis": [
+        "主元互换并列出开区间端点非负条件：\n将左边改写为关于 $t$ 的一次函数 $g(t) = -(x + 1)t + (x^2 - 1)$，$t \\in (0, 2)$。由于 $t$ 取不到端点 $0$ 和 $2$，线段在开区间 $(0, 2)$ 上恒严格大于 $0$，首先要求两端点值均非负：\n$$\\begin{cases} g(0) = x^2 - 1 = (x - 1)(x + 1) \\ge 0 \\implies x \\le -1 \\text{ 或 } x \\ge 1 \\\\ g(2) = x^2 - 2x - 3 = (x - 3)(x + 1) \\ge 0 \\implies x \\le -1 \\text{ 或 } x \\ge 3 \\end{cases}$$\n联立取交集，初步得 $x \\le -1$ 或 $x \\ge 3$。",
+        "逐一检验临界端点剔除恒零水平线：\n① 当 $x = -1$ 时，$g(0) = 0$ 且 $g(2) = 0$，函数退化为恒零水平线 $g(t) \\equiv 0$，不满足 $> 0$，故 $x = -1$ 必须剔除；\n② 当 $x = 3$ 时，$g(0) = 8 > 0$，$g(2) = 0$，此时 $g(t) = -4t + 8 = 4(2 - t)$，对任意 $t \\in (0, 2)$ 均有 $g(t) > 0$ 严格成立，故 $x = 3$ 必须保留。\n综上，实数 $x$ 的取值范围为 $(-\\infty, -1) \\cup [3, +\\infty)$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "knowledge_ids": [
+        "MATH-LOGIC-0005",
+        "MATH-ALG-0003"
+      ],
+      "pattern": "open-interval-pivot-param-zero-line-fill",
+      "origin_lesson_id": "MATH-LOGIC-0005",
+      "origin_role": "retest",
+      "tier": "extension",
+      "route_reason": "题干需主元互换并解一元二次不等式，待 MATH-ALG-0003 学完后自动解锁"
+    },
+    {
+      "id": "MATH-LOGIC-0007-P10",
+      "type": "mcq",
+      "stem": "已知关于实数 $a$ 的两个命题：\n$p$: “$\\forall x \\in [1, 3],\\; x^2 - a \\ge 0$”；\n$q$: “$\\exists x \\in \\mathbb{R},\\; x^2 + 2ax + 4 = 0$”。\n若命题 $p$ 与 $q$ 中至多有一个为真命题，则实数 $a$ 的取值范围是（　　）",
+      "options": [
+        "$(-2, +\\infty)$",
+        "$[-2, +\\infty)$",
+        "$(-2, 1] \\cup [2, +\\infty)$",
+        "$(-\\infty, -2]$"
+      ],
+      "answer": "A",
+      "hints": [
+        "“至多有一个为真”包含 $0$ 真和 $1$ 真两种情形，写出它的严格逻辑反面再转回原题会简洁得多。",
+        "先分别算出单命题 $p$ 真和 $q$ 真的参数范围，求反面对应的交集后取补集，留意端点开闭翻转。"
+      ],
+      "analysis": [
+        "求单命题为真范围并转向反面“两命题同时为真”：\n由 $p$ 为真得 $a \\le (x^2)_{\\min}$ 在 $[1, 3]$ 上成立，即 $a \\le 1$；\n由 $q$ 为真得方程有实根，即 $\\Delta = (2a)^2 - 16 \\ge 0 \\implies a \\le -2$ 或 $a \\ge 2$。\n“$p$ 与 $q$ 至多有一个为真”的严格反面是“$p$ 与 $q$ 同时为真”（$p \\land q$ 为真），其参数范围为：\n$$(-\\infty, 1] \\cap \\bigl((-\\infty, -2] \\cup [2, +\\infty)\\bigr) = (-\\infty, -2]$$",
+        "取实数补集并逐项排查：\n对 $(-\\infty, -2]$ 在 $\\mathbb{R}$ 中取补集，闭端点 $-2$ 翻转为开端点，得所求范围为 $(-2, +\\infty)$。\nA 项正确：反面交集与补集端点开闭翻转均无误；\nB 项错误：取补集时错留了等号（当 $a = -2$ 时 $p, q$ 俱真，不满足至多一真）；\nC 项错误：将单命题真集错误拼接；\nD 项错误：求出的是反面“两命题俱真”的范围，忘了最后取补集。\n故正确选项为 A。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "knowledge_ids": [
+        "MATH-LOGIC-0007",
+        "MATH-LOGIC-0005",
+        "MATH-LOGIC-0003",
+        "MATH-ALG-0002"
+      ],
+      "pattern": "at-most-one-true-quantifier-demorgan-mcq",
+      "origin_lesson_id": "MATH-LOGIC-0007",
+      "origin_role": "retest",
+      "tier": "extension",
+      "route_reason": "命题 q 涉及二次方程判别式非负与二次不等式，待 MATH-ALG-0002 学完后自动解锁"
+    }
+  ]
+}

@@ -1,0 +1,3317 @@
+{
+  "author_head": "e48405f1c8dcd48bcce9d5c7164254fa0d133e1d",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": [
+      {
+        "knowledge_id": "CHEM-PRIN-0034",
+        "region": "example1",
+        "question_id": "CHEM-PRIN-0034-APPLY-1",
+        "scope": "core-answer",
+        "detail": "本例第一步直接重复第一题完整碱性氢氧化半反应，实际已接触原题1完整结论。"
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0030",
+        "region": "example1",
+        "question_id": "CHEM-PRIN-0030-APPLY-1",
+        "scope": "partial-answer",
+        "detail": "本例明确对照第一题AB₂的2倍/平方计量，接触局部模型前提；未给立方根溶解度和原题完整数值。"
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0029",
+        "region": "example1",
+        "question_id": "CHEM-PRIN-0029-APPLY-1",
+        "scope": "partial-answer",
+        "detail": "本例直接用第一题加酸后的.090mol储备，局部接触第一题计量结果；本面板未给.110伙伴量比、log计算或4.91结论。"
+      }
+    ]
+  },
+  "lessons": {
+    "CHEM-PRIN-0029": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0029-APPLY-1",
+            "CHEM-PRIN-0029-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-PRIN-0028-APPLY-1",
+            "CHEM-PRIN-0023-APPLY-2",
+            "CHEM-PRIN-0024-APPLY-2",
+            "CHEM-PRIN-0024-APPLY-1",
+            "CHEM-BASE-0011-APPLY-1",
+            "CHEM-PRIN-0028-APPLY-2",
+            "CHEM-PRIN-0025-APPLY-1",
+            "CHEM-PRIN-0026-APPLY-1",
+            "CHEM-PRIN-0021-APPLY-1",
+            "CHEM-PRIN-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0028",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0024",
+              "scope": "partial-answer",
+              "detail": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0024-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0024",
+              "scope": "partial-answer",
+              "detail": "同样提示以未显著反应的投料量代平衡浓度需核电离小量；不展示sqrt(KaC)、x/C百分比或该酸数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 提示投料比替代平衡比有误差，属于近似前提局部接触；不声称已给纯弱酸x/C算法或数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "稀释保总物质的量且浓度降低这一局部基础；未给定容公式/25mL或量具操作。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 只提示稀释物质的量守恒，不含定容步骤与所需原液体积。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0028-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0028",
+              "scope": "partial-answer",
+              "detail": "明确不能把同伙伴pKa局部关系套到所有滴定终点，提示关联题条件核查；未展示等量点水解、突跃或具体指示剂范围。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0025",
+              "scope": "partial-answer",
+              "detail": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区仅明确未知V无法保证稀释近似成立，给pH近似还需要浓度与水项边界的局部前提；未写两酸Ka强弱次序/纯HA比较pH结论，不借正文超量算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0022",
+              "scope": "partial-answer",
+              "detail": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "pH≈5.00+log(.090/.110)=4.91285≈4.91",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不能对零/负储备取log",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "按1:1先扣A并加HA",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "按1:1先扣A并加HA",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "按1:1先扣A并加HA",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "极稀时电离/水项或活动度变更",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "极稀时电离/水项或活动度变更",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "须电离/水修正较小",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0024-APPLY-1",
+              "reason": "同样提示以未显著反应的投料量代平衡浓度需核电离小量；不展示sqrt(KaC)、x/C百分比或该酸数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同比例加水总酸单元n不变，浓度均降",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "稀释保总物质的量且浓度降低这一局部基础；未给定容公式/25mL或量具操作。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不是任何盐的pH或滴定所有终点",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0028-APPLY-2",
+              "reason": "明确不能把同伙伴pKa局部关系套到所有滴定终点，提示关联题条件核查；未展示等量点水解、突跃或具体指示剂范围。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A⁻+H₃O⁺→HA+H₂O",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "reason": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "本题一元酸单元总n=.200mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "reason": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "未知δ、当前V、Ka、水与所有离子",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "少量强酸由A⁻+H₃O⁺→HA+H₂O消耗",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "reason": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "pH≈4.91",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "超过储备先算余强酸",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "反应消耗储备→更新n",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "反应消耗储备→更新n",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "反应消耗储备→更新n",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "检查水/活动度/近零边界",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "检查水/活动度/近零边界",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "真实平衡Ka比式与用剩余n比的估算不同",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0024-APPLY-1",
+              "reason": "提示投料比替代平衡比有误差，属于近似前提局部接触；不声称已给纯弱酸x/C算法或数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "加水守总n但不保证pH不变",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-BASE-0011-APPLY-1",
+              "reason": "只提示稀释物质的量守恒，不含定容步骤与所需原液体积。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "HA+OH⁻→A⁻+H₂O",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "reason": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "未知V时不能证明任意稀释仍成立",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "本区仅明确未知V无法保证稀释近似成立，给pH近似还需要浓度与水项边界的局部前提；未写两酸Ka强弱次序/纯HA比较pH结论，不借正文超量算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0029-APPLY-1",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-PRIN-0028-APPLY-1",
+            "CHEM-PRIN-0024-APPLY-1",
+            "CHEM-PRIN-0025-APPLY-1",
+            "CHEM-PRIN-0026-APPLY-1",
+            "CHEM-PRIN-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0028",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0024-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0024",
+              "scope": "partial-answer",
+              "detail": "只给电离/水修正小的近似前提，非纯弱酸sqrt式或数值/1%判断。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0025",
+              "scope": "partial-answer",
+              "detail": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0022",
+              "scope": "partial-answer",
+              "detail": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "pH≈4.91",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "nA=.10−.010=.090mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "nA=.10−.010=.090mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "nA=.10−.010=.090mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "平衡电离/水修正较小",
+              "locator": "/examples/0/assumptions/1",
+              "question_id": "CHEM-PRIN-0024-APPLY-1",
+              "reason": "只给电离/水修正小的近似前提，非纯弱酸sqrt式或数值/1%判断。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A⁻+H₃O⁺→HA+H₂O",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "reason": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "结构单元总n=.200mol不变",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "reason": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "少量强酸按H当量计",
+              "locator": "/examples/0/assumptions/0",
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "reason": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0029-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-2",
+            "CHEM-PRIN-0024-APPLY-2",
+            "CHEM-PRIN-0021-APPLY-1",
+            "CHEM-PRIN-0029-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "本区在超容量后明确用Ka、水及完整物料/电荷重求H，给关联近似失效时改用完整平衡与水项的局部框架；本区未展示稀释后的具体过程，也未给6.98二次根或弱酸1/10、十倍、10%倍数检验。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0024",
+              "scope": "partial-answer",
+              "detail": "本区在超容量后明确用Ka、水及完整物料/电荷重求H，给关联近似失效时改用完整平衡与水项的局部框架；本区未展示稀释后的具体过程，也未给6.98二次根或弱酸1/10、十倍、10%倍数检验。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "partial-answer",
+              "detail": "本例直接用第一题加酸后的.090mol储备，局部接触第一题计量结果；本面板未给.110伙伴量比、log计算或4.91结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原缓冲投料比近似不能继续机械沿用",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "实际Ka、水、完整物料与电荷重求H",
+              "locator": "/examples/1/steps/5",
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "reason": "本区在超容量后明确用Ka、水及完整物料/电荷重求H，给关联近似失效时改用完整平衡与水项的局部框架；本区未展示稀释后的具体过程，也未给6.98二次根或弱酸1/10、十倍、10%倍数检验。"
+            },
+            {
+              "excerpt": "实际Ka、水、完整物料与电荷重求H",
+              "locator": "/examples/1/steps/5",
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "reason": "本区在超容量后明确用Ka、水及完整物料/电荷重求H，给关联近似失效时改用完整平衡与水项的局部框架；本区未展示稀释后的具体过程，也未给6.98二次根或弱酸1/10、十倍、10%倍数检验。"
+            },
+            {
+              "excerpt": "未给δ/V不编实际pH",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0029-APPLY-1",
+            "CHEM-PRIN-0029-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0023-APPLY-1",
+            "CHEM-PRIN-0028-APPLY-1",
+            "CHEM-PRIN-0023-APPLY-2",
+            "CHEM-PRIN-0024-APPLY-2",
+            "CHEM-PRIN-0025-APPLY-1",
+            "CHEM-PRIN-0026-APPLY-1",
+            "CHEM-PRIN-0021-APPLY-1",
+            "CHEM-PRIN-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0028",
+              "scope": "partial-answer",
+              "detail": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0023",
+              "scope": "partial-answer",
+              "detail": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0024",
+              "scope": "partial-answer",
+              "detail": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0025",
+              "scope": "partial-answer",
+              "detail": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0022",
+              "scope": "partial-answer",
+              "detail": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0029",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "5.00+log(.090/.110)=4.91285≈4.91",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先余量、再完整平衡",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量，再以合法近似用剩余量比",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量，再以合法近似用剩余量比",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量，再以合法近似用剩余量比",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同比例稀释不保极稀时真实pH不变",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同比例稀释不保极稀时真实pH不变",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A⁻+H₃O⁺→HA+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "reason": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同尺度：每400px示.100mol；总量.200",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "reason": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "δ/V未知不编pH",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "加入强酸 .010mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "reason": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "pH≈5+log(.090/.110)=4.91",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0029-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负储备不能log",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0029-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量后用合法近似比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量后用合法近似比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0023-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先扣当量后用合法近似比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0028-APPLY-1",
+              "reason": "展示一H当量中和后更新剩余物质的量这一局部计量步骤；本题为弱酸伙伴，不给关联强酸/强碱原数据、剩余浓度/pH或滴定酸分析浓度，不能据此宣称关联题完成。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "极稀同比例稀释不能保证真实pH不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0023-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "极稀同比例稀释不能保证真实pH不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0024-APPLY-2",
+              "reason": "明确稀释后电离/水项或近似边界需复核，形成关联题失效条件的局部提示；不含强酸二次根6.98，也不含弱酸1/10、十倍与10%检验的推导。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A⁻+H₃O⁺→HA+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0025-APPLY-1",
+              "reason": "弱酸/共轭碱之间质子转移与自由伙伴变化这一局部前提；不是关联题直接加乙酸的水解式/Qb左移或最终pH结论，不能跨用酸量条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "等尺度量条共.200mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0026-APPLY-1",
+              "reason": "展示HA/A两形态酸结构单元物料加总守恒这一实际局部方法；本区有另外强酸投入，不是只投入NaAc体系，未给Na=Ac+HA、电荷相减或OH=H+HA，不能借盐模型强移本式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "须当前V/弱酸/水重新平衡",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "本区在含共轭伙伴/过量酸的体系明确需组成/当前V和水等完整平衡才能求pH，Ka不能替代组成信息；不含两酸Ka强弱次序、纯HA比较pH或该原题两酸数值结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A⁻+H₃O⁺→HA+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0022-APPLY-2",
+              "reason": "同一当前区域有外加强酸质子及其向A转移，提示H来源含外加酸、不能把总H一概认成水所生的局部前提；不是HCl自由H.01案例，未给Kw除法/OH10⁻¹²或水自身H/OH贡献等式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0030": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0030-APPLY-1",
+            "CHEM-PRIN-0030-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-1",
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-PRIN-0026-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "提示混合前浓度须先转物质的量再除最终体积的局部步骤；未给强酸碱余量/0.050M。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "s=1.0×10⁻⁴mol L⁻¹",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有析出热力学趋势",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体活度取1",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体活度取1",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体活度取1",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体活度取1",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp=aA aB²",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "reason": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Qsp>Ksp意味着析出可降低自由离子商",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Qsp=Ksp是饱和组成",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先n=cV/最终V得到当前c",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "提示混合前浓度须先转物质的量再除最终体积的局部步骤；未给强酸碱余量/0.050M。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "cA=s、cB=2s",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "reason": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "s1.0×10⁻⁴M",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "仅析出趋势",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且达到平衡才以离子积=Ksp",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且达到平衡才以离子积=Ksp",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且达到平衡才以离子积=Ksp",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且达到平衡才以离子积=Ksp",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "解离式→幂次",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "reason": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q10⁻⁸>Ksp10⁻¹⁰，仅析出趋势",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且达到平衡才以离子积=Ksp",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "A=s/B=2s",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "reason": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0030-APPLY-1",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-1",
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-PRIN-0026-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "s=1.0×10⁻⁴mol L⁻¹",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进乘积",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进乘积",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进乘积",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进乘积",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp=s(2s)²=4s³",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "reason": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进乘积",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "cA=s、cB=2s",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "reason": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0030-APPLY-2",
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-BASE-0011-APPLY-2",
+            "CHEM-EXPT-0014-APPLY-2",
+            "CHEM-PRIN-0030-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0011",
+              "scope": "partial-answer",
+              "detail": "只给混合后浓度口径转换；不含酸碱1:1剩余计算或题给结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0014-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0014",
+              "scope": "partial-answer",
+              "detail": "明确出现沉淀本身不是纯净称量证据这一局部限制；未解释夹带可溶盐质量偏高或恒重不能去夹杂。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "本例明确对照第一题AB₂的2倍/平方计量，接触局部模型前提；未给立方根溶解度和原题完整数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "有沉淀析出的热力学趋势",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=100>1",
+              "locator": "/examples/1/steps/3",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "先n=cV/最终V",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0011-APPLY-2",
+              "reason": "只给混合后浓度口径转换；不含酸碱1:1剩余计算或题给结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不把初浑浊条件当去除达标或纯净称量证据",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-EXPT-0014-APPLY-2",
+              "reason": "明确出现沉淀本身不是纯净称量证据这一局部限制；未解释夹带可溶盐质量偏高或恒重不能去夹杂。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0030-APPLY-1",
+            "CHEM-PRIN-0030-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-1",
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-PRIN-0026-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "partial-answer",
+              "detail": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0026",
+              "scope": "partial-answer",
+              "detail": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "结论1｜s=1.0×10⁻⁴mol L⁻¹",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "结论2｜有析出热力学趋势",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "reason": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=100",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp≈(s/c°)(2s/c°)²",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每盐一A两B，cA=s、cB=2s",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "reason": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "s1.0×10⁻⁴M",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有析出热力学趋势",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "采用饱和固液模型",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "采用饱和固液模型",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "采用饱和固液模型",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "采用饱和固液模型",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "AB₂(s)⇌A²⁺+2B⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0012-APPLY-1",
+              "reason": "展示反应系数决定活动度/浓度幂次的局部规则；没有NH₃²/(N₂H₂³)完整关联表达，不把AB₂配比跨用气体式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=100",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "展示当前商与同方向常数比较及趋势边界这一方法；本区商是MX溶解离子积，不含AgCl/AgBr常数组合、Cl/Br商1000或双固相逆向的完整结论。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "采用饱和固液模型",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "给饱和固液共存时自由离子积等于Ksp这一局部步骤；AB₂幂次不等AgCl，不给该Ag浓度1.8×10⁻⁸。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每盐一A两B，A=s/B=2s",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0026-APPLY-2",
+              "reason": "实际由盐化学式计量联系每盐一A两B与物料浓度，形成带系数计量的局部方法接触；AB₂不是Na₂CO₃，未给钠/碳因子2及CO₃/HCO₃/H₂CO₃*三形态完整式，也不借别区补气相边界。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0032": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-STRC-0018-APPLY-1",
+            "CHEM-STRC-0018-APPLY-2",
+            "CHEM-PRIN-0030-APPLY-1",
+            "CHEM-PRIN-0030-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区仅给Ksp相除得K100的实际常数作比/组合线索，属于常数组合的局部提示；未在本区展开两半式相加消Ag或把溶解倒成沉淀的步骤，也未给原4×5=20或倒式再减半开方1/3。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区仅给Ksp相除得K100的实际常数作比/组合线索，属于常数组合的局部提示；未在本区展开两半式相加消Ag或把溶解倒成沉淀的步骤，也未给原4×5=20或倒式再减半开方1/3。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "partial-answer",
+              "detail": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "partial-answer",
+              "detail": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "1.8×10⁻⁸mol L⁻¹",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "净逆向AgBr(s)+Cl⁻→AgCl(s)+Br⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl(s)，溶解平衡仍有固体",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl(s)，溶解平衡仍有固体",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl(s)，溶解平衡仍有固体",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl(s)，溶解平衡仍有固体",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "K=Ksp(AgCl)/Ksp(AgBr)=100",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "K=Ksp(AgCl)/Ksp(AgBr)=100",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一Ag需二NH₃",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "reason": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "加酸使NH₃转为NH₄⁺",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "reason": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Qsp=Ksp成立",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=10>1",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "自由Ag1.8×10⁻⁸M",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "双固相模型才给净逆",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl固相共存且平衡",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl固相共存且平衡",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl固相共存且平衡",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl固相共存且平衡",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ksp相除K100",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "本区仅给Ksp相除得K100的实际常数作比/组合线索，属于常数组合的局部提示；未在本区展开两半式相加消Ag或把溶解倒成沉淀的步骤，也未给原4×5=20或倒式再减半开方1/3。"
+            },
+            {
+              "excerpt": "Ksp相除K100",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "本区仅给Ksp相除得K100的实际常数作比/组合线索，属于常数组合的局部提示；未在本区展开两半式相加消Ag或把溶解倒成沉淀的步骤，也未给原4×5=20或倒式再减半开方1/3。"
+            },
+            {
+              "excerpt": "一Ag两NH₃结合",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "reason": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "酸使NH₃转NH₄⁺可减少配体/配合物",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "reason": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "足量AgCl固相共存且平衡",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "当前Q1000",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0030-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "1.8×10⁻⁸mol L⁻¹",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且平衡",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且平衡",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且平衡",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "有固体且平衡",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "[Ag⁺][Cl⁻]=Ksp",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-PRIN-0030-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "净逆向",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "K=Ksp1/Ksp2=100",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "K=Ksp1/Ksp2=100",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=10>1",
+              "locator": "/examples/1/steps/4",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0032-APPLY-1",
+            "CHEM-PRIN-0032-APPLY-2",
+            "CHEM-PRIN-0012-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-PRIN-0019-APPLY-1",
+            "CHEM-PRIN-0019-APPLY-2",
+            "CHEM-STRC-0018-APPLY-1",
+            "CHEM-STRC-0018-APPLY-2",
+            "CHEM-PRIN-0030-APPLY-1",
+            "CHEM-PRIN-0030-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0012",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0019",
+              "scope": "partial-answer",
+              "detail": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "partial-answer",
+              "detail": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0018",
+              "scope": "partial-answer",
+              "detail": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0030",
+              "scope": "partial-answer",
+              "detail": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0032",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "结论1｜自由Ag≈1.8×10⁻⁸M",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "此模型净逆",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进式",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进式",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进式",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "纯固体不进式",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "相加溶解/沉淀：K=Ksp₁/Ksp₂=100",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "相加溶解/沉淀：K=Ksp₁/Ksp₂=100",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一Ag + 两NH₃配体",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "reason": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "酸把NH₃转NH₄⁺，配合物可减少",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "reason": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "平衡：自由Ag×Cl=Ksp",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K=10>1",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "自由Ag1.8×10⁻⁸M",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0032-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "相边界内净逆",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0032-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "饱和平衡仍固相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0012-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "饱和平衡仍固相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "饱和平衡仍固相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "饱和平衡仍固相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "reason": "展示纯固相共存、达平衡及离子积关系的必要条件/局部基础，不能因任意加固体就改常数，也不能把初析出当达标；未给CaCO₃分压、铁/镁OH幂次数值、最低pH或选择窗口交集。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "溶解与沉淀相加消Ag",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0019-APPLY-1",
+              "reason": "总反应由两式相加并消中间Ag，对应一个溶解Ksp与逆沉淀常数相乘，明确不是相加常数；不含原4×5=20数字。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "溶解与沉淀相加消Ag",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0019-APPLY-2",
+              "reason": "把溶解逆写成沉淀使该Ksp在组合式分母，形成倒式取倒数的局部方法；未展示全部系数减半开方规则或原1/3结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一Ag两NH₃结合",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0018-APPLY-1",
+              "reason": "明确一Ag结合两NH₃计量，已给关联题关键1:2比例；不把理论结合量当充分投料，本区未直接给.010→.020mol算式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "酸使NH₃转NH₄⁺可减少配合物",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0018-APPLY-2",
+              "reason": "给出酸消耗游离NH₃为NH₄⁺、配体/配合物可能减少的关键机理及Ksp边界，属于关联答案接触。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ag×Cl=Ksp",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0030-APPLY-1",
+              "reason": "同温饱和条件自由离子积与物料配比相联系这一局部基础；本区是AgCl1:1非AB₂，未给AB₂的4s³或溶解度数值。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q/K10>1",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0030-APPLY-2",
+              "reason": "给出当前商与常数同方向比较来判趋势的方法；本区是两固相转化Q/K而非MX离子积，不给该题10⁻⁸/Ksp10⁻¹⁰及100倍。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0033": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0033-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "H₂氧化两电子为等电子合并的局部起点；本区伙伴为Ag⁺，不含碱性氧还原、水与OH⁻相消或H₂/O₂总式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。 本区直接给本原题Zn.10mol/100%效率对应电子.20mol与Cu.10mol两项数值答案，已经接触完整原题数值结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Pt侧可为放电负极",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子不穿盐桥",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负极发生氧化、正极发生还原",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂→2H⁺+2e⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂→2H⁺+2e⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "H₂氧化两电子为等电子合并的局部起点；本区伙伴为Ag⁺，不含碱性氧还原、水与OH⁻相消或H₂/O₂总式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "相加Zn+Cu²⁺→Zn²⁺+Cu",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "相加Zn+Cu²⁺→Zn²⁺+Cu",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阳极总是氧化、阴极总是还原",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阳极总是氧化、阴极总是还原",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阳极总是氧化、阴极总是还原",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区明确阳极氧化/阴极还原、电解池外源驱动时正负对应不能照搬的角色前提；仅此局部接触，未给Cu阳极替换产物、Li脱嵌充电逆式或铁外接电源负端保护的结论，其他区不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区直接给本原题Zn.10mol/100%效率对应电子.20mol与Cu.10mol两项数值答案，已经接触完整原题数值结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Pt不被净消耗不妨碍其界面H₂被氧化",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子.20mol、Cu.10mol",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区给Zn.10mol对应电子.20mol/Cu.10mol的局部数量结果，形成二电子计量换算的示范接触；未在本区展开通用n(e)=zn推导，亦未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联实际系数与条件需另核。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "盐桥阴离子补Zn侧、阳离子补Cu侧",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "外路电子Zn→Cu",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "其界面H₂被氧化",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "转移电子.20mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "/examples/0/steps/4",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "盐桥中阴/阳离子迁移维持近电中性",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn为放电氧化负极",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0033-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "展示把伙伴倍乘令电子相消的实际方法，但用Ag⁺伙伴；未给碱性O₂半式或净水系数。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "惰性Pt可以承载H₂",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂→2H⁺+2e⁻",
+              "locator": "/examples/1/steps/3",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "倍乘二后与H₂半反应电子相消",
+              "locator": "/examples/1/steps/4",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "展示把伙伴倍乘令电子相消的实际方法，但用Ag⁺伙伴；未给碱性O₂半式或净水系数。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "倍乘二后与H₂半反应电子相消",
+              "locator": "/examples/1/steps/4",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "倍乘二后与H₂半反应电子相消",
+              "locator": "/examples/1/steps/4",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0033-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "只给Ag还原倍乘后与H₂酸性式等电子相加方法；不含O₂/碱性物种/净水。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 具体展示酸性H₂/Ag两式等电子合并；目标O₂碱性搭配需重新配介质和约水，未给目标总式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "结论1｜电子.20mol，Cu.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可以；判据是氧化过程",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e⁻)=2×.10=.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "盐桥：离子",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负极：Zn→Zn²⁺+2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂→2H⁺+2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两倍后电子相消",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "只给Ag还原倍乘后与H₂酸性式等电子相加方法；不含O₂/碱性物种/净水。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两倍后电子相消",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两倍后电子相消",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "结论2：可以",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "同一当前区域同时有Ag⁺+e⁻→Ag、Cu²⁺+2e⁻→Cu和同电子量/.20e→.10Cu，已经给Ag/Cu1:2关键计量关系，可由候选.20molAg直接组合得到.10molCu，属于较强答案接触；不是仅主题或泛电子守恒，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同电子量2×.10=.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "实际展示每反应单位电子系数乘物质的量、再由同电子量除另一系数的算法；Zn/Cu数值含Cu²⁺二电子及.20→.10这一局部对应。未给Mn五电子/NO三电子、甲醇六电子/O₂四电子、Cl₂半式、I t/F/80%效率或mAh质量换算，关联异价态/条件需另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子而非电子跨桥",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "明确溶液以离子迁移维持近中性、阳离子补入消耗正离子的还原侧这一局部电荷补偿原则；未给水还原OH生成、Na选择膜或.20mol迁移数值，KNO₃桥不可充当该膜条件。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn外路电子箭头到Cu",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "已展示Zn氧化与经金属外路把电子送到还原侧的关键局部机制；此装置对极为Cu，不直接给铁获保护的结论，不跨用电解液或把阴极叫正在氧化。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂→2H⁺+2e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "给H₂氧化和氧化放电子的局部前提；除other仅明确H₂氧化外，其他区给酸性H₂两电子式。未给碱性两侧加OH⁻/合水的最终式，不能混用介质。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2Ag⁺→2H⁺+2Ag",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "具体展示酸性H₂/Ag两式等电子合并；目标O₂碱性搭配需重新配介质和约水，未给目标总式。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2Ag⁺→2H⁺+2Ag",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2Ag⁺→2H⁺+2Ag",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "展示两半式等电子合并/相消并核原子电荷的实际局部方法；本区以Zn/Cu或H₂/Ag为例，没有MnO₄/Fe/电荷+17、Cl₂歧化或碱性OH补项完整式，other区无合并法不借补。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0034": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。 本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "2H₂+O₂→2H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧都加2OH⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧都加2OH⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧都加2OH⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "氧还原一O₂局部生成4OH⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "总式2H₂+O₂→2H₂O",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加OH⁻才转碱性",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加OH⁻才转碱性",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加OH⁻才转碱性",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给H₂氧化终式产物侧2e⁻，只提示一个反应单位的电子系数和方向；本区没有价态差乘原子数的展开，也没有Zn/Mn/Cu/NO原关联物质的量或电子/产物数值，需针对实际反应另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负极消耗/正极生成会有局部梯度",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边都加2OH⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边都加2OH⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边都加2OH⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "转移2e⁻",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "转移2e⁻",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "转移2e⁻",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本例第一步直接重复第一题完整碱性氢氧化半反应，实际已接触原题1完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "2H₂+O₂→2H₂O",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "半反应保留电极界面物种",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "core-answer",
+              "detail": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "结论1｜H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "结论2｜净式2H₂+O₂→2H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧各加2OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧各加2OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧各加2OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂氧化转移2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "还原：O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "还原侧生成OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "终式H₂+2OH⁻→2H₂O+2e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "净式2H₂+O₂→2H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给该原题关键步骤或结论，展开后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加2OH⁻并合水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加2OH⁻并合水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两侧加2OH⁻并合水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "实际展示价态电子/酸性中间记账转碱性时两边补OH⁻合水及守恒检查的方法；未给MnO₄⁻/Fe系数+17、Cl₂歧化具体式或甲醇碳酸根的8OH⁻/6e⁻终式，不能只删除H⁺。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂放2e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂放2e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "一H₂放2e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "展示元素价态差乘原子数得到电子系数这一局部方法，实际对象H₂并非Zn/Mn/Cu/NO；没有原关联物质的量或电子/产物数值，需针对实际价态另算。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "氧还原O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "已给氧气每O₂接受4电子的关键伙伴系数及两式等电子合并；未给甲醇C−2到+4的六电子、.10→.60或O₂.15mol结果。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "还原侧产OH⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "给还原侧可局部生成OH⁻并需传质/迁移这一局部过程；本区是O₂还原而非水还原，未给Na选择膜、Na迁移.20mol或生成H₂.10mol，不把OH⁻补给箭头当该膜实际迁移物种。 仅按本区实际内容，不借他区补全，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,933 @@
+{
+  "author_head": "3ce169b6f9cbcc4faa05009cf3cd8c6fcbda46b8",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": []
+  },
+  "lessons": {
+    "CHEM-STRC-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0003-APPLY-2",
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：同轨配对限制供判断泡利；不提供2p⁴未成对结果或2p²基态结论。 partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：同轨配对限制供判断泡利；不提供2p⁴未成对结果或2p²基态结论。 partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "s、p、d、f分别有1、3、5、7个轨道。乘每轨道至多2电子，容量分别为2、6、10、14；p亚层三个轨道总容量6，不是单个p轨道容量6。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "locator": "/concepts/5/body",
+              "excerpt": "基态K为[Ar]4s¹，3p已满而3d空着。此时前三层电子数2、8、8，第四层1。不能因第三层还可容纳d电子，就要求钾先填满第三层。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "每框至多两箭且方向相反",
+              "reason": "partial-answer：同轨配对限制供判断泡利；不提供2p⁴未成对结果或2p²基态结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/concepts/2/body",
+              "excerpt": "每框至多两箭且方向相反",
+              "reason": "partial-answer：同轨配对限制供判断泡利；不提供2p⁴未成对结果或2p²基态结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "p:3轨道/6电子；一轨道最多2。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "n4容量32；K=[Ar]4s¹是实际占据反例。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "一轨道最多2",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/recap/0",
+              "excerpt": "一轨道最多2",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "3个轨道，至多6电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/examples/0/steps/2",
+              "excerpt": "每个轨道可占至多2个自旋相反电子",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/examples/0/steps/2",
+              "excerpt": "每个轨道可占至多2个自旋相反电子",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "32电子；基态K的3d为空、4s有1电子，不按层容量依次填满。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0003-APPLY-2",
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "至多6电子",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "n4最大32",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "↑↓",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "↑↓",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：3个轨道，最多6个电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：32电子；不意味着钾必须先填满前三层。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "每个轨道可占至多2个自旋相反电子",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "每个轨道可占至多2个自旋相反电子",
+              "reason": "partial-answer：区域展示单轨占据限制或相反自旋配对示意，可辅助泡利核查；未给本跨课题完整未成对/基态判断。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2",
+            "CHEM-STRC-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：明确p轨道数，尚不单独展示总容量6。 partial-answer：说明不存在第四个p轨道，接触容量题的轨道计数线索。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "前三个电子形成[↑][↑][↑]，第四个必须与一个反向配对，得到[↑↓][↑][↑]。此图4电子，其中2个未成对。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "[↑↓][ ][ ]没有违反泡利，但相同能量轨道尚空着便配对，不是常见基态洪特分布。基态示意为[↑][↑][ ]。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/concepts/0/body",
+              "excerpt": "同一p亚层有三个轨道",
+              "reason": "partial-answer：明确p轨道数，尚不单独展示总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "2p⁴有2未成对；2p²先配对允许但非基态。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "2p⁴有2未成对；2p²先配对允许但非基态。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/pitfalls/1",
+              "excerpt": "4个p轨道",
+              "reason": "partial-answer：说明不存在第四个p轨道，接触容量题的轨道计数线索。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：实际给出p亚层3轨道，未独立给总容量6。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "2个未成对电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/examples/0/steps/0",
+              "excerpt": "p轨道数固定为3",
+              "reason": "partial-answer：实际给出p亚层3轨道，未独立给总容量6。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不违反泡利；不符合常见基态洪特分布。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2",
+            "CHEM-STRC-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出p轨道数3。 partial-answer：实际给出p亚层3轨道，未独立给总容量6。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "有2个未成对电子",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "候选不违反泡利",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "固定三个简并轨道",
+              "reason": "partial-answer：给出p轨道数3。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：2个未成对电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：不违反泡利，却不是该组态常见基态排布。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "p轨道数固定为3",
+              "reason": "partial-answer：实际给出p亚层3轨道，未独立给总容量6。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0005": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0005-APPLY-2",
+            "CHEM-STRC-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "partial-answer",
+              "detail": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "Fe失两个4s电子成为[Ar]3d⁶的Fe²⁺，再失一个3d电子成为[Ar]3d⁵的Fe³⁺。剩18+5=23，与26−3一致。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "locator": "/concepts/5/body",
+              "excerpt": "Cu⁺先失4s¹，保留3d¹⁰；Cu²⁺再失一个d电子变为3d⁹。分别总数28、27，加失去的1、2电子均回到29。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "18+5=23",
+              "reason": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "Fe³⁺d⁵/23电子；Cu⁺d¹⁰、Cu²⁺d⁹。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "locator": "/recap/0",
+              "excerpt": "Fe³⁺d⁵/23电子；Cu⁺d¹⁰、Cu²⁺d⁹。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "23电子",
+              "reason": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "partial-answer",
+              "detail": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "Fe³⁺=[Ar]3d⁵，共23电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "23电子",
+              "reason": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "Cu⁺的d电子10，Cu²⁺的d电子9。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0005-APPLY-2",
+            "CHEM-STRC-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "partial-answer",
+              "detail": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "总电子数18+5=23",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "d电子10与9",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "总电子数18+5=23",
+              "reason": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：[Ar]3d⁵，23电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：依次10与9；不能把Cu²⁺误当仍保留4s电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "剩余18+5=23",
+              "reason": "partial-answer：直接给出Fe³⁺电子23，仅覆盖该核素题电子子问；未给质量数56或中子30，不能标完整核心答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0006-APPLY-1",
+            "CHEM-STRC-0006-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "保留h=6.63×10⁻³⁴ J·s、c=3.00×10⁸ m·s⁻¹；500nm在本题采用5.00×10⁻⁷m近似。E=3.978×10⁻¹⁹J≈3.98×10⁻¹⁹J。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "同取单光子，E400/E800=800/400=2。波形振幅不用于这个比值，不能从短波长推出整束光总能量一定大。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "500nm约3.98×10⁻¹⁹J；400/800能量比2。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "500nm约3.98×10⁻¹⁹J；400/800能量比2。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "约3.98×10⁻¹⁹J/光子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0006-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "400nm单光子能量是800nm的2倍。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0006-APPLY-1",
+            "CHEM-STRC-0006-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0006",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "3.98×10⁻¹⁹J",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "2倍",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "E≈3.98×10⁻¹⁹J；J·s×m·s⁻¹/m=J。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0006-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：2倍；不由此判断整束光的总能量或亮度。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0007-APPLY-1",
+            "CHEM-STRC-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "1s²2s²2p⁶3s²3p⁵总电子数2+2+6+2+5=17，中性意味着Z=17，即Cl。价层3s²3p⁵共7电子。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "He为1s²，第一层仅有1s且已满，属于第一周期18族稀有气体。不能因为外层有2电子就放进2族。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "Cl：17/第三周期/17族；He：首层满/18族。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "Cl：17/第三周期/17族；He：首层满/18族。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "Z=17，第三周期17族，氯。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不能；He在第一周期18族稀有气体。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0007-APPLY-1",
+            "CHEM-STRC-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "core-answer",
+              "detail": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "第三周期17族",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "He：第一周期18族",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：Z17，第三周期17族（卤素）；不能把7价电子写成7族。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：不能归碱土；He是稀有气体。",
+              "reason": "本区域直接展示本题解题依据或结论，应记为答案接触，不据此提升独立掌握。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

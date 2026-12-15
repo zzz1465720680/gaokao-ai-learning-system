@@ -1,0 +1,3167 @@
+{
+  "author_head": "2937c7d9dea71c2b9aec509649dbe2476cf409fc",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback; core/partial labels are specific to each actually displayed region. No frozen question corrections. The authored frozen-project-model limits are additionally rendered under concept scope; limits contain no additional answer.",
+  "lessons": {
+    "CHEM-PRIN-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-PRIN-0006-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0011-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0018-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0011",
+              "scope": "partial-answer",
+              "detail": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "v(N₂)=0.010",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "所以第二项更快",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0006-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "cᵢ=nᵢ/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "excerpt": "不约束初始/剩余浓度比",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "不约束初始/剩余浓度比",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "v(NH₃)/2",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "reason": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "excerpt": "不自动等于实验速率方程指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "不自动等于实验速率方程指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "不证明平衡已达",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "excerpt": "温度/浓度等条件也须可比",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "excerpt": "不证明平衡已达",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "excerpt": "不约束初始/剩余浓度比",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "excerpt": "不证明平衡已达",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "excerpt": "不证明平衡已达",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            },
+            {
+              "excerpt": "cᵢ=nᵢ/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            },
+            {
+              "excerpt": "vN₂0.010",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "第二项0.0030每s",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0006-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "净变化不冒充正逆分速率",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "reason": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "excerpt": "宏观系数不自动给实验级数",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "宏观系数不自动给实验级数",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "源题未给瞬时/终产量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "excerpt": "源题未给瞬时/终产量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "excerpt": "源题未给瞬时/终产量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "excerpt": "源题未给瞬时/终产量",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0011-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0018-APPLY-1",
+            "CHEM-PRIN-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0011",
+              "scope": "partial-answer",
+              "detail": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "v(N₂)=0.010",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "Δc=Δn/V",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "excerpt": "按1:3:2同段计量",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "按1:3:2同段计量",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "0.030/3=0.020/2",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "reason": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "excerpt": "不是速率方程指数",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "不是速率方程指数",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "按1:3:2同段计量",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "excerpt": "固定V下Δc=Δn/V",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0006-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "第二项更快",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0006-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率或平衡判据",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "excerpt": "不据未控制温度/浓度等变量归因",
+              "locator": "/examples/1/assumptions/0",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率或平衡判据",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率或平衡判据",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率或平衡判据",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-PRIN-0006-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0011-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0018-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0011",
+              "scope": "partial-answer",
+              "detail": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "N₂0.010，H₂0.030，NH₃0.020",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "第二项更快：0.0030每s",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0006-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "固定V：Δc=Δn/V",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "excerpt": "先算变化，再按系数归一",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "先算变化，再按系数归一",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "除系数r=0.010",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "reason": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "excerpt": "不是实验级数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "不是实验级数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "速率不替最终产量、转化率或平衡判据",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "excerpt": "另核温度/浓度/催化等可比条件",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "excerpt": "速率不替最终产量、转化率或平衡判据",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "excerpt": "先算变化，再按系数归一",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "excerpt": "速率不替最终产量、转化率或平衡判据",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "excerpt": "速率不替最终产量、转化率或平衡判据",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            },
+            {
+              "excerpt": "固定V：Δc=Δn/V",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            },
+            {
+              "excerpt": "vN₂0.010、vH₂0.030",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "第二项更快",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0006-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "固定V下Δc=Δn/V",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "实际固定体积下浓度是量/体积及浓度变化单位的局部前提；未给硫酸钠、mL→L、Na两倍或0.80目标结果。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际系数约束同反应变化量而非初始/剩余比的局部计量前提；未比较目标题投料/系数或求限量、产水/剩氧、A/B的完整数值。"
+            },
+            {
+              "excerpt": "除1/3/2系数统一r0.010",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0011-APPLY-2",
+              "reason": "实际同氨总式NH₃除2/N₂除1统一口径是该平衡题关键归一方法；本题值是同段净变化，不提供目标分向0.20/0.10或直接平衡结论，须确认方向。"
+            },
+            {
+              "excerpt": "计量比不是实验级数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "计量比不是实验级数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际宏观计量速率比不同于实验级数的局部边界；没有目标幂律指数m2/n0、A半/B三或1/4结果。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率/平衡判据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际平均速率与最终产量/平衡不等同的局部前提；未给目标高低温短时实验、热效应或验证两组平衡平台的完整判断。"
+            },
+            {
+              "excerpt": "解释原因需另核温度/浓度/催化等条件可比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际比较差异原因需控制/核温度浓度等可比条件的局部方法；未给目标两催化剂同时升温/增浓的具体混杂情境及完整对照方案。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率/平衡判据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部速率不替最终量/平衡，不给催化同K、同初始约束或目标两体系最终浓度完整论证。"
+            },
+            {
+              "excerpt": "系数管变化量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "局部同反应变化量计量与初始/剩余区分，未给N₂O₄/NO₂路线、解离度.50或摩尔分数。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率/平衡判据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部平均速率不替终产量/平衡，不提供标准G°/Q-K、催化或瞬间完成完整推断。"
+            },
+            {
+              "excerpt": "速率不替最终产量/转化率/平衡判据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速率不替最终量边界，不含CaCO₃界面/足酸/1:1净计量或完整初期粉末答案。"
+            },
+            {
+              "excerpt": "Δc=Δn/V",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部恒容浓度/物种量口径，没有Ar加总压或原分压不变/速率不变的关键完整推理。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0007-APPLY-1",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-PRIN-0018-APPLY-2",
+            "CHEM-PRIN-0018-APPLY-1",
+            "CHEM-PRIN-0011-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-FLOW-0002-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。；局部浓度不变的条件提示，本区没有c=n/V公式/目标Na₂SO₄两Na因子或.80数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。；局部分压对象前提：总压不能替原物种分压；本区未给yi p总或重新计算yi，也未给目标活度K=4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "仅concepts给摩尔分数定义nᵢ/Σn，未给N₂O₄解离计量或1/3、2/3。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0011",
+              "scope": "partial-answer",
+              "detail": "局部否定仅总压判断平衡，未用H₂/I₂/HI等总系数净0完整解释该题。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "core-answer",
+              "detail": "概念区说明短时间产物差异不独证平衡移动或吸放热，须独立确认平衡这一完整判断方法；不声称已判定目标两组实际达到平衡。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区给可比条件/指标与同时改变温度、浓度会混杂的完整控制变量方法，覆盖原问；不需复写原实验物质名，也不称已验证该实验数据。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区明确重复不能代替可比的无添加物/背景对照，覆盖原问的实验设计关键缺口；不声称凭重复次数已证明催化身份。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "本概念区明给Ea>0的近似Arrhenius条件与升温k增大，覆盖目标只问变化方向的原问；不需要虚构未知Ea/T倍率，不把表观Ea等同任意焓势垒。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "局部速率不独立证明回收率/经济最优的条件界限；未给原铜铁浸出数字、污染负荷或完整比较列表。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "总压加倍不意味着反应物分压或速率加倍",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "最终理论气量相同",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "浓度cᵢ=nᵢ/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "excerpt": "pᵢ=yᵢp总",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "reason": "关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。"
+            },
+            {
+              "excerpt": "yᵢ=nᵢ/Σn",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0018-APPLY-1",
+              "reason": "仅concepts给摩尔分数定义nᵢ/Σn，未给N₂O₄解离计量或1/3、2/3。"
+            },
+            {
+              "excerpt": "不能只用总压稳定判断化学平衡",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "reason": "局部否定仅总压判断平衡，未用H₂/I₂/HI等总系数净0完整解释该题。"
+            },
+            {
+              "excerpt": "短时间产物多仍需独立判据确认是否达到平衡",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。"
+            },
+            {
+              "excerpt": "同时改变温度和浓度会混杂，三次重复不能替无添加物对照",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "给控制变量/混杂与重复不替对照的关键原则；未改原过氧化氢题境，也不声称本图是真实该实验。"
+            },
+            {
+              "excerpt": "同时改变温度和浓度会混杂，三次重复不能替无添加物对照",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "给控制变量/混杂与重复不替对照的关键原则；未改原过氧化氢题境，也不声称本图是真实该实验。"
+            },
+            {
+              "excerpt": "净计量系数决定变化量比例而非实验浓度指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "excerpt": "净计量系数决定变化量比例而非实验浓度指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "excerpt": "n最终理论CO₂=n初CaCO₃",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "n最终理论CO₂=n初CaCO₃",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "速率快不自动表示平衡右移或最终产物更多",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "excerpt": "Ea>0的近似Arrhenius模型升温使k增大",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "关键Ea>0近似Arrhenius升温使k增大方向，未给完整指数/对数比关系或实际倍率。"
+            },
+            {
+              "excerpt": "不独立证明回收率或经济最优",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-FLOW-0002-APPLY-2",
+              "reason": "局部速率不独立证明回收率/经济最优的条件界限；未给原铜铁浸出数字、污染负荷或完整比较列表。"
+            },
+            {
+              "excerpt": "速率快不自动表示平衡右移或最终产物更多",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            },
+            {
+              "excerpt": "浓度cᵢ=nᵢ/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            },
+            {
+              "excerpt": "原cᵢ/pᵢ不变",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "粉末通常初期更快，最终理论CO₂相同",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "原cᵢ/pᵢ不变",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "局部浓度不变的条件提示，本区没有c=n/V公式/目标Na₂SO₄两Na因子或.80数值。"
+            },
+            {
+              "excerpt": "总压不是各物种分压",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "reason": "局部分压对象前提：总压不能替原物种分压；本区未给yi p总或重新计算yi，也未给目标活度K=4。"
+            },
+            {
+              "excerpt": "总压不变也不独立证明平衡",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "reason": "局部否定仅总压判断平衡，未用H₂/I₂/HI等总系数净0完整解释该题。"
+            },
+            {
+              "excerpt": "短时间多产物不能独立判吸放热",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。"
+            },
+            {
+              "excerpt": "重复不能替背景对照",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "给控制变量/混杂与重复不替对照的关键原则；未改原过氧化氢题境，也不声称本图是真实该实验。"
+            },
+            {
+              "excerpt": "重复不能替背景对照",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "给控制变量/混杂与重复不替对照的关键原则；未改原过氧化氢题境，也不声称本图是真实该实验。"
+            },
+            {
+              "excerpt": "计量系数≠实验指数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "excerpt": "计量系数≠实验指数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部界限：计量不等浓度指数，须实验模型；未给m2/n0或1/4，未实际求目标幂律。"
+            },
+            {
+              "excerpt": "相同；面积/润湿与传质不是总质量",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "相同；面积/润湿与传质不是总质量",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终产量",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终产量",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0007-APPLY-1",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-PRIN-0018-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "本例给原物种分压pᵢ=nᵢRT/V和浓度对象及恒T/V加Ar前提，但本例未写yᵢ·p总；也没有目标解离组成和无量纲K构造，故只记局部前提。原理由/定位另存保留。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "题给模型中不变",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "cᵢ=nᵢ/V",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "excerpt": "不替代原物种分压",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "reason": "局部分压对象前提：总压不能替原物种分压；本区未给yi p总或重新计算yi，也未给目标活度K=4。"
+            },
+            {
+              "excerpt": "cᵢ=nᵢ/V",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "局部未完成时须核时间与实际终点，不含短时平衡/吸放热关键判断或两温组平台验证。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "最终理论CO₂相同",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "未完全",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "局部未完成时须核时间与实际终点，不含短时平衡/吸放热关键判断或两温组平台验证。"
+            },
+            {
+              "excerpt": "接触与观测条件相同",
+              "locator": "/examples/1/assumptions/0",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "接触与观测条件相同",
+              "locator": "/examples/1/assumptions/0",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "每mol CaCO₃生成1mol CO₂",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "每mol CaCO₃生成1mol CO₂",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "初期通常更快；完全反应的最终理论CO₂相同",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "excerpt": "初期通常更快；完全反应的最终理论CO₂相同",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0007-APPLY-1",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-PRIN-0018-APPLY-2",
+            "CHEM-PRIN-0011-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。；局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0018",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。；关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0011",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部总压不能替组分分压；本SVG未明说稳定总压不足判平衡，未给H₂/I₂/HI总系数净0完整机制。；局部否定仅总压判断平衡，未用H₂/I₂/HI等总系数净0完整解释该题。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。；关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区给可比条件/指标与同时改变温度、浓度会混杂的完整控制变量方法，覆盖原问；不需复写原实验物质名，也不称已验证该实验数据。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。；局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。；局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。；局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。；局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "速率不因该操作改变",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "最终理论气量相同",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "cR=nR/V未变",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "excerpt": "pi=yi p总",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。"
+            },
+            {
+              "excerpt": "宏观总压不能替分压",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部总压不能替组分分压；本SVG未明说稳定总压不足判平衡，未给H₂/I₂/HI总系数净0完整机制。"
+            },
+            {
+              "excerpt": "短时多产物不判吸放热",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。"
+            },
+            {
+              "excerpt": "同时改变量会混杂",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "同时改变量会混杂",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "完成时nCO₂=n初CaCO₃",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "完成时nCO₂=n初CaCO₃",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            },
+            {
+              "excerpt": "cR=nR/V未变",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            },
+            {
+              "excerpt": "题给模型速率不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "最终理论气量相同",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "cR=nR/V不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "局部先修只给c=n/V对象/公式，未算目标Na₂SO₄的两Na因子或0.80结果。"
+            },
+            {
+              "excerpt": "pi=yi p总",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0018-APPLY-2",
+              "reason": "关键分压前提pi=yi p总及重新取组成，未代目标解离分数/3p°，未给活度K=4。"
+            },
+            {
+              "excerpt": "也不独立判平衡",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0011-APPLY-1",
+              "reason": "局部否定仅总压判断平衡，未用H₂/I₂/HI等总系数净0完整解释该题。"
+            },
+            {
+              "excerpt": "短时多产物不判吸放热",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键区分快慢与最终平衡，短时差异不足判吸放热；未验证目标两温组平台/常数或具体反应。"
+            },
+            {
+              "excerpt": "同时改变量混杂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "同时改变量混杂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比条件/混杂的控制前提，本区不含重复不替对照，也未给原H₂O₂实验各变量/背景对照完整判断。"
+            },
+            {
+              "excerpt": "完全时nCO₂=n初CaCO₃",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "完全时nCO₂=n初CaCO₃",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部同量/完成量按净计量且限量另核，未给目标H₂/O₂或A/B投料、剩余与数值。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部初期快慢不等最终量/平衡；本区不提供催化同K和目标同初始两体系充分平衡完整论证。"
+            },
+            {
+              "excerpt": "快慢≠平衡方向/最终量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初期快慢与最终量/平衡分开，不给标准G°/当前Q-K或完整瞬间完成结论。"
+            },
+            {
+              "excerpt": "cR=nR/V不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部恒容浓度与物种量关系，无20s/.40、三物种平均速率或按系数求r完整值。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-EXPT-0022-APPLY-1",
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-EXPT-0022-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0022",
+              "scope": "core-answer",
+              "detail": "实际给净物料/消耗、添加物前后形态或再生、可比对照与持续作用的完整催化身份证据链；这里只说明应核证据，未认定真实物质已是催化剂。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "本区实际给各步实际起点到本步过渡态量局部势垒的完整算法，足以应用目标两步能级，不需抄60/70；不是认定最高绝对峰或完整宏观控速。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。；局部固定端点焓与改路径区分；本other没有每步从本步起点量势垒或目标数字，不能称完整势垒算法。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "core-answer",
+              "detail": "概念区说明短时间产物差异不独证平衡移动或吸放热，须独立确认平衡这一完整判断方法；不声称已判定目标两组实际达到平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区明确重复不能代替可比的无添加物/背景对照，覆盖原问的实验设计关键缺口；不声称凭重复次数已证明催化身份。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0022-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0022",
+              "scope": "partial-answer",
+              "detail": "局部阴性检测须可靠体系，未给阳性样品/检测限实证或完整原离子题回答。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "目标浓度相同",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "不能据此排除催化剂",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "核全物料与净消耗、添加物前后化学形态及再生证据、可比背景对照和持续作用",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "关键证据链全物料/净消耗、形态/再生、对照持续作用均给；自编循环非目标原实验，不能用更快独证。"
+            },
+            {
+              "excerpt": "活化势垒看各步起点到过渡态",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "活化势垒看各步起点到过渡态",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "需要延时/独立判据确认各组平衡",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时/平衡判别原则与独立确认，未给两温组真实平台或由K/T判焓。"
+            },
+            {
+              "excerpt": "宏观总式的系数不决定实验幂律指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "excerpt": "宏观总式的系数不决定实验幂律指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "excerpt": "重复不能替背景对照",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部重复不替背景对照原则，未说原三次一致设计细节。"
+            },
+            {
+              "excerpt": "阴性检测需可靠检测体系",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0022-APPLY-2",
+              "reason": "局部阴性检测须可靠体系，未给阳性样品/检测限实证或完整原离子题回答。"
+            },
+            {
+              "excerpt": "可比背景对照",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "excerpt": "不表示全耗尽",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "不表示全耗尽",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "达到它的时间可以不同",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "达到它的时间可以不同",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "目标浓度相同、时间可不同",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "某步被消耗不能排除催化",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "须净物料/形态再生、对照与持续作用",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "关键证据链全物料/净消耗、形态/再生、对照持续作用均给；自编循环非目标原实验，不能用更快独证。"
+            },
+            {
+              "excerpt": "改路径不改固定端点ΔH",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "局部固定端点焓与改路径区分；本other没有每步从本步起点量势垒或目标数字，不能称完整势垒算法。"
+            },
+            {
+              "excerpt": "改路径不改固定端点ΔH",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "局部固定端点焓与改路径区分；本other没有每步从本步起点量势垒或目标数字，不能称完整势垒算法。"
+            },
+            {
+              "excerpt": "短时产量不能独立判吸放热",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时/平衡判别原则与独立确认，未给两温组真实平台或由K/T判焓。"
+            },
+            {
+              "excerpt": "宏观系数≠实验级数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "excerpt": "宏观系数≠实验级数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部计量系数不自动决定实验幂律，不给该题m2/n0/1/4或初速表。"
+            },
+            {
+              "excerpt": "对照与持续作用",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "excerpt": "对照与持续作用",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            },
+            {
+              "excerpt": "不保证立即/完全",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "不保证立即/完全",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "催化加快不保证立即/完全",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "催化加快不保证立即/完全",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "该区域仅给快慢/短时与平衡或吸放热须区分的局部边界，没有展示延时或独立确认目标两组达到平衡的完整方法；不沿用概念区较强理由。作者原理由/定位另存保留。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "浓度相同",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "未达平衡的短时点不可充当终点",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时/平衡判别原则与独立确认，未给两温组真实平台或由K/T判焓。"
+            },
+            {
+              "excerpt": "不代表瞬间完成",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "不代表瞬间完成",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-EXPT-0022-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0022",
+              "scope": "core-answer",
+              "detail": "实际给净物料/消耗、添加物前后形态或再生、可比对照与持续作用的完整催化身份证据链；这里只说明应核证据，未认定真实物质已是催化剂。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能据此排除",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "全物料、前后形态/再生、可比对照和持续作用",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "关键证据链全物料/净消耗、形态/再生、对照持续作用均给；自编循环非目标原实验，不能用更快独证。"
+            },
+            {
+              "excerpt": "可比对照和持续作用",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "excerpt": "可比对照和持续作用",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-EXPT-0022-APPLY-1",
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0022",
+              "scope": "core-answer",
+              "detail": "实际给净物料/消耗、添加物前后形态或再生、可比对照与持续作用的完整催化身份证据链；这里只说明应核证据，未认定真实物质已是催化剂。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "core-answer",
+              "detail": "本区实际给各步实际起点到本步过渡态量局部势垒的完整算法，足以应用目标两步能级，不需抄60/70；不是认定最高绝对峰或完整宏观控速。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。；局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "该区域仅给快慢/短时与平衡或吸放热须区分的局部边界，没有展示延时或独立确认目标两组达到平衡的完整方法；不沿用概念区较强理由。作者原理由/定位另存保留。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。；局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。；局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "目标浓度相同",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "某步消耗不排除催化",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "实际SVG #stage-conclusion-2 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "查全物料/形态再生、可比对照、持续作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；关键证据链全物料/净消耗、形态/再生、对照持续作用均给；自编循环非目标原实验，不能用更快独证。"
+            },
+            {
+              "excerpt": "每步势垒从该步起点量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "每步势垒从该步起点量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "短时差异不足判平衡移动/吸放热",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；关键短时/平衡判别原则与独立确认，未给两温组真实平台或由K/T判焓。"
+            },
+            {
+              "excerpt": "可比对照",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "excerpt": "可比对照",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            },
+            {
+              "excerpt": "不是全耗尽或瞬间完成",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "不是全耗尽或瞬间完成",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "到达时间可不同",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "到达时间可不同",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "目标浓度相同",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "不能直接排除",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "全物料/前后形态再生、可比对照和持续作用",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "关键证据链全物料/净消耗、形态/再生、对照持续作用均给；自编循环非目标原实验，不能用更快独证。"
+            },
+            {
+              "excerpt": "每步势垒从该步起点量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "每步势垒从该步起点量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "局部每步势垒从本步起点量，端点焓与势垒分开；未给目标60/70或80/−20/100与真实模型数字。"
+            },
+            {
+              "excerpt": "短时差异不足判平衡移动/吸放热",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时/平衡判别原则与独立确认，未给两温组真实平台或由K/T判焓。"
+            },
+            {
+              "excerpt": "可比对照和持续作用",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比背景对照是身份判别的必要方法，不含目标温度/浓度同时变的具体混杂或真实实验。"
+            },
+            {
+              "excerpt": "可比对照和持续作用",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比背景对照的必要前提；本区没有重复不替对照或原三次一致细节。"
+            },
+            {
+              "excerpt": "不是全耗尽或瞬间完成",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "不是全耗尽或瞬间完成",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部平衡不保证全耗尽/完全的边界；目标题另给完全或不可逆计量，不能套本处平衡替原解，未给目标投料/限量/产水剩氧/A-B数字。"
+            },
+            {
+              "excerpt": "到达时间可不同",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            },
+            {
+              "excerpt": "到达时间可不同",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部速度/到达时间与最终平衡/完成分开；不提供目标CaCO₃/酸计量或G°/当前Q-K判断，既不当真实目标反应也不补定量速度。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0009": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-PRIN-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "局部浓度公式/对象先修，不算Na₂SO₄每式两Na或0.80。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区给可比条件/指标与同时改变温度、浓度会混杂的完整控制变量方法，覆盖原问；不需复写原实验物质名，也不称已验证该实验数据。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区明确重复不能代替可比的无添加物/背景对照，覆盖原问的实验设计关键缺口；不声称凭重复次数已证明催化身份。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "partial-answer",
+              "detail": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。；局部快慢不替最终平衡；本other未给短时判断吸放热或两组平台验证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "关键同T固定总反应催化不改K；未核原同初始约束两体系目标浓度或副反应/吸附条件完整论证。；局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部幂律拟合不证明转化完全；目标题另给完全/不可逆，不能借本处推翻其原计量，不给目标初始/限量数字。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部幂律拟合不证明转化完全；目标题另给完全/不可逆，不能借本处推翻其原计量，不给目标初始/限量数字。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "m=2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "1/4=0.25",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "c=n/V",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "局部浓度公式/对象先修，不算Na₂SO₄每式两Na或0.80。"
+            },
+            {
+              "excerpt": "同时改温度/浓度不能唯一归因，重复不能替可比对照",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "同时改温度/浓度不能唯一归因，重复不能替可比对照",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "不能所有k都写s⁻¹",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "excerpt": "短时速率/产物更多不独立判最终平衡或吸放热",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。"
+            },
+            {
+              "excerpt": "不改变同T固定总反应K",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "关键同T固定总反应催化不改K；未核原同初始约束两体系目标浓度或副反应/吸附条件完整论证。"
+            },
+            {
+              "excerpt": "转化完全",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部幂律拟合不证明转化完全；目标题另给完全/不可逆，不能借本处推翻其原计量，不给目标初始/限量数字。"
+            },
+            {
+              "excerpt": "转化完全",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部幂律拟合不证明转化完全；目标题另给完全/不可逆，不能借本处推翻其原计量，不给目标初始/限量数字。"
+            },
+            {
+              "excerpt": "短时速率/产物更多不独立判最终平衡或吸放热",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "excerpt": "宏观计量系数只给变化量比",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            },
+            {
+              "excerpt": "不由A+B总浓度大小判断",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            },
+            {
+              "excerpt": "得m2",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "v×1/4",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "同时改变量混杂，重复不替对照",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "同时改变量混杂，重复不替对照",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "k随温度/路径可变",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "excerpt": "快慢不替最终平衡",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "局部快慢不替最终平衡；本other未给短时判断吸放热或两组平台验证。"
+            },
+            {
+              "excerpt": "快慢不替最终平衡",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。"
+            },
+            {
+              "excerpt": "快慢不替最终平衡",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "excerpt": "宏观系数≠实验指数",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比单浓度对照前提，没有重复不替对照或原H₂O₂两变量混杂的完整判断。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "partial-answer",
+              "detail": "局部可比单浓度对照前提，没有重复不替对照或原H₂O₂两变量混杂的完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "m=2，n=0",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "可比单浓度对照",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部可比单浓度对照前提，没有重复不替对照或原H₂O₂两变量混杂的完整判断。"
+            },
+            {
+              "excerpt": "可比单浓度对照",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部可比单浓度对照前提，没有重复不替对照或原H₂O₂两变量混杂的完整判断。"
+            },
+            {
+              "excerpt": "不由宏观配平系数求指数",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0007-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "partial-answer",
+              "detail": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原1/4",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "若改T/催化路径不能直接用同k",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "excerpt": "总浓度是否增加不是本模型速度的判断依据",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            }
+          ],
+          "integration_added_reason_locators": [
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "scope": "core-answer",
+              "locator": "/examples/1/steps/1",
+              "excerpt": "v新/v原=(1/2)^2×3^0=1/4。",
+              "supporting_locators": [
+                "/examples/1/steps/0",
+                "/examples/1/assumptions/0",
+                "/examples/1/checks/0"
+              ],
+              "reason": "同例先指定A倍率1/2、B倍率3，再明确其指数2/0，并说明沿第1题模型，直接给出第一原题所求m=2,n=0；原作者未登记此跨例同课接触，接入层补充而不改作者原件。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-EXPT-0021-APPLY-1",
+            "CHEM-EXPT-0021-APPLY-2",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-PRIN-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区给可比条件/指标与同时改变温度、浓度会混杂的完整控制变量方法，覆盖原问；不需复写原实验物质名，也不称已验证该实验数据。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0021",
+              "scope": "core-answer",
+              "detail": "本区明确重复不能代替可比的无添加物/背景对照，覆盖原问的实验设计关键缺口；不声称凭重复次数已证明催化身份。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0010",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-conclusion-2 的可见文字；局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。；局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。；局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。；局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。；局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-1 的可见文字；局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。；局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0007",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-conclusion-2 的可见文字；局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。；局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "m=2",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "v新/v原=1/4",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "同时改T和浓度会混杂，重复不替对照",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "同时改T和浓度会混杂，重复不替对照",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "k温度/催化路径变化另核",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "实际SVG #stage-conclusion-2 的可见文字；局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "excerpt": "短时快不判吸放热",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。"
+            },
+            {
+              "excerpt": "模型不独证机理/平衡",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。"
+            },
+            {
+              "excerpt": "模型不独证机理/平衡",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "excerpt": "宏观系数不是实验指数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            },
+            {
+              "excerpt": "不按总浓度判快慢",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "实际SVG #stage-conclusion-2 的可见文字；局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            },
+            {
+              "excerpt": "得m2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "v新/v原=.25",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "同时改T/浓度混杂、重复不替对照",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-1",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "同时改T/浓度混杂、重复不替对照",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0021-APPLY-2",
+              "reason": "局部控制变量/混杂与重复不替对照的关键原则；未给原H₂O₂两催化剂实证或原实验方案。"
+            },
+            {
+              "excerpt": "换T/催化/定义需重核k",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "局部k依温度与模型条件，不给Ea>0的指数符号推理或温度倍率。"
+            },
+            {
+              "excerpt": "短时快不判吸放热",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "局部短时速率不替最终平衡/吸放热，未核目标两温组平台/常数。"
+            },
+            {
+              "excerpt": "模型不独证机理/平衡",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部模型/快慢不能独证最终平衡，本区未给催化同K、同初始约束最终浓度的完整回答。"
+            },
+            {
+              "excerpt": "模型不独证机理/平衡",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部初速与平衡/热力学边界分开，不给目标标准G°、当前活度Q/K或完整瞬间完成判断。"
+            },
+            {
+              "excerpt": "宏观系数不是实验指数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观变化量比与实验指数不同，无20s/.40或三物种平均计算/量值。"
+            },
+            {
+              "excerpt": "不用浓度总和",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0007-APPLY-1",
+              "reason": "局部逐物种浓度与速率模型判断、总浓度非充分依据；没有Ar分压不变和本题速率不变结论。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0010": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0008-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1",
+            "CHEM-EXPT-0022-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "core-answer",
+              "detail": "本区给每个方向用本步实际起点到共同峰顶的差值方法，可覆盖目标逆向势垒；不声称本区打印目标80/−20/100整套数值，也不混同表观Arrhenius参数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "关键催化不改同T固定总反应K/端点ΔH与时间/平衡分开；未给原两体系同初始约束/副反应吸附全部条件。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "core-answer",
+              "detail": "概念区明确催化剂可先消耗后再生、全程净相消并与中间体顺序区分，覆盖不能凭某一步出现就排除的原问；尚不是完整实际催化身份实验链。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "core-answer",
+              "detail": "概念区说明短时间产物差异不独证平衡移动或吸放热，须独立确认平衡这一完整判断方法；不声称已判定目标两组实际达到平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0022",
+              "scope": "partial-answer",
+              "detail": "局部全过程催化再生与净消去/角色，不含更快产气目标实验的形态、对照、持续作用完整证据链。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "第2正向势垒30−(−40)=70",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "k增大",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "60−(−40)=100",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "关键同一共同峰正/逆势垒各自从起点相减，附本自编给图逆100/50但非目标80/−20/100整题数据；未改原题模型。"
+            },
+            {
+              "excerpt": "催化剂可先消耗后再生",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "关键催化不改同T固定总反应K/端点ΔH与时间/平衡分开；未给原两体系同初始约束/副反应吸附全部条件。"
+            },
+            {
+              "excerpt": "催化剂可先消耗后再生",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "局部催化同T固定总反应K/端点不变、再生/中间体顺序，未完整核原两体系物料约束或具体全循环。"
+            },
+            {
+              "excerpt": "宏观系数不自动决定实验浓度指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "宏观系数不自动决定实验浓度指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "短时高温产物多不独立判吸放热",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时高温产物多不能独立判断吸放热，需独立平衡判据；未读目标实测平台或K/T数据。"
+            },
+            {
+              "excerpt": "而非所有真实观测速率/选择性或平衡产量的保证",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "excerpt": "宏观系数不自动决定实验浓度指数",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            },
+            {
+              "excerpt": "催化剂可先消耗后再生",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "局部全过程催化再生与净消去/角色，不含更快产气目标实验的形态、对照、持续作用完整证据链。"
+            },
+            {
+              "excerpt": "局部势垒60和70",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "升温使k增大",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "每步从自己的起点量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "局部每步从自己的起点量，未给逆向100/50或目标80/−20/100完整数值。"
+            },
+            {
+              "excerpt": "催化剂先用后再生",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-PRIN-0008-APPLY-2",
+              "reason": "局部催化先用后再生与中间体先生成后消耗的顺序；本other没有同K/端点前提，也未核具体全循环。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "短时产物多不判吸放热",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时高温产物多不能独立判断吸放热，需独立平衡判据；未读目标实测平台或K/T数据。"
+            },
+            {
+              "excerpt": "短时产物多不判吸放热",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "/pitfalls/4",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            },
+            {
+              "excerpt": "催化剂先用后再生",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-EXPT-0022-APPLY-1",
+              "reason": "局部全过程催化再生与净消去/角色，不含更快产气目标实验的形态、对照、持续作用完整证据链。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "core-answer",
+              "detail": "本区给每个方向用本步实际起点到共同峰顶的差值方法，可覆盖目标逆向势垒；不声称本区打印目标80/−20/100整套数值，也不混同表观Arrhenius参数。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "第2步70",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "每个方向用本步实际起点",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "关键各方向从本步实际起点取能级差；本examples未给附逆100/50，未算目标80/−20/100。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "局部升温动力学k不替热效应或平衡产量；本区未给短时高温产物数据、独立平衡判据或两组平台验证。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "升温使k增大",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "不据k上升判平衡产量或吸放热",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "局部升温动力学k不替热效应或平衡产量；本区未给短时高温产物数据、独立平衡判据或两组平台验证。"
+            },
+            {
+              "excerpt": "不据k上升判平衡产量或吸放热",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。"
+            },
+            {
+              "excerpt": "不据k上升判平衡产量或吸放热",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0010-APPLY-1",
+            "CHEM-PRIN-0010-APPLY-2",
+            "CHEM-PRIN-0003-APPLY-2",
+            "CHEM-PRIN-0009-APPLY-1",
+            "CHEM-PRIN-0009-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0008-APPLY-1",
+            "CHEM-PRIN-0005-APPLY-2",
+            "CHEM-PRIN-0006-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0003",
+              "scope": "core-answer",
+              "detail": "本区给每个方向用本步实际起点到共同峰顶的差值方法，可覆盖目标逆向势垒；不声称本区打印目标80/−20/100整套数值，也不混同表观Arrhenius参数。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0009",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "该区域仅给快慢/短时与平衡或吸放热须区分的局部边界，没有展示延时或独立确认目标两组达到平衡的完整方法；不沿用概念区较强理由。作者原理由/定位另存保留。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0008",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。；局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0005",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。；局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0006",
+              "scope": "partial-answer",
+              "detail": "实际SVG #stage-analysis-2 的可见文字；局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。；局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "第2步30−(−40)=70",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "实际SVG #stage-analysis-1 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "k增大",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "同图附核逆向100/50",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "实际SVG #stage-conclusion-1 的可见文字；关键同一共同峰正/逆势垒各自从起点相减，附本自编给图逆100/50但非目标80/−20/100整题数据；未改原题模型。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "短时多产物不独立判吸放热",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；关键短时高温产物多不能独立判断吸放热，需独立平衡判据；未读目标实测平台或K/T数据。"
+            },
+            {
+              "excerpt": "时间快≠平衡产量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。"
+            },
+            {
+              "excerpt": "时间快≠平衡产量",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "excerpt": "宏观系数不等实验指数",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "实际SVG #stage-analysis-2 的可见文字；局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            },
+            {
+              "excerpt": "第2从I−40到30为70",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0010-APPLY-1",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "k增大",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0010-APPLY-2",
+              "reason": "本区实际给本课原题的关键推理或完整数值/判断；展开后已接触，不据此认定陌生独立能力。"
+            },
+            {
+              "excerpt": "同峰附核逆向100/50",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0003-APPLY-2",
+              "reason": "关键同一共同峰正/逆势垒各自从起点相减，附本自编给图逆100/50但非目标80/−20/100整题数据；未改原题模型。"
+            },
+            {
+              "excerpt": "宏观系数不等指数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-1",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "宏观系数不等指数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0009-APPLY-2",
+              "reason": "局部宏观系数不等实验幂律，未给目标m2/n0/1/4。"
+            },
+            {
+              "excerpt": "短时多产物不判吸放热",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "reason": "关键短时高温产物多不能独立判断吸放热，需独立平衡判据；未读目标实测平台或K/T数据。"
+            },
+            {
+              "excerpt": "快慢不替平衡产量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0008-APPLY-1",
+              "reason": "局部k/快慢不替平衡产量；未给催化同K、同初始物料/副反应与吸附排除的完整条件结论，不恢复other区不存在的K说法。"
+            },
+            {
+              "excerpt": "快慢不替平衡产量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0005-APPLY-2",
+              "reason": "局部动力学k/快慢与最终平衡或热效应分开，未给标准G°负、当前Q/K及即时完成完整判断。"
+            },
+            {
+              "excerpt": "宏观系数不等指数",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0006-APPLY-1",
+              "reason": "局部宏观计量系数不等实验指数的口径区分，不给20s/.40或平均三速率。"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "integration_decisions": {
+    "core_answer_policy": "Complete actual target methods count as core without repeating its numbers or experiment name. Missing reverse-direction equilibrium, composition/K construction, identity evidence or another required step remains partial.",
+    "core_regions": [
+      {
+        "knowledge_id": "CHEM-PRIN-0007",
+        "question_id": "CHEM-EXPT-0021-APPLY-1",
+        "regions": [
+          "concept",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0007",
+        "question_id": "CHEM-EXPT-0021-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0007",
+        "question_id": "CHEM-PRIN-0015-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0007",
+        "question_id": "CHEM-PRIN-0010-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0008",
+        "question_id": "CHEM-EXPT-0022-APPLY-1",
+        "regions": [
+          "concept",
+          "example1",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0008",
+        "question_id": "CHEM-EXPT-0021-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0008",
+        "question_id": "CHEM-PRIN-0010-APPLY-1",
+        "regions": [
+          "concept",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0008",
+        "question_id": "CHEM-PRIN-0015-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0009",
+        "question_id": "CHEM-EXPT-0021-APPLY-1",
+        "regions": [
+          "concept",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0009",
+        "question_id": "CHEM-EXPT-0021-APPLY-2",
+        "regions": [
+          "concept",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0010",
+        "question_id": "CHEM-PRIN-0003-APPLY-2",
+        "regions": [
+          "concept",
+          "example0",
+          "diagram"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0010",
+        "question_id": "CHEM-PRIN-0008-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0010",
+        "question_id": "CHEM-PRIN-0015-APPLY-2",
+        "regions": [
+          "concept"
+        ]
+      }
+    ],
+    "source_reason_caveats": [
+      "PRIN8 example0/diagram and PRIN10 diagram do not show the concept-only independent-equilibrium-confirmation method; effective details stay partial.",
+      "PRIN7 example0 supplies component-pressure objects, not an unshown mole-fraction formula or targetK construction.",
+      "PRIN8 other_text alone gives only endpoint cues; its combined concept panel includes the substantive local-barrier algorithm."
+    ],
+    "source_limits_visibility": "Exact original model/experimental-rate/catalyst/mechanism and official-scope limits render under concept scope; no new answer contact.",
+    "additional_same_lesson_contact": "PRIN9 example1 directly displays the APPLY-1 answers m=2,n=0 through its labelled(1/2)^2*3^0 formula. Added one own-question contact with separate integration locators; no cross-knowledge edge or source edits."
+  }
+}

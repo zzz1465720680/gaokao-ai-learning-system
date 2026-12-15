@@ -1,0 +1,134 @@
+{
+  "id": "LLM-L02",
+  "course_id": "llm-from-scratch",
+  "order": 2,
+  "part_id": "part-1",
+  "part_title": "第一篇 · 筑基：语言如何进入芯片",
+  "title": "分词器与词嵌入：把人类文字拆成乐高并送进语义星空",
+  "subtitle": "从 Byte-level BPE 子词切分、strawberry 数错字母之谜到高维 Embedding 向量空间",
+  "estimated_minutes": 15,
+  "tags": ["Tokenizer", "BPE字节对编码", "词表权衡", "数字切分", "Embedding语义空间"],
+  "lead": "上一课建好了人类文明图书馆，但显卡芯片既不认识汉字“春天”，也看不懂英文“apple”——在硅片电路眼里，世界只有 0 和 1 组成的数字串。人类写了五千年的文字，究竟如何化作计算机能顺畅吞咽的数字？本课带你认识守在大模型门口的“翻译官兼切菜师傅”分词器（Tokenizer）：看清按单字母切为何算力暴涨、按整词切为何词表爆炸与新词丢失，理解 Byte-level BPE 如何从 256 个底层字节像拼乐高一样迭代合并出语言积木与词表权衡；顺藤摸瓜解开中文为何有时“费 Token”、早期模型为何数不清 strawberry 有几个 r、多位数为何算不对账三大悬案，最后把球衣号码般的整数送进几千维的 Embedding 语义星空。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、大门口的切菜师傅：按字母太碎，按整词直接爆炸",
+      "paragraphs": [
+        "你可以把分词器（Tokenizer）想象成一位常年坐在大模型大门口的“翻译官”兼“切菜师傅”。无论你输入的问题是一句随口问候，还是一篇几万字的学术报告，大模型自己其实连一个汉字、一个英文字母都不直接看。所有的文本必须先交给大门前的分词器，由它一刀一刀切成一个个大小趁手的小碎片，给每个碎片贴上一枚整数编号，再送进神经网络的大脑里。模型思考推演完毕后，吐出来的同样是一串冰冷的数字编号，再由分词器对照词典逐一翻译回人类能读懂的文字。这些被切出来的语言小碎片，就是大名鼎鼎的 Token。",
+        "听到这里你可能会好奇：把文字切碎能有多难呢？直觉上不就只有两种最干脆的切法吗？第一种是按最小的书写单位切，英文按 26 个字母切，中文按单个汉字切；第二种是按完整的词语切，英文直接按空格把每个单词切开，中文按词典里的词汇切开。听起来各有各的道理，可一旦真的放到神经网络里跑起来，这两条看似笔直的大路全都会狠狠撞墙。",
+        "先看第一种“按单字母切”。这样做的好处是词表极小——几十个英文字母加上标点符号就齐活了。但代价却惨重到令人窒息：一句话被切得实在太碎了。比如英文单词“unbelievable”，原本表达“难以置信”这一个完整概念，一刀下去变成了 12 个彼此毫无关联的孤立字母。模型想读懂一句话，得先把几十上百个字母拼起来猜测每个词的意思，好比让你把一篇文言文拆成偏旁部首再反推文意。更致命的是，一段几百字的文章拆成单个字母后会瞬间膨胀成几千个单位，而大模型核心注意力机制的计算量会随着序列长度呈平方级暴涨，记忆窗口转眼就被挤爆，推理慢得根本没法用。",
+        "那反过来选第二种“按完整单词切”呢？看起来语义是完整了，词表体积却会直接爆炸。在英文里，同一个词根能衍生出无数种时态、单复数和前后缀——比如 play、played、playing、player、replay。如果每一个形态都要占用一个独立编号，再加上全世界的人名、地名、化学药名、前沿专业术语、天天冒头的网络新梗，甚至人类打字时不小心按错的错别字，整张词表轻轻松松就会飙升到几百万个条目。词表太庞大不仅占内存，更会让模型每吐出一个字时都不得不在几百万个候选项里做概率选择题，算力根本扛不住。最致命的一击在于：只要你随手输入一个词表里恰好没收录的新词，比如某个昨天刚火的网络热词或你自己编的用户名，模型当场就懵了，只能无奈地把它替换成一个代表“未知”的特殊符号（`<UNK>`），原本的关键信息就这样彻底丢失。"
+      ],
+      "table": {
+        "title": "三种文本切分策略的工程对比",
+        "headers": ["切分策略", "词表规模", "序列长度与算力开销", "生僻词 / 新词（OOV）", "工程评价与实际命运"],
+        "rows": [
+          ["按单字符 / 单字切分", "极小（数十至数千）", "序列极长，注意力计算呈平方级暴涨", "基本不丢失，但语义极度碎裂", "只用于极早期的教学小实验，大语言模型中难以承受算力代价"],
+          ["按完整词切分", "爆炸级（数百万以上）", "序列很短，但输出层大矩阵算力崩溃", "未收录词直接变成 <UNK> 丢失", "早期统计机器翻译常用，现代大模型因 OOV 与词表膨胀已淘汰"],
+          ["Subword 子词切分（BPE）", "适中（约 5 万至 15 万）", "高频整词占 1 块，序列长度与算力完美平衡", "最差退回 256 基础字节，零信息丢失", "现代大语言模型事实标准，兼顾压缩率、泛化与跨语言统一"]
+        ]
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、BPE 乐高工坊：从 256 个底层字节到万千积木的词表权衡",
+      "paragraphs": [
+        "为了走出“切太碎算不动、切太整装不下”的两难困局，计算机科学家想出了一个极其优雅的折中方案，叫“子词切分（Subword Tokenization）”。而在所有子词切分算法里，如今几乎一统大模型江湖的经典方法，名叫 BPE——全称 Byte-Pair Encoding（字节对编码）。如果用最朴素的生活画面来形容，BPE 的运行逻辑特别像咱们小时候玩的乐高积木，又或者像古时候印刷厂里的活字排版。",
+        "假设我们要从零开始打造一套全新的 Byte-level BPE 分词器。一开始，工程师手里根本没有什么大词典，只有计算机世界最底层的积木——256 个基础字节（Byte）。无论是中文的唐诗宋词、英文的十四行诗、生僻的甲骨文字形，还是聊天时随手发的表情符号 Emoji，在计算机底层归根结底全都是由这 256 种最小字节排列组合而成的。以 256 个字节作为保底积木，等于彻底消灭了“不认识的新词”这个历史难题：哪怕遇到天底下最冷僻的符号，大不了拆回到最底层的几个字节，也总能原封不动地装进机器里，一个比特都不会丢。",
+        "备好这 256 块元祖积木之后，算法就把一大堆预训练语料摊开在桌面上，开始不知疲倦地做统计：在这片浩瀚的文字海洋里，哪两个相邻的符号挨在一起出现的次数最多？比如在海量英文语料里，算法很快就会发现字母 `t` 和 `h` 天天黏在一起，出现频率高得离谱。于是算法立刻拍板：别分开存了！把 `t` 和 `h` 永久粘合成一块新积木 `th`，发给它一个第 257 号的新编号，放进词表里。接着带着新积木再扫一遍语料，它又发现 `th` 和 `e` 依然高频成双成对，于是毫不犹豫地再次合并成一块更大的积木 `the`，发一个新编号。",
+        "就这么一轮一轮地“统计高频邻对—合并成新积木—再统计—再合并”。像 `the`、`apple`、`人工智能`、`深度学习` 这种天天结伴出场的常见表达，很快就被粘成了一整块大积木，只占短短 1 个 Token；而那些极少露面的长单词——比如某个晦涩的有机化学名词，或者你随手打错的英文拼写——因为出场次数太少，没资格独占一整块大积木，就会在分词时自动退化成几个常见词根、前缀、后缀的组合拼装。甚至模型还能顺便看出 `un-believ-able` 里包含着表示否定的前缀 `un` 与词根 `believ`，无师自通地学会构词法。",
+        "那么，算法什么时候才停手呢？工程师会提前设定一个目标词表大小（Vocab Size）。早期 GPT-2 的词表只有 5 万个左右，后来到了 GPT-4 以及当今的 Llama、Qwen、DeepSeek 等主流大模型，词表普遍扩展到了 10 万、12 万甚至 15 万个。这里其实藏着一道非常精细的工程权衡：词表越大，压缩率越高，同一篇文章切出来的 Token 数越少，模型能一口气读下的信息越多、生成也越省钱；但词表绝不能无止境地放大到一百万，因为在神经网络的入口词嵌入层和出口预测投影层，各挂着一张形状为 $V \\times d$ 的庞大权重矩阵（$V$ 是词表大小，$d$ 是隐藏层维度）。词表从 5 万翻倍到 15 万，光这头尾两张表就会多吞掉数亿甚至十多亿参数，最后一步计算每个词的概率分布时开销也会线性暴涨。10 万到 15 万，正是压缩效率与计算开销反复博弈后找到的工程甜蜜点。"
+      ],
+      "diagram": {
+        "id": "diag-l02-1",
+        "title": "三种切分对比、BPE 迭代合并与 strawberry 悬案现场",
+        "caption": "上方对比三种切分方案的得失；左下展示 BPE 如何从 256 个基础字节逐轮合并出常见词块；右下揭晓为何模型眼中的 strawberry 并非 10 个独立字母。",
+        "svg": "<svg viewBox='0 0 760 260' xmlns='http://www.w3.org/2000/svg'><rect x='14' y='12' width='232' height='106' rx='9' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='130' y='34' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>1. 按单字符切分</text><text x='130' y='58' text-anchor='middle' font-size='11' fill='var(--ec-muted)'>u | n | b | e | l | i | e | ... (12块)</text><rect x='28' y='74' width='204' height='30' rx='6' fill='var(--ec-rose)' fill-opacity='0.12' stroke='var(--ec-rose)' stroke-width='0.9'/><text x='130' y='93' text-anchor='middle' font-size='10.5' fill='var(--ec-rose)'>词表极小 · 序列过长算力平方暴涨</text><rect x='264' y='12' width='232' height='106' rx='9' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='380' y='34' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>2. 按完整词切分</text><text x='380' y='58' text-anchor='middle' font-size='11' fill='var(--ec-muted)'>play / played / playing / &lt;UNK&gt;</text><rect x='278' y='74' width='204' height='30' rx='6' fill='var(--ec-rose)' fill-opacity='0.12' stroke='var(--ec-rose)' stroke-width='0.9'/><text x='380' y='93' text-anchor='middle' font-size='10.5' fill='var(--ec-rose)'>词表百万爆炸 · 遇新词直接丢失</text><rect x='514' y='12' width='232' height='106' rx='9' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1.6'/><text x='630' y='34' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>3. BPE 子词切分 (主流)</text><text x='630' y='58' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>un + believ + able (3块积木)</text><rect x='528' y='74' width='204' height='30' rx='6' fill='var(--ec-accent)' fill-opacity='0.13' stroke='var(--ec-accent)' stroke-width='0.9'/><text x='630' y='93' text-anchor='middle' font-size='10.5' fill='var(--ec-accent)'>词表 10~15万 · 零未知词高压缩</text><rect x='14' y='132' width='386' height='116' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='207' y='154' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>BPE 字节对迭代合并工坊</text><rect x='26' y='168' width='102' height='66' rx='7' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.1'/><text x='77' y='193' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-ink)'>256 基础字节</text><text x='77' y='215' text-anchor='middle' font-size='10.5' fill='var(--ec-muted)'>t , h , e , ...</text><line x1='132' y1='201' x2='150' y2='201' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='148,196 156,201 148,206' fill='var(--ec-muted)'/><rect x='158' y='168' width='104' height='66' rx='7' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.1'/><text x='210' y='193' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-gold)'>高频合并 #1</text><text x='210' y='215' text-anchor='middle' font-size='10.5' fill='var(--ec-ink)'>t + h → [th]</text><line x1='266' y1='201' x2='284' y2='201' stroke='var(--ec-accent)' stroke-width='1.8'/><polygon points='282,196 290,201 282,206' fill='var(--ec-accent)'/><rect x='292' y='168' width='96' height='66' rx='7' fill='var(--ec-accent)' fill-opacity='0.14' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='340' y='193' text-anchor='middle' font-size='11' font-weight='bold' fill='var(--ec-accent)'>高频合并 #2</text><text x='340' y='215' text-anchor='middle' font-size='10.5' fill='var(--ec-ink)'>th + e → [the]</text><rect x='414' y='132' width='332' height='116' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='580' y='154' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>悬案：为何数不清 strawberry 的 r？</text><text x='580' y='175' text-anchor='middle' font-size='11' fill='var(--ec-muted)'>strawberry → 模型只看见 3 个编号，不见 10 个字母</text><rect x='432' y='188' width='86' height='48' rx='7' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='475' y='208' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>[str]</text><text x='475' y='226' text-anchor='middle' font-size='10' fill='var(--ec-gold)'>ID: 496</text><rect x='532' y='188' width='80' height='48' rx='7' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='572' y='208' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>[aw]</text><text x='572' y='226' text-anchor='middle' font-size='10' fill='var(--ec-gold)'>ID: 675</text><rect x='626' y='188' width='102' height='48' rx='7' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='677' y='208' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>[berry]</text><text x='677' y='226' text-anchor='middle' font-size='10' fill='var(--ec-gold)'>ID: 15717</text></svg>"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、分词器制造的三个“都市传说”：中文耗费、草莓数字母与数字割裂",
+      "paragraphs": [
+        "理解了 BPE 怎么按语料频率“抢坑位”，许多困扰用户多年的大模型“怪现象”瞬间就迎刃而解了。",
+        "第一个广为流传的现象是：为什么早期很多国外大模型处理中文比处理英文更“费 Token”？同一句意思，英文可能只花 10 个 Token 就说完了，换成中文却要吃掉 20 个甚至更多 Token。秘密全在刚才讲的 BPE 训练语料配比里。如果在训练分词器词表的阶段，工程师喂进去的语料 90% 以上都是英文，中文占比微乎其微，那么有限的 10 万个词表坑位就会被英文高频词、英文前缀后缀抢占一空。轮到中文出场时，不仅常用的双字词、四字成语没能入选，甚至连许多稍偏僻一点的单个汉字都没挤进词表，被迫退回底层 UTF-8 编码——一个汉字拆成 2 到 3 个字节 Token 来凑数！而针对中文做过深度优化的国产大模型与新一代多语言模型，在训练分词器时给足了高质量中文语料，把常见单字与高频双字词整整齐齐编进了词表，中文压缩率立刻大幅跃升：既替用户省了计费账单，也让同样的上下文窗口里能塞进将近多一倍的中文资料。",
+        "第二个流传甚广的趣闻更让人忍俊不禁：为什么曾经有一批相当聪明的大模型，连“strawberry（草莓）这个英文单词里有几个字母 r”都会信誓旦旦地数错，硬说只有 2 个？其实很大一部分“锅”，就在站在大门口的分词器身上。在人类的视觉里，strawberry 清清楚楚是由十个字母逐一拼成的；但在大模型接手的瞬间，分词器一刀切下去，它可能被切成了 `str`、`aw`、`berry` 三块大积木，送到大脑里的干脆就是 `[496, 675, 15717]` 这三个整数编号。模型压根没有用眼睛“直接看到”那十个独立字母，它只能靠在预训练里背诵的模糊关联，去强行回忆“496 号积木对应哪几个字母、15717 号积木里藏着几个 r”，一旦注意力稍有飘忽，数岔了也就毫不意外。",
+        "第三个同样源于切分方式的经典痛点，发生在数学计算上——“数字切分难题”。你有没有想过，为什么早年的大模型能写高难度哲学论文，却常常在多位数加减法上算得磕磕绊绊？试想一下，如果放任 BPE 按照语料频率自由切分数字，那么数字 `12345` 可能会因为 `123` 常见而被切成 `123` 和 `45`，而紧挨着它的 `12346` 却可能因为另一串数字更高频而被切成 `12` 和 `346`！这等于让一个学生做两数相加时，个位、十位、百位全被刀切乱了对齐位置。为了治好这个先天近视眼，当今主流大模型（如 Llama 3、DeepSeek 等）纷纷在分词器规则里立下硬规矩：对数字强制采用“按单个数字切分（Single-digit splitting）”或固定短位数切分，把 `12345` 规规矩矩拆成 `1`、`2`、`3`、`4`、`5` 五个孤立数位。数位一旦对齐，模型做加减进位的准确率便随之大幅改善。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "把黑盒“智商 Bug”还原成入口视角",
+        "body": "很多看似离奇的模型犯傻——包括数错单词字母、接不上押韵、做错多位数竖式、甚至对某些特定字符串发疯——其实并不是神经网络大脑坏了，而是分词器在大门口就把输入文本切得面目全非。检查模型看到的原始 Token 切片，往往是排查 AI 怪癖的第一把钥匙。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、从球衣号码到几千维“语义星空”：Embedding 的秩序诞生",
+      "paragraphs": [
+        "闯过分词器这一关，你输入的整段话已经变成了一串整齐的整数编号，比如 `[1024, 589, 2048, 33]`。但请务必注意一个极易被忽略的本质：这些编号本身没有任何大小高低之分！编号 `2048` 并不比编号 `1024` 更大、更重要或者意思更深刻，它俩就像绿茵场上足球运动员背上的球衣号码一样，仅仅是一个方便查表的索引代号。如果直接把 `1024` 和 `2048` 丢进加法和乘法运算，得到的算术结果纯粹是胡闹。",
+        "为了让神经网络真正能够计算和理解语言的意义，模型在最入口处设下了第二道关键转化关卡——词嵌入（Embedding）。它就像一张巨大的花名册查表：只要拿着 Token 编号去查表，就能立刻领到属于自己的唯一坐标——一串包含几千个小数（例如 4096 维浮点数）的向量。",
+        "你可以把整个 Embedding 空间想象成一片极其广阔、拥有几千个坐标轴的“语义星空”。每个 Token 编号，都在这片星空里对应着一颗闪亮的星辰。在模型刚刚出生、一个字还没读过的时候，这片星空里的所有星星都是完全随机乱撒的，“猫”、“狗”和“微波炉”可能歪歪扭扭地挤在同一个角落，毫无秩序可言。",
+        "但是，随着后面动辄数万亿字节的漫长预训练推进，神经网络为了把“猜下一个词”这件事做得越来越准，就会像一只看不见的手，不断推拉挪动每颗星星的位置，让这片混沌的星空自发整理出令人惊叹的几何秩序：意思相近、经常出现在相似语境里的词，比如“猫”和“狗”，会越靠越近，而风马牛不相及的“微波炉”则被远远推开；更神奇的是，语义之间的关系也在星空里化作了方向一致的几何向量——从“国王”指向“王后”的连线方向，几乎平行于从“男人”指向“女人”的连线方向；甚至不同语言里表达同一个核心概念的词汇，比如中文的“月亮”和英文的“moon”，也会跨越语种的鸿沟，在语义星空的同一个温暖角落里紧紧靠拢。"
+      ],
+      "diagram": {
+        "id": "diag-l02-2",
+        "title": "Embedding 高维语义星空二维投影示意图",
+        "caption": "在经过充分训练的词嵌入空间里，语义相似的“猫”与“狗”聚成星团，不同语种的“月亮”与“moon”跨界靠近，“国王→王后”与“男人→女人”则呈现出平行的几何矢量关系。",
+        "svg": "<svg viewBox='0 0 760 260' xmlns='http://www.w3.org/2000/svg'><rect x='14' y='14' width='516' height='232' rx='12' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><line x1='30' y1='130' x2='516' y2='130' stroke='var(--ec-border)' stroke-width='1' stroke-dasharray='4 4'/><line x1='272' y1='26' x2='272' y2='234' stroke='var(--ec-border)' stroke-width='1' stroke-dasharray='4 4'/><text x='30' y='36' text-anchor='start' font-size='11.5' font-weight='bold' fill='var(--ec-muted)'>4096 维语义星空的二维投影</text><ellipse cx='106' cy='182' rx='72' ry='42' fill='var(--ec-accent)' fill-opacity='0.08' stroke='var(--ec-accent)' stroke-width='1.1' stroke-dasharray='5 3'/><circle cx='82' cy='174' r='5' fill='var(--ec-accent)'/><text x='82' y='162' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>猫 (cat)</text><circle cx='128' cy='192' r='5' fill='var(--ec-accent)'/><text x='128' y='212' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>狗 (dog)</text><text x='106' y='236' text-anchor='middle' font-size='10' fill='var(--ec-accent)'>近义词聚类</text><circle cx='226' cy='212' r='5' fill='var(--ec-rose)'/><text x='226' y='198' text-anchor='middle' font-size='11' fill='var(--ec-rose)'>微波炉</text><text x='226' y='230' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>无关概念远离</text><circle cx='216' cy='116' r='5' fill='var(--ec-gold)'/><text x='204' y='136' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>男人</text><circle cx='336' cy='96' r='5' fill='var(--ec-gold)'/><text x='344' y='116' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>女人</text><line x1='222' y1='115' x2='328' y2='97' stroke='var(--ec-gold)' stroke-width='2'/><polygon points='325,92 334,96 326,102' fill='var(--ec-gold)'/><circle cx='242' cy='60' r='5' fill='var(--ec-gold)'/><text x='230' y='48' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>国王</text><circle cx='352' cy='40' r='5' fill='var(--ec-gold)'/><text x='360' y='28' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>王后</text><line x1='248' y1='59' x2='344' y2='41' stroke='var(--ec-gold)' stroke-width='2'/><polygon points='341,36 350,40 342,46' fill='var(--ec-gold)'/><line x1='216' y1='110' x2='240' y2='66' stroke='var(--ec-muted)' stroke-width='1.1' stroke-dasharray='3 3'/><line x1='336' y1='90' x2='350' y2='46' stroke='var(--ec-muted)' stroke-width='1.1' stroke-dasharray='3 3'/><text x='290' y='152' text-anchor='middle' font-size='10.5' fill='var(--ec-gold)'>平行向量 · 编码性别平移关系</text><circle cx='452' cy='86' r='48' fill='var(--ec-accent)' fill-opacity='0.08' stroke='var(--ec-accent)' stroke-width='1.1' stroke-dasharray='5 3'/><circle cx='440' cy='80' r='5' fill='var(--ec-accent)'/><text x='432' y='68' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>月亮</text><circle cx='462' cy='94' r='5' fill='var(--ec-gold)'/><text x='468' y='112' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-ink)'>moon</text><text x='452' y='150' text-anchor='middle' font-size='10' fill='var(--ec-accent)'>跨语种语义对齐</text><rect x='544' y='14' width='202' height='232' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.3'/><text x='645' y='42' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>语义星空四大法则</text><text x='560' y='74' text-anchor='start' font-size='11' font-weight='bold' fill='var(--ec-accent)'>1. 编号无大小</text><text x='560' y='92' text-anchor='start' font-size='10' fill='var(--ec-muted)'>球衣号 [1024] 仅作查表索引</text><text x='560' y='120' text-anchor='start' font-size='11' font-weight='bold' fill='var(--ec-accent)'>2. 夹角定亲疏</text><text x='560' y='138' text-anchor='start' font-size='10' fill='var(--ec-muted)'>余弦越大夹角越小，语义越近</text><text x='560' y='166' text-anchor='start' font-size='11' font-weight='bold' fill='var(--ec-gold)'>3. 方向即关系</text><text x='560' y='184' text-anchor='start' font-size='10' fill='var(--ec-muted)'>国王 - 男人 + 女人 ≈ 王后</text><text x='560' y='212' text-anchor='start' font-size='11' font-weight='bold' fill='var(--ec-accent)'>4. 跨语言重合</text><text x='560' y='230' text-anchor='start' font-size='10' fill='var(--ec-muted)'>同义不同语，落入同一星区</text></svg>"
+      },
+      "math_window": {
+        "title": "数理小窗：从高中平面向量到 4096 维语义星空",
+        "paragraphs": [
+          "在高中数学里，我们已经学过平面向量 $\\vec{a}=(x_1, y_1)$ 与 $\\vec{b}=(x_2, y_2)$ 的夹角余弦公式。令人欣喜的是，只要把维度从二维平滑推广到 $d = 4096$ 维，用来衡量两个词向量语义有多亲近的公式几乎一模一样：$$\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|\\,|\\vec{b}|} = \\frac{\\sum_{i=1}^{d} a_i b_i}{\\sqrt{\\sum_{i=1}^{d} a_i^2}\\sqrt{\\sum_{i=1}^{d} b_i^2}}$$当两个词经常在相似的上下文中互相替代时，它们在 $4096$ 维空间里的向量指向会越来越一致，夹角 $\\theta$ 趋近于 $0^\\circ$，$\\cos\\theta$ 接近 $1$，点积数值很大；如果两个词毫无瓜葛，在高维空间里几乎彼此正交垂直，$\\cos\\theta \\approx 0$。",
+          "同样借用高中向量的加减法与平行四边形法则，我们就能看懂那道著名的“词向量类比算式”：$$\\vec{v}_{\\text{国王}} - \\vec{v}_{\\text{男人}} + \\vec{v}_{\\text{女人}} \\approx \\vec{v}_{\\text{王后}}$$这并不是工程师手动编进去的规则，而是在预训练中自然涌现的几何结构：某些维度的坐标悄悄负责编码“皇室尊贵程度”，另一些维度悄悄负责编码“性别倾向”。用“国王”减去“男人”，相当于把“男性属性”的向量分量剥离出来，只留下“君主统治者”的骨架；再加上“女人”的向量分量，箭头终点便稳稳落在了“王后”那颗星辰的身旁。"
+        ]
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、站在星空的起跑线上：静态词义之后，语境才刚刚开始",
+      "paragraphs": [
+        "现在，请把刚刚走完的整条链路在脑海里连起来看一遍：人类输入的一句自然语言，先穿过大门前的 BPE 分词器，拆成若干高频词块或偏旁子词，领走各自像球衣号码一样的整数 ID；随后立刻走进 Embedding 查表大厅，把每个干瘪的编号兑换成一颗位于几千维语义星空里的浮点向量。至此，人类写了五千年的文字，终于第一次变成了显卡芯片最擅长加减乘除的矩阵数字。",
+        "不过，故事到这里还远未到达高潮。因为仔细想想你会发现，此刻站在语义星空起跑线上的每颗星星，还只是一本“静态词典”——它只知道一个词孤立存在时的大概意思，却还不知道它在此时此刻的句子里究竟扮演什么角色。",
+        "举个最生活化的例子：“苹果”这个词，在“我刚洗完啃了一口脆甜的苹果”和“我刚下单买了一部新款苹果手机”这两句话里，经过分词器和 Embedding 查表大厅之后，领出来的初始向量坐标其实是完全一模一样的！怎么让第一句话里的“苹果”在模型大脑里绽放出果园、脆甜和水分的联想，同时让第二句话里的“苹果”迅速接通芯片、屏幕和科技公司的语境呢？",
+        "靠静态查表显然办不到——这些闪烁着微光的初始星辰向量，必须列队走进下一课要推开的核心殿堂：Transformer 架构。在那里，句子里的每一个词都会亮出自己的线索卡片，坐下来开一场热闹非凡的“自注意力圆桌会议”，在彼此交流过后彻底读懂上下文的弦外之音。"
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "一条值得随身携带的数据流心智图",
+        "body": "在心里牢记这四步接力：`人类文本` → `UTF-8 字节流` → `BPE 子词积木与整数 ID` → `Embedding 语义向量矩阵`。不管未来大模型参数扩大到多少万亿、上下文窗口拉长到多少百万字，真正流淌在它千层神经网络里的，永远都是这组高维浮点向量的矩阵变换。"
+      }
+    }
+  ],
+  "takeaways": [
+    "Tokenizer 是模型门口的切菜师傅：按单字母切会让序列过长算力平方爆炸，按整词切会让词表百万级膨胀且遇新词丢失，唯有 Byte-level BPE 子词切分在 10~15 万词表规模下完美平衡了压缩率与零未知词。",
+    "中文费 Token、strawberry 数不清有几个 r、早期多位数加减法算错，三大“怪癖”的根源都在分词器切分方式，而非模型本身丧失推理能力。",
+    "Token 编号只是无大小意义的球衣号码；Embedding 把它们送进几千维语义星空，让近义词聚成星团、词义关系化作几何平行向量、不同语种在同义处重合。"
+  ],
+  "glossary": [
+    {
+      "term": "分词器（Tokenizer）与 Token",
+      "brief": "负责把输入文本切成标准词块并映射为整数编号（Token ID）、同时把输出编号还原为文字的模型门户组件。"
+    },
+    {
+      "term": "OOV（Out-Of-Vocabulary，未登录词）",
+      "brief": "词表中未收录的新词、生僻词或拼写错误，传统整词切分会将其变为丢失原意的未知符号，而字节级 BPE 彻底消除了 OOV。"
+    },
+    {
+      "term": "BPE（Byte-Pair Encoding，字节对编码）",
+      "brief": "从 256 个基础字节出发，反复统计并合并语料中最高频相邻符号对，直到达到预设词表大小的经典子词算法。"
+    },
+    {
+      "term": "词表大小（Vocab Size）",
+      "brief": "分词器所能表达的离散 Token 总数；越大越省 Token，但会同步放大模型入口与出口投影矩阵的参数量与计算开销。"
+    },
+    {
+      "term": "词嵌入（Embedding）",
+      "brief": "将离散整数编号映射为高维连续浮点向量的查表层，使语义相似度转化为高维空间里的几何距离与夹角。"
+    },
+    {
+      "term": "余弦相似度（Cosine Similarity）",
+      "brief": "用两个向量夹角的余弦值衡量高维语义方向的接近程度，值越接近 1 代表语义越相近。"
+    }
+  ]
+}

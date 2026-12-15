@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="位移与路程的几何对比">
+  <title>位移与路程的几何对比</title>
+  <desc>位移与路程的几何对比：位移是从初位置指向末位置的有向线段；路程是轨迹总长度，总有 s ≥ |Δx|。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0001</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">位移与路程的几何对比</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 矢量与标量</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="396" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">平面运动轨迹：路程 s 与位移 Δx 对比</text>
+    <line x1="50.0" y1="290.0" x2="392.0" y2="290.0" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <line x1="62.0" y1="302.0" x2="62.0" y2="105.0" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <text x="398.0" y="294.0" font-size="12.5" fill="#334155" text-anchor="start" font-weight="bold">x</text>
+    <text x="56.0" y="99.0" font-size="12.5" fill="#334155" text-anchor="end" font-weight="bold">y</text>
+    <text x="54.0" y="305.0" font-size="12" fill="#64748b" text-anchor="end">O</text>
+    <path d="M 105 250 C 125 115, 235 110, 260 195 S 335 245, 360 140" fill="none" stroke="#bd5d15" stroke-width="3"/>
+    <line x1="105.0" y1="250.0" x2="355.0" y2="142.0" stroke="#1268b3" stroke-width="3.0" marker-end="url(#arr-blue)"/>
+    <circle cx="105" cy="250" r="5" fill="#173047"/>
+    <circle cx="360" cy="140" r="5" fill="#173047"/>
+    <text x="98.0" y="268.0" font-size="12.5" fill="#173047" text-anchor="middle" font-weight="bold">起点 A</text>
+    <text x="364.0" y="130.0" font-size="12.5" fill="#173047" text-anchor="middle" font-weight="bold">终点 B</text>
+    <text x="215.0" y="126.0" font-size="12.5" fill="#bd5d15" text-anchor="middle" font-weight="bold">实际轨迹长度 = 路程 s (标量)</text>
+    <text x="245.0" y="215.0" font-size="12.5" fill="#1268b3" text-anchor="middle" font-weight="bold">有向线段 = 位移 Δx (矢量)</text>
+    <rect x="434" y="66" width="220" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="446.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">几何不等式与特例</text>
+    <text x="448.0" y="112.0" font-size="13" fill="#173047" text-anchor="start" font-weight="bold">1. 一般情形：s ≥ |Δx|</text>
+    <text x="448.0" y="136.0" font-size="12" fill="#64748b" text-anchor="start">仅单向直线运动时取等号</text>
+    <line x1="454.0" y1="175.0" x2="626.0" y2="175.0" stroke="#e2e8f0" stroke-width="2"/>
+    <line x1="464.0" y1="168.0" x2="614.0" y2="168.0" stroke="#bd5d15" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+    <line x1="614.0" y1="184.0" x2="520.0" y2="184.0" stroke="#087f80" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+    <text x="540.0" y="158.0" font-size="12" fill="#bd5d15" text-anchor="middle">先右行 d₁</text>
+    <text x="566.0" y="202.0" font-size="12" fill="#087f80" text-anchor="middle">折返 d₂</text>
+    <text x="448.0" y="234.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">2. 往返折线运动：</text>
+    <text x="448.0" y="256.0" font-size="12" fill="#bd5d15" text-anchor="start">路程 s = d₁ + d₂ (只增不减)</text>
+    <text x="448.0" y="278.0" font-size="12" fill="#1268b3" text-anchor="start">位移 Δx = d₁ − d₂ (可为零)</text>
+    <text x="448.0" y="304.0" font-size="12" fill="#b04437" text-anchor="start" font-weight="bold">平均速度看 Δx/Δt，非 s/Δt</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">位移是从初位置指向末位置的有向线段；路程是轨迹总长度，总有 s ≥ |Δx|。</text>
+  </g>
+</svg>

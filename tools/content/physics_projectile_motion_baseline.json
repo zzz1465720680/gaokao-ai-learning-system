@@ -1,0 +1,611 @@
+{
+  "published_commit": "06b7be6edcf90283538d855dcf44e344ed7e47c2",
+  "content_base": "frozen physics-newton-dynamics-candidate; publication pending",
+  "knowledge_ids": [
+    "PHY-MECH-0018",
+    "PHY-MECH-0019",
+    "PHY-MECH-0020",
+    "PHY-MECH-0021"
+  ],
+  "source_cards": {
+    "PHY-MECH-0018": {
+      "id": "PHY-MECH-0018",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "小船渡河与最短时间、最短航程",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0017"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "船对岸速度等于船对水速度与水对岸速度的矢量和。最短渡河时间和最短对岸航程是不同优化目标。",
+      "why": "船头指向不一定等于实际航向，能否正对岸到达取决于船速是否足以抵消水流。",
+      "rules": [
+        "渡河时间只由对岸速度垂直河岸的分量决定。",
+        "静水船速大小固定时，船头垂直河岸可使过河时间最短，但会下漂。",
+        "当船速大于水速时可斜向上游抵消漂移，获得垂直河岸的最短对岸路径。"
+      ],
+      "conditions": [
+        "河流速度均匀恒定，河岸平直，船速相对水大小不变。",
+        "船速不大于水速时不能套“抵消水流后直达正对岸”的角度公式。"
+      ],
+      "formula": "$\\vec v_{\\text{船}/\\text{岸}}=\\vec v_{\\text{船}/\\text{水}}+\\vec v_{\\text{水}/\\text{岸}}$；最短时间$t_{\\min}=d/u$；正对岸时$t=d/\\sqrt{u^2-v^2}$，要求$u>v$。",
+      "positives": [
+        "船头正对河岸，实际运动方向仍可偏向下游。"
+      ],
+      "negatives": [
+        "最短时间渡河时航程必然也最短。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+          "analysis": "最短时间时船头垂直河岸，$t=120/5=24\\,\\mathrm{s}$，下漂$72\\,\\mathrm{m}$。正对岸到达需向上游分速度$3\\,\\mathrm{m/s}$，垂岸分量为$\\sqrt{25-9}=4\\,\\mathrm{m/s}$，故需$30\\,\\mathrm{s}$；两种目标不同。"
+        }
+      ],
+      "examHow": [
+        "渡河目标区分、船头角度与速度三角形。"
+      ],
+      "examTraps": [
+        "把静水船速当成船对岸速率。"
+      ],
+      "pitfalls": [
+        "套角度公式前不检查船速与水速。",
+        "把漂流距离计入河宽。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "最短对水航程",
+          "diff": "题目中的航程应明确相对于岸还是相对于水，参考系不同可导致不同结论。"
+        }
+      ],
+      "typicalErrors": [
+        "“水速快所以渡河一定慢”→先看垂直河岸方向的速度分量。"
+      ],
+      "trainItems": [
+        "【原创训练题】船速$4\\,\\mathrm{m/s}$、水速$5\\,\\mathrm{m/s}$，能在均匀水流中直达正对岸吗？",
+        "【答案与解析；作答后显示】不能。船对水的最大上游分速度不超过$4\\,\\mathrm{m/s}$，不足抵消$5\\,\\mathrm{m/s}$水速。"
+      ],
+      "testItems": [
+        "【闭卷检测题】水流增快但仍按最短时间方向驾驶，渡河时间必然增加吗？",
+        "【答案与解析；作答后显示】不必。在均匀平直模型中垂岸分速度仍为船速，时间不变，只是下漂距离增大。",
+        "【评价要点】能针对时间与航程分别建立优化条件并判断正对岸可达性；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能针对时间与航程分别建立优化条件并判断正对岸可达性；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0019"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "曲线运动",
+      "learning_objectives": [
+        "解释小船渡河与最短时间、最短航程的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能针对时间与航程分别建立优化条件并判断正对岸可达性。"
+      ],
+      "memory_tips": "过河看横向，漂移看顺流。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0019": {
+      "id": "PHY-MECH-0019",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "不可伸长绳的速度约束",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0017"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "不可伸长绳的约束来自总绳长保持不变，连接点沿绳方向的速度分量必须满足相应长度关系。不同物体的速率一般不直接相等。",
+      "why": "斜绳拉物、动滑轮和杆端滑动中，速度关系由几何决定，不能凭“连在一起”猜测。",
+      "rules": [
+        "先标记随运动改变的绳段，再写总长度不变。",
+        "固定滑轮只改变方向时，两端沿绳速度大小相等；斜绳连接端应取沿绳分量。",
+        "速度约束中的夹角若随时间改变，不能直接把同一比例原封不动用于加速度。"
+      ],
+      "conditions": [
+        "绳绷紧、不可伸长，滑轮理想且绕轮长度可看作恒定。",
+        "绳松弛后约束失效，需重新分段。"
+      ],
+      "formula": "斜绳拉水平车时$u=v\\cos\\theta$；单个理想动滑轮常有$v_{\\text{自由端}}=2v_{\\text{轮心}}$，须由具体绕法确认。",
+      "positives": [
+        "斜绳被匀速收回时，小车速率可随夹角变化。"
+      ],
+      "negatives": [
+        "斜绳自由端速率恒定，小车一定做匀速运动。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+          "analysis": "车速沿水平方向，其在车与滑轮之间绳方向上的分量等于收绳速度，$v\\cos60^\\circ=2$，所以$v=4\\,\\mathrm{m/s}$。垂直于绳的分量主要改变绳方向，不改变该段长度的一阶变化率。"
+        }
+      ],
+      "examHow": [
+        "斜绳拉车、动滑轮、几何约束下的速度比较。"
+      ],
+      "examTraps": [
+        "把车速分解方向选成竖直和水平却未联系绳长变化。"
+      ],
+      "pitfalls": [
+        "忽略轮子移动导致两段绳同时改变。",
+        "速度比例不经检查用于加速度。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "力的分解",
+          "diff": "速度约束来自长度不变；绳张力方向沿绳不意味着速度也沿绳。"
+        }
+      ],
+      "typicalErrors": [
+        "“同一根绳两端物体速率必相等”→相等的是正确计入绳段后对应的沿绳长度变化率。"
+      ],
+      "trainItems": [
+        "【原创训练题】理想动滑轮由两段竖直绳支承，自由端向上收绳$0.20\\,\\mathrm{m}$，轮心上升多少？",
+        "【答案与解析；作答后显示】轮心上升$x$使两支承段各缩短$x$，故$2x=0.20\\,\\mathrm{m}$，$x=0.10\\,\\mathrm{m}$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】已知瞬间$u=v\\cos\\theta$，可直接写$a_u=a_v\\cos\\theta$吗？",
+        "【答案与解析；作答后显示】一般不能，因为$\\theta$也可能变化；应重新分析各绳段长度随时间的变化，或采用适当几何极限求加速度关系。",
+        "【评价要点】能由总长度关系推出瞬时速度约束并识别失效条件；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能由总长度关系推出瞬时速度约束并识别失效条件；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0018"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "曲线运动",
+      "learning_objectives": [
+        "解释不可伸长绳的速度约束的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能由总长度关系推出瞬时速度约束并识别失效条件。"
+      ],
+      "memory_tips": "绳长不变，先数变长的段。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0020": {
+      "id": "PHY-MECH-0020",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "平抛运动与速度、位移方向",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0005"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "平抛是初速度水平、之后只受重力的运动，可分解为水平匀速与竖直自由落体。速度方向与位移方向通常不同。",
+      "why": "水平射程受初速度与下落时间共同决定，落地时间只由竖直条件决定。",
+      "rules": [
+        "以抛出点为原点、向下为竖直正向时，竖直初速度为零。",
+        "水平和竖直位移必须对应同一时刻。",
+        "速度方向看速度分量，位移方向看位移分量，不可混用。"
+      ],
+      "conditions": [
+        "抛出后无持续推力，空气阻力可忽略，$g$近似恒定。",
+        "公式中的高度是相对抛出点的下降高度，不一定是物体的对地高度。"
+      ],
+      "formula": "$x=v_0t$，$y=\\frac12gt^2$；$v_x=v_0$，$v_y=gt$；$\\tan\\alpha=v_y/v_x=2y/x=2\\tan\\beta$。",
+      "positives": [
+        "同一高度不同水平初速度的物体，在无阻力条件下同时落到同一水平地面。"
+      ],
+      "negatives": [
+        "平抛速度方向始终指向当前位置与抛出点的连线方向。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+          "analysis": "竖直方向$20=5t^2$，得$t=2\\,\\mathrm{s}$。射程$x=20\\,\\mathrm{m}$；落地时$v_y=20\\,\\mathrm{m/s}$，故$v=\\sqrt{10^2+20^2}=10\\sqrt5\\,\\mathrm{m/s}$。位移夹角为$45^\\circ$，速度夹角满足$\\tan\\alpha=2$，二者不同。"
+        }
+      ],
+      "examHow": [
+        "平抛射程、轨迹反推、速度与位移夹角、频闪照片。"
+      ],
+      "examTraps": [
+        "题目给“方向角”却不说明对应速度还是位移，需结合语境识别。"
+      ],
+      "pitfalls": [
+        "只算竖直落地速度当成总速率。",
+        "用路程代水平位移。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "斜抛",
+          "diff": "竖直初速度非零，不能直接使用$y=\\frac12gt^2$。"
+        }
+      ],
+      "typicalErrors": [
+        "“落地速度就是$gt$”→还需与不变的水平速度矢量合成。"
+      ],
+      "trainItems": [
+        "【原创训练题】平抛物体在某点有$x=8\\,\\mathrm{m}$、$y=4\\,\\mathrm{m}$，速度与水平方向夹角是多少？",
+        "【答案与解析；作答后显示】$\\tan\\alpha=2y/x=1$，所以$\\alpha=45^\\circ$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】同一抛出点落到不同斜面位置的两次平抛，下落时间还一定相同吗？",
+        "【答案与解析；作答后显示】不一定。落点下降高度随初速度和斜面几何可能改变，须联立轨迹与斜面方程。",
+        "【评价要点】能完成平抛时空关系并区分速度方向与位移方向；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能完成平抛时空关系并区分速度方向与位移方向；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0005",
+        "PHY-MECH-0021",
+        "PHY-EM-0014",
+        "PHY-EXP-0010",
+        "PHY-EXP-0011"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "抛体运动",
+      "learning_objectives": [
+        "解释平抛运动与速度、位移方向的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能完成平抛时空关系并区分速度方向与位移方向。"
+      ],
+      "memory_tips": "横匀速，竖落体，两方向同一时。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0021": {
+      "id": "PHY-MECH-0021",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "斜抛与斜面落点的几何约束",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0020"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "斜抛的水平初速度与竖直初速度均可能非零；落到斜面或平台时，落点由运动方程与目标边界方程共同决定。",
+      "why": "射程公式只适用于同高起落等限定条件，复杂落点更可靠的方法是同步分解并联立几何。",
+      "rules": [
+        "先将初速度按选定轴分解。",
+        "同高度起落、无阻力时，上升和下降关于最高点对称。",
+        "斜面落点需代入直线方程并排除起点零根及不在实体边界内的根。"
+      ],
+      "conditions": [
+        "空气阻力忽略、$g$恒定。",
+        "射程$R=v_0^2\\sin2\\theta/g$仅用于落点与抛出点同高且自由飞行未提前被阻挡。"
+      ],
+      "formula": "$x=v_0\\cos\\theta\\,t$；$y=v_0\\sin\\theta\\,t-\\frac12gt^2$；同高射程$R=v_0^2\\sin2\\theta/g$。",
+      "positives": [
+        "固定初速、同高起落时，$45^\\circ$的射程最大。"
+      ],
+      "negatives": [
+        "不论落点比起点高还是低，$45^\\circ$抛出都使射程最大。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+          "analysis": "取水平向前为$x$、竖直向下为$y$。轨迹$x=v_0t$、$y=gt^2/2$；斜面$y=x\\tan\\theta$。联立得$t(gt/2-v_0\\tan\\theta)=0$，排除抛出瞬间$t=0$，得到$t=2v_0\\tan\\theta/g$。需斜面足够长且途中无其他障碍。"
+        }
+      ],
+      "examHow": [
+        "平抛落斜面、斜抛高度射程、目标窗口与平台边界。"
+      ],
+      "examTraps": [
+        "保留$t=0$作为再次落地时间。"
+      ],
+      "pitfalls": [
+        "把斜面夹角当作抛射角。",
+        "未检验斜面的有限长度。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "沿斜面运动",
+          "diff": "飞行时不受斜面支持力，只有接触后才能采用沿斜面受力模型。"
+        }
+      ],
+      "typicalErrors": [
+        "“看到斜面就沿斜面列$mg\\sin\\theta=ma$”→空中未接触斜面，不存在法向约束。"
+      ],
+      "trainItems": [
+        "【原创训练题】同高起落，初速$20\\,\\mathrm{m/s}$、抛角$30^\\circ$，$g=10$，飞行时间多少？",
+        "【答案与解析；作答后显示】竖直初速度$10\\,\\mathrm{m/s}$，$T=2v_0\\sin30^\\circ/g=2\\,\\mathrm{s}$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】从高台斜抛落至低处，能用同高射程公式吗？",
+        "【答案与解析；作答后显示】不能。应把实际竖直位移代入竖直方程求正时间，再求水平位移。",
+        "【评价要点】能联立抛体方程与边界几何并筛选物理有效落点；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能联立抛体方程与边界几何并筛选物理有效落点；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0020"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "抛体运动",
+      "learning_objectives": [
+        "解释斜抛与斜面落点的几何约束的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能联立抛体方程与边界几何并筛选物理有效落点。"
+      ],
+      "memory_tips": "轨迹给运动，边界给落点。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    }
+  },
+  "source_lessons": {
+    "PHY-MECH-0018": {
+      "id": "PHY-MECH-0018",
+      "subject": "physics",
+      "title": "小船渡河与最短时间、最短航程",
+      "module": "MECH",
+      "topic": "曲线运动",
+      "objectives": [
+        "解释小船渡河与最短时间、最短航程的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能针对时间与航程分别建立优化条件并判断正对岸可达性。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0017"
+      ],
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0019"
+      ],
+      "question_ids": [
+        "PHY-MECH-0018-practice",
+        "PHY-MECH-0018-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0019": {
+      "id": "PHY-MECH-0019",
+      "subject": "physics",
+      "title": "不可伸长绳的速度约束",
+      "module": "MECH",
+      "topic": "曲线运动",
+      "objectives": [
+        "解释不可伸长绳的速度约束的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能由总长度关系推出瞬时速度约束并识别失效条件。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0017"
+      ],
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0018"
+      ],
+      "question_ids": [
+        "PHY-MECH-0019-practice",
+        "PHY-MECH-0019-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0020": {
+      "id": "PHY-MECH-0020",
+      "subject": "physics",
+      "title": "平抛运动与速度、位移方向",
+      "module": "MECH",
+      "topic": "抛体运动",
+      "objectives": [
+        "解释平抛运动与速度、位移方向的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能完成平抛时空关系并区分速度方向与位移方向。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0005"
+      ],
+      "related": [
+        "PHY-MECH-0017",
+        "PHY-MECH-0005",
+        "PHY-MECH-0021",
+        "PHY-EM-0014",
+        "PHY-EXP-0010",
+        "PHY-EXP-0011"
+      ],
+      "question_ids": [
+        "PHY-MECH-0020-practice",
+        "PHY-MECH-0020-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0021": {
+      "id": "PHY-MECH-0021",
+      "subject": "physics",
+      "title": "斜抛与斜面落点的几何约束",
+      "module": "MECH",
+      "topic": "抛体运动",
+      "objectives": [
+        "解释斜抛与斜面落点的几何约束的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能联立抛体方程与边界几何并筛选物理有效落点。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0020"
+      ],
+      "related": [
+        "PHY-MECH-0020"
+      ],
+      "question_ids": [
+        "PHY-MECH-0021-practice",
+        "PHY-MECH-0021-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    }
+  },
+  "source_questions": {
+    "PHY-MECH-0018-practice": {
+      "id": "PHY-MECH-0018-practice",
+      "knowledge_id": "PHY-MECH-0018",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "船速$4\\,\\mathrm{m/s}$、水速$5\\,\\mathrm{m/s}$，能在均匀水流中直达正对岸吗？",
+      "context": "河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+      "answer": "不能。船对水的最大上游分速度不超过$4\\,\\mathrm{m/s}$，不足抵消$5\\,\\mathrm{m/s}$水速。",
+      "plain_explanation": "过河看横向，漂移看顺流。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0018-check": {
+      "id": "PHY-MECH-0018-check",
+      "knowledge_id": "PHY-MECH-0018",
+      "type": "open",
+      "stage": "check",
+      "prompt": "水流增快但仍按最短时间方向驾驶，渡河时间必然增加吗？",
+      "context": "河宽$120\\,\\mathrm{m}$，船静水速率$5\\,\\mathrm{m/s}$，水速$3\\,\\mathrm{m/s}$。求最短渡河时间和正对岸到达所需时间。",
+      "answer": "不必。在均匀平直模型中垂岸分速度仍为船速，时间不变，只是下漂距离增大。",
+      "plain_explanation": "过河看横向，漂移看顺流。",
+      "rubric": [
+        "能针对时间与航程分别建立优化条件并判断正对岸可达性；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0019-practice": {
+      "id": "PHY-MECH-0019-practice",
+      "knowledge_id": "PHY-MECH-0019",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "理想动滑轮由两段竖直绳支承，自由端向上收绳$0.20\\,\\mathrm{m}$，轮心上升多少？",
+      "context": "绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+      "answer": "轮心上升$x$使两支承段各缩短$x$，故$2x=0.20\\,\\mathrm{m}$，$x=0.10\\,\\mathrm{m}$。",
+      "plain_explanation": "绳长不变，先数变长的段。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0019-check": {
+      "id": "PHY-MECH-0019-check",
+      "knowledge_id": "PHY-MECH-0019",
+      "type": "open",
+      "stage": "check",
+      "prompt": "已知瞬间$u=v\\cos\\theta$，可直接写$a_u=a_v\\cos\\theta$吗？",
+      "context": "绳经高处固定小滑轮拉水平小车，绳与水平夹角$60^\\circ$，自由端以$2\\,\\mathrm{m/s}$收绳。求此瞬间车速。",
+      "answer": "一般不能，因为$\\theta$也可能变化；应重新分析各绳段长度随时间的变化，或采用适当几何极限求加速度关系。",
+      "plain_explanation": "绳长不变，先数变长的段。",
+      "rubric": [
+        "能由总长度关系推出瞬时速度约束并识别失效条件；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0020-practice": {
+      "id": "PHY-MECH-0020-practice",
+      "knowledge_id": "PHY-MECH-0020",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "平抛物体在某点有$x=8\\,\\mathrm{m}$、$y=4\\,\\mathrm{m}$，速度与水平方向夹角是多少？",
+      "context": "小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+      "answer": "$\\tan\\alpha=2y/x=1$，所以$\\alpha=45^\\circ$。",
+      "plain_explanation": "横匀速，竖落体，两方向同一时。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0020-check": {
+      "id": "PHY-MECH-0020-check",
+      "knowledge_id": "PHY-MECH-0020",
+      "type": "open",
+      "stage": "check",
+      "prompt": "同一抛出点落到不同斜面位置的两次平抛，下落时间还一定相同吗？",
+      "context": "小球从$20\\,\\mathrm{m}$高处以$10\\,\\mathrm{m/s}$水平抛出，$g=10\\,\\mathrm{m/s^2}$。求落地时间、射程和落地速率。",
+      "answer": "不一定。落点下降高度随初速度和斜面几何可能改变，须联立轨迹与斜面方程。",
+      "plain_explanation": "横匀速，竖落体，两方向同一时。",
+      "rubric": [
+        "能完成平抛时空关系并区分速度方向与位移方向；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0021-practice": {
+      "id": "PHY-MECH-0021-practice",
+      "knowledge_id": "PHY-MECH-0021",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "同高起落，初速$20\\,\\mathrm{m/s}$、抛角$30^\\circ$，$g=10$，飞行时间多少？",
+      "context": "小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+      "answer": "竖直初速度$10\\,\\mathrm{m/s}$，$T=2v_0\\sin30^\\circ/g=2\\,\\mathrm{s}$。",
+      "plain_explanation": "轨迹给运动，边界给落点。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0021-check": {
+      "id": "PHY-MECH-0021-check",
+      "knowledge_id": "PHY-MECH-0021",
+      "type": "open",
+      "stage": "check",
+      "prompt": "从高台斜抛落至低处，能用同高射程公式吗？",
+      "context": "小球以水平速度$v_0$从倾角$\\theta$、向下延伸的光滑斜面顶端抛出。求再次撞斜面前的飞行时间，忽略阻力。",
+      "answer": "不能。应把实际竖直位移代入竖直方程求正时间，再求水平位移。",
+      "plain_explanation": "轨迹给运动，边界给落点。",
+      "rubric": [
+        "能联立抛体方程与边界几何并筛选物理有效落点；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    }
+  },
+  "physics_counts": [
+    196,
+    196,
+    392
+  ],
+  "science_version": "merged-science-e92460d-20261001-v1+nucleic-chemistry-20261002-v1+math-venn-20261002-v1+math-bisection-20261002-v1+physics-sensor-control-20261002-v1+biology-experimental-units-20261002-v1+chemistry-solution-preparation-20261002-v1+math-finite-geometric-sum-20261002-v1+math-weighted-geometric-20261002-v1+physics-spring-process-20261002-v1+math-sequence-representation-20261002-v1+ester-hydrolysis-20261003+organic-structure-evidence-20261003-v1+organic-functional-reactions-20261003-v1+organic-accepted-batch-20261003-v1+organic-ester-polymers-three-20261004-v1+organic-synthesis-separation-five-20261004-v1+math-logic-foundations-four-20261004-v1+math-logic-algebra-four-20261004-v1+math-algebra-foundations-four-20261004-v1+experiment-eleven-20261004-v1+math-powers-roots-complex-four-20261004-v1+math-complex-functions-four-20261004-v1+math-function-properties-four-20261004-v1+math-function-symmetry-four-20261004-v1+math-power-exponential-logarithm-four-20261004-v1+chemistry-ten-20261004-v1+math-inverse-zeroes-parameters-four-20261004-v1+math-derivative-foundations-four-20261004-v1+math-derivative-applications-four-20261004-v1+math-derivative-synthesis-four-20261004-v1+math-sequence-foundations-four-20261004-v1+math-sequence-methods-four-20261004-v1+math-sequence-trig-foundations-four-20261004-v1+math-trig-graphs-identities-four-20261004-v1+math-trig-transformations-four-20261004-v1+math-triangle-vectors-four-20261004-v1+chemistry-process-thirteen-20261004-v1+math-vector-foundations-four-20261004-v1+math-vector-applications-four-20261004-v1+math-space-geometry-four-20261004-v1+math-space-perpendicularity-four-20261004-v1+math-space-angles-distance-four-20261004-v1+math-space-models-four-20261004-v1+math-geometry-coordinates-four-20261004-v1+math-circle-geometry-four-20261004-v1+math-conic-definitions-four-20261004-v1+math-parabola-chords-four-20261004-v1+math-conic-methods-four-20261004-v1+math-counting-foundations-four-20261004-v1+math-binomial-probability-four-20261004-v1+math-probability-foundations-four-20261004-v1+math-probability-distributions-four-20261004-v1+math-probability-models-four-20261004-v1+math-statistics-foundations-four-20261004-v1+math-statistics-regression-four-20261004-v1+math-inference-modeling-four-20261004-v1+math-exploration-final-20261004-v1+physics-foundations-four-20261004-v1+physics-kinematics-four-20261005-v1+physics-mechanics-four-20261005-v1+physics-friction-dynamics-four-20261005-v1+physics-newton-dynamics-four-20261005-v1",
+  "science_counts": [
+    281,
+    562,
+    3913
+  ]
+}

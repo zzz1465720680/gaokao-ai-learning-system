@@ -1,0 +1,86 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "FUNC",
+  "module_name": "函数",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-MATH-FUNC-ORIG01",
+      "knowledge_id": "MATH-FUNC-0002",
+      "chapter": "函数",
+      "section": "函数",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（对数切线放缩与多思少算比大小）",
+      "source_year": 2024,
+      "region": "通用",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "切线放缩",
+        "多思少算",
+        "一题多解",
+        "比大小"
+      ],
+      "stem": "设实数 $a = \\frac{1}{10}$，$b = \\ln\\left(\\frac{11}{10}\\right)$，$c = 1 - \\mathrm{e}^{-\\frac{1}{10}}$，则 $a, b, c$ 的大小关系为（　　）",
+      "options": [
+        "$a > b > c$",
+        "$c > b > a$",
+        "$b > a > c$",
+        "$a > c > b$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "构造同一个自变量 $x = \\frac{1}{10} > 0$。令比较对象化为：$a = x$，$b = \\ln(1+x)$，$c = 1 - \\mathrm{e}^{-x}$。利用经典切线凹凸性不等式：当 $x > 0$ 时，$\\frac{x}{1+x} < \\ln(1+x) < x$ 以及 $1 - \\mathrm{e}^{-x} < x$。",
+        "pitfall": "若盲目展开泰勒级数硬算小数近似值，计算量庞大且容易出现除法笔误。"
+      },
+      "analysis": [
+        "第一步（统一自变量构造模型）：令 $x = \\frac{1}{10} = 0.1$。则待比较的三项分别为：$a = x$，$b = \\ln(1 + x)$，$c = 1 - \\mathrm{e}^{-x}$。",
+        "第二步（比较 a 与 b）：构造函数 $f(t) = t - \\ln(1 + t)$（$t > 0$）。求导得 $f'(t) = 1 - \\frac{1}{1 + t} = \\frac{t}{1 + t} > 0$。因此 $f(t)$ 在 $(0, +\\infty)$ 上严格单调递增。由于 $f(0) = 0$，故当 $t > 0$ 时恒有 $f(t) > 0$，即 $\\ln(1 + t) < t$。取 $t = 0.1$，得 $b < a$（即 $a > b$）。",
+        "第三步（比较 b 与 c）：令 $g(t) = \\ln(1 + t) - (1 - \\mathrm{e}^{-t})$（$t > 0$）。求导得 $g'(t) = \\frac{1}{1 + t} - \\mathrm{e}^{-t}$。令 $h(t) = \\mathrm{e}^t - (1 + t)$。由导数基础性质知，当 $t > 0$ 时 $\\mathrm{e}^t > 1 + t$，即 $\\mathrm{e}^{-t} < \\frac{1}{1+t}$。因此 $g'(t) > 0$ 恒成立。由于 $g(0) = 0$，故当 $t > 0$ 时恒有 $g(t) > 0$，即 $\\ln(1 + t) > 1 - \\mathrm{e}^{-t}$。取 $t = 0.1$，得 $b > c$。综合可得 $a > b > c$。选项 A 正确。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：几何切线凹凸性直观法（秒解多思少算）",
+          "steps": [
+            "画出凹函数 $y = \\ln(1+x)$ 在原点 $x=0$ 处的切线为 $y = x$，由于上凸性质，曲线位于切线下方 $\\implies \\ln(1+x) < x \\implies b < a$；",
+            "在曲线 $y = \\mathrm{e}^{-x}$ 处，割线斜率介于两端导数之间，易得 $1 - \\mathrm{e}^{-x} < \\ln(1+x) \\implies c < b$；",
+            "无需计算，几何直观图象直接定序 $a > b > c$。"
+          ],
+          "advantage": "几何图象法20秒内锁定答案，完全规避二阶导数化简。"
+        },
+        {
+          "name": "解法二：构造差值单调性通法（规范通法）",
+          "steps": [
+            "构造 $f(x) = x - \\ln(1+x)$，求导验证 $f'(x) > 0$，得 $a > b$；",
+            "构造 $g(x) = \\ln(1+x) - (1 - \\mathrm{e}^{-x})$，求导证明 $g'(x) > 0$，得 $b > c$。"
+          ],
+          "advantage": "逻辑无可挑剔，书写极为标准规范。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "secondary_ids": [
+        "MATH-FUNC-0004"
+      ]
+    }
+  ]
+}

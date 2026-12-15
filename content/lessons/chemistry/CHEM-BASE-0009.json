@@ -1,0 +1,255 @@
+{
+  "id": "CHEM-BASE-0009",
+  "subject": "chemistry",
+  "chapter": "化学基本概念与计量",
+  "section": "溶液计量",
+  "title": "物质的量浓度与离子浓度",
+  "prerequisites": [
+    "CHEM-BASE-0003",
+    "CHEM-BASE-0005"
+  ],
+  "estimated_minutes": 30,
+  "intro": "去医院输液时，输液袋上清晰印着“0.9% 氯化钠注射液”或“5% 葡萄糖注射液”；但在生化分析报告单上，血液中钾离子、钠离子的含量却一律标注为“$3.5 \\sim 5.5~\\mathrm{mmol\\cdot L^{-1}}$”。为什么化学实验和生命医学更偏爱用“升”里面有多少“摩尔”来表示溶液的浓度？要精确研究溶液中微粒间的碰撞与反应，就必须从质量统计跨越到微粒物质的量浓度的精细刻画。",
+  "positioning": "本课承接电解质电离与物质的量的双重基础，是整个高中化学溶液化学与滴定分析的核心枢纽。本课重点突破两个核心问题：第一，透彻理解物质的量浓度的基本定义式 $c = \\frac{n}{V}$，严守分母是“溶液总容积”而非加水体积的实验红线；第二，明晰溶质分析浓度（形式浓度）与微粒实际平衡浓度的本质界限，学完后能准确计算强弱电解质溶液中各种阴阳离子的真实浓度，从容解决离子浓度大小比较与溶液配制误差分析等高考常见题型。",
+  "sections": [
+    {
+      "title": "物质的量浓度的概念本质：以单位容积溶液为基准的微粒密度",
+      "body": "在初中阶段，我们习惯用质量分数表示溶质占溶液的质量比例。但是在化学实验中，反应物微粒是按照物质的量的比例发生化学反应的。例如取用 $1.0~\\mathrm{L}$ 稀盐酸与足量氢氧化钠反应，化学家真正关心的不是这升溶液重多少克，而是这 $1.0~\\mathrm{L}$ 溶液中究竟包含多少摩尔的氢离子。\n\n科学上把单位体积溶液里所含溶质 $B$ 的物质的量，定义为溶质 $B$ 的物质的量浓度，符号为 $c_B$，最常用的单位是 $\\mathrm{mol\\cdot L^{-1}}$：\n$$c_B = \\frac{n_B}{V}$$\n式中 $n_B$ 是溶质的物质的量，单位为 $\\mathrm{mol}$；$V$ 是溶液的体积，单位为 $\\mathrm{L}$。\n\n理解这个定义，最容易踩坑的是分母的物理内涵：分母 $V$ 必须是“最终所得溶液的体积”，绝不是“加入溶剂（水）的体积”。固体溶解或者液体相互混合时，由于微观分子间引力与排布重组，往往伴随明显的体积收缩或膨胀效应（例如 $50~\\mathrm{mL}$ 无水乙醇与 $50~\\mathrm{mL}$ 水混合，最终体积明显小于 $100~\\mathrm{mL}$）。因此在配制一定浓度的溶液时，不能简单量取固定体积的水倒入固体中；必须使用容量瓶，先将溶质在烧杯中溶解，转移后加水“定容”至刻度线，以确保分母的容积严格准确。",
+      "comparison": [
+        {
+          "case": "把 $\\mathrm{0.10~mol~NaCl}$ 溶于 $\\mathrm{1.0~L}$ 水中",
+          "judgment": "所得溶液浓度略小于 $0.10~\\mathrm{mol\\cdot L^{-1}}$：因为固体溶解后总体积略大于 $1.0~\\mathrm{L}$，分母不是加水体积。"
+        },
+        {
+          "case": "把 $\\mathrm{0.10~mol~NaCl}$ 溶于适量水，再转移至容量瓶定容至 $\\mathrm{1.0~L}$",
+          "judgment": "所得溶液浓度严格等于 $0.10~\\mathrm{mol\\cdot L^{-1}}$：分母正是溶液的最终总体积。"
+        }
+      ]
+    },
+    {
+      "title": "强电解质完全电离：离子浓度与化学式下标倍数规律",
+      "body": "强电解质（强酸、强碱和绝大多数可溶性盐）在水分子作用下完全电离成自由移动的阴阳离子。根据微粒守恒，某种离子的物质的量浓度等于该强电解质的标称浓度乘以其在化学式中的组成脚标：\n$$c(\\text{离子}) = c(\\text{溶质}) \\cdot \\nu(\\text{离子})$$\n例如在 $\\mathrm{0.20~mol\\cdot L^{-1}}$ 的硫酸铝 $\\mathrm{Al_2(SO_4)_3}$ 溶液中：\n每个 $\\mathrm{Al_2(SO_4)_3}$ 化学式单位电离产生 $2$ 个 $\\mathrm{Al^{3+}}$ 和 $3$ 个 $\\mathrm{SO_4^{2-}}$；\n因此铝离子的浓度 $c(\\mathrm{Al^{3+}}) = 0.20~\\mathrm{mol\\cdot L^{-1}} \\times 2 = 0.40~\\mathrm{mol\\cdot L^{-1}}$；\n硫酸根离子的浓度 $c(\\mathrm{SO_4^{2-}}) = 0.20~\\mathrm{mol\\cdot L^{-1}} \\times 3 = 0.60~\\mathrm{mol\\cdot L^{-1}}$；\n溶液中所有自由移动阴阳离子的总物质的量浓度为 $0.40 + 0.60 = 1.00~\\mathrm{mol\\cdot L^{-1}}$。\n\n同时要深刻把握溶液的均一性：浓度是强度性质，不随取用体积的改变而改变。从 $500~\\mathrm{mL}$ 的 $\\mathrm{0.20~mol\\cdot L^{-1}}$ 硫酸铝溶液中倒出 $50~\\mathrm{mL}$，倒出溶液里的 $c(\\mathrm{Al^{3+}})$ 依然是 $0.40~\\mathrm{mol\\cdot L^{-1}}$。但取出的铝离子的物质的量只有原来的十分之一；物质的量是广延性质，与取样体积严格成正比。",
+      "comparison": [
+        {
+          "case": "$\\mathrm{1.0~L~0.10~mol\\cdot L^{-1}~NaCl}$ 溶液与 $\\mathrm{100~mL~0.10~mol\\cdot L^{-1}~NaCl}$ 溶液",
+          "judgment": "$\\mathrm{Na^+}$ 浓度相同（均为 $0.10~\\mathrm{mol\\cdot L^{-1}}$）；但前者所含微粒物质的量是后者的 $10$ 倍。"
+        },
+        {
+          "case": "$\\mathrm{0.10~mol\\cdot L^{-1}~BaCl_2}$ 溶液与 $\\mathrm{0.10~mol\\cdot L^{-1}~NaCl}$ 溶液中的 $\\mathrm{Cl^-}$ 浓度",
+          "judgment": "前者 $\\mathrm{Cl^-}$ 浓度为 $0.20~\\mathrm{mol\\cdot L^{-1}}$，是后者的 $2$ 倍。"
+        }
+      ]
+    },
+    {
+      "title": "形式浓度与实际平衡浓度：弱电解质与微观平衡辨析",
+      "body": "在解决高考复杂溶液题时，还必须严格区分“形式浓度（分析浓度）”与微粒的“实际平衡浓度”：\n\n以常见的弱电解质醋酸（$\\mathrm{CH_3COOH}$）为例。醋酸在水中只有极少数分子发生电离，绝大部分依然以未电离的中性分子形态存在。当我们称取或标称“$\\mathrm{0.10~mol\\cdot L^{-1}}$ 醋酸溶液”时，这个数值代表的是分析浓度；它统计的是未电离的分子与已电离的离子所含醋酸根骨架的总和，满足物料守恒：\n$$c(\\mathrm{CH_3COOH})_{\\text{标称}} = c(\\mathrm{CH_3COOH}) + c(\\mathrm{CH_3COO^-}) = 0.10~\\mathrm{mol\\cdot L^{-1}}$$\n然而，溶液中自由移动的氢离子平衡浓度 $c(\\mathrm{H^+})$ 是由弱电解质的电离平衡决定的。在室温下，$\\mathrm{0.10~mol\\cdot L^{-1}}$ 醋酸的电离度大约只有 $1.3\\%$，其实际平衡氢离子浓度大约仅有 $1.3 \\times 10^{-3}~\\mathrm{mol\\cdot L^{-1}}$，远远小于标称的 $0.10~\\mathrm{mol\\cdot L^{-1}}$。\n\n同理，在含有碳酸根（$\\mathrm{CO_3^{2-}}$）等易水解弱酸根阴离子的溶液中，由于发生水解反应结合氢离子生成碳酸氢根，实际游离的碳酸根平衡浓度也必然略低于该盐的标称分析浓度。审题时必须看清是求标称溶质浓度还是求特定微粒的实际平衡浓度。",
+      "extension": "在分析化学中，通常用大写英文字母 $c$ 表示物料投入的分析浓度（总浓度），用方括号 $[\\mathrm{X}]$ 表示溶液达到热力学平衡时物种 $\\mathrm{X}$ 的实际平衡浓度。分析浓度反映初始投入的守恒总量，平衡浓度反映真实参与反应的热力学微粒状态，两者在弱电解质或络合反应体系中存在本质差别。",
+      "comparison": [
+        {
+          "case": "$\\mathrm{0.10~mol\\cdot L^{-1}~HCl}$ 溶液中的 $c(\\mathrm{H^+})$",
+          "judgment": "等于 $0.10~\\mathrm{mol\\cdot L^{-1}}$：盐酸是强电解质，在水中完全电离。"
+        },
+        {
+          "case": "$\\mathrm{0.10~mol\\cdot L^{-1}~CH_3COOH}$ 溶液中的 $c(\\mathrm{H^+})$",
+          "judgment": "远小于 $0.10~\\mathrm{mol\\cdot L^{-1}}$：醋酸是弱电解质，在水中只有微弱部分发生电离。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question_id": "CHEM-BASE-0009-APPLY-1",
+      "problem": "$\\mathrm{0.20~mol}$硫酸钠定容至$\\mathrm{500~mL}$，忽略副反应，钠离子浓度为多少？",
+      "think": "审题抓住三个关键要素：硫酸钠溶质的量 $n = 0.20~\\mathrm{mol}$；定容后的总体积 $V = 500~\\mathrm{mL} = 0.500~\\mathrm{L}$；求的是“钠离子”的浓度。先算硫酸钠的物质的量浓度，再按化学式中钠的下标倍数换算。",
+      "steps": [
+        {
+          "title": "统一容积单位并求出硫酸钠的形式浓度",
+          "body": "题目给出定容体积为 $500~\\mathrm{mL}$，首先换算为升：$V = 500 \\times 10^{-3}~\\mathrm{L} = 0.500~\\mathrm{L}$。根据物质的量浓度公式，硫酸钠在溶液中的形式浓度 $c(\\mathrm{Na_2SO_4}) = \\frac{n}{V} = \\frac{0.20~\\mathrm{mol}}{0.500~\\mathrm{L}} = 0.40~\\mathrm{mol\\cdot L^{-1}}$。"
+        },
+        {
+          "title": "依据完全电离方程式拆解钠离子的化学计量关系",
+          "body": "硫酸钠是强电解质，在水溶液中完全电离：$\\mathrm{Na_2SO_4 \\rightarrow 2Na^+ + SO_4^{2-}}$。每个 $\\mathrm{Na_2SO_4}$ 化学式单位电离产生 $2$ 个 $\\mathrm{Na^+}$ 离子。"
+        },
+        {
+          "title": "结合倍数规律计算钠离子浓度",
+          "body": "在忽略副反应的情况下，钠离子浓度为硫酸钠形式浓度的 $2$ 倍：$c(\\mathrm{Na^+}) = 2 \\times c(\\mathrm{Na_2SO_4}) = 2 \\times 0.40~\\mathrm{mol\\cdot L^{-1}} = 0.80~\\mathrm{mol\\cdot L^{-1}}$。"
+        }
+      ],
+      "answer": "钠离子浓度为 $0.80~\\mathrm{mol\\cdot L^{-1}}$。",
+      "takeaway": "牢记两步走流程：第一步将毫升换成升求盐的浓度；第二步务必检查所求离子的化学式脚标，切忌把盐的浓度直接当作目标离子的浓度。"
+    },
+    {
+      "question_id": "CHEM-BASE-0009-APPLY-2",
+      "problem": "$\\mathrm{0.10~mol\\,L^{-1}}$醋酸溶液中氢离子浓度能否直接写成同一数值？",
+      "think": "题目考查强电解质与弱电解质在溶液中电离行为的区别。醋酸是弱酸，在水中存在微弱的不完全电离平衡，不能直接把分析浓度套用为氢离子的平衡浓度。",
+      "steps": [
+        {
+          "title": "明确醋酸在水溶液中的弱电解质属性",
+          "body": "醋酸（$\\mathrm{CH_3COOH}$）是一元弱酸，在水中仅部分电离，存在电离平衡：$\\mathrm{CH_3COOH \\rightleftharpoons CH_3COO^- + H^+}$。常温下其电离度通常仅为百分之一左右。"
+        },
+        {
+          "title": "辨析分析浓度与平衡浓度的本质区别",
+          "body": "标称的 $0.10~\\mathrm{mol\\cdot L^{-1}}$ 是醋酸溶液的分析浓度（形式浓度），它统计的是溶液中未电离的 $\\mathrm{CH_3COOH}$ 分子与已电离的 $\\mathrm{CH_3COO^-}$ 离子的总和，即 $c(\\mathrm{CH_3COOH}) + c(\\mathrm{CH_3COO^-}) = 0.10~\\mathrm{mol\\cdot L^{-1}}$。"
+        },
+        {
+          "title": "评估实际电离产生的氢离子平衡浓度",
+          "body": "由于绝大部分醋酸分子以未电离的分子状态存在，溶液中电离出的氢离子实际平衡浓度 $c(\\mathrm{H^+})$ 远小于 $0.10~\\mathrm{mol\\cdot L^{-1}}$（常温下约为 $1.3 \\times 10^{-3}~\\mathrm{mol\\cdot L^{-1}}$）。因此不能直接写成同一数值。"
+        }
+      ],
+      "answer": "不能。醋酸是弱电解质，在水中只能部分电离；$0.10~\\mathrm{mol\\cdot L^{-1}}$ 是包含分子与离子的分析浓度，实际平衡电离出的氢离子浓度远小于 $0.10~\\mathrm{mol\\cdot L^{-1}}$。",
+      "takeaway": "审题遇到酸碱溶液时，必须首先判定其强弱：强酸强碱完全电离可直乘系数，弱酸弱碱部分电离其实际离子浓度远小于标称浓度。"
+    }
+  ],
+  "pitfalls": [
+    "误把加入水的体积当作溶液的体积：在计算 $c = \\frac{n}{V}$ 时，分母 $V$ 必须是溶质溶解定容后的最终溶液体积，绝不能用加水体积代替（固体溶解或液体混合通常伴随体积改变）。",
+    "忽视离子在化学式中的脚标倍数：计算多价离子或多聚盐时（如 $\\mathrm{Al_2(SO_4)_3}$、$\\mathrm{Ba(OH)_2}$），直接把盐的浓度当作某种离子的浓度，漏乘化学式中的原子或基团脚标。",
+    "将弱电解质的形式浓度直接当作离子浓度：弱酸、弱碱在水中仅部分电离，其电离出的离子平衡浓度远低于标称浓度，绝不能按完全电离处理。"
+  ],
+  "summary": [
+    "物质的量浓度基本定义：$c_B = \\frac{n_B}{V}$，单位通常为 $\\mathrm{mol\\cdot L^{-1}}$；其中 $V$ 必须是溶液最终体积，绝非加入溶剂的体积。",
+    "强电解质离子浓度计算：$c(\\text{离子}) = c(\\text{溶质}) \\cdot \\nu(\\text{离子})$，必须严格乘以化学式中的离子脚标系数。",
+    "溶液均一性与物理量性质：浓度是强度性质，取出一部分溶液其浓度不变；物质的量是广延性质，随取样体积成比例减少。",
+    "形式浓度与平衡浓度界限：标称浓度代表总物料守恒量；弱电解质由于不完全电离，其实际离子平衡浓度远小于标称分析浓度。"
+  ],
+  "tips": [
+    {
+      "title": "离子浓度只看“化学式下标 × 溶质浓度”，与体积无关",
+      "body": "从同一瓶溶液中取出任意体积，溶质物质的量浓度 $c$ 不变；求强电解质溶液中某离子浓度只需用 $c(\\text{离子}) = c(\\text{溶质}) \\times \\text{下标}$，如 $0.1\\,\\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{Al_2(SO_4)_3}$ 溶液中 $c(\\mathrm{SO_4^{2-}})=0.3\\,\\mathrm{mol\\cdot L^{-1}}$（不考虑水解时）。"
+    },
+    {
+      "title": "求溶液体积严禁直接把溶质和溶剂体积相加",
+      "body": "配制溶液时 $c = n/V$ 中的 $V$ 是最终溶液的体积（单位必须为 $\\mathrm{L}$）而非所加水的体积；若已知溶液总质量 $m$ 和密度 $\\rho$，须通过 $V = m/\\rho$ 换算溶液体积后再求浓度。"
+    }
+  ],
+  "practice": [],
+  "practice_guides": [],
+  "questions": [
+    {
+      "id": "CHEM-BASE-0009-P01",
+      "type": "mcq",
+      "stem": "配制 $250\\,\\mathrm{mL}\\;0.20\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{CuSO_4}$ 溶液，下列操作与计算完全正确的是（　　）",
+      "options": [
+        "称取胆矾晶体（$\\mathrm{CuSO_4\\cdot 5H_2O}$）$8.0\\,\\mathrm{g}$，溶于 $250\\,\\mathrm{mL}$ 水中",
+        "称取无水硫酸铜粉末 $8.0\\,\\mathrm{g}$，溶于适量水并转移至 $250\\,\\mathrm{mL}$ 容量瓶中定容",
+        "从配好的溶液中取出 $50\\,\\mathrm{mL}$，取出溶液中 $\\mathrm{Cu^{2+}}$ 的物质的量浓度变为 $0.040\\,\\mathrm{mol\\cdot L^{-1}}$",
+        "从配好的溶液中取出 $50\\,\\mathrm{mL}$，取出溶液中 $\\mathrm{SO_4^{2-}}$ 的物质的量为 $0.050\\,\\mathrm{mol}$"
+      ],
+      "answer": "B",
+      "analysis": [
+        "第一步（计算所需溶质质量并核对定容原则）：所需溶质 $n(\\mathrm{CuSO_4}) = 0.250\\,\\mathrm{L}\\times 0.20\\,\\mathrm{mol\\cdot L^{-1}} = 0.050\\,\\mathrm{mol}$；无水 $\\mathrm{CuSO_4}$ 摩尔质量为 $160\\,\\mathrm{g\\cdot mol^{-1}}$，需称取 $0.050\\times 160 = 8.0\\,\\mathrm{g}$，且必须定容至溶液总体积 $250\\,\\mathrm{mL}$，而非加入 $250\\,\\mathrm{mL}$ 水，选项 B 正确，选项 A 错误（若用胆矾需 $0.050\\times 250 = 12.5\\,\\mathrm{g}$）；",
+        "第二步（核对溶液均一性与取出量）：溶液具有均一性，取出任意体积后浓度仍为 $0.20\\,\\mathrm{mol\\cdot L^{-1}}$，选项 C 错误；取出 $50\\,\\mathrm{mL}$ 溶液中含 $\\mathrm{SO_4^{2-}}$ 为 $0.050\\,\\mathrm{L}\\times 0.20\\,\\mathrm{mol\\cdot L^{-1}} = 0.010\\,\\mathrm{mol}$，选项 D 错误。综上选 B。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-BASE-0009-P02",
+      "type": "mcq",
+      "stem": "将 $100\\,\\mathrm{mL}\\;0.10\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{BaCl_2}$ 溶液与 $100\\,\\mathrm{mL}\\;0.20\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{NaCl}$ 溶液充分混合（假设混合后溶液总体积为 $200\\,\\mathrm{mL}$），混合后溶液中 $\\mathrm{Cl^-}$ 的物质的量浓度为（　　）",
+      "options": [
+        "$0.10\\,\\mathrm{mol\\cdot L^{-1}}$",
+        "$0.15\\,\\mathrm{mol\\cdot L^{-1}}$",
+        "$0.20\\,\\mathrm{mol\\cdot L^{-1}}$",
+        "$0.30\\,\\mathrm{mol\\cdot L^{-1}}$"
+      ],
+      "answer": "C",
+      "analysis": [
+        "第一步（分别计算两溶液中氯离子的物质的量）：$\\mathrm{BaCl_2}$ 溶液中 $n_1(\\mathrm{Cl^-}) = 2\\times 0.100\\,\\mathrm{L}\\times 0.10\\,\\mathrm{mol\\cdot L^{-1}} = 0.020\\,\\mathrm{mol}$；$\\mathrm{NaCl}$ 溶液中 $n_2(\\mathrm{Cl^-}) = 1\\times 0.100\\,\\mathrm{L}\\times 0.20\\,\\mathrm{mol\\cdot L^{-1}} = 0.020\\,\\mathrm{mol}$；",
+        "第二步（汇总总物质的量除以混合后总体积）：混合后 $n_{\\text{总}}(\\mathrm{Cl^-}) = 0.040\\,\\mathrm{mol}$，总体积 $V = 0.200\\,\\mathrm{L}$，故 $c(\\mathrm{Cl^-}) = \\frac{0.040\\,\\mathrm{mol}}{0.200\\,\\mathrm{L}} = 0.20\\,\\mathrm{mol\\cdot L^{-1}}$。综上选 C。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-BASE-0009-P03",
+      "type": "fill",
+      "stem": "$100\\,\\mathrm{mL}\\;0.30\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{AlCl_3}$ 溶液中 $\\mathrm{Cl^-}$ 的物质的量浓度为 ______；若要配制 $200\\,\\mathrm{mL}$ 与其 $\\mathrm{Cl^-}$ 浓度相等的 $\\mathrm{CaCl_2}$ 溶液，需要溶质 $\\mathrm{CaCl_2}$ 的物质的量为 ______。",
+      "answer": "$0.90\\,\\mathrm{mol\\cdot L^{-1}}$；$0.090\\,\\mathrm{mol}$",
+      "accepted": [
+        "0.90 mol/L；0.090 mol",
+        "0.9 mol/L；0.09 mol",
+        "0.90 mol·L⁻¹；0.090 mol",
+        "0.90；0.090"
+      ],
+      "rubric": [
+        "根据氯化铝电离出 3 倍氯离子算出氯离子浓度为 0.90 mol/L",
+        "由 200 mL 溶液含 0.18 mol 氯离子及每个氯化钙含 2 个氯离子求得需要 0.090 mol 氯化钙"
+      ],
+      "analysis": [
+        "第一步（求氯化铝溶液中氯离子浓度）：$1\\,\\mathrm{mol}\\,\\mathrm{AlCl_3}$ 电离出 $3\\,\\mathrm{mol}\\,\\mathrm{Cl^-}$，故 $c(\\mathrm{Cl^-}) = 3\\times 0.30 = 0.90\\,\\mathrm{mol\\cdot L^{-1}}$；",
+        "第二步（求等氯离子浓度的氯化钙物质的量）：$200\\,\\mathrm{mL}$ 溶液中需 $\\mathrm{Cl^-}$ 物质的量为 $0.200\\,\\mathrm{L}\\times 0.90\\,\\mathrm{mol\\cdot L^{-1}} = 0.18\\,\\mathrm{mol}$，每个 $\\mathrm{CaCl_2}$ 含 $2$ 个 $\\mathrm{Cl^-}$，故需 $n(\\mathrm{CaCl_2}) = \\frac{0.18}{2} = 0.090\\,\\mathrm{mol}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-BASE-0009-P04",
+      "type": "open",
+      "stem": "在实验室中配制 $500\\,\\mathrm{mL}\\;0.10\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{Na_2CO_3}$ 溶液。试回答下列问题：\n(1) 计算需要称量无水碳酸钠固体的质量；\n(2) 若改用十水合碳酸钠晶体（$\\mathrm{Na_2CO_3\\cdot 10H_2O}$）配制，计算需要称取晶体的质量；\n(3) 说明该溶液中碳酸根离子的实际平衡浓度是否严格等于 $0.10\\,\\mathrm{mol\\cdot L^{-1}}$，并简述理由。",
+      "answer": "(1) $5.3\\,\\mathrm{g}$；(2) $14.3\\,\\mathrm{g}$；(3) 不严格等于 $0.10\\,\\mathrm{mol\\cdot L^{-1}}$，略小于 $0.10\\,\\mathrm{mol\\cdot L^{-1}}$，因为 $\\mathrm{CO_3^{2-}}$ 在水溶液中发生部分水解。",
+      "rubric": [
+        "算出所需碳酸钠物质的量为 0.050 mol，求得无水碳酸钠质量 5.3 g（2分）",
+        "准确算出十水合碳酸钠摩尔质量 286 g/mol，求得需称取晶体质量 14.3 g（2分）",
+        "明确指出碳酸根离子实际平衡浓度略小于 0.10 mol/L，并写出水解平衡理由（2分）"
+      ],
+      "max_score": 6,
+      "analysis": [
+        "第一步（计算无水碳酸钠质量）：$n(\\mathrm{Na_2CO_3}) = 0.500\\,\\mathrm{L}\\times 0.10\\,\\mathrm{mol\\cdot L^{-1}} = 0.050\\,\\mathrm{mol}$，$m(\\mathrm{Na_2CO_3}) = 0.050\\times 106 = 5.3\\,\\mathrm{g}$；",
+        "第二步（计算十水合碳酸钠晶体质量）：$M(\\mathrm{Na_2CO_3\\cdot 10H_2O}) = 106 + 10\\times 18 = 286\\,\\mathrm{g\\cdot mol^{-1}}$，故需称取晶体 $0.050\\times 286 = 14.3\\,\\mathrm{g}$；",
+        "第三步（区分形式浓度与实际平衡浓度）：$\\mathrm{CO_3^{2-}}$ 在水溶液中发生微弱水解（$\\mathrm{CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^- + OH^-}$），部分 $\\mathrm{CO_3^{2-}}$ 转化为 $\\mathrm{HCO_3^-}$，故实际平衡浓度略小于 $0.10\\,\\mathrm{mol\\cdot L^{-1}}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    }
+  ],
+  "retest": [
+    {
+      "id": "CHEM-BASE-0009-P05",
+      "type": "mcq",
+      "stem": "下列各溶液中，所含 $\\mathrm{Cl^-}$ 的物质的量浓度与 $100\\,\\mathrm{mL}\\;0.30\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{AlCl_3}$ 溶液中 $\\mathrm{Cl^-}$ 浓度相等的是（　　）",
+      "options": [
+        "$300\\,\\mathrm{mL}\\;0.30\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{NaCl}$ 溶液",
+        "$150\\,\\mathrm{mL}\\;0.45\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{CaCl_2}$ 溶液",
+        "$100\\,\\mathrm{mL}\\;0.90\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{KClO_3}$ 溶液",
+        "$200\\,\\mathrm{mL}\\;0.15\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{FeCl_3}$ 溶液"
+      ],
+      "answer": "B",
+      "analysis": [
+        "第一步（求基准溶液中氯离子浓度）：基准液中 $c(\\mathrm{Cl^-}) = 3\\times 0.30 = 0.90\\,\\mathrm{mol\\cdot L^{-1}}$，离子浓度只与溶质浓度和电离化学式下标有关，与溶液体积无关；",
+        "第二步（逐项核算）：\n选项 A 中 $c(\\mathrm{Cl^-}) = 0.30\\,\\mathrm{mol\\cdot L^{-1}}$；\n选项 B 中 $\\mathrm{CaCl_2}$ 电离出 $2$ 个 $\\mathrm{Cl^-}$，$c(\\mathrm{Cl^-}) = 2\\times 0.45 = 0.90\\,\\mathrm{mol\\cdot L^{-1}}$；\n选项 C 中 $\\mathrm{KClO_3}$ 电离出 $\\mathrm{ClO_3^-}$，不含 $\\mathrm{Cl^-}$；\n选项 D 中 $c(\\mathrm{Cl^-}) = 3\\times 0.15 = 0.45\\,\\mathrm{mol\\cdot L^{-1}}$。综上选 B。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-BASE-0009-P06",
+      "type": "fill",
+      "stem": "从 $500\\,\\mathrm{mL}\\;0.40\\,\\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{K_2SO_4}$ 溶液中准确取出 $25.0\\,\\mathrm{mL}$ 置于烧杯中。则取出液中 $\\mathrm{K^+}$ 的物质的量浓度为 ______，取出液中含 $\\mathrm{K^+}$ 的物质的量为 ______。",
+      "answer": "$0.80\\,\\mathrm{mol\\cdot L^{-1}}$；$0.020\\,\\mathrm{mol}$",
+      "accepted": [
+        "0.80 mol/L；0.020 mol",
+        "0.8 mol/L；0.02 mol",
+        "0.80 mol·L⁻¹；0.020 mol",
+        "0.80；0.020"
+      ],
+      "rubric": [
+        "依据溶液均一性及化学式下标算出取出液中钾离子浓度仍为 0.80 mol/L",
+        "用浓度乘以取出体积 0.0250 L 求得钾离子物质的量为 0.020 mol"
+      ],
+      "analysis": [
+        "第一步（计算钾离子浓度）：溶液具有均一稳定性，浓度不随取出体积变化；每个 $\\mathrm{K_2SO_4}$ 含 $2$ 个 $\\mathrm{K^+}$，故 $c(\\mathrm{K^+}) = 2\\times 0.40 = 0.80\\,\\mathrm{mol\\cdot L^{-1}}$；",
+        "第二步（计算取出液中钾离子物质的量）：$n(\\mathrm{K^+}) = c(\\mathrm{K^+})\\cdot V_{\\text{取}} = 0.80\\,\\mathrm{mol\\cdot L^{-1}}\\times 0.0250\\,\\mathrm{L} = 0.020\\,\\mathrm{mol}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    }
+  ],
+  "meta": {
+    "source": [
+      "js/data/chemistry.js#CHEM-BASE-0009"
+    ],
+    "human_reviewed": false,
+    "open_questions": [],
+    "issues": []
+  }
+}

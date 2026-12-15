@@ -1,0 +1,66 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "LOGIC",
+  "module_name": "集合与常用逻辑",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-MATH-LOGIC-ORIG01",
+      "knowledge_id": "MATH-LOGIC-0005",
+      "chapter": "集合与常用逻辑",
+      "section": "逻辑",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（全称量词命题否定与指数不等式）",
+      "source_year": 2024,
+      "region": "通用",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "量词命题",
+        "命题否定",
+        "概念本质"
+      ],
+      "stem": "命题 $p$：“$\\forall x \\in \\mathbb{R}, \\mathrm{e}^x - x - 1 \\ge 0$”的否定 $\\neg p$ 为（　　）",
+      "options": [
+        "$\\exists x_0 \\in \\mathbb{R}, \\mathrm{e}^{x_0} - x_0 - 1 < 0$",
+        "$\\exists x_0 \\in \\mathbb{R}, \\mathrm{e}^{x_0} - x_0 - 1 \\le 0$",
+        "$\\forall x \\in \\mathbb{R}, \\mathrm{e}^x - x - 1 < 0$",
+        "$\\forall x \\in \\mathbb{R}, \\mathrm{e}^x - x - 1 \\le 0$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "含全称量词命题的否定规则：全称改特称（$\\forall$ 变 $\\exists$），结论取反面（$\\ge$ 变 $<$）。",
+        "pitfall": "误将全称量词保留，或将“大于等于”的反面误写为“小于等于”。"
+      },
+      "analysis": [
+        "第一步（应用全称量词否定语法）：全称量词“$\\forall x \\in M, p(x)$”的否定形式严格定义为特称量词“$\\exists x_0 \\in M, \\neg p(x_0)$”。",
+        "第二步（结论不等号严格取反）：原命题结论条件为 $\\mathrm{e}^x - x - 1 \\ge 0$，其严格对立面为 $\\mathrm{e}^{x_0} - x_0 - 1 < 0$。因此命题 $p$ 的否定为：$\\exists x_0 \\in \\mathbb{R}, \\mathrm{e}^{x_0} - x_0 - 1 < 0$。选项 A 正确。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "secondary_ids": [
+        "MATH-LOGIC-0003"
+      ],
+      "tag_version": "v2"
+    }
+  ]
+}

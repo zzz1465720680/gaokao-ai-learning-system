@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryIronCopper(v){
+    var registry={"CHEM-ELEM-0008": {"asset": "assets/diagrams/iron-states-copper-five-CHEM-ELEM-0008.svg", "width": 900, "height": 2130, "alt": "铁的价态、证据与铜完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0009": {"asset": "assets/diagrams/iron-states-copper-five-CHEM-ELEM-0009.svg", "width": 900, "height": 2260, "alt": "铁的价态、证据与铜完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0010": {"asset": "assets/diagrams/iron-states-copper-five-CHEM-ELEM-0010.svg", "width": 900, "height": 2180, "alt": "铁的价态、证据与铜完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0011": {"asset": "assets/diagrams/iron-states-copper-five-CHEM-ELEM-0011.svg", "width": 900, "height": 2180, "alt": "铁的价态、证据与铜完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0012": {"asset": "assets/diagrams/iron-states-copper-five-CHEM-ELEM-0012.svg", "width": 900, "height": 2180, "alt": "铁的价态、证据与铜完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-iron-copper' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-iron-copper',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'铁价态与铜完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

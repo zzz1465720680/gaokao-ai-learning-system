@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="boot-splash-on boot-splash-waiting">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>高考 AI 备考系统</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg?v=20261125-icon-3">
+<link rel="icon" type="image/x-icon" href="assets/icon.ico?v=20261125-icon-3">
+<style id="bootSplashCritical">html.boot-splash-on,html.boot-splash-on body{margin:0;padding:0}html.boot-splash-on:not(.boot-leaving-bg),html.boot-splash-on:not(.boot-leaving-bg) body{background:#e2e9e7;overflow:hidden}html.boot-splash-waiting #app{visibility:hidden}.app-boot-splash{position:fixed;inset:0;z-index:9999;background:#e2e9e7}</style>
+<link rel="preload" as="image" type="image/webp" href="assets/boot-splash-hero.webp?v=20261126-splash-4" media="(min-width: 641px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/boot-splash-mobile.webp?v=20261126-splash-4" media="(max-width: 640px)" fetchpriority="high">
+<link rel="stylesheet" href="css/boot-splash.css?v=20261204-perf-1">
+<link rel="stylesheet" href="css/style.css?v=20261209-text-sel-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/course-content.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/subjects.css?v=20261209-scroll-perf-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/reading-room.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/science-reading.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/ink-layers.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/study-assist.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/question-followup.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/navigation.css?v=20261215-cleanup-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/chinese-workbench.css?v=20261214-topbar-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/star-map.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/focus-mode.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/scratchpad.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/handwriting-pad.css?v=20261214-ink-rw2" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/handwriting-ime.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/tablet-mode.css?v=20261214-pen-4" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/doubt-annotator.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/word-lookup.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/extracurricular.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/scene-backdrop.css?v=20261214-topbar-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/dark-lamp-paper.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
+</head>
+<body>
+
+<div id="appBootSplash" class="app-boot-splash" role="status" aria-live="polite" aria-busy="true" aria-label="系统正在加载">
+  <div class="boot-scene" aria-hidden="true">
+    <picture class="boot-picture">
+      <source media="(max-width: 640px)" srcset="assets/boot-splash-mobile.webp?v=20261126-splash-4" type="image/webp">
+      <img class="boot-scene-img" src="assets/boot-splash-hero.webp?v=20261126-splash-4" alt="" width="1920" height="1080" decoding="async" fetchpriority="high">
+    </picture>
+    <div class="boot-sunlight"></div>
+  </div>
+
+  <div class="boot-topbar">
+    <div class="boot-brand">高考 AI 备考</div>
+    <div class="boot-subjects" aria-label="六科载入进度">
+      <span class="boot-subj" data-idx="0">语文</span>
+      <span class="boot-subj" data-idx="1">数学</span>
+      <span class="boot-subj" data-idx="2">英语</span>
+      <span class="boot-subj" data-idx="3">物理</span>
+      <span class="boot-subj" data-idx="4">化学</span>
+      <span class="boot-subj" data-idx="5">生物</span>
+    </div>
+  </div>
+
+  <div class="boot-hero">
+    <div class="boot-title" role="heading" aria-level="1" aria-label="高考 AI 备考系统">
+      <span class="boot-title-mask" aria-hidden="true"><span class="boot-title-text">高考 AI 备考系统</span></span>
+    </div>
+    <p class="boot-subtitle">2027 福建六科循序备考，今天从清晨书桌开始。</p>
+    <div class="boot-action-wrap">
+      <button type="button" class="boot-anchor" id="bootAnchorBtn">
+        <span class="boot-fill" aria-hidden="true"></span>
+        <span class="boot-fill-edge" aria-hidden="true"></span>
+        <span class="boot-anchor-face boot-meter">
+          <span class="boot-stage-text">准备今日学习空间</span>
+          <span class="boot-pct">0%</span>
+        </span>
+        <span class="boot-anchor-face boot-ready-face">
+          <span class="boot-countdown">距 2027 高考 <b class="boot-days">0</b> 天 · 进入书桌</span>
+          <span class="boot-ready-fallback">书桌已就绪 · 进入书桌</span>
+        </span>
+      </button>
+      <p class="boot-skip">点击或按任意键立即进入</p>
+    </div>
+  </div>
+</div>
+<script src="js/ui/boot-splash.js?v=20261208-fast-boot-1"></script>
+
+<div id="app">
+
+  <!-- ============ 侧边导航 ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-title">高考备考</div>
+      <div class="brand-sub">AI 学习系统</div>
+      <div class="brand-ver" id="brandVer">Master Plan v1.0</div>
+    </div>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#today" class="nav-item" data-page="today">今天</a>
+      <a href="#courses" class="nav-item" data-page="courses">课程库</a>
+      <a href="#records" class="nav-item" data-page="records">学习记录</a>
+      <a href="#chineseWorkbench" class="nav-item" data-page="chineseWorkbench">语文训练</a>
+      <a href="#extracurricular" class="nav-extra-item" data-page="extracurricular"><span>课外拓展</span><span class="nav-extra-badge">微课</span></a>
+      <div class="nav-divider" role="separator" aria-hidden="true"></div>
+      <a href="#settings" class="nav-item" data-page="settings">设置</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-countdown-card" aria-label="2027 高考倒计时">
+        <div class="sidebar-cd-kicker">
+          <span class="sidebar-cd-dot" aria-hidden="true"></span>
+          <span>2027 高考</span>
+        </div>
+        <div class="sidebar-cd-main" id="sideCountdown">—</div>
+        <div class="sidebar-cd-sub" id="sideDayInfo">—</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ 主区 ============ -->
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="菜单">☰</button>
+      <div class="topbar-title">
+        <h1 id="pageTitle">今天</h1>
+        <div class="topbar-sub" id="pageSub">—</div>
+      </div>
+      <div class="topbar-page-slot" id="topbarPageSlot"></div>
+      <div class="topbar-right">
+        <span class="badge" id="statusBadge">—</span>
+        <button class="icon-btn" id="reloadBtn" aria-label="重新载入页面" title="重新载入最新课程数据">↻</button>
+        <button class="btn" id="doubtCaptureBtn" type="button" title="框选截图并直接发给 AI（快捷键 K1 / Alt+D / F6）" hidden>圈选疑惑</button>
+        <button class="btn" id="annotateBtn" type="button" title="开启或收起原题批注（Alt+Shift+A；V 切答题 · 按住空格临时答题）" hidden>原题批注</button>
+        <button class="btn" id="scratchpadBtn" type="button" title="草稿纸（快捷键 Alt+S）" hidden>草稿纸</button>
+        <button class="btn" id="askAiBtn" type="button" title="打开或关闭问 AI（K2 / Alt+A）" hidden>问 AI</button>
+        <button class="btn" id="fullscreenBtn" type="button" aria-pressed="false" title="F11 切换全屏" hidden>全屏</button>
+        <button class="icon-btn" id="closeAppBtn" aria-label="退出学习系统" title="保存并退出桌面客户端" hidden>✕</button>
+        <button class="icon-btn" id="themeBtn" aria-label="切换主题">◐</button>
+      </div>
+    </header>
+
+    <div id="storageAlert" role="alert" class="storage-alert" hidden></div>
+    <main id="view" class="view"><!-- 页面渲染到这里 --></main>
+
+    <footer class="footer">
+      <span>学习计划 <b id="footVer">v1.0</b> · 数据保存在本机客户端</span>
+      <span class="dot">·</span>
+      <span id="footSave">—</span>
+    </footer>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<!-- 数据层（课程 + Daily Plan + 知识库 + 题库 + 来源登记，由 tools/*.py 生成） -->
+<script src="js/data/course.js?v=20261215-public-1" defer></script>
+<script src="js/data/dailyPlans.js?v=20260920-2" defer></script>
+<script src="js/data/knowledgeBase.js?v=20260920-2" defer></script>
+<script src="js/data/sources.js?v=20261215-public-1" defer></script>
+<script src="js/data/questionBank.js?v=20260920-2" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="questionBank5" data-url="js/data/questionBank5.js?v=20261212-nightly-1"></script>
+<!-- 核心层：存储 / 引擎 / 选题引擎 / 每日课程备课 -->
+<script src="js/core/storage_db.js?v=20260930-1" defer></script>
+<script src="js/core/store.js?v=20261215-public-1" defer></script>
+<script src="js/core/async_utils.js?v=20261128-arch-2" defer></script>
+<script src="js/core/lazy_data.js?v=20261208-fast-boot-2" defer></script>
+<script src="js/core/fuzhou_sun.js?v=20261127-scenes-1" defer></script>
+<script src="js/core/engine.js?v=20261125-round1-plan-1" defer></script>
+  <script src="js/core/exam_methods.js?v=20261213-methods-1" defer></script>
+<script src="js/core/review_policy.js?v=20261213-methods-1" defer></script>
+<script src="js/core/question_engine.js?v=20261125-maint-1" defer></script>
+<script src="js/core/lesson_contract.js?v=20261125-maint-1" defer></script>
+<script src="js/core/ai.js?v=20261209-grade-equiv-3" defer></script>
+<script src="js/data/wordList.js?v=20260920-2" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="wordList3500" data-url="js/data/wordList3500.js?v=20261206-dict-fix-1"></script>
+<script type="application/x-lazy-data" data-lazy-key="taskMaterials" data-url="js/data/learningMaterials.js?v=20260920-2"></script>
+<script type="application/x-lazy-data" data-lazy-key="taskContracts" data-url="js/data/taskContracts.js?v=20260920-2"></script>
+<script src="js/core/curriculum_runtime.js?v=20260920-2" defer></script>
+<script src="js/data/courseContent.js?v=20260920-2" defer></script>
+<script src="js/core/course_content.js?v=20261213-methods-1" defer></script>
+<script src="js/core/lesson.js?v=20261125-maint-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="speechOutput" data-url="js/data/speechOutput.js?v=20261206a"></script>
+<script src="js/core/speech_output.js?v=20261206a" defer></script>
+<script src="js/data/physics.js?v=20260921-2" defer></script>
+<script src="js/data/math.js?v=20260921-5" defer></script>
+<script src="js/data/chemistry.js?v=20260921-5" defer></script>
+<script src="js/data/biology.js?v=20261029-bio-gold-v3" defer></script>
+<script src="js/data/chinese.js?v=20261203-morning-1" defer></script>
+<script src="js/data/subjectConnections.js?v=20260921-5" defer></script>
+<script src="js/data/biologyContentPlugins.js?v=biology-calibration-evidence-plugin-20261007" defer></script>
+<script src="js/data/unifiedLessons.js?v=20261213-methods-2" defer></script>
+<script src="js/data/reviewBriefs.js?v=20261215-public-1" defer></script>
+<script src="js/core/subjects.js?v=20261213-methods-1" defer></script>
+<script src="js/core/review_selector.js?v=20261213-methods-1" defer></script>
+<script src="js/core/qbank5.js?v=20261125-maint-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="importedPapers" data-url="js/data/importedPapers.js?v=20260921-1"></script>
+<script src="js/core/papers.js?v=20261208-fast-boot-1" defer></script>
+<script src="js/data/physicsChecks.js?v=20260921-2" defer></script>
+<script src="js/core/learning_checks.js?v=20261213-methods-1" defer></script>
+<script src="js/core/remediation.js?v=20261213-methods-1" defer></script>
+<script src="js/core/study_flow.js?v=20261213-nav-3" defer></script>
+<script src="js/core/wrongbook.js?v=20261211-4mod-1" defer></script>
+<script src="js/core/mastery.js?v=20261213-methods-1" defer></script>
+<script src="js/core/topic_test.js?v=20261213-methods-1" defer></script>
+<script src="js/core/star_map.js?v=20261125-maint-1" defer></script>
+<script src="js/core/study_support.js?v=20261214-ink-rw1" defer></script>
+<script src="assets/vendor/katex/katex.min.js" defer></script>
+<script src="assets/vendor/katex/auto-render.min.js" defer></script>
+<!-- UI 层 -->
+<script src="js/ui/dom.js?v=20261211-4mod-1" defer></script>
+<script src="js/ui/page-lifecycle.js?v=20261128-arch-2" defer></script>
+<script src="js/ui/ink-session.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/ink-engine.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/reference-panels.js?v=20261206a" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="teachingGuides" data-url="js/data/teachingGuides.js?v=20261206a"></script>
+<script src="js/data/scienceGuideSeed.js?v=module-interface-20261008" defer></script>
+<script src="js/data/scienceBaseModuleManifest.js?v=module-interface-20261008" defer></script>
+<script src="js/data/scienceModuleManifest.js?v=science-modules-20261007" defer></script>
+<script src="js/core/science-guide-modules.js?v=20261120-perf-fs-2" defer></script>
+<script src="js/data/science-modules/legacy-science-001.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-002.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-003.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-004.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-005.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-006.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-007.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-008.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-009.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-010.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-011.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-012.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-013.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-014.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-015.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-016.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-017.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-018.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-019.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-020.js?v=20261029-bio-lesson3-v2" defer></script>
+<script src="js/data/science-modules/legacy-science-021.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-022.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-023.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-024.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-025.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-026.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-027.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-028.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-029.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-030.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-031.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-032.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-033.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/legacy-science-034.js?v=module-interface-20261008" defer></script>
+<script src="js/data/science-modules/biology-microbiology-evidence-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-cell-engineering-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-embryos-dna-tools-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-expression-verification-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-biosafety-microscopy-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-observation-controls-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-quantitative-experiments-five.js?v=science-modules-20261007" defer></script>
+<script src="js/data/science-modules/biology-calibration-evidence-four.js?v=science-modules-20261007" defer></script>
+<script src="js/core/science-guide-modules-finish.js?v=science-modules-20261007" defer></script>
+<script src="js/ui/pages-dashboard.js?v=20261210-examdate-1" defer></script>
+<script src="js/ui/pages-plan.js?v=20261119-settings-redesign-1" defer></script>
+<script src="js/ui/pages-kb.js?v=20260921-1" defer></script>
+<script src="js/ui/pages-lesson.js?v=20261125-pen-fix-1" defer></script>
+<script src="js/ui/pages-modules.js?v=20260920-2" defer></script>
+<script src="js/ui/pages-records.js?v=20261125-maint-1" defer></script>
+<script src="js/ui/pages-learning.js?v=20261126-pen-shift-fix-1" defer></script>
+<script src="js/ui/pages-courses.js?v=20261127-v4-1" defer></script>
+<script src="js/ui/handwriting-pad-dual.js?v=20261214-pen-4" defer></script>
+<script src="js/ui/handwriting-pad.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/handwriting-ime.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/transition-scenes.js?v=20261213-methods-1" defer></script>
+<script src="js/ui/pages-library.js?v=20261214-classroom-5" defer></script>
+<script src="js/ui/exam-methods.js?v=20261214-classroom-5" defer></script>
+<script src="js/ui/physics-interactive-models.js?v=20261125-maint-1" defer></script>
+<script src="js/ui/pages-physics.js?v=20261214-ink-rw2" defer></script>
+<script src="js/ui/pages-papers.js?v=20261213-methods-1" defer></script>
+<script src="js/ui/pages-study-flow.js?v=20261214-ink-rw2" defer></script>
+<script src="js/ui/teaching-diagrams.js?v=20261029-bio-layout-fix-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="solidGeometryFigures" data-url="js/data/solidGeometryFigures.js?v=20261005-courses-1"></script>
+<script src="js/ui/solid-geometry-diagrams.js?v=20261208-fast-boot-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="physicsKinematicsFigures" data-url="js/data/physicsKinematicsFigures.js?v=20261007-physics-electromagnetic-synthesis"></script>
+<script src="js/ui/physics-kinematics-diagrams.js?v=20261208-fast-boot-1" defer></script>
+<script src="js/ui/pages-teaching.js?v=20261214-ink-rw2" defer></script>
+<script src="js/ui/pages-settings-roadmap.js?v=20261128-arch-6" defer></script>
+<script src="js/ui/pages-settings-modals.js?v=20261128-arch-8" defer></script>
+<script src="js/ui/pages-settings.js?v=20261215-public-1" defer></script>
+<script src="js/ui/pages-speech-output.js?v=20261119-settings-redesign-1" defer></script>
+<script src="js/core/math_plot.js?v=20261005-inequality-regions-1" defer></script>
+<script src="assets/vendor/markdown-it/markdown-it.min.js" defer></script>
+<script src="js/ui/chat_markdown.js?v=20261125-askai-unlimited-1" defer></script>
+<script src="js/ui/text-selection-core.js?v=20261214-ink-rw1" defer></script>
+<script src="js/ui/study-assist.js?v=20261214-pen-3" defer></script>
+<script src="js/ui/question-followup.js?v=20261209-mark-math-1" defer></script>
+<script src="js/ui/word-lookup-dict.js?v=20261206-dict-fix-1" defer></script>
+<script src="js/ui/word-lookup.js?v=20261214-ink-rw1" defer></script>
+<script src="js/ui/word-lookup-sentence.js?v=20261209-sent-pop-2" defer></script>
+<script src="js/ui/scratchpad-render.js?v=20261215-eraser-1" defer></script>
+<script src="js/ui/scratchpad-anchors.js?v=20261214-ink-rw1" defer></script>
+<script src="js/ui/page-annotator.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/scratchpad.js?v=20261215-eraser-2" defer></script>
+<script src="js/ui/tablet-mode.js?v=20261214-pen-4" defer></script>
+<script src="js/ui/study-experience.js?v=20261214-classroom-5" defer></script>
+<script src="js/ui/doubt-annotator.js?v=20261214-ink-rw1" defer></script>
+<script src="js/ui/desktop-window.js?v=20261128-arch-3" defer></script>
+<script src="js/ui/focus-mode.js?v=20261215-cleanup-1" defer></script>
+<script src="js/ui/pages-navigation.js?v=20261215-cleanup-1" defer></script>
+<script src="js/ui/pages-navigation-courses.js?v=20261213-nav-1" defer></script>
+<script src="js/ui/pages-navigation-records.js?v=20261213-nav-1" defer></script>
+<script src="js/ui/pages-navigation-queues.js?v=20261214-classroom-5" defer></script>
+<script src="js/ui/pages-topic-test.js?v=20261126-pen-shift-fix-2" defer></script>
+<script src="js/ui/pages-star-map.js?v=20261128-arch-2" defer></script>
+<script src="js/core/chinese-connector.js?v=20261125-maint-1" defer></script>
+<script src="js/core/chinese-context.js?v=20261007-chinese-closed-feedback" defer></script>
+<script src="js/core/chinese-training.js?v=20261007-chinese-closed-feedback" defer></script>
+<script src="js/ui/pages-chinese-training.js?v=20261125-maint-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="chineseWorkbench" data-url="js/data/chineseWorkbenchData.js?v=20261122-chinese-2"></script>
+<script src="js/core/chinese-evaluator.js?v=20261125-maint-1" defer></script>
+<script src="js/ui/pages-chinese-workbench.js?v=20261214-topbar-1" defer></script>
+<script type="application/x-lazy-data" data-lazy-key="extracurricular" data-url="js/data/extracurricularData.js?v=20261203-crypto-v2"></script>
+<script src="js/ui/pages-extracurricular.js?v=20261203-glm54-1" defer></script>
+<script src="js/ui/scene-backdrop.js?v=20261209-banana3-25d-5" defer></script>
+<script src="js/ui/app.js?v=20261215-cleanup-1" defer></script>
+</body>
+</html>

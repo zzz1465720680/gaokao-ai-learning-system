@@ -1,0 +1,783 @@
+/* ==========================================================================
+   handwriting-pad.css — 题内手写答题卡 & 双留存手写回看（「宣纸竹青 · 暗夜书桌」）
+   ========================================================================== */
+
+.hw-linked-ctrl-hidden {
+  display: none !important;
+}
+
+.hw-pad-root {
+  margin: 10px 0 12px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 22%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--surface, #fffefa) 94%, #f6f2e8);
+  box-shadow: 0 4px 16px rgba(24, 42, 38, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  overflow: hidden;
+  transition: border-color 0.2s cubic-bezier(.22, 1, .36, 1), box-shadow 0.2s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-pad-root {
+  background: rgba(29, 31, 30, 0.90);
+  border-color: rgba(107, 211, 184, 0.20);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hw-pad-root.is-handwrite.is-active {
+  border-color: color-mix(in srgb, var(--accent, #1c7866) 56%, var(--border, #d8d2c6));
+  box-shadow:
+    0 6px 20px rgba(24, 62, 54, 0.08),
+    0 0 0 2px color-mix(in srgb, var(--accent, #1c7866) 12%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-pad-root.is-handwrite.is-active {
+  border-color: rgba(107, 211, 184, 0.46);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.34),
+    0 0 0 2px rgba(107, 211, 184, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.hw-pad-root.is-type {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin: 6px 0 6px;
+}
+
+.hw-pad-root.is-disabled {
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.hw-head-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 11px;
+  background: linear-gradient(180deg, rgba(245, 199, 107, 0.08) 0%, transparent 100%);
+  border-bottom: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 72%, transparent);
+}
+
+.hw-pad-root.is-type .hw-head-bar {
+  padding: 0 0 4px;
+  background: none;
+  border-bottom: none;
+}
+
+.hw-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border, #d8d2c6) 40%, transparent);
+  gap: 2px;
+}
+
+.hw-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  color: var(--text-2, #5c6a66);
+  font-size: 12.5px;
+  font-weight: 600;
+  min-height: 26px;
+  height: 26px;
+  line-height: 1;
+  padding: 0 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.18s cubic-bezier(.22, 1, .36, 1), color 0.18s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-mode-switch {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-mode-btn {
+  color: #9cb2ac;
+}
+
+.hw-mode-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.hw-mode-btn.is-active {
+  background: var(--accent, #1c7866);
+  color: #fff;
+  box-shadow: 0 1px 4px rgba(28, 120, 102, 0.28);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-mode-btn.is-active {
+  background: #2c8f7a;
+  color: #f4fbf9;
+}
+
+.hw-tools-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hw-tools-inline[hidden],
+.hw-pad-body[hidden],
+.hw-lightbox[hidden],
+.hw-inline-regrade[hidden] {
+  display: none !important;
+}
+
+.hw-tool-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface, #fff) 65%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 65%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-tool-group {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(122, 184, 163, 0.18);
+}
+
+.hw-tool-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  line-height: 1;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--text, #1e2b29);
+  cursor: pointer;
+  transition: background 0.16s, color 0.16s;
+}
+
+.hw-tool-btn[data-hw-tool="pen"][data-ink-color]:not([data-ink-color="ink"])::after {
+  content: '';
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--hw-brush-color, var(--accent, #1c7866));
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85);
+  pointer-events: none;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-tool-btn {
+  color: #d8e7e2;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-tool-btn:hover:not(:disabled) {
+  background: rgba(107, 211, 184, 0.16);
+  color: #f3fbf8;
+}
+
+.hw-tool-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.hw-tool-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent, #1c7866) 13%, transparent);
+}
+
+.hw-tool-btn.is-active,
+.hw-tool-btn.is-active:hover:not(:disabled) {
+  background: var(--accent, #1c7866);
+  color: #fff;
+}
+
+html[data-theme="dark"] .hw-tool-btn.is-active,
+html[data-theme="dark"] .hw-tool-btn.is-active:hover:not(:disabled) {
+  background: #2c8f7a;
+  color: #f4fbf9;
+}
+
+.hw-tool-btn.is-danger:hover:not(:disabled) {
+  background: rgba(207, 62, 54, 0.14);
+  color: #cf3e36;
+}
+
+.hw-tool-btn:disabled {
+  opacity: 0.36;
+  cursor: not-allowed;
+}
+
+.hw-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  height: 28px;
+  line-height: 1;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 34%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--accent, #1c7866) 8%, var(--surface, #fffefa));
+  color: var(--accent, #1c7866);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.16s, transform 0.16s;
+}
+
+.hw-pill-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.hw-pill-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent, #1c7866) 16%, var(--surface, #fffefa));
+}
+
+.hw-pill-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-pill-btn {
+  color: #79dcc3;
+  border-color: rgba(107, 211, 184, 0.32);
+  background: rgba(44, 143, 122, 0.16);
+}
+
+.hw-pad-body {
+  padding: 6px;
+}
+
+.hw-slots-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hw-slots-wrap.is-multi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  align-items: start;
+}
+
+.hw-slots-wrap.is-multi-grid > .hw-slot-stage {
+  grid-column: span 6;
+  min-width: 0;
+}
+
+.hw-slots-wrap.is-multi-grid > .hw-slot-stage.hw-span-2 {
+  grid-column: span 2;
+}
+
+.hw-slots-wrap.is-multi-grid > .hw-slot-stage.hw-span-3 {
+  grid-column: span 3;
+}
+
+.hw-slots-wrap.is-multi-grid > .hw-slot-stage.hw-span-6 {
+  grid-column: span 6;
+}
+
+@media (max-width: 560px) {
+  .hw-slots-wrap.is-multi-grid > .hw-slot-stage.hw-span-2,
+  .hw-slots-wrap.is-multi-grid > .hw-slot-stage.hw-span-3 {
+    grid-column: span 6;
+  }
+}
+
+.hw-slot-stage {
+  position: relative;
+  border-radius: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 80%, transparent);
+  background: #fcfaf4;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-slot-stage {
+  background: #151f20;
+  border-color: rgba(122, 184, 163, 0.16);
+}
+
+.hw-slot-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: color-mix(in srgb, var(--accent, #1c7866) 8%, transparent);
+  border-bottom: 1px dashed color-mix(in srgb, var(--accent, #1c7866) 24%, transparent);
+}
+
+.hw-slot-tag {
+  font-weight: 700;
+  color: var(--accent, #1c7866);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-slot-tag {
+  color: #79dcc3;
+}
+
+.hw-slot-unit {
+  color: var(--muted, #5c6a66);
+  font-size: 11.5px;
+}
+
+.hw-canvas-stage {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.hw-canvas-stage > .hw-canvas-static,
+.hw-canvas-stage > .hw-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hw-canvas-stage > .hw-canvas-static {
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hw-canvas {
+  display: block;
+  width: 100%;
+  z-index: 2;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+
+.hw-foot-hint {
+  margin-top: 7px;
+  font-size: 11.5px;
+  color: var(--muted, #62716d);
+  line-height: 1.45;
+}
+
+/* ---------------- 批改卡片：手写原图双留存 & 改字/改笔迹重评 ---------------- */
+.hw-submitted-box {
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 22%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--surface, #fffefa) 90%, #f4efe4);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-submitted-box {
+  background: rgba(28, 30, 29, 0.78);
+  border-color: rgba(107, 211, 184, 0.20);
+}
+
+.hw-submitted-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.hw-submitted-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent, #1c7866);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-submitted-label {
+  color: #7adbc2;
+}
+
+.hw-submitted-actions {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.hw-regrade-btn {
+  min-height: 26px;
+  line-height: 1.2;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 35%, var(--border, #d8d2c6));
+  background: var(--surface, #fff);
+  color: var(--accent, #1c7866);
+  cursor: pointer;
+}
+
+.hw-regrade-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent, #1c7866) 12%, var(--surface, #fff));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-regrade-btn {
+  background: rgba(34, 48, 49, 0.9);
+  color: #7adbc2;
+  border-color: rgba(107, 211, 184, 0.34);
+}
+
+.hw-submitted-img-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hw-submitted-thumb {
+  max-width: 100%;
+  max-height: 240px;
+  border-radius: 8px;
+  border: 1px solid rgba(30, 43, 41, 0.14);
+  background: #ffffff;
+  cursor: zoom-in;
+  object-fit: contain;
+}
+
+.hw-submitted-missing {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted, #62716d);
+}
+
+.hw-inline-regrade {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px dashed color-mix(in srgb, var(--accent, #1c7866) 45%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--surface, #fffefa) 95%, #f6f2e8);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-inline-regrade {
+  background: rgba(29, 31, 30, 0.92);
+}
+
+.hw-inline-regrade-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink, #1e2b29);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-inline-regrade-title {
+  color: #e6efec;
+}
+
+/* ---------------- 手写原图灯箱 ---------------- */
+.hw-lightbox,
+.hw-img-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-ink-lightbox, 230);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(10, 18, 17, 0.80);
+}
+
+.hw-img-lightbox[hidden] {
+  display: none !important;
+}
+
+.hw-lightbox-card {
+  max-width: min(94vw, 1080px);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--surface, #fffefa);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.42);
+}
+
+.hw-lightbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border, #d8d2c6);
+}
+
+.hw-lightbox-close {
+  border: 1px solid var(--border, #d8d2c6);
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  min-height: 28px;
+  line-height: 1.2;
+  padding: 4px 12px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.hw-lightbox-body {
+  padding: 16px;
+  overflow: auto;
+  background: #f5f2ea;
+  display: flex;
+  justify-content: center;
+}
+
+.hw-lightbox-img {
+  max-width: 100%;
+  height: auto;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------------- 大题双栏答题工作台（「宣纸竹青 · 暗夜书桌」） ---------------- */
+.hw-dual-trigger.has-col2::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent, #1c7866);
+  margin-left: 2px;
+}
+
+body.hw-dual-open {
+  overflow: hidden;
+}
+
+.hw-dual-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-ink-dual-desk, 135);
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse 68% 36% at 50% 0%, rgba(245, 199, 107, 0.11) 0%, transparent 70%),
+    color-mix(in srgb, var(--bg, #f4f1ea) 95%, #f6f2e8);
+  color: var(--text, #1e2b29);
+  animation: hwDualFadeIn 0.2s cubic-bezier(.22, 1, .36, 1);
+}
+
+.hw-dual-overlay[hidden] {
+  display: none !important;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-dual-overlay {
+  background:
+    radial-gradient(ellipse 68% 36% at 50% 0%, rgba(245, 199, 107, 0.08) 0%, transparent 70%),
+    rgba(20, 26, 26, 0.98);
+  color: #e6efe9;
+}
+
+@keyframes hwDualFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hw-dual-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 16px;
+  background: color-mix(in srgb, var(--surface, #fffefa) 97%, #f6f2e8);
+  border-bottom: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 80%, transparent);
+  box-shadow: 0 2px 12px rgba(24, 42, 38, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-dual-bar {
+  background: rgba(23, 33, 34, 0.97);
+  border-bottom-color: rgba(122, 184, 163, 0.18);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hw-dual-bar-left,
+.hw-dual-bar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hw-dual-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  height: 28px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent, #1c7866);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(28, 120, 102, 0.28);
+  transition: background 0.16s, opacity 0.16s;
+}
+
+.hw-dual-submit-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent, #1c7866) 88%, #000);
+}
+
+.hw-dual-submit-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.hw-dual-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  padding: 10px 10px 12px;
+}
+
+.hw-dual-left,
+.hw-dual-right {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hw-dual-stem {
+  flex: 0 1 auto;
+  max-height: 44vh;
+  overflow: auto;
+  touch-action: pan-y;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 82%, transparent);
+  background: color-mix(in srgb, var(--surface, #fffefa) 96%, #f6f2e8);
+  color: var(--text, #1e2b29);
+  box-shadow: 0 3px 12px rgba(24, 42, 38, 0.04);
+  font-size: 14.5px;
+  line-height: 1.72;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-dual-stem {
+  background: rgba(29, 34, 34, 0.92);
+  border-color: rgba(122, 184, 163, 0.18);
+  color: #e6efe9;
+}
+
+.hw-dual-stem-inner h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 650;
+  color: inherit;
+}
+
+.hw-dual-stem-inner p {
+  margin: 0 0 8px;
+  color: inherit;
+}
+
+.hw-dual-stem-inner > *:first-child {
+  margin-top: 0;
+}
+
+.hw-dual-stem-inner > *:last-child {
+  margin-bottom: 0;
+}
+
+.hw-dual-col-card {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 24%, var(--border, #d8d2c6));
+  background: #fcfaf4;
+  box-shadow: 0 4px 16px rgba(24, 42, 38, 0.05);
+  overflow: hidden;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-dual-col-card {
+  background: #242725;
+  border-color: rgba(107, 211, 184, 0.22);
+}
+
+.hw-dual-col-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  touch-action: pan-y;
+  padding: 6px;
+  position: relative;
+}
+
+.hw-dual-col-scroll .hw-slot-stage {
+  border: none;
+  background: transparent;
+  overflow: visible;
+}
+
+.hw-dual-col-tag {
+  position: sticky;
+  top: 4px;
+  z-index: 2;
+  display: inline-block;
+  margin: 0 0 4px 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent, #1c7866);
+  background: color-mix(in srgb, var(--surface, #fffefa) 86%, #eef5f3);
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 24%, transparent);
+  pointer-events: none;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-dual-col-tag {
+  color: #79dcc3;
+  background: rgba(26, 40, 38, 0.88);
+  border-color: rgba(107, 211, 184, 0.28);
+}
+
+.hw-dual-col-scroll .hw-slot-stage.is-dual-col2 > .hw-slot-label {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .hw-dual-body {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+  .hw-dual-col-card {
+    flex: 0 0 auto;
+    min-height: 460px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-pad-root,
+  .hw-mode-btn,
+  .hw-tool-btn,
+  .hw-pill-btn,
+  .hw-dual-overlay,
+  .hw-dual-submit-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+}

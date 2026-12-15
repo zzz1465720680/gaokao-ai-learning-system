@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580" role="img" aria-label="集合差运算与德摩根定律双对偶韦恩图解">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-pill-warn { fill: #fdf6e6; stroke: #e3c993; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .hdr-txt-warn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .sub-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; dominant-baseline: central; }
+      .u-box { fill: #ffffff; stroke: #9bb8ae; stroke-width: 1.3; }
+      .u-box-shaded { fill: #cde5dc; stroke: #245f52; stroke-width: 1.4; }
+      .u-lbl { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #52605b; text-anchor: end; }
+      .set-ring { fill: none; stroke: #245f52; stroke-width: 1.6; }
+      .set-ring-gray { fill: none; stroke: #63716a; stroke-width: 1.5; }
+      .set-lbl { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .step-cap { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .step-cap-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .op-sym { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .diff-title { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .diff-title-red { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 15px; font-weight: 700; fill: #b84a39; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+
+    <!-- 45° 斜线（表示 ∁_U A）与 -45° 斜线（表示 ∁_U B） -->
+    <pattern id="hatch-comp-a" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c48b2e" stroke-width="2" stroke-opacity="0.75"/>
+    </pattern>
+    <pattern id="hatch-comp-b" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#245f52" stroke-width="2" stroke-opacity="0.75"/>
+    </pattern>
+
+    <!-- 差集面板遮罩 -->
+    <mask id="mask-diff-ab">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="136" cy="99" r="27" fill="black"/>
+    </mask>
+    <mask id="mask-comp-b-top">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="502" cy="99" r="27" fill="black"/>
+    </mask>
+
+    <!-- 德摩根律 ① 中间叠交遮罩 -->
+    <mask id="mask-dm1-outA">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="360" cy="252" r="30" fill="black"/>
+    </mask>
+    <mask id="mask-dm1-outB">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="400" cy="252" r="30" fill="black"/>
+    </mask>
+
+    <!-- 德摩根律 ② 交集透镜裁剪与叠并遮罩 -->
+    <clipPath id="clip-dm2-l-lens">
+      <circle cx="116" cy="440" r="30"/>
+    </clipPath>
+    <clipPath id="clip-dm2-r-lens">
+      <circle cx="604" cy="440" r="30"/>
+    </clipPath>
+    <mask id="mask-dm2-outA">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="360" cy="440" r="30" fill="black"/>
+    </mask>
+    <mask id="mask-dm2-outB">
+      <rect x="0" y="0" width="760" height="580" fill="white"/>
+      <circle cx="400" cy="440" r="30" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="580" rx="10"/>
+
+  <!-- 顶部带：差集 A \ B vs 补集 ∁_U B -->
+  <rect class="card" x="22" y="14" width="716" height="136" rx="10"/>
+  <rect class="hdr-pill-warn" x="36" y="23" width="276" height="28" rx="14"/>
+  <text class="hdr-txt-warn" x="174" y="37">先分辨：差集 A \ B ≠ 补集 ∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">B</tspan></text>
+
+  <!-- 左图：A \ B -->
+  <rect class="u-box" x="38" y="62" width="160" height="74" rx="7"/>
+  <text class="u-lbl" x="191" y="77">U</text>
+  <circle cx="98" cy="99" r="27" fill="#cde5dc" mask="url(#mask-diff-ab)"/>
+  <circle class="set-ring" cx="98" cy="99" r="27"/>
+  <circle class="set-ring-gray" cx="136" cy="99" r="27"/>
+  <text class="set-lbl" x="86" y="99">A</text>
+  <text class="set-lbl" x="148" y="99">B</text>
+  <text class="diff-title" x="210" y="80">A \ B = A ∩ (∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">B</tspan>)</text>
+  <text class="sub-txt" x="210" y="104">仅在 A 内剔除 A ∩ B</text>
+  <text class="sub-txt" x="210" y="125">结果必为 A 的子集</text>
+
+  <text class="op-sym" x="382" y="99" fill="#b84a39">≠</text>
+
+  <!-- 右图：∁_U B -->
+  <rect class="u-box" x="404" y="62" width="160" height="74" rx="7"/>
+  <rect x="404" y="62" width="160" height="74" rx="7" fill="#fdf1ef" mask="url(#mask-comp-b-top)"/>
+  <rect x="404" y="62" width="160" height="74" rx="7" fill="none" stroke="#b84a39" stroke-width="1.3"/>
+  <text class="u-lbl" x="557" y="77">U</text>
+  <circle class="set-ring-gray" cx="464" cy="99" r="27"/>
+  <circle cx="502" cy="99" r="27" fill="#fffefa" stroke="#b84a39" stroke-width="1.5"/>
+  <text class="set-lbl" x="452" y="99">A</text>
+  <text class="set-lbl" x="502" y="99">B</text>
+  <text class="diff-title-red" x="576" y="80">∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">B</tspan>（全集补集）</text>
+  <text class="sub-txt" x="576" y="104">从全集 U 中剔除 B</text>
+  <text class="sub-txt" x="576" y="125">含 U 中属 A 外的元素</text>
+
+  <!-- 中段 ①：德摩根第一定律 ∁_U(A ∪ B) = (∁_U A) ∩ (∁_U B) -->
+  <rect class="card" x="22" y="162" width="716" height="176" rx="10"/>
+  <rect class="hdr-pill" x="36" y="172" width="372" height="28" rx="14"/>
+  <text class="hdr-txt" x="222" y="186">德摩根律 ①：∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">(A</tspan> ∪ B) = (∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">A</tspan>) ∩ (∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">B</tspan>)</text>
+  <text class="sub-txt" x="422" y="186">“A、B 外” = “A 外与 B 外的交集”</text>
+
+  <!-- ① 左：先并后补 -->
+  <rect class="u-box-shaded" x="48" y="210" width="176" height="84" rx="7"/>
+  <text class="u-lbl" x="216" y="225">U</text>
+  <circle cx="116" cy="252" r="30" fill="#fffefa"/>
+  <circle cx="156" cy="252" r="30" fill="#fffefa"/>
+  <circle class="set-ring-gray" cx="116" cy="252" r="30"/>
+  <circle class="set-ring-gray" cx="156" cy="252" r="30"/>
+  <text class="set-lbl" x="103" y="252">A</text>
+  <text class="set-lbl" x="169" y="252">B</text>
+  <text class="step-cap" x="136" y="316">左式：A ∪ B 之外</text>
+
+  <text class="op-sym" x="258" y="252">=</text>
+
+  <!-- ① 中：斜线叠交 -->
+  <rect class="u-box" x="292" y="210" width="176" height="84" rx="7"/>
+  <rect x="292" y="210" width="176" height="84" rx="7" fill="url(#hatch-comp-a)" mask="url(#mask-dm1-outA)"/>
+  <rect x="292" y="210" width="176" height="84" rx="7" fill="url(#hatch-comp-b)" mask="url(#mask-dm1-outB)"/>
+  <rect x="292" y="210" width="176" height="84" rx="7" fill="none" stroke="#9bb8ae" stroke-width="1.3"/>
+  <text class="u-lbl" x="460" y="225">U</text>
+  <circle class="set-ring-gray" cx="360" cy="252" r="30"/>
+  <circle class="set-ring-gray" cx="400" cy="252" r="30"/>
+  <text class="set-lbl" x="347" y="252">A</text>
+  <text class="set-lbl" x="413" y="252">B</text>
+  <text class="step-cap-sub" x="380" y="316">交叉网格 = (∁<tspan baseline-shift="sub" font-size="10.5" dx="1.5">U</tspan><tspan dx="0.5">A</tspan>) ∩ (∁<tspan baseline-shift="sub" font-size="10.5" dx="1.5">U</tspan><tspan dx="0.5">B</tspan>)</text>
+
+  <text class="op-sym" x="502" y="252">⇒</text>
+
+  <!-- ① 右：交集重合结果 -->
+  <rect class="u-box-shaded" x="536" y="210" width="176" height="84" rx="7"/>
+  <text class="u-lbl" x="704" y="225">U</text>
+  <circle cx="604" cy="252" r="30" fill="#fffefa"/>
+  <circle cx="644" cy="252" r="30" fill="#fffefa"/>
+  <circle class="set-ring-gray" cx="604" cy="252" r="30"/>
+  <circle class="set-ring-gray" cx="644" cy="252" r="30"/>
+  <text class="set-lbl" x="591" y="252">A</text>
+  <text class="set-lbl" x="657" y="252">B</text>
+  <text class="step-cap" x="624" y="316">右式：与左式完全重合</text>
+
+  <!-- 中段 ②：德摩根第二定律 ∁_U(A ∩ B) = (∁_U A) ∪ (∁_U B) -->
+  <rect class="card" x="22" y="350" width="716" height="176" rx="10"/>
+  <rect class="hdr-pill" x="36" y="360" width="372" height="28" rx="14"/>
+  <text class="hdr-txt" x="222" y="374">德摩根律 ②：∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">(A</tspan> ∩ B) = (∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">A</tspan>) ∪ (∁<tspan baseline-shift="sub" font-size="11" dx="1.5">U</tspan><tspan dx="0.5">B</tspan>)</text>
+  <text class="sub-txt" x="422" y="374">“非公共区” = “A 外与 B 外的并集”</text>
+
+  <!-- ② 左：先交后补 -->
+  <rect class="u-box-shaded" x="48" y="398" width="176" height="84" rx="7"/>
+  <text class="u-lbl" x="216" y="413">U</text>
+  <circle cx="156" cy="440" r="30" fill="#fffefa" clip-path="url(#clip-dm2-l-lens)"/>
+  <circle class="set-ring-gray" cx="116" cy="440" r="30"/>
+  <circle class="set-ring-gray" cx="156" cy="440" r="30"/>
+  <text class="set-lbl" x="100" y="440">A</text>
+  <text class="set-lbl" x="172" y="440">B</text>
+  <text class="step-cap" x="136" y="504">左式：挖去中间 A ∩ B</text>
+
+  <text class="op-sym" x="258" y="440">=</text>
+
+  <!-- ② 中：斜线叠并 -->
+  <rect class="u-box" x="292" y="398" width="176" height="84" rx="7"/>
+  <rect x="292" y="398" width="176" height="84" rx="7" fill="url(#hatch-comp-a)" mask="url(#mask-dm2-outA)"/>
+  <rect x="292" y="398" width="176" height="84" rx="7" fill="url(#hatch-comp-b)" mask="url(#mask-dm2-outB)"/>
+  <rect x="292" y="398" width="176" height="84" rx="7" fill="none" stroke="#9bb8ae" stroke-width="1.3"/>
+  <text class="u-lbl" x="460" y="413">U</text>
+  <circle class="set-ring-gray" cx="360" cy="440" r="30"/>
+  <circle class="set-ring-gray" cx="400" cy="440" r="30"/>
+  <text class="set-lbl" x="344" y="440">A</text>
+  <text class="set-lbl" x="416" y="440">B</text>
+  <text class="step-cap-sub" x="380" y="504">有斜线即并：仅 A ∩ B 空白</text>
+
+  <text class="op-sym" x="502" y="440">⇒</text>
+
+  <!-- ② 右：并集重合结果 -->
+  <rect class="u-box-shaded" x="536" y="398" width="176" height="84" rx="7"/>
+  <text class="u-lbl" x="704" y="413">U</text>
+  <circle cx="644" cy="440" r="30" fill="#fffefa" clip-path="url(#clip-dm2-r-lens)"/>
+  <circle class="set-ring-gray" cx="604" cy="440" r="30"/>
+  <circle class="set-ring-gray" cx="644" cy="440" r="30"/>
+  <text class="set-lbl" x="588" y="440">A</text>
+  <text class="set-lbl" x="660" y="440">B</text>
+  <text class="step-cap" x="624" y="504">右式：与左式完全重合</text>
+
+  <!-- 底部图例与口诀带 -->
+  <rect class="foot-bar" x="22" y="536" width="716" height="32" rx="8"/>
+  <rect x="36" y="545" width="14" height="14" rx="2" fill="url(#hatch-comp-a)" stroke="#c48b2e" stroke-width="1"/>
+  <text class="foot-txt" x="56" y="552">斜线 ∁<tspan baseline-shift="sub" font-size="10.5" dx="1.5">U</tspan><tspan dx="0.5">A</tspan></text>
+  <rect x="134" y="545" width="14" height="14" rx="2" fill="url(#hatch-comp-b)" stroke="#245f52" stroke-width="1"/>
+  <text class="foot-txt" x="154" y="552">斜线 ∁<tspan baseline-shift="sub" font-size="10.5" dx="1.5">U</tspan><tspan dx="0.5">B</tspan></text>
+  <rect x="232" y="545" width="14" height="14" rx="2" fill="#cde5dc" stroke="#245f52" stroke-width="1"/>
+  <text class="foot-txt" x="252" y="552">结果区</text>
+  <text class="foot-txt" x="316" y="552">口诀：<tspan class="foot-em">补集进括号，交并必互换（∩ ↔ ∪）</tspan>，正难则反桥梁</text>
+</svg>

@@ -1,0 +1,3825 @@
+{
+  "author_head": "87baa6493be583d27f233cfe0cb135fd5d8bbbf4",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback. Core/partial labels are region-specific; FeII oxidation is not silently treated as a complete FeIII-reduction solution. No frozen source corrections.",
+  "lessons": {
+    "CHEM-ELEM-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0008-APPLY-1",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。；本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。；本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。；本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。；本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。；本区仅给原FeIII可被还原为FeII的局部价态去向；没有每mol电子数、铜失电子半式、铜量或完整氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。；本区仅给原FeIII可被还原为FeII的局部价态去向；没有每mol电子数、铜失电子半式、铜量或完整氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。；本区仅给FeIII→FeII价态去向这一局部前提；候选是FeII氧化，未给逐mol电子数、O₂每mol4e、水或4:1全部计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "耗H⁺0.80mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原Fe³⁺被还原到Fe²⁺",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "右2+2×3=+8",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "excerpt": "右2+2×3=+8",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "excerpt": "新增金属铁也进入溶液",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两个FeIII各由+3降到+2共得2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            },
+            {
+              "excerpt": "H⁺0.80、FeII0.10、FeIII0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原FeIII被还原为FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "3Fe²⁺中有1份来自金属",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "3Fe²⁺中有1份来自金属",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "电荷账不等于转移电子量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "excerpt": "电荷账不等于转移电子量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "excerpt": "电荷账不等于转移电子量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "excerpt": "电荷账不等于转移电子量",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区只提醒净电荷账不能充作转移电子量，是局部核查提示；没有逐mol FeII变价差或候选Mn/NO/H₂O₂半式及计量。"
+            },
+            {
+              "excerpt": "金属本身贡献溶液铁",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "excerpt": "金属本身贡献溶液铁",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "excerpt": "原FeIII被还原为FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区仅给原FeIII可被还原为FeII的局部价态去向；没有每mol电子数、铜失电子半式、铜量或完整氧化剂论证。"
+            },
+            {
+              "excerpt": "原FeIII被还原为FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区仅给原FeIII可被还原为FeII的局部价态去向；没有每mol电子数、铜失电子半式、铜量或完整氧化剂论证。"
+            },
+            {
+              "excerpt": "原FeIII被还原为FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区仅给FeIII→FeII价态去向这一局部前提；候选是FeII氧化，未给逐mol电子数、O₂每mol4e、水或4:1全部计量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0008-APPLY-1",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "已给正离子mol乘电荷数再相加的局部方法；这里是酸溶生成铁离子正电荷，不给候选Na/Mg/Cl的总阴离子补偿量或完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "生成Fe²⁺0.10mol、Fe³⁺0.20mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0008-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "2×0.10+3×0.20=0.80mol单位电荷",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "已给正离子mol乘电荷数再相加的局部方法；这里是酸溶生成铁离子正电荷，不给候选Na/Mg/Cl的总阴离子补偿量或完整数值。"
+            },
+            {
+              "excerpt": "溶液铁0.10+0.20=0.30mol",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原三价铁被足量铁还原为亚铁",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "金属Fe的贡献",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0008-APPLY-1",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "实际给各铁离子量乘电荷后相加的结果，是候选离子电荷加权的局部方法；没有Na/Mg/Cl的完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H⁺0.80；FeII0.10；FeIII0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原FeIII被还原为FeII",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "正电荷0.80mol单位",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "实际给各铁离子量乘电荷后相加的结果，是候选离子电荷加权的局部方法；没有Na/Mg/Cl的完整计算。"
+            },
+            {
+              "excerpt": "总Fe0.30mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "excerpt": "金属Fe也添入溶液铁",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两FeIII各得1e",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            },
+            {
+              "excerpt": "H⁺0.80、FeII0.10、FeIII0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原FeIII被还原到FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "已给金属Fe与2FeIII形成3FeII及金属贡献溶液铁的关键依据；候选混合初态/无酸条件和固体剩余需再核，未给完整终态量或剩铁答案。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeIII→FeII各得1e及单侧电子互核，是候选FeII反向失1e或通用电子量的局部依据；没有候选Mn/过氧化氢/NO半式及完整计量结论。"
+            },
+            {
+              "excerpt": "右侧正电荷0.80mol单位电荷",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "实际给各铁离子量乘电荷后相加的结果，是候选离子电荷加权的局部方法；没有Na/Mg/Cl的完整计算。"
+            },
+            {
+              "excerpt": "总铁0.30",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部电荷按离子mol乘价数或元素总量守恒的记账方法；这里是铁酸溶/铁转化，无候选Na/Mg/Cl或硫酸钡完整物种/数值。"
+            },
+            {
+              "excerpt": "新增金属贡献溶液铁",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "只给金属可贡献进入溶液铁的局部边界提示；本课FeIII还原不是CuII置换，不给Fe/Cu固体净增重差或候选结果。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区只给FeIII可接受电子并降为FeII的局部前提；部分区有每FeIII得1e，但未给候选Cu失2e的完整反应或铜量/氧化剂论证。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1全部计量。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0009": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0009-APPLY-1",
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。；本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。；本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。；本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "core-answer",
+              "detail": "concepts给样品空气氧化减少可测FeII、回推原样偏低的关键方向；其他区只给原FeII可被氧化/需分清时刻的前提，未给高锰酸钾法具体浓度或氧化比例。；本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "需O₂0.20/4=0.050mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能唯一证明原液只有FeIII",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "反推原样量可能偏低",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "concepts给样品空气氧化减少可测FeII、回推原样偏低的关键方向；其他区只给原FeII可被氧化/需分清时刻的前提，未给高锰酸钾法具体浓度或氧化比例。"
+            },
+            {
+              "excerpt": "至少有两条来源路径",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "至少有两条来源路径",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "至少有两条来源路径",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "原FeII加碱先得Fe(OH)₂",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每FeII升III失1e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "O₂0.050mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "最终颜色不能证明原液只有FeIII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "0.20molFe(OH)₂完全转题给Fe(OH)₃，单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "excerpt": "0.20molFe(OH)₂完全转题给Fe(OH)₃，单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "excerpt": "0.20molFe(OH)₂完全转题给Fe(OH)₃，单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区实际给FeII升III同量mol失电子的局部依据；没有候选Mn/H₂O₂半式、用酸量、滴定浓度或完整计算。"
+            },
+            {
+              "excerpt": "须核观察时间",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "excerpt": "最终红褐不是原始唯一价态证据",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "最终红褐不是原始唯一价态证据",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "最终红褐不是原始唯一价态证据",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "经空气氧化变红褐",
+              "locator": "/recap/1",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0009-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "O₂0.050mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "每mol失1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原FeII经空气氧化",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不自动等于原液初态",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "excerpt": "不能唯一识别初态",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "不能唯一识别初态",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "不能唯一识别初态",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "被空气氧化",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0009-APPLY-1",
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "O₂0.20/4=0.050mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原液可能有FeII，后被空气氧化",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe失4e，O₂得4e",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "Fe失4e，O₂得4e",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "Fe失4e，O₂得4e",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "后被空气氧化",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "excerpt": "两个初态，同一终态外观",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "两个初态，同一终态外观",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "两个初态，同一终态外观",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "再空气氧化",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "O₂0.20/4=0.050mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "最终红褐不能证明原液只有FeIII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "四FeII共失4e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "四FeII共失4e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "四FeII共失4e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区FeII升III每mol失1mol电子/单侧账的局部关键依据；这里O₂氧化，不给候选Mn或H₂O₂半式/用酸量及完整数值。"
+            },
+            {
+              "excerpt": "原液可能有FeII后被空气氧化",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "本区只给原FeII会被空气氧化、原样与检验后时刻要区分的局部前提；未给高锰酸钾消耗方向、回推原样偏低的完整结论或实际氧化比例。"
+            },
+            {
+              "excerpt": "两初态通往同一终态外观",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "两初态通往同一终态外观",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "两初态通往同一终态外观",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区同一现象可有多初态/需排干扰的局部证据方法；铁红褐不是候选钡白色、反离子唯一性或SCN氧化前后检验的完整结论。"
+            },
+            {
+              "excerpt": "原FeII先Fe(OH)₂再空气氧化",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII可先氧化到FeIII水合难溶固体的路线前提；未给其与Cu沉淀pH选择性、浓度/溶度积/残留阈值或唯一窗口。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价mol乘价差与取单侧电子的局部方法；其它供受电子者的方向/半式须另证，不提供Cu每mol2e、NO每mol3e或完整气体计算。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            },
+            {
+              "excerpt": "Fe失电子0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "仅给实际变价mol乘价差与取单侧电子的局部方法。此处FeII→III是氧化方向，候选铁还原要另证方向/供电子者；不保证反向实际发生，不给Cu/NO半式或候选金属贡献/限量完整答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0010": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "core-answer",
+              "detail": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。；本区实际写Cu在FeIII溶液被氧化，电子不必去H⁺，已给候选主要氧化剂及无H₂的核心角色依据；本区未写完整净离子式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。；本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。；本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。；本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。；本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。；本区FeIII完全氧化Cu并生成FeII给局部还原去向；没有金属Fe贡献新铁或候选酸余量/终态全部分析。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Cu0.10mol、FeII0.20mol、CuII0.10mol",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "支持原液含FeII",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "接受电子的是FeIII；不必有H₂",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "excerpt": "Cu→Cu²⁺+2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "Cu→Cu²⁺+2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "Cu→Cu²⁺+2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "Cu→Cu²⁺+2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "不得把后样FeIII倒推为原液已有同量FeIII",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "不得把后样FeIII倒推为原液已有同量FeIII",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "不得把后样FeIII倒推为原液已有同量FeIII",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后加氧化使样本改变",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "excerpt": "FeIII也可被金属Fe等还原到FeII",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeIII也可被金属Fe等还原到FeII",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeIII也可被金属Fe等还原到FeII",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "excerpt": "2Fe³⁺+2e⁻→2Fe²⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "Cu0.10、FeII0.20、CuII0.10mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "先不显红后氧化显红支持原FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "电子不必去H⁺",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区实际写Cu在FeIII溶液被氧化，电子不必去H⁺，已给候选主要氧化剂及无H₂的核心角色依据；本区未写完整净离子式。"
+            },
+            {
+              "excerpt": "电子不必去H⁺",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "excerpt": "电子不必去H⁺",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "excerpt": "电子不必去H⁺",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "excerpt": "电子不必去H⁺",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区只给真实电子受体可以是FeIII而非H⁺的局部辨析提示；未给Cu/Fe逐mol电子数、单侧数值互核或候选Mn/NO/H₂O₂半式和完整计量。"
+            },
+            {
+              "excerpt": "样品与原样分开推断",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "样品与原样分开推断",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "样品与原样分开推断",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "氧化后样品与原样分开推断",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "excerpt": "FeII0.20",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeII0.20",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeII0.20",
+              "locator": "/recap/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeII0.20",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII完全氧化Cu并生成FeII给局部还原去向；没有金属Fe贡献新铁或候选酸余量/终态全部分析。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "core-answer",
+              "detail": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "溶解Cu0.10mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "没有要求产H₂",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "excerpt": "每mol失2mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "每mol失2mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "每mol失2mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "每mol失2mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "FeIII→FeII每mol得1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeIII→FeII每mol得1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeIII→FeII每mol得1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "FeIII→FeII每mol得1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "excerpt": "FeIII→FeII每mol得1mol电子",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不证明其绝对为零",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "后样FeIII不是原样FeIII的直接测量",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样FeIII不是原样FeIII的直接测量",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样FeIII不是原样FeIII的直接测量",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "原FeII氧化到FeIII",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-2",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-ELEM-0009-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "core-answer",
+              "detail": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Cu0.10mol；FeII0.20；CuII0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "无干扰模型支持原液含FeII",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol，不必生成H₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "excerpt": "一个Cu与两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "一个Cu与两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "一个Cu与两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "一个Cu与两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "后样改变",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样改变",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样改变",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "FeII→FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "excerpt": "两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "一个Cu与两个FeIII",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "excerpt": "实际Cu mol×2=FeIII反应mol×1",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "Cu0.10mol、FeII0.20、CuII0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "模型支持原液含FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "电子受体FeIII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "实际完整Cu/FeIII净式及FeIII为受电子者、不必产H₂，已给候选核心答案；数值用于本课第1题，候选本身问原因。"
+            },
+            {
+              "excerpt": "向两个FeIII各给一个",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "向两个FeIII各给一个",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "向两个FeIII各给一个",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "向两个FeIII各给一个",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "本区Cu0→CuII每mol2e、FeIII→FeII每mol1e或单侧互核是候选局部电子依据；没有Mn/NO/H₂O₂完整半式、用酸量或候选全部计算。"
+            },
+            {
+              "excerpt": "后样已经改变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样已经改变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "后样已经改变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部检验条件/干扰/后样不能无条件倒推原样的方法；SCN显色不是候选FeOH空气变化、钡盐辨别或反离子唯一性完整答案。"
+            },
+            {
+              "excerpt": "FeII→FeIII后SCN红溶液",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-2",
+              "reason": "局部FeII会因氧化改变、取样目标要区分的前提；本课适当氧化不是候选空气存放量测，未给耗高锰酸钾减少或原样偏低的完整结论。"
+            },
+            {
+              "excerpt": "两FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "两FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "两FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "reason": "局部FeII/III可变价的路线前提；本课Cu是金属还原者，不给候选Fe0→FeII贡献、固液铁限量或Cu/Fe沉淀pH窗口。"
+            },
+            {
+              "excerpt": "向两个FeIII各给一个",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区给FeIII接受电子降为FeII的局部前提；没有候选金属Fe失2e/贡献新铁或酸余量未定的完整论证。"
+            },
+            {
+              "excerpt": "实际FeIII反应mol乘1",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII价差1/单侧计数的局部方法；候选Fe(OH)₂氧化方向不同，未给O₂4e、水或4:1完整计量。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0011": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "core-answer",
+              "detail": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。；本区给金属Fe进入溶液并贡献Fe的局部元素账提示，不实际展示Fe+2FeIII→3FeII整式；没有酸余量未定时完整终态。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "最终主要溶液FeII",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "固Fe0.05mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "完整边界总Fe0.45mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "完整边界总Fe0.45mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "完整边界总Fe0.45mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "完整边界总Fe0.45mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII每mol得1e",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "FeII0.40mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "固体Fe0.05mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "金属Fe进入溶液也贡献元素Fe",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区给金属Fe进入溶液并贡献Fe的局部元素账提示，不实际展示Fe+2FeIII→3FeII整式；没有酸余量未定时完整终态。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "守恒边界包含溶液和剩金属",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "守恒边界包含溶液和剩金属",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "守恒边界包含溶液和剩金属",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "守恒边界包含溶液和剩金属",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII实际反应量×1",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "core-answer",
+              "detail": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "FeII0.40mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "excerpt": "单侧e=0.10×2=0.20mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e=0.10×2=0.20mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e=0.10×2=0.20mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e=0.10×2=0.20mol",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固体Fe0.05mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "输出液0.40+固0.05",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "输出液0.40+固0.05",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "输出液0.40+固0.05",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "输出液0.40+固0.05",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "FeIII可接受e0.20mol",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII可接受e0.20mol",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII可接受e0.20mol",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "core-answer",
+              "detail": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0012",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "最终液FeII0.40mol，无剩金属",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "液FeII0.40mol，固Fe0.05mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Fe+2Fe³⁺→3Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "溶液和剩固体一同守恒",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "溶液和剩固体一同守恒",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "溶液和剩固体一同守恒",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "溶液和剩固体一同守恒",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "FeIII仍只能接受0.20mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII仍只能接受0.20mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII仍只能接受0.20mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "液FeII0.40mol，无剩金属",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "液FeII0.40mol、固Fe0.05mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "新金属也贡献液相铁",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区Fe+2FeIII→3FeII、金属也进入溶液且酸条件另核，已给候选关键原FeIII被还原的答案依据；本课无酸时数值不无条件推广其酸余量未定终态。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "单侧e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "实际反应mol乘价差和FeIII得1e/Fe0失2e的局部电子账依据；不含候选Mn/NO/H₂O₂半式、滴定浓度或用酸量完整计算。"
+            },
+            {
+              "excerpt": "投入不自动全在液相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "投入不自动全在液相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "投入不自动全在液相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "投入不自动全在液相",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "仅实际反应量/完整固液元素边界的局部记账方法；本课FeIII还原，不给候选反离子电荷解、硫酸钡质量、CuO失氧或Fe/Cu增重差完整关系。"
+            },
+            {
+              "excerpt": "FeIII仍仅能接受e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII仍仅能接受e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区FeIII接受电子降FeII及单侧量的局部前提；没有Cu每mol失2e、Cu产物量或候选无H₂的完整解释。"
+            },
+            {
+              "excerpt": "FeIII仍仅能接受e0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0012": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0012-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "core-answer",
+              "detail": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "减少1.8g、H₂O0.10mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "实际接受电子者FeIII",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cu+2Fe³⁺→Cu²⁺+2Fe²⁺",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "excerpt": "Cu每mol失2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "Cu每mol失2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "Cu每mol失2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "Cu每mol失2e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "必须先写本题净式再取留固/离开部分",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "必须先写本题净式再取留固/离开部分",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "必须先写本题净式再取留固/离开部分",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "全部体系总质量不变",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两个FeIII各得1e",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "固体减1.8g",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0012-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "电子受体FeIII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cu+2FeIII→CuII+2FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "excerpt": "FeIII可直接接受Cu的电子",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "FeIII可直接接受Cu的电子",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "FeIII可直接接受Cu的电子",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "FeIII可直接接受Cu的电子",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "各自不同，不能套同一差量",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "各自不同，不能套同一差量",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "各自不同，不能套同一差量",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "离开固体边界的水",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "excerpt": "Cu+2FeIII→CuII+2FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "Cu+2FeIII→CuII+2FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "Cu+2FeIII→CuII+2FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "Cu+2FeIII→CuII+2FeII",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0012-APPLY-1",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固体减少1.8g",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0012-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "只有所称固体边界变小",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "只有所称固体边界变小",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "只有所称固体边界变小",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "9.8=8.0+1.8g",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "core-answer",
+              "detail": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "氧化剂是FeIII",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cu+2Fe³⁺→Cu²⁺+2Fe²⁺",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻→Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻→Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻→Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "两Fe³⁺各得1e⁻→Fe²⁺",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0012-APPLY-1",
+            "CHEM-ELEM-0012-APPLY-2",
+            "CHEM-ELEM-0010-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-ELEM-0011-APPLY-1",
+            "CHEM-ELEM-0011-APPLY-2",
+            "CHEM-ELEM-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0010",
+              "scope": "core-answer",
+              "detail": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0011",
+              "scope": "partial-answer",
+              "detail": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0009",
+              "scope": "partial-answer",
+              "detail": "图中铁III接受铜电子并降FeII给局部价态/受电子前提；候选方向相反，未给O₂4e、水或4:1完整计量。；本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固体减少1.8g；水0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "FeIII为氧化剂，Cu为还原剂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cu+2Fe³⁺→Cu²⁺+2Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "excerpt": "铜失电子，铁III接受",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "铜失电子，铁III接受",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "铜失电子，铁III接受",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "铜失电子，铁III接受",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "固体边界少水",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "固体边界少水",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "固体边界少水",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "全部封闭物料总质量不变",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "excerpt": "FeIII得电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "FeIII得电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "FeIII得电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "铁III接受",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "图中铁III接受铜电子并降FeII给局部价态/受电子前提；候选方向相反，未给O₂4e、水或4:1完整计量。"
+            },
+            {
+              "excerpt": "固体减1.8g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-1",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "FeIII是氧化剂、Cu是还原剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0012-APPLY-2",
+              "reason": "本区域实际给本课原题关键推理/结论，讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cu+2Fe³⁺→Cu²⁺+2Fe²⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0010-APPLY-1",
+              "reason": "完整Cu+2FeIII→CuII+2FeII及Cu每mol2e/FeIII每mol1e，已给候选关键系数依据，可联立其初量完成；本课第2题问受电子者，没有直接抄候选数值。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0003-APPLY-1",
+              "reason": "Cu0→CuII每mol2e、FeIII→FeII每mol1e或认真实电子受体的局部依据；没有候选Mn/NO/H₂O₂全半式、用酸量、浓度或完整数值结论。"
+            },
+            {
+              "excerpt": "水离开所称固体边界",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "水离开所称固体边界",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "水离开所称固体边界",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "局部称量边界/先认实际产物再取差量的方法；本区Cu(OH)₂失水18g/mol，不是候选CuO失O或Fe/Cu置换差，没有其完整差量关系/数值。"
+            },
+            {
+              "excerpt": "全部封闭物料总质不变",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "仅完整物料/元素跨相守恒的局部方法，保留量需来自实际产物；这里Cu(OH)₂到CuO/水，不含硫酸根到硫酸钡的完整1:1计量或沉淀质量。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e成两个FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e成两个FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-1",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e成两个FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0011-APPLY-2",
+              "reason": "本区FeIII接受电子降为FeII是候选局部还原前提；没有金属Fe失电子/贡献新铁、原液混合量、剩酸或固液限量终态答案。"
+            },
+            {
+              "excerpt": "液相两个FeIII各得1e成两个FeII",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0009-APPLY-1",
+              "reason": "本区FeIII降FeII的价差1/单侧计数是局部方法；候选Fe(OH)₂氧化方向不同，未给O₂每mol4e、水或4:1完整计量。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

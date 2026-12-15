@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 512" width="760" height="512" role="img" aria-label="英语时态时间轴与参照点定位图：对比一般过去时、过去进行时、现在完成时与过去完成时">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-now { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .hdr-now-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .axis-main { stroke: #245f52; stroke-width: 2.2; }
+      .axis-track { stroke: #c6dcd3; stroke-width: 1.5; }
+      .tick-line { stroke: #8aa39a; stroke-width: 1.3; stroke-dasharray: 4 3; }
+      .now-line { stroke: #c48b2e; stroke-width: 2; stroke-dasharray: 5 3; }
+      .row-even { fill: #f8faf9; stroke: #e3ece8; stroke-width: 1; }
+      .row-odd { fill: #ffffff; stroke: #e6ebe8; stroke-width: 1; }
+      .lbl-cn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .lbl-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; dominant-baseline: central; }
+      .pill-ex { fill: #ffffff; stroke: #9bb8ae; stroke-width: 1.3; }
+      .pill-now { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .ex-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .ex-em { fill: #245f52; font-weight: 700; }
+      .ex-amber { fill: #8f5d14; font-weight: 700; }
+      .tag-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; dominant-baseline: central; }
+      .tag-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .tag-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; dominant-baseline: central; }
+      .dot-past { fill: #245f52; stroke: #fffefa; stroke-width: 1.5; }
+      .dot-anchor { fill: #ffffff; stroke: #245f52; stroke-width: 2.2; }
+      .dot-now { fill: #c48b2e; stroke: #fffefa; stroke-width: 1.5; }
+      .span-prog { fill: #edf5f1; stroke: #245f52; stroke-width: 1.8; }
+      .span-perf { stroke: #c48b2e; stroke-width: 3.2; fill: none; }
+      .span-pp { stroke: #b84a39; stroke-width: 2.6; fill: none; }
+      .dot-pp { fill: #b84a39; stroke: #fffefa; stroke-width: 1.5; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#245f52"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c48b2e"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b84a39"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="512" rx="10"/>
+
+  <!-- 顶部时间区域标题 -->
+  <rect class="hdr-pill" x="204" y="14" width="320" height="32" rx="16"/>
+  <text class="hdr-txt" x="364" y="30">过去区间（Past）</text>
+
+  <rect class="hdr-now" x="536" y="14" width="128" height="32" rx="16"/>
+  <text class="hdr-now-txt" x="600" y="30">说话时刻 Now</text>
+
+  <rect class="hdr-pill" x="674" y="14" width="66" height="32" rx="16"/>
+  <text class="hdr-txt" x="707" y="30">将来</text>
+
+  <!-- 四条轨道背景卡片 -->
+  <rect class="row-even" x="20" y="88" width="720" height="80" rx="8"/>
+  <rect class="row-odd" x="20" y="176" width="720" height="80" rx="8"/>
+  <rect class="row-even" x="20" y="264" width="720" height="80" rx="8"/>
+  <rect class="row-odd" x="20" y="352" width="720" height="80" rx="8"/>
+
+  <!-- 主时间轴与参考竖线（各竖虚线止于所属轨道） -->
+  <line class="axis-main" x1="204" y1="68" x2="730" y2="68" marker-end="url(#arrow-teal)"/>
+  <line class="tick-line" x1="330" y1="68" x2="330" y2="318"/>
+  <line class="tick-line" x1="425" y1="68" x2="425" y2="230"/>
+  <line class="now-line" x1="600" y1="46" x2="600" y2="434"/>
+  <circle class="dot-now" cx="600" cy="68" r="5.5"/>
+
+  <!-- 轨道 1：一般过去时 -->
+  <text class="lbl-cn" x="32" y="116">一般过去时</text>
+  <text class="lbl-sub" x="32" y="142">落于已结束过去点</text>
+  <line class="axis-track" x1="206" y1="138" x2="726" y2="138"/>
+  <circle class="dot-past" cx="330" cy="138" r="7"/>
+  <rect class="pill-ex" x="212" y="96" width="286" height="28" rx="6"/>
+  <text class="ex-txt" x="355" y="110">I <tspan class="ex-em">read</tspan> the report yesterday.</text>
+  <rect x="342" y="146" width="166" height="20" rx="4" fill="#f8faf9"/>
+  <text class="tag-txt" x="346" y="156">点状事件：yesterday</text>
+
+  <!-- 轨道 2：过去进行时 -->
+  <text class="lbl-cn" x="32" y="204">过去进行时</text>
+  <text class="lbl-sub" x="32" y="230">过去某刻正在展开</text>
+  <line class="axis-track" x1="206" y1="228" x2="726" y2="228"/>
+  <rect class="span-prog" x="381" y="220" width="88" height="16" rx="8"/>
+  <circle class="dot-anchor" cx="425" cy="228" r="5"/>
+  <rect class="pill-ex" x="212" y="184" width="320" height="28" rx="6"/>
+  <text class="ex-txt" x="372" y="198">I <tspan class="ex-em">was reading</tspan> it at 8 yesterday.</text>
+  <text class="tag-mid" x="425" y="246">8 p.m. 正在进行</text>
+
+  <!-- 轨道 3：现在完成时 -->
+  <text class="lbl-cn" x="32" y="292">现在完成时</text>
+  <text class="lbl-sub" x="32" y="318">过去动作连到 Now</text>
+  <line class="axis-track" x1="206" y1="316" x2="726" y2="316"/>
+  <line class="span-perf" x1="330" y1="316" x2="590" y2="316" marker-end="url(#arrow-amber)"/>
+  <circle class="dot-anchor" cx="330" cy="316" r="5.5"/>
+  <circle class="dot-now" cx="600" cy="316" r="6"/>
+  <rect class="pill-now" x="212" y="272" width="376" height="28" rx="6"/>
+  <text class="ex-txt" x="400" y="286">I <tspan class="ex-amber">have read</tspan> it, so I can discuss it now.</text>
+  <text class="tag-amber" x="612" y="302">延续至 Now</text>
+  <text class="tag-txt" x="612" y="324">（since 起点）</text>
+
+  <!-- 轨道 4：过去完成时 -->
+  <text class="lbl-cn" x="32" y="380">过去完成时</text>
+  <text class="lbl-sub" x="32" y="406">早于过去参照点</text>
+  <line class="axis-track" x1="206" y1="402" x2="726" y2="402"/>
+  <line class="span-pp" x1="240" y1="402" x2="386" y2="402" marker-end="url(#arrow-red)"/>
+  <circle class="dot-pp" cx="240" cy="402" r="6"/>
+  <circle class="dot-past" cx="396" cy="402" r="6"/>
+  <rect class="pill-ex" x="208" y="360" width="382" height="28" rx="6"/>
+  <text class="ex-txt" x="399" y="374">By the time the bus <tspan class="ex-em">reached</tspan>, the train <tspan fill="#b84a39" font-weight="700">had left</tspan>.</text>
+  <text class="tag-txt" x="210" y="420">早于参照点（过去的过去）</text>
+  <text class="tag-txt" x="410" y="420">过去参照点：reached</text>
+
+  <!-- 底部规律带（两行宽松排布） -->
+  <rect class="foot-bar" x="20" y="442" width="720" height="56" rx="8"/>
+  <text class="foot-txt" x="36" y="459">解题顺序：<tspan class="foot-em">① 先定「参照点」</tspan>（Now 说话时刻，或过去某动作/时刻）；</text>
+  <text class="foot-txt" x="36" y="482"><tspan class="foot-em">② 再判「动作视角」</tspan>（落在点上 → 正跨过点 → 从更早连到参照点）。</text>
+</svg>

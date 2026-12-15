@@ -1,0 +1,117 @@
+{
+  "baseline_commit": "e72d391d8f43d19572109e4d1c81ff260c001280",
+  "knowledge_ids": [
+    "MATH-LOGIC-0001",
+    "MATH-LOGIC-0002",
+    "MATH-LOGIC-0004",
+    "MATH-LOGIC-0005"
+  ],
+  "math_sha256": "eaabdf29d62ead776b19b3dbf6df478d42c5d5ddf944fc66f5b5347d0beb6d67",
+  "science_sha256": "f03e6c0202860dbc0a53714f9df936dbabf25eb81d8bd4fac741e5501805a248",
+  "prior_guides_sha256": "3102645812d71cbd1e8f5c1c1429fdf8b6b1766cf861b2ff8c8c97397b492eb9",
+  "protected_files": {
+    "js/data/math.js": "4bc344f13a378bbe19974cd10b122eba25b4ada3ccbdbeccd43eaca55e027a05",
+    "js/data/chemistry.js": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc",
+    "js/data/physics.js": "42656afb73ba78f2ba2fe7bfa9e35913d9adc288f4c80574c0217c61074a7c29",
+    "js/data/biology.js": "6b05735c01deae50f96e01669966b077f0f76ba6d024604ee840832e68fa1169",
+    "js/data/teachingGuides.js": "c9e3b9469524e32a42942668ea787633e7c1d9230aa4c06d77c652ee64dc457d",
+    "js/data/courseContent.js": "e2835f401bc77b0f1dce9c7b1663553a2844e6fb9ca7295742336244adfc8dc5",
+    "js/core/store.js": "585691f1c916453c130b525722cd4bda05cee9c7e5221cae94061ab25b0b276b",
+    "js/core/storage_db.js": "2cb8f7e504495aae0f62c487bcdcdaf2d7c01947d001737bd238217345353706",
+    "js/core/learning_checks.js": "4239310af3bcd110ac6774e28abaa7452d5bd40382a3f463eae1eabcd2903381",
+    "js/ui/reference-panels.js": "44412ea6fd2a8d56a7ddc74913cbc9fcd0e5868e3a5909fa220eb5724cd9cf5c",
+    "js/ui/pages-teaching.js": "68869fc0c2bbb1f0716017db99d622cd41e165134d7d1670b5bfbc9fc0a3dd8f",
+    "js/ui/teaching-diagrams.js": "cdef2effb77ac1cd88d45011092a7463cc56af3dbf3ff605e506e8621c1a6f70",
+    "tools/content_workflow/v1/workflow.py": "3c785b12e726d70869da2381e0c1669b7d0cf55fba8f7ee2bef467e387ac7d1e",
+    "tools/content_workflow/v1/protocol.md": "3757e7d74c63379118b9b31e27aed9a19b537872d32ca2e0919d1bd76efa2b10",
+    "tools/content_workflow/v1/lesson.template.json": "37d22750451510d25f45bed91325fcc73d59e1e6e7f71afce1849dfeca0ff291"
+  },
+  "original_examples": {
+    "MATH-LOGIC-0001": [
+      {
+        "en": "",
+        "zh": "【原创母题】求$A=\\{x\\in\\mathbb R\\mid x^2=1\\}$、$B=\\{x^2\\mid x=\\pm1\\}$。",
+        "analysis": "对$A$先解方程，得到两个元素$-1,1$；对$B$代入表达式，两个输入都产生$1$，由互异性只保留一次。故$A=\\{-1,1\\}$，$B=\\{1\\}$。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】$A=\\{1,a,a^2\\}$恰有三个元素，实数$a$需满足什么条件？",
+        "analysis": "须同时排除$a=1$、$a^2=1$以及$a=a^2$，合并排除$a\\in\\{-1,0,1\\}$。其余实数使三元素互不相同。"
+      }
+    ],
+    "MATH-LOGIC-0002": [
+      {
+        "en": "",
+        "zh": "【原创母题】$A=\\{1,2,3\\}$有多少个非空真子集？",
+        "analysis": "所有子集有$2^3=8$个，去掉空集和$A$本身，剩$6$个。这里集合非空，所去掉的两者不同。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】已知$\\{1,a\\}\\subseteq\\{1,2,3\\}$且$\\{1,a\\}$恰有两个元素，求$a$。",
+        "analysis": "$a$须取右侧集合元素，并由互异性排除$1$，故$a\\in\\{2,3\\}$。若题目没有“两元素”要求，需要另辨参数表示是否允许退化。"
+      }
+    ],
+    "MATH-LOGIC-0004": [
+      {
+        "en": "",
+        "zh": "【原创母题】设$p:x^2=1$，$q:x=1$，判断$p$是$q$的什么条件。",
+        "analysis": "$q\\Rightarrow p$成立；$p\\Rightarrow q$不成立，反例$x=-1$。所以$p$是$q$的必要不充分条件。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】实数$a$使“$x>a$”成为“$x>2$”的充分条件，求$a$。",
+        "analysis": "要求$(a,+\\infty)\\subseteq(2,+\\infty)$，故$a\\ge2$。若要求充分不必要，则还需不相等，得到$a>2$。"
+      }
+    ],
+    "MATH-LOGIC-0005": [
+      {
+        "en": "",
+        "zh": "【原创母题】否定命题$\\exists x\\in(0,1),x^2\\ge x$，并判断原命题真假。",
+        "analysis": "否定为$\\forall x\\in(0,1),x^2<x$。对该区间有$x(x-1)<0$，因此否定为真，原命题为假。"
+      },
+      {
+        "en": "",
+        "zh": "【原创母题】求使$\\forall x\\in\\mathbb R,x^2+a>0$成立的$a$。",
+        "analysis": "$x^2$最小值为$0$且在$x=0$取得，所以必须且只需$a>0$。不能漏掉取得最小值的点。"
+      }
+    ]
+  },
+  "subjects_before_sha256": "73ff43cbe304b879f2d827d9e93d3bfce589f804788b4a6758bb68143231cb34",
+  "build_before_sha256": "41f23391626c261cb15fd2bcbcd9a3465fae8269a649ee95238e965fb7af4337",
+  "shared_edits": {
+    "js/core/subjects.js": [
+      [
+        "    // Cross-lesson references are explicit chemistry-only declarations, never inferred\n    // from a shared concept or accepted from arbitrary question IDs.",
+        "    // Cross-lesson references are explicit declarations for chemistry and the four\n    // scoped math foundations, never inferred from a shared concept.\n    function mathLogicScoped(id) { return sid === 'math' && ['MATH-LOGIC-0001','MATH-LOGIC-0002','MATH-LOGIC-0004','MATH-LOGIC-0005'].indexOf(id) >= 0; }"
+      ],
+      [
+        "if (sid !== 'chemistry' || !Array.isArray(rows)) return null;",
+        "if ((sid !== 'chemistry' && !mathLogicScoped(id)) || !Array.isArray(rows)) return null;"
+      ],
+      [
+        "function guideUsesScopedReferences(id) { return sid === 'chemistry' && (",
+        "function guideUsesScopedReferences(id) { return (mathLogicScoped(id) || sid === 'chemistry' && ("
+      ],
+      [
+        "'CHEM-EXPT-0019'].indexOf(id) >= 0) && !!guide(id); }",
+        "'CHEM-EXPT-0019'].indexOf(id) >= 0)) && !!guide(id); }"
+      ],
+      [
+        "reviewDeclared: !validGuideReferences(id) || declared.length > 0,",
+        "reviewDeclared: !validGuideReferences(id) || declared.length > 0 || mathLogicScoped(id),"
+      ],
+      [
+        "      if (cross.some(function (r) { return !Array.isArray(g.example_review_question_ids) || !g.example_review_question_ids.some(function (row) { return Array.isArray(row) && row.indexOf(r.question_id) >= 0; }); })) return false;",
+        "      if (cross.some(function (r) {\n        var inExample = Array.isArray(g.example_review_question_ids) && g.example_review_question_ids.some(function (row) { return Array.isArray(row) && row.indexOf(r.question_id) >= 0; });\n        return !inExample && !(mathLogicScoped(id) && (g.concept_review_question_ids.indexOf(r.question_id) >= 0 || g.diagram.review_question_ids.indexOf(r.question_id) >= 0));\n      })) return false;"
+      ]
+    ],
+    "js/ui/pages-physics.js": [
+      [
+        "p(item.reviewDeclared ? (item.questionIds.some(function (qid)",
+        "p(item.reviewDeclared && !item.questionIds.length ? '展开后保存本示范的阅读记录；不记作答、正确率或掌握。' : item.reviewDeclared ? (item.questionIds.some(function (qid)"
+      ]
+    ]
+  },
+  "build_addition": "    from content.math_logic_foundations import extend_guides as extend_math_logic_foundations\n    science_out=extend_math_logic_foundations(science_out,dataset(ROOT/'js/data/math.js'))\n",
+  "pages_physics_before_sha256": "f3db081c969d5119ecbeb686e15b04ad96fbbc3369c6cfb710142ef1c79ff323"
+}

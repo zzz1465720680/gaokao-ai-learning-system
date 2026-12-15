@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-label="氧化还原反应电子单向转移双线桥与化合价变化规律示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .main-card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .eq-txt { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; fill: #25302e; }
+      .ox-val-up { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; }
+      .ox-val-dn { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .bridge-up { fill: none; stroke: #c48b2e; stroke-width: 2.2; }
+      .bridge-dn { fill: none; stroke: #245f52; stroke-width: 2.2; }
+      .pill-up { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.3; }
+      .pill-dn { fill: #edf5f1; stroke: #245f52; stroke-width: 1.3; }
+      .txt-up { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .txt-dn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .role-up { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #8f5d14; text-anchor: middle; }
+      .role-dn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #245f52; text-anchor: middle; }
+      .side-box { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1.3; }
+      .side-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .warn-pill { fill: #fdf1ef; stroke: #b84a39; stroke-width: 1.2; }
+      .warn-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .sub-card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .sub-hdr { fill: #f3f7f5; }
+      .sub-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .lbl-sm { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; }
+      .lbl-bold { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #25302e; text-anchor: middle; }
+      .axis-line { stroke: #8aa39a; stroke-width: 1.6; }
+      .no-cross { stroke: #b84a39; stroke-width: 1.6; stroke-dasharray: 4 3; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="500" rx="10"/>
+
+  <!-- 顶部标题 -->
+  <rect class="hdr-pill" x="24" y="14" width="712" height="34" rx="17"/>
+  <text class="hdr-txt" x="380" y="31">氧化还原反应核心模型：价态升降表观特征 ⇔ 电子单向转移</text>
+
+  <!-- 上半主区左框：双线桥 -->
+  <rect class="main-card" x="24" y="60" width="472" height="242" rx="8"/>
+
+  <!-- 上线桥：Zn (0) -> ZnCl2 (+2) -->
+  <text class="role-up" x="260" y="84">发生氧化反应（Zn 作还原剂 → ZnCl₂ 为氧化产物）</text>
+  <path class="bridge-up" d="M 74 152 L 74 112 L 284 112 L 284 148"/>
+  <polygon fill="#c48b2e" points="284,152 279,143 289,143"/>
+  <rect class="pill-up" x="88" y="98" width="182" height="28" rx="14"/>
+  <text class="txt-up" x="179" y="112">化合价升高，失去 2e⁻</text>
+
+  <!-- 化合价标定 -->
+  <text class="ox-val-up" x="74" y="166">0</text>
+  <text class="ox-val-dn" x="162" y="166">+1</text>
+  <text class="ox-val-up" x="284" y="166">+2</text>
+  <text class="ox-val-dn" x="406" y="166">0</text>
+
+  <!-- 主方程式 -->
+  <text class="eq-txt" x="58" y="192">Zn</text>
+  <text class="eq-txt" x="104" y="192">+</text>
+  <text class="eq-txt" x="142" y="192">2HCl</text>
+  <text class="eq-txt" x="224" y="192">=</text>
+  <text class="eq-txt" x="268" y="192">ZnCl₂</text>
+  <text class="eq-txt" x="358" y="192">+</text>
+  <text class="eq-txt" x="396" y="192">H₂↑</text>
+
+  <!-- 下线桥：2HCl (+1) -> H2 (0) -->
+  <path class="bridge-dn" d="M 162 204 L 162 246 L 406 246 L 406 208"/>
+  <polygon fill="#245f52" points="406,204 401,213 411,213"/>
+  <rect class="pill-dn" x="174" y="232" width="218" height="28" rx="14"/>
+  <text class="txt-dn" x="283" y="246">化合价降低，得到 2×1e⁻</text>
+  <text class="role-dn" x="260" y="284">发生还原反应（HCl 作氧化剂 → H₂ 为还原产物）</text>
+
+  <!-- 右侧守恒警示箱 -->
+  <rect class="side-box" x="508" y="60" width="228" height="242" rx="8"/>
+  <text class="side-title" x="622" y="86">电子得失守恒红线</text>
+
+  <rect class="pill-up" x="524" y="106" width="76" height="30" rx="8"/>
+  <text class="txt-up" x="562" y="121">失 2e⁻</text>
+  <line x1="604" y1="121" x2="638" y2="121" stroke="#245f52" stroke-width="2.2"/>
+  <polygon fill="#245f52" points="642,121 633,116 633,126"/>
+  <rect class="pill-dn" x="644" y="106" width="76" height="30" rx="8"/>
+  <text class="txt-dn" x="682" y="121">得 2e⁻</text>
+
+  <text class="lbl-bold" x="622" y="162">单向转移电子总数：2e⁻</text>
+  <rect class="warn-pill" x="522" y="176" width="200" height="30" rx="8"/>
+  <text class="warn-txt" x="622" y="191">严禁相加（非 4e⁻）！</text>
+
+  <text class="lbl-sm" x="622" y="234">离子键：电子完全得失</text>
+  <text class="lbl-sm" x="622" y="258">共价键：电子对发生偏移</text>
+  <text class="lbl-sm" x="622" y="282">（偏向吸电子能力强原子）</text>
+
+  <!-- 下半区左卡：价态与性质关系 -->
+  <rect class="sub-card" x="24" y="314" width="346" height="130" rx="8"/>
+  <rect class="sub-hdr" x="25" y="315" width="344" height="30" rx="7"/>
+  <text class="sub-title" x="197" y="330">元素价态与氧化还原性（以硫为例）</text>
+
+  <line class="axis-line" x1="56" y1="380" x2="338" y2="380"/>
+  <polygon fill="#8aa39a" points="344,380 335,375 335,385"/>
+
+  <circle cx="84" cy="380" r="4.5" fill="#c48b2e"/>
+  <text class="lbl-bold" x="84" y="366">最低价 (-2)</text>
+  <text class="lbl-sm" x="84" y="404">H₂S 仅升价</text>
+  <text class="txt-up" x="84" y="424">只具还原性</text>
+
+  <circle cx="197" cy="380" r="4.5" fill="#52605b"/>
+  <text class="lbl-bold" x="197" y="366">中间价 (+4)</text>
+  <text class="lbl-sm" x="197" y="404">SO₂ 可升可降</text>
+  <text class="lbl-bold" x="197" y="428">兼具氧化还原</text>
+
+  <circle cx="310" cy="380" r="4.5" fill="#245f52"/>
+  <text class="lbl-bold" x="310" y="366">最高价 (+6)</text>
+  <text class="lbl-sm" x="310" y="404">H₂SO₄ 仅降价</text>
+  <text class="txt-dn" x="310" y="424">只具氧化性</text>
+
+  <!-- 下半区右卡：归中反应不交叉铁律 -->
+  <rect class="sub-card" x="390" y="314" width="346" height="130" rx="8"/>
+  <rect class="sub-hdr" x="391" y="315" width="344" height="30" rx="7"/>
+  <text class="sub-title" x="563" y="330">归中反应：“只靠拢，不交叉”铁律</text>
+
+  <text class="lbl-bold" x="444" y="370">H₂S (-2)</text>
+  <text class="lbl-bold" x="444" y="424">SO₂ (+4)</text>
+  <text class="lbl-bold" x="556" y="397">S (0价)</text>
+
+  <path class="bridge-up" d="M 484 366 L 522 390"/>
+  <polygon fill="#c48b2e" points="527,393 517,392 522,384"/>
+  <path class="bridge-dn" d="M 484 420 L 522 402"/>
+  <polygon fill="#245f52" points="527,399 517,399 522,407"/>
+
+  <line class="no-cross" x1="598" y1="358" x2="598" y2="432"/>
+  <text class="lbl-sm" x="666" y="372">高价降至 0 价</text>
+  <text class="lbl-sm" x="666" y="396">低价升至 0 价</text>
+  <text class="warn-txt" x="666" y="416">绝不越过互换</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="24" y="454" width="712" height="34" rx="8"/>
+  <text class="foot-txt" x="380" y="471">口诀：<tspan class="foot-em">升—失—氧—还</tspan>（还原剂 → 氧化产物） ｜ <tspan class="foot-em">降—得—还—氧</tspan>（氧化剂 → 还原产物）</text>
+</svg>

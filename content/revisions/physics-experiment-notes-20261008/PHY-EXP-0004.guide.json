@@ -1,0 +1,570 @@
+{
+  "subject": "physics",
+  "knowledge_id": "PHY-EXP-0004",
+  "title": "纸带、光电门与速度加速度测量",
+  "source_examples_first": true,
+  "human_reviewed": false,
+  "source": "physics-cosmology-measurement-five",
+  "hook": "纸带以固定时间间隔记录位置，光电门以遮光时间和挡光片尺寸估算速度。测量首先得到区间平均量，将其视为某时刻瞬时量需要额外运动条件或短时间近似。",
+  "reading_goal": "纸带按直线运动取前进方向为正，相邻计数点时间间隔均为0.10s；母题已说明符合匀加速，不额外假定初速为零。",
+  "prerequisites": [
+    "PHY-MECH-0003",
+    "PHY-MECH-0004",
+    "PHY-EXP-0001"
+  ],
+  "source_refs": [
+    "docs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/lesson.json",
+    "docs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/diagram.svg"
+  ],
+  "sources": [
+    {
+      "id": "constant_acceleration",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration",
+      "locator": "OpenStax University Physics Volume 1 §3.4，平均速度定义及匀加速度式3.11–3.13",
+      "supports": [
+        "区间平均速度的定义；匀变速v(t)线性及x(t)二次关系；对称时间中点速度与相邻等时位移差的独立推导"
+      ],
+      "read": true,
+      "limits": "已于2026-10-06实际阅读所列节段，仅核对一般原理；题目、原解和context来自冻结项目源，数值推导与中文讲解独立编写，不复制外部题目或图。此来源不作为中国高考范围、人工审定或本批内容验收的证明。纸带与光电门例题由冻结项目题独立求解；不从匀加速条件推成任意运动的瞬时速度公式。"
+    },
+    {
+      "id": "physics-handwritten-notes-2015-experiment-selective",
+      "title": "高考学霸笔记·物理手写版（2015年1月版）",
+      "url": "https://drive.google.com/file/d/1HXTiHZY4LJb_nQhVPct_EWREP2Ui0Fbj/view",
+      "scope": "PDF第16页／书页8：六段逐差分组；公式独立推导，未采用未校准的20 Hz频率陈述。2015笔记不作当前考纲依据。"
+    }
+  ],
+  "concept_review": [
+    {
+      "title": "点是位置，点之间才是时间间隔",
+      "body": "若打点频率为f，相邻原始点间隔为1/f；从一个计数点到下一个计数点跨m个原始间隔，时间T=m/f。两个端点之间若还有4个小点，总共6个点、5个间隔；50Hz时便是5/50=0.10s。计时需要数间隔，不能把内部点数直接当间隔数。"
+    },
+    {
+      "title": "先编点号再标位移段",
+      "body": "把母题四个计数点依次记A、B、C、D，对应图中点号0、1、2、3；以A的位置为0，则位置为0、2、5、9cm；AB、BC、CD的段位移分别为2、3、4cm。两个内部点是B与C，所以第二个内部点是C，在5cm位置、BC与CD之间。位置坐标5cm不是该相邻段的位移。"
+    },
+    {
+      "title": "匀加速使相邻等时段位移差相等",
+      "body": "由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "title": "中间时刻速度用前后对称时间窗",
+      "body": "匀变速直线运动中，速度随时间线性变化，以ti为中心的前后等长时间窗内，平均速度恰等于v(ti)。因此vi=(xi+1−xi−1)/(2T)=(si+si+1)/(2T)。该中间指时间中点；加速时它一般不是两个端点位置的几何中点。"
+    },
+    {
+      "title": "用对区间才能得到所问点的速度",
+      "body": "母题所问C点的对称邻点是B与D，故选BC与CD两段，vC=(0.030+0.040)/0.20=0.35m/s。若误选AB与BC，会算出B点的0.25m/s；这个数本身可有物理意义，但回答的是另一个点。先圈目标点比先找熟悉公式更重要。"
+    },
+    {
+      "title": "逐差不恒定要先检查模型",
+      "body": "实际数据的相邻位移差有波动很正常，要结合读数精度、计时稳定性和重复实验判断。若变化显著超过合理波动，需检查计数错误、摩擦变化或运动是否真的匀变速；不能无检查地报告一个精确恒加速度。多段逐差或拟合可以利用更多数据，但不能强行把不合模型的过程变成匀加速。"
+    },
+    {
+      "title": "光电门的长度除时间首先是平均量",
+      "body": "遮光从挡光片前缘到达光束开始，到后缘离开结束。在挡光片不转动、沿确定方向完整通过、有效宽度l已知的模型下，片上同一点在该时段前进l，故平均通过速度大小为l/Δt。宽度应沿运动方向取有效长度，倾斜、变形或计时边界不清会改变这一对应关系。"
+    },
+    {
+      "title": "短时间或匀变速中点条件要明确",
+      "body": "遮光期间速度变化足够小，l/Δt可近似代表这段很短过程中的瞬时速度；只说“用了光电门”还不足以保证该近似。若整个遮光过程严格匀变速，它精确等于遮光起止时刻的时间中点速度，但不自动等于片中心到达门平面时的速度。长度和时间测量误差也不会因挡光片更短而自动消失。"
+    },
+    {
+      "title": "六段逐差：分母为什么是9T²",
+      "body": "在同一直线上取连续七个计数点x₀至x₆，相邻计数点等时T，六段有向位移记sᵢ=xᵢ−xᵢ₋₁。若整个区间符合恒加速度模型，s₄−s₁、s₅−s₂、s₆−s₃各为3aT²；三式相加得到a=[(s₄+s₅+s₆)−(s₁+s₂+s₃)]/(9T²)。也可把前三段与后三段看成两个连续的3T长时间窗，使用a=(后窗位移−前窗位移)/(3T)²。这里的T是相邻计数点间隔，不能再把3T当T代入一次。"
+    },
+    {
+      "title": "合并后只剩三个位置，仍要保留七点记录",
+      "body": "由于连续段相加会消去内部端点，同一式可写为a=(x₆−2x₃+x₀)/(9T²)。因此它不是把六个独立加速度简单平均：由同一组位置读出的相邻段还共享端点误差。宽时间窗可减轻有限读数分辨力相对信号的影响，但不能消除频率偏差，也不能仅凭这个汇总数证明恒加速度；保留全部点的原始位置，另外检查局部位移差、重复记录及残差。若中途加速度变化，此值只是该计算式的结果，不能无检查地报告全过程的恒定a。"
+    },
+    {
+      "title": "计数间隔来自仪器频率，不能照搬笔记中的数值",
+      "body": "补充来源PDF第16页（书页8）把两类打点计时器写为f=20 Hz，却没有提供对应器材或校准条件；这个数值不能当所有计时器的通用常量。实际先核对器材说明、设置和校准，再用T=m/f，其中m为相邻计数点之间的原始时间间隔数。本课原例已明确T=0.10 s，继续使用原题条件，不改成笔记数值。"
+    }
+  ],
+  "scope": [
+    "纸带按直线运动取前进方向为正，相邻计数点时间间隔均为0.10s；母题已说明符合匀加速，不额外假定初速为零。",
+    "第二个内部计数点明确位于3.0cm段与4.0cm段之间；光电门另按挡光片沿运动方向宽度和实际遮光时段解释。",
+    "先完整说明计点、计时、位移差和速度定位，练习自愿；只有在给定运动条件或短时间近似成立时，区间平均量才可代表指定瞬时量。"
+  ],
+  "recap": [
+    "等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。",
+    "光电门1.0cm/5.0ms=2.0m/s首先是遮光平均速度。瞬时解释需短时间或明确匀变速时间中点条件。"
+  ],
+  "pitfalls": [
+    "计点不计间隔，把两端点间4个小点当成4个时间间隔。",
+    "混淆位置与段位移，或把第二内部点错定位到2cm处。",
+    "用位移差除T而非T²，擅自假定初速为零，或逐差明显不恒定仍强报精确恒a。",
+    "未换cm、ms单位，或把光电门l/Δt无条件称为指定门处瞬时速度。"
+  ],
+  "persist_source_concepts": true,
+  "show_recap": true,
+  "diagram": {
+    "kind": "comparison",
+    "title": "六段等时位移如何合成两个3T时间窗",
+    "description": "七个位置点对应六个相等时间间隔T；空间间距随时间增大。前三段合为x₃−x₀，后三段合为x₆−x₃；匀加速条件下，两窗位移差为9aT²。保留全部原始点检查模型，汇总式不等于已经验证恒加速度。",
+    "nodes": [],
+    "review_question_ids": [
+      "PHY-EXP-0004-check",
+      "PHY-MECH-0004-practice",
+      "PHY-EXP-0011-practice",
+      "PHY-EXP-0011-check"
+    ],
+    "visual": {
+      "kind": "physics-kinematics",
+      "source": "fixed-physics-kinematics",
+      "key": "notes-exp04-six-interval-solution"
+    }
+  },
+  "examples": [
+    {
+      "title": "原母题 · 纸带、光电门与速度加速度测量",
+      "problem": "【原创母题】相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+      "question_preview": "【原创母题】相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+      "answer": "相邻位移差均为$0.010\\,\\mathrm m$，$a=0.010/(0.10)^2=1.0\\,\\mathrm{m/s^2}$。所问点前后两段总位移$0.030+0.040=0.070\\,\\mathrm m$，总时间$0.20\\,\\mathrm s$，中间时刻速度$v=0.35\\,\\mathrm{m/s}$。",
+      "steps": [
+        {
+          "title": "确认原题与条件",
+          "body": "适用条件：计数点等间隔T=0.10s，母题明确匀加速直线运动，取前进方向为正。\n依次标A、B、C、D，A位置取0；所问是第二个内部点C，即3.0cm与4.0cm段之间，未给也不假定初速为零。\n把三段位移换为米：s1=0.020m，s2=0.030m，s3=0.040m。"
+        },
+        {
+          "title": "选择对象与符号",
+          "body": "累计位置为xA=0、xB=0.020m、xC=0.050m、xD=0.090m，确认目标C。"
+        },
+        {
+          "title": "确定物理关系",
+          "body": "计算相邻位移差：s2−s1=0.010m，s3−s2=0.010m，与匀加速模型一致。"
+        },
+        {
+          "title": "连接已知与所求",
+          "body": "使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。"
+        },
+        {
+          "title": "代入或建立判断",
+          "body": "为C取等时前后邻点B和D，时间窗从0.10s到0.30s，中心时刻为C的0.20s。"
+        },
+        {
+          "title": "交叉核对推理",
+          "body": "该窗总位移xD−xB=0.090−0.020=0.070m，或直接相加s2+s3。"
+        },
+        {
+          "title": "解释结果与边界",
+          "body": "匀加速下窗平均速度等于中间时刻速度：vC=0.070/(2×0.10)=0.35m/s。"
+        },
+        {
+          "title": "回看答案与迁移",
+          "body": "回查两邻段平均速度0.30m/s与0.40m/s的均值为0.35m/s，差0.10m/s除以中点间隔0.10s也给a=1.0m/s²。\n核对：a单位m/s²，v单位m/s；厘米换成米后T必须平方。\n目标点在3cm段与4cm段之间，不能用前两段算出B点速度来替代；无需从静止假设。\n作者结论：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。"
+        }
+      ],
+      "transfer": "按点号和时刻先定位目标，再用相邻等时位移差求a，用目标点前后对称时间窗求该时刻v。",
+      "source_kind": "original-mother",
+      "source_locator": "docs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/lesson.json#/examples/0",
+      "reference_examples_contract": "physics-content-plugin-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-EXP-0004-mother",
+          "knowledge_id": "PHY-EXP-0004",
+          "scope": "core-answer",
+          "detail": "core-answer：本区给完整原题答案和限定。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。",
+          "snapshot": {
+            "id": "PHY-EXP-0004-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EXP-0004",
+            "type": "open",
+            "prompt": "【原创母题】相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+            "context": "",
+            "answer": "相邻位移差均为$0.010\\,\\mathrm m$，$a=0.010/(0.10)^2=1.0\\,\\mathrm{m/s^2}$。所问点前后两段总位移$0.030+0.040=0.070\\,\\mathrm m$，总时间$0.20\\,\\mathrm s$，中间时刻速度$v=0.35\\,\\mathrm{m/s}$。"
+          }
+        }
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EXP-0004-practice",
+          "knowledge_id": "PHY-EXP-0004",
+          "scope": "partial-answer",
+          "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。"
+        },
+        {
+          "question_id": "PHY-EXP-0004-check",
+          "knowledge_id": "PHY-EXP-0004",
+          "scope": "partial-answer",
+          "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "nodes": [],
+        "title": "原母题 · 逐步分析图",
+        "description": "【stage-analysis-1】例1 · 分析：点位与前后两段不能错 0 0cm 1 2cm 2：所求点 5cm 3 9cm 2.0cm 3.0cm 4.0cm 每相邻点Δt=.10s；沿x真实距离比例 【stage-conclusion-1】例1 · 结论：a=1m/s²，v₂=.35m/s a=(.030−.020)/(.10)²=1m/s² v₂=(.030+.040)/(.20)=.35m/s 匀加速下对称时段平均=中间时刻速度",
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "exp04-e1-solution"
+        }
+      }
+    },
+    {
+      "title": "原训练题 · 纸带、光电门与速度加速度测量",
+      "problem": "【原创训练题】挡光片宽$1.0\\,\\mathrm{cm}$，遮光时间$5.0\\,\\mathrm{ms}$，平均通过速度是多少？",
+      "question_preview": "【原创训练题】挡光片宽$1.0\\,\\mathrm{cm}$，遮光时间$5.0\\,\\mathrm{ms}$，平均通过速度是多少？",
+      "answer": "【答案与解析；作答后显示】$\\bar v=0.010/0.0050=2.0\\,\\mathrm{m/s}$，是否等于门处指定时刻速度还需短时间或匀变速中点条件。",
+      "steps": [
+        {
+          "title": "确认原题与条件",
+          "body": "适用条件：挡光片沿运动方向有效宽度l=1.0cm，完整通过光束、不发生影响有效宽度的转动；遮光时间为5.0ms。\n练习只问遮光过程平均通过速度，不承接纸带的a=1.0m/s²，也不自动指定“门处瞬时速度”。\n先确定区间：从前缘开始遮光到后缘结束遮光的整个时段。"
+        },
+        {
+          "title": "选择对象与符号",
+          "body": "在题设有效宽度模型中，挡光片在该时段前进l=1.0cm。"
+        },
+        {
+          "title": "确定物理关系",
+          "body": "换算长度：1.0cm=0.010m。"
+        },
+        {
+          "title": "连接已知与所求",
+          "body": "换算时间：5.0ms=5.0×10⁻³s=0.0050s。"
+        },
+        {
+          "title": "代入或建立判断",
+          "body": "按区间平均量定义，v平均=l/Δt。"
+        },
+        {
+          "title": "交叉核对推理",
+          "body": "代入v平均=0.010/0.0050=2.0m/s。"
+        },
+        {
+          "title": "解释结果与边界",
+          "body": "该值首先属于整个遮光区间；没有更多运动条件，不能指定它等于前缘、后缘或片中心过门那一刻的瞬时速度。"
+        },
+        {
+          "title": "回看答案与迁移",
+          "body": "若速度在这段时间变化可忽略，可作短时间瞬时近似；若明确全程匀变速，则它精确对应遮光起止时刻的时间中点速度。\n核对：0.010m÷0.0050s=2.0m/s，不能把cm与ms直接当m和s代入。\n以2.0m/s乘0.0050s还原0.010m；平均量成立不要求默认该过程匀速。\n作者结论：遮光过程平均通过速度为2.0m/s；是否代表某个指定时刻的瞬时速度，需要额外条件。"
+        }
+      ],
+      "transfer": "先写仪器实际计时的起止边界与对应位移，计算平均速度后，另行判断能否以及对应何时作瞬时解释。",
+      "source_kind": "original-training",
+      "source_locator": "docs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/lesson.json#/examples/1",
+      "reference_examples_contract": "physics-content-plugin-v1",
+      "reference_examples": [],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EXP-0004-practice",
+          "knowledge_id": "PHY-EXP-0004",
+          "scope": "core-answer",
+          "detail": "core-answer：本区给完整原题答案和限定。\n/examples/1/answer：遮光过程平均通过速度为2.0m/s；是否代表某个指定时刻的瞬时速度，需要额外条件。"
+        },
+        {
+          "question_id": "PHY-EXP-0004-check",
+          "knowledge_id": "PHY-EXP-0004",
+          "scope": "core-answer",
+          "detail": "core-answer：逐差不恒定先检计数、噪声和运动模型，不能强报恒a。\ndocs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/diagram.svg#stage-conclusion-2：逐差不恒定，应检噪声/计数/运动模型"
+        }
+      ],
+      "original_question_context": "相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+      "diagram": {
+        "kind": "comparison",
+        "nodes": [],
+        "title": "原训练题 · 逐步分析图",
+        "description": "【stage-analysis-2】例2 · 分析：运动向宽除遮光时间 挡光片 运动向宽.010m 光电门 遮光Δt=.0050s v平均=.010/.0050=2.0m/s 【stage-conclusion-2】例2 · 结论：平均速度2.0m/s 不是无条件等于门处任一瞬时速度 短时近似或匀变速中点条件要另核 逐差不恒定，应检噪声/计数/运动模型",
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "exp04-e2-solution"
+        }
+      }
+    }
+  ],
+  "reference_examples_contract": "physics-content-plugin-v1",
+  "content_package": "physics-cosmology-measurement-five",
+  "author_provenance": {
+    "head": "a63dbeec56841ffc9c6a3f64932419c8e5316067",
+    "task": "physics-cosmology-measurement-five",
+    "source_preserved": true
+  },
+  "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+  "concept_same_question_exposures": [
+    {
+      "question_id": "PHY-EXP-0004-practice",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "partial-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/6/body：遮光从挡光片前缘到达光束开始，到后缘离开结束。在挡光片不转动、沿确定方向完整通过、有效宽度l已知的模型下，片上同一点在该时段前进l，故平均通过速度大小为l/Δt。宽度应沿运动方向取有效长度，倾斜、变形或计时边界不清会改变这一对应关系。\npartial-answer：回顾提供公式或完整几何结果。\n/recap/1：光电门1.0cm/5.0ms=2.0m/s首先是遮光平均速度。瞬时解释需短时间或明确匀变速时间中点条件。"
+    },
+    {
+      "question_id": "PHY-EXP-0004-check",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/5/body：实际数据的相邻位移差有波动很正常，要结合读数精度、计时稳定性和重复实验判断。若变化显著超过合理波动，需检查计数错误、摩擦变化或运动是否真的匀变速；不能无检查地报告一个精确恒加速度。多段逐差或拟合可以利用更多数据，但不能强行把不合模型的过程变成匀加速。\ncore-answer：回顾含该检测题判断和条件。\n/pitfalls/2：用位移差除T而非T²，擅自假定初速为零，或逐差明显不恒定仍强报精确恒a。\ncore-answer：逐差不恒定先检计数、噪声和运动模型，不能强报恒a。\n/pitfalls/2：用位移差除T而非T²，擅自假定初速为零，或逐差明显不恒定仍强报精确恒a。\n新增六段逐差概念及solution图明确：汇总数不能验证恒加速度，局部差异需结合精度与模型检查；给出本题核心否定与理由。"
+    }
+  ],
+  "concept_cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0004-practice",
+      "knowledge_id": "PHY-MECH-0004",
+      "scope": "partial-answer",
+      "detail": "partial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-practice",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-check",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-practice",
+      "knowledge_id": "PHY-BASE-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-check",
+      "knowledge_id": "PHY-BASE-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-practice",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-check",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    }
+  ],
+  "concept_reference_examples": [
+    {
+      "question_id": "PHY-EXP-0004-mother",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\ncore-answer：本段提供对应计算关系或完整判断。\n/concepts/4/body：母题所问C点的对称邻点是B与D，故选BC与CD两段，vC=(0.030+0.040)/0.20=0.35m/s。若误选AB与BC，会算出B点的0.25m/s；这个数本身可有物理意义，但回答的是另一个点。先圈目标点比先找熟悉公式更重要。\npartial-answer：回顾给核心关系，未重述所有原题数值。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。",
+      "snapshot": {
+        "id": "PHY-EXP-0004-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-EXP-0004",
+        "type": "open",
+        "prompt": "【原创母题】相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+        "context": "",
+        "answer": "相邻位移差均为$0.010\\,\\mathrm m$，$a=0.010/(0.10)^2=1.0\\,\\mathrm{m/s^2}$。所问点前后两段总位移$0.030+0.040=0.070\\,\\mathrm m$，总时间$0.20\\,\\mathrm s$，中间时刻速度$v=0.35\\,\\mathrm{m/s}$。"
+      }
+    }
+  ],
+  "concept_review_question_ids": [
+    "PHY-EXP-0004-practice",
+    "PHY-EXP-0004-check",
+    "PHY-MECH-0004-practice",
+    "PHY-MECH-0003-practice",
+    "PHY-MECH-0003-check",
+    "PHY-BASE-0003-practice",
+    "PHY-BASE-0003-check",
+    "PHY-EXP-0011-practice",
+    "PHY-EXP-0011-check"
+  ],
+  "diagram_same_question_exposures": [
+    {
+      "question_id": "PHY-EXP-0004-check",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "新增六段逐差概念及solution图明确：汇总数不能验证恒加速度，局部差异需结合精度与模型检查；给出本题核心否定与理由。"
+    }
+  ],
+  "diagram_cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0004-practice",
+      "knowledge_id": "PHY-MECH-0004",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-practice",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-check",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    }
+  ],
+  "diagram_reference_examples": [],
+  "example_review_question_ids": [
+    [
+      "PHY-EXP-0004-practice",
+      "PHY-EXP-0004-check",
+      "PHY-MECH-0004-practice",
+      "PHY-MECH-0004-check",
+      "PHY-EXP-0011-practice",
+      "PHY-EXP-0011-check"
+    ],
+    [
+      "PHY-EXP-0004-practice",
+      "PHY-EXP-0004-check"
+    ]
+  ],
+  "example_same_question_exposures": [
+    [
+      {
+        "question_id": "PHY-EXP-0004-practice",
+        "knowledge_id": "PHY-EXP-0004",
+        "scope": "partial-answer",
+        "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。"
+      },
+      {
+        "question_id": "PHY-EXP-0004-check",
+        "knowledge_id": "PHY-EXP-0004",
+        "scope": "partial-answer",
+        "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。"
+      }
+    ],
+    [
+      {
+        "question_id": "PHY-EXP-0004-practice",
+        "knowledge_id": "PHY-EXP-0004",
+        "scope": "core-answer",
+        "detail": "core-answer：本区给完整原题答案和限定。\n/examples/1/answer：遮光过程平均通过速度为2.0m/s；是否代表某个指定时刻的瞬时速度，需要额外条件。"
+      },
+      {
+        "question_id": "PHY-EXP-0004-check",
+        "knowledge_id": "PHY-EXP-0004",
+        "scope": "core-answer",
+        "detail": "core-answer：逐差不恒定先检计数、噪声和运动模型，不能强报恒a。\ndocs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/diagram.svg#stage-conclusion-2：逐差不恒定，应检噪声/计数/运动模型"
+      }
+    ]
+  ],
+  "same_question_exposures": [
+    {
+      "question_id": "PHY-EXP-0004-practice",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/6/body：遮光从挡光片前缘到达光束开始，到后缘离开结束。在挡光片不转动、沿确定方向完整通过、有效宽度l已知的模型下，片上同一点在该时段前进l，故平均通过速度大小为l/Δt。宽度应沿运动方向取有效长度，倾斜、变形或计时边界不清会改变这一对应关系。\npartial-answer：回顾提供公式或完整几何结果。\n/recap/1：光电门1.0cm/5.0ms=2.0m/s首先是遮光平均速度。瞬时解释需短时间或明确匀变速时间中点条件。\npartial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。\ncore-answer：本区给完整原题答案和限定。\n/examples/1/answer：遮光过程平均通过速度为2.0m/s；是否代表某个指定时刻的瞬时速度，需要额外条件。"
+    },
+    {
+      "question_id": "PHY-EXP-0004-check",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/5/body：实际数据的相邻位移差有波动很正常，要结合读数精度、计时稳定性和重复实验判断。若变化显著超过合理波动，需检查计数错误、摩擦变化或运动是否真的匀变速；不能无检查地报告一个精确恒加速度。多段逐差或拟合可以利用更多数据，但不能强行把不合模型的过程变成匀加速。\ncore-answer：回顾含该检测题判断和条件。\n/pitfalls/2：用位移差除T而非T²，擅自假定初速为零，或逐差明显不恒定仍强报精确恒a。\ncore-answer：逐差不恒定先检计数、噪声和运动模型，不能强报恒a。\n/pitfalls/2：用位移差除T而非T²，擅自假定初速为零，或逐差明显不恒定仍强报精确恒a。\npartial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。\ncore-answer：逐差不恒定先检计数、噪声和运动模型，不能强报恒a。\ndocs/collaboration/submissions/physics-cosmology-measurement-five/PHY-EXP-0004/diagram.svg#stage-conclusion-2：逐差不恒定，应检噪声/计数/运动模型\n新增六段逐差概念及solution图明确：汇总数不能验证恒加速度，局部差异需结合精度与模型检查；给出本题核心否定与理由。"
+    }
+  ],
+  "example_cross_question_exposures": [
+    [
+      {
+        "question_id": "PHY-MECH-0004-practice",
+        "knowledge_id": "PHY-MECH-0004",
+        "scope": "partial-answer",
+        "detail": "partial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。"
+      },
+      {
+        "question_id": "PHY-MECH-0004-check",
+        "knowledge_id": "PHY-MECH-0004",
+        "scope": "partial-answer",
+        "detail": "partial-answer：速度差除时间得a，提供共有v-t母题的斜率方法局部提示，不回答图线相交是否相遇。\n/examples/0/steps/7：回查两邻段平均速度0.30m/s与0.40m/s的均值为0.35m/s，差0.10m/s除以中点间隔0.10s也给a=1.0m/s²。"
+      },
+      {
+        "question_id": "PHY-EXP-0011-practice",
+        "knowledge_id": "PHY-EXP-0011",
+        "scope": "partial-answer",
+        "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。"
+      },
+      {
+        "question_id": "PHY-EXP-0011-check",
+        "knowledge_id": "PHY-EXP-0011",
+        "scope": "partial-answer",
+        "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。"
+      }
+    ],
+    []
+  ],
+  "cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0004-practice",
+      "knowledge_id": "PHY-MECH-0004",
+      "scope": "partial-answer",
+      "detail": "partial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\npartial-answer：等时段相邻位移差aT²给原.2s位移差求a方法，未代其具体数值。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-practice",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-check",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-practice",
+      "knowledge_id": "PHY-BASE-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-check",
+      "knowledge_id": "PHY-BASE-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：x=x0+v0t+at²/2提供匀加速及共有context位移表达，未给制动停止分段或各自数值。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-practice",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-EXP-0011-check",
+      "knowledge_id": "PHY-EXP-0011",
+      "scope": "partial-answer",
+      "detail": "partial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\npartial-answer：共有平抛竖直逐差context采用Δs=aT²，本区提供同方法；未代g和.10m逐差反求原时间。\n/examples/0/steps/3：使用a=(sn+1−sn)/T²，代入a=0.010/(0.10)²=1.0m/s²，方向为正。\n六段逐差讲解及solution图提供等时位移差与恒加速度的计算关系，不代入该目标题数值，也不提供其完整结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0004-check",
+      "knowledge_id": "PHY-MECH-0004",
+      "scope": "partial-answer",
+      "detail": "partial-answer：速度差除时间得a，提供共有v-t母题的斜率方法局部提示，不回答图线相交是否相遇。\n/examples/0/steps/7：回查两邻段平均速度0.30m/s与0.40m/s的均值为0.35m/s，差0.10m/s除以中点间隔0.10s也给a=1.0m/s²。"
+    }
+  ],
+  "reference_examples": [
+    {
+      "question_id": "PHY-EXP-0004-mother",
+      "knowledge_id": "PHY-EXP-0004",
+      "scope": "core-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/2/body：由x(t)=x0+v0t+at²/2可得第n段位移sn=v0T+a(n−1/2)T²。相邻两段相减，v0项消掉，sn+1−sn=aT²。因此a由位移差除以时间间隔的平方得到，不是除以T。无需知道v0，更不能为了省事把它默认成零。\ncore-answer：本段提供对应计算关系或完整判断。\n/concepts/4/body：母题所问C点的对称邻点是B与D，故选BC与CD两段，vC=(0.030+0.040)/0.20=0.35m/s。若误选AB与BC，会算出B点的0.25m/s；这个数本身可有物理意义，但回答的是另一个点。先圈目标点比先找熟悉公式更重要。\npartial-answer：回顾给核心关系，未重述所有原题数值。\n/recap/0：等时匀加速有sn+1−sn=aT²，vi=(xi+1−xi−1)/(2T)。0/2/5/9cm四点得a=1.0m/s²，第二内部点C速度0.35m/s。\ncore-answer：本区给完整原题答案和限定。\n/examples/0/answer：加速度a=1.0m/s²；第二个内部计数点C位于累计5.0cm处，其速度vC=0.35m/s。",
+      "snapshot": {
+        "id": "PHY-EXP-0004-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-EXP-0004",
+        "type": "open",
+        "prompt": "【原创母题】相邻计数点时间间隔均为$0.10\\,\\mathrm s$，连续三段位移为2.0、3.0、4.0厘米，符合匀加速。求加速度及第二个内部计数点速度，即位于3.0厘米段与4.0厘米段之间的点速度。",
+        "context": "",
+        "answer": "相邻位移差均为$0.010\\,\\mathrm m$，$a=0.010/(0.10)^2=1.0\\,\\mathrm{m/s^2}$。所问点前后两段总位移$0.030+0.040=0.070\\,\\mathrm m$，总时间$0.20\\,\\mathrm s$，中间时刻速度$v=0.35\\,\\mathrm{m/s}$。"
+      }
+    }
+  ],
+  "review_question_ids": [
+    "PHY-EXP-0004-practice",
+    "PHY-EXP-0004-check",
+    "PHY-MECH-0004-practice",
+    "PHY-MECH-0003-practice",
+    "PHY-MECH-0003-check",
+    "PHY-BASE-0003-practice",
+    "PHY-BASE-0003-check",
+    "PHY-EXP-0011-practice",
+    "PHY-EXP-0011-check",
+    "PHY-MECH-0004-check"
+  ],
+  "content_revision": {
+    "version": "physics-experiment-notes-20261008-v1",
+    "operation": "revise-existing-guide",
+    "human_reviewed": false
+  }
+}

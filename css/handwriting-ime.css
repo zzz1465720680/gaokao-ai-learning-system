@@ -1,0 +1,527 @@
+/* ==========================================================================
+   handwriting-ime.css — 内置「考场随手写输入法」样式（「宣纸竹青 · 暗夜书桌」）
+   ========================================================================== */
+
+.hw-ime-root {
+  margin-top: 10px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 26%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--surface, #fffefa) 92%, #f6f2e8);
+  box-shadow: 0 4px 16px rgba(24, 42, 38, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-root {
+  background: rgba(28, 30, 29, 0.92);
+  border-color: rgba(107, 211, 184, 0.24);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hw-ime-root[hidden],
+.hw-ime-body[hidden],
+.hw-ime-cands[hidden],
+.hw-ime-act-btn[hidden],
+.hw-ime-micro-btn[hidden] {
+  display: none !important;
+}
+
+.hw-ime-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  background: linear-gradient(180deg, rgba(245, 199, 107, 0.10) 0%, transparent 100%);
+  border-bottom: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 65%, transparent);
+}
+
+.hw-ime-root:not(.is-open) .hw-ime-head {
+  border-bottom: none;
+}
+
+.hw-ime-head-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hw-ime-toggle-btn {
+  border: none;
+  background: transparent;
+  color: var(--accent, #1c7866);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-toggle-btn {
+  color: #79dcc3;
+}
+
+.hw-ime-status {
+  font-size: 11.5px;
+  color: var(--muted, #5c6a66);
+}
+
+.hw-ime-pause-sel {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #d8d2c6);
+  background: var(--surface, #fff);
+  color: inherit;
+}
+
+.hw-ime-body {
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hw-ime-cands {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent, #1c7866) 6%, var(--surface, #fffefa));
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 16%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cands {
+  background: rgba(34, 52, 51, 0.55);
+  border-color: rgba(107, 211, 184, 0.16);
+}
+
+.hw-ime-cand-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent, #1c7866) 15%, transparent);
+  color: var(--accent, #1c7866);
+}
+
+.hw-ime-cand-tag.is-recent {
+  background: rgba(212, 134, 23, 0.16);
+  color: #a66509;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cand-tag {
+  color: #7ee0c6;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cand-tag.is-recent {
+  color: #f4c158;
+}
+
+.hw-ime-cand-btn {
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 90%, transparent);
+  background: var(--surface, #fff);
+  color: var(--ink, #1e2b29);
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.hw-ime-cand-btn.is-top,
+.hw-ime-cand-btn.is-selected {
+  border-color: var(--accent, #1c7866);
+  background: color-mix(in srgb, var(--accent, #1c7866) 14%, var(--surface, #fff));
+  color: var(--accent, #1c7866);
+  font-weight: 700;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cand-btn {
+  background: rgba(24, 35, 36, 0.92);
+  color: #e6efec;
+  border-color: rgba(122, 184, 163, 0.22);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cand-btn.is-top,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-cand-btn.is-selected {
+  background: rgba(44, 143, 122, 0.28);
+  color: #9cead4;
+  border-color: #6bd3b8;
+}
+
+.hw-ime-cand-placeholder {
+  font-size: 12px;
+  color: var(--muted, #62716d);
+}
+
+.hw-ime-stage {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 85%, transparent);
+  background: #fdfaf2;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-stage {
+  background: #141e1f;
+  border-color: rgba(122, 184, 163, 0.18);
+}
+
+.hw-ime-canvas-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.hw-ime-canvas-wrap > .hw-ime-canvas-static,
+.hw-ime-canvas-wrap > .hw-ime-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hw-ime-canvas-wrap > .hw-ime-canvas-static {
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hw-ime-canvas {
+  display: block;
+  width: 100%;
+  z-index: 2;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hw-ime-canvas.is-eraser {
+  cursor: crosshair;
+}
+
+.hw-ime-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: transparent;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hw-ime-progress-fill {
+  height: 100%;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  background: linear-gradient(90deg, #1c7866, #6bd3b8);
+}
+
+.hw-ime-punct-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.hw-ime-punct-btn {
+  min-width: 30px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 85%, transparent);
+  background: var(--surface, #fff);
+  color: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hw-ime-punct-btn:hover {
+  background: color-mix(in srgb, var(--accent, #1c7866) 12%, var(--surface, #fff));
+}
+
+.hw-ime-act-btn {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 90%, transparent);
+  background: var(--surface, #fff);
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hw-ime-act-btn.is-active {
+  background: var(--accent, #1c7866);
+  color: #fff;
+  border-color: var(--accent, #1c7866);
+}
+
+.hw-ime-act-btn.is-primary {
+  margin-left: auto;
+  background: var(--accent, #1c7866);
+  color: #fff;
+  border-color: var(--accent, #1c7866);
+}
+
+.hw-ime-act-btn.is-attach-ink {
+  border-color: color-mix(in srgb, #d48617 48%, var(--border, #d8d2c6));
+  color: #9e5d06;
+  background: color-mix(in srgb, #f5c76b 14%, var(--surface, #fff));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-act-btn.is-attach-ink {
+  border-color: rgba(244, 193, 88, 0.42);
+  color: #f6cf7e;
+  background: rgba(212, 134, 23, 0.16);
+}
+
+/* 紧凑模式（用于右侧问 AI 面板、K1 疑惑弹窗与题内追问，最大化留白并免键盘直写） */
+.hw-ime-root.is-compact {
+  margin-top: 8px;
+  border-radius: 12px;
+}
+
+.hw-ime-root.is-compact .hw-ime-head {
+  padding: 5px 10px;
+  gap: 6px;
+}
+
+.hw-ime-root.is-compact .hw-ime-toggle-btn {
+  font-size: 12px;
+}
+
+.hw-ime-root.is-compact .hw-ime-status {
+  font-size: 11px;
+}
+
+.hw-ime-root.is-compact .hw-ime-pause-sel {
+  font-size: 11px;
+  padding: 2px 6px;
+}
+
+.hw-ime-root.is-compact .hw-ime-body {
+  padding: 6px 8px 8px;
+  gap: 6px;
+}
+
+.hw-ime-root.is-compact .hw-ime-cands {
+  min-height: 26px;
+  padding: 3px 6px;
+  gap: 4px;
+}
+
+.hw-ime-root.is-compact .hw-ime-cand-btn {
+  font-size: 13px;
+  padding: 2px 8px;
+}
+
+.hw-ime-root.is-compact .hw-ime-punct-row {
+  gap: 4px;
+}
+
+.hw-ime-root.is-compact .hw-ime-punct-btn {
+  min-width: 26px;
+  height: 25px;
+  padding: 0 5px;
+  font-size: 12px;
+}
+
+.hw-ime-root.is-compact .hw-ime-act-btn {
+  height: 25px;
+  padding: 0 8px;
+  font-size: 11.5px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-punct-btn,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-act-btn {
+  background: rgba(27, 39, 40, 0.92);
+  border-color: rgba(122, 184, 163, 0.22);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-act-btn.is-primary {
+  background: #2b8d79;
+  border-color: #2b8d79;
+  color: #f4fbf9;
+}
+
+/* 极简多行连写模式（问 AI 侧滑面板与题内追问，告别杂乱工具条，专注大纸面整句连写） */
+.hw-ime-root.is-minimal {
+  margin-top: 8px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 20%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--surface, #fffefa) 95%, #f6f2e8);
+  box-shadow: 0 3px 14px rgba(24, 42, 38, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  transition: box-shadow 0.2s cubic-bezier(.22, 1, .36, 1), border-color 0.2s ease;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-root.is-minimal {
+  background: rgba(18, 28, 29, 0.94);
+  border-color: rgba(122, 184, 163, 0.18);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.hw-ime-root.is-minimal .hw-ime-body {
+  padding: 6px;
+  gap: 6px;
+}
+
+.hw-ime-root.is-minimal .hw-ime-stage {
+  border-radius: 10px;
+  max-height: 264px;
+  overflow-y: auto;
+  border-color: color-mix(in srgb, var(--border, #d8d2c6) 72%, transparent);
+}
+
+.hw-ime-root.is-minimal .hw-ime-cands {
+  min-height: 28px;
+  padding: 4px 7px;
+  border-radius: 9px;
+}
+
+.hw-ime-micro-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 0 2px;
+}
+
+.hw-ime-micro-left,
+.hw-ime-micro-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hw-ime-micro-btn {
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 82%, transparent);
+  background: transparent;
+  color: var(--muted, #5c6a66);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hw-ime-micro-btn:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--accent, #1c7866) 44%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--accent, #1c7866) 10%, transparent);
+  color: var(--accent, #1c7866);
+}
+
+.hw-ime-micro-btn:disabled {
+  opacity: 0.36;
+  cursor: default;
+}
+
+.hw-ime-micro-btn.is-active {
+  border-color: var(--accent, #1c7866);
+  background: color-mix(in srgb, var(--accent, #1c7866) 14%, var(--surface, #fffefa));
+  color: var(--accent, #1c7866);
+}
+
+.hw-ime-micro-btn.is-primary {
+  border-color: var(--accent, #1c7866);
+  background: var(--accent, #1c7866);
+  color: #fffefa;
+}
+
+.hw-ime-micro-btn.is-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  color: #fffefa;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-micro-btn {
+  color: #9cb4ae;
+  border-color: rgba(122, 184, 163, 0.18);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-micro-btn:hover:not(:disabled) {
+  color: #8fe3cc;
+  background: rgba(107, 211, 184, 0.14);
+  border-color: rgba(107, 211, 184, 0.36);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-micro-btn.is-active {
+  color: #8fe3cc;
+  background: rgba(44, 143, 122, 0.24);
+  border-color: #6bd3b8;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-micro-btn.is-primary {
+  background: #2b8d79;
+  border-color: #2b8d79;
+  color: #f4fbf9;
+}
+
+/* 宽幅悬浮手写浮岛（适配数位板绝对映射，不启用毛玻璃模糊滤镜以降低合成开销，且恒低于确认弹窗 --z-ink-modal:205） */
+.hw-ime-root.is-wide {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: min(780px, calc(100vw - 36px));
+  margin-top: 0;
+  z-index: var(--z-ink-ime-wide, 200);
+  z-index: min(var(--z-ink-ime-wide, 200), calc(var(--z-ink-modal, 205) - 5));
+  border-radius: 18px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 32%, var(--border-strong, #cfc7b8));
+  background:
+    radial-gradient(ellipse 90% 42% at 50% 0%, rgba(245, 199, 107, 0.13) 0%, rgba(245, 199, 107, 0) 72%),
+    color-mix(in srgb, var(--surface, #fffefa) 98%, #f6f2e8);
+  box-shadow:
+    0 24px 56px rgba(18, 34, 30, 0.22),
+    0 6px 18px rgba(18, 34, 30, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .hw-ime-root.is-wide {
+  background:
+    radial-gradient(ellipse 90% 42% at 50% 0%, rgba(245, 199, 107, 0.09) 0%, rgba(245, 199, 107, 0) 72%),
+    rgba(29, 31, 30, 0.96);
+  border-color: rgba(122, 184, 163, 0.28);
+  box-shadow:
+    0 28px 66px rgba(0, 0, 0, 0.58),
+    0 8px 22px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.hw-ime-root.is-wide .hw-ime-body {
+  padding: 10px;
+  gap: 8px;
+}
+
+.hw-ime-root.is-wide .hw-ime-stage {
+  max-height: min(330px, 46vh);
+}
+
+.hw-ime-root.is-minimal .hw-ime-act-btn.is-attach-ink {
+  height: 24px;
+  padding: 0 9px;
+  font-size: 11.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-ime-root.is-minimal,
+  .hw-ime-micro-btn,
+  .hw-ime-progress-fill,
+  .hw-ime-cand-btn {
+    transition: none !important;
+  }
+}

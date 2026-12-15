@@ -1,0 +1,39 @@
+{
+    "script_sha256":  "1be2e7469fbc7cf84869d21b064dfcb826448b5baeb5c6cd30a2949a9900651a",
+    "audio_sha256":  "79da78abea596537db89cafdca93527bdc42a26d1eeaa3417b8ffd2dd2fe6793",
+    "duration_seconds":  159.79,
+    "bytes":  1918163,
+    "engine":  "Windows SAPI + FFmpeg",
+    "voice":  "Microsoft Zira Desktop (en-US female) for W lines; M/N lines: Zira pitch-shifted with ffmpeg rubberband pitch=0.78 + EQ (median F0 about 139 Hz)",
+    "is_synthetic":  true,
+    "human_listening_verified":  false,
+    "asset_checked":  true,
+    "section_id":  "E2026GK-L05",
+    "section_title":  "第二节 独白",
+    "text_range":  "Text 10",
+    "question_span":  "18-20",
+    "question_count":  3,
+    "read_times":  2,
+    "source_script":  "imports/E-2026-GK-01/raw/listening-scripts.md",
+    "source_script_sha256":  "c495bdf225ee628a4f906657bcccf823443e71a2f5565250bc9b9ffa669507f7",
+    "source_text_sha256":  "d196a5fd2a2dba76b739d64c7141e76ff8665422ae678e2aa17a7ec836da546d",
+    "source_url":  null,
+    "transcript":  "N: Chinese historical dramas have become increasingly popular in recent years. Fans around the world love them for their beauty and rich storytelling. However, many argue that these \"C-dramas\" contain so many incorrect details. Instead, they sell people a dream of a China that never was.\nN: C-dramas are not educational documentaries. Screenwriters often add dramatic elements, invent characters, and change certain events to make the story more exciting or meaningful for audiences. However, I\u0027d argue that C-dramas have something valuable to offer in terms of history education. By drawing us into the lives of people from history, they create an emotional connection to the past that no textbook could ever match.\nN: Further research is necessary to get a proper historical and cultural education. But C-dramas have become a starting point that leads people down this worthy path. Inspired by their favorite TV shows, more young people are now exploring traditional Chinese history and culture than ever before, and that\u0027s a real cause for celebration.\nN: Chinese historical dramas have become increasingly popular in recent years. Fans around the world love them for their beauty and rich storytelling. However, many argue that these \"C-dramas\" contain so many incorrect details. Instead, they sell people a dream of a China that never was.\nN: C-dramas are not educational documentaries. Screenwriters often add dramatic elements, invent characters, and change certain events to make the story more exciting or meaningful for audiences. However, I\u0027d argue that C-dramas have something valuable to offer in terms of history education. By drawing us into the lives of people from history, they create an emotional connection to the past that no textbook could ever match.\nN: Further research is necessary to get a proper historical and cultural education. But C-dramas have become a starting point that leads people down this worthy path. Inspired by their favorite TV shows, more young people are now exploring traditional Chinese history and culture than ever before, and that\u0027s a real cause for celebration.",
+    "synthetic_detail":  {
+                             "tts":  "Microsoft Zira Desktop, SAPI rate -1",
+                             "male_processing":  "rubberband=pitch=0.78,highpass=f=70,equalizer=f=200:t=q:w=1:g=2,highshelf=f=3000:g=-4,lowpass=f=10500",
+                             "loudness":  "loudnorm I=-16:TP=-1.5:LRA=11 (two-pass, linear)",
+                             "loudness_measured":  "I=-16.48 LUFS, TP=-1.88 dBTP",
+                             "codec":  "libmp3lame 96 kbps CBR, 44.1 kHz mono",
+                             "playback_plan":  "每段读 2 遍（两遍之间 2s）；段前 5s 读题；句间 0.5s；段间 4s",
+                             "words_spoken":  344,
+                             "approx_wpm":  129
+                         },
+    "known_limitations":  [
+                              "合成语音（Windows SAPI Zira + ffmpeg rubberband 降调男声），非真人播音，缺少真实播音腔与情绪起伏",
+                              "男声由 Zira 女声降调（pitch=0.78）后处理，中位 F0 约 139 Hz，与真人男声仍有差距",
+                              "原卷“读两遍”的时序为按文字推算，非原录音时序；段间 4s、两遍间 2s、句间 0.5s 为按考点习惯设定",
+                              "原文网页预览丢失的部分句中标点未强行补写，个别长句会被读成一句（用词未改）",
+                              "未加入 “Text N” 播报或中文指令语：原文没有，不为凑时长而编造内容；段边界靠 4s 停顿区分"
+                          ]
+}

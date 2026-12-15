@@ -1,0 +1,163 @@
+{
+  "version": "chemistry-washing-answer-20261004-v1",
+  "date": "2026-10-04",
+  "knowledge_id": "CHEM-EXPT-0015",
+  "question_id": "CHEM-EXPT-0015-APPLY-1",
+  "reason": "一次阴性不能作为氯离子浓度的绝对上界；补明方法有效、干扰受控与取样适当的前提，并区分本次未检出与严格为零。保留取样和检验方法、题干、情境及旧参考解析。",
+  "review_source": "docs/reviews/experiment-foundations-crystals-five-20261004/acceptance.md",
+  "previous_answer": "收集少量末次洗液，在避免其他干扰的适当稀硝酸条件下加硝酸银，观察是否出现相应沉淀。检验试剂不直接加入待保留的氢氧化铁中，阴性只表示低于该检验条件的可检出水平。",
+  "answer": "收集少量末次洗液，在避免其他干扰的适当稀硝酸条件下加硝酸银，观察是否出现相应沉淀。检验试剂不直接加入待保留的氢氧化铁中。阴性结果应解释为：在方法有效、干扰受控且取样适当时，本次条件未检出；不表示Cl⁻严格为零，也不能由一次阴性给出绝对浓度上界。",
+  "chemistry_version_before": "recovery-20261001-source-clarifications-v2+nucleic-chemistry-20261002-v1",
+  "chemistry_sha256_before": "f5a3bd80f0e1b8069b8e591595d467747988aa95a004b14dec232f8002919961",
+  "chemistry_file_sha256_before": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc",
+  "card_before": {
+    "id": "CHEM-EXPT-0015",
+    "module": "EXPT",
+    "kb": "chemistry",
+    "nameCn": "过滤、沉淀洗涤与洗净判据",
+    "nameEn": "",
+    "level": 2,
+    "importance": "must",
+    "prereq": [
+      "CHEM-EXPT-0014",
+      "CHEM-ELEM-0016"
+    ],
+    "skillIds": [],
+    "unitIds": [],
+    "what": "过滤按相态分离不溶固体与液体，洗涤进一步去除沉淀表面或孔隙中的可溶性杂质；检验洗净应针对最后洗液中的目标杂质。",
+    "why": "直接往沉淀上加检验试剂会污染或改变产物，且滤液澄清不等于没有溶解杂质。",
+    "rules": [
+      "过滤装置需避免液体越过滤纸边缘和固体穿透，定量任务还需回收附着固体。",
+      "洗涤剂应能去杂而尽量不溶解或反应目标沉淀。",
+      "取末次洗液独立检验残留杂质，比直接污染沉淀更合适；阴性结论受检测限约束。"
+    ],
+    "conditions": [
+      "洗涤次数和体积需依据溶解度、杂质和分析精度，不把“多洗一定更好”绝对化。"
+    ],
+    "formula": "残留氯离子检验可在适当酸化条件下用$\\mathrm{Ag^++Cl^-\\rightarrow AgCl\\downarrow}$。",
+    "positives": [
+      "洗去氢氧化铁沉淀中的氯化物，可检验末次洗液，而非向全部沉淀加银盐。"
+    ],
+    "negatives": [
+      "过滤后液体澄清，所以其中不含任何溶解离子。"
+    ],
+    "examples": [
+      {
+        "en": "",
+        "zh": "【原创母题】要判断氢氧化铁沉淀是否洗去可检出的氯离子，应怎样取样和检验？",
+        "analysis": "收集少量末次洗液，在避免其他干扰的适当稀硝酸条件下加硝酸银，观察是否出现相应沉淀。检验试剂不直接加入待保留的氢氧化铁中，阴性只表示低于该检验条件的可检出水平。"
+      },
+      {
+        "en": "",
+        "zh": "【原创变式】目标固体在洗涤剂中仍有少量溶解度，反复用大量温热洗液冲洗可能造成什么误差？",
+        "analysis": "可能使目标物逐渐溶解而损失，降低回收量或重量法结果。需兼顾洗净与损失，选择适当温度、用量和洗涤方式。"
+      }
+    ],
+    "examHow": [
+      "过滤与洗涤操作评价。",
+      "洗净检验设计。"
+    ],
+    "examTraps": [
+      "直接污染产品做检验。",
+      "认为无限增加洗液只带来好处。"
+    ],
+    "pitfalls": [
+      "可含大量溶解溶质。",
+      "还须考虑目标物溶解与反应稳定性。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "重结晶",
+        "diff": "过滤只实现相态分离，重结晶通过溶解度变化重新分配杂质，提纯机制不同。"
+      }
+    ],
+    "typicalErrors": [
+      "澄清即纯水→可含大量溶解溶质。",
+      "选择洗涤剂只看去杂能力→还须考虑目标物溶解与反应稳定性。"
+    ],
+    "trainItems": [
+      "为目标沉淀和残余杂质选择相容洗液。",
+      "设计不污染样品的末次洗液检验。"
+    ],
+    "testItems": [
+      "闭卷完成本卡两道原创母题，并逐步说明依据。",
+      "能选择有效洗涤与独立洗净判据，并识别回收损失。"
+    ],
+    "mastery": "能选择有效洗涤与独立洗净判据，并识别回收损失。",
+    "related": [
+      "CHEM-EXPT-0014",
+      "CHEM-ELEM-0016",
+      "CHEM-EXPT-0016",
+      "CHEM-FLOW-0001",
+      "CHEM-EXPT-0017",
+      "CHEM-EXPT-0018",
+      "CHEM-EXPT-0020"
+    ],
+    "reviewRule": "建议初始间隔为0/1/3/7/14/30/60天；闭卷作答正确且能解释条件才延长间隔，猜对或依赖提示保持短间隔，错误缩短间隔；连续2次错误进入REINFORCEMENT并复习前置卡片。此表是可配置的启发式安排，不是对所有学习者均最优的实证结论。",
+    "domain": "化学实验",
+    "topic": "分离与定量",
+    "learning_objectives": [
+      "解释过滤、沉淀洗涤与洗净判据的核心含义，并标明对象与适用条件。",
+      "能用本卡规则完成两道母题并纠正反例。",
+      "能选择有效洗涤与独立洗净判据，并识别回收损失。"
+    ],
+    "memory_tips": "洗液检杂，不向产品乱加试剂。",
+    "question_ids": [],
+    "source_refs": [
+      "SR-CHEM-AUTHOR-20260920",
+      "SR-CHEM-SCOPE",
+      "SR-CHEM-SCHEMA"
+    ],
+    "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+  },
+  "question_before": {
+    "id": "CHEM-EXPT-0015-APPLY-1",
+    "knowledge_id": "CHEM-EXPT-0015",
+    "subject": "chemistry",
+    "type": "open",
+    "stage": "practice",
+    "prompt": "要判断氢氧化铁沉淀是否洗去可检出的氯离子，应怎样取样和检验？",
+    "context": "",
+    "answer": "收集少量末次洗液，在避免其他干扰的适当稀硝酸条件下加硝酸银，观察是否出现相应沉淀。检验试剂不直接加入待保留的氢氧化铁中，阴性只表示低于该检验条件的可检出水平。",
+    "rubric": [
+      "说明依据与适用条件，再对照参考过程检查。"
+    ],
+    "source": "化学知识库原创例题转练习",
+    "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+  },
+  "immutable_source_files": {
+    "packages/高考化学核心知识库.json": "4f089db6d5c460900283e4efb451189372f98f97c367cb598ad07854bcc4c573",
+    "docs/reviews/experiment-foundations-crystals-five-20261004/acceptance.md": "d17c32cc853fd94b4708654d28079e675be2ff8ea3e7103a4d9776f97b5c00e3",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/PROMPT.txt": "8c5cbb8c9e310ad27159a3792f88ab63d4582399402e176dd7e4640b85e011d9",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/TASK.md": "edd95574a56304e590abed84267d8dfc2a70c0f705c8ed04795a0c4579eb81fc",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/config.json": "d77f24437ea22ba0ea4b554afa01727342ffc4ba476a9a5aa6db74922b3b2b1e",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/frozen/docs/collaboration/sources/experiment-foundations-crystals-five/source-map.md": "4680f8efa86deaa29ea229a027875f831a45c962b86bc438367408e44641475d",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/frozen/docs/collaboration/sources/experiment-foundations-crystals-five/source-provenance.json": "96b11ddc1928d35c71e893f30197c44b6918008a241e009f6caff2f967e51150",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/frozen/docs/collaboration/sources/experiment-foundations-crystals-five/source-snapshot.json": "e1fc63ddf6f40d76f258c85a10c0392ca9ea4f23cc84037e744dc46653ec5046",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/manifest.json": "3fe1f091fb125254f9f5015fa6de2dde55dbbb8fac5ecb1c608d66eb30b536a5",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0001/diagram.svg": "4b2e78edfc4f69015bbcb433711537576d870b57bcc677e1d0c6edf77ae9b3c0",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0001/lesson.json": "e11f3f07b043cc6e16fde640d5cd935e2b4c59d82fcc05427474fe6e8f68ba22",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0002/diagram.svg": "4b2e78edfc4f69015bbcb433711537576d870b57bcc677e1d0c6edf77ae9b3c0",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0002/lesson.json": "bcdd045aab29910e5ee065dfccafe35598b514c49db68d82fb06a136febe5444",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0015/diagram.svg": "4b2e78edfc4f69015bbcb433711537576d870b57bcc677e1d0c6edf77ae9b3c0",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0015/lesson.json": "2da237ea254673cb87ebe3b4aa04d160e64d421239279f3f4b28df0e171e3c59",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0016/diagram.svg": "4b2e78edfc4f69015bbcb433711537576d870b57bcc677e1d0c6edf77ae9b3c0",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-EXPT-0016/lesson.json": "6b2f0bcaf6a9a016347814e522b72f5d07d6fd235be99d92ee50a2d258a4abb5",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-FLOW-0005/diagram.svg": "4b2e78edfc4f69015bbcb433711537576d870b57bcc677e1d0c6edf77ae9b3c0",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/CHEM-FLOW-0005/lesson.json": "40936ed8a25495246a5e1d6da07a762a46e8d9e62f8f3442fe63906b34ca785e",
+    "docs/collaboration/packets/experiment-foundations-crystals-five/templates/review.json": "f733fc1556d1c258b682a96b37c017dfd98ee043495cd0e81eb63cc5dff1dea4",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0001/diagram.svg": "27d530cd399801a4cedc3eb90204ee50f48a73f13830461a5736a614e5ba0043",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0001/lesson.json": "594957a27c6b8fc10b4b270a0154f3bbaa05002dacbef5878967ffc8934eb6d4",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0002/diagram.svg": "e49d60f17cfc1ad594f6a0b63e309ea6ab5ba611521a800b8c636f431d3f686c",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0002/lesson.json": "d55405a72ca9d555954608d70b58c955497726ab5fae6030cd5d6c806f984ca0",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0015/diagram.svg": "0d0f4f320a75dcda1ccc0e6d2da24b7b822a0290fd7cec6e62f30c32b5c3fa99",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0015/lesson.json": "a378dfb90896a87cb86c52af2af622eb7ad794390d47b17ca11ebf18bfd36ac0",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0016/diagram.svg": "7a83123aad7c5081560ec8b9211d083f581130d05739900c0698a59ac628a117",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-EXPT-0016/lesson.json": "33b321b95ea87669a3f045b55ba76c1dd2bb33587ebba2be55c1d9ca784dfad8",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-FLOW-0005/diagram.svg": "0ab0226d81dc49c4dfda36ad108c305ea8cee11088dbdabd383e356f4bc611b7",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/CHEM-FLOW-0005/lesson.json": "66770ee3580da11189dec4a74e43d8e6a84a9d06bd0edd279706fd8fe314259c",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/evidence/check.json": "7bec02d080e18093660a4ea7f7374edaec3a01b82a48cb590eb72af49008dcb8",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/evidence/handoff.md": "6cfa053b04e844ea5b6fe3be4180cde7cffb924b8a1cf789b0e9e5a58ddcd970",
+    "docs/collaboration/submissions/experiment-foundations-crystals-five/review.json": "ac4c7764c880187f3fb8bb2ad0a85e9dc2c06c0df2a20702ab33bb39a160be3e"
+  }
+}

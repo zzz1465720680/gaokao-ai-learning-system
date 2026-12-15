@@ -1,0 +1,1397 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "GAOKAO2024",
+  "module_name": "2024 全国新高考 I 卷数学",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-MATH-2024-01",
+      "knowledge_id": "MATH-LOGIC-0003",
+      "chapter": "集合与常用逻辑",
+      "section": "集合",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第1题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "1",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "集合",
+        "交集",
+        "立方根"
+      ],
+      "stem": "已知集合 A = {x | -5 < x³ < 5}，B = {-3,-1,0,2,3}，则 A∩B =",
+      "options": [
+        "{-1,0}",
+        "{2,3}",
+        "{-3,-1,0}",
+        "{-1,0,2}"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "先解 x³ 的范围：-5<x³<5 等价于 -∛5<x<∛5，约 (-1.71,1.71)，再与 B 中整数取交集。",
+        "pitfall": "把 x³<5 直接当成 x<5，误把 2、3 也算进 A。"
+      },
+      "analysis": [
+        "由 -5<x³<5 开立方得 -∛5<x<∛5，因 ∛5≈1.71，故 A 中整数只有 -1、0、1。",
+        "B={-3,-1,0,2,3} 中同时属于 A 的是 -1、0，所以 A∩B={-1,0}，选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-LOGIC-0001"
+      ],
+      "tag_version": "v2"
+    },
+    {
+      "id": "GAOKAO-MATH-2024-02",
+      "knowledge_id": "MATH-CPLX-0001",
+      "chapter": "复数",
+      "section": "复数",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第2题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "2",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "复数",
+        "方程",
+        "四则运算"
+      ],
+      "stem": "若 z/(z-1) = 1+i，则 z =",
+      "options": [
+        "-1-i",
+        "-1+i",
+        "1-i",
+        "1+i"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "两边乘 (z-1)，把含 z 的项移到一边，再除以 z 的系数。",
+        "pitfall": "移项后系数是 -i，除以 -i 时忘记乘 i（-i 的倒数），导致符号出错。"
+      },
+      "analysis": [
+        "由 z/(z-1)=1+i 得 z=(1+i)(z-1)，即 z-(1+i)z=-(1+i)。",
+        "合并得 -iz=-(1+i)，故 z=(1+i)/i=(1+i)(-i)=1-i，选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-CPLX-0002"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-03",
+      "knowledge_id": "MATH-VEC-0004",
+      "chapter": "平面向量",
+      "section": "数量积",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第3题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "3",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "平面向量",
+        "垂直",
+        "数量积"
+      ],
+      "stem": "已知向量 a=(0,1)，b=(2,x)，若 b⊥(b-4a)，则 x =",
+      "options": [
+        "-2",
+        "-1",
+        "1",
+        "2"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "先算 b-4a 的坐标，再用“垂直则数量积为 0”列方程。",
+        "pitfall": "把 b⊥(b-4a) 误当成 b·(b-4a)=|b|，或漏算 4a 的坐标。"
+      },
+      "analysis": [
+        "b-4a=(2,x)-(0,4)=(2,x-4)。",
+        "由垂直得 b·(b-4a)=2×2+x(x-4)=x²-4x+4=(x-2)²=0，故 x=2，选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-VEC-0003"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-04",
+      "knowledge_id": "MATH-TRIG-0007",
+      "chapter": "三角恒等变换",
+      "section": "和差角公式",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第4题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "4",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "三角恒等变换",
+        "和差角",
+        "正切"
+      ],
+      "stem": "已知 cos(α+β)=m，tanα tanβ=2，则 cos(α-β) =",
+      "options": [
+        "-3m",
+        "-m/3",
+        "m/3",
+        "3m"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "把 cos(α±β) 都用 cosαcosβ 与 sinαsinβ 表示，再把 tanαtanβ=2 转成 sinαsinβ=2cosαcosβ。",
+        "pitfall": "忽略 cos(α+β) 展开式中的负号，误得 cosαcosβ=m 而不是 -m。"
+      },
+      "analysis": [
+        "cos(α+β)=cosαcosβ-sinαsinβ=m；由 tanαtanβ=2 得 sinαsinβ=2cosαcosβ。",
+        "代入得 -cosαcosβ=m，即 cosαcosβ=-m；于是 cos(α-β)=cosαcosβ+sinαsinβ=3cosαcosβ=-3m，选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-TRIG-0003"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-05",
+      "knowledge_id": "MATH-GEO-0002",
+      "chapter": "立体几何",
+      "section": "圆柱与圆锥",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第5题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "5",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "立体几何",
+        "侧面积",
+        "圆锥体积"
+      ],
+      "stem": "已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为 √3，则圆锥的体积为",
+      "options": [
+        "2√3π",
+        "3√3π",
+        "6√3π",
+        "9√3π"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "侧面积相等列方程：圆柱侧面积 2πrh，圆锥侧面积 πrl，母线 l=√(r²+h²)。",
+        "pitfall": "把圆锥侧面积写成 2πrl，或把高 √3 直接当母线。"
+      },
+      "analysis": [
+        "设底面半径为 r。圆柱侧面积 2πr√3，圆锥母线 l=√(r²+3)，侧面积 πr√(r²+3)。",
+        "由 2πr√3=πr√(r²+3) 得 2√3=√(r²+3)，平方得 r²=9。圆锥体积 V=⅓πr²h=⅓π×9×√3=3√3π，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-GEO-0017"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-06",
+      "knowledge_id": "MATH-FUNC-0007",
+      "chapter": "函数",
+      "section": "单调性",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第6题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "6",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "函数",
+        "分段函数",
+        "单调递增"
+      ],
+      "stem": "已知函数 f(x) = { -x²-2ax-a, x<0 ; e^x+ln(x+1), x≥0 } 在 R 上单调递增，则 a 的取值范围是",
+      "options": [
+        "(-∞,0]",
+        "[-1,0]",
+        "[-1,1]",
+        "[0,+∞)"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "分段函数在 R 上递增，需要每段递增，且衔接处左极限不大于右值。",
+        "pitfall": "只检查 x<0 段的导数，漏掉 x=0 处的衔接条件 -a≤1。"
+      },
+      "analysis": [
+        "x<0 时 f(x)=-x²-2ax-a，f′(x)=-2x-2a=-2(x+a)，要对一切 x<0 有 f′≥0，需 a≤0。",
+        "x≥0 时 e^x+ln(x+1) 递增；衔接处 f(0⁻)=-a，f(0)=1，需 -a≤1，即 a≥-1。综上 -1≤a≤0，选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-DER-0005"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-07",
+      "knowledge_id": "MATH-TRIG-0011",
+      "chapter": "三角",
+      "section": "三角方程",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第7题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "7",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "三角",
+        "交点个数",
+        "图象"
+      ],
+      "stem": "当 x∈[0,2π] 时，曲线 y=sin x 与 y=2sin(3x-π/6) 的交点个数为",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "相交必须 |2sin(3x-π/6)|≤1，先据此锁定可能相交的 x 区间，再逐段比较两条曲线。",
+        "pitfall": "只按周期数 3×2=6 直接猜答案，没有排除右式超出 [-1,1] 的区间；本题结果虽为 6，方法不严。"
+      },
+      "analysis": [
+        "交点要求 |sin(3x-π/6)|≤1/2。令 θ=3x-π/6，在 x∈[0,2π] 内 θ∈[-π/6,11π/6]，满足条件的 θ 落在 [-π/6,π/6]、[5π/6,7π/6] 等区间。",
+        "在这些区间内作差 g(x)=2sin(3x-π/6)-sin x，逐段检查端点符号与单调性，共 6 个零点（数值约 0.209、1.070、2.386、3.351、4.212、5.527），选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-TRIG-0005"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-08",
+      "knowledge_id": "MATH-FUNC-0007",
+      "chapter": "函数",
+      "section": "函数不等式",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第8题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "8",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "函数",
+        "递推不等式",
+        "斐波那契"
+      ],
+      "stem": "已知函数 f(x) 的定义域为 R，f(x)>f(x-1)+f(x-2)，且当 x<3 时，f(x)=x，则下列结论中一定正确的是",
+      "options": [
+        "f(10)>100",
+        "f(20)>1000",
+        "f(10)<1000",
+        "f(20)<10000"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "由 f(1)=1、f(2)=2 出发，用 f(x)>f(x-1)+f(x-2) 逐项放大，得到类似斐波那契的下界。",
+        "pitfall": "只算到 f(10) 就外推，误选 A 或 C；A 的 f(10)>100 并不成立（只能得到 >89）。"
+      },
+      "analysis": [
+        "x<3 时 f(x)=x，故 f(1)=1、f(2)=2；由递推不等式依次得 f(3)>3、f(4)>5、f(5)>8、…、f(10)>89、f(20)>10946。",
+        "因此 f(10)>100 不成立，f(20)>1000 必成立；C 不能保证上界，D 与 f(20)>10946 矛盾。选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-SEQ-0007"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-09",
+      "knowledge_id": "MATH-PROB-0013",
+      "chapter": "概率统计",
+      "section": "正态分布",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第9题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "9",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "正态分布",
+        "标准化",
+        "对称性"
+      ],
+      "stem": "为了解推动出口后的亩收入（单位：万元）情况，从该种植区抽取样本，得到推动出口后亩收入的样本均值 x̄=2.1，样本方差 S²=0.01，已知该种植区以往的亩收入服从正态分布 N(1.8,0.1²)，假设推动出口后的亩收入 Y 服从正态分布 N(x̄,S²)，则（　）（若随机变量 Z 服从正态分布 N(μ,σ²)，则 P(Z<μ+σ)≈0.8413）",
+      "options": [
+        "P(X>2)>0.2",
+        "P(X>2)<0.5",
+        "P(Y>2)>0.5",
+        "P(Y>2)<0.8"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "BC",
+      "thinking": {
+        "breakthrough": "把 X、Y 分别标准化，再用 P(Z<μ+σ)≈0.8413 与正态分布对称性。",
+        "pitfall": "把 N(1.8,0.1²) 的 σ 当成 0.01，导致 P(X>2) 被严重高估。"
+      },
+      "analysis": [
+        "X~N(1.8,0.1²)，σ=0.1，2=1.8+2×0.1=μ+2σ，故 P(X>2) 约为 0.0228，A 假、B 真。",
+        "Y~N(2.1,0.01)，σ=0.1，2=2.1-0.1=μ-σ，故 P(Y>2)=P(Z>-1)=0.8413，C 真；0.8413>0.8，D 假。选 BC。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-PROB-0009"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-10",
+      "knowledge_id": "MATH-DER-0006",
+      "chapter": "导数",
+      "section": "极值与单调性",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第10题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "10",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "导数",
+        "极值",
+        "单调性"
+      ],
+      "stem": "设函数 f(x)=(x-1)²(x-4)，则",
+      "options": [
+        "x=3 是 f(x) 的极小值点",
+        "当 0<x<1 时，f(x)<f(x²)",
+        "当 1<x<2 时，-4<f(2x-1)<0",
+        "当 -1<x<10 时，f(2-x)>f(x)"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ACD",
+      "thinking": {
+        "breakthrough": "先求 f′(x)=3(x-1)(x-3)，画出单调性，再逐项验证。",
+        "pitfall": "把 x=1 也当成极小值点；或忽略 f 在 (1,3) 上递减，误判 B。"
+      },
+      "analysis": [
+        "f′(x)=2(x-1)(x-4)+(x-1)²=3(x-1)(x-3)，故 f 在 (-∞,1) 增、(1,3) 减、(3,+∞) 增，x=3 为极小值点，A 真。",
+        "0<x<1 时 x²<x<1，f 在 (-∞,1) 增，故 f(x²)<f(x)，B 假。1<x<2 时 t=2x-1∈(1,3)，f(t)∈(-4,0)，C 真。取 x=2，f(0)=-4<f(2)=-2，D 假。选 ACD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-DER-0005"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-11",
+      "knowledge_id": "MATH-AG-0019",
+      "chapter": "解析几何",
+      "section": "轨迹方程",
+      "subject": "math",
+      "type": "multi_mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第11题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "11",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "轨迹方程",
+        "距离乘积",
+        "最值"
+      ],
+      "stem": "造型可以看作图中曲线 C 的一部分，已知 C 过坐标原点 O，且 C 上的点满足：横坐标大于 -2；到点 F(2,0) 的距离与到定直线 x=a (a<0) 的距离之积为 4，则",
+      "options": [
+        "a=-2",
+        "点 (2√2,0) 在 C 上",
+        "C 在第一象限的点的纵坐标的最大值为 1",
+        "当点 (x0,y0) 在 C 上时，y0 ≤ 4/(x0+2)"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "ABD",
+      "thinking": {
+        "breakthrough": "先用原点坐标代入“距离之积=4”求出 a，再逐项代入或利用距离不等式。",
+        "pitfall": "把到直线 x=a 的距离写成 |x-a| 后在 a<0 时符号处理错误；或忽略 x>-2 的定义域。"
+      },
+      "analysis": [
+        "原点到 F(2,0) 的距离为 2，到 x=a 的距离为 |a|=-a，故 2(-a)=4，得 a=-2，A 真。",
+        "点 (2√2,0) 到 F 的距离为 2√2-2，到 x=-2 的距离为 2√2+2，乘积为 (2√2)²-2²=4，B 真。由方程 ((x-2)²+y²)(x+2)²=16，取 x=1.5 得 y²≈1.056>1，故最大值不是 1，C 假。到 F 的距离不小于 |y|，故 4=dist_F·(x+2)≥|y|(x+2)，即 |y|≤4/(x+2)，D 真。选 ABD。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "figures": [
+        {
+          "asset": "assets/figures/math/GAOKAO-MATH-2024-11-fig1.png",
+          "title": "原卷第 11 题曲线 C 示意图",
+          "caption": "曲线 C 过原点，第一象限内呈闭合环状，另有一支在第二、三象限",
+          "source": "2024年全国新高考I卷数学第11题；content/raw_papers/math/2024-national-gaokao-math/q11.png"
+        }
+      ],
+      "secondary_ids": [
+        "MATH-AG-0004"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-12",
+      "knowledge_id": "MATH-AG-0011",
+      "chapter": "解析几何",
+      "section": "双曲线",
+      "subject": "math",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第12题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "12",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "双曲线",
+        "离心率",
+        "焦点弦",
+        "填空题"
+      ],
+      "stem": "设双曲线 C: x²/a² - y²/b² = 1(a>0,b>0) 的左右焦点分别为 F₁,F₂，过 F₂ 作平行于 y 轴的直线交 C 于 A,B 两点，若 |F₁A|=13,|AB|=10，则 C 的离心率为 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "3/2",
+      "accepted": [
+        "3/2",
+        "1.5",
+        "\\frac{3}{2}"
+      ],
+      "thinking": {
+        "breakthrough": "过 F2 且平行于 y 轴的直线是通径所在直线，先用 |AB|=2b²/a 把 b² 用 a 表示，再用 |F1A| 建立关于 c 的方程。",
+        "pitfall": "把 |AB| 当成半通径 b²/a，或忽略 A、B 的横坐标都是 c，导致 |F1A| 中漏掉 2c 的横向距离。"
+      },
+      "analysis": [
+        "双曲线 x²/a²-y²/b²=1 中，过右焦点 F2(c,0) 且平行于 y 轴的直线为 x=c。代入得 c²/a²-y²/b²=1，即 y²=b²(c²-a²)/a²=b⁴/a²，故 |AB|=2b²/a=10，b²=5a。",
+        "F1(-c,0)，A(c,b²/a)，所以 |F1A|²=(2c)²+(b²/a)²=4c²+25。由 |F1A|=13 得 4c²+25=169，c²=36，c=6。",
+        "又 c²=a²+b²，代入 b²=5a 得 36=a²+5a，即 a²+5a-36=0，解得 a=4（舍去负根 -9）。故离心率 e=c/a=6/4=3/2。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-AG-0013"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-13",
+      "knowledge_id": "MATH-DER-0004",
+      "chapter": "导数",
+      "section": "切线",
+      "subject": "math",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第13题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "13",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "导数",
+        "切线",
+        "对数函数",
+        "填空题"
+      ],
+      "stem": "若曲线 y=e^x+x 在点 (0,1) 处的切线也是曲线 y=ln(x+1)+a 的切线，则 a= ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "ln2",
+      "accepted": [
+        "ln2",
+        "ln 2",
+        "ln(2)",
+        "\\ln 2"
+      ],
+      "thinking": {
+        "breakthrough": "先求 y=e^x+x 在 (0,1) 的切线，得到斜率与方程；这条直线也是 y=ln(x+1)+a 的切线，故其斜率等于该函数在切点处的导数值。",
+        "pitfall": "把 y=ln(x+1)+a 的导数写成 1/x，或求出切点横坐标后忘记用切线方程求纵坐标、进而漏掉常数 a。"
+      },
+      "analysis": [
+        "y=e^x+x 的导数为 e^x+1，在 x=0 处斜率为 2；切点为 (0,1)，切线为 y=2x+1。",
+        "设 y=ln(x+1)+a 的切点横坐标为 t，则斜率 1/(t+1)=2，t=-1/2。切点纵坐标为 ln(1/2)+a，切线为 y=2(x+1/2)+ln(1/2)+a=2x+1+ln(1/2)+a。",
+        "两切线重合，比较常数项得 1+ln(1/2)+a=1，即 a=-ln(1/2)=ln2。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-DER-0002"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-14",
+      "knowledge_id": "MATH-PROB-0002",
+      "chapter": "概率统计",
+      "section": "古典概型",
+      "subject": "math",
+      "type": "fill",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2024年全国新高考I卷数学第14题",
+      "source_year": 2024,
+      "region": "全国",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_question": "14",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "概率",
+        "古典概型",
+        "排列",
+        "填空题"
+      ],
+      "stem": "甲乙两人各有四张卡片，每张卡片上标有一个数字，甲的卡片上分别标有数字 1,3,5,7，乙的卡片上分别标有数字 2,4,6,8，两人进行四轮比赛，在每轮比赛中，两人各自从自己持有的卡片中随机选一张，并比较所选卡片上数字的大小，数字大的人得 1 分，数字小的人得 0 分，然后各自弃置此轮所选的卡片（弃置的卡片在此后的轮次中不能使用）。则四轮比赛后，甲的总得分不小于 2 的概率为 ______",
+      "options": [],
+      "option_ids": [],
+      "answer": "1/2",
+      "accepted": [
+        "1/2",
+        "0.5",
+        "\\frac{1}{2}"
+      ],
+      "thinking": {
+        "breakthrough": "四轮各弃置一张，等价于把甲、乙的卡片各排成一个顺序后逐轮配对；固定甲的次序，只需枚举乙的 4! 种等可能排列。",
+        "pitfall": "把每轮独立看成 1/2 胜率，忽略卡片弃置后各轮不独立；或忘记固定甲的次序会重复计数。"
+      },
+      "analysis": [
+        "固定甲的出牌次序为 1,3,5,7，乙的 4!=24 种出牌次序等可能，每一种对应一种四轮配对。",
+        "枚举乙的 24 种次序并逐轮计分：0 分仅 (2,4,6,8) 这 1 种；3 分仅 (8,2,4,6) 这 1 种；1 分的 11 种为 (2,4,8,6)、(2,6,4,8)、(2,6,8,4)、(2,8,6,4)、(4,2,6,8)、(4,6,2,8)、(4,6,8,2)、(4,8,6,2)、(6,4,2,8)、(6,4,8,2)、(8,4,6,2)；其余 11 种为 2 分。合计 1+11+11+1=24 种。",
+        "甲的总得分不小于 2 的情形有 11+1=12 种，故概率为 12/24=1/2。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "secondary_ids": [
+        "MATH-COUNT-0002"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-2024-15",
+      "type": "open",
+      "source_question": "15",
+      "answer_source": "ai_solved",
+      "answer_source_detail": "原卷仅含 Q1-Q14 答案，第 15 题由模型独立推导并经 Python 三角数值验算",
+      "verbatim": true,
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "knowledge_id": "MATH-TRIG-0013",
+      "secondary_ids": [
+        "MATH-TRIG-0012",
+        "MATH-TRIG-0014",
+        "MATH-TRIG-0007"
+      ],
+      "tag_version": "v2",
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "解答题",
+        "解三角形",
+        "余弦定理",
+        "正弦定理"
+      ],
+      "stem": "记 $\\triangle ABC$ 的内角 $A, B, C$ 的对边分别为 $a, b, c$，已知 $\\sin C = \\sqrt{2}\\cos B$，$a^2 + b^2 - c^2 = \\sqrt{2}ab$\n（1）求角 $B$\n（2）若 $\\triangle ABC$ 的面积为 $3 + \\sqrt{3}$，求 $c$",
+      "options": [],
+      "answer": "(1) π/3（或 60°）；(2) 2√2",
+      "thinking": {
+        "breakthrough": "第 (1) 问把 $a^2 + b^2 - c^2 = \\sqrt{2}ab$ 直接除以 $2ab$ 套入余弦定理立即定出角 $C = \\frac{\\pi}{4}$，回代 $\\sin C = \\sqrt{2}\\cos B$ 即得角 $B = \\frac{\\pi}{3}$；第 (2) 问已知三内角与面积，利用正弦定理把各边统一表示为 $c$ 的倍数，代入 $S = \\frac{1}{2}bc\\sin A$ 直接解出 $c^2 = 8$。",
+        "pitfall": "第 (1) 问把余弦定理分母中的系数 $2$ 漏掉而算成 $\\cos C = \\sqrt{2}$；第 (2) 问直接算 $\\sin A = \\sin\\frac{5\\pi}{12}$ 时误把 $\\sin(\\frac{\\pi}{3} + \\frac{\\pi}{4})$ 的展开符号写错，或解出 $c^2 = 8$ 后忘记开方写成 $8$。"
+      },
+      "analysis": [
+        "第 (1) 问：在 $\\triangle ABC$ 中，由余弦定理及已知条件 $a^2 + b^2 - c^2 = \\sqrt{2}ab$，得 $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab} = \\frac{\\sqrt{2}ab}{2ab} = \\frac{\\sqrt{2}}{2}$。因为 $C \\in (0, \\pi)$，所以 $C = \\frac{\\pi}{4}$，进而 $\\sin C = \\frac{\\sqrt{2}}{2}$。代入已知式 $\\sin C = \\sqrt{2}\\cos B$，得 $\\cos B = \\frac{\\sin C}{\\sqrt{2}} = \\frac{1}{2}$。因为 $B \\in (0, \\pi)$，所以 $B = \\frac{\\pi}{3}$。",
+        "第 (2) 问：由三角形内角和定理得 $A = \\pi - B - C = \\pi - \\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{5\\pi}{12}$。利用两角和的正弦公式求 $\\sin A$：$\\sin A = \\sin\\left(\\frac{\\pi}{3} + \\frac{\\pi}{4}\\right) = \\sin\\frac{\\pi}{3}\\cos\\frac{\\pi}{4} + \\cos\\frac{\\pi}{3}\\sin\\frac{\\pi}{4} = \\frac{\\sqrt{3}}{2} \\times \\frac{\\sqrt{2}}{2} + \\frac{1}{2} \\times \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$。",
+        "由正弦定理 $\\frac{b}{\\sin B} = \\frac{c}{\\sin C}$，得 $b = \\frac{\\sin B}{\\sin C} c = \\frac{\\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}} c = \\frac{\\sqrt{6}}{2} c$。将 $b$ 与 $\\sin A$ 代入三角形面积公式得 $S_{\\triangle ABC} = \\frac{1}{2} b c \\sin A = \\frac{1}{2} \\cdot \\frac{\\sqrt{6}}{2} c \\cdot c \\cdot \\frac{\\sqrt{6} + \\sqrt{2}}{4} = \\frac{6 + 2\\sqrt{3}}{16} c^2 = \\frac{3 + \\sqrt{3}}{8} c^2$。由已知 $\\frac{3 + \\sqrt{3}}{8} c^2 = 3 + \\sqrt{3}$，得 $c^2 = 8$，因为 $c > 0$，所以 $c = 2\\sqrt{2}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第(1)问：利用余弦定理算得 cos C = √2/2，确定 C = π/4",
+          "score": 3
+        },
+        {
+          "point": "第(1)问：代入 sin C = √2 cos B 求得 cos B = 1/2 及 B = π/3",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：求出 sin A = (√6 + √2)/4，并由正弦定理用 c 表示 b = (√6/2)c（或用外接圆半径 R 表示三边）",
+          "score": 4
+        },
+        {
+          "point": "第(2)问：代入面积公式列方程解得 c² = 8，求得 c = 2√2",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_kind": "gaokao",
+      "source_year": 2024,
+      "region": "全国",
+      "source": "2024年全国新高考I卷数学第15题",
+      "chapter": "三角函数与解三角形",
+      "section": "解三角形·余弦定理与角型判断"
+    },
+    {
+      "id": "GAOKAO-MATH-2024-16",
+      "type": "open",
+      "source_question": "16",
+      "answer_source": "ai_solved",
+      "answer_source_detail": "原卷仅含 Q1-Q14 答案，第 16 题由模型独立推导并经 Python 精确分式验算",
+      "verbatim": true,
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "knowledge_id": "MATH-AG-0018",
+      "secondary_ids": [
+        "MATH-AG-0008",
+        "MATH-AG-0009",
+        "MATH-AG-0003",
+        "MATH-AG-0002",
+        "MATH-AG-0014"
+      ],
+      "tag_version": "v2",
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "解答题",
+        "解析几何",
+        "椭圆",
+        "面积问题",
+        "直线方程"
+      ],
+      "stem": "已知 $A(0, 3)$ 和 $P\\left(3, \\frac{3}{2}\\right)$ 为椭圆 $C: \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$（$a > b > 0$）上两点\n（1）求 $C$ 的离心率\n（2）若过 $P$ 的直线 $l$ 交 $C$ 与另一点 $B$【原图印作“与”，意为“于”】，且 $\\triangle ABP$ 的面积为 $9$，求直线 $l$ 的方程",
+      "options": [],
+      "answer": "(1) 1/2；(2) x - 2y = 0（即 y = (1/2)x）或 3x - 2y - 6 = 0（即 y = (3/2)x - 3）",
+      "thinking": {
+        "breakthrough": "第 (2) 问把线段 $AP$ 当作固定底边，直接将 $S_{\\triangle ABP} = 9$ 转化为点 $B$ 到直线 $AP$ 的距离为定值 $\\frac{12}{\\sqrt{5}}$，写出平行于 $AP$ 的两条轨迹直线 $x + 2y = 18$ 与 $x + 2y = -6$ 后与椭圆联立即可一次求出全部交点 $B$，完全避开先设直线 $l$ 斜率再套弦长和点线距的四次运算。",
+        "pitfall": "第 (2) 问只取与 $AP$ 平行的一侧直线而漏解（或未检验另一侧 $x + 2y = 18$ 与椭圆无交点）；若硬设 $l: y - \\frac{3}{2} = k(x - 3)$，容易漏掉讨论斜率不存在的直线 $x = 3$（实际 $x = 3$ 时 $B(3, -\\frac{3}{2})$ 给出面积 $\\frac{9}{2} \\neq 9$），还可能忘排除 $B = P$。"
+      },
+      "analysis": [
+        "第 (1) 问：将点 $A(0, 3)$ 代入椭圆方程 $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ 得 $\\frac{9}{b^2} = 1$，因 $b > 0$，故 $b = 3$。将 $P\\left(3, \\frac{3}{2}\\right)$ 与 $b^2 = 9$ 代入椭圆方程得 $\\frac{9}{a^2} + \\frac{\\frac{9}{4}}{9} = 1$，即 $\\frac{9}{a^2} = \\frac{3}{4}$，解得 $a^2 = 12$，$a = 2\\sqrt{3}$。于是 $c = \\sqrt{a^2 - b^2} = \\sqrt{12 - 9} = \\sqrt{3}$，椭圆 $C$ 的离心率为 $e = \\frac{c}{a} = \\frac{\\sqrt{3}}{2\\sqrt{3}} = \\frac{1}{2}$，椭圆方程为 $\\frac{x^2}{12} + \\frac{y^2}{9} = 1$（即 $3x^2 + 4y^2 = 36$）。",
+        "第 (2) 问（注：原图“交 $C$ 与另一点 $B$”系“交 $C$ 于另一点 $B$”之印刷笔误）：由 $A(0, 3)$ 和 $P\\left(3, \\frac{3}{2}\\right)$，得直线 $AP$ 的斜率 $k_{AP} = \\frac{\\frac{3}{2} - 3}{3 - 0} = -\\frac{1}{2}$，方程为 $y = -\\frac{1}{2}x + 3$，即 $x + 2y - 6 = 0$。线段长度 $|AP| = \\sqrt{(3 - 0)^2 + \\left(\\frac{3}{2} - 3\\right)^2} = \\sqrt{9 + \\frac{9}{4}} = \\frac{3\\sqrt{5}}{2}$。",
+        "设点 $B(x_0, y_0)$ 到直线 $AP$ 的距离为 $d$，由 $S_{\\triangle ABP} = \\frac{1}{2}|AP| \\cdot d = 9$ 得 $d = \\frac{18}{|AP|} = \\frac{18}{\\frac{3\\sqrt{5}}{2}} = \\frac{12}{\\sqrt{5}}$。又 $d = \\frac{|x_0 + 2y_0 - 6|}{\\sqrt{1^2 + 2^2}} = \\frac{|x_0 + 2y_0 - 6|}{\\sqrt{5}}$，故 $|x_0 + 2y_0 - 6| = 12$，即 $x_0 + 2y_0 = 18$ 或 $x_0 + 2y_0 = -6$。",
+        "由柯西不等式，对椭圆上任意点 $(x_0, y_0)$ 有 $(x_0 + 2y_0)^2 = \\left(\\sqrt{12}\\cdot\\frac{x_0}{\\sqrt{12}} + 6\\cdot\\frac{y_0}{3}\\right)^2 \\le (12 + 36)\\left(\\frac{x_0^2}{12} + \\frac{y_0^2}{9}\\right) = 48$，即 $|x_0 + 2y_0| \\le 4\\sqrt{3} < 18$，故 $x_0 + 2y_0 = 18$ 与椭圆 $C$ 无交点。将 $x_0 = -6 - 2y_0$ 代入 $3x_0^2 + 4y_0^2 = 36$ 得 $3(-6 - 2y_0)^2 + 4y_0^2 = 36$，化简为 $16y_0^2 + 72y_0 + 72 = 0$，即 $2y_0^2 + 9y_0 + 9 = (2y_0 + 3)(y_0 + 3) = 0$，解得 $y_0 = -\\frac{3}{2}$（此时 $x_0 = -3$）或 $y_0 = -3$（此时 $x_0 = 0$）。当 $B\\left(-3, -\\frac{3}{2}\\right)$ 时，直线 $PB$ 的斜率为 $\\frac{\\frac{3}{2} - \\left(-\\frac{3}{2}\\right)}{3 - (-3)} = \\frac{1}{2}$，方程为 $y = \\frac{1}{2}x$（即 $x - 2y = 0$）；当 $B(0, -3)$ 时，直线 $PB$ 的斜率为 $\\frac{\\frac{3}{2} - (-3)}{3 - 0} = \\frac{3}{2}$，方程为 $y = \\frac{3}{2}x - 3$（即 $3x - 2y - 6 = 0$）。"
+      ],
+      "rubric": [
+        {
+          "point": "第(1)问：代入 A, P 坐标求得 b = 3, a² = 12，算出离心率 e = 1/2",
+          "score": 5
+        },
+        {
+          "point": "第(2)问：求出直线 AP 方程 x + 2y - 6 = 0 与 |AP| = 3√5/2，算出点 B 到 AP 的距离 d = 12/√5",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：由 |x₀ + 2y₀ - 6| = 12 分两种情形，验证 x₀ + 2y₀ = 18 与椭圆无交点，保留 x₀ + 2y₀ = -6",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：联立方程解出 B(-3, -3/2) 与 B(0, -3)，求得直线 l 方程 x - 2y = 0 或 3x - 2y - 6 = 0",
+          "score": 4
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_kind": "gaokao",
+      "source_year": 2024,
+      "region": "全国",
+      "source": "2024年全国新高考I卷数学第16题",
+      "chapter": "平面解析几何",
+      "section": "解析几何面积·弦长与点线距离"
+    },
+    {
+      "id": "GAOKAO-MATH-2024-17",
+      "type": "open",
+      "source_question": "17",
+      "answer_source": "ai_solved",
+      "answer_source_detail": "原卷仅含 Q1-Q14 答案，第 17 题由模型独立推导并经 Python 空间法向量验算",
+      "verbatim": true,
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "knowledge_id": "MATH-GEO-0012",
+      "secondary_ids": [
+        "MATH-GEO-0004",
+        "MATH-GEO-0006",
+        "MATH-GEO-0008",
+        "MATH-GEO-0009"
+      ],
+      "tag_version": "v2",
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "解答题",
+        "立体几何",
+        "线面平行",
+        "二面角",
+        "空间向量"
+      ],
+      "stem": "如图，四棱锥 $P-ABCD$ 中，$PA \\perp \\text{底面 } ABCD$，$PA = AC = 2$，$BC = 1$，$AB = \\sqrt{3}$\n（1）若 $AD \\perp PB$，证明：$AD \\parallel \\text{平面 } PBC$\n（2）若 $AD \\perp DC$，且二面角 $A-CP-D$ 的正弦值为 $\\frac{\\sqrt{42}}{7}$，求 $AD$",
+      "options": [],
+      "answer": "(1) 证明见解析；(2) √3",
+      "figures": [
+        {
+          "asset": "assets/figures/math/GAOKAO-MATH-2024-17-fig1.png",
+          "title": "原卷第17题配图",
+          "caption": "四棱锥 P-ABCD 直观图，PA ⊥ 底面 ABCD",
+          "source": "2024年全国新高考I卷数学第17题；content/raw_papers/math/2024-national-gaokao-math/q17.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "第 (1) 问先用勾股定理逆定理看出 $\\triangle ABC$ 是以 $AC$ 为斜边的直角三角形（$AB \\perp BC$），再用 $AD \\perp \\text{平面 } PAB$ 推出 $AD \\perp AB$，将共面同垂直于 $AB$ 的两线化为平行；第 (2) 问利用条件 $AD \\perp DC$ 直接以 $D$ 为原点建系（$DA, DC$ 为 $x, y$ 轴，平行 $PA$ 为 $z$ 轴），坐标极其简洁，也可由线面垂直直接算高线比。",
+        "pitfall": "第 (1) 问漏证 $AB \\perp BC$ 就直接以为底面是梯形；第 (2) 问把题目给定的二面角**正弦值** $\\frac{\\sqrt{42}}{7}$ 直接当成向量夹角**余弦值** $\\frac{|\\boldsymbol{n}_1 \\cdot \\boldsymbol{n}_2|}{|\\boldsymbol{n}_1||\\boldsymbol{n}_2|}$ 代入方程。"
+      },
+      "analysis": [
+        "第 (1) 问：在 $\\triangle ABC$ 中，因为 $AB = \\sqrt{3}$，$BC = 1$，$AC = 2$，所以 $AB^2 + BC^2 = (\\sqrt{3})^2 + 1^2 = 4 = AC^2$，由勾股定理逆定理得 $AB \\perp BC$。又因为 $PA \\perp \\text{底面 } ABCD$，$AD \\subset \\text{平面 } ABCD$，所以 $PA \\perp AD$；结合已知 $AD \\perp PB$ 且 $PA \\cap PB = P$，$PA, PB \\subset \\text{平面 } PAB$，得 $AD \\perp \\text{平面 } PAB$。由于 $AB \\subset \\text{平面 } PAB$，故 $AD \\perp AB$。在平面 $ABCD$ 内，$AD \\perp AB$ 且 $BC \\perp AB$，因此 $AD \\parallel BC$。又 $BC \\subset \\text{平面 } PBC$ 且 $AD \\not\\subset \\text{平面 } PBC$，故 $AD \\parallel \\text{平面 } PBC$。",
+        "第 (2) 问：因为 $AD \\perp DC$，在 $\\text{Rt}\\triangle ADC$ 中斜边 $AC = 2$，设 $AD = t\\ (0 < t < 2)$，则 $DC = \\sqrt{4 - t^2}$。以 $D$ 为坐标原点，分别以射线 $DA, DC$ 为 $x, y$ 轴正方向，过 $D$ 且与 $AP$ 同向的射线为 $z$ 轴正方向建立空间直角坐标系，则 $D(0, 0, 0)$，$A(t, 0, 0)$，$C(0, \\sqrt{4 - t^2}, 0)$，$P(t, 0, 2)$。",
+        "求平面 $ACP$ 的法向量 $\\boldsymbol{n}_1 = (x_1, y_1, z_1)$：由 $\\overrightarrow{AP} = (0, 0, 2)$，$\\overrightarrow{AC} = (-t, \\sqrt{4 - t^2}, 0)$，令 \n$$\\begin{cases} \\overrightarrow{AP} \\cdot \\boldsymbol{n}_1 = 2z_1 = 0 \\\\ \\overrightarrow{AC} \\cdot \\boldsymbol{n}_1 = -t x_1 + \\sqrt{4 - t^2}\\, y_1 = 0 \\end{cases}$$\n可取 $\\boldsymbol{n}_1 = (\\sqrt{4 - t^2}, t, 0)$，模长 $|\\boldsymbol{n}_1| = \\sqrt{(4 - t^2) + t^2} = 2$。",
+        "求平面 $DCP$ 的法向量 $\\boldsymbol{n}_2 = (x_2, y_2, z_2)$：由 $\\overrightarrow{DC} = (0, \\sqrt{4 - t^2}, 0)$，$\\overrightarrow{DP} = (t, 0, 2)$，令 \n$$\\begin{cases} \\overrightarrow{DC} \\cdot \\boldsymbol{n}_2 = \\sqrt{4 - t^2}\\, y_2 = 0 \\\\ \\overrightarrow{DP} \\cdot \\boldsymbol{n}_2 = t x_2 + 2 z_2 = 0 \\end{cases}$$\n可取 $\\boldsymbol{n}_2 = (2, 0, -t)$，模长 $|\\boldsymbol{n}_2| = \\sqrt{4 + t^2}$。设二面角 $A-CP-D$ 的平面角为 $\\theta$，则 $|\\cos\\theta| = \\frac{|\\boldsymbol{n}_1 \\cdot \\boldsymbol{n}_2|}{|\\boldsymbol{n}_1||\\boldsymbol{n}_2|} = \\frac{2\\sqrt{4 - t^2}}{2\\sqrt{4 + t^2}} = \\sqrt{\\frac{4 - t^2}{4 + t^2}}$。由 $\\sin\\theta = \\frac{\\sqrt{42}}{7}$ 得 $\\sin^2\\theta = 1 - \\cos^2\\theta = \\frac{2t^2}{4 + t^2} = \\frac{42}{49} = \\frac{6}{7}$，解得 $14t^2 = 24 + 6t^2$，即 $t^2 = 3$。因为 $t > 0$，所以 $AD = \\sqrt{3}$。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：以 D 为原点的空间向量法（通法，计算最简）",
+          "steps": [
+            "利用 $AD \\perp DC$ 以 $D$ 为原点建系，设 $AD = t$ 得 $C(0, \\sqrt{4-t^2}, 0)$；",
+            "快速写出两平面法向量 $\\boldsymbol{n}_1 = (\\sqrt{4-t^2}, t, 0)$ 与 $\\boldsymbol{n}_2 = (2, 0, -t)$；",
+            "由 $\\sin^2\\theta = \\frac{2t^2}{4+t^2} = \\frac{6}{7}$ 解得 $t = \\sqrt{3}$。"
+          ],
+          "advantage": "避开三角底面中角度与投影点的复杂坐标，法向量几乎无需解方程组。"
+        },
+        {
+          "name": "解法二：三垂线与等面积法",
+          "steps": [
+            "因 $PA \\perp \\text{底面 } ABCD$，过 $D$ 作 $DH \\perp AC$ 于 $H$ 则 $DH \\perp \\text{平面 } PAC$，故 $DH = \\frac{t\\sqrt{4-t^2}}{2}$；",
+            "又 $DC \\perp PA$ 且 $DC \\perp AD$ 得 $DC \\perp \\text{平面 } PAD$，从而 $DC \\perp PD$，在 $\\text{Rt}\\triangle PDC$ 中斜边高 $DK = \\frac{\\sqrt{4+t^2}\\sqrt{4-t^2}}{2\\sqrt{2}}$；",
+            "由 $\\sin\\theta = \\frac{DH}{DK} = \\frac{\\sqrt{2}\\,t}{\\sqrt{4+t^2}} = \\frac{\\sqrt{42}}{7}$ 直接解得 $t = \\sqrt{3}$。"
+          ],
+          "advantage": "纯几何两行得式，避免设坐标。"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "第(1)问：在 △ABC 中由勾股定理逆定理证得 AB ⊥ BC",
+          "score": 2
+        },
+        {
+          "point": "第(1)问：由 PA ⊥ 底面 ABCD 与 AD ⊥ PB 证得 AD ⊥ 平面 PAB，进而推出 AD // BC 并证得 AD // 平面 PBC",
+          "score": 4
+        },
+        {
+          "point": "第(2)问：建立合适空间直角坐标系，设 AD = t (0 < t < 2) 并写出各关键点坐标",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：求得平面 ACP 与平面 DCP 的法向量，正确写出二面角的正弦（或余弦）表达式",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：结合 sin θ = √42/7 列方程解得 AD = √3",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_kind": "gaokao",
+      "source_year": 2024,
+      "region": "全国",
+      "source": "2024年全国新高考I卷数学第17题",
+      "chapter": "立体几何与空间向量",
+      "section": "空间几何·二面角与法向取向"
+    },
+    {
+      "id": "GAOKAO-MATH-2024-18",
+      "type": "open",
+      "source_question": "18",
+      "answer_source": "ai_solved",
+      "answer_source_detail": "原卷仅含 Q1-Q14 答案，第 18 题由模型独立推导并经 Python 数值边界验算",
+      "verbatim": true,
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "knowledge_id": "MATH-DER-0014",
+      "secondary_ids": [
+        "MATH-DER-0008",
+        "MATH-FUNC-0010",
+        "MATH-FUNC-0002",
+        "MATH-ALG-0004",
+        "MATH-FUNC-0020"
+      ],
+      "tag_version": "v2",
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "解答题",
+        "导数",
+        "中心对称",
+        "充要条件",
+        "不等式"
+      ],
+      "stem": "已知函数 $f(x) = \\ln\\frac{x}{2 - x} + ax + b(x - 1)^3$．\n（1）若 $b = 0$，且 $f'(x) \\ge 0$，求 $a$ 的最小值\n（2）证明：曲线 $y = f(x)$ 是中心对称图形\n（3）若 $f(x) > -2$，当且仅当 $1 < x < 2$，求 $b$ 的取值范围．",
+      "options": [],
+      "answer": "(1) -2；(2) 证明见解析（关于点 (1, a) 中心对称）；(3) [-2/3, +∞)",
+      "thinking": {
+        "breakthrough": "第 (1) 问先定出定义域 $(0, 2)$，发现 $f'(x) = \\frac{2}{x(2 - x)} + a$ 的最小值为 $2$；第 (2) 问直接验证 $f(x) + f(2 - x) = 2a$；第 (3) 问先借“当且仅当 $1 < x < 2$”与连续性把参数 $a$ 精准锁定为 $a = f(1) = -2$，再利用第 (2) 问的中心对称性说明 $x \\in (0, 1]$ 自动满足 $f(x) \\le -2$，最后令 $t = x - 1 \\in (0, 1)$ 集中精力讨论辅助函数在端点 $t = 0^+$ 处的导数符号。",
+        "pitfall": "第 (1) 问未求定义域 $(0, 2)$；第 (2) 问只写表达式 $f(x) + f(2 - x) = 2a$ 而未说明定义域 $(0, 2)$ 关于 $x = 1$ 对称；第 (3) 问未先定出 $a = -2$ 导致双参数缠绕，或未利用中心对称验证 $x \\in (0, 1]$ 一侧确实满足 $f(x) \\le -2$。"
+      },
+      "analysis": [
+        "第 (1) 问：由 $\\frac{x}{2 - x} > 0$ 得 $x(2 - x) > 0$，故函数 $f(x)$ 的定义域为 $(0, 2)$。当 $b = 0$ 时，$f(x) = \\ln x - \\ln(2 - x) + ax$，求导得 $f'(x) = \\frac{1}{x} + \\frac{1}{2 - x} + a = \\frac{2}{x(2 - x)} + a$。对 $x \\in (0, 2)$，$x(2 - x) = 1 - (x - 1)^2 \\in (0, 1]$（当 $x = 1$ 时取最大值 $1$），故 $\\frac{2}{x(2 - x)} \\ge 2$。要使 $f'(x) \\ge 0$ 在 $(0, 2)$ 上恒成立，需 $a \\ge -\\frac{2}{x(2 - x)}$ 恒成立，故 $a \\ge -2$，即 $a$ 的最小值为 $-2$。",
+        "第 (2) 问：定义域 $(0, 2)$ 关于 $x = 1$ 对称，即对任意 $x \\in (0, 2)$ 均有 $2 - x \\in (0, 2)$。计算 $f(x) + f(2 - x) = \\ln\\frac{x}{2 - x} + ax + b(x - 1)^3 + \\ln\\frac{2 - x}{x} + a(2 - x) + b(1 - x)^3 = \\ln 1 + 2a + 0 = 2a$。因此，对定义域内任意 $x$ 均有 $f(x) + f(2 - x) = 2a$，故曲线 $y = f(x)$ 是关于点 $(1, a)$ 对称的中心对称图形。",
+        "第 (3) 问：由“$f(x) > -2$ 当且仅当 $1 < x < 2$”，可知当 $x = 1$ 时 $f(1) \\le -2$，即 $a \\le -2$；另一方面，对一切 $x \\in (1, 2)$ 均有 $f(x) > -2$，由 $f(x)$ 在 $x = 1$ 处连续，令 $x \\to 1^+$ 取极限得 $f(1) \\ge -2$，故 $a = -2$。当 $a = -2$ 时，由第 (2) 问知 $f(x) + f(2 - x) = -4$，因此一旦保证对一切 $x \\in (1, 2)$ 有 $f(x) > -2$，则对一切 $x \\in (0, 1)$ 必有 $2 - x \\in (1, 2)$ 且 $f(x) = -4 - f(2 - x) < -2$，再结合 $f(1) = -2$，充要条件完全等价于“对一切 $x \\in (1, 2)$ 恒有 $f(x) > -2$”。",
+        "令 $t = x - 1 \\in (0, 1)$，记 $g(t) = f(1 + t) + 2 = \\ln\\frac{1 + t}{1 - t} - 2t + bt^3$，原条件转化为 $g(t) > 0$ 对一切 $t \\in (0, 1)$ 恒成立，注意 $g(0) = 0$。① 当 $b \\ge -\\frac{2}{3}$ 时，写为 $g(t) = h(t) + \\left(b + \\frac{2}{3}\\right)t^3$，其中 $h(t) = \\ln\\frac{1 + t}{1 - t} - 2t - \\frac{2}{3}t^3$。求导得 $h'(t) = \\frac{2}{1 - t^2} - 2 - 2t^2 = \\frac{2t^4}{1 - t^2} > 0\\ (t \\in (0, 1))$，故 $h(t)$ 在 $[0, 1)$ 上严格递增，从而 $h(t) > h(0) = 0$，进而 $g(t) > 0$ 对一切 $t \\in (0, 1)$ 恒成立；② 当 $b < -\\frac{2}{3}$ 时，$g'(t) = \\frac{2}{1 - t^2} - 2 + 3bt^2 = \\frac{t^2(2 + 3b - 3bt^2)}{1 - t^2}$。因 $2 + 3b < 0$ 且 $-3b > 2 > 0$，令 $t_0 = \\sqrt{1 + \\frac{2}{3b}} \\in (0, 1)$，当 $t \\in (0, t_0)$ 时 $2 + 3b - 3bt^2 < 0$，故 $g'(t) < 0$，于是 $g(t) < g(0) = 0$，与 $g(t) > 0$ 矛盾。综上，$b$ 的取值范围为 $\\left[-\\frac{2}{3}, +\\infty\\right)$。"
+      ],
+      "rubric": [
+        {
+          "point": "第(1)问：求出定义域 (0, 2) 与 f'(x) = 2/(x(2-x)) + a，求得 a 的最小值为 -2",
+          "score": 4
+        },
+        {
+          "point": "第(2)问：验证定义域 (0, 2) 关于 x = 1 对称并计算 f(x) + f(2 - x) = 2a，证明关于 (1, a) 中心对称",
+          "score": 4
+        },
+        {
+          "point": "第(3)问：由“当且仅当 1 < x < 2”、连续性及对称性推得 a = -2，并转化等价条件为 t ∈ (0, 1) 时 g(t) > 0",
+          "score": 3
+        },
+        {
+          "point": "第(3)问：当 b ≥ -2/3 时，构造辅助函数 h(t) 并由 h'(t) = 2t⁴/(1-t²) > 0 证得充分性",
+          "score": 3
+        },
+        {
+          "point": "第(3)问：当 b < -2/3 时，利用导数分子 2 + 3b - 3bt² 在 (0, t₀) 上为负推出 g(t) < 0 导出矛盾，求得 [-2/3, +∞)",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_kind": "gaokao",
+      "source_year": 2024,
+      "region": "全国",
+      "source": "2024年全国新高考I卷数学第18题",
+      "chapter": "导数及其应用",
+      "section": "导数·构造辅助函数与精细比较"
+    },
+    {
+      "id": "GAOKAO-MATH-2024-19",
+      "type": "open",
+      "source_question": "19",
+      "answer_source": "ai_solved",
+      "answer_source_detail": "原卷仅含 Q1-Q14 答案，第 19 题由模型独立给出严格构造性证明并经 Python 穷举与验证",
+      "verbatim": true,
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "knowledge_id": "MATH-MODEL-0004",
+      "secondary_ids": [
+        "MATH-SEQ-0002",
+        "MATH-SEQ-0010",
+        "MATH-PROB-0002",
+        "MATH-COUNT-0003"
+      ],
+      "tag_version": "v2",
+      "tags": [
+        "高考真题",
+        "数学",
+        "2024",
+        "解答题",
+        "等差数列",
+        "数学探究",
+        "构造法",
+        "古典概型"
+      ],
+      "stem": "设 $m$ 为正整数，数列 $a_1, a_2, \\cdots, a_{4m+2}$ 是公差不为 $0$ 的等差数列，若从中删去两项 $a_i$ 和 $a_j$（$i < j$）后剩余的 $4m$ 项可被平均分为 $m$ 组，且每组的 $4$ 个数都能构成等差数列，则称数列 $a_1, a_2, \\cdots, a_{4m+2}$ 是 $(i, j)$——可分数列．\n（1）写出所有的 $(i, j)$，$1 \\le i < j \\le 6$，使数列 $a_1, a_2, \\cdots, a_6$ 是 $(i, j)$——可分数列\n（2）当 $m \\ge 3$ 时，证明：数列 $a_1, a_2, \\cdots, a_{4m+2}$ 是 $(2, 13)$——可分数列\n（3）从 $1, 2, \\cdots, 4m+2$ 中一次任取两个数 $i$ 和 $j$（$i < j$），记数列 $a_1, a_2, \\cdots, a_{4m+2}$ 是 $(i, j)$——可分数列的概率为 $P_m$，证明：$P_m > \\frac{1}{8}$",
+      "options": [],
+      "answer": "(1) (1, 2), (1, 6), (5, 6)；(2) 证明见解析；(3) 证明见解析",
+      "thinking": {
+        "breakthrough": "因为数列公差非零，项能否构成 $4$ 项等差数列完全等价于下标是否构成 $4$ 项等差数列！第 (2) 问把前 $14$ 项删去 $2, 13$ 后剩余的 $12$ 个下标按公差 $3$（模 $3$ 同余类）直接拆成 $(1,4,7,10)$、$(3,6,9,12)$、$(5,8,11,14)$ 三组；第 (3) 问把这一套路直接推广到一般长度 $4k+2$ 删去 $(2, 4k+1)$ 的 $k$ 组模 $k$ 构造，结合自然分块的 $(4p+1, 4q+2)$ 类，两类之和恰好超过总对数的 $\\frac{1}{8}$。",
+        "pitfall": "第 (1) 问漏写 $(1, 6)$ 或多写不合法数对；第 (3) 问只数出最直观的第一类 $(4p+1, 4q+2)$（仅有 $\\frac{(m+1)(m+2)}{2}$ 对，占比渐近只有 $\\frac{1}{16}$），未能将第 (2) 问的 $(2, 13)$ 推广为第二类 $(4p+2, 4q+1)$ 从而凑够超过 $\\frac{1}{8}$ 的比例。"
+      },
+      "analysis": [
+        "因为数列 $\\{a_n\\}$ 公差 $d \\neq 0$，所以四个下标 $k_1 < k_2 < k_3 < k_4$ 对应的项 $a_{k_1}, a_{k_2}, a_{k_3}, a_{k_4}$ 构成等差数列，当且仅当下标 $k_1, k_2, k_3, k_4$ 构成等差数列。以下直接对下标集合 $\\{1, 2, \\cdots, 4m+2\\} \\setminus \\{i, j\\}$ 进行分组。",
+        "第 (1) 问：当 $m = 1$ 时，集合为 $\\{1, 2, 3, 4, 5, 6\\}$，删去两项后剩余 $4$ 个下标需构成 $4$ 项等差数列。设公差为 $d_0 \\in \\mathbf{N}^*$，因首尾差 $3d_0 \\le 6 - 1 = 5$，故只能有 $d_0 = 1$，对应的 $4$ 项等差数列仅有 $(1,2,3,4)$、$(2,3,4,5)$、$(3,4,5,6)$，分别对应删去的 $(i, j)$ 为 $(5, 6)$、$(1, 6)$、$(1, 2)$。因此全部满足条件的 $(i, j)$ 为 $(1, 2)$，$(1, 6)$，$(5, 6)$。",
+        "第 (2) 问：当 $m \\ge 3$ 时，$4m + 2 \\ge 14$。将 $\\{1, 2, \\cdots, 14\\} \\setminus \\{2, 13\\}$ 分为三组公差为 $3$ 的 $4$ 项等差数列：$(1, 4, 7, 10)$，$(3, 6, 9, 12)$，$(5, 8, 11, 14)$（这 $12$ 个下标两两互异且恰好不含 $2$ 和 $13$）。若 $m > 3$，再将剩余连续下标 $\\{15, 16, \\cdots, 4m+2\\}$ 依次按每 $4$ 个连续整数一组分为 $(4t+3, 4t+4, 4t+5, 4t+6)$（$t = 3, 4, \\cdots, m - 1$），每组均为公差为 $1$ 的 $4$ 项等差数列。故数列 $a_1, \\cdots, a_{4m+2}$ 是 $(2, 13)$——可分数列。",
+        "第 (3) 问：从 $4m + 2$ 个数中任取两个的总数为 $\\binom{4m+2}{2} = \\frac{(4m+2)(4m+1)}{2} = 8m^2 + 6m + 1$。我们构造两类互不相交的合法数对 $(i, j)$：第一类，取 $i = 4p + 1$、$j = 4q + 2$，其中整数 $p, q$ 满足 $0 \\le p \\le q \\le m$。此时 $\\{1, \\cdots, 4p\\}$、$\\{4p+2, \\cdots, 4q+1\\}$、$\\{4q+3, \\cdots, 4m+2\\}$ 的元素个数分别为 $4p$、$4(q-p)$、$4(m-q)$，均可直接划分为连续 $4$ 项一组，共得 $\\binom{m+2}{2} = \\frac{(m+1)(m+2)}{2}$ 对。",
+        "第二类，取 $i = 4p + 2$、$j = 4q + 1$，其中整数 $p, q$ 满足 $0 \\le p \\le q - 2 \\le m - 2$（当 $m = 1$ 时该类有 $0$ 对）。将 $\\{1, \\cdots, 4p\\}$ 与 $\\{4q+3, \\cdots, 4m+2\\}$ 仍按连续 $4$ 项分组；对中间区间 $\\{4p+1, \\cdots, 4q+2\\} \\setminus \\{4p+2, 4q+1\\}$，记 $k = q - p \\ge 2$，平移坐标 $u \\mapsto u - 4p$ 等价于处理 $\\{1, 2, \\cdots, 4k+2\\} \\setminus \\{2, 4k+1\\}$。将其分为 $k$ 组公差为 $k$ 的等差数列：$A_1 = (1, 1+k, 1+2k, 1+3k)$，$A_2 = (2+k, 2+2k, 2+3k, 2+4k)$，以及当 $k \\ge 3$ 时对 $r = 3, 4, \\cdots, k$ 取 $A_r = (r, r+k, r+2k, r+3k)$。这 $k$ 组中元素分别涵盖模 $k$ 余 $1, 2, \\cdots, k$ 的 $4k$ 个数，恰好覆盖 $\\{1, \\cdots, 4k+2\\} \\setminus \\{2, 4k+1\\}$。第二类共有 $\\binom{m}{2} = \\frac{m(m-1)}{2}$ 对，且因 $i$ 模 $4$ 余数分别为 $1$ 与 $2$，两类数对完全不相交。",
+        "因此满足条件的数对总数至少为 $\\frac{(m+1)(m+2)}{2} + \\frac{m(m-1)}{2} = m^2 + m + 1$。从而 $P_m \\ge \\frac{m^2 + m + 1}{8m^2 + 6m + 1}$。由于 $8(m^2 + m + 1) - (8m^2 + 6m + 1) = 2m + 7 > 0$，故 $P_m > \\frac{1}{8}$。"
+      ],
+      "rubric": [
+        {
+          "point": "第(1)问：转化为下标等差数列，写出全部可分数对 (1, 2), (1, 6), (5, 6)",
+          "score": 3
+        },
+        {
+          "point": "第(2)问：构造 (1,4,7,10), (3,6,9,12), (5,8,11,14) 并将剩余下标每 4 个一组完成 (2, 13) 可分证明",
+          "score": 5
+        },
+        {
+          "point": "第(3)问：构造第一类合法数对 (4p+1, 4q+2) (0 ≤ p ≤ q ≤ m) 并计数得 (m+1)(m+2)/2 对",
+          "score": 3
+        },
+        {
+          "point": "第(3)问：构造第二类合法数对 (4p+2, 4q+1) (0 ≤ p ≤ q-2 ≤ m-2)，给出通用 k 组分组证明并计数得 m(m-1)/2 对",
+          "score": 4
+        },
+        {
+          "point": "第(3)问：求和并比较 8(m²+m+1) > 8m²+6m+1，证得 P_m > 1/8",
+          "score": 2
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "math",
+      "origin": "sourced",
+      "raw_paper_id": "2024-national-gaokao-math",
+      "source_kind": "gaokao",
+      "source_year": 2024,
+      "region": "全国",
+      "source": "2024年全国新高考I卷数学第19题",
+      "chapter": "数学思想与建模",
+      "section": "数学探究·构造、有限状态与不变量"
+    },
+    {
+      "id": "GAOKAO-MATH-TJ-2024-03",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2024-tianjin-gaokao-math",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "source": "2024年天津省普通高考数学第3题",
+      "source_year": 2024,
+      "region": "天津",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "下列图中，相关性系数最大的是（　）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "knowledge_id": "MATH-STAT-0007",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "样本相关系数 $r$ 衡量线性相关方向与强弱：呈正相关趋势时 $r > 0$（负相关时 $r < 0$），且散点越紧凑地集中在某条直线上，$|r|$ 越接近 $1$。",
+        "pitfall": "注意题干问“相关性系数最大”（而非绝对值最大或相关程度最弱），应选正相关且点列最接近共线呈上升直线的图像。"
+      },
+      "analysis": [
+        "观察四个散点图：图 (A) 和图 (C) 中的点整体随 $x$ 增大而呈上升趋势，表现为正相关（$r > 0$）；图 (B) 略呈下降趋势（$r < 0$）；图 (D) 点分布杂乱，$r$ 接近 $0$。",
+        "比较正相关的 (A) 与 (C)：图 (A) 中的样本点几乎紧贴一条上升直线排列，线性相关程度明显强于较分散的图 (C)，因此其相关系数 $r$ 最接近 $+1$，即相关性系数最大，选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/math/GAOKAO-MATH-TJ-2024-03-fig1.png",
+          "title": "四组散点图对比 (A)(B)(C)(D)",
+          "caption": "图 (A) 散点紧密沿正向斜线分布，(B) 散点略呈负向分布，(C) 散点较宽松地呈正相关分布，(D) 散点接近无规律散落。",
+          "source": "GAOKAO-MATH-TJ-2024-03；content/raw_papers/math/2024-tianjin-gaokao-math/q03.png"
+        }
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-LN-2024-02",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2024-liaoning-gaokao-math",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "source": "2024年辽宁省普通高考数学第2题",
+      "source_year": 2024,
+      "region": "辽宁",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "已知命题 $p:\\forall x\\in\\mathbb{R}, |x+1|>1$；命题 $q:\\exists x>0, x^3=x$，则（　）",
+      "options": [
+        "$p$ 和 $q$ 都是真命题",
+        "$\\neg p$ 和 $q$ 都是真命题",
+        "$p$ 和 $\\neg q$ 都是真命题",
+        "$\\neg p$ 和 $\\neg q$ 都是真命题"
+      ],
+      "answer": "B",
+      "knowledge_id": "MATH-LOGIC-0007",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "分别判定全称命题 $p$ 与特称命题 $q$ 的真假，再按命题否定规则写出 $\\neg p$ 与 $\\neg q$ 的真假组合：全称命题只需一个反例即假，特称命题只需一个实例即真。",
+        "pitfall": "切勿误将 $x=0$ 等不在 $x>0$ 范围内的解代入验证 $q$，也不能漏掉全称命题取反只需存在使 $|x+1|\\le 1$ 的反例。"
+      },
+      "analysis": [
+        "先判断命题 $p$：取 $x = -1 \\in \\mathbb{R}$，则 $|x + 1| = 0 \\ngtr 1$，故全称命题 $p$ 为假命题，从而其否定 $\\neg p$ 为真命题。",
+        "再判断命题 $q$：取 $x = 1 > 0$，满足 $1^3 = 1$，故存在性命题 $q$ 为真命题，其否定 $\\neg q$ 为假命题。",
+        "综上，$\\neg p$ 和 $q$ 都是真命题，选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

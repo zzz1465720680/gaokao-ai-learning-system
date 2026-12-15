@@ -1,0 +1,2112 @@
+{
+  "version": "physics-spring-electrostatics-five-20261006-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0046",
+    "PHY-EM-0001",
+    "PHY-EM-0002",
+    "PHY-EM-0003",
+    "PHY-EM-0004"
+  ],
+  "guides": {
+    "PHY-MECH-0046": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0046",
+      "title": "弹簧连接双物体与最大压缩",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-spring-electrostatics-five-20261006-v1",
+      "hook": "无外力的弹簧双物体系统中，总动量与总机械能可同时守恒。弹簧最大形变发生在两物体相对速度为零时，不要求它们对地静止。",
+      "reading_goal": "水平光滑面、理想轻弹簧、固定质量与低速经典模型。",
+      "prerequisites": [
+        "PHY-MECH-0042",
+        "PHY-MECH-0036",
+        "PHY-MECH-0037"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/lesson.json",
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-MECH-0046/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "momentum",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+          "locator": "§9.3 Law of Conservation of Momentum and The Meaning of System; equations 9.10–9.16",
+          "supports": [
+            "无水平外力的整体系统与内部作用力抵消；速度和加速度条件不同。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        },
+        {
+          "id": "energy",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+          "locator": "§8.3 equations 8.12–8.13 and conservation-of-energy problem-solving strategy",
+          "supports": [
+            "选择完整系统；无非保守功时动能与势能总和守恒。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "先选完整系统",
+          "body": "选两块和轻弹簧为系统。水平无外力时总动量守恒；若只选一块，另一块通过弹簧施力成为它的外力，单体动量一般不守恒。竖直有重力并不否定水平方向的守恒。"
+        },
+        {
+          "title": "形变量是相对位置",
+          "body": "以原长为零，压缩量取$x=l_0-(x_2-x_1)$，所以$\\dot x=v_1-v_2$。压缩极大处$\\dot x=0$，即瞬时$v_1=v_2$；不是两块对地都静止。"
+        },
+        {
+          "title": "共同速度由总动量给出",
+          "body": "在同一惯性系取右为正，$m_1u_1+m_2u_2=(m_1+m_2)v_c$。因此$v_c=(m_1u_1+m_2u_2)/(m_1+m_2)$。不要把某块初速度直接当共同速度。"
+        },
+        {
+          "title": "能量先写初态再写极值态",
+          "body": "光滑、理想轻弹簧、无内耗才把两块动能与弹性势能之和守恒。初态若已经形变，必须加入初始$\\frac12kx_0^2$；本母题初态原长，初始弹性势能为零。"
+        },
+        {
+          "title": "保留整体平动动能",
+          "body": "共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。"
+        },
+        {
+          "title": "共速不等于共加速度",
+          "body": "非零压缩时，左块弹簧力向左，右块向右。两块等质量时$a_1=-kx/m$、$a_2=+kx/m$。它们瞬时速度相同而加速度方向相反，随后相对速度反号；这不是永久粘连。"
+        },
+        {
+          "title": "同速原长为什么不启动压缩",
+          "body": "若两块初速度都为$u$且弹簧原长，没有外力差异，则初相对速度与弹簧力均为零，形变量保持零，两块共同匀速；仅说某一瞬间同速而弹簧已形变则不能套此结论。"
+        },
+        {
+          "title": "适用区间与检查",
+          "body": "压缩量不得超过弹性限度；单侧接触弹簧只能在接触有效阶段用模型。$\\sqrt{m/k}$单位为时间，与速度相乘得到长度。整体系统保守不意味着单体动能或单体机械能各自守恒。"
+        }
+      ],
+      "scope": [
+        "水平光滑面、理想轻弹簧、固定质量与低速经典模型。",
+        "原长母题与同速原长训练分别处理；极大压缩是过程中的中间态。"
+      ],
+      "recap": [
+        "先确定系统与守恒方向，再用相对速度为零定位极值。",
+        "动量给共同速度，能量给弹簧储能；始终保留整体动能。",
+        "同速原长可共同匀速；共速且压缩时两块仍受反向弹力。"
+      ],
+      "pitfalls": [
+        "把$v_c$错设为零，会把整体平动动能错误存入弹簧。",
+        "瞬时共速不意味着加速度相同或从此粘连。",
+        "初态已经形变时漏掉初始弹性势能，原长公式失效。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 弹簧连接双物体与最大压缩",
+          "problem": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+          "question_preview": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+          "answer": "最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：取右为正，u为接近另一块的正速率。\n两块同质量，弹簧初始原长，水平光滑且始终处于弹性范围。\n标出初态：左块速度$u$，右块静止；系统初总动量$mu$，弹簧势能为零。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "压缩量变化由两块相对运动决定。最大压缩时相对速度为零，设两块对地共同速度$v_c$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "两块与弹簧整体无水平外力，写$mu=2mv_c$；得$v_c=u/2$，并非零。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "初动能$K_i=\\frac12mu^2$。极值时两块动能之和$K_c=2\\times\\frac12m(u/2)^2=\\frac14mu^2$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "无内耗时$K_i=K_c+U_s$，所以$U_s=\\frac14mu^2$，另一半仍为整体运动动能。"
+            },
+            {
+              "title": "得到所求",
+              "body": "令$\\frac12kx^2=\\frac14mu^2$，得到$x^2=mu^2/(2k)$，取压缩量的非负根。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "于是$x_{\\max}=u\\sqrt{m/(2k)}$。取负根会把压缩量符号与这里定义的大小混淆。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "此刻弹力非零，左右块加速度分别向左、向右；之后弹簧恢复，不能把极值态当成粘连终态。\n原答案：最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。\n结果检查：动量核对：两块在极值态仍有总动量mu。\n能量核对：mu²/4+mu²/4=mu²/2。\n量纲u√(m/k)为长度，u趋零时压缩趋零。"
+            }
+          ],
+          "transfer": "把质量变为不等质量时仍先求$v_c$，再扣整体平动动能，不凭等质量结果硬套。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0046/examples/0",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0046-mother",
+              "knowledge_id": "PHY-MECH-0046",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：x最大 = u√(m/(2k))；瞬时共速≠共加速度\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：x最大 = u√(m/(2k))；瞬时共速≠共加速度",
+              "snapshot": {
+                "id": "PHY-MECH-0046-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0046",
+                "type": "open",
+                "prompt": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+                "context": "",
+                "answer": "最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0046-check",
+              "knowledge_id": "PHY-MECH-0046",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：此刻弹力非零，左右块加速度分别向左、向右；之后弹簧恢复，不能把极值态当成粘连终态。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：瞬时共速≠共加速度\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：瞬时共速≠共加速度"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 弹簧连接双物体与最大压缩（分析与核对）",
+            "description": "【stage-analysis-1】母题 · 分析 最大压缩：共速u/2；整体动能仍为mu²/4 m m 光滑面 u/2 u/2 压缩 x K整体 U弹 各 mu²/4；总量 mu²/2\n【stage-conclusion-1】母题 · 结论 x最大 = u√(m/(2k))；瞬时共速≠共加速度 m m 光滑面 u/2 u/2 压缩 x K整体 U弹 各 mu²/4；总量 mu²/2",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0046-check",
+              "PHY-MECH-0043-check",
+              "PHY-MECH-0042-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m46-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 弹簧连接双物体与最大压缩",
+          "problem": "【原创训练题】相同模型中两块初速度都为$u$且弹簧原长，会自行压缩吗？",
+          "question_preview": "【原创训练题】相同模型中两块初速度都为$u$且弹簧原长，会自行压缩吗？",
+          "answer": "【答案与解析；作答后显示】不会。初相对速度为零且无外力差异，弹簧无形变，两块保持共同匀速。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：训练条件明确替换为两块初速度均为u，不沿用母题右块静止。\n弹簧原长、无外力差异和初始内部振动。\n保留训练新初态：$u_1=u_2=u$，$x_0=0$。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "两块间距初始变化率为$u_2-u_1=0$，压缩量变化率也为零。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "原长轻弹簧的初弹力为零；光滑水平面没有使两块产生不同加速度的外力。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "动力学方程中两块水平加速度均为零，速度都保持$u$，间距不变。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "再核动量：初值$2mu$，共速状态总动量也为$2mu$，没有矛盾。"
+            },
+            {
+              "title": "得到所求",
+              "body": "再核能量：初动能$mu^2$已全部是整体平动动能，相对运动动能为零。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "故没有能转成新增弹性势能的相对运动部分，弹簧不自行压缩。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "若初始已有压缩，即使两块同速，非零弹力仍会使速度分开；训练原长条件不可省。\n原答案：【答案与解析；作答后显示】不会。初相对速度为零且无外力差异，弹簧无形变，两块保持共同匀速。\n结果检查：形变量与相对速度保持为零。\n初总动量和总动能均与共同匀速状态一致。\n答案不适用于初始已有压缩的模型。"
+            }
+          ],
+          "transfer": "区分同速原长与同速已有形变的两种初态，避免把瞬时速度条件当作永久状态。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0046/trainItems",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0046-practice",
+              "knowledge_id": "PHY-MECH-0046",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不会。初相对速度为零且无外力差异，弹簧无形变，两块保持共同匀速。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：不自行压缩；间距不变，两块共同匀速\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：不自行压缩；间距不变，两块共同匀速"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 弹簧连接双物体与最大压缩（分析与核对）",
+            "description": "【stage-analysis-2】训练 · 分析 相对速度0；原长弹力0；无外力差异 m m 光滑面 u u 原长\n【stage-conclusion-2】训练 · 结论 不自行压缩；间距不变，两块共同匀速 m m 光滑面 u u 原长",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0046-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m46-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+      "author_provenance": {
+        "head": "9fa0a0c1f4f6db8736356785bac5cea8107767d9",
+        "task": "physics-spring-electrostatics-five",
+        "source_preserved": true
+      },
+      "concept_review_question_ids": [
+        "PHY-MECH-0046-check",
+        "PHY-MECH-0046-practice",
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0042-practice",
+        "PHY-MECH-0043-check",
+        "PHY-MECH-0037-check",
+        "PHY-MECH-0036-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/0/body：选两块和轻弹簧为系统。水平无外力时总动量守恒；若只选一块，另一块通过弹簧施力成为它的外力，单体动量一般不守恒。竖直有重力并不否定水平方向的守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/0/body：选两块和轻弹簧为系统。水平无外力时总动量守恒；若只选一块，另一块通过弹簧施力成为它的外力，单体动量一般不守恒。竖直有重力并不否定水平方向的守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0043-check",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-check",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/7/body：压缩量不得超过弹性限度；单侧接触弹簧只能在接触有效阶段用模型。$\\sqrt{m/k}$单位为时间，与速度相乘得到长度。整体系统保守不意味着单体动能或单体机械能各自守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0036-practice",
+          "knowledge_id": "PHY-MECH-0036",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0046-check",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：非零压缩时，左块弹簧力向左，右块向右。两块等质量时$a_1=-kx/m$、$a_2=+kx/m$。它们瞬时速度相同而加速度方向相反，随后相对速度反号；这不是永久粘连。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/1：瞬时共速不意味着加速度相同或从此粘连。"
+        },
+        {
+          "question_id": "PHY-MECH-0046-practice",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/6/body：若两块初速度都为$u$且弹簧原长，没有外力差异，则初相对速度与弹簧力均为零，形变量保持零，两块共同匀速；仅说某一瞬间同速而弹簧已形变则不能套此结论。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：同速原长可共同匀速；共速且压缩时两块仍受反向弹力。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0046-mother",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：把$v_c$错设为零，会把整体平动动能错误存入弹簧。",
+          "snapshot": {
+            "id": "PHY-MECH-0046-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0046",
+            "type": "open",
+            "prompt": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+            "context": "",
+            "answer": "最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。"
+          }
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "diagram_same_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0046-check",
+          "PHY-MECH-0043-check",
+          "PHY-MECH-0042-check"
+        ],
+        [
+          "PHY-MECH-0046-practice"
+        ]
+      ],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0043-check",
+            "knowledge_id": "PHY-MECH-0043",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/4：无内耗时$K_i=K_c+U_s$，所以$U_s=\\frac14mu^2$，另一半仍为整体运动动能。"
+          },
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/2：两块与弹簧整体无水平外力，写$mu=2mv_c$；得$v_c=u/2$，并非零。"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/0/body：选两块和轻弹簧为系统。水平无外力时总动量守恒；若只选一块，另一块通过弹簧施力成为它的外力，单体动量一般不守恒。竖直有重力并不否定水平方向的守恒。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/2：两块与弹簧整体无水平外力，写$mu=2mv_c$；得$v_c=u/2$，并非零。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/0/body：选两块和轻弹簧为系统。水平无外力时总动量守恒；若只选一块，另一块通过弹簧施力成为它的外力，单体动量一般不守恒。竖直有重力并不否定水平方向的守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0043-check",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/4：无内耗时$K_i=K_c+U_s$，所以$U_s=\\frac14mu^2$，另一半仍为整体运动动能。"
+        },
+        {
+          "question_id": "PHY-MECH-0037-check",
+          "knowledge_id": "PHY-MECH-0037",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/7/body：压缩量不得超过弹性限度；单侧接触弹簧只能在接触有效阶段用模型。$\\sqrt{m/k}$单位为时间，与速度相乘得到长度。整体系统保守不意味着单体动能或单体机械能各自守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0036-practice",
+          "knowledge_id": "PHY-MECH-0036",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。"
+        }
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0046-check",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：此刻弹力非零，左右块加速度分别向左、向右；之后弹簧恢复，不能把极值态当成粘连终态。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：瞬时共速≠共加速度\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：瞬时共速≠共加速度"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0046-practice",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不会。初相对速度为零且无外力差异，弹簧无形变，两块保持共同匀速。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：不自行压缩；间距不变，两块共同匀速\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：不自行压缩；间距不变，两块共同匀速"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0046-check",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：非零压缩时，左块弹簧力向左，右块向右。两块等质量时$a_1=-kx/m$、$a_2=+kx/m$。它们瞬时速度相同而加速度方向相反，随后相对速度反号；这不是永久粘连。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/1：瞬时共速不意味着加速度相同或从此粘连。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：此刻弹力非零，左右块加速度分别向左、向右；之后弹簧恢复，不能把极值态当成粘连终态。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：瞬时共速≠共加速度\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：瞬时共速≠共加速度"
+        },
+        {
+          "question_id": "PHY-MECH-0046-practice",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/6/body：若两块初速度都为$u$且弹簧原长，没有外力差异，则初相对速度与弹簧力均为零，形变量保持零，两块共同匀速；仅说某一瞬间同速而弹簧已形变则不能套此结论。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：同速原长可共同匀速；共速且压缩时两块仍受反向弹力。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不会。初相对速度为零且无外力差异，弹簧无形变，两块保持共同匀速。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：不自行压缩；间距不变，两块共同匀速\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：不自行压缩；间距不变，两块共同匀速"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0046-mother",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：共速时仍有$\\frac12(m_1+m_2)v_c^2$。在初态原长且发生压缩的条件下，$\\frac12kx_{\\max}^2=\\frac12\\mu(u_1-u_2)^2$，$\\mu=m_1m_2/(m_1+m_2)$；转化的是相对运动能量，不是全部动能。最大压缩时弹性碰撞系统的总动能暂减，分离恢复原长后才可能恢复。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：把$v_c$错设为零，会把整体平动动能错误存入弹簧。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：x最大 = u√(m/(2k))；瞬时共速≠共加速度\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：x最大 = u√(m/(2k))；瞬时共速≠共加速度",
+          "snapshot": {
+            "id": "PHY-MECH-0046-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0046",
+            "type": "open",
+            "prompt": "【原创母题】光滑水平面上两块质量均为$m$，一块以$u$接近静止的另一块，中间有原长轻弹簧，劲度系数$k$。求最大压缩量。",
+            "context": "",
+            "answer": "最大压缩时相对速度零，两块共速。动量守恒$mu=2mv_c$，得$v_c=u/2$。初动能$mu^2/2$，共速动能$mu^2/4$，差转为弹性势能$kx^2/2$，所以$x_{\\max}=u\\sqrt{m/(2k)}$。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0046-check",
+        "PHY-MECH-0046-practice",
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0042-practice",
+        "PHY-MECH-0043-check",
+        "PHY-MECH-0037-check",
+        "PHY-MECH-0036-practice"
+      ]
+    },
+    "PHY-EM-0001": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0001",
+      "title": "电荷、电荷守恒与起电方式",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-spring-electrostatics-five-20261006-v1",
+      "hook": "电荷有正负两类，同种相斥、异种相吸。普通起电过程通过电子转移或电荷重新分布改变局部带电状态，封闭系统的代数总电荷守恒。",
+      "reading_goal": "普通静电起电与理想导体，净电荷采用代数值。",
+      "prerequisites": [
+        "PHY-BASE-0001"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/lesson.json",
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0001/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "charge",
+          "url": "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge",
+          "locator": "§18.1 Charge Carried by Electrons and Protons; Separation of Charge in Atoms; equation 18.1",
+          "supports": [
+            "电子负电、普通起电转移与代数电荷守恒。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        },
+        {
+          "id": "induction",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction",
+          "locator": "§5.2 Charging by Induction; Figures 5.10–5.12 and grounding discussion",
+          "supports": [
+            "感应／极化与导体中电子重新分布；中性物可被吸引。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "电荷代数值与电荷多少",
+          "body": "净电荷是正负电荷代数和，不是电荷数目的绝对值之和；中性只说明代数和为零，内部仍含正负电荷。"
+        },
+        {
+          "title": "电子转移的符号",
+          "body": "电子电荷为$-e$，$e\\approx1.60\\times10^{-19}\\,\\mathrm C$。得到$N$个电子使$\\Delta q=-Ne$，失去则$\\Delta q=+Ne$；失电子不是得到正电子。"
+        },
+        {
+          "title": "先圈系统再守恒",
+          "body": "隔绝电荷交换的系统内$\\sum q_i$不变。摩擦或接触仅改变分配；有接地通道时，物体本身可交换电荷，要将地球与通道纳入守恒系统。"
+        },
+        {
+          "title": "吸引的证据有限",
+          "body": "同种电荷相斥、异种相吸。但中性物体可因极化被吸引，所以吸引不能单独证明纸屑起初带异号净电荷。"
+        },
+        {
+          "title": "接触后平分的条件",
+          "body": "导体接触达到静电平衡首先意味着等电势，电荷分配还依赖几何与外场。相同球且足够对称、无其他带电体影响时才平分；不同大小球不一定等电荷。"
+        },
+        {
+          "title": "感应极化与净起电",
+          "body": "带电体靠近未接地中性导体，可分离正负电荷而不改变其净电荷。要得到净带电状态，还需交换电荷或把分离的两部分先断开。"
+        },
+        {
+          "title": "接地感应的顺序",
+          "body": "正棒靠近孤立中性球并保持时接地，电子可由地流入球；保持棒在旁先断开接地，再移走棒，球留下负净电荷。若先移棒且仍接地，结果可不同；不能只背电荷符号。"
+        },
+        {
+          "title": "普通宏观电荷量子化",
+          "body": "净电荷$ne$中的$n$是带符号整数。宏观近似数值并非逐个数电子；这里只讨论普通宏观物体，不把此表述延伸为所有基本粒子电荷都必为整数e。"
+        }
+      ],
+      "scope": [
+        "普通静电起电与理想导体，净电荷采用代数值。",
+        "相同球平分需要题设的对称、隔离和无外场条件。"
+      ],
+      "recap": [
+        "先选不交换电荷的系统，再列代数守恒。",
+        "电子增加取负号，电子减少取正号。",
+        "平分不是守恒本身的结论，还需对称性。"
+      ],
+      "pitfalls": [
+        "只加电荷大小，丢掉正负代数抵消。",
+        "看到电子进入却写正的净电荷变化。",
+        "把等电势误写成任何两球都等电荷。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电荷、电荷守恒与起电方式",
+          "problem": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+          "question_preview": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+          "answer": "系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：两个球相同，系统孤立，无电荷漏失与其他带电体影响。\n按照原题接触、达到平衡、再分开，不把相距很远用作接触过程间距。\n初态两球电荷为$+6\\,\\mathrm{nC}$、$-2\\,\\mathrm{nC}$，圈两球作为系统。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "无外部电荷交换，接触前后代数总电荷守恒。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "算总电荷：$q_{\\mathrm{tot}}=6+(-2)=+4\\,\\mathrm{nC}$，不是8nC。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "接触后达到等电势；相同球且外界对称，交换球的身份不会改变平衡，故末电荷相等。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "设各球末电荷$q_f$，写$2q_f=+4\\,\\mathrm{nC}$。"
+            },
+            {
+              "title": "得到所求",
+              "body": "求得$q_f=+2\\,\\mathrm{nC}$，两球均为正净电荷。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "球1净电荷减4nC、球2增4nC，可理解为电子由球2转移至球1；没有创造或消灭代数总电荷。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "若换成不同大小球或近旁带电体，仍须守恒但不能直接平分；本结论依赖原题全部附加条件。\n原答案：系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。\n结果检查：(+2)+(+2)=+4nC，与初态一致。\n两球末电荷相同来自对称条件，而不来自守恒独自决定。\n球1/球2变化-4/+4nC代数和为零。"
+            }
+          ],
+          "transfer": "更换球大小时保留守恒式，重新分析静电平衡条件，不直接沿用一半。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0001/examples/0",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0001-mother",
+              "knowledge_id": "PHY-EM-0001",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：各+2 nC；中和是代数抵消，不破坏电荷守恒\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：各+2 nC；中和是代数抵消，不破坏电荷守恒",
+              "snapshot": {
+                "id": "PHY-EM-0001-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0001",
+                "type": "open",
+                "prompt": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+                "context": "",
+                "answer": "系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0001-check",
+              "knowledge_id": "PHY-EM-0001",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：若换成不同大小球或近旁带电体，仍须守恒但不能直接平分；本结论依赖原题全部附加条件。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 电荷、电荷守恒与起电方式（分析与核对）",
+            "description": "【stage-analysis-1】母题 · 分析 代数总量+4 nC；相同球、对称、无外场才平分 +2 +2 球1 / nC 球2 / nC 电子转移方向\n【stage-conclusion-1】母题 · 结论 各+2 nC；中和是代数抵消，不破坏电荷守恒 +2 +2 球1 / nC 球2 / nC 电子转移方向",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0001-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em01-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 电荷、电荷守恒与起电方式",
+          "problem": "【原创训练题】物体得到$5\\times10^{10}$个电子，净电荷变化多少？",
+          "question_preview": "【原创训练题】物体得到$5\\times10^{10}$个电子，净电荷变化多少？",
+          "answer": "【答案与解析；作答后显示】$\\Delta q=-5\\times10^{10}\\times1.6\\times10^{-19}=-8.0\\times10^{-9}\\,\\mathrm{C}$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：求净电荷变化，不要求物体原有净电荷为零。\n得到的是电子，数量为正的5×10¹⁰。\n数量$N=5\\times10^{10}$，单个电子带电$-e$。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "净电荷变化等于所得到的电子电荷代数和：$\\Delta q=N(-e)$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "代入$e=1.6\\times10^{-19}\\,\\mathrm C$，保留负号。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "系数相乘$5\\times1.6=8.0$，指数相加$10+(-19)=-9$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "得到$\\Delta q=-8.0\\times10^{-9}\\,\\mathrm C=-8.0\\,\\mathrm{nC}$。"
+            },
+            {
+              "title": "得到所求",
+              "body": "负号表示净电荷向负方向改变；物体末电荷为$q_i+\\Delta q$。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "若原本正电荷大于8nC，末态仍可能正电；不能把负变化等同于末态必负。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "若把供给电子的环境纳入系统，它的电荷变化为相反值，整体代数守恒。\n原答案：【答案与解析；作答后显示】$\\Delta q=-5\\times10^{10}\\times1.6\\times10^{-19}=-8.0\\times10^{-9}\\,\\mathrm{C}$。\n结果检查：电子带负号，Δq为负。\n5×10¹⁰×1.6×10⁻¹⁹的单位为C。\n只求变化量，不擅自增加初态中性条件。"
+            }
+          ],
+          "transfer": "将“得到电子”换成“失去电子”只改变变化符号；末电荷还需知道初电荷。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0001/trainItems",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0001-practice",
+              "knowledge_id": "PHY-EM-0001",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】$\\Delta q=-5\\times10^{10}\\times1.6\\times10^{-19}=-8.0\\times10^{-9}\\,\\mathrm{C}$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：Δq = −8.0 nC；末电荷还需要初电荷\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：Δq = −8.0 nC；末电荷还需要初电荷"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 电荷、电荷守恒与起电方式（分析与核对）",
+            "description": "【stage-analysis-2】训练 · 分析 每个电子−e；Δq = −Ne；只求变化非末电荷 物体 qᵢ e− e− e− 得到 5×10¹⁰ 个电子；示意符号不按数量绘制\n【stage-conclusion-2】训练 · 结论 Δq = −8.0 nC；末电荷还需要初电荷 物体 qᵢ e− e− e− 得到 5×10¹⁰ 个电子；示意符号不按数量绘制",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0001-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em01-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+      "author_provenance": {
+        "head": "9fa0a0c1f4f6db8736356785bac5cea8107767d9",
+        "task": "physics-spring-electrostatics-five",
+        "source_preserved": true
+      },
+      "concept_review_question_ids": [
+        "PHY-EM-0001-check",
+        "PHY-EM-0001-practice"
+      ],
+      "concept_cross_question_exposures": [],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0001-check",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：导体接触达到静电平衡首先意味着等电势，电荷分配还依赖几何与外场。相同球且足够对称、无其他带电体影响时才平分；不同大小球不一定等电荷。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：把等电势误写成任何两球都等电荷。"
+        },
+        {
+          "question_id": "PHY-EM-0001-practice",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：电子电荷为$-e$，$e\\approx1.60\\times10^{-19}\\,\\mathrm C$。得到$N$个电子使$\\Delta q=-Ne$，失去则$\\Delta q=+Ne$；失电子不是得到正电子。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：电子增加取负号，电子减少取正号。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0001-mother",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：导体接触达到静电平衡首先意味着等电势，电荷分配还依赖几何与外场。相同球且足够对称、无其他带电体影响时才平分；不同大小球不一定等电荷。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：平分不是守恒本身的结论，还需对称性。",
+          "snapshot": {
+            "id": "PHY-EM-0001-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0001",
+            "type": "open",
+            "prompt": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+            "context": "",
+            "answer": "系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。"
+          }
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "diagram_same_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0001-check"
+        ],
+        [
+          "PHY-EM-0001-practice"
+        ]
+      ],
+      "example_cross_question_exposures": [
+        [],
+        []
+      ],
+      "cross_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0001-check",
+            "knowledge_id": "PHY-EM-0001",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：若换成不同大小球或近旁带电体，仍须守恒但不能直接平分；本结论依赖原题全部附加条件。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0001-practice",
+            "knowledge_id": "PHY-EM-0001",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】$\\Delta q=-5\\times10^{10}\\times1.6\\times10^{-19}=-8.0\\times10^{-9}\\,\\mathrm{C}$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：Δq = −8.0 nC；末电荷还需要初电荷\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：Δq = −8.0 nC；末电荷还需要初电荷"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0001-check",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：导体接触达到静电平衡首先意味着等电势，电荷分配还依赖几何与外场。相同球且足够对称、无其他带电体影响时才平分；不同大小球不一定等电荷。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：把等电势误写成任何两球都等电荷。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：若换成不同大小球或近旁带电体，仍须守恒但不能直接平分；本结论依赖原题全部附加条件。"
+        },
+        {
+          "question_id": "PHY-EM-0001-practice",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：电子电荷为$-e$，$e\\approx1.60\\times10^{-19}\\,\\mathrm C$。得到$N$个电子使$\\Delta q=-Ne$，失去则$\\Delta q=+Ne$；失电子不是得到正电子。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：电子增加取负号，电子减少取正号。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】$\\Delta q=-5\\times10^{10}\\times1.6\\times10^{-19}=-8.0\\times10^{-9}\\,\\mathrm{C}$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：Δq = −8.0 nC；末电荷还需要初电荷\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：Δq = −8.0 nC；末电荷还需要初电荷"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0001-mother",
+          "knowledge_id": "PHY-EM-0001",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/4/body：导体接触达到静电平衡首先意味着等电势，电荷分配还依赖几何与外场。相同球且足够对称、无其他带电体影响时才平分；不同大小球不一定等电荷。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：平分不是守恒本身的结论，还需对称性。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：各+2 nC；中和是代数抵消，不破坏电荷守恒\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：各+2 nC；中和是代数抵消，不破坏电荷守恒",
+          "snapshot": {
+            "id": "PHY-EM-0001-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0001",
+            "type": "open",
+            "prompt": "【原创母题】两个相同、相距很远的孤立金属球分别带$+6\\,\\mathrm{nC}$和$-2\\,\\mathrm{nC}$电荷，相接触后再分开且无其他带电体影响，各带电多少？",
+            "context": "",
+            "answer": "系统总电荷$+4\\,\\mathrm{nC}$守恒；两相同球在对称、无外场条件下接触后平分净电荷，各为$+2\\,\\mathrm{nC}$。相反电荷的“中和”是代数抵消，不是总电荷不守恒。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0001-check",
+        "PHY-EM-0001-practice"
+      ]
+    },
+    "PHY-EM-0002": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0002",
+      "title": "库仑定律与点电荷近似",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-spring-electrostatics-five-20261006-v1",
+      "hook": "真空中两个静止点电荷之间的静电力大小与电荷量乘积的绝对值成正比，与间距平方成反比，方向沿二者连线。",
+      "reading_goal": "真空静电点电荷模型与明确允许的点近似。",
+      "prerequisites": [
+        "PHY-EM-0001",
+        "PHY-BASE-0002"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/lesson.json",
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0002/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "coulomb",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+          "locator": "§5.3 Coulomb force and Multiple Source Charges; equation 5.2",
+          "supports": [
+            "静电点电荷模型、力大小和符号方向、矢量叠加。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "使用点电荷模型",
+          "body": "点电荷是忽略带电体尺寸与分布影响的模型，不是体积真的为零。真空中静止点电荷用库仑定律；近距离导体感应不能无条件忽略。"
+        },
+        {
+          "title": "大小先取绝对值",
+          "body": "$F=k|q_1q_2|/r^2$给非负大小。$q_1q_2<0$并不是负大小；方向按同斥异吸另判，带符号分量才可为负。"
+        },
+        {
+          "title": "距离与单位",
+          "body": "距离$r$是两点位置间的距离，单位m；电荷单位C。$1\\,\\mu\\mathrm C=10^{-6}\\,\\mathrm C$。把μC直接代入以C定义的k会产生数量级错误。"
+        },
+        {
+          "title": "平方反比与比例法",
+          "body": "其余条件固定时$F\\propto|q_1q_2|$且$F\\propto r^{-2}$。比较两状态用$F_2/F_1=(|q_{1,2}q_{2,2}|/|q_{1,1}q_{2,1}|)(r_1/r_2)^2$，逗号第二个下标表示状态；不能把距离加倍误当力减半。"
+        },
+        {
+          "title": "相互力作用对象不同",
+          "body": "两电荷相互作用力大小相同、方向相反，分别作用于两个电荷，不是作用于同一物体的平衡力；不能在单一电荷受力图中直接相消。"
+        },
+        {
+          "title": "多电荷先单项后合成",
+          "body": "对选定电荷，逐个求其他电荷给它的力，再按矢量相加；若不共线，用分量而不是把各大小直接相加。"
+        },
+        {
+          "title": "球体模型的边界",
+          "body": "远大于球尺寸的间距有助于点近似；金属球靠近时表面电荷重排，不能一直把原净电荷集中球心。特殊固定球对称分布另论，不能混为一般导体。"
+        },
+        {
+          "title": "检查方向和数量级",
+          "body": "先确认研究哪个电荷，再画连线、判吸斥、算大小。异号的两力朝向彼此；算出的大小必须非负且单位为N。"
+        }
+      ],
+      "scope": [
+        "真空静电点电荷模型与明确允许的点近似。",
+        "只求静电相互作用，不把其大小视为存在其他力时的合力大小。"
+      ],
+      "recap": [
+        "模型允许后再用库仑式。",
+        "大小用绝对值，方向另由正负判吸斥。",
+        "改变条件先算电荷乘积比例，再算距离平方比例。"
+      ],
+      "pitfalls": [
+        "负号用于方向分量，不能说力大小为负。",
+        "相互作用力作用对象不同，不是单体平衡的一对力。",
+        "微库仑转换及距离平方均不可漏。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 库仑定律与点电荷近似",
+          "problem": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+          "question_preview": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+          "answer": "$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：真空中两个静止点电荷，无需引入球体感应模型。\n求两者相互作用力，不等同于其他力存在时的合力。\n标定两电荷：$q_1=+2\\,\\mu\\mathrm C$，$q_2=-3\\,\\mu\\mathrm C$；间距$r=0.30\\,\\mathrm m$。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "换成SI：$|q_1|=2\\times10^{-6}\\,\\mathrm C$，$|q_2|=3\\times10^{-6}\\,\\mathrm C$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "异号相吸。电荷1受力指向2，电荷2受力指向1，连线相反方向。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "大小用$F=k|q_1q_2|/r^2$，$k=9.0\\times10^9\\,\\mathrm{N\\,m^2/C^2}$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "电荷乘积绝对值为$6\\times10^{-12}\\,\\mathrm C^2$，乘k得$0.054\\,\\mathrm{N\\,m^2}$。"
+            },
+            {
+              "title": "得到所求",
+              "body": "距离平方为$0.30^2=0.090\\,\\mathrm m^2$，所以$F=0.054/0.090=0.60\\,\\mathrm N$。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "对两个电荷，分别报告大小0.60N及指向对方的方向；不把负乘积写成负大小。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "检验两力等大反向，但施力对象不同；某一电荷运动是否平衡仍需其他力的信息。\n原答案：$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。\n结果检查：0.054/0.09=0.60，单位N。\n两力等大相反且作用于不同电荷。\n异号相吸，不把负乘积当负大小。"
+            }
+          ],
+          "transfer": "换为同号后大小计算不变、方向改为相互远离；不以负大小表达吸引。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0002/examples/0",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0002-mother",
+              "knowledge_id": "PHY-EM-0002",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：各受0.60 N、指向对方；作用对象不同\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：各受0.60 N、指向对方；作用对象不同",
+              "snapshot": {
+                "id": "PHY-EM-0002-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0002",
+                "type": "open",
+                "prompt": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+                "context": "",
+                "answer": "$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0002-check",
+              "knowledge_id": "PHY-EM-0002",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/6：对两个电荷，分别报告大小0.60N及指向对方的方向；不把负乘积写成负大小。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：大小非负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：大小非负"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 库仑定律与点电荷近似（分析与核对）",
+            "description": "【stage-analysis-1】母题 · 分析 F = k|q₁q₂|/r²；异号相吸；大小非负 +2 −3 r = 0.30 m 等大相吸\n【stage-conclusion-1】母题 · 结论 各受0.60 N、指向对方；作用对象不同 +2 −3 r = 0.30 m 等大相吸",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0002-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em02-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 库仑定律与点电荷近似",
+          "problem": "【原创训练题】两电荷量都加倍、距离也加倍，力大小变为几倍？",
+          "question_preview": "【原创训练题】两电荷量都加倍、距离也加倍，力大小变为几倍？",
+          "answer": "【答案与解析；作答后显示】电荷乘积增至$4$倍，距离平方也增至$4$倍，力大小不变。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：前后都满足同一真空点电荷模型。\n两电荷量都加倍，间距也加倍，不是只改一个量。\n设原力为$F_1=k|q_1q_2|/r^2$。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "新条件$q_{1,2}=2q_{1,1}$、$q_{2,2}=2q_{2,1}$、$r_2=2r_1$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "电荷乘积绝对值变为$|2q_1\\,2q_2|=4|q_1q_2|$。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "新距离平方为$(2r)^2=4r^2$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "因此$F_2=k\\,4|q_1q_2|/(4r^2)$。"
+            },
+            {
+              "title": "得到所求",
+              "body": "约去两个4，$F_2/F_1=1$，力大小不变。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "两电荷符号没有改变，吸引或排斥类型也不因这次同比放大而改变。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "若仅距离加倍则为1/4倍；若仅两电荷加倍则4倍。把多个变化分开再合并可避免混淆。\n原答案：【答案与解析；作答后显示】电荷乘积增至$4$倍，距离平方也增至$4$倍，力大小不变。\n结果检查：电荷乘积4倍／距离平方4倍=1。\n新旧比例无量纲。\n点近似的成立仍是前提。"
+            }
+          ],
+          "transfer": "先做无量纲比例比较，再决定是否需要具体数值；不能从“都加倍”直接猜答案。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0002/trainItems",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0002-practice",
+              "knowledge_id": "PHY-EM-0002",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】电荷乘积增至$4$倍，距离平方也增至$4$倍，力大小不变。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小不变；点电荷模型仍须成立\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小不变；点电荷模型仍须成立"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 库仑定律与点电荷近似（分析与核对）",
+            "description": "【stage-analysis-2】训练 · 分析 电荷乘积4倍，距离平方4倍；比值4/4 2q₁ 2q₂ r′ = 2r 比较新旧力大小\n【stage-conclusion-2】训练 · 结论 力大小不变；点电荷模型仍须成立 2q₁ 2q₂ r′ = 2r 比较新旧力大小",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0002-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em02-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+      "author_provenance": {
+        "head": "9fa0a0c1f4f6db8736356785bac5cea8107767d9",
+        "task": "physics-spring-electrostatics-five",
+        "source_preserved": true
+      },
+      "concept_review_question_ids": [
+        "PHY-EM-0002-check",
+        "PHY-EM-0002-practice"
+      ],
+      "concept_cross_question_exposures": [],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0002-check",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：$F=k|q_1q_2|/r^2$给非负大小。$q_1q_2<0$并不是负大小；方向按同斥异吸另判，带符号分量才可为负。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：负号用于方向分量，不能说力大小为负。"
+        },
+        {
+          "question_id": "PHY-EM-0002-practice",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/3/body：其余条件固定时$F\\propto|q_1q_2|$且$F\\propto r^{-2}$。比较两状态用$F_2/F_1=(|q_{1,2}q_{2,2}|/|q_{1,1}q_{2,1}|)(r_1/r_2)^2$，逗号第二个下标表示状态；不能把距离加倍误当力减半。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：改变条件先算电荷乘积比例，再算距离平方比例。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0002-mother",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/2/body：距离$r$是两点位置间的距离，单位m；电荷单位C。$1\\,\\mu\\mathrm C=10^{-6}\\,\\mathrm C$。把μC直接代入以C定义的k会产生数量级错误。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：微库仑转换及距离平方均不可漏。",
+          "snapshot": {
+            "id": "PHY-EM-0002-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0002",
+            "type": "open",
+            "prompt": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+            "context": "",
+            "answer": "$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。"
+          }
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "diagram_same_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0002-check"
+        ],
+        [
+          "PHY-EM-0002-practice"
+        ]
+      ],
+      "example_cross_question_exposures": [
+        [],
+        []
+      ],
+      "cross_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0002-check",
+            "knowledge_id": "PHY-EM-0002",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/6：对两个电荷，分别报告大小0.60N及指向对方的方向；不把负乘积写成负大小。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：大小非负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：大小非负"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0002-practice",
+            "knowledge_id": "PHY-EM-0002",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】电荷乘积增至$4$倍，距离平方也增至$4$倍，力大小不变。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小不变；点电荷模型仍须成立\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小不变；点电荷模型仍须成立"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0002-check",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：$F=k|q_1q_2|/r^2$给非负大小。$q_1q_2<0$并不是负大小；方向按同斥异吸另判，带符号分量才可为负。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：负号用于方向分量，不能说力大小为负。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/6：对两个电荷，分别报告大小0.60N及指向对方的方向；不把负乘积写成负大小。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：大小非负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：大小非负"
+        },
+        {
+          "question_id": "PHY-EM-0002-practice",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/3/body：其余条件固定时$F\\propto|q_1q_2|$且$F\\propto r^{-2}$。比较两状态用$F_2/F_1=(|q_{1,2}q_{2,2}|/|q_{1,1}q_{2,1}|)(r_1/r_2)^2$，逗号第二个下标表示状态；不能把距离加倍误当力减半。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：改变条件先算电荷乘积比例，再算距离平方比例。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】电荷乘积增至$4$倍，距离平方也增至$4$倍，力大小不变。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小不变；点电荷模型仍须成立\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小不变；点电荷模型仍须成立"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0002-mother",
+          "knowledge_id": "PHY-EM-0002",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/2/body：距离$r$是两点位置间的距离，单位m；电荷单位C。$1\\,\\mu\\mathrm C=10^{-6}\\,\\mathrm C$。把μC直接代入以C定义的k会产生数量级错误。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：微库仑转换及距离平方均不可漏。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：各受0.60 N、指向对方；作用对象不同\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：各受0.60 N、指向对方；作用对象不同",
+          "snapshot": {
+            "id": "PHY-EM-0002-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0002",
+            "type": "open",
+            "prompt": "【原创母题】真空中两点电荷分别为$+2\\,\\mu\\mathrm C$、$-3\\,\\mu\\mathrm C$，间距$0.30\\,\\mathrm m$，求相互作用力。",
+            "context": "",
+            "answer": "$F=9.0\\times10^9\\times(2\\times10^{-6})(3\\times10^{-6})/0.30^2=0.60\\,\\mathrm N$。异号相吸，各受沿连线指向另一电荷的力；两力大小相同而作用对象不同。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0002-check",
+        "PHY-EM-0002-practice"
+      ]
+    },
+    "PHY-EM-0003": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0003",
+      "title": "电场强度的定义与叠加",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-spring-electrostatics-five-20261006-v1",
+      "hook": "电场强度描述某位置电场对单位正试探电荷的作用，由场源及空间位置决定，不由理想试探电荷决定。场强是矢量。",
+      "reading_goal": "固定点场源的静电叠加与理想小试探电荷。",
+      "prerequisites": [
+        "PHY-EM-0002",
+        "PHY-BASE-0002"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/lesson.json",
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0003/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "field",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+          "locator": "§5.4 Defining a Field, Superposition, Direction of the Field; equations 5.3–5.4",
+          "supports": [
+            "先由场源求矢量场强，再以带符号试探电荷求受力。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        },
+        {
+          "id": "coulomb",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+          "locator": "§5.3 Coulomb force and Multiple Source Charges; equation 5.2",
+          "supports": [
+            "静电点电荷模型、力大小和符号方向、矢量叠加。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "场源与试探对象",
+          "body": "电场由场源电荷及空间位置决定。试探电荷用来测受力，理想小试探电荷不改变原场源分布；该点未放电荷也可以有电场。"
+        },
+        {
+          "title": "矢量定义带符号",
+          "body": "$\\vec F=q\\vec E$与$\\vec E=\\vec F/q$都带符号。正试探电荷受力与E同向，负电荷反向；大小关系用$F=|q|E$。"
+        },
+        {
+          "title": "为何换q而F/q不变",
+          "body": "场源不被扰动时$q$缩小，相应电场力同比缩小；两者比值由原场决定，不是$q$越小场强越大。定义式不能误当因果关系。"
+        },
+        {
+          "title": "先算每个场源的贡献",
+          "body": "点场源$Q$在距离$r$处给场强大小$k|Q|/r^2$，方向离开正Q、指向负Q。Q是场源，不能用试探电荷q替代。"
+        },
+        {
+          "title": "各贡献在同一点相加",
+          "body": "$\\vec E(P)=\\sum_i\\vec E_i(P)$。先画方向再合成；等大相反抵消，等大同向相加，其他角度分量求和。"
+        },
+        {
+          "title": "先叠加场再乘试探电荷",
+          "body": "求合场不需要先放入试探电荷；合场得到后再算$q\\vec E$，对负q翻转方向。若合场为零，正负任意小q的合电场力都零。"
+        },
+        {
+          "title": "零场不意味着没有场源",
+          "body": "局部矢量抵消仍有各个场源贡献。场强零也不必电势零；这里不把场的矢量叠加替换为电势的标量叠加。"
+        },
+        {
+          "title": "模型边界与单位",
+          "body": "试探电荷足够小、场源位置固定是所用静电近似。N/C描述每单位正电荷的受力，而N描述一个给定电荷的力，不能把E与F数值或单位混用。"
+        }
+      ],
+      "scope": [
+        "固定点场源的静电叠加与理想小试探电荷。",
+        "对称中点辨析及已知向右场中负电荷受力，均按原题独立条件。"
+      ],
+      "recap": [
+        "先由场源和位置确定E，再由qE确定F。",
+        "方向由正试探电荷定义，负电荷受力反向。",
+        "局部场为零是矢量抵消，不是两侧各场不存在。"
+      ],
+      "pitfalls": [
+        "直接加大小而不画各矢量方向。",
+        "负电荷受力方向与场强同向。",
+        "以E=F/q断言q变化导致原场改变。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电场强度的定义与叠加",
+          "problem": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+          "question_preview": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+          "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：两固定点场源相等且同为+Q，中点与各源距离均为a。\n负试探电荷足够小，不显著移动或扰动场源。\n画左右两场源与中点P，分别标出到P的距离a。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "左侧+Q在P的场强向右，大小$E_L=kQ/a^2$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "右侧+Q在P的场强向左，大小$E_R=kQ/a^2$。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "取右为正，合场分量$E_x=kQ/a^2-kQ/a^2=0$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "矢量合场$\\vec E=0$，虽然每一项均非零。"
+            },
+            {
+              "title": "得到所求",
+              "body": "负试探电荷的合电场力$\\vec F=q\\vec E=0$；零矢量没有需要报告的向左或向右方向。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "把场源改成异号时两项方向改变，不能沿用同号中点抵消；距离或电量不相同也需重算。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "试探电荷变小不改这个原场；若它显著扰动两场源，原静电模型前提已不成立。\n原答案：中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。\n结果检查：kQ/a²与-kQ/a²的和为零。\nq乘零场仍是零力，不把零矢量附上方向。\n各单项场非零，局部合场抵消。"
+            }
+          ],
+          "transfer": "对称只是辨方向和等大的捷径；变化场源符号时必须重新画每项贡献。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0003/examples/0",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0003-mother",
+              "knowledge_id": "PHY-EM-0003",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E合 = 0；负试探电荷合电场力也0；单项场仍存在\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E合 = 0；负试探电荷合电场力也0；单项场仍存在",
+              "snapshot": {
+                "id": "PHY-EM-0003-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0003",
+                "type": "open",
+                "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+                "context": "",
+                "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0003-check",
+              "knowledge_id": "PHY-EM-0003",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：试探电荷变小不改这个原场；若它显著扰动两场源，原静电模型前提已不成立。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 电场强度的定义与叠加（分析与核对）",
+            "description": "【stage-analysis-1】母题 · 分析 单项场等大反向；E合 = kQ/a² − kQ/a² +Q +Q P a a E左 E右\n【stage-conclusion-1】母题 · 结论 E合 = 0；负试探电荷合电场力也0；单项场仍存在 +Q +Q P a a E左 E右",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0003-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em03-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 电场强度的定义与叠加",
+          "problem": "【原创训练题】某点场强向右$200\\,\\mathrm{N/C}$，放入$-3\\,\\mu\\mathrm C$电荷，电场力如何？",
+          "question_preview": "【原创训练题】某点场强向右$200\\,\\mathrm{N/C}$，放入$-3\\,\\mu\\mathrm C$电荷，电场力如何？",
+          "answer": "【答案与解析；作答后显示】大小$|q|E=6.0\\times10^{-4}\\,\\mathrm N$，方向向左。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：本训练给定场强向右200N/C，不继承同号中点合场为零。\n电荷-3μC处在给定点，原场不因试探电荷显著改变。\n取右为正，$E_x=+200\\,\\mathrm{N/C}$。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "试探电荷$q=-3\\times10^{-6}\\,\\mathrm C$，保留负号。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "用$F_x=qE_x$，负q使力与场强反向。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "代入$F_x=(-3\\times10^{-6})\\times200=-6.0\\times10^{-4}\\,\\mathrm N$。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "分量负号对应向左，不是负的力大小。"
+            },
+            {
+              "title": "得到所求",
+              "body": "力大小为$6.0\\times10^{-4}\\,\\mathrm N$，方向向左。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "单位C×N/C=N，场强仍是向右200N/C，没有因放入负电荷而反号。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "若试探电荷改为正同大小，大小不变方向向右；若电荷量减半，力大小减半而原场不变。\n原答案：【答案与解析；作答后显示】大小$|q|E=6.0\\times10^{-4}\\,\\mathrm N$，方向向左。\n结果检查：-3×10⁻⁶×200=-6.0×10⁻⁴N。\n负试探电荷受力反向。\nE的单位N/C与F的单位N不同。"
+            }
+          ],
+          "transfer": "将场强、带符号分量与力大小分别报告，避免重复取绝对值或重复反向。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0003/trainItems",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0003-practice",
+              "knowledge_id": "PHY-EM-0003",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】大小$|q|E=6.0\\times10^{-4}\\,\\mathrm N$，方向向左。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小6.0×10⁻⁴ N、向左；原场方向不变\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小6.0×10⁻⁴ N、向左；原场方向不变"
+            },
+            {
+              "question_id": "PHY-EM-0003-check",
+              "knowledge_id": "PHY-EM-0003",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/steps/7：若试探电荷改为正同大小，大小不变方向向右；若电荷量减半，力大小减半而原场不变。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 电场强度的定义与叠加（分析与核对）",
+            "description": "【stage-analysis-2】训练 · 分析 Fₓ = qEₓ；负q使受力反向 E = 200 N/C 向右 −3μC F 向左\n【stage-conclusion-2】训练 · 结论 力大小6.0×10⁻⁴ N、向左；原场方向不变 E = 200 N/C 向右 −3μC F 向左",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0003-practice",
+              "PHY-EM-0003-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em03-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+      "author_provenance": {
+        "head": "9fa0a0c1f4f6db8736356785bac5cea8107767d9",
+        "task": "physics-spring-electrostatics-five",
+        "source_preserved": true
+      },
+      "concept_review_question_ids": [
+        "PHY-EM-0003-check",
+        "PHY-EM-0003-practice"
+      ],
+      "concept_cross_question_exposures": [],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0003-check",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/2/body：场源不被扰动时$q$缩小，相应电场力同比缩小；两者比值由原场决定，不是$q$越小场强越大。定义式不能误当因果关系。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：以E=F/q断言q变化导致原场改变。"
+        },
+        {
+          "question_id": "PHY-EM-0003-practice",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：$\\vec F=q\\vec E$与$\\vec E=\\vec F/q$都带符号。正试探电荷受力与E同向，负电荷反向；大小关系用$F=|q|E$。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：方向由正试探电荷定义，负电荷受力反向。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0003-mother",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：求合场不需要先放入试探电荷；合场得到后再算$q\\vec E$，对负q翻转方向。若合场为零，正负任意小q的合电场力都零。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：局部场为零是矢量抵消，不是两侧各场不存在。",
+          "snapshot": {
+            "id": "PHY-EM-0003-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0003",
+            "type": "open",
+            "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+            "context": "",
+            "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+          }
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "diagram_same_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0003-check"
+        ],
+        [
+          "PHY-EM-0003-practice",
+          "PHY-EM-0003-check"
+        ]
+      ],
+      "example_cross_question_exposures": [
+        [],
+        []
+      ],
+      "cross_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0003-check",
+            "knowledge_id": "PHY-EM-0003",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：试探电荷变小不改这个原场；若它显著扰动两场源，原静电模型前提已不成立。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0003-practice",
+            "knowledge_id": "PHY-EM-0003",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】大小$|q|E=6.0\\times10^{-4}\\,\\mathrm N$，方向向左。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小6.0×10⁻⁴ N、向左；原场方向不变\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小6.0×10⁻⁴ N、向左；原场方向不变"
+          },
+          {
+            "question_id": "PHY-EM-0003-check",
+            "knowledge_id": "PHY-EM-0003",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/steps/7：若试探电荷改为正同大小，大小不变方向向右；若电荷量减半，力大小减半而原场不变。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0003-check",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/2/body：场源不被扰动时$q$缩小，相应电场力同比缩小；两者比值由原场决定，不是$q$越小场强越大。定义式不能误当因果关系。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：以E=F/q断言q变化导致原场改变。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：试探电荷变小不改这个原场；若它显著扰动两场源，原静电模型前提已不成立。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/steps/7：若试探电荷改为正同大小，大小不变方向向右；若电荷量减半，力大小减半而原场不变。"
+        },
+        {
+          "question_id": "PHY-EM-0003-practice",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/1/body：$\\vec F=q\\vec E$与$\\vec E=\\vec F/q$都带符号。正试探电荷受力与E同向，负电荷反向；大小关系用$F=|q|E$。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：方向由正试探电荷定义，负电荷受力反向。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】大小$|q|E=6.0\\times10^{-4}\\,\\mathrm N$，方向向左。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：力大小6.0×10⁻⁴ N、向左；原场方向不变\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：力大小6.0×10⁻⁴ N、向左；原场方向不变"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0003-mother",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：求合场不需要先放入试探电荷；合场得到后再算$q\\vec E$，对负q翻转方向。若合场为零，正负任意小q的合电场力都零。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/2：局部场为零是矢量抵消，不是两侧各场不存在。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E合 = 0；负试探电荷合电场力也0；单项场仍存在\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E合 = 0；负试探电荷合电场力也0；单项场仍存在",
+          "snapshot": {
+            "id": "PHY-EM-0003-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0003",
+            "type": "open",
+            "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+            "context": "",
+            "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0003-check",
+        "PHY-EM-0003-practice"
+      ]
+    },
+    "PHY-EM-0004": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0004",
+      "title": "电场线、等量电荷场与轨迹辨析",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-spring-electrostatics-five-20261006-v1",
+      "hook": "电场线是帮助表示电场的虚构曲线，切线方向给场强方向，疏密定性表示场强大小。它一般不等于带电粒子的实际运动轨迹。",
+      "reading_goal": "静电场线的定性规则与只受电场力的轨迹方向辨析。",
+      "prerequisites": [
+        "PHY-EM-0003"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/lesson.json",
+        "docs/collaboration/submissions/physics-spring-electrostatics-five/PHY-EM-0004/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "lines",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines",
+          "locator": "§5.6 Figures 5.27–5.30 and Drawing Electric Field Lines rules",
+          "supports": [
+            "场线切线与疏密的定性意义、正到负的方向；不把场线当轨迹。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        },
+        {
+          "id": "field",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+          "locator": "§5.4 Defining a Field, Superposition, Direction of the Field; equations 5.3–5.4",
+          "supports": [
+            "先由场源求矢量场强，再以带符号试探电荷求受力。"
+          ],
+          "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "场线是场的表示",
+          "body": "电场线是表示空间场方向的虚构曲线，不是粒子走过的道路。场线切线给E方向；静电场线从正或无穷远来，到负或无穷远去，不闭合。"
+        },
+        {
+          "title": "切线和曲率分工",
+          "body": "轨迹切线给瞬时速度方向。曲率描述法向加速度指向凹侧；加速度还可有切向分量，不能仅凭轨迹切线当作力或场方向。"
+        },
+        {
+          "title": "先确认全部受力",
+          "body": "只有电场力时$\\vec a=q\\vec E/m$。还有重力、约束力或磁力时，应先合力分析，不能把弯曲都归给电场。"
+        },
+        {
+          "title": "电荷符号影响力的方向",
+          "body": "知道E才可由弯曲所需的法向力与q符号比较。未知E方向时，仅一条弯曲轨迹不能唯一判断粒子正负；正电配某E与负电配反向E可产生相同加速度。"
+        },
+        {
+          "title": "疏密不能随手当数值",
+          "body": "疏密是定性约定，任意手绘线条数量不能直接当精确场强比。同一点非零E方向唯一，所以场线不相交；零场位置不能给零矢量强行定方向。"
+        },
+        {
+          "title": "同号与异号须重画方向",
+          "body": "等量同号电荷连线中点，各场相反。等量异号电荷连线中点，两项均由正指向负，不是抵消；不能只凭距离相等就说合场为零。"
+        },
+        {
+          "title": "异号中垂线的对称分量",
+          "body": "等量异号时，在中垂线上两源距离相等，垂直连线的分量相消，沿连线由正指负的分量相加。只画场线示意，不把任意形状当精确测量。"
+        },
+        {
+          "title": "怎样从轨迹判断场方向",
+          "body": "已知粒子为正、只受电场力、E竖直，轨迹有向上法向加速度时，只能选向上的竖直E与之相容。已知条件越少，推断越有限；不能由此得到E的精确大小。"
+        }
+      ],
+      "scope": [
+        "静电场线的定性规则与只受电场力的轨迹方向辨析。",
+        "原题向上弯曲指局部凹侧向上；示意轨迹不补入时间、曲率半径或场强数值。"
+      ],
+      "recap": [
+        "轨迹看速度切线与法向加速度，场线看E切线。",
+        "方向推断同时依赖电荷符号和全部受力。",
+        "等距给等大；是否相消还要看方向。"
+      ],
+      "pitfalls": [
+        "把向右速度直接判为向右场强。",
+        "忽略电荷符号或原题只受电场力的条件。",
+        "用等距代替矢量叠加，将异号中点也判为零。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电场线、等量电荷场与轨迹辨析",
+          "problem": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+          "question_preview": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+          "answer": "向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：原题“向上弯曲”表示局部凹侧向上，且正在从左向右经过该处。\n正电荷且只有电场力；电场竖直，但其向上或向下尚待判断。\n画局部向上凹轨迹，P处速度沿轨迹切线，具有向右分量。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "曲率使法向加速度指向轨迹凹侧，原题给其向上分量。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "仅受电场力，$\\vec a=q\\vec E/m$；不存在额外重力或约束力需要合成。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "电场竖直，所以加速度只能竖直；向下的加速度与已知向上法向分量不相容。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "由此选$a_y>0$，总电场力竖直向上。"
+            },
+            {
+              "title": "得到所求",
+              "body": "正电粒子$q>0$，电场力与E同向，故电场方向向上。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "向右切线描述速度而不是场方向；它来自粒子既有的水平运动，不代表横向电场。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "原题未给q/m、速度大小或曲率半径，不能求场强数值。若不知道E方向，仅轨迹不足以判断q正负。\n原答案：向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。\n结果检查：E竖直向上与正电荷向上法向加速度相容。\nv沿轨迹切线，不必平行E。\n未补入任何未给的场强数值或初速度大小。"
+            }
+          ],
+          "transfer": "去掉任一条件时重新评估能推到哪一步，特别是负电荷或还有重力时。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0004/examples/0",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0004-mother",
+              "knowledge_id": "PHY-EM-0004",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E竖直向上；轨迹切线给v，不能求E数值\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E竖直向上；轨迹切线给v，不能求E数值",
+              "snapshot": {
+                "id": "PHY-EM-0004-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0004",
+                "type": "open",
+                "prompt": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+                "context": "",
+                "answer": "向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0004-check",
+              "knowledge_id": "PHY-EM-0004",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：原题未给q/m、速度大小或曲率半径，不能求场强数值。若不知道E方向，仅轨迹不足以判断q正负。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 电场线、等量电荷场与轨迹辨析（分析与核对）",
+            "description": "【stage-analysis-1】母题 · 分析 凹侧给向上法向加速度；q>0时力与E同向 P / q>0 v 切线 E ↑ 法向分量向凹侧\n【stage-conclusion-1】母题 · 结论 E竖直向上；轨迹切线给v，不能求E数值 P / q>0 v 切线 E ↑ 法向分量向凹侧",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0004-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em04-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 电场线、等量电荷场与轨迹辨析",
+          "problem": "【原创训练题】等量异号点电荷连线中点，场强为零吗？",
+          "question_preview": "【原创训练题】等量异号点电荷连线中点，场强为零吗？",
+          "answer": "【答案与解析；作答后显示】不为零。两场方向都由正电荷指向负电荷，大小相加；若距各电荷$a$，合场强为$2kQ/a^2$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：两点电荷等量异号且固定，取左+Q、右-Q只是示意坐标。\n求连线中点的场，不沿用母题粒子运动条件。\n标中点P到两点电荷距离均为a，正电荷在左，负电荷在右。"
+            },
+            {
+              "title": "选择对象与方向",
+              "body": "左+Q的场在P背离正电荷，即向右，大小$kQ/a^2$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "右-Q的场在P指向负电荷，仍向右，大小$kQ/a^2$。"
+            },
+            {
+              "title": "列式与推导",
+              "body": "两项等大同向，矢量相加而非相减。"
+            },
+            {
+              "title": "处理符号与状态",
+              "body": "合场大小$E=2kQ/a^2$，方向由正电荷指向负电荷。"
+            },
+            {
+              "title": "得到所求",
+              "body": "所以场强不为零；两电量代数和零不等于中点矢量场零。"
+            },
+            {
+              "title": "解释物理意义",
+              "body": "换成两个+Q时，右源的贡献反向，才是等大相消；场源符号不能丢掉。"
+            },
+            {
+              "title": "核对与迁移",
+              "body": "此结论只给中点场。等量异号中垂线上场也由正指负，但场强随位置变化，不能处处写中点大小。\n原答案：【答案与解析；作答后显示】不为零。两场方向都由正电荷指向负电荷，大小相加；若距各电荷$a$，合场强为$2kQ/a^2$。\n结果检查：两个kQ/a²同向相加。\n方向由正指负，单位N/C。\n合场非零不与代数总电荷零矛盾。"
+            }
+          ],
+          "transfer": "两电荷等距只决定贡献大小相等，方向须逐一判，不能由总电荷零猜合场零。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-EM-0004/trainItems",
+          "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0003-mother",
+              "knowledge_id": "PHY-EM-0003",
+              "scope": "partial-answer",
+              "detail": "[partial-answer] 只说明同号中点场抵消，不给负试探电荷受力结论。\n/examples/1/steps/6：换成两个+Q时，右源的贡献反向，才是等大相消；场源符号不能丢掉。",
+              "snapshot": {
+                "id": "PHY-EM-0003-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0003",
+                "type": "open",
+                "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+                "context": "",
+                "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0004-practice",
+              "knowledge_id": "PHY-EM-0004",
+              "scope": "core-answer",
+              "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不为零。两场方向都由正电荷指向负电荷，大小相加；若距各电荷$a$，合场强为$2kQ/a^2$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E合 = 2kQ/a²，非零；方向由正指负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E合 = 2kQ/a²，非零；方向由正指负"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 电场线、等量电荷场与轨迹辨析（分析与核对）",
+            "description": "【stage-analysis-2】训练 · 分析 两项都由正指负，等大同向相加 +Q −Q P a a E+ E−\n【stage-conclusion-2】训练 · 结论 E合 = 2kQ/a²，非零；方向由正指负 +Q −Q P a a E+ E−",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-EM-0004-practice",
+              "PHY-EM-0005-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em04-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-spring-electrostatics-five-v1",
+      "author_provenance": {
+        "head": "9fa0a0c1f4f6db8736356785bac5cea8107767d9",
+        "task": "physics-spring-electrostatics-five",
+        "source_preserved": true
+      },
+      "concept_review_question_ids": [
+        "PHY-EM-0004-check",
+        "PHY-EM-0004-practice",
+        "PHY-EM-0005-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0005-practice",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 概念区已说明等量异号中垂线合场不为零这一答案片段，但未给零电势结论，不能当作整题核心答案。\n/concepts/6/body：等量异号时，在中垂线上两源距离相等，垂直连线的分量相消，沿连线由正指负的分量相加。只画场线示意，不把任意形状当精确测量。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0004-check",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/3/body：知道E才可由弯曲所需的法向力与q符号比较。未知E方向时，仅一条弯曲轨迹不能唯一判断粒子正负；正电配某E与负电配反向E可产生相同加速度。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：方向推断同时依赖电荷符号和全部受力。"
+        },
+        {
+          "question_id": "PHY-EM-0004-practice",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：等量同号电荷连线中点，各场相反。等量异号电荷连线中点，两项均由正指向负，不是抵消；不能只凭距离相等就说合场为零。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：用等距代替矢量叠加，将异号中点也判为零。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0004-mother",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/7/body：已知粒子为正、只受电场力、E竖直，轨迹有向上法向加速度时，只能选向上的竖直E与之相容。已知条件越少，推断越有限；不能由此得到E的精确大小。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：把向右速度直接判为向右场强。",
+          "snapshot": {
+            "id": "PHY-EM-0004-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0004",
+            "type": "open",
+            "prompt": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+            "context": "",
+            "answer": "向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0003-mother",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：等量同号电荷连线中点，各场相反。等量异号电荷连线中点，两项均由正指向负，不是抵消；不能只凭距离相等就说合场为零。",
+          "snapshot": {
+            "id": "PHY-EM-0003-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0003",
+            "type": "open",
+            "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+            "context": "",
+            "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+          }
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "diagram_same_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0004-check"
+        ],
+        [
+          "PHY-EM-0004-practice",
+          "PHY-EM-0005-practice"
+        ]
+      ],
+      "example_cross_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-EM-0005-practice",
+            "knowledge_id": "PHY-EM-0005",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 只涉及合场非零这一部分，不给电势结论，不能当作整题核心答案。\n/examples/1/steps/4：合场大小$E=2kQ/a^2$，方向由正电荷指向负电荷。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0005-practice",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 只涉及合场非零这一部分，不给电势结论，不能当作整题核心答案。\n/examples/1/steps/4：合场大小$E=2kQ/a^2$，方向由正电荷指向负电荷。\n[partial-answer] 概念区已说明等量异号中垂线合场不为零这一答案片段，但未给零电势结论，不能当作整题核心答案。\n/concepts/6/body：等量异号时，在中垂线上两源距离相等，垂直连线的分量相消，沿连线由正指负的分量相加。只画场线示意，不把任意形状当精确测量。"
+        }
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0004-check",
+            "knowledge_id": "PHY-EM-0004",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：原题未给q/m、速度大小或曲率半径，不能求场强数值。若不知道E方向，仅轨迹不足以判断q正负。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0004-practice",
+            "knowledge_id": "PHY-EM-0004",
+            "scope": "core-answer",
+            "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不为零。两场方向都由正电荷指向负电荷，大小相加；若距各电荷$a$，合场强为$2kQ/a^2$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E合 = 2kQ/a²，非零；方向由正指负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E合 = 2kQ/a²，非零；方向由正指负"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0004-check",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/3/body：知道E才可由弯曲所需的法向力与q符号比较。未知E方向时，仅一条弯曲轨迹不能唯一判断粒子正负；正电配某E与负电配反向E可产生相同加速度。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/recap/1：方向推断同时依赖电荷符号和全部受力。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/steps/7：原题未给q/m、速度大小或曲率半径，不能求场强数值。若不知道E方向，仅轨迹不足以判断q正负。"
+        },
+        {
+          "question_id": "PHY-EM-0004-practice",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：等量同号电荷连线中点，各场相反。等量异号电荷连线中点，两项均由正指向负，不是抵消；不能只凭距离相等就说合场为零。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/2：用等距代替矢量叠加，将异号中点也判为零。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/1/answer：【答案与解析；作答后显示】不为零。两场方向都由正电荷指向负电荷，大小相加；若距各电荷$a$，合场强为$2kQ/a^2$。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E合 = 2kQ/a²，非零；方向由正指负\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E合 = 2kQ/a²，非零；方向由正指负"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0004-mother",
+          "knowledge_id": "PHY-EM-0004",
+          "scope": "core-answer",
+          "detail": "[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/7/body：已知粒子为正、只受电场力、E竖直，轨迹有向上法向加速度时，只能选向上的竖直E与之相容。已知条件越少，推断越有限；不能由此得到E的精确大小。\n[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/pitfalls/0：把向右速度直接判为向右场强。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/examples/0/answer：向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\nsvg:text：E竖直向上；轨迹切线给v，不能求E数值\n[core-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/diagram/fallback：E竖直向上；轨迹切线给v，不能求E数值",
+          "snapshot": {
+            "id": "PHY-EM-0004-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0004",
+            "type": "open",
+            "prompt": "【原创母题】正电粒子只受电场力，沿弯曲轨迹从左向右运动。某点轨迹向上弯曲且电场线竖直。能判断场强方向吗？",
+            "context": "",
+            "answer": "向上弯曲表明加速度有向上法向分量；已知电场竖直、粒子带正电，电场力与场强同向，因此场强向上。轨迹的切线是速度方向，不可把速度向右当作场强向右。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0003-mother",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 此区域显示该题的直接关键结论或计算，属于参考接触，不是独立作答。\n/concepts/5/body：等量同号电荷连线中点，各场相反。等量异号电荷连线中点，两项均由正指向负，不是抵消；不能只凭距离相等就说合场为零。\n[partial-answer] 只说明同号中点场抵消，不给负试探电荷受力结论。\n/examples/1/steps/6：换成两个+Q时，右源的贡献反向，才是等大相消；场源符号不能丢掉。",
+          "snapshot": {
+            "id": "PHY-EM-0003-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0003",
+            "type": "open",
+            "prompt": "【原创母题】两个等量正点电荷$+Q$相距$2a$，求中点场强，并判断若放一个负试探电荷会受何种合电场力。",
+            "context": "",
+            "answer": "中点距两电荷均为$a$，各自场强大小$kQ/a^2$、方向沿连线相反，合场强为零。负试探电荷的合电场力$q\\vec E$也为零；这不说明两侧电场分别不存在。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0004-check",
+        "PHY-EM-0004-practice",
+        "PHY-EM-0005-practice"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "momentum",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+      "locator": "§9.3 Law of Conservation of Momentum and The Meaning of System; equations 9.10–9.16",
+      "supports": [
+        "无水平外力的整体系统与内部作用力抵消；速度和加速度条件不同。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "energy",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "locator": "§8.3 equations 8.12–8.13 and conservation-of-energy problem-solving strategy",
+      "supports": [
+        "选择完整系统；无非保守功时动能与势能总和守恒。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "charge",
+      "url": "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge",
+      "locator": "§18.1 Charge Carried by Electrons and Protons; Separation of Charge in Atoms; equation 18.1",
+      "supports": [
+        "电子负电、普通起电转移与代数电荷守恒。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "induction",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction",
+      "locator": "§5.2 Charging by Induction; Figures 5.10–5.12 and grounding discussion",
+      "supports": [
+        "感应／极化与导体中电子重新分布；中性物可被吸引。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "coulomb",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+      "locator": "§5.3 Coulomb force and Multiple Source Charges; equation 5.2",
+      "supports": [
+        "静电点电荷模型、力大小和符号方向、矢量叠加。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "field",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "locator": "§5.4 Defining a Field, Superposition, Direction of the Field; equations 5.3–5.4",
+      "supports": [
+        "先由场源求矢量场强，再以带符号试探电荷求受力。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    },
+    {
+      "id": "lines",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines",
+      "locator": "§5.6 Figures 5.27–5.30 and Drawing Electric Field Lines rules",
+      "supports": [
+        "场线切线与疏密的定性意义、正到负的方向；不把场线当轨迹。"
+      ],
+      "limits": "只支持所列物理原理；本库题解、数值及新示意图为本批推导，不是转载教材例题，不证明中国各省考试范围、教师审定或全部内容科学正确性。",
+      "read": true
+    }
+  ]
+}

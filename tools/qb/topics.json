@@ -1,0 +1,1419 @@
+{
+ "meta": {
+  "version": "QB-TOPIC v1.0",
+  "builtAt": "2026-09-15",
+  "total_knowledge": 244,
+  "topic_codes": [
+   "ACT",
+   "ADJA",
+   "AGRE",
+   "APFNC",
+   "ARTP",
+   "ATT",
+   "ATTI",
+   "ATTR",
+   "CLAU",
+   "COLL",
+   "COLLO",
+   "CONF",
+   "CONJ",
+   "DERIV",
+   "DET",
+   "EMO",
+   "EMOT",
+   "FMT",
+   "FULL",
+   "GER",
+   "IMIT",
+   "INF",
+   "INFER",
+   "LANG",
+   "LETT",
+   "LEXREP",
+   "LIMIT",
+   "LOGC",
+   "LOGIC",
+   "LSCENE",
+   "MAIN",
+   "METHOD",
+   "MIND",
+   "MOCK",
+   "MODAL",
+   "MONO",
+   "NFIN",
+   "NONFIN",
+   "NUM",
+   "ORDER",
+   "PART",
+   "PATTERN",
+   "PHON",
+   "PLOT",
+   "POLY",
+   "PRON",
+   "PRONC",
+   "RSRC",
+   "RWVOC",
+   "SCENE",
+   "SENT",
+   "SEVEN",
+   "SPEC",
+   "SPEED",
+   "STR3",
+   "STRUC",
+   "TENSE",
+   "TENSEV",
+   "TIME",
+   "TITLE",
+   "TOPIC",
+   "TRAP",
+   "UPG",
+   "VOICE",
+   "WCHNK",
+   "WFORM",
+   "WGUESS"
+  ],
+  "fallback_count": 0
+ },
+ "skill_to_topic": {
+  "A1.1.1": "POLY",
+  "A1.1.2": "POLY",
+  "A1.2.1": "CONF",
+  "A1.2.2": "CONF",
+  "A1.3.1": "COLL",
+  "A1.3.2": "COLL",
+  "A1.4.1": "DERIV",
+  "A1.4.2": "DERIV",
+  "A2.1.1": "RWVOC",
+  "A3.1.1": "WCHNK",
+  "A3.2.1": "APFNC",
+  "A4.1.1": "LSCENE",
+  "B1.1.1": "SENT",
+  "B1.1.2": "SENT",
+  "B1.2.1": "CLAU",
+  "B1.2.2": "CLAU",
+  "B1.2.3": "CLAU",
+  "B1.3.1": "CONJ",
+  "B2.1.1": "TENSE",
+  "B2.1.2": "TENSE",
+  "B2.2.1": "VOICE",
+  "B2.3.1": "AGRE",
+  "B2.4.1": "MODAL",
+  "B3.1.1": "INF",
+  "B3.2.1": "GER",
+  "B3.3.1": "PART",
+  "B3.4.1": "NFIN",
+  "B3.4.2": "NFIN",
+  "B4.1.1": "ARTP",
+  "B4.2.1": "PRON",
+  "B4.3.1": "ADJA",
+  "B4.4.1": "SPEC",
+  "C1.1.1": "DET",
+  "C1.1.2": "DET",
+  "C1.2.1": "TRAP",
+  "C2.1.1": "INFER",
+  "C2.1.2": "INFER",
+  "C3.1.1": "MAIN",
+  "C3.2.1": "TITLE",
+  "C4.1.1": "WGUESS",
+  "C5.1.1": "ATT",
+  "C6.1.1": "SEVEN",
+  "C6.1.2": "SEVEN",
+  "C7.1.1": "SPEED",
+  "C7.1.2": "STRUC",
+  "D1.1.1": "LEXREP",
+  "D1.2.1": "LOGIC",
+  "D1.3.1": "EMOT",
+  "D1.4.1": "COLLO",
+  "D2.1.1": "METHOD",
+  "D2.2.1": "ATTR",
+  "E1.1.1": "TENSEV",
+  "E1.2.1": "NONFIN",
+  "E1.3.1": "WFORM",
+  "E2.1.1": "ARTP",
+  "E2.2.1": "PRONC",
+  "E2.3.1": "LOGC",
+  "F1.1.1": "STR3",
+  "F1.2.1": "FMT",
+  "F1.3.1": "UPG",
+  "F1.4.1": "LETT",
+  "F2.1.1": "RSRC",
+  "F2.2.1": "PLOT",
+  "F2.3.1": "ACT",
+  "F2.4.1": "EMO",
+  "F2.5.1": "LANG",
+  "F2.6.1": "IMIT",
+  "G1.1.1": "NUM",
+  "G1.2.1": "SCENE",
+  "G1.3.1": "ATTI",
+  "G1.4.1": "TOPIC",
+  "G1.5.1": "MONO",
+  "G2.1.1": "PHON",
+  "H1.1.1": "TIME",
+  "H1.2.1": "ORDER",
+  "H2.1.1": "MIND",
+  "I1.1.1": "LIMIT",
+  "I2.1.1": "FULL",
+  "I3.1.1": "PATTERN",
+  "I3.2.1": "MOCK"
+ },
+ "module_default": {
+  "A": {
+   "domain": "VOC",
+   "topic": "GEN"
+  },
+  "B": {
+   "domain": "GRAM",
+   "topic": "GEN"
+  },
+  "C": {
+   "domain": "READ",
+   "topic": "GEN"
+  },
+  "D": {
+   "domain": "CLOZE",
+   "topic": "GEN"
+  },
+  "E": {
+   "domain": "FILL",
+   "topic": "GEN"
+  },
+  "F": {
+   "domain": "WRITE",
+   "topic": "GEN"
+  },
+  "G": {
+   "domain": "LISTEN",
+   "topic": "GEN"
+  },
+  "H": {
+   "domain": "STRAT",
+   "topic": "GEN"
+  },
+  "I": {
+   "domain": "COMP",
+   "topic": "GEN"
+  }
+ },
+ "knowledge_to_topic": {
+  "GRAM-0001": {
+   "domain": "GRAM",
+   "topic": "SENT",
+   "question_prefix": "Q-GRAM-SENT-"
+  },
+  "GRAM-0002": {
+   "domain": "GRAM",
+   "topic": "SENT",
+   "question_prefix": "Q-GRAM-SENT-"
+  },
+  "GRAM-0003": {
+   "domain": "GRAM",
+   "topic": "CONJ",
+   "question_prefix": "Q-GRAM-CONJ-"
+  },
+  "GRAM-0004": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0005": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0006": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0007": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0008": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0009": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0010": {
+   "domain": "GRAM",
+   "topic": "TENSE",
+   "question_prefix": "Q-GRAM-TENSE-"
+  },
+  "GRAM-0011": {
+   "domain": "GRAM",
+   "topic": "VOICE",
+   "question_prefix": "Q-GRAM-VOICE-"
+  },
+  "GRAM-0012": {
+   "domain": "GRAM",
+   "topic": "VOICE",
+   "question_prefix": "Q-GRAM-VOICE-"
+  },
+  "GRAM-0013": {
+   "domain": "GRAM",
+   "topic": "AGRE",
+   "question_prefix": "Q-GRAM-AGRE-"
+  },
+  "GRAM-0017": {
+   "domain": "GRAM",
+   "topic": "SENT",
+   "question_prefix": "Q-GRAM-SENT-"
+  },
+  "GRAM-0016": {
+   "domain": "GRAM",
+   "topic": "SENT",
+   "question_prefix": "Q-GRAM-SENT-"
+  },
+  "GRAM-0014": {
+   "domain": "GRAM",
+   "topic": "MODAL",
+   "question_prefix": "Q-GRAM-MODAL-"
+  },
+  "GRAM-0015": {
+   "domain": "GRAM",
+   "topic": "MODAL",
+   "question_prefix": "Q-GRAM-MODAL-"
+  },
+  "GRAM-0101": {
+   "domain": "GRAM",
+   "topic": "NFIN",
+   "question_prefix": "Q-GRAM-NFIN-"
+  },
+  "GRAM-0102": {
+   "domain": "GRAM",
+   "topic": "INF",
+   "question_prefix": "Q-GRAM-INF-"
+  },
+  "GRAM-0103": {
+   "domain": "GRAM",
+   "topic": "INF",
+   "question_prefix": "Q-GRAM-INF-"
+  },
+  "GRAM-0104": {
+   "domain": "GRAM",
+   "topic": "INF",
+   "question_prefix": "Q-GRAM-INF-"
+  },
+  "GRAM-0105": {
+   "domain": "GRAM",
+   "topic": "INF",
+   "question_prefix": "Q-GRAM-INF-"
+  },
+  "GRAM-0106": {
+   "domain": "GRAM",
+   "topic": "GER",
+   "question_prefix": "Q-GRAM-GER-"
+  },
+  "GRAM-0107": {
+   "domain": "GRAM",
+   "topic": "GER",
+   "question_prefix": "Q-GRAM-GER-"
+  },
+  "GRAM-0108": {
+   "domain": "GRAM",
+   "topic": "PART",
+   "question_prefix": "Q-GRAM-PART-"
+  },
+  "GRAM-0109": {
+   "domain": "GRAM",
+   "topic": "PART",
+   "question_prefix": "Q-GRAM-PART-"
+  },
+  "GRAM-0110": {
+   "domain": "GRAM",
+   "topic": "PART",
+   "question_prefix": "Q-GRAM-PART-"
+  },
+  "GRAM-0111": {
+   "domain": "GRAM",
+   "topic": "PART",
+   "question_prefix": "Q-GRAM-PART-"
+  },
+  "GRAM-0112": {
+   "domain": "GRAM",
+   "topic": "NFIN",
+   "question_prefix": "Q-GRAM-NFIN-"
+  },
+  "GRAM-0113": {
+   "domain": "GRAM",
+   "topic": "NFIN",
+   "question_prefix": "Q-GRAM-NFIN-"
+  },
+  "GRAM-0114": {
+   "domain": "GRAM",
+   "topic": "GER",
+   "question_prefix": "Q-GRAM-GER-"
+  },
+  "GRAM-0201": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0202": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0203": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0204": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0205": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0206": {
+   "domain": "GRAM",
+   "topic": "CLAU",
+   "question_prefix": "Q-GRAM-CLAU-"
+  },
+  "GRAM-0301": {
+   "domain": "GRAM",
+   "topic": "ARTP",
+   "question_prefix": "Q-GRAM-ARTP-"
+  },
+  "GRAM-0302": {
+   "domain": "GRAM",
+   "topic": "PRON",
+   "question_prefix": "Q-GRAM-PRON-"
+  },
+  "GRAM-0303": {
+   "domain": "GRAM",
+   "topic": "ADJA",
+   "question_prefix": "Q-GRAM-ADJA-"
+  },
+  "GRAM-0401": {
+   "domain": "GRAM",
+   "topic": "SPEC",
+   "question_prefix": "Q-GRAM-SPEC-"
+  },
+  "GRAM-0402": {
+   "domain": "GRAM",
+   "topic": "SPEC",
+   "question_prefix": "Q-GRAM-SPEC-"
+  },
+  "GRAM-0403": {
+   "domain": "GRAM",
+   "topic": "SPEC",
+   "question_prefix": "Q-GRAM-SPEC-"
+  },
+  "FILL-0001": {
+   "domain": "FILL",
+   "topic": "TENSEV",
+   "question_prefix": "Q-FILL-TENSEV-"
+  },
+  "FILL-0002": {
+   "domain": "FILL",
+   "topic": "TENSEV",
+   "question_prefix": "Q-FILL-TENSEV-"
+  },
+  "FILL-0003": {
+   "domain": "FILL",
+   "topic": "TENSEV",
+   "question_prefix": "Q-FILL-TENSEV-"
+  },
+  "FILL-0004": {
+   "domain": "FILL",
+   "topic": "NONFIN",
+   "question_prefix": "Q-FILL-NONFIN-"
+  },
+  "FILL-0005": {
+   "domain": "FILL",
+   "topic": "WFORM",
+   "question_prefix": "Q-FILL-WFORM-"
+  },
+  "FILL-0006": {
+   "domain": "FILL",
+   "topic": "WFORM",
+   "question_prefix": "Q-FILL-WFORM-"
+  },
+  "FILL-0007": {
+   "domain": "FILL",
+   "topic": "WFORM",
+   "question_prefix": "Q-FILL-WFORM-"
+  },
+  "FILL-0008": {
+   "domain": "FILL",
+   "topic": "ARTP",
+   "question_prefix": "Q-FILL-ARTP-"
+  },
+  "FILL-0009": {
+   "domain": "FILL",
+   "topic": "ARTP",
+   "question_prefix": "Q-FILL-ARTP-"
+  },
+  "FILL-0010": {
+   "domain": "FILL",
+   "topic": "PRONC",
+   "question_prefix": "Q-FILL-PRONC-"
+  },
+  "FILL-0011": {
+   "domain": "FILL",
+   "topic": "PRONC",
+   "question_prefix": "Q-FILL-PRONC-"
+  },
+  "FILL-0012": {
+   "domain": "FILL",
+   "topic": "LOGC",
+   "question_prefix": "Q-FILL-LOGC-"
+  },
+  "FILL-0013": {
+   "domain": "FILL",
+   "topic": "TENSEV",
+   "question_prefix": "Q-FILL-TENSEV-"
+  },
+  "FILL-0014": {
+   "domain": "FILL",
+   "topic": "TENSEV",
+   "question_prefix": "Q-FILL-TENSEV-"
+  },
+  "CLOZE-0001": {
+   "domain": "CLOZE",
+   "topic": "METHOD",
+   "question_prefix": "Q-CLOZE-METHOD-"
+  },
+  "CLOZE-0002": {
+   "domain": "CLOZE",
+   "topic": "LEXREP",
+   "question_prefix": "Q-CLOZE-LEXREP-"
+  },
+  "CLOZE-0003": {
+   "domain": "CLOZE",
+   "topic": "LEXREP",
+   "question_prefix": "Q-CLOZE-LEXREP-"
+  },
+  "CLOZE-0004": {
+   "domain": "CLOZE",
+   "topic": "LOGIC",
+   "question_prefix": "Q-CLOZE-LOGIC-"
+  },
+  "CLOZE-0005": {
+   "domain": "CLOZE",
+   "topic": "LOGIC",
+   "question_prefix": "Q-CLOZE-LOGIC-"
+  },
+  "CLOZE-0006": {
+   "domain": "CLOZE",
+   "topic": "LOGIC",
+   "question_prefix": "Q-CLOZE-LOGIC-"
+  },
+  "CLOZE-0007": {
+   "domain": "CLOZE",
+   "topic": "EMOT",
+   "question_prefix": "Q-CLOZE-EMOT-"
+  },
+  "CLOZE-0008": {
+   "domain": "CLOZE",
+   "topic": "LOGIC",
+   "question_prefix": "Q-CLOZE-LOGIC-"
+  },
+  "CLOZE-0009": {
+   "domain": "CLOZE",
+   "topic": "COLLO",
+   "question_prefix": "Q-CLOZE-COLLO-"
+  },
+  "CLOZE-0010": {
+   "domain": "CLOZE",
+   "topic": "ATTR",
+   "question_prefix": "Q-CLOZE-ATTR-"
+  },
+  "READ-0001": {
+   "domain": "READ",
+   "topic": "DET",
+   "question_prefix": "Q-READ-DET-"
+  },
+  "READ-0002": {
+   "domain": "READ",
+   "topic": "DET",
+   "question_prefix": "Q-READ-DET-"
+  },
+  "READ-0003": {
+   "domain": "READ",
+   "topic": "DET",
+   "question_prefix": "Q-READ-DET-"
+  },
+  "READ-0004": {
+   "domain": "READ",
+   "topic": "STRUC",
+   "question_prefix": "Q-READ-STRUC-"
+  },
+  "READ-0005": {
+   "domain": "READ",
+   "topic": "MAIN",
+   "question_prefix": "Q-READ-MAIN-"
+  },
+  "READ-0006": {
+   "domain": "READ",
+   "topic": "MAIN",
+   "question_prefix": "Q-READ-MAIN-"
+  },
+  "READ-0007": {
+   "domain": "READ",
+   "topic": "TITLE",
+   "question_prefix": "Q-READ-TITLE-"
+  },
+  "READ-0008": {
+   "domain": "READ",
+   "topic": "WGUESS",
+   "question_prefix": "Q-READ-WGUESS-"
+  },
+  "READ-0009": {
+   "domain": "READ",
+   "topic": "TRAP",
+   "question_prefix": "Q-READ-TRAP-"
+  },
+  "READ-0010": {
+   "domain": "READ",
+   "topic": "TRAP",
+   "question_prefix": "Q-READ-TRAP-"
+  },
+  "READ-0011": {
+   "domain": "READ",
+   "topic": "TRAP",
+   "question_prefix": "Q-READ-TRAP-"
+  },
+  "READ-0012": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0013": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0014": {
+   "domain": "READ",
+   "topic": "ATT",
+   "question_prefix": "Q-READ-ATT-"
+  },
+  "READ-0015": {
+   "domain": "READ",
+   "topic": "MAIN",
+   "question_prefix": "Q-READ-MAIN-"
+  },
+  "READ-0016": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0017": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0018": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0019": {
+   "domain": "READ",
+   "topic": "INFER",
+   "question_prefix": "Q-READ-INFER-"
+  },
+  "READ-0020": {
+   "domain": "READ",
+   "topic": "SEVEN",
+   "question_prefix": "Q-READ-SEVEN-"
+  },
+  "READ-0021": {
+   "domain": "READ",
+   "topic": "SEVEN",
+   "question_prefix": "Q-READ-SEVEN-"
+  },
+  "READ-0022": {
+   "domain": "READ",
+   "topic": "SPEED",
+   "question_prefix": "Q-READ-SPEED-"
+  },
+  "WRITE-0001": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0002": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0003": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0004": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0005": {
+   "domain": "WRITE",
+   "topic": "FMT",
+   "question_prefix": "Q-WRITE-FMT-"
+  },
+  "WRITE-0006": {
+   "domain": "WRITE",
+   "topic": "FMT",
+   "question_prefix": "Q-WRITE-FMT-"
+  },
+  "WRITE-0007": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0008": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0009": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0010": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0011": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0012": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0013": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0014": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0015": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0016": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0017": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0018": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0019": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0020": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0021": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0022": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0023": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0024": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0025": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0026": {
+   "domain": "WRITE",
+   "topic": "STR3",
+   "question_prefix": "Q-WRITE-STR3-"
+  },
+  "WRITE-0027": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "WRITE-0028": {
+   "domain": "WRITE",
+   "topic": "RSRC",
+   "question_prefix": "Q-WRITE-RSRC-"
+  },
+  "WRITE-0029": {
+   "domain": "WRITE",
+   "topic": "PLOT",
+   "question_prefix": "Q-WRITE-PLOT-"
+  },
+  "WRITE-0030": {
+   "domain": "WRITE",
+   "topic": "ACT",
+   "question_prefix": "Q-WRITE-ACT-"
+  },
+  "WRITE-0031": {
+   "domain": "WRITE",
+   "topic": "EMO",
+   "question_prefix": "Q-WRITE-EMO-"
+  },
+  "WRITE-0032": {
+   "domain": "WRITE",
+   "topic": "LANG",
+   "question_prefix": "Q-WRITE-LANG-"
+  },
+  "WRITE-0033": {
+   "domain": "WRITE",
+   "topic": "IMIT",
+   "question_prefix": "Q-WRITE-IMIT-"
+  },
+  "WRITE-0034": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "VOC-0001": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0002": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0003": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0004": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0005": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0006": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0007": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0008": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0009": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0010": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0011": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0012": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0013": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0014": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0015": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0016": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0017": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0018": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0019": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0020": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0021": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0022": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0023": {
+   "domain": "VOC",
+   "topic": "DERIV",
+   "question_prefix": "Q-VOC-DERIV-"
+  },
+  "VOC-0024": {
+   "domain": "VOC",
+   "topic": "DERIV",
+   "question_prefix": "Q-VOC-DERIV-"
+  },
+  "VOC-0025": {
+   "domain": "VOC",
+   "topic": "WCHNK",
+   "question_prefix": "Q-VOC-WCHNK-"
+  },
+  "VOC-0026": {
+   "domain": "VOC",
+   "topic": "APFNC",
+   "question_prefix": "Q-VOC-APFNC-"
+  },
+  "VOC-0027": {
+   "domain": "VOC",
+   "topic": "LSCENE",
+   "question_prefix": "Q-VOC-LSCENE-"
+  },
+  "VOC-0028": {
+   "domain": "VOC",
+   "topic": "RWVOC",
+   "question_prefix": "Q-VOC-RWVOC-"
+  },
+  "VOC-0029": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "LISTEN-0001": {
+   "domain": "LISTEN",
+   "topic": "MONO",
+   "question_prefix": "Q-LISTEN-MONO-"
+  },
+  "LISTEN-0002": {
+   "domain": "LISTEN",
+   "topic": "NUM",
+   "question_prefix": "Q-LISTEN-NUM-"
+  },
+  "LISTEN-0003": {
+   "domain": "LISTEN",
+   "topic": "SCENE",
+   "question_prefix": "Q-LISTEN-SCENE-"
+  },
+  "LISTEN-0004": {
+   "domain": "LISTEN",
+   "topic": "SCENE",
+   "question_prefix": "Q-LISTEN-SCENE-"
+  },
+  "LISTEN-0005": {
+   "domain": "LISTEN",
+   "topic": "ATTI",
+   "question_prefix": "Q-LISTEN-ATTI-"
+  },
+  "LISTEN-0006": {
+   "domain": "LISTEN",
+   "topic": "ATTI",
+   "question_prefix": "Q-LISTEN-ATTI-"
+  },
+  "LISTEN-0007": {
+   "domain": "LISTEN",
+   "topic": "PHON",
+   "question_prefix": "Q-LISTEN-PHON-"
+  },
+  "LISTEN-0008": {
+   "domain": "LISTEN",
+   "topic": "MONO",
+   "question_prefix": "Q-LISTEN-MONO-"
+  },
+  "LISTEN-0009": {
+   "domain": "LISTEN",
+   "topic": "TOPIC",
+   "question_prefix": "Q-LISTEN-TOPIC-"
+  },
+  "LISTEN-0010": {
+   "domain": "LISTEN",
+   "topic": "PHON",
+   "question_prefix": "Q-LISTEN-PHON-"
+  },
+  "STRAT-0001": {
+   "domain": "STRAT",
+   "topic": "TIME",
+   "question_prefix": "Q-STRAT-TIME-"
+  },
+  "STRAT-0002": {
+   "domain": "STRAT",
+   "topic": "ORDER",
+   "question_prefix": "Q-STRAT-ORDER-"
+  },
+  "STRAT-0003": {
+   "domain": "STRAT",
+   "topic": "ORDER",
+   "question_prefix": "Q-STRAT-ORDER-"
+  },
+  "STRAT-0004": {
+   "domain": "STRAT",
+   "topic": "TIME",
+   "question_prefix": "Q-STRAT-TIME-"
+  },
+  "STRAT-0005": {
+   "domain": "STRAT",
+   "topic": "MIND",
+   "question_prefix": "Q-STRAT-MIND-"
+  },
+  "STRAT-0006": {
+   "domain": "STRAT",
+   "topic": "MIND",
+   "question_prefix": "Q-STRAT-MIND-"
+  },
+  "COMP-0001": {
+   "domain": "COMP",
+   "topic": "LIMIT",
+   "question_prefix": "Q-COMP-LIMIT-"
+  },
+  "COMP-0002": {
+   "domain": "COMP",
+   "topic": "FULL",
+   "question_prefix": "Q-COMP-FULL-"
+  },
+  "COMP-0003": {
+   "domain": "COMP",
+   "topic": "PATTERN",
+   "question_prefix": "Q-COMP-PATTERN-"
+  },
+  "COMP-0004": {
+   "domain": "COMP",
+   "topic": "MOCK",
+   "question_prefix": "Q-COMP-MOCK-"
+  },
+  "GRAM-0304": {
+   "domain": "GRAM",
+   "topic": "ARTP",
+   "question_prefix": "Q-GRAM-ARTP-"
+  },
+  "GRAM-0501": {
+   "domain": "GRAM",
+   "topic": "WFORM",
+   "question_prefix": "Q-GRAM-WFORM-"
+  },
+  "READ-0023": {
+   "domain": "READ",
+   "topic": "SEVEN",
+   "question_prefix": "Q-READ-SEVEN-"
+  },
+  "WRITE-0035": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0036": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0037": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0038": {
+   "domain": "WRITE",
+   "topic": "LETT",
+   "question_prefix": "Q-WRITE-LETT-"
+  },
+  "WRITE-0039": {
+   "domain": "WRITE",
+   "topic": "UPG",
+   "question_prefix": "Q-WRITE-UPG-"
+  },
+  "LISTEN-0011": {
+   "domain": "LISTEN",
+   "topic": "MONO",
+   "question_prefix": "Q-LISTEN-MONO-"
+  },
+  "LISTEN-0012": {
+   "domain": "LISTEN",
+   "topic": "ATTI",
+   "question_prefix": "Q-LISTEN-ATTI-"
+  },
+  "LISTEN-0013": {
+   "domain": "LISTEN",
+   "topic": "MONO",
+   "question_prefix": "Q-LISTEN-MONO-"
+  },
+  "LISTEN-0014": {
+   "domain": "LISTEN",
+   "topic": "PHON",
+   "question_prefix": "Q-LISTEN-PHON-"
+  },
+  "VOC-0030": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0031": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0032": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0033": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0034": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0035": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0036": {
+   "domain": "VOC",
+   "topic": "COLL",
+   "question_prefix": "Q-VOC-COLL-"
+  },
+  "VOC-0037": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0038": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0039": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0040": {
+   "domain": "VOC",
+   "topic": "CONF",
+   "question_prefix": "Q-VOC-CONF-"
+  },
+  "VOC-0041": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0042": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0043": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0044": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0045": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0046": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0047": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0048": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0049": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0050": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0051": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0052": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0053": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0054": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0055": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0056": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0057": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0058": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0059": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0060": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0061": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0062": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0063": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0064": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0065": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0066": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0067": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0068": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0069": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0070": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0071": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0072": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0073": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0074": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0075": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0076": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0077": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0078": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0079": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0080": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0081": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0082": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0083": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0084": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0085": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0086": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0087": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0088": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  },
+  "VOC-0089": {
+   "domain": "VOC",
+   "topic": "POLY",
+   "question_prefix": "Q-VOC-POLY-"
+  }
+ }
+}

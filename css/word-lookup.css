@@ -1,0 +1,650 @@
+/* ==========================================================================
+   word-lookup.css — 英语练习区「只查单词、绝不泄题」点词气泡与轻量生词本
+   统一延续「山岚宣纸 · 暗夜书桌」磨砂纸笺、克制缓动与防分心规范。
+   ========================================================================== */
+
+.wl-popover[hidden] {
+  display: none !important;
+}
+
+.wl-sel-bar[hidden] {
+  display: none !important;
+}
+
+/* ---------- 练习区顶部轻语提示条 ---------- */
+.wl-practice-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 12px 0 16px;
+  padding: 8px 14px;
+  border-radius: var(--radius, 12px);
+  background: color-mix(in srgb, var(--surface-mist, var(--surface-2)) 68%, var(--surface));
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-practice-bar {
+  background: rgba(34, 37, 35, 0.78);
+  border-color: rgba(122, 184, 163, 0.16);
+}
+
+.wl-bar-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.wl-bar-dot {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.wl-bar-text {
+  line-height: 1.48;
+  color: var(--text-2);
+}
+
+.wl-bar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wl-pill-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-pill-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.wl-pill-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fffefb;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-pill-btn {
+  background: rgba(34, 37, 35, 0.88);
+  border-color: rgba(122, 184, 163, 0.22);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-pill-btn.is-active {
+  color: #12201b;
+}
+
+/* ---------- 题干与选项正文维持原生文字光标（废除逐词 span 小手劫持，确保自由拖选丝滑） ---------- */
+.course-prompt,
+.question-context,
+.course-english,
+.sentence-map-source,
+label.answer-option > span {
+  cursor: text;
+}
+
+.wl-word {
+  border-radius: 4px;
+  cursor: text;
+}
+
+#view.wl-option-click-on label.answer-option > span {
+  cursor: text;
+}
+
+/* ---------- 浮空点词释义气泡（「山岚宣纸 · 暗夜书桌」博物小词笺） ---------- */
+@keyframes wlPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes wlSpin {
+  to { transform: rotate(360deg); }
+}
+
+.wl-popover {
+  position: fixed;
+  z-index: 192;
+  z-index: var(--z-ink-word-lookup, 192);
+  width: min(344px, calc(100vw - 24px));
+  padding: 14px 16px 13px;
+  border-radius: 16px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 92% 36% at 50% 0%, rgba(232, 190, 108, 0.13) 0%, rgba(232, 190, 108, 0) 72%),
+    color-mix(in srgb, var(--surface) 98%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+  box-shadow:
+    0 16px 40px rgba(18, 38, 33, 0.14),
+    0 3px 10px rgba(18, 38, 33, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  animation: wlPopIn 180ms var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+html[data-theme="dark"] .wl-popover {
+  background:
+    radial-gradient(ellipse 90% 34% at 50% 0%, rgba(232, 190, 108, 0.09) 0%, rgba(232, 190, 108, 0) 72%),
+    rgba(29, 31, 30, 0.97);
+  border-color: rgba(122, 184, 163, 0.22);
+  box-shadow:
+    0 20px 48px rgba(0, 0, 0, 0.54),
+    0 4px 14px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+.wl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wl-head-left {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  min-width: 0;
+}
+
+.wl-headword {
+  font-family: var(--font-display, Georgia, "Noto Serif SC", "Songti SC", serif);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.wl-phonetic {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.wl-icon-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  min-height: 26px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-2);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  flex: none;
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-icon-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.wl-svg-icon {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.wl-close-btn {
+  font-size: 17px;
+}
+
+.wl-lemma-row {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.wl-meaning {
+  margin-top: 9px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text);
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wl-pos {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent-soft) 80%, var(--surface));
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  flex: none;
+}
+
+.wl-meaning-text {
+  word-break: break-word;
+}
+
+.wl-family,
+.wl-clue {
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  border-radius: 0 8px 8px 0;
+  border-left: 2.5px solid color-mix(in srgb, var(--accent) 46%, transparent);
+  background: color-mix(in srgb, var(--accent-soft) 42%, transparent);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+
+.wl-loading {
+  margin-top: 9px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+
+.wl-spinner {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  border-top-color: var(--accent);
+  animation: wlSpin 0.75s linear infinite;
+}
+
+.wl-error {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+
+.wl-err-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wl-mini-btn {
+  appearance: none;
+  min-height: 26px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border-strong));
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-mini-btn:hover {
+  background: var(--accent-soft);
+}
+
+.wl-foot {
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 78%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wl-source-tag {
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.wl-save-btn {
+  appearance: none;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border-strong));
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: none;
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-save-btn:hover {
+  background: var(--accent-soft);
+}
+
+.wl-save-btn.is-saved {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fffefb;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-save-btn.is-saved {
+  color: #12201b;
+}
+
+/* ---------- 轻量练习生词本弹窗（发丝分隔，清爽易扫读） ---------- */
+.wl-nb-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wl-nb-meta {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.wl-nb-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.wl-nb-search {
+  flex: 1 1 180px;
+  min-width: 150px;
+}
+
+.wl-nb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-height: 54vh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius, 12px);
+  background: var(--surface);
+}
+
+.wl-nb-item {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border);
+  background: transparent;
+  transition: background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-nb-item:last-child {
+  border-bottom: 0;
+}
+
+.wl-nb-item:hover {
+  background: var(--surface-2);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-nb-list {
+  background: rgba(29, 31, 30, 0.72);
+  border-color: var(--border);
+}
+
+.wl-nb-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wl-nb-item-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.wl-nb-word {
+  font-family: var(--font-display, Georgia, "Noto Serif SC", "Songti SC", serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.wl-nb-origin {
+  font-size: 12px;
+  color: var(--text-3);
+}
+
+.wl-nb-item-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.wl-nb-meaning {
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.wl-nb-course {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--text-3);
+}
+
+.wl-nb-empty {
+  margin: 18px 0;
+  text-align: center;
+  color: var(--text-3);
+}
+
+/* ---------- 答题区划词「翻译句意」轻浮条与句意小窗 ---------- */
+.wl-sel-bar {
+  position: fixed;
+  z-index: 193;
+  z-index: calc(var(--z-ink-word-lookup, 192) + 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 98%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+  box-shadow:
+    0 12px 30px rgba(18, 38, 33, 0.14),
+    0 2px 8px rgba(18, 38, 33, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  animation: wlPopIn 180ms var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-bar {
+  background: rgba(29, 31, 30, 0.97);
+  border-color: rgba(122, 184, 163, 0.24);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.5),
+    0 3px 10px rgba(0, 0, 0, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.wl-sel-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  height: 28px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fffefb;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 26%, transparent);
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    box-shadow var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.wl-sel-btn:hover {
+  background: var(--accent-hover, var(--accent));
+}
+
+.wl-sel-btn-sub {
+  border-color: color-mix(in srgb, var(--accent) 26%, var(--border-strong));
+  background: transparent;
+  color: var(--text);
+  box-shadow: none;
+}
+
+.wl-sel-btn-sub:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-btn,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-btn:hover {
+  color: #12201b;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-btn-sub,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-btn-sub:hover {
+  color: var(--text);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sel-btn-sub:hover {
+  color: var(--accent);
+}
+
+.wl-popover.wl-popover-sentence {
+  width: min(410px, calc(100vw - 24px));
+  padding: 13px 16px 12px;
+}
+
+.wl-sent-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.wl-sent-dot {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.wl-sent-title {
+  font-family: var(--font-display, "Noto Serif SC", "Songti SC", serif);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.wl-sent-origin {
+  margin: 7px 0 0;
+  padding: 5px 9px;
+  border-left: 2px solid color-mix(in srgb, var(--border-strong) 82%, transparent);
+  border-radius: 0 6px 6px 0;
+  background: color-mix(in srgb, var(--surface-2) 64%, transparent);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-3);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .wl-sent-origin {
+  background: rgba(255, 255, 255, 0.035);
+  border-left-color: rgba(122, 184, 163, 0.24);
+}
+
+.wl-sent-meaning {
+  margin-top: 9px;
+  max-height: 220px;
+  overflow-y: auto;
+  font-size: 14.5px;
+  line-height: 1.74;
+  color: var(--text);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.wl-sent-loading {
+  justify-content: space-between;
+}
+
+/* ---------- 减弱动态效果完整降级 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .wl-popover,
+  .wl-sel-bar,
+  .wl-spinner,
+  .wl-word,
+  .wl-pill-btn,
+  .wl-sel-btn,
+  .wl-icon-btn,
+  .wl-mini-btn,
+  .wl-save-btn,
+  .wl-nb-item {
+    animation: none !important;
+    transition: none !important;
+  }
+}

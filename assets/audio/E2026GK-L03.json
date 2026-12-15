@@ -1,0 +1,39 @@
+{
+    "script_sha256":  "629222a328e775c4a4b23ac7f9e1ffe4c00ce1e0311e47683f787fb9ce65d957",
+    "audio_sha256":  "618f283e7889b0c2f1fde5be476cb1a996bc7e080c622ba6027124532655678c",
+    "duration_seconds":  194.72,
+    "bytes":  2337585,
+    "engine":  "Windows SAPI + FFmpeg",
+    "voice":  "Microsoft Zira Desktop (en-US female) for W lines; M/N lines: Zira pitch-shifted with ffmpeg rubberband pitch=0.78 + EQ (median F0 about 139 Hz)",
+    "is_synthetic":  true,
+    "human_listening_verified":  false,
+    "asset_checked":  true,
+    "section_id":  "E2026GK-L03",
+    "section_title":  "第二节 长对话（二）",
+    "text_range":  "Text 8",
+    "question_span":  "11-13",
+    "question_count":  3,
+    "read_times":  2,
+    "source_script":  "imports/E-2026-GK-01/raw/listening-scripts.md",
+    "source_script_sha256":  "c495bdf225ee628a4f906657bcccf823443e71a2f5565250bc9b9ffa669507f7",
+    "source_text_sha256":  "5d1bb01b404225a70356fd7cd0a55eb908d262bbc0152684f7e4d250202dafc7",
+    "source_url":  null,
+    "transcript":  "M: It\u0027s such a pleasure to meet everyone. Thanks to people like you, small businesses everywhere have many growth opportunities.\nF: Thank you, Paul. And thanks for coming to my office to conduct a roadshow. Now you can begin.\nM: OK. So, we all feel anxious to look our best. But clothing styles quickly change, and fashion isn\u0027t cheap! Plus, the more we buy, the more we waste. How many of us have over five clothing items that we never wear?\nF: Good, how will you fix this?\nM: Through my service, Rental Trend.\nF: How does it work?\nM: It\u0027s a website where users can rent out their clothes. Anyone who is interested in those clothes can offer a price and rent them. There will be many types of clothes. Whether it\u0027s for a party, photo taking or vacation, we try our best to meet people\u0027s need.\nF: Interesting, Paul. Have you borrowed from any banks?\nM: No. And because my company is only a year old, this is the first time I\u0027ve come to sincerely invite you to put money into our website. I\u0027m sure you will see what a big difference you make. With your help, we can bring fair fashion nationwide.\nM: It\u0027s such a pleasure to meet everyone. Thanks to people like you, small businesses everywhere have many growth opportunities.\nF: Thank you, Paul. And thanks for coming to my office to conduct a roadshow. Now you can begin.\nM: OK. So, we all feel anxious to look our best. But clothing styles quickly change, and fashion isn\u0027t cheap! Plus, the more we buy, the more we waste. How many of us have over five clothing items that we never wear?\nF: Good, how will you fix this?\nM: Through my service, Rental Trend.\nF: How does it work?\nM: It\u0027s a website where users can rent out their clothes. Anyone who is interested in those clothes can offer a price and rent them. There will be many types of clothes. Whether it\u0027s for a party, photo taking or vacation, we try our best to meet people\u0027s need.\nF: Interesting, Paul. Have you borrowed from any banks?\nM: No. And because my company is only a year old, this is the first time I\u0027ve come to sincerely invite you to put money into our website. I\u0027m sure you will see what a big difference you make. With your help, we can bring fair fashion nationwide.",
+    "synthetic_detail":  {
+                             "tts":  "Microsoft Zira Desktop, SAPI rate -1",
+                             "male_processing":  "rubberband=pitch=0.78,highpass=f=70,equalizer=f=200:t=q:w=1:g=2,highshelf=f=3000:g=-4,lowpass=f=10500",
+                             "loudness":  "loudnorm I=-16:TP=-1.5:LRA=11 (two-pass, linear)",
+                             "loudness_measured":  "I=-16.47 LUFS, TP=-1.90 dBTP",
+                             "codec":  "libmp3lame 96 kbps CBR, 44.1 kHz mono",
+                             "playback_plan":  "每段读 2 遍（两遍之间 2s）；段前 5s 读题；句间 0.5s；段间 4s",
+                             "words_spoken":  424,
+                             "approx_wpm":  131
+                         },
+    "known_limitations":  [
+                              "合成语音（Windows SAPI Zira + ffmpeg rubberband 降调男声），非真人播音，缺少真实播音腔与情绪起伏",
+                              "男声由 Zira 女声降调（pitch=0.78）后处理，中位 F0 约 139 Hz，与真人男声仍有差距",
+                              "原卷“读两遍”的时序为按文字推算，非原录音时序；段间 4s、两遍间 2s、句间 0.5s 为按考点习惯设定",
+                              "原文网页预览丢失的部分句中标点未强行补写，个别长句会被读成一句（用词未改）",
+                              "未加入 “Text N” 播报或中文指令语：原文没有，不为凑时长而编造内容；段边界靠 4s 停顿区分"
+                          ]
+}

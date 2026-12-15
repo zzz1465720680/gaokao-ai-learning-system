@@ -1,0 +1,1052 @@
+{
+  "author_head": "70ff53e724ad44e1ba365afd8e6b85db75ac66bd",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": []
+  },
+  "lessons": {
+    "CHEM-STRC-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0008-APPLY-1",
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "Mg²⁺的核电荷12大于Na⁺的11，在这个等电子序列中吸引更强，电子分布更收缩，通常r(Mg²⁺)<r(Na⁺)。不要推广成任意正电荷越大离子越小。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "Cl与Cl⁻核电荷都17，电子分别17与18；新电子仍进入第三层，不是增加第四层。排斥和屏蔽及分布变化使Cl⁻通常大于Cl。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "Cl与Cl⁻核电荷都17",
+              "reason": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "Na⁺/Mg²⁺均10电子，核12更收缩；Mg²⁺较小。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "Cl⁻与Cl同核，前者多1电子、通常较大。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0008-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "r(Mg²⁺)<r(Na⁺)，先验证两者等电子。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "常见可比约定下r(Cl⁻)>r(Cl)。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/examples/1/steps/0",
+              "excerpt": "Cl的核电荷17",
+              "reason": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0008-APPLY-1",
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "r(Mg²⁺)",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "r(Cl⁻)",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "+17",
+              "reason": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：r(Mg²⁺)<r(Na⁺)，不能只背正电荷口诀。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：r(Cl⁻)>r(Cl)，不将不同定义下的数值随意混比。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "Cl的核电荷17",
+              "reason": "partial-answer：给出氯的核电荷17，覆盖目标元素推断的Z子结果；未给其周期族完整结论。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0009": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0009-APPLY-1",
+            "CHEM-STRC-0009-APPLY-2",
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出基态单占规则或2p²两个单占的图；未直接判断目标候选的泡利与基态两结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "locator": "/concepts/1/body",
+              "excerpt": "相邻差分别4600−500=4100和6900−4600=2300；相邻比为9.2和1.5。两种观察均显示第一到第二级跳跃更明显。原题只给相对值，不擅自补kJ/mol单位。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "O去一个配对电子成为2p³，减轻同轨配对排斥；N去电子由半满2p³变2p²。因此I₁(O)<I₁(N)，核电荷增加不是唯一因素。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "p亚层有3轨道",
+              "reason": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/concepts/3/body",
+              "excerpt": "[↑↓][↑][↑]",
+              "reason": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "先单占平行后配对",
+              "reason": "partial-answer：给出基态单占规则或2p²两个单占的图；未直接判断目标候选的泡利与基态两结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "4100>2300且9.2>1.5，第一步后跳跃。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "N2p³单占；O2p⁴配对，O更易去首电子。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "O2p⁴配对",
+              "reason": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "最大跳跃I₁→I₂，常提示1价电子；元素未唯一确定。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0009-APPLY-2",
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0004-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "I₁(O)<I₁(N)，须考虑2p³/2p⁴配对结构。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/examples/1/steps/1",
+              "excerpt": "三个p轨道各单占",
+              "reason": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/examples/1/steps/2",
+              "excerpt": "一个轨道出现配对",
+              "reason": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0009-APPLY-1",
+            "CHEM-STRC-0009-APPLY-2",
+            "CHEM-STRC-0003-APPLY-1",
+            "CHEM-STRC-0004-APPLY-1",
+            "CHEM-STRC-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0003",
+              "scope": "partial-answer",
+              "detail": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0004",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出基态单占规则或2p²两个单占的图；未直接判断目标候选的泡利与基态两结论。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0009",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "4100",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "I₁(O)<I₁(N)",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "N:2p³",
+              "reason": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "O:2p⁴",
+              "reason": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "N⁺:2p²",
+              "reason": "partial-answer：给出基态单占规则或2p²两个单占的图；未直接判断目标候选的泡利与基态两结论。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：I₁→I₂；能提示价电子数，不能唯一确定元素。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0009-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：需同时考虑电子排布、配对与核吸引，不能仅凭Z趋势。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0003-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "三个p轨道各单占",
+              "reason": "partial-answer：文字或三个实际p框显示轨道数3；不独立给总容量6。"
+            },
+            {
+              "question_id": "CHEM-STRC-0004-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "一个轨道出现配对",
+              "reason": "partial-answer：揭示2p⁴占据或配对结构，是未成对数题的实际解答线索。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0010": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0010-APPLY-1",
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1",
+            "CHEM-STRC-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "partial-answer",
+              "detail": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "locator": "/concepts/1/body",
+              "excerpt": "H—H两端同元素，对称分配下为非极性键。H—Cl中Cl吸引更强，电子偏向Cl，记Hδ+—Clδ−，属于极性共价键。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "线性O=C=O两侧C—O等价，沿相反方向偏向O，两个键偶极大小相同、方向相反，相加为零。分子整体非极性，C—O仍是极性键。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "线性O=C=O",
+              "reason": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/concepts/4/body",
+              "excerpt": "线性O=C=O",
+              "reason": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "H—H对称；Hδ+—Clδ−偏移。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "CO₂线性对称，等大反向键偶极和为零。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "CO₂线性对称",
+              "reason": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/recap/1",
+              "excerpt": "CO₂线性对称",
+              "reason": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0010-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "H—H非极性键；H—Cl为极性共价键。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1",
+            "CHEM-STRC-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "partial-answer",
+              "detail": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不能；线性对称CO₂两个键偶极抵消，整体非极性。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/examples/1/steps/1",
+              "excerpt": "线形O=C=O",
+              "reason": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/examples/1/steps/1",
+              "excerpt": "线形O=C=O",
+              "reason": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0010-APPLY-1",
+            "CHEM-STRC-0010-APPLY-2",
+            "CHEM-STRC-0012-APPLY-1",
+            "CHEM-STRC-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0014",
+              "scope": "partial-answer",
+              "detail": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0010",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "H—H非极性",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "CO₂整体非极性",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "线性对称CO₂整体非极性",
+              "reason": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "线性对称CO₂整体非极性",
+              "reason": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：H—H非极性，H—Cl极性；δ不是整数离子电荷。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0010-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：CO₂整体非极性，不能从键极性直接推出分子极性。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "线形O=C=O",
+              "reason": "partial-answer：明确CO₂线形，只覆盖CO₂形状子问；未给水构型和全部电子域数。"
+            },
+            {
+              "question_id": "CHEM-STRC-0014-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "线形O=C=O",
+              "reason": "partial-answer：CO₂对称抵消/非极性的半题结论；没有SO₂极性对照。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0011": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0011-APPLY-1",
+            "CHEM-STRC-0011-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "H—C≡C—H含两个C—H单键和一个C≡C三键。因此σ总数2+1=3，π总数2。两端H不能在简写计数中被漏掉。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "locator": "/concepts/3/body",
+              "excerpt": "O=C=O有两个局域C=O双键，每一个贡献1σ和1π，合计2σ、2π。指定局域模型是计数约定，不宣称全部电子性质等价于孤立键。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "HC≡CH：2(C—H)σ+1(C—C)σ，另2π。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "O=C=O：两个双键各1σ+1π，总2σ/2π。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0011-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "乙炔有3个σ、2个π。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0011-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "题给CO₂局域双键模型有2个σ、2个π。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0011-APPLY-1",
+            "CHEM-STRC-0011-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0011",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "总计3σ、2π",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "σ=1+1=2",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：3σ、2π；不漏两端C—H。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0011-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：2σ、2π，不由此否认真实电子离域的其他描述。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0013": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0013-APPLY-1",
+            "CHEM-STRC-0013-APPLY-2",
+            "CHEM-STRC-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "locator": "/concepts/2/body",
+              "excerpt": "CH₃CHO甲基碳连3H及另一个C，共4个σ方向，常见sp³；羰基碳连O、H和甲基C，共3域，常见sp²。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "NH₃中心N有3个N—H键和1孤对，合计4域，常见sp³。只看原子位置为三角锥，电子域近四面体，不能看见3H就判sp²。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/concepts/4/body",
+              "excerpt": "3个N—H键和1孤对",
+              "reason": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "locator": "/recap/0",
+              "excerpt": "乙醛两个碳分开数：甲基4域/sp³，羰基3域/sp²。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "NH₃的3键+1孤对=4域/sp³。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/recap/1",
+              "excerpt": "3键+1孤对",
+              "reason": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "locator": "/examples/0/answer",
+              "excerpt": "CH₃CHO的甲基碳sp³、羰基碳sp²。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0013-APPLY-2",
+            "CHEM-STRC-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/examples/1/answer",
+              "excerpt": "不能；NH₃的N共4域，常见sp³而非sp²。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/examples/1/steps/2",
+              "excerpt": "1孤电子对域",
+              "reason": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0013-APPLY-1",
+            "CHEM-STRC-0013-APPLY-2",
+            "CHEM-STRC-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0013",
+              "scope": "core-answer",
+              "detail": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "locator": "svg:text",
+              "excerpt": "甲基sp³；羰基sp²",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "N为4域/sp³",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "svg:text",
+              "excerpt": "+1孤对域",
+              "reason": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-1",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：甲基碳sp³，羰基碳sp²；分别判断不能全分子套一种。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0013-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "答：不能；NH₃中心N常见sp³，域构型与分子形状有区别。",
+              "reason": "本区域实际给出本题的结论或关键推导，应记答案接触而非独立掌握。"
+            },
+            {
+              "question_id": "CHEM-STRC-0012-APPLY-2",
+              "locator": "/diagram/fallback",
+              "excerpt": "1孤电子对域",
+              "reason": "partial-answer：给出NH₃的孤对及四域/三角锥一侧依据；未给NH₄⁺四键零孤对完整对照。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

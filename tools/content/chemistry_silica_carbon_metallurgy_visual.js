@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistrySilicaCarbonMetallurgy(v){
+    var registry={"CHEM-ELEM-0028": {"asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0028.svg", "width": 900, "height": 3200, "alt": "硅酸盐、碳与冶金完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0029": {"asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0029.svg", "width": 900, "height": 3020, "alt": "硅酸盐、碳与冶金完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0030": {"asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0030.svg", "width": 900, "height": 3010, "alt": "硅酸盐、碳与冶金完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0031": {"asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0031.svg", "width": 900, "height": 3160, "alt": "硅酸盐、碳与冶金完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0032": {"asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0032.svg", "width": 900, "height": 3140, "alt": "硅酸盐、碳与冶金完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-silica-carbon-metallurgy' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-silica-carbon-metallurgy',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'硅酸盐碳与冶金完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

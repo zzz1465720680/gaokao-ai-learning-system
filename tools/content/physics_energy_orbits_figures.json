@@ -1,0 +1,423 @@
+{
+  "version": "physics-energy-orbits-power-five-20261005-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0039",
+    "PHY-MECH-0029",
+    "PHY-MECH-0030",
+    "PHY-MECH-0032",
+    "PHY-MECH-0033"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0039",
+    "PHY-MECH-0029",
+    "PHY-MECH-0030",
+    "PHY-MECH-0032",
+    "PHY-MECH-0033"
+  ],
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0039",
+      "index": 0,
+      "problem": "【原创母题】电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+      "given": "m39-e1-given",
+      "solution": "m39-e1-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0039",
+      "index": 1,
+      "problem": "【原创训练题】物体下落损失重力势能$30\\,\\mathrm{J}$，动能增加$22\\,\\mathrm{J}$，阻力耗散多少？",
+      "given": "m39-e2-given",
+      "solution": "m39-e2-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0029",
+      "index": 0,
+      "problem": "【原创母题】卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+      "given": "m29-e1-given",
+      "solution": "m29-e1-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0029",
+      "index": 1,
+      "problem": "【原创训练题】同一位置的逃逸速度与圆轨道速度之比是多少？",
+      "given": "m29-e2-given",
+      "solution": "m29-e2-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0030",
+      "index": 0,
+      "problem": "【原创母题】圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+      "given": "m30-e1-given",
+      "solution": "m30-e1-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0030",
+      "index": 1,
+      "problem": "【原创训练题】等质量双星间距增为原来$4$倍，质量不变，周期变为几倍？",
+      "given": "m30-e2-given",
+      "solution": "m30-e2-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0032",
+      "index": 0,
+      "problem": "【原创母题】质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+      "given": "m32-e1-given",
+      "solution": "m32-e1-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0032",
+      "index": 1,
+      "problem": "【原创训练题】机器输入功率$500\\,\\mathrm{W}$、稳定有效输出$400\\,\\mathrm{W}$，效率是多少？",
+      "given": "m32-e2-given",
+      "solution": "m32-e2-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0033",
+      "index": 0,
+      "problem": "【原创母题】车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+      "given": "m33-e1-given",
+      "solution": "m33-e1-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0033",
+      "index": 1,
+      "problem": "【原创训练题】车辆保持$a$不变加速，若阻力恒定，牵引功率随速度怎样变化？",
+      "given": "m33-e2-given",
+      "solution": "m33-e2-solution",
+      "reason": "Only the selected question group is present in the given asset; analysis/conclusion and their complete fallback follow saved exposure and derivation."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0039-practice",
+      "prompt": "物体下落损失重力势能$30\\,\\mathrm{J}$，动能增加$22\\,\\mathrm{J}$，阻力耗散多少？",
+      "context": "电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+      "given": "m39-e2-given",
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0039-check",
+      "prompt": "同一方程已写$mg\\Delta h$为重力势能减少，还能再把重力功加作额外输入吗？",
+      "context": "电机对水平面上的$2\\,\\mathrm{kg}$物块做功$50\\,\\mathrm{J}$，物块从静止移动$5\\,\\mathrm{m}$，滑动摩擦$4\\,\\mathrm{N}$。求末速率及转化成内能的能量。",
+      "given": null,
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0029-practice",
+      "prompt": "同一位置的逃逸速度与圆轨道速度之比是多少？",
+      "context": "卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+      "given": "m29-e2-given",
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0029-check",
+      "prompt": "卫星无动力从近地点飞向远地点，机械能是否因速度变小而减少？",
+      "context": "卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+      "given": null,
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0030-practice",
+      "prompt": "等质量双星间距增为原来$4$倍，质量不变，周期变为几倍？",
+      "context": "圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+      "given": "m30-e2-given",
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0030-check",
+      "prompt": "质量比$1:3$的双星，线速度之比是多少？",
+      "context": "圆轨道双星质量分别为$m$和$3m$，间距$d$。求各自绕质心半径及周期。",
+      "given": null,
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0032-practice",
+      "prompt": "机器输入功率$500\\,\\mathrm{W}$、稳定有效输出$400\\,\\mathrm{W}$，效率是多少？",
+      "context": "质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+      "given": "m32-e2-given",
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0032-check",
+      "prompt": "求变力过程平均功率时能直接用末时刻$Fv$吗？",
+      "context": "质量$2\\,\\mathrm{kg}$物体从静止被竖直向上以$2\\,\\mathrm{m/s^2}$匀加速提起$3\\,\\mathrm{s}$，取$g=10$。求末时刻拉力功率与全程平均拉力功率。",
+      "given": null,
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0033-practice",
+      "prompt": "车辆保持$a$不变加速，若阻力恒定，牵引功率随速度怎样变化？",
+      "context": "车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+      "given": "m33-e2-given",
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    },
+    {
+      "question_id": "PHY-MECH-0033-check",
+      "prompt": "恒功率汽车从静止出发，可令$F=P/0$求无限牵引力吗？",
+      "context": "车辆质量$1000\\,\\mathrm{kg}$，恒定牵引功率$20\\,\\mathrm{kW}$，阻力$1000\\,\\mathrm{N}$。当速度为$10\\,\\mathrm{m/s}$时加速度多少？极限速度多少？",
+      "given": null,
+      "reason": "Exact original training preview only; conceptual check has no unrelated figure."
+    }
+  ],
+  "figures": {
+    "m39-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m39-e1-given.svg",
+      "title": "功能关系与总能量守恒｜原母题：题设",
+      "description": "【母题题设 stage-question-1】固定水平面，2kg物块由静止滑过5m，电机对物块做功50J，滑动摩擦4N；求末速率及内能转化量。图中系统框为物块+固定面，物块与位移箭头只是受力示意，不按实体尺寸比例。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m39-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m39-e1-solution.svg",
+      "title": "功能关系与总能量守恒｜原母题：分析与结论",
+      "description": "【母题分析 stage-analysis-1】块侧摩擦功−4×5=−20J，净功30J。输入50J条长500；动能30J条长300、接触内能20J条长200，同尺分配50=30+20。\n【母题结论 stage-conclusion-1】½×2×v²=30，v=√30m/s；接触对内能增加20J。这是摩擦耗散，不是温差热传递，也不规定两侧各自分配。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m39-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m39-e2-given.svg",
+      "title": "功能关系与总能量守恒｜原训练：题设",
+      "description": "【训练题设 stage-question-2】另一无其他能量通道的下落情境，势能减少30J，动能增加22J，求阻力耗散；不继承母题参数。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m39-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m39-e2-solution.svg",
+      "title": "功能关系与总能量守恒｜原训练：分析与结论",
+      "description": "【训练分析 stage-analysis-2】ΔE机械=22−30。势能释放条540、动能条396、耗散余段144，按18像素/J同尺；已计势能就不重复添加重力功。\n【训练结论 stage-conclusion-2】耗散8J，30J=22J+8J；能量未消失，不由这些能量差给出阻力、时间或内能分配。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0039/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m29-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m29-e1-given.svg",
+      "title": "变轨、逃逸与轨道能量｜原母题：题设",
+      "description": "【母题题设 stage-question-1】同一固定中心M与卫星m，初末圆轨球心距离r与2r，同心圆半径55与110保持1:2。比较速率、机械能和净外功；没有转移路径或推进箭头。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m29-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m29-e1-solution.svg",
+      "title": "变轨、逃逸与轨道能量｜原母题：分析与结论",
+      "description": "【母题分析 stage-analysis-1】令C=GMm/r，零能量横线下的初E条为−C/2、末E条为−C/4，长度110:55；净变化向上+C/4表示机械能增大。\n【母题结论 stage-conclusion-1】vf/vi=1/√2，ΔK=−C/4，ΔEp=+C/2，净外功+C/4=GMm/(4r)。跨轨最终速率低，不等于同一点推进应刹车。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m29-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m29-e2-given.svg",
+      "title": "变轨、逃逸与轨道能量｜原训练：题设",
+      "description": "【训练题设 stage-question-2】同一外部位置R，比较圆轨vc与最低逃逸vesc；无阻力，无限远末速可趋零，避免碰撞。vc为右侧R点的切向圆轨速度，vesc选径向向外逃逸作另一个独立情境的示意。题设箭头只示方向，长度不表示速率比；速率和比值均未知。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m29-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m29-e2-solution.svg",
+      "title": "变轨、逃逸与轨道能量｜原训练：分析与结论",
+      "description": "【训练分析 stage-analysis-2】圆轨vc²=GM/R；逃逸½mvesc²−GMm/R=0。速度条长170与170√2，同尺表示同点两种速率大小，不表示推进方向。\n【训练结论 stage-conclusion-2】vesc/vc=√2，圆轨E<0而最低逃逸E=0；无动力段减速时动能减小、势能增大，总机械能保持。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0029/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m30-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m30-e1-given.svg",
+      "title": "双星系统与共同质心｜原母题：题设",
+      "description": "【母题题设 stage-question-1】孤立圆轨双星质量m与3m，连线标出两星间距d；此组不画质心位置或给半径分配。求各自绕质心半径和周期。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m30-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m30-e1-solution.svg",
+      "title": "双星系统与共同质心｜原母题：分析与结论",
+      "description": "【母题分析 stage-analysis-1】质心为共同圆心，轨道半径92与92/3保持3:1；轻星在左侧外圈、重星在右侧内圈，二者在质心两侧。rₘ=3d/4，r₃ₘ=d/4。下方引力箭头沿连线相反且箭长相同，仅示方向与等大关系；速度沿各自切线方向相反且箭长60:20；两星共用ω。引力F=3Gm²/d²。\n【母题结论 stage-conclusion-1】ω²=4Gm/d³，T=2π√[d³/(4Gm)]；共同周期相同，vₘ:v₃ₘ=3:1；引力距离始终是d。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m30-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m30-e2-given.svg",
+      "title": "双星系统与共同质心｜原训练：题设",
+      "description": "【训练题设 stage-question-2】另一等质量圆轨双星，每星质量μ不变；初间距线长130、末间距520，真实比例1:4，问周期比，不继承母题m与3m。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m30-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m30-e2-solution.svg",
+      "title": "双星系统与共同质心｜原训练：分析与结论",
+      "description": "【训练分析 stage-analysis-2】总质量2μ保持，T²∝d³，立方比64；两周期条长70与560按同尺。\n【训练结论 stage-conclusion-2】Tf/Ti=8，角速度比1/8；只比较两种圆轨状态，不决定变轨耗时。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0030/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m32-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m32-e1-given.svg",
+      "title": "平均功率、瞬时功率与效率｜原母题：题设",
+      "description": "【母题题设 stage-question-1】2kg物体从静止竖直向上，a=2m/s²、3s、g=10m/s²；力箭头只标未知拉力F和mg，无数值答案，求末时刻与全程平均拉力功率。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m32-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m32-e1-solution.svg",
+      "title": "平均功率、瞬时功率与效率｜原母题：分析与结论",
+      "description": "【母题分析 stage-analysis-1】F=m(g+a)=24N，P_F(t)=48t。P_F-t图从(0,0)至(3s,144W)，水平平均线72W，三角形有向面积216J；明确纵轴是拉力功率，不是合力功率。右侧并列v-t图从(0,0)至(3s,6m/s)，平均速度线3m/s，三角形面积9m；两个横轴均为时间，不能把速率值当功率值。\n【母题结论 stage-conclusion-1】末拉力功率144W、平均72W；位移9m，总拉力功216J。动能36J与势能180J条长90:450保持1:5，相加216J。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m32-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m32-e2-given.svg",
+      "title": "平均功率、瞬时功率与效率｜原训练：题设",
+      "description": "【训练题设 stage-question-2】独立稳定机器输入500W、有效输出400W，同一时段无净储能累积，求效率，未给比例或损失答案。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m32-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m32-e2-solution.svg",
+      "title": "平均功率、瞬时功率与效率｜原训练：分析与结论",
+      "description": "【训练分析 stage-analysis-2】共同Δt可约去；输入条600、有效输出480、其他去向120按500:400:100同尺。\n【训练结论 stage-conclusion-2】η=400/500=80%，单位消去。其他去向100W，没有机制条件不能指定全是某种发热。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0032/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m33-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m33-e1-given.svg",
+      "title": "机车恒功率与恒加速度启动｜原母题：题设",
+      "description": "【母题题设 stage-question-1】水平车辆m=1000kg，实际恒牵引功率20kW，恒阻力1000N，在v=10m/s>0时求a和极限速度；题设图F未知，不给瞬时牵引力或极限数值。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m33-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m33-e1-solution.svg",
+      "title": "机车恒功率与恒加速度启动｜原母题：分析与结论",
+      "description": "【母题分析 stage-analysis-1】曲线F=20000/v只绘5≤v≤25的正速率视窗，不是最大牵引力；v轴以0为原点，横线f=1000N，v=10处F=2000N，v=20处F=f。v=0处不能使用该模型，曲线未给零速值。\n【母题结论 stage-conclusion-1】a(10)=(2000−1000)/1000=1m/s²；稳态极限v*=20m/s。0<v<20时加速而a随v增大减小，从下方渐近20，不说有限时间必到。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m33-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m33-e2-given.svg",
+      "title": "机车恒功率与恒加速度启动｜原训练：题设",
+      "description": "【训练题设 stage-question-2】另一阶段m、f、a保持不变，v增大，问实际牵引功率关系；不沿用母题恒P，不给力限与具体额定功率。",
+      "width": 900,
+      "height": 380,
+      "stage": "given",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m33-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m33-e2-solution.svg",
+      "title": "机车恒功率与恒加速度启动｜原训练：分析与结论",
+      "description": "【训练分析 stage-analysis-2】F=ma+f恒定，P=(ma+f)v；P-v图过原点直线，斜率代表恒牵引力，坐标仅符号示意无指定数值。\n【训练结论 stage-conclusion-2】恒a恒f对应P∝v；有限F在v=0时机械功率P=0，仍可有a>0。达到已知功率上限才切换模型；未给参数，不求切换速度或最大牵引力。",
+      "width": 900,
+      "height": 680,
+      "stage": "solution",
+      "source_asset": "docs/collaboration/submissions/physics-energy-orbits-power-five/PHY-MECH-0033/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    }
+  }
+}

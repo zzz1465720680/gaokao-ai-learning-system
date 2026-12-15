@@ -1,0 +1,2032 @@
+{
+  "author_head": "1a5846cf504328e31361556faccdf59b64ac8310",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback. ELEM3→BASE14 and ELEM4→FLOW11 retain core-versus-partial distinctions by actual displayed region; no whole-lesson upgrades or frozen-question edits.",
+  "lessons": {
+    "CHEM-ELEM-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0003-APPLY-1",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "core-answer",
+              "detail": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。；本区只提示酸也会消耗目标碳酸盐的反应前提；未给CaCO₃保留整体规则、2H⁺系数或完整Ca²⁺/CO₂净式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Na₂CO₃0.10mol、CO₂0.10mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "让杂质变为Na₂CO₃",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "不能任意拆成H⁺与CO₃²⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "excerpt": "限酸或改变滴加次序",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "限酸或改变滴加次序",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            },
+            {
+              "excerpt": "各0.10mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "杂质热分解成目标Na₂CO₃",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "2份NaHCO₃只得1份Na₂CO₃",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "2份NaHCO₃只得1份Na₂CO₃",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "HCO₃⁻在水中保留整体",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "excerpt": "限酸计量须看滴加方向",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "限酸计量须看滴加方向",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "酸会消耗主成分",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区只提示酸也会消耗目标碳酸盐的反应前提；未给CaCO₃保留整体规则、2H⁺系数或完整Ca²⁺/CO₂净式。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0003-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "碳酸钠0.10mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "core-answer",
+              "detail": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能用酸",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "HCO₃⁻保留整体",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0003-APPLY-1",
+            "CHEM-ELEM-0003-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2",
+            "CHEM-BASE-0014-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "盐/CO₂/水：各0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "酸不能选择性保住目标盐",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "按2:1:1:1",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "按2:1:1:1",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "HCO₃⁻整体",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "excerpt": "限酸另核滴加方向",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "限酸另核滴加方向",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "CO₃²⁻也耗H⁺ → CO₂/水",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            },
+            {
+              "excerpt": "盐/CO₂/水各0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "酸不能选择性保住主盐",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0003-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0010-APPLY-1",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "2NaHCO₃→Na₂CO₃+CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "reason": "给出NaHCO₃热分解2:1:1:1及CO₂/水产物、固相去向的关键局部依据；第一候选理论量需另用自身质量，第二候选还需上游需求/返回边界，不称本区已算其具体结果。"
+            },
+            {
+              "excerpt": "水中HCO₃⁻保留整体",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "给HCO₃⁻作为整体水中反应物种、不可任意拆写的关键依据；图仅组成块与整体符号，属于实体提示，正文明确保留理由。"
+            },
+            {
+              "excerpt": "限酸另核滴加方向",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "限酸另核滴加方向",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸耗/气体及限酸须另核滴加方向的方法；本课足量酸或除杂模型，未给候选两方向分段量或其气体结论。"
+            },
+            {
+              "excerpt": "主盐CO₃²⁻也被H⁺转为CO₂/水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "本区给CO₃²⁻遇足量H⁺生成CO₂/水的产物与耗酸局部依据；不是CaCO₃固体的拆写规则及完整含Ca²⁺净式。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-2",
+            "CHEM-ELEM-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。；本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。；本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。；本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0005",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "core-answer",
+              "detail": "本区给Mg跨相一对一、熔盐Mg²⁺+2e⁻→Mg及水竞争的关键依据，可联立支持候选计量；没有直接给候选数值。；本区仅提示须核无水熔盐介质，局部前提接触；未写候选还原半式/电子量或完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部每1Al³⁺先耗3OH⁻形成沉淀的前段计量依据；未给候选游离酸中和当量、累计峰位或完整数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "nC=nMg/2=0.050mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "最终主要固体Mg(OH)₂",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "失电子0.10×2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "失电子0.10×2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "失电子0.10×2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg²⁺+2e⁻→Mg",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "reason": "本区给Mg跨相一对一、熔盐Mg²⁺+2e⁻→Mg及水竞争的关键依据，可联立支持候选计量；没有直接给候选数值。"
+            },
+            {
+              "excerpt": "Al³⁺+3OH⁻→Al(OH)₃",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "局部每1Al³⁺先耗3OH⁻形成沉淀的前段计量依据；未给候选游离酸中和当量、累计峰位或完整数值。"
+            },
+            {
+              "excerpt": "失电子0.10×2",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            },
+            {
+              "excerpt": "C0.050mol、MgO0.10mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "主固体Mg(OH)₂",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al转[Al(OH)₄]⁻",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "excerpt": "Al转[Al(OH)₄]⁻",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "excerpt": "Al转[Al(OH)₄]⁻",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本区只给过量强碱使Al回液相[Al(OH)₄]⁻的物种去向依据；没有完整Al(OH)₃溶解净式/系数、酸溶需求、氨水比较或候选数值结论。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "无水熔盐介质",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "reason": "本区仅提示须核无水熔盐介质，局部前提接触；未写候选还原半式/电子量或完整答案。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-ELEM-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0005",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "本区Mg0→+2形式变价提示Mg每mol对应2mol电子，是候选反向还原的局部价差依据；没有候选熔盐/水竞争条件与完整计量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "碳0.050mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "两侧互核后只报一侧",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "两侧互核后只报一侧",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "两侧互核后只报一侧",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg0→+2",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "reason": "本区Mg0→+2形式变价提示Mg每mol对应2mol电子，是候选反向还原的局部价差依据；没有候选熔盐/水竞争条件与完整计量。"
+            },
+            {
+              "excerpt": "两侧互核后只报一侧",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部每1Al³⁺先耗3OH⁻形成沉淀的前段计量依据；未给候选游离酸中和当量、累计峰位或完整数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固体为Mg(OH)₂",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "耗1OH⁻",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "耗1OH⁻",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "耗1OH⁻",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al³⁺与3OH⁻形成Al(OH)₃",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "局部每1Al³⁺先耗3OH⁻形成沉淀的前段计量依据；未给候选游离酸中和当量、累计峰位或完整数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-ELEM-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0005",
+              "scope": "partial-answer",
+              "detail": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "本区Mg0→+2形式变价提示Mg每mol对应2mol电子，是候选反向还原的局部价差依据；没有候选熔盐/水竞争条件与完整计量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "C0.050mol；MgO0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Mg(OH)₂；Al回到液相",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg0→+2",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "reason": "本区Mg0→+2形式变价提示Mg每mol对应2mol电子，是候选反向还原的局部价差依据；没有候选熔盐/水竞争条件与完整计量。"
+            },
+            {
+              "excerpt": "Mg0→+2",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            },
+            {
+              "excerpt": "C0.050mol、MgO0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "主要固体Mg(OH)₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "已给Al(OH)₃在过量OH⁻转[Al(OH)₄]⁻的关键一段物种/系数依据；没有候选酸溶需求、氨水比较或加碱分段的完整数值结论。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg失0.10×2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "局部电子量=实际变价mol×价差，得失互核并取单侧的方法；本课Mg/C，不给候选Mn/Fe、Cu/NO或Al/H的完整价差/比例/数值答案。"
+            },
+            {
+              "excerpt": "Mg0→+2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "reason": "本区Mg0→+2形式变价提示Mg每mol对应2mol电子，是候选反向还原的局部价差依据；没有候选熔盐/水竞争条件与完整计量。"
+            },
+            {
+              "excerpt": "Mg0→+2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol乘价差并报单侧电子量的方法；Mg0→+2不是候选Na0→+1或H₂生成半式，未给候选氢气量。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0005": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-ELEM-0005-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-ELEM-0001-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "nH₂=0.30/2=0.15mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能从外观慢就推",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0005-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "失0.30mol电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "失0.30mol电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "失0.30mol电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "失0.30mol电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "H₂0.15mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能说明Al位于氢后",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0005-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "得失电子不相加",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "得失电子不相加",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "得失电子不相加",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "得失电子不相加",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "整体[Al(OH)₄]⁻",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "整体[Al(OH)₄]⁻",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-ELEM-0001-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H₂0.15mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "实际失电子0.10×3",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "实际失电子0.10×3",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "实际失电子0.10×3",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "实际失电子0.10×3",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能；原题按保护膜钝化",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0005-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0005-APPLY-1",
+            "CHEM-ELEM-0005-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-1",
+            "CHEM-ELEM-0001-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0001",
+              "scope": "partial-answer",
+              "detail": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H₂=0.10×3/2=0.15mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不说明Al失电子能力位于H后",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0005-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al电子0.30mol=2nH₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "Al电子0.30mol=2nH₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "Al电子0.30mol=2nH₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "Al电子0.30mol=2nH₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻+3H₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻+3H₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "H₂=0.10×3/2=0.15mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0005-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能据速度反推活动性",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0005-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0004-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "只取一侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0001-APPLY-1",
+              "reason": "局部实际变价mol×价差与还原产物电子量互核、取单侧的方法；本课Al/H，不给候选其他元素完整价差/式或候选具体产量。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻+3H₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            },
+            {
+              "excerpt": "2[Al(OH)₄]⁻+3H₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "局部强碱中主要铝物种[Al(OH)₄]⁻与Al+3保持的依据；这里从Al金属发生红氧，不给候选Al(OH)₃酸碱溶解系数/沉淀分段的完整答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃过量OH⁻转整体[Al(OH)₄]⁻、3份OH沉淀/再1份OH溶解的部分依据；候选另需Mg保留或自身分段投料，未给完整最终数值/混合固相结论。；本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "已给Al(OH)₃过量OH⁻转整体[Al(OH)₄]⁻、3份OH沉淀/再1份OH溶解的部分依据；候选另需Mg保留或自身分段投料，未给完整最终数值/混合固相结论。；本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "局部有游离H⁺时先扣中和当量的分段提示；未给候选峰位或总OH⁻结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H⁺0.30mol、OH⁻0.10mol",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "避免明显过量溶解",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "过量OH⁻再耗1份",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给Al(OH)₃过量OH⁻转整体[Al(OH)₄]⁻、3份OH沉淀/再1份OH溶解的部分依据；候选另需Mg保留或自身分段投料，未给完整最终数值/混合固相结论。"
+            },
+            {
+              "excerpt": "过量OH⁻再耗1份",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "已给Al(OH)₃过量OH⁻转整体[Al(OH)₄]⁻、3份OH沉淀/再1份OH溶解的部分依据；候选另需Mg保留或自身分段投料，未给完整最终数值/混合固相结论。"
+            },
+            {
+              "excerpt": "另查是否有游离H⁺",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "局部有游离H⁺时先扣中和当量的分段提示；未给候选峰位或总OH⁻结论。"
+            },
+            {
+              "excerpt": "H⁺0.30mol、OH⁻0.10mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "避免Al(OH)₃明显过量溶解",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "强碱溶耗1OH⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "excerpt": "强碱溶耗1OH⁻",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H⁺至少0.30mol，OH⁻至少0.10mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0006-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "避免过量NaOH造成明显重溶",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-ELEM-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0007",
+              "scope": "partial-answer",
+              "detail": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H⁺0.30mol；OH⁻0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "氨水弱碱，通常保Al(OH)₃",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "excerpt": "H⁺0.30mol、OH⁻0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "氨水弱碱通常避免明显过量溶解",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本区只给每1OH⁻使1Al(OH)₃转为液相[Al(OH)₄]⁻的重溶依据；没有3OH⁻生成沉淀的完整前段、Mg保留判断或候选分段数值。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-2",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固体0.05mol、液相[Al(OH)₄]⁻0.05mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "峰累计B=a+3A=0.40mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "H⁺+OH⁻→H₂O先耗a",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "H⁺+OH⁻→H₂O先耗a",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "不顾铝限量一直按B/3",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "不顾铝限量一直按B/3",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "固/液铝各0.05mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "峰累计OH⁻0.40mol",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "峰后每1OH⁻溶1Al(OH)₃",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "峰后每1OH⁻溶1Al(OH)₃",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "峰后每1OH⁻溶1Al(OH)₃",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "酸分子mol与H⁺当量不可混",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "酸分子mol与H⁺当量不可混",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "铝未耗尽",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "铝未耗尽",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Al(OH)₃0.05mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "Al(OH)₃+OH⁻→[Al(OH)₄]⁻",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "超过初始Al量",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "超过初始Al量",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0007-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "OH⁻0.40mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "先H⁺+OH⁻→H₂O",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "先H⁺+OH⁻→H₂O",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0007-APPLY-1",
+            "CHEM-ELEM-0007-APPLY-2",
+            "CHEM-ELEM-0006-APPLY-1",
+            "CHEM-ELEM-0006-APPLY-2",
+            "CHEM-ELEM-0004-APPLY-2",
+            "CHEM-BASE-0015-APPLY-1",
+            "CHEM-BASE-0015-APPLY-2",
+            "CHEM-BASE-0012-APPLY-1",
+            "CHEM-BASE-0012-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0006",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0004",
+              "scope": "partial-answer",
+              "detail": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0015",
+              "scope": "partial-answer",
+              "detail": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0012",
+              "scope": "partial-answer",
+              "detail": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "沉淀0.05，液相铝0.05mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "峰累计OH⁻0.40mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "再1OH溶1沉淀",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "再1OH溶1沉淀",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "再1OH溶1沉淀",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "扣中和当量",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "扣中和当量",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "Al总量0.10",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "Al总量0.10",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "固体0.05、液相[Al(OH)₄]⁻0.05",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0007-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "峰累计OH⁻0.40mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0007-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；讲解后不再计陌生题独立能力。"
+            },
+            {
+              "excerpt": "再1OH⁻溶1沉淀",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-1",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "再1OH⁻溶1沉淀",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0006-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "再1OH⁻溶1沉淀",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0004-APPLY-2",
+              "reason": "已给过量强碱每1OH⁻溶1Al(OH)₃到液相的关键一段依据；无候选酸溶完整需求、氨水比较或混合Mg固体判断，不称完整答案。"
+            },
+            {
+              "excerpt": "先在横0到0.10中和H⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-1",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "先在横0到0.10中和H⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0015-APPLY-2",
+              "reason": "局部酸碱先核可中和H⁺当量再分段计量的方法；这里是铝盐的游离酸，不给碳酸根逐步质子化/CO₂及时逸出的比例或候选气体数值。"
+            },
+            {
+              "excerpt": "铝和0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-1",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            },
+            {
+              "excerpt": "铝和0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0012-APPLY-2",
+              "reason": "局部系数比必须受实际反应物/铝总量限制的方法；本课沉淀再溶解，不给候选H₂/O₂或A/B的限量判断/完整产量。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "source_files": [
+    "physics-kinematics-source.json",
+    "physics-kinematics-four-candidate/tools/content/physics_foundations_four_revision.json",
+    "physics-foundations-four-candidate/tools/content/physics_foundations_four_baseline.json"
+  ],
+  "figures": {
+    "b01-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-b01-e1-given.svg",
+      "title": "列车过桥：长度与起止事件",
+      "description": "列车长200 m，桥长800 m；车头刚到桥左端，列车以20 m/s向右匀速运动。终止事件为车尾刚离桥。没有标车头总路程或通过时间。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b01-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-b01-e2-given.svg",
+      "title": "两车对地向东的速度",
+      "description": "两车速度箭头从同一参考位置比较，甲向东12 m/s，乙向东8 m/s。未标相对速度。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b02-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-b02-e1-given.svg",
+      "title": "两个等大力的 120° 夹角",
+      "description": "共点O处两个10 N力，F₁朝右上、F₂朝右下，两力夹角120°；与本课既有综合解析图同向。题目未指定绝对空间方向。未画合力及其方向。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b02-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-b02-e2-given.svg",
+      "title": "初末速度与方向",
+      "description": "初速度向东5 m/s，末速度向西3 m/s。给定图只比较两已知速度，不加入速度变化量或加速度答案。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b04-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-b04-e1-given.svg",
+      "title": "电源的 U–I 直线",
+      "description": "U–I直线经过电流0 A、端电压3.0 V，以及电流1.0 A、端电压2.5 V。坐标轴均从零起，单位安、伏。不标斜率、内阻或电动势名称。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b04-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-b04-e2-given.svg",
+      "title": "两段恒速的 v–t 图",
+      "description": "时间0至2 s速度3 m/s，2至4 s速度−1 m/s。t=2 s的瞬时取值未指定，两端用空心点，不画过渡斜坡。无面积填色、计算结果或位移答案。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b05-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-b05-e1-given.svg",
+      "title": "同一次自由下落，两种系统边界",
+      "description": "小球起初静止，位于地球上方；左侧虚线只围小球，右侧虚线包括小球和地球。两图为同一过程的两种系统选取。给定图不画力，不标守恒结论。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b05-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-b05-e1-solution.svg",
+      "title": "同一次自由下落，两种系统边界",
+      "description": "小球起初静止，位于地球上方；左侧虚线只围小球，右侧虚线包括小球和地球。两图为同一过程的两种系统选取。左图地球引力对小球是外力，冲量非零；右图两物体间引力为内力，总动量在忽略其他天体作用时守恒。",
+      "width": 800,
+      "height": 500,
+      "stage": "solution"
+    },
+    "b05-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-b05-e2-solution.svg",
+      "title": "从静止加速：动量发生变化",
+      "description": "物体从初动量零变为非零动量，合外力冲量对应动量变化；示意沿实际加速方向为正，不用箭长比较动量与冲量以外不同量。",
+      "width": 800,
+      "height": 500,
+      "stage": "solution"
+    },
+    "m01-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m01-e1-given.svg",
+      "title": "向东再向西的两段行走",
+      "description": "学生从A向东60 m到B，用时30 s；再从B向西20 m到C，用时10 s。路径按长度比例示意，上下错开并非两条道路。不给终点坐标、总位移、总路程或平均量答案。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m01-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m01-e1-solution.svg",
+      "title": "向东再向西的两段行走",
+      "description": "学生从A向东60 m到B，用时30 s；再从B向西20 m到C，用时10 s。路径按长度比例示意，上下错开并非两条道路。位移向东40 m，路程80 m，总时间40 s；平均速度向东1 m/s，平均速率2 m/s。",
+      "width": 800,
+      "height": 600,
+      "stage": "solution"
+    },
+    "m01-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m01-e2-given.svg",
+      "title": "等距离往返的两段速率",
+      "description": "A到B去程速率3 m/s，B到A回程速率6 m/s，两程距离相等且未指定数值。不标时间比或全程平均速率。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m01-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m01-e2-solution.svg",
+      "title": "等距离往返的两段速率",
+      "description": "A到B去程速率3 m/s，B到A回程速率6 m/s，两程距离相等且未指定数值。设单程ℓ，两程时间ℓ/3和ℓ/6，平均速率4 m/s，返回起点平均速度为零。",
+      "width": 800,
+      "height": 520,
+      "stage": "solution"
+    },
+    "m02-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m02-e1-given.svg",
+      "title": "初速度与恒加速度的相反方向",
+      "description": "以向右为x正方向，初速度−6 m/s向左，加速度+2 m/s²向右。题目询问前2 s的速率变化。未给末速度或转向时间，箭长不比较不同物理量。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m02-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m02-e1-solution.svg",
+      "title": "负速度逐渐接近零",
+      "description": "v–t图线从(0 s,−6 m/s)到(2 s,−2 m/s)，斜率+2 m/s²；该区间速度始终为负，速率由6减至2 m/s。下方同尺度速度箭头由左向6缩为左向2。",
+      "width": 800,
+      "height": 600,
+      "stage": "solution"
+    },
+    "m02-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m02-e2-given.svg",
+      "title": "初末速度与方向",
+      "description": "初速度向东4 m/s，末速度向西2 m/s。相隔3 s。给定图只比较两已知速度，不加入速度变化量或加速度答案。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m02-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m02-e2-solution.svg",
+      "title": "在速度轴上作末速度减初速度",
+      "description": "初速度向东4 m/s，末速度向西2 m/s。相隔3 s。取东为正，速度变化向西6 m/s。平均加速度向西2 m/s²。",
+      "width": 800,
+      "height": 500,
+      "stage": "solution"
+    },
+    "m03-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m03-e1-given.svg",
+      "title": "汽车开始制动的状态",
+      "description": "汽车初速度20 m/s，制动加速度大小5 m/s²、方向与初速度相反，求制动开始后6 s内位移。给定图只有初态车辆和两已知方向，不画求得的停车时刻。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m03-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m03-e1-solution.svg",
+      "title": "先停车，再保持静止",
+      "description": "v–t图从(0 s,20 m/s)直线下降到(4 s,0)，再沿零速度到6 s。制动段三角形面积40 m，后2 s静止；总位移40 m，不继续外推负速度。",
+      "width": 800,
+      "height": 500,
+      "stage": "solution"
+    },
+    "m03-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m03-e2-solution.svg",
+      "title": "恒加速度下的速度与位移",
+      "description": "v–t直线由(0 s,2 m/s)升到(4 s,14 m/s)，斜率3 m/s²。面积拆成8 m矩形和24 m三角形，位移32 m。",
+      "width": 800,
+      "height": 500,
+      "stage": "solution"
+    },
+    "b01-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-b01-q-check.svg",
+      "title": "飞轮的转轴与边缘点",
+      "description": "飞轮绕通过圆心O、垂直图面的轴转动，P在轮缘。圆形为用于定位的飞轮示意，箭头只示意旋转；没有给角速度或线速度公式。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b04-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-b04-q-check.svg",
+      "title": "弹簧的 F–x 直线",
+      "description": "弹簧F–x图为过原点直线，斜率100 N/m，伸长范围0至0.10 m。图只标已知斜率与横坐标范围，不标末力数值或面积结果。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "b05-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-b05-q-check.svg",
+      "title": "两车与压缩弹簧组成的系统",
+      "description": "光滑水平面上两车由中间压缩弹簧推开，虚线圈出两车与弹簧系统。忽略弹簧质量和损耗。题设未规定两车质量或初速度，图中不另加这些条件。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    },
+    "m01-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-m01-q-check.svg",
+      "title": "沿半圆从一端走到另一端",
+      "description": "半径R的半圆轨迹由左端A至右端B，O为圆心，标出一条半径。没有画起终点连线作为位移答案，没有标弧长或直径数值。",
+      "width": 800,
+      "height": 500,
+      "stage": "given"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-BASE-0001",
+      "index": 0,
+      "problem": "【原创母题】一列长$200\\,\\mathrm{m}$的列车以$20\\,\\mathrm{m/s}$匀速通过长$800\\,\\mathrm{m}$的桥。从车头上桥到车尾离桥需多久？能否忽略车长？",
+      "given": "b01-e1-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0001",
+      "index": 1,
+      "problem": "【原创训练题】甲车对地向东$12\\,\\mathrm{m/s}$，乙车对地向东$8\\,\\mathrm{m/s}$。甲对乙的速度多大、方向如何？",
+      "given": "b01-e2-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0002",
+      "index": 0,
+      "problem": "【原创母题】两个力大小均为$10\\,\\mathrm{N}$，夹角为$120^\\circ$。求合力大小和方向。",
+      "given": "b02-e1-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0002",
+      "index": 1,
+      "problem": "【原创训练题】向东$5\\,\\mathrm{m/s}$的速度变为向西$3\\,\\mathrm{m/s}$，求速度变化量。",
+      "given": "b02-e2-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0003",
+      "index": 0,
+      "problem": "【原创母题】有人写匀加速位移为$x=v_0t+at$。用量纲指出问题，并给出正确形式。",
+      "given": null,
+      "solution": null,
+      "reason": "纯量纲代数辨析，题目未给具体运动情境或坐标；题设无需图。解析依靠量纲与恒加速度推导，不用文字流程框替代物理图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0003",
+      "index": 1,
+      "problem": "【原创训练题】把$72\\,\\mathrm{km/h}$换成国际单位，并求以此速度匀速运行$5\\,\\mathrm{s}$的路程。",
+      "given": null,
+      "solution": null,
+      "reason": "只需单位换算和匀速路程计算，未给方向或轨迹；题设、解析均无需另造空间图。旧课程总结图若保留，只能位于解析阶段。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0004",
+      "index": 0,
+      "problem": "【原创母题】某电源端电压$U-I$图经过$(0,3.0\\,\\mathrm{V})$和$(1.0\\,\\mathrm{A},2.5\\,\\mathrm{V})$。写直线关系并解释截距、斜率。",
+      "given": "b04-e1-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0004",
+      "index": 1,
+      "problem": "【原创训练题】某$v-t$图在前$2\\,\\mathrm{s}$恒为$3\\,\\mathrm{m/s}$，后$2\\,\\mathrm{s}$恒为$-1\\,\\mathrm{m/s}$。求位移。",
+      "given": "b04-e2-given",
+      "solution": null,
+      "reason": "题设图只展示原题已知对象、方向、长度或图像数据。无需新增解析图：本课原guide解释区已有综合解析SVG，保持首批guide结构和正文不变；原综合图不能用作题设图。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0005",
+      "index": 0,
+      "problem": "【原创母题】小球从静止自由下落，不计空气阻力。对“小球”与“小球和地球”两个系统分别判断动量守恒条件。",
+      "given": "b05-e1-given",
+      "solution": "b05-e1-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-BASE-0005",
+      "index": 1,
+      "problem": "【原创训练题】一个物体在水平恒力作用下从静止加速。能否因“初速度为零”写动量守恒？",
+      "given": null,
+      "solution": "b05-e2-solution",
+      "reason": "题设为从静止在水平恒力下加速的概念判断，没有多物体或方向定位歧义，无需给定图；解析用两个动量状态与合外力冲量帮助辨清“初值为零”和“守恒”。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0001",
+      "index": 0,
+      "problem": "【原创母题】学生向东走$60\\,\\mathrm{m}$用$30\\,\\mathrm{s}$，再向西走$20\\,\\mathrm{m}$用$10\\,\\mathrm{s}$。求全程平均速度和平均速率。",
+      "given": "m01-e1-given",
+      "solution": "m01-e1-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0001",
+      "index": 1,
+      "problem": "【原创训练题】等距离去程速率$3\\,\\mathrm{m/s}$、回程$6\\,\\mathrm{m/s}$，全程平均速率是多少？",
+      "given": "m01-e2-given",
+      "solution": "m01-e2-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0002",
+      "index": 0,
+      "problem": "【原创母题】某物体沿直线运动，初速度$-6\\,\\mathrm{m/s}$，加速度恒为$2\\,\\mathrm{m/s^2}$。前$2\\,\\mathrm{s}$速率怎样变化？",
+      "given": "m02-e1-given",
+      "solution": "m02-e1-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0002",
+      "index": 1,
+      "problem": "【原创训练题】速度从向东$4\\,\\mathrm{m/s}$变为向西$2\\,\\mathrm{m/s}$，历时$3\\,\\mathrm{s}$，平均加速度如何？",
+      "given": "m02-e2-given",
+      "solution": "m02-e2-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0003",
+      "index": 0,
+      "problem": "【原创母题】汽车以$20\\,\\mathrm{m/s}$行驶，制动加速度大小$5\\,\\mathrm{m/s^2}$，求制动开始后$6\\,\\mathrm{s}$内位移。",
+      "given": "m03-e1-given",
+      "solution": "m03-e1-solution",
+      "reason": "阅读时需要辨清系统边界、过程方向或已知初态，题设图只画已知；解析图补充物理关系与求得结果。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0003",
+      "index": 1,
+      "problem": "【原创训练题】初速度$2\\,\\mathrm{m/s}$、加速度$3\\,\\mathrm{m/s^2}$，$4\\,\\mathrm{s}$后的速度和位移是多少？",
+      "given": null,
+      "solution": "m03-e2-solution",
+      "reason": "题设为单段匀变速直线运动的数值条件，速度和加速度同号已明确，无需重复给定图；解析的真实v–t直线与面积分解再显示末速度和位移。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-BASE-0001-practice",
+      "prompt": "甲车对地向东$12\\,\\mathrm{m/s}$，乙车对地向东$8\\,\\mathrm{m/s}$。甲对乙的速度多大、方向如何？",
+      "given": "b01-e2-given",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "一列长$200\\,\\mathrm{m}$的列车以$20\\,\\mathrm{m/s}$匀速通过长$800\\,\\mathrm{m}$的桥。从车头上桥到车尾离桥需多久？能否忽略车长？"
+    },
+    {
+      "question_id": "PHY-BASE-0001-check",
+      "prompt": "研究飞轮边缘一点的线速度，能否将整个飞轮视为质点？说明理由。",
+      "given": "b01-q-check",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "一列长$200\\,\\mathrm{m}$的列车以$20\\,\\mathrm{m/s}$匀速通过长$800\\,\\mathrm{m}$的桥。从车头上桥到车尾离桥需多久？能否忽略车长？"
+    },
+    {
+      "question_id": "PHY-BASE-0002-practice",
+      "prompt": "向东$5\\,\\mathrm{m/s}$的速度变为向西$3\\,\\mathrm{m/s}$，求速度变化量。",
+      "given": "b02-e2-given",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "两个力大小均为$10\\,\\mathrm{N}$，夹角为$120^\\circ$。求合力大小和方向。"
+    },
+    {
+      "question_id": "PHY-BASE-0002-check",
+      "prompt": "两个大小分别为$3\\,\\mathrm{N}$和$5\\,\\mathrm{N}$的力，能否合成为$1\\,\\mathrm{N}$？",
+      "given": null,
+      "reason": "只有两力大小，夹角尚未指定；画任意固定夹角会偷添条件，画极端合力又会提示答案，故不给题设图。",
+      "context": "两个力大小均为$10\\,\\mathrm{N}$，夹角为$120^\\circ$。求合力大小和方向。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-practice",
+      "prompt": "把$72\\,\\mathrm{km/h}$换成国际单位，并求以此速度匀速运行$5\\,\\mathrm{s}$的路程。",
+      "given": null,
+      "reason": "纯单位换算和匀速路程计算，没有具体方向或轨迹需定位，题设无需图。",
+      "context": "有人写匀加速位移为$x=v_0t+at$。用量纲指出问题，并给出正确形式。"
+    },
+    {
+      "question_id": "PHY-BASE-0003-check",
+      "prompt": "$T=\\sqrt{m/k}$和$T=2\\pi\\sqrt{m/k}$都量纲正确，能仅凭量纲选出弹簧振子周期吗？",
+      "given": null,
+      "reason": "比较两个含无量纲系数的公式，未提供具体振子参数或几何结构；直接量纲辨析，题设无需图。",
+      "context": "有人写匀加速位移为$x=v_0t+at$。用量纲指出问题，并给出正确形式。"
+    },
+    {
+      "question_id": "PHY-BASE-0004-practice",
+      "prompt": "某$v-t$图在前$2\\,\\mathrm{s}$恒为$3\\,\\mathrm{m/s}$，后$2\\,\\mathrm{s}$恒为$-1\\,\\mathrm{m/s}$。求位移。",
+      "given": "b04-e2-given",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "某电源端电压$U-I$图经过$(0,3.0\\,\\mathrm{V})$和$(1.0\\,\\mathrm{A},2.5\\,\\mathrm{V})$。写直线关系并解释截距、斜率。"
+    },
+    {
+      "question_id": "PHY-BASE-0004-check",
+      "prompt": "弹簧$F-x$图为过原点直线，斜率为$100\\,\\mathrm{N/m}$。从伸长$0$到$0.10\\,\\mathrm{m}$，曲线下面积多少，表示什么？",
+      "given": "b04-q-check",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "某电源端电压$U-I$图经过$(0,3.0\\,\\mathrm{V})$和$(1.0\\,\\mathrm{A},2.5\\,\\mathrm{V})$。写直线关系并解释截距、斜率。"
+    },
+    {
+      "question_id": "PHY-BASE-0005-practice",
+      "prompt": "一个物体在水平恒力作用下从静止加速。能否因“初速度为零”写动量守恒？",
+      "given": null,
+      "reason": "单物体受水平恒力从静止加速，文字已给充分条件；题设若加合外力或动量变化图会抢先提示守恒结论。",
+      "context": "小球从静止自由下落，不计空气阻力。对“小球”与“小球和地球”两个系统分别判断动量守恒条件。"
+    },
+    {
+      "question_id": "PHY-BASE-0005-check",
+      "prompt": "光滑水平面上压缩的弹簧推开两个小车。选两车与弹簧为系统，不计弹簧质量和损耗，哪两类守恒可同时使用？",
+      "given": "b05-q-check",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "小球从静止自由下落，不计空气阻力。对“小球”与“小球和地球”两个系统分别判断动量守恒条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0001-practice",
+      "prompt": "等距离去程速率$3\\,\\mathrm{m/s}$、回程$6\\,\\mathrm{m/s}$，全程平均速率是多少？",
+      "given": "m01-e2-given",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "学生向东走$60\\,\\mathrm{m}$用$30\\,\\mathrm{s}$，再向西走$20\\,\\mathrm{m}$用$10\\,\\mathrm{s}$。求全程平均速度和平均速率。"
+    },
+    {
+      "question_id": "PHY-MECH-0001-check",
+      "prompt": "物体沿半径$R$的半圆从一端到另一端，路程和位移大小分别是多少？",
+      "given": "m01-q-check",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "学生向东走$60\\,\\mathrm{m}$用$30\\,\\mathrm{s}$，再向西走$20\\,\\mathrm{m}$用$10\\,\\mathrm{s}$。求全程平均速度和平均速率。"
+    },
+    {
+      "question_id": "PHY-MECH-0002-practice",
+      "prompt": "速度从向东$4\\,\\mathrm{m/s}$变为向西$2\\,\\mathrm{m/s}$，历时$3\\,\\mathrm{s}$，平均加速度如何？",
+      "given": "m02-e2-given",
+      "reason": "复用同题已知图或专用对象／图像定位图；不画所求量、不添加原题未给条件。",
+      "context": "某物体沿直线运动，初速度$-6\\,\\mathrm{m/s}$，加速度恒为$2\\,\\mathrm{m/s^2}$。前$2\\,\\mathrm{s}$速率怎样变化？"
+    },
+    {
+      "question_id": "PHY-MECH-0002-check",
+      "prompt": "匀速圆周运动的平均速率不变，能推出加速度为零吗？",
+      "given": null,
+      "reason": "题目只作匀速圆周运动的概念推断，没有点位或数值需读图；在题设添切向速度比较或向心加速度会直接提示答案。",
+      "context": "某物体沿直线运动，初速度$-6\\,\\mathrm{m/s}$，加速度恒为$2\\,\\mathrm{m/s^2}$。前$2\\,\\mathrm{s}$速率怎样变化？"
+    },
+    {
+      "question_id": "PHY-MECH-0003-practice",
+      "prompt": "初速度$2\\,\\mathrm{m/s}$、加速度$3\\,\\mathrm{m/s^2}$，$4\\,\\mathrm{s}$后的速度和位移是多少？",
+      "given": null,
+      "reason": "单段直线匀变速的初速度、恒加速度和时间已明给，没有图像读取或几何关系，题设无需图。",
+      "context": "汽车以$20\\,\\mathrm{m/s}$行驶，制动加速度大小$5\\,\\mathrm{m/s^2}$，求制动开始后$6\\,\\mathrm{s}$内位移。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-check",
+      "prompt": "只知初末速率相同，能推出匀变速过程位移为零吗？",
+      "given": null,
+      "reason": "初末速度的方向未指定，不能用单一方向示意冒充题设；保留这种不确定性作概念判断。",
+      "context": "汽车以$20\\,\\mathrm{m/s}$行驶，制动加速度大小$5\\,\\mathrm{m/s^2}$，求制动开始后$6\\,\\mathrm{s}$内位移。"
+    }
+  ],
+  "summary_diagram_policy": "Existing physics-foundations summary assets are untouched and contain answers; keep them in explanation-only UI. The catalog does not use them as given-stage figures. BASE0003 has no newly manufactured text-flowchart substitute.",
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "rasterizer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "svg_count": 24,
+    "given_count": 16,
+    "solution_count": 8,
+    "contact_sheets": [
+      "figure-contact-01.png",
+      "figure-contact-02.png",
+      "figure-contact-03.png",
+      "figure-contact-04.png"
+    ],
+    "exact_source_text_checks": "PASS: 16 examples and 16 formal prompts; FIRST4 also match original baseline.",
+    "asset_reference_checks": "PASS: all 24 SVG assets referenced; stage and viewBox checks pass; no script, external href or foreignObject.",
+    "notes": "All 24 SVGs rasterized, visually inspected in contact sheets; changed labels rechecked individually. Existing 4 first-batch summaries separately rasterized and reviewed. No browser, UI, mobile-layout, source-card, JavaScript, upload, Git or deployment action performed.",
+    "svg_assets_frozen": true,
+    "last_targeted_correction": "Final targeted correction: b05-e2-solution momentum and total external impulse arrows are both 129 px, pointing right; this reflects p0=0 and p=Δp=I. Only this SVG changed. The updated PNG was rerendered with Inkscape and visually inspected, and contact sheet 02 was refreshed. No new hashes computed."
+  },
+  "knowledge_ids": [
+    "PHY-BASE-0001",
+    "PHY-BASE-0002",
+    "PHY-BASE-0003",
+    "PHY-BASE-0004",
+    "PHY-BASE-0005",
+    "PHY-MECH-0001",
+    "PHY-MECH-0002",
+    "PHY-MECH-0003"
+  ],
+  "new_knowledge_ids": [
+    "PHY-BASE-0005",
+    "PHY-MECH-0001",
+    "PHY-MECH-0002",
+    "PHY-MECH-0003"
+  ]
+}

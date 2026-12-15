@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" width="760" height="444" role="img" aria-label="英语句法层级拆解示意图：主句主干跨越定语从句与多层后置定语">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .card { fill: #ffffff; stroke: #d8e2dd; stroke-width: 1.2; }
+      .card-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .core-box { fill: #edf5f1; stroke: #245f52; stroke-width: 1.6; }
+      .core-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .sub-box { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; stroke-dasharray: 4 3; }
+      .sub-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 13.5px; fill: #6b450c; text-anchor: middle; dominant-baseline: central; }
+      .prep-box { fill: #f6f8f7; stroke: #8aa39a; stroke-width: 1.3; stroke-dasharray: 4 3; }
+      .prep-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .role-lbl { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .note-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .note-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .bridge-arc { fill: none; stroke: #245f52; stroke-width: 2; }
+      .mod-arc { fill: none; stroke: #c48b2e; stroke-width: 1.6; }
+      .mod-arc-gray { fill: none; stroke: #8aa39a; stroke-width: 1.6; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c48b2e"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8aa39a"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="444" rx="10"/>
+
+  <rect class="hdr-pill" x="150" y="14" width="460" height="32" rx="16"/>
+  <text class="hdr-txt" x="380" y="30">句法层级剥离：外层主句骨架 × 内层下沉括号</text>
+
+  <!-- 卡片一：主句 + 内层定语从句 -->
+  <rect class="card" x="20" y="58" width="720" height="148" rx="10"/>
+  <text class="card-title" x="36" y="78">示例一 · 先分主从层级，两个谓语各归其位</text>
+
+  <!-- 跨越括号直连 S -> V -->
+  <path class="bridge-arc" d="M 74 122 C 74 96, 498 96, 498 120" marker-end="url(#arr-teal)"/>
+  <rect x="166" y="92" width="234" height="22" rx="4" fill="#ffffff"/>
+  <text class="role-lbl" x="283" y="103">跨过内层括号直连主句 S → V</text>
+
+  <!-- 主句外层块 -->
+  <rect class="core-box" x="30" y="122" width="88" height="32" rx="6"/>
+  <text class="core-txt" x="74" y="138">The book</text>
+
+  <rect class="core-box" x="444" y="122" width="108" height="32" rx="6"/>
+  <text class="core-txt" x="498" y="138">has changed</text>
+
+  <rect class="core-box" x="560" y="122" width="168" height="32" rx="6"/>
+  <text class="core-txt" x="644" y="138">my view of science.</text>
+
+  <!-- 内层定语从句下沉 -->
+  <rect class="sub-box" x="126" y="146" width="310" height="30" rx="6"/>
+  <text class="sub-txt" x="281" y="161">[ that my teacher recommended last week ]</text>
+  <path class="mod-arc" d="M 126 161 Q 94 170, 76 157" marker-end="url(#arr-amber)"/>
+  <text class="note-amber" x="281" y="191">内层从句（含谓语 recommended），修饰 The book</text>
+
+  <!-- 卡片二：多层后置定语 + 主谓一致 -->
+  <rect class="card" x="20" y="218" width="720" height="154" rx="10"/>
+  <text class="card-title" x="36" y="238">示例二 · 多层后置定语回指，跨越近邻复数找单数中心词</text>
+
+  <!-- 主谓一致跨越线 -->
+  <path class="bridge-arc" d="M 86 280 C 86 254, 578 254, 578 278" marker-end="url(#arr-teal)"/>
+  <rect x="192" y="250" width="276" height="22" rx="4" fill="#ffffff"/>
+  <text class="role-lbl" x="330" y="261">单数中心词 quality → 单数系动词 was</text>
+
+  <rect class="core-box" x="32" y="280" width="108" height="32" rx="6"/>
+  <text class="core-txt" x="86" y="296">The quality</text>
+
+  <rect class="prep-box" x="152" y="294" width="148" height="30" rx="6"/>
+  <text class="prep-txt" x="226" y="309">[ of the answers ]</text>
+
+  <rect class="prep-box" x="312" y="310" width="186" height="30" rx="6"/>
+  <text class="prep-txt" x="405" y="325">( from the two groups )</text>
+
+  <rect class="core-box" x="512" y="280" width="132" height="32" rx="6"/>
+  <text class="core-txt" x="578" y="296">was different.</text>
+
+  <!-- 修饰弧线明确从左侧弧向目标底边外侧中点 -->
+  <path class="mod-arc-gray" d="M 152 309 Q 118 327, 89 315" marker-end="url(#arr-gray)"/>
+  <path class="mod-arc-gray" d="M 312 325 Q 268 342, 229 327" marker-end="url(#arr-gray)"/>
+  <text class="note-red" x="420" y="356">近邻复数 groups 在修饰层内，不决定主句单复数</text>
+  <text class="role-lbl" x="692" y="288">SP 主干</text>
+  <text class="role-lbl" x="692" y="308">（主系表）</text>
+
+  <!-- 底部规律带（两行宽松排布） -->
+  <rect class="foot-bar" x="20" y="382" width="720" height="50" rx="8"/>
+  <text class="foot-txt" x="36" y="397">缩句原则：<tspan class="foot-em">定语从句、后置介词短语、同位语</tspan>可暂用括号收拢；</text>
+  <text class="foot-txt" x="36" y="418">但 <tspan class="foot-em">SVOC 中的宾补</tspan>（如 find their classrooms）属于主干，不能删。</text>
+</svg>

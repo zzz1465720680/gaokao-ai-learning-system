@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "version": "KB v2.0",
+    "builtAt": "2026-09-15",
+    "total": 242,
+    "skillCoverage": {
+      "total": 80,
+      "covered": 80,
+      "missing": []
+    },
+    "modules": {
+      "B": {
+        "entries": 43,
+        "skills": 20,
+        "covered": 20
+      },
+      "E": {
+        "entries": 14,
+        "skills": 6,
+        "covered": 6
+      },
+      "D": {
+        "entries": 10,
+        "skills": 6,
+        "covered": 6
+      },
+      "C": {
+        "entries": 23,
+        "skills": 13,
+        "covered": 13
+      },
+      "F": {
+        "entries": 39,
+        "skills": 10,
+        "covered": 10
+      },
+      "A": {
+        "entries": 89,
+        "skills": 12,
+        "covered": 12
+      },
+      "G": {
+        "entries": 14,
+        "skills": 6,
+        "covered": 6
+      },
+      "H": {
+        "entries": 6,
+        "skills": 3,
+        "covered": 3
+      },
+      "I": {
+        "entries": 4,
+        "skills": 4,
+        "covered": 4
+      }
+    },
+    "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+  },
+  "sample_entries": [
+    {
+      "id": "GRAM-0001",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "五种基本句型",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [],
+      "skillIds": [
+        "B1.1.1"
+      ],
+      "unitIds": [
+        "B-001",
+        "E-005"
+      ],
+      "what": "英语句子由「主语 + 谓语」为核心，按谓语后是否需要补足成分分为五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾补。",
+      "why": "从句、非谓语、语法填空的判断全都建立在「先找出主谓」之上；主语都找不准，后面所有考点都会连锁出错。",
+      "rules": [
+        "先找谓语动词，再往前找主语，句子主干即确定。",
+        "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+        "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+      ],
+      "conditions": [
+        "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+      ],
+      "formula": "主语 + 谓语 → 主干；再看谓语后缺什么成分",
+      "positives": [
+        "The news made us happy.",
+        "He gave me a book."
+      ],
+      "negatives": [
+        "The news made us happily.",
+        "He gave a book me."
+      ],
+      "examples": [
+        {
+          "en": "The new library, which was built last year, attracts many students.",
+          "zh": "去年建成的那座新图书馆吸引了很多学生。",
+          "analysis": "去掉 which 从句后主干是 The new library attracts many students —— 主谓宾。"
+        },
+        {
+          "en": "The reason why he was late remains a mystery.",
+          "zh": "他迟到的原因仍是个谜。",
+          "analysis": "去掉 why 从句后主干 The reason remains a mystery —— 主系表，mystery 是表语。"
+        }
+      ],
+      "examHow": [
+        "语法填空：判断空格该填谓语还是非谓语，先靠主干判断",
+        "阅读长难句：先剥出主干再读修饰成分"
+      ],
+      "examTraps": [
+        "看到 that/which 从句就忘了主干，误判谓语",
+        "把系动词后的表语当宾语，误用宾格代词"
+      ],
+      "pitfalls": [
+        "主谓一致判断错误（主干找错导致）",
+        "双宾语位置颠倒"
+      ],
+      "vsSimilar": [
+        {
+          "name": "从句分析",
+          "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+        }
+      ],
+      "typicalErrors": [
+        "The news made us happily. → happy（宾补与宾语构成逻辑主表关系，用形容词）",
+        "He gave a book me. → He gave me a book.（双宾语顺序：人 + 物）"
+      ],
+      "trainItems": [
+        "划出 10 个长句的主语与谓语并标句型",
+        "判断 15 个句子的句型类别",
+        "找出 8 个句中多余的谓语动词"
+      ],
+      "testItems": [
+        "10 句标句型全对",
+        "能口述「先找谓语再找主语」的判断顺序"
+      ],
+      "mastery": "10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。",
+      "related": [
+        "GRAM-0002",
+        "GRAM-0101"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "基本句型与成分",
+      "learning_objectives": [
+        "能识别：出现「句子较长、从句嵌套时，用括号括起所有从句，露出主干」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：先找谓语动词，再往前找主语，句子主干即确定。）。",
+        "能迁移：按「主语 + 谓语 → 主干；再看谓语后缺什么成分」的判断流程独立完成同类题目。",
+        "达标线：10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。"
+      ],
+      "memory_tips": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。",
+      "question_ids": [
+        "Q-GRAM-SENT-000001",
+        "Q-GRAM-SENT-000002",
+        "Q-GRAM-SENT-000003",
+        "Q-GRAM-SENT-000004",
+        "Q-GRAM-SENT-000005",
+        "Q-GRAM-SENT-000006",
+        "Q-GRAM-SENT-000007",
+        "Q-GRAM-SENT-000008",
+        "Q-GRAM-SENT-000017",
+        "Q-GRAM-SENT-000019"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK",
+      "foundation_condition_revisions": [
+        {
+          "id": "EFC-GRAM-0001",
+          "kind": "kb",
+          "entity_id": "GRAM-0001",
+          "knowledge_id": "GRAM-0001",
+          "source": "tools/kbdata/grammar.py",
+          "fields": [
+            {
+              "path": [
+                "rules"
+              ],
+              "before": [
+                "先找谓语动词，再往前找主语，句子主干即确定。",
+                "主系表：系动词（be/look/seem/become/get/turn）后接表语，不是宾语。",
+                "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+              ],
+              "after": [
+                "先找谓语动词，再往前找主语，句子主干即确定。",
+                "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+                "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+              ]
+            },
+            {
+              "path": [
+                "conditions"
+              ],
+              "before": [
+                "句子较长、从句嵌套时，用括号括起所有从句，露出主干"
+              ],
+              "after": [
+                "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+              ]
+            },
+            {
+              "path": [
+                "vsSimilar"
+              ],
+              "before": [
+                {
+                  "name": "从句分析",
+                  "diff": "基本句型只处理主干；从句属于附加层级，先主干后从句，顺序不能反。"
+                }
+              ],
+              "after": [
+                {
+                  "name": "从句分析",
+                  "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+                }
+              ]
+            }
+          ],
+          "anchors": {
+            "id": "GRAM-0001",
+            "skillIds": [
+              "B1.1.1"
+            ],
+            "unitIds": [
+              "B-001",
+              "E-005"
+            ],
+            "prereq": []
+          },
+          "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+          "references": [
+            "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+            "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+          ],
+          "answers_changed": false,
+          "previous_version": null,
+          "memory_tip": {
+            "source": "tools/kb/memory_tips.json",
+            "before": "系动词（be/look/sound/taste/smell/turn/become）后面接形容词，不接副词。",
+            "after": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。"
+          },
+          "version": "english-foundation-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "method": "verified_source_edit",
+          "human_reviewed": false,
+          "independent_review_status": "pending",
+          "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+        }
+      ],
+      "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+    },
+    {
+      "id": "GRAM-0005",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "一般现在时与一般过去时",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0004"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "一般现在时表习惯、真理、客观陈述；一般过去时表过去某一时间发生并已结束的动作。",
+      "why": "语法填空与读后续写的时态底座：续写正文全篇用一般过去时，一旦混淆就是全篇硬伤。",
+      "rules": [
+        "一般现在时：主语第三人称单数，谓语加 -s/-es。",
+        "客观真理、自然规律永远用一般现在时，即使主句是过去时。",
+        "一般过去时：有明确过去时间状语，或叙事中已确立过去时基调。"
+      ],
+      "conditions": [
+        "叙事文本（读后续写）默认一般过去时"
+      ],
+      "formula": "过去时间点 → 一般过去时；习惯/真理 → 一般现在时",
+      "positives": [
+        "The teacher told us that the earth moves around the sun.",
+        "He worked in Beijing for three years."
+      ],
+      "negatives": [
+        "He worked in Beijing since 2020.",
+        "The teacher told us that the earth moved around the sun."
+      ],
+      "examples": [
+        {
+          "en": "The teacher told us that water boils at 100°C.",
+          "zh": "老师告诉我们水在 100 摄氏度沸腾。",
+          "analysis": "主句是过去时，但宾语从句是客观真理，仍用一般现在时 boils。"
+        },
+        {
+          "en": "She looked around and found nobody in the room.",
+          "zh": "她环顾四周，发现屋里没人。",
+          "analysis": "叙事动作依次发生，统一用一般过去时 looked / found。"
+        }
+      ],
+      "examHow": [
+        "语法填空：时间状语明确的动词空",
+        "读后续写：正文时态底盘"
+      ],
+      "examTraps": [
+        "客观真理被误改为过去时",
+        "续写中混用现在时造成时态断裂"
+      ],
+      "pitfalls": [
+        "第三人称单数漏加 -s",
+        "不规则动词过去式拼错"
+      ],
+      "vsSimilar": [
+        {
+          "name": "现在完成时",
+          "diff": "一般过去时强调「过去发生且已结束」，不与 since/so far 连用；现在完成时强调对现在的影响。"
+        }
+      ],
+      "typicalErrors": [
+        "The teacher told us that the earth moved around the sun. → moves",
+        "He worked in Beijing since 2020. → has worked"
+      ],
+      "trainItems": [
+        "默写 30 个不规则动词三态",
+        "10 空时态辨析（一般过去 vs 一般现在）",
+        "续写 1 段，刻意全用一般过去时并自查"
+      ],
+      "testItems": [
+        "不规则动词默写 ≥90%",
+        "10 空 ≥8 对"
+      ],
+      "mastery": "不规则动词默写 ≥90%，时态辨析题 ≥80%，续写正文无时态断裂。",
+      "related": [
+        "GRAM-0004",
+        "WRITE-0028"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「叙事文本（读后续写）默认一般过去时」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：一般现在时：主语第三人称单数，谓语加 -s/-es。）。",
+        "能迁移：按「过去时间点 → 一般过去时；习惯/真理 → 一般现在时」的判断流程独立完成同类题目。",
+        "达标线：不规则动词默写 ≥90%，时态辨析题 ≥80%，续写正文无时态断裂。"
+      ],
+      "memory_tips": "客观真理永远用一般现在时，不受主句过去时影响。",
+      "question_ids": [
+        "Q-GRAM-TENSE-000009",
+        "Q-GRAM-TENSE-000010",
+        "Q-GRAM-TENSE-000011",
+        "Q-GRAM-TENSE-000012",
+        "Q-GRAM-TENSE-000013",
+        "Q-GRAM-TENSE-000014",
+        "Q-GRAM-TENSE-000015",
+        "Q-GRAM-TENSE-000016",
+        "Q-GRAM-TENSE-000034",
+        "Q-GRAM-TENSE-000050"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "READ-0001",
+      "module": "C",
+      "kb": "reading",
+      "nameCn": "细节理解·不可替换词定位法",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [],
+      "skillIds": [
+        "C1.1.1"
+      ],
+      "unitIds": [
+        "R-001",
+        "T-002",
+        "T-007"
+      ],
+      "what": "细节题占比最高（15 题中约 6–8 题）。方法：划出题干中的「不可替换词」（人名、数字、专有名词）→ 回原文定位 → 逐项与定位句比对。正确项是原文的同义替换。",
+      "why": "细节题是阅读提分的基本盘；定位方法稳定后，正确率能快速上升。",
+      "rules": [
+        "优先划人名、地名、数字、时间、专有名词等不可替换词。",
+        "定位后只读定位句及其前后一句，不重读全文。",
+        "正确项 = 原文的同义替换；与原文原词照搬的选项反而常是陷阱。"
+      ],
+      "conditions": [
+        "题干含 According to the passage / Which is true → 细节题"
+      ],
+      "formula": "划不可替换词 → 回原文定位 → 逐项比对",
+      "positives": [
+        "Bees communicate the location of food by performing a special dance. → Bees dance to show where food is."
+      ],
+      "negatives": [
+        "Bees dance whenever they find flowers.（扩大范围）"
+      ],
+      "examples": [
+        {
+          "en": "（原创模拟）定位句：Bees communicate the location of food by performing a special dance.",
+          "zh": "蜜蜂通过跳特殊的舞来传递食物的位置。",
+          "analysis": "选项 Bees dance to show where food is 中 show where food is ↔ communicate the location of food，属同义替换 → 正确。"
+        },
+        {
+          "en": "（原创模拟）干扰项：Bees dance whenever they find flowers.",
+          "zh": "蜜蜂每次找到花就跳舞。",
+          "analysis": "whenever they find flowers 在原文无依据，属程度扩大；C 项 learn dancing from humans 属无中生有。"
+        }
+      ],
+      "examHow": [
+        "卷面：阅读理解第一节 15 题 × 2.5 分",
+        "题干：According to the passage..."
+      ],
+      "examTraps": [
+        "选「眼熟」的选项——与原文原词照搬的常是陷阱",
+        "凭记忆答题不定位"
+      ],
+      "pitfalls": [
+        "定位到错误段落",
+        "忽略同义替换，只找原词"
+      ],
+      "vsSimilar": [
+        {
+          "name": "推理判断题",
+          "diff": "细节题的答案在原文可直接找到；推理题需要由原文推出，不能直接照搬。"
+        }
+      ],
+      "typicalErrors": [
+        "选原词照搬项 → 落入张冠李戴陷阱",
+        "不定位凭印象 → 定位错误段落，连续错 2–3 题"
+      ],
+      "trainItems": [
+        "精做细节题 12 题，逐题标注定位句",
+        "整理 20 组同义替换对",
+        "限时 7 分钟/篇练习定位速度"
+      ],
+      "testItems": [
+        "12 题 ≥80%",
+        "每题能指出定位句"
+      ],
+      "mastery": "细节题 12 题正确率 ≥80%，且每题能指出原文定位句。",
+      "related": [
+        "READ-0009",
+        "READ-0010"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Reading",
+      "topic": "关键词定位法",
+      "learning_objectives": [
+        "能识别：出现「题干含 According to the passage / Which is true → 细节题」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：优先划人名、地名、数字、时间、专有名词等不可替换词。）。",
+        "能迁移：按「划不可替换词 → 回原文定位 → 逐项比对」的判断流程独立完成同类题目。",
+        "达标线：细节题 12 题正确率 ≥80%，且每题能指出原文定位句。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "VOC-0001",
+      "module": "A",
+      "kb": "vocabulary",
+      "nameCn": "rise / raise / arouse 辨析",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [],
+      "skillIds": [
+        "A1.2.1"
+      ],
+      "unitIds": [
+        "P0-003",
+        "T-018"
+      ],
+      "what": "rise 不及物（上升）；raise 及物（举起、筹集）；arouse 及物（引起情绪）。三个词形近但及物性与语义都不同。",
+      "why": "完形与语法填空中高频的动词辨析，也是写作中易错点。",
+      "rules": [
+        "rise 后不能接宾语：Prices rise.",
+        "raise 后必须接宾语：raise money / raise your hand。",
+        "arouse 后接情绪类名词：arouse interest / arouse suspicion。"
+      ],
+      "conditions": [
+        "判断动词后是否需要宾语"
+      ],
+      "formula": "rise（不及物）+ 0 宾语；raise + 宾语；arouse + 情绪名词",
+      "positives": [
+        "Prices rise when the government raises taxes."
+      ],
+      "negatives": [
+        "Prices raise when the government rises taxes."
+      ],
+      "examples": [
+        {
+          "en": "Prices rise when the government raises taxes.",
+          "zh": "政府提高税收时物价上涨。",
+          "analysis": "前半句 rise 不及物（物价自己涨），后半句 raise 及物（政府提高税收）。"
+        },
+        {
+          "en": "The news aroused great public concern.",
+          "zh": "这条消息引起了公众极大关注。",
+          "analysis": "arouse + 情绪名词 concern，表引起情绪。"
+        }
+      ],
+      "examHow": [
+        "完形填空动词辨析空",
+        "语法填空有提示词动词的及物性判断"
+      ],
+      "examTraps": [
+        "rise 后误加宾语",
+        "raise 与 rise 混用"
+      ],
+      "pitfalls": [
+        "arouse 与 arise（出现）混淆",
+        "不判断及物性直接选"
+      ],
+      "vsSimilar": [
+        {
+          "name": "arise",
+          "diff": "arise 表「出现、产生」（问题/情况出现），不及物且书面；arouse 表「引起情绪」，及物。"
+        }
+      ],
+      "typicalErrors": [
+        "Prices raise. → Prices rise.",
+        "The problem raised. → The problem arose."
+      ],
+      "trainItems": [
+        "辨析 6 题（rise/raise/arouse/arise）",
+        "用三词各造 3 句",
+        "完形中标注该组词的线索"
+      ],
+      "testItems": [
+        "辨析题 ≥80%",
+        "造句无及物性错误"
+      ],
+      "mastery": "能在语境中正确区分及物性，辨析题 ≥80%。",
+      "related": [
+        "VOC-0002"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "word": "rise / raise / arouse",
+      "pos": "v.",
+      "phonetic": "/raɪz/ /reɪz/ /əˈraʊz/",
+      "meaningCn": "上升 / 举起、筹集 / 引起（情绪）",
+      "meaningEn": "rise: go up; raise: lift or collect; arouse: cause (a feeling)",
+      "examMeaning": "物价上涨 / 筹集资金、举手 / 引起关注与兴趣",
+      "unfamiliarMeaning": "",
+      "collocations": [
+        "raise money",
+        "raise your hand",
+        "arouse interest",
+        "arouse concern"
+      ],
+      "phrases": [
+        "raise doubts 引起怀疑",
+        "rise sharply 急剧上升"
+      ],
+      "derivatives": [
+        "arising adj.",
+        "raised adj."
+      ],
+      "synonyms": [
+        "increase",
+        "lift",
+        "trigger"
+      ],
+      "antonyms": [
+        "fall",
+        "lower",
+        "calm"
+      ],
+      "forms": "rise–rose–risen；raise–raised–raised；arouse–aroused–aroused",
+      "contexts": [
+        "完形：物价、情绪类语境",
+        "语法填空：及物性判断"
+      ],
+      "confusables": [
+        "arise 出现（不及物）",
+        "arouse 引起情绪（及物）"
+      ],
+      "difficulty": "Intermediate",
+      "frequency": "",
+      "theme": "行为与变化",
+      "relatedGrammar": [
+        "GRAM-0011"
+      ],
+      "relatedReadingSkill": [
+        "READ-0001"
+      ],
+      "domain": "Vocabulary",
+      "topic": "词义辨析组（20 组）",
+      "learning_objectives": [
+        "能识别：出现「判断动词后是否需要宾语」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：rise 后不能接宾语：Prices rise.）。",
+        "能迁移：按「rise（不及物）+ 0 宾语；raise + 宾语；arouse + 情绪名词」的判断流程独立完成同类题目。",
+        "达标线：能在语境中正确区分及物性，辨析题 ≥80%。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    }
+  ]
+}

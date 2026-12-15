@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "source_files": [
+    "js/data/physics.js"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0022",
+    "PHY-MECH-0023",
+    "PHY-MECH-0031",
+    "PHY-MECH-0034"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0022",
+    "PHY-MECH-0023",
+    "PHY-MECH-0031",
+    "PHY-MECH-0034"
+  ],
+  "figures": {
+    "m22-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m22-e1-given.svg",
+      "title": "不打滑皮带连接大小两轮",
+      "description": "小轮半径0.10 m、大轮半径0.25 m，由不打滑皮带连接，小轮角速度10 rad/s。两轮半径按2:5绘制，皮带上下直段均为外公切线。题设图不标边缘速率、大轮角速度或两轮速度关系。开式连接仅作示意；题目不规定皮带交叉与否或转动方向，速率大小结论不依赖此选择。",
+      "width": 800,
+      "height": 644,
+      "stage": "given"
+    },
+    "m22-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m22-e1-solution.svg",
+      "title": "皮带同线速：大轮角速度为 4 rad/s",
+      "description": "小轮边缘速率10×0.10=1.0 m/s。不打滑皮带使大轮边缘速率也为1.0 m/s，大轮角速度为1.0/0.25=4 rad/s。两轮半径按2:5、直皮带为外公切线；开式连接仅作示意；不指定源题未给的皮带交叉与否或转动方向，大小关系不依赖该选择。",
+      "width": 800,
+      "height": 785,
+      "stage": "solution"
+    },
+    "m22-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m22-e2-given.svg",
+      "title": "同一转盘：距轴 r 与 3r 的两点",
+      "description": "同一转盘上A、B距轴分别为r和3r，画在同一径向以便比较，径向距离按r和3r绘制。圆圈表示B的圆轨迹，不规定盘缘位置。仅展示位置与半径，不画速度箭头、共同转角或线速度及角速度之比。没有继承母题的两轮、皮带或数值半径。",
+      "width": 800,
+      "height": 664,
+      "stage": "given"
+    },
+    "m22-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m22-e2-solution.svg",
+      "title": "同盘同角速度，线速度之比为 1 : 3",
+      "description": "同一转盘各点角速度相同，ωA:ωB=1:1；v=ωr，所以vA:vB=1:3。A、B在同一径向仅作比较示意；圆圈为B的轨迹而非指定盘缘，半径与速度箭头长度分别均为1:3，速度箭头竖直向上，与水平半径严格垂直，沿各自圆轨迹的真实切线；仅示意任一转向，不新增转向条件。",
+      "width": 800,
+      "height": 762,
+      "stage": "solution"
+    },
+    "m23-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m23-e1-given.svg",
+      "title": "圆锥摆：绳与竖直夹角 60°",
+      "description": "轻绳长l，连接小球作圆锥摆，绳与竖直夹角60°。绳的水平与竖直投影按√3:1绘制，真实夹角60°；水平圆轨迹仅以椭圆作透视示意。题设图不画受力、张力分量、r=l sin60°、张力结果或角速度结果。",
+      "width": 800,
+      "height": 638,
+      "stage": "given"
+    },
+    "m23-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m23-e1-solution.svg",
+      "title": "圆锥摆：T = 2mg，ω = √(2g/l)",
+      "description": "三个分图分别表示几何截面、真实受力及张力分解。几何中绳对竖直真实60°，水平轨道半径r=l sin60°=√3l/2。真实受力仅沿绳向悬点的张力T和向下mg，T箭长为mg两倍，合力水平向内；没有额外画向心力。另图用T的水平分量与竖直分量替代T，T cos60°=mg、T sin60°=mω²r，故T=2mg，ω=√(2g/l)。各图分列，避免重复添加张力或向心力。",
+      "width": 800,
+      "height": 857,
+      "stage": "solution"
+    },
+    "m23-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m23-e2-given.svg",
+      "title": "半径 20 m，速率 10 m/s 的圆周运动",
+      "description": "水平圆轨道俯视图，半径20 m，P在圆的最右侧，速度10 m/s竖直向上，是该点真实切线。仅选一个运动方向示意，未增加匀速条件、质量、绳长或60°角。题设图不画向心加速度箭头或数值。",
+      "width": 800,
+      "height": 644,
+      "stage": "given"
+    },
+    "m23-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m23-e2-solution.svg",
+      "title": "向心加速度为 5 m/s²，方向指向圆心",
+      "description": "aₙ=v²/r=100/20=5 m/s²。P位于圆的最右侧，蓝速度箭头竖直向上、严格沿切线；橙向心加速度箭头沿水平半径向左指向圆心O。题目只给瞬时速率，未加匀速条件，图不声称向心加速度就是总加速度。",
+      "width": 800,
+      "height": 700,
+      "stage": "solution"
+    },
+    "m31-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m31-e1-given.svg",
+      "title": "恒拉力与水平位移夹角为 60°",
+      "description": "物块水平向右移动4 m，受10 N恒拉力，拉力箭头与向右位移方向真实成60°。初末位置仅表示位移，不假定速度、摩擦或其他力。题设图不画拉力分量或做功结果。",
+      "width": 800,
+      "height": 687,
+      "stage": "given"
+    },
+    "m31-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m31-e1-solution.svg",
+      "title": "沿位移方向分量为 5 N，拉力做功 20 J",
+      "description": "恒拉力10 N与水平位移4 m夹角60°，W=Fs cos60°=20 J。图中斜拉力箭头真实为60°，水平投影Fx=F cos60°=5 N，投影长度为完整力箭长一半，竖直辅助线显示正交投影。竖直位移为零。力箭头和位移箭头采用不同标度，不把位移箭长与力箭长比较。",
+      "width": 800,
+      "height": 749,
+      "stage": "solution"
+    },
+    "m31-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m31-e2-given.svg",
+      "title": "一维力随位移线性增大：0 至 6 N",
+      "description": "一维力随位移从(0 m,0 N)线性增加到(2 m,6 N)。横轴x/m、纵轴Fₓ/N，1 m与3 N分别为中间刻度；曲线准确为直线。题设图只画给定关系，不给面积阴影、面积公式或功的数值。不继承母题10 N、4 m、60°。",
+      "width": 800,
+      "height": 652,
+      "stage": "given"
+    },
+    "m31-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m31-e2-solution.svg",
+      "title": "三角形有向面积对应正功 6 J",
+      "description": "Fₓ随x从(0 m,0 N)线性增至(2 m,6 N)。阴影是图线与x轴之间的正三角形区域，底2 m、高6 N，W=½×2×6=6 N·m=6 J，横纵单位清晰。未把面积写成m²，未使用恒力6 N乘全位移，也未推广平均力到任意非线性变化。",
+      "width": 800,
+      "height": 750,
+      "stage": "solution"
+    },
+    "m34-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m34-e1-given.svg",
+      "title": "2 kg 物块：拉力功与摩擦条件已知",
+      "description": "质量2 kg，初速率3 m/s，水平运动4 m，拉力做功30 J，摩擦恒为3 N且始终反向。以向右运动作方向示意，摩擦箭头向左；4 m标为滑行长度，不将其误作任意往返过程的净位移。图只给已知量，不从做功值虚构恒拉力或拉力角度，也不画摩擦功、总功、初末动能或末速率答案。",
+      "width": 800,
+      "height": 674,
+      "stage": "given"
+    },
+    "m34-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m34-e1-solution.svg",
+      "title": "各力功累计 18 J，末速率 3√3 m/s",
+      "description": "初动能9 J，摩擦做功−3×4=−12 J，拉力做功30 J，重力及支持力不做功，总功18 J。末动能9+18=27 J，由½×2v²=27得v=3√3 m/s。左图功条形按30:12:18绘制，正负仅表示能量转移，不表示力的空间方向。右图初末动能条长按9:27=1:3，不把账面计算当作真实先拉后摩的分段运动。",
+      "width": 800,
+      "height": 739,
+      "stage": "solution"
+    },
+    "m34-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m34-e2-given.svg",
+      "title": "1 kg 物体：速率由 2 变为 6 m/s",
+      "description": "同一物体质量1 kg，初末速率分别2 m/s、6 m/s。两状态分开呈现，只标速率，不画速度方向、路径、位移或具体力。题设图不显示初末动能及合力功，未继承母题2 kg、3 m/s、4 m、30 J、3 N。",
+      "width": 800,
+      "height": 664,
+      "stage": "given"
+    },
+    "m34-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m34-e2-solution.svg",
+      "title": "合力总功等于动能增加量 16 J",
+      "description": "质量1 kg，速率从2 m/s变为6 m/s。初动能½×1×2²=2 J，末动能½×1×6²=18 J，合力功为18−2=16 J。两动能条长按1:9，增量括号准确从初动能2 J末端延伸到18 J末端，表示16 J；不添加运动路径、位移或具体力。",
+      "width": 800,
+      "height": 708,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0022",
+      "index": 0,
+      "problem": "【原创母题】两轮半径分别为$0.10\\,\\mathrm{m}$和$0.25\\,\\mathrm{m}$，由不打滑皮带连接，小轮角速度$10\\,\\mathrm{rad/s}$。求大轮角速度。",
+      "given": "m22-e1-given",
+      "solution": "m22-e1-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0022",
+      "index": 1,
+      "problem": "【原创训练题】同一转盘上两点距轴分别为$r$和$3r$，线速度与角速度大小之比分别是多少？",
+      "given": "m22-e2-given",
+      "solution": "m22-e2-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0023",
+      "index": 0,
+      "problem": "【原创母题】长$l$的轻绳系小球做圆锥摆，绳与竖直夹角$60^\\circ$。求张力和角速度。",
+      "given": "m23-e1-given",
+      "solution": "m23-e1-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0023",
+      "index": 1,
+      "problem": "【原创训练题】半径$20\\,\\mathrm{m}$的水平圆轨道上，速率$10\\,\\mathrm{m/s}$，向心加速度多少？",
+      "given": "m23-e2-given",
+      "solution": "m23-e2-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0031",
+      "index": 0,
+      "problem": "【原创母题】物块沿水平面移动$4\\,\\mathrm{m}$，受到大小$10\\,\\mathrm{N}$、与水平方向夹$60^\\circ$的恒拉力。拉力做功多少？",
+      "given": "m31-e1-given",
+      "solution": "m31-e1-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0031",
+      "index": 1,
+      "problem": "【原创训练题】某一维力随位移由$0$线性增至$6\\,\\mathrm{N}$，位移$2\\,\\mathrm{m}$，求功。",
+      "given": "m31-e2-given",
+      "solution": "m31-e2-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0034",
+      "index": 0,
+      "problem": "【原创母题】$2\\,\\mathrm{kg}$物块初速$3\\,\\mathrm{m/s}$，在水平面运动$4\\,\\mathrm{m}$，拉力做功$30\\,\\mathrm{J}$，摩擦恒为$3\\,\\mathrm{N}$且始终反向。求末速率。",
+      "given": "m34-e1-given",
+      "solution": "m34-e1-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0034",
+      "index": 1,
+      "problem": "【原创训练题】质量$1\\,\\mathrm{kg}$物体速率由$2$变为$6\\,\\mathrm{m/s}$，合力总功多少？",
+      "given": "m34-e2-given",
+      "solution": "m34-e2-solution",
+      "reason": "题设图只含本题已知条件；所求结果、关键关系、力分解和功或动能计算仅在解析图中呈现。第二例严格按原训练题，不继承母题context的额外条件。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0022-practice",
+      "prompt": "同一转盘上两点距轴分别为$r$和$3r$，线速度与角速度大小之比分别是多少？",
+      "context": "两轮半径分别为$0.10\\,\\mathrm{m}$和$0.25\\,\\mathrm{m}$，由不打滑皮带连接，小轮角速度$10\\,\\mathrm{rad/s}$。求大轮角速度。",
+      "given": "m22-e2-given",
+      "reason": "图仅按独立训练prompt绘制，不混入母题context中的质量、半径、角度、功或其他条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0022-check",
+      "prompt": "边缘线速度相等的两个轮，周期一定相等吗？",
+      "context": "两轮半径分别为$0.10\\,\\mathrm{m}$和$0.25\\,\\mathrm{m}$，由不打滑皮带连接，小轮角速度$10\\,\\mathrm{rad/s}$。求大轮角速度。",
+      "given": null,
+      "reason": "检测题比较边缘线速度相等时周期是否相等；不复用同盘或给定数值皮带图，避免把特定半径和转速添加为检测条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0023-practice",
+      "prompt": "半径$20\\,\\mathrm{m}$的水平圆轨道上，速率$10\\,\\mathrm{m/s}$，向心加速度多少？",
+      "context": "长$l$的轻绳系小球做圆锥摆，绳与竖直夹角$60^\\circ$。求张力和角速度。",
+      "given": "m23-e2-given",
+      "reason": "图仅按独立训练prompt绘制，不混入母题context中的质量、半径、角度、功或其他条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0023-check",
+      "prompt": "非匀速圆周运动中，合外力能否直接写成大小$mv^2/r$？",
+      "context": "长$l$的轻绳系小球做圆锥摆，绳与竖直夹角$60^\\circ$。求张力和角速度。",
+      "given": null,
+      "reason": "检测题询问非匀速圆周的合力；不复用圆锥摆真实受力图或径向加速度解析图，避免暗示切向合力为零及提前给结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0031-practice",
+      "prompt": "某一维力随位移由$0$线性增至$6\\,\\mathrm{N}$，位移$2\\,\\mathrm{m}$，求功。",
+      "context": "物块沿水平面移动$4\\,\\mathrm{m}$，受到大小$10\\,\\mathrm{N}$、与水平方向夹$60^\\circ$的恒拉力。拉力做功多少？",
+      "given": "m31-e2-given",
+      "reason": "图仅按独立训练prompt绘制，不混入母题context中的质量、半径、角度、功或其他条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0031-check",
+      "prompt": "合力始终垂直瞬时速度，它对质点做功吗？",
+      "context": "物块沿水平面移动$4\\,\\mathrm{m}$，受到大小$10\\,\\mathrm{N}$、与水平方向夹$60^\\circ$的恒拉力。拉力做功多少？",
+      "given": null,
+      "reason": "检测题已给合力垂直速度；不复用恒拉力60°或变力直线图，以免改变夹角、路径或力随位移规律。"
+    },
+    {
+      "question_id": "PHY-MECH-0034-practice",
+      "prompt": "质量$1\\,\\mathrm{kg}$物体速率由$2$变为$6\\,\\mathrm{m/s}$，合力总功多少？",
+      "context": "$2\\,\\mathrm{kg}$物块初速$3\\,\\mathrm{m/s}$，在水平面运动$4\\,\\mathrm{m}$，拉力做功$30\\,\\mathrm{J}$，摩擦恒为$3\\,\\mathrm{N}$且始终反向。求末速率。",
+      "given": "m34-e2-given",
+      "reason": "图仅按独立训练prompt绘制，不混入母题context中的质量、半径、角度、功或其他条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0034-check",
+      "prompt": "合外力总功为零，能推出合外力为零吗？",
+      "context": "$2\\,\\mathrm{kg}$物块初速$3\\,\\mathrm{m/s}$，在水平面运动$4\\,\\mathrm{m}$，拉力做功$30\\,\\mathrm{J}$，摩擦恒为$3\\,\\mathrm{N}$且始终反向。求末速率。",
+      "given": null,
+      "reason": "检测题询问零总功能否推出零合力；不复用非零总功的母题或训练图，也不提前配反例圆周运动图泄露答案。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "individual_png_directory": "physics-circular-work-review/figure-png",
+    "individual_inspection_report": "physics-circular-work-review/figure-validation.json",
+    "notes": "All 16 SVGs rasterized with Inkscape and individually inspected through actual PNG pixels. Layout fixes and scope clarifications were rerendered and individually viewed again. AI author visual and geometry review passed; no browser integration validation by this worker.",
+    "human_reviewed": false
+  }
+}

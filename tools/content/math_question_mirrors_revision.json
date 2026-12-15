@@ -1,0 +1,260 @@
+{
+  "version": "math-question-mirrors-20261002-v1",
+  "baseline_commit": "cb81797ac1c1f327caed64d6325c7dd39ca55191",
+  "baseline_version": "recovery-20261001-source-clarifications-v2",
+  "baseline_canonical_sha256": "e2dc7e1f6b4224b8060fc148777e06f8ebef3769c4d60560da416858445c9501",
+  "baseline_byte_sha256": "4b1efd78e54e380951916bc90ef3157f31314bf41acbcb25b7621a351ba47e69",
+  "questions_sha256": "eb7845ea04cce3be8b65c9f2e289fe4ef0fb2a9b94338b8e93f45cb285a8a826",
+  "revisions": [
+    {
+      "knowledge_id": "MATH-FUNC-0011",
+      "question_id": "Q-MATH-FUNC-0011-TE-01",
+      "field": "testItems",
+      "index": 0,
+      "previous_text": "【Q-MATH-FUNC-0011-TE-01】$y=f(3x+6)$相对原点$(0,5)$的对应点是什么？\n【答案与解析；作答后显示】$3x+6=0$，得$(-2,5)$。",
+      "text": "【Q-MATH-FUNC-0011-TE-01】已知点$(0,5)$在原函数$y=f(x)$的图象上，求它在变换后图象$y=f(3x+6)$上的对应点。\n【答案与解析；作答后显示】$3x+6=0$，得$(-2,5)$。",
+      "question": {
+        "id": "Q-MATH-FUNC-0011-TE-01",
+        "knowledge_id": "MATH-FUNC-0011",
+        "subject": "math",
+        "type": "open",
+        "stage": "assessment",
+        "prompt": "已知点$(0,5)$在原函数$y=f(x)$的图象上，求它在变换后图象$y=f(3x+6)$上的对应点。",
+        "context": "",
+        "answer": "$3x+6=0$，得$(-2,5)$。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "$y=f(3x+6)$相对原点$(0,5)$的对应点是什么？",
+          "reason": "明确原函数图象上的点，避免把(0,5)误称为坐标原点。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-FUNC-0018",
+      "question_id": "Q-MATH-FUNC-0018-TR-03",
+      "field": "trainItems",
+      "index": 2,
+      "previous_text": "【Q-MATH-FUNC-0018-TR-03】中点恰为零时是否还需继续二分？\n【答案与解析；作答后显示】不需要，已经找到精确零点。",
+      "text": "【Q-MATH-FUNC-0018-TR-03】在二分法寻找函数$f$的零点时，若当前区间中点$c$恰好满足$f(c)=0$，还需要继续二分吗？\n【答案与解析；作答后显示】不需要，已经找到精确零点。",
+      "question": {
+        "id": "Q-MATH-FUNC-0018-TR-03",
+        "knowledge_id": "MATH-FUNC-0018",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "在二分法寻找函数$f$的零点时，若当前区间中点$c$恰好满足$f(c)=0$，还需要继续二分吗？",
+        "context": "",
+        "answer": "不需要，已经找到精确零点。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "中点恰为零时是否还需继续二分？",
+          "reason": "明确为中点处函数值恰好为零，而不是中点横坐标等于零或数值舍入为零。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-GEO-0016",
+      "question_id": "Q-MATH-GEO-0016-TR-03",
+      "field": "trainItems",
+      "index": 2,
+      "previous_text": "【Q-MATH-GEO-0016-TR-03】动点参数范围是$[0,1]$，解得$t=-1/2$应如何结论？\n【答案与解析；作答后显示】舍去；该候选在延长线上，不在给定线段。",
+      "text": "【Q-MATH-GEO-0016-TR-03】设$A\\ne B$，动点满足$P=A+t(B-A)$，且$t\\in[0,1]$。由其他条件解得候选$t=-1/2$，应如何结论？\n【答案与解析；作答后显示】舍去；该候选在延长线上，不在给定线段。",
+      "question": {
+        "id": "Q-MATH-GEO-0016-TR-03",
+        "knowledge_id": "MATH-GEO-0016",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "设$A\\ne B$，动点满足$P=A+t(B-A)$，且$t\\in[0,1]$。由其他条件解得候选$t=-1/2$，应如何结论？",
+        "context": "",
+        "answer": "舍去；该候选在延长线上，不在给定线段。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "动点参数范围是$[0,1]$，解得$t=-1/2$应如何结论？",
+          "reason": "给出仿射参数与线段的对应关系，才能说明负参数在延长线上。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-PROB-0004",
+      "question_id": "Q-MATH-PROB-0004-TR-03",
+      "field": "trainItems",
+      "index": 2,
+      "previous_text": "【Q-MATH-PROB-0004-TR-03】已知两枚均匀骰子点数和为$4$，第一枚为$1$的概率是多少？\n【答案与解析；作答后显示】条件结果为$(1,3),(2,2),(3,1)$，故概率$1/3$。",
+      "text": "【Q-MATH-PROB-0004-TR-03】两枚可区分的均匀六面骰子独立投掷，每枚点数为1至6。已知点数和为$4$，第一枚为$1$的条件概率是多少？\n【答案与解析；作答后显示】条件结果为$(1,3),(2,2),(3,1)$，故概率$1/3$。",
+      "question": {
+        "id": "Q-MATH-PROB-0004-TR-03",
+        "knowledge_id": "MATH-PROB-0004",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "两枚可区分的均匀六面骰子独立投掷，每枚点数为1至6。已知点数和为$4$，第一枚为$1$的条件概率是多少？",
+        "context": "",
+        "answer": "条件结果为$(1,3),(2,2),(3,1)$，故概率$1/3$。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "已知两枚均匀骰子点数和为$4$，第一枚为$1$的概率是多少？",
+          "reason": "补明独立、等可能点数和可区分的两枚骰子，条件样本空间才按三个有序结果等可能处理。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-PROB-0014",
+      "question_id": "Q-MATH-PROB-0014-TR-02",
+      "field": "trainItems",
+      "index": 1,
+      "previous_text": "【Q-MATH-PROB-0014-TR-02】每次独立成功率$1/3$，最多三次，实际尝试三次的概率是多少？\n【答案与解析；作答后显示】前两次均失败概率$(2/3)^2=4/9$，第三次结果不影响是否已尝试第三次。",
+      "text": "【Q-MATH-PROB-0014-TR-02】每次尝试独立，成功率均为$1/3$；首次成功即停止，最多尝试三次。实际尝试了三次的概率是多少？\n【答案与解析；作答后显示】前两次均失败概率$(2/3)^2=4/9$，第三次结果不影响是否已尝试第三次。",
+      "question": {
+        "id": "Q-MATH-PROB-0014-TR-02",
+        "knowledge_id": "MATH-PROB-0014",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "每次尝试独立，成功率均为$1/3$；首次成功即停止，最多尝试三次。实际尝试了三次的概率是多少？",
+        "context": "",
+        "answer": "前两次均失败概率$(2/3)^2=4/9$，第三次结果不影响是否已尝试第三次。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "每次独立成功率$1/3$，最多三次，实际尝试三次的概率是多少？",
+          "reason": "补明首次成功即停止；能否进行第三次由前两次结果决定。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-VEC-0005",
+      "question_id": "Q-MATH-VEC-0005-TE-01",
+      "field": "testItems",
+      "index": 0,
+      "previous_text": "【Q-MATH-VEC-0005-TE-01】$\\vec a=(2,0),\\vec b=(1,1)$，求投影向量。\n【答案与解析；作答后显示】点积$2$、模平方$2$，投影为$(1,1)$。",
+      "text": "【Q-MATH-VEC-0005-TE-01】已知$\\vec a=(2,0),\\vec b=(1,1)$，求向量$\\vec a$在$\\vec b$方向上的投影向量。\n【答案与解析；作答后显示】点积$2$、模平方$2$，投影为$(1,1)$。",
+      "question": {
+        "id": "Q-MATH-VEC-0005-TE-01",
+        "knowledge_id": "MATH-VEC-0005",
+        "subject": "math",
+        "type": "open",
+        "stage": "assessment",
+        "prompt": "已知$\\vec a=(2,0),\\vec b=(1,1)$，求向量$\\vec a$在$\\vec b$方向上的投影向量。",
+        "context": "",
+        "answer": "点积$2$、模平方$2$，投影为$(1,1)$。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "$\\vec a=(2,0),\\vec b=(1,1)$，求投影向量。",
+          "reason": "明确被投影向量与投影方向，区分投影向量和数量投影。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-AG-0006",
+      "question_id": "Q-MATH-AG-0006-TR-02",
+      "field": "trainItems",
+      "index": 1,
+      "previous_text": "【Q-MATH-AG-0006-TR-02】$x=6$与该圆关系是什么？\n【答案与解析；作答后显示】相离，圆心距大于半径。",
+      "text": "【Q-MATH-AG-0006-TR-02】直线$x=6$与圆$x^2+y^2=25$的位置关系是什么？\n【答案与解析；作答后显示】相离，圆心距大于半径。",
+      "question": {
+        "id": "Q-MATH-AG-0006-TR-02",
+        "knowledge_id": "MATH-AG-0006",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "直线$x=6$与圆$x^2+y^2=25$的位置关系是什么？",
+        "context": "",
+        "answer": "相离，圆心距大于半径。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "$x=6$与该圆关系是什么？",
+          "reason": "让本题独立呈现所讨论圆的完整条件。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    },
+    {
+      "knowledge_id": "MATH-AG-0009",
+      "question_id": "Q-MATH-AG-0009-TR-03",
+      "field": "trainItems",
+      "index": 2,
+      "previous_text": "【Q-MATH-AG-0009-TR-03】椭圆横轴长$10$，横坐标最大值多少？\n【答案与解析；作答后显示】若横轴为长轴且中心原点，则最大横坐标$a=5$。",
+      "text": "【Q-MATH-AG-0009-TR-03】椭圆中心在原点，长轴在$x$轴上，长轴长为$10$。椭圆上点的横坐标最大值是多少？\n【答案与解析；作答后显示】若横轴为长轴且中心原点，则最大横坐标$a=5$。",
+      "question": {
+        "id": "Q-MATH-AG-0009-TR-03",
+        "knowledge_id": "MATH-AG-0009",
+        "subject": "math",
+        "type": "open",
+        "stage": "practice",
+        "prompt": "椭圆中心在原点，长轴在$x$轴上，长轴长为$10$。椭圆上点的横坐标最大值是多少？",
+        "context": "",
+        "answer": "若横轴为长轴且中心原点，则最大横坐标$a=5$。",
+        "rubric": [
+          "说明依据与适用条件，再对照参考过程检查。"
+        ],
+        "source": "数学工程包原创题库",
+        "review_status": "STRUCTURE_OK_LATEX_OK_SCOPE_AND_HUMAN_REVIEW_PENDING",
+        "content_revision": {
+          "version": "math-prompts-recovered-20261001-v1",
+          "date": "2026-10-01",
+          "previous_prompt": "椭圆横轴长$10$，横坐标最大值多少？",
+          "reason": "明确中心、轴向及全轴长度，保留原答案中所需的模型条件。",
+          "answers_changed": false,
+          "human_reviewed": false
+        }
+      }
+    }
+  ],
+  "reason": "将知识卡中的题干镜像同步到此前已澄清并审阅的当前题库问法；当前题目、答案和历史均不改。",
+  "human_reviewed": false
+}

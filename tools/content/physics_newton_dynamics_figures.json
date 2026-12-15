@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "source_files": [
+    "js/data/physics.js"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0013",
+    "PHY-MECH-0015",
+    "PHY-MECH-0016",
+    "PHY-MECH-0017"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0013",
+    "PHY-MECH-0015",
+    "PHY-MECH-0016",
+    "PHY-MECH-0017"
+  ],
+  "figures": {
+    "m13-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m13-e1-given.svg",
+      "title": "水平恒力拉动物块：由静止开始",
+      "description": "2 kg物块在水平面上由静止开始受到10 N水平恒力，动摩擦因数0.2，g=10 m/s²。图示选择力向右，初速度v₀=0，考察滑动后的3 s。只标题设的施加力和条件，不标摩擦力、合力、加速度或待求速度位移。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m13-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m13-e1-solution.svg",
+      "title": "先由合力求加速度，再求 3 s 的运动",
+      "description": "滑动后的物块受向上支持力20 N、向下重力20 N、向右拉力10 N和向左滑动摩擦4 N。水平合力6 N，所以a=3 m/s²向右。按原题与原解，滑动计时起点v₀=0，t=3 s，得到v=9 m/s向右、x=13.5 m向右。四个力的箭长统一按20比20比10比4表示，加速度只在方程中，不混作受力。",
+      "width": 800,
+      "height": 705,
+      "stage": "solution"
+    },
+    "m13-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m13-e2-given.svg",
+      "title": "光滑水平面：两个反向的水平力",
+      "description": "质量1 kg的物块在光滑水平面上，同时受到方向相反的8 N与3 N水平力。示意将8 N画向右、3 N画向左，两箭头长度按8比3表示。初速度未指定，不继承母题的质量、摩擦因数或初态，也不提前画合力或加速度。",
+      "width": 800,
+      "height": 580,
+      "stage": "given"
+    },
+    "m13-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m13-e2-solution.svg",
+      "title": "用水平合力除以质量，确定加速度",
+      "description": "物块受向右8 N、向左3 N两个水平力，以及相互平衡的向上支持力N和向下重力mg。水平合力5 N向右，质量1 kg，所以加速度5 m/s²向右，与较大力同向。题目未给g或初速度，不添加g数值，也不据加速度推定速度方向。",
+      "width": 800,
+      "height": 655,
+      "stage": "solution"
+    },
+    "m15-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m15-e1-given.svg",
+      "title": "人站在秤上，电梯减速下降",
+      "description": "质量60 kg的人站在电梯秤上，g=10 m/s²，电梯向下运动且速度大小减小，加速度大小为2 m/s²。图中人的脚与秤接触，蓝色箭头仅表示题设的速度方向，不画待判断的加速度方向、支持力或秤读数。",
+      "width": 800,
+      "height": 595,
+      "stage": "given"
+    },
+    "m15-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m15-e1-solution.svg",
+      "title": "减速下降：支持力大于重力",
+      "description": "质量60 kg，g=10 m/s²。电梯向下减速，所以速度向下而加速度向上，aᵧ=+2 m/s²；N=60(10+2)=720 N，大于600 N，超重。若秤按g换算质量显示则为72 kg。左图仅画支持力和重力，箭长体现两力大小；右图区分速度与加速度，二者不是额外的力。人的真实质量不变。",
+      "width": 800,
+      "height": 730,
+      "stage": "solution"
+    },
+    "m15-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m15-e2-given.svg",
+      "title": "同一个人随电梯向上减速",
+      "description": "训练题的“同一个人”承接母题质量60 kg与g=10 m/s²，电梯向上运动且速度大小减小，加速度大小为3 m/s²。图中人的脚与秤接触，蓝色箭头仅表示题设的速度方向，不画待判断的加速度方向、支持力或秤读数。",
+      "width": 800,
+      "height": 595,
+      "stage": "given"
+    },
+    "m15-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m15-e2-solution.svg",
+      "title": "向上减速：支持力小于重力",
+      "description": "质量60 kg，g=10 m/s²。电梯向上减速，所以速度向上而加速度向下，aᵧ=−3 m/s²；N=60(10−3)=420 N，小于600 N，失重。左图仅画支持力和重力，箭长体现两力大小；右图区分速度与加速度，二者不是额外的力。人的真实质量不变。",
+      "width": 800,
+      "height": 690,
+      "stage": "solution"
+    },
+    "m16-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m16-e1-given.svg",
+      "title": "上方弹簧与辅助绳共同悬挂小球",
+      "description": "质量m的小球在剪断前处于平衡。上方弹簧和竖直辅助绳是两条独立的并联悬挂路径，分别连到同一轻质连接架，架下连接小球；悬挂路径错开示意，按质点模型，不讨论连接架转动。已知平衡时弹簧拉力mg/3，红叉标计划剪断辅助绳的位置。辅助绳张力以及剪断后的速度、加速度均未给出；弹簧不与绳串联。",
+      "width": 800,
+      "height": 620,
+      "stage": "given"
+    },
+    "m16-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m16-e1-solution.svg",
+      "title": "绳力消失，弹簧形变在瞬间保持",
+      "description": "上方弹簧和辅助绳并联连接同一轻质连接架与小球，左为剪断前平衡，右为仅剪断辅助绳后的0⁺瞬间；两图球位置及弹簧长度相同，断绳处留有间隙。悬挂路径错开示意，按质点模型，不讨论连接架转动。剪断前向上弹簧力mg/3、向上绳张力2mg/3与向下mg平衡；剪断后绳张力为零，弹簧力仍为mg/3。向下合力2mg/3，加速度2g/3向下；没有冲量型作用，所以此刻速度仍为零。下方独立受力图只画实际存在的力，箭长按大小成比例。",
+      "width": 800,
+      "height": 1025,
+      "stage": "solution"
+    },
+    "m16-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m16-e2-given.svg",
+      "title": "只有绳悬挂的静止小球",
+      "description": "小球剪断前静止，只由一根竖直绳悬挂。红叉标准备剪断处，绳仍画为剪断前完整状态。图中没有弹簧，不继承母题的弹簧拉力；不标剪断后速度、重力大小或加速度结论。",
+      "width": 800,
+      "height": 580,
+      "stage": "given"
+    },
+    "m16-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m16-e2-solution.svg",
+      "title": "剪断绳后：速度仍为零，加速度已改变",
+      "description": "左为剪断前，小球受向上张力T=mg与向下重力，处于静止。右为0⁺瞬间，绳出现缺口，小球位置仍相同；张力消失，只剩向下重力。有限力下速度连续，所以v(0⁺)=0；加速度立即为g竖直向下。没有弹簧，也没有把加速度画成真实力。",
+      "width": 800,
+      "height": 905,
+      "stage": "solution"
+    },
+    "m17-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m17-e1-given.svg",
+      "title": "向东 3 m/s 与向北 4 m/s 的分速度",
+      "description": "同一物体同一时刻的速度具有向东3 m/s和向北4 m/s两个正交分量。两箭头共用原点，向东箭长180、向北箭长240，比例3比4；有直角标记。题设图不画合速度、对角线、合速度大小或相对东向的夹角答案，也不是先东后北的过程。",
+      "width": 800,
+      "height": 575,
+      "stage": "given"
+    },
+    "m17-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m17-e1-solution.svg",
+      "title": "正交分速度合成：5 m/s，东偏北 53.1°",
+      "description": "向东3 m/s与向北4 m/s两分速度共起点，长度按3比4；辅助虚线组成矩形，蓝色合速度箭头从原点到对角顶点，组成3比4比5的直角三角形。v=5 m/s，tanθ=4/3，θ约53.1°，从东向向北偏转。图形实际角度53.13°，分速度不是两个先后阶段。",
+      "width": 800,
+      "height": 725,
+      "stage": "solution"
+    },
+    "m17-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m17-e2-given.svg",
+      "title": "水平初速度与竖直向下的恒加速度",
+      "description": "初始时刻物体速度水平向右，用蓝色v₀箭头表示；加速度恒定竖直向下，用橙色a箭头表示。两箭头只表示运动学量、没有给数值，不是受力图。图中不画随后轨迹、后来速度、合矢量或轨迹形状的答案。",
+      "width": 800,
+      "height": 590,
+      "stage": "given"
+    },
+    "m17-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m17-e2-solution.svg",
+      "title": "水平与竖直分运动同时进行，形成抛物线",
+      "description": "取起点为原点、水平向右x为正、竖直向下y为正。x=v₀t，y=½at²，消去t得y=ax²/(2v₀²)，在v₀和a非零时为抛物线。SVG二次贝塞尔轨迹精确符合该二次关系；初速度向右，a恒向下，后续速度v(t)沿曲线切线。vx=v₀、vy=at，速度方向改变，所以轨迹不是直线。a与v都是运动学量，不是力。",
+      "width": 800,
+      "height": 750,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0013",
+      "index": 0,
+      "problem": "【原创母题】$2\\,\\mathrm{kg}$物块在水平面由静止开始受到$10\\,\\mathrm{N}$水平恒力，动摩擦因数$0.2$，取$g=10\\,\\mathrm{m/s^2}$。滑动后$3\\,\\mathrm{s}$的速度和位移是多少？",
+      "given": "m13-e1-given",
+      "solution": "m13-e1-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0013",
+      "index": 1,
+      "problem": "【原创训练题】$1\\,\\mathrm{kg}$物块在光滑水平面受相反的$8\\,\\mathrm{N}$和$3\\,\\mathrm{N}$水平力，加速度多少？",
+      "given": "m13-e2-given",
+      "solution": "m13-e2-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0015",
+      "index": 0,
+      "problem": "【原创母题】质量$60\\,\\mathrm{kg}$的人站在电梯秤上，电梯以$2\\,\\mathrm{m/s^2}$的加速度减速下降。取$g=10\\,\\mathrm{m/s^2}$，秤示力是多少？",
+      "given": "m15-e1-given",
+      "solution": "m15-e1-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0015",
+      "index": 1,
+      "problem": "【原创训练题】同一个人随电梯向上减速，加速度大小$3\\,\\mathrm{m/s^2}$，支持力是多少？",
+      "given": "m15-e2-given",
+      "solution": "m15-e2-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。“同一个人”依照原题context继承质量60 kg和g=10 m/s²，不继承上一题加速度或秤读数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0016",
+      "index": 0,
+      "problem": "【原创母题】质量$m$的小球由上方弹簧与竖直向上的辅助绳共同悬挂，平衡时弹簧拉力为$mg/3$。剪断辅助绳瞬间，加速度如何？",
+      "given": "m16-e1-given",
+      "solution": "m16-e1-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。母题并联悬挂；训练题仅有绳，两题模型不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0016",
+      "index": 1,
+      "problem": "【原创训练题】仅由绳悬挂的静止小球，剪断绳瞬间的速度和加速度如何？",
+      "given": "m16-e2-given",
+      "solution": "m16-e2-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。母题并联悬挂；训练题仅有绳，两题模型不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0017",
+      "index": 0,
+      "problem": "【原创母题】某时刻物体速度为向东$3\\,\\mathrm{m/s}$与向北$4\\,\\mathrm{m/s}$的合成，求速率与相对东向的夹角。",
+      "given": "m17-e1-given",
+      "solution": "m17-e1-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0017",
+      "index": 1,
+      "problem": "【原创训练题】初速度水平向右，加速度恒定竖直向下，轨迹是直线吗？",
+      "given": "m17-e2-given",
+      "solution": "m17-e2-solution",
+      "reason": "题设只画本题已知条件；所有求得的力、加速度、速度、合矢量和轨迹只放在solution图。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0013-practice",
+      "prompt": "$1\\,\\mathrm{kg}$物块在光滑水平面受相反的$8\\,\\mathrm{N}$和$3\\,\\mathrm{N}$水平力，加速度多少？",
+      "context": "$2\\,\\mathrm{kg}$物块在水平面由静止开始受到$10\\,\\mathrm{N}$水平恒力，动摩擦因数$0.2$，取$g=10\\,\\mathrm{m/s^2}$。滑动后$3\\,\\mathrm{s}$的速度和位移是多少？",
+      "given": "m13-e2-given",
+      "reason": "依据原训练题设置题设图；只有0015“同一个人”明确继承母题质量与g，其余训练均不混用母题条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0013-check",
+      "prompt": "测得物体某时刻速度为零，能直接令合力为零吗？",
+      "context": "$2\\,\\mathrm{kg}$物块在水平面由静止开始受到$10\\,\\mathrm{N}$水平恒力，动摩擦因数$0.2$，取$g=10\\,\\mathrm{m/s^2}$。滑动后$3\\,\\mathrm{s}$的速度和位移是多少？",
+      "given": null,
+      "reason": "本题仅问瞬时零速度能否决定合力，没有给出具体运动情境；另画上抛最高点会替学生提供反例答案，因此不配题设图。"
+    },
+    {
+      "question_id": "PHY-MECH-0015-practice",
+      "prompt": "同一个人随电梯向上减速，加速度大小$3\\,\\mathrm{m/s^2}$，支持力是多少？",
+      "context": "质量$60\\,\\mathrm{kg}$的人站在电梯秤上，电梯以$2\\,\\mathrm{m/s^2}$的加速度减速下降。取$g=10\\,\\mathrm{m/s^2}$，秤示力是多少？",
+      "given": "m15-e2-given",
+      "reason": "依据原训练题设置题设图；只有0015“同一个人”明确继承母题质量与g，其余训练均不混用母题条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0015-check",
+      "prompt": "空间站内宇航员悬浮，能推出该处万有引力为零吗？",
+      "context": "质量$60\\,\\mathrm{kg}$的人站在电梯秤上，电梯以$2\\,\\mathrm{m/s^2}$的加速度减速下降。取$g=10\\,\\mathrm{m/s^2}$，秤示力是多少？",
+      "given": null,
+      "reason": "本题是空间站悬浮与万有引力的概念辨析；直接画重力与轨道运动会提示所求结论，不复用电梯图。"
+    },
+    {
+      "question_id": "PHY-MECH-0016-practice",
+      "prompt": "仅由绳悬挂的静止小球，剪断绳瞬间的速度和加速度如何？",
+      "context": "质量$m$的小球由上方弹簧与竖直向上的辅助绳共同悬挂，平衡时弹簧拉力为$mg/3$。剪断辅助绳瞬间，加速度如何？",
+      "given": "m16-e2-given",
+      "reason": "依据原训练题设置题设图；只有0015“同一个人”明确继承母题质量与g，其余训练均不混用母题条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0016-check",
+      "prompt": "小球撞墙发生极短时强冲击，能用“速度不能瞬变”忽略碰撞速度变化吗？",
+      "context": "质量$m$的小球由上方弹簧与竖直向上的辅助绳共同悬挂，平衡时弹簧拉力为$mg/3$。剪断辅助绳瞬间，加速度如何？",
+      "given": null,
+      "reason": "本题考察冲量型相互作用的适用边界；未给碰撞条件，不添加速度突变或力时曲线作为已知。"
+    },
+    {
+      "question_id": "PHY-MECH-0017-practice",
+      "prompt": "初速度水平向右，加速度恒定竖直向下，轨迹是直线吗？",
+      "context": "某时刻物体速度为向东$3\\,\\mathrm{m/s}$与向北$4\\,\\mathrm{m/s}$的合成，求速率与相对东向的夹角。",
+      "given": "m17-e2-given",
+      "reason": "依据原训练题设置题设图；只有0015“同一个人”明确继承母题质量与g，其余训练均不混用母题条件。"
+    },
+    {
+      "question_id": "PHY-MECH-0017-check",
+      "prompt": "某时刻合力垂直速度，能推出随后全过程速率保持不变吗？",
+      "context": "某时刻物体速度为向东$3\\,\\mathrm{m/s}$与向北$4\\,\\mathrm{m/s}$的合成，求速率与相对东向的夹角。",
+      "given": null,
+      "reason": "本题询问瞬时垂直能否推广到全过程；任何持续正交或后续轨迹图都可能增加条件或提示反例，故不配图。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "individual_png_directory": "physics-newton-dynamics-review/figure-png",
+    "individual_inspection_report": "physics-newton-dynamics-review/newton-dynamics-figures-verification.json",
+    "notes": "All 16 final images rasterized and individually viewed with view_image; changed images rerasterized and reviewed. Report includes one observation per image; file digests are intentionally omitted. Browser verification remains false due existing ERR_BLOCKED_BY_CLIENT; no replacement browser path attempted. Only scoped SVGs, this registry, and review scripts/QA files changed.",
+    "rasterizer": "Inkscape 1.4",
+    "exact_source_text_checks": "PASS: 8 frozen original example problems and 8 frozen runtime prompt/context pairs match current physics.js.",
+    "asset_reference_checks": "PASS: XML, dimensions, safe SVG, correct stages; title/desc match registry title/description used by figcaption/alt/fallback.",
+    "scientific_direction_check": "PASS: force scales, velocity/acceleration separation, parallel suspension, 3:4:5 component geometry, exact parabola and tangent.",
+    "text_layout_checks": "PASS: Inkscape rendered text boxes within canvas; no pairwise text-box overlaps in all 16 figures."
+  }
+}

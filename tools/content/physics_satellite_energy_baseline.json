@@ -1,0 +1,798 @@
+{
+  "published_ancestor_commit": "fb2e4cfd499ec278dd82d2efa3dfadf58dce8c6e",
+  "content_base": "frozen physics-energy-gravitation-candidate",
+  "physics_counts": [
+    196,
+    196,
+    392
+  ],
+  "science_version": "merged-science-e92460d-20261001-v1+nucleic-chemistry-20261002-v1+math-venn-20261002-v1+math-bisection-20261002-v1+physics-sensor-control-20261002-v1+biology-experimental-units-20261002-v1+chemistry-solution-preparation-20261002-v1+math-finite-geometric-sum-20261002-v1+math-weighted-geometric-20261002-v1+physics-spring-process-20261002-v1+math-sequence-representation-20261002-v1+ester-hydrolysis-20261003+organic-structure-evidence-20261003-v1+organic-functional-reactions-20261003-v1+organic-accepted-batch-20261003-v1+organic-ester-polymers-three-20261004-v1+organic-synthesis-separation-five-20261004-v1+math-logic-foundations-four-20261004-v1+math-logic-algebra-four-20261004-v1+math-algebra-foundations-four-20261004-v1+experiment-eleven-20261004-v1+math-powers-roots-complex-four-20261004-v1+math-complex-functions-four-20261004-v1+math-function-properties-four-20261004-v1+math-function-symmetry-four-20261004-v1+math-power-exponential-logarithm-four-20261004-v1+chemistry-ten-20261004-v1+math-inverse-zeroes-parameters-four-20261004-v1+math-derivative-foundations-four-20261004-v1+math-derivative-applications-four-20261004-v1+math-derivative-synthesis-four-20261004-v1+math-sequence-foundations-four-20261004-v1+math-sequence-methods-four-20261004-v1+math-sequence-trig-foundations-four-20261004-v1+math-trig-graphs-identities-four-20261004-v1+math-trig-transformations-four-20261004-v1+math-triangle-vectors-four-20261004-v1+chemistry-process-thirteen-20261004-v1+math-vector-foundations-four-20261004-v1+math-vector-applications-four-20261004-v1+math-space-geometry-four-20261004-v1+math-space-perpendicularity-four-20261004-v1+math-space-angles-distance-four-20261004-v1+math-space-models-four-20261004-v1+math-geometry-coordinates-four-20261004-v1+math-circle-geometry-four-20261004-v1+math-conic-definitions-four-20261004-v1+math-parabola-chords-four-20261004-v1+math-conic-methods-four-20261004-v1+math-counting-foundations-four-20261004-v1+math-binomial-probability-four-20261004-v1+math-probability-foundations-four-20261004-v1+math-probability-distributions-four-20261004-v1+math-probability-models-four-20261004-v1+math-statistics-foundations-four-20261004-v1+math-statistics-regression-four-20261004-v1+math-inference-modeling-four-20261004-v1+math-exploration-final-20261004-v1+physics-foundations-four-20261004-v1+physics-kinematics-four-20261005-v1+physics-mechanics-four-20261005-v1+physics-friction-dynamics-four-20261005-v1+physics-newton-dynamics-four-20261005-v1+physics-projectile-motion-four-20261005-v1+physics-circular-work-four-20261005-v1+physics-energy-gravitation-four-20261005-v1",
+  "science_counts": [
+    293,
+    586,
+    4105
+  ],
+  "source_cards": {
+    "PHY-MECH-0026": {
+      "id": "PHY-MECH-0026",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "圆轨道卫星与中心天体测量",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0023"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "理想圆轨道卫星由万有引力提供向心力，轨道半径确定其速率、角速度和周期。卫星自身质量在这些关系中约去。",
+      "why": "较高圆轨道的卫星速率反而较小，但轨道提升过程需要增加机械能，两种结论不能混淆。",
+      "rules": [
+        "先用引力等于向心力，再选择所需运动学量。",
+        "同一中心天体，圆轨道半径增大时线速度、角速度和加速度减小，周期增大。",
+        "可由卫星半径和周期反推中心天体质量，而不是卫星质量。"
+      ],
+      "conditions": [
+        "卫星质量远小于中心天体，轨道近似圆形，其他天体扰动忽略。",
+        "轨道半径是中心天体球心到卫星的距离。"
+      ],
+      "formula": "$v=\\sqrt{GM/r}$；$\\omega=\\sqrt{GM/r^3}$；$T=2\\pi\\sqrt{r^3/(GM)}$；$M=4\\pi^2r^3/(GT^2)$。",
+      "positives": [
+        "同一星体周围轨道半径变为原来的$4$倍，周期变为$8$倍。"
+      ],
+      "negatives": [
+        "圆轨道越高，为克服更大重力必须运行得越快。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+          "analysis": "由$v\\propto r^{-1/2}$得$2:1$；$a=GM/r^2$得$16:1$；$T\\propto r^{3/2}$得$1:8$。这些比较要求同一中心天体，不能只看半径跨天体比较。"
+        }
+      ],
+      "examHow": [
+        "轨道比例、第一宇宙速度、中心天体质量密度。"
+      ],
+      "examTraps": [
+        "把卫星高度代入圆轨道半径。"
+      ],
+      "pitfalls": [
+        "跨不同中心天体仍只比较半径。",
+        "把发射速度与最终圆轨道运行速度视为同一量。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "贴地物体",
+          "diff": "地面物体未必由引力单独提供向心力，还可能受到地面支持等力，不能直接当近地卫星。"
+        }
+      ],
+      "typicalErrors": [
+        "“卫星质量越大运行越快”→理想圆轨道速率与卫星质量无关。"
+      ],
+      "trainItems": [
+        "【原创训练题】近地圆轨道卫星速度如何用地表$g$与半径$R$表示？",
+        "【答案与解析；作答后显示】取$r\\approx R$、$GM=gR^2$，得$v\\approx\\sqrt{gR}$，为第一宇宙速度的理想模型。"
+      ],
+      "testItems": [
+        "【闭卷检测题】根据一颗卫星的周期和轨道半径能求出它自身的质量吗？",
+        "【答案与解析；作答后显示】在忽略卫星质量的模型中不能。卫星质量在引力与向心力等式中约去，可反推的是中心天体质量。",
+        "【评价要点】能从引力方程推导轨道公式并正确进行同天体比例比较；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能从引力方程推导轨道公式并正确进行同天体比例比较；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0023",
+        "PHY-MECH-0028",
+        "PHY-MECH-0029",
+        "PHY-MECH-0027"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "万有引力与航天",
+      "learning_objectives": [
+        "解释圆轨道卫星与中心天体测量的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能从引力方程推导轨道公式并正确进行同天体比例比较。"
+      ],
+      "memory_tips": "圆轨道越高，跑得越慢，周期越长。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0027": {
+      "id": "PHY-MECH-0027",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "开普勒定律与椭圆轨道",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0025"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "两体近似下，束缚轨道可为椭圆，中心天体位于焦点。行星与中心天体连线在相等时间扫过相等面积，周期由椭圆半长轴决定。",
+      "why": "椭圆上速度随位置改变，不能把圆轨道公式$v=\\sqrt{GM/r}$用于任意椭圆位置。",
+      "rules": [
+        "第一定律的太阳位置是焦点而非椭圆中心。",
+        "面积定律意味着近心点附近运动较快、远心点较慢。",
+        "同一中心天体的轨道满足周期平方与半长轴立方成正比。"
+      ],
+      "conditions": [
+        "忽略其他天体扰动，中心天体质量占主导。",
+        "近远心点速度均垂直连心线，可直接由面积定律比较；一般位置需取横向速度分量。"
+      ],
+      "formula": "$T^2/a^3=4\\pi^2/(GM)$；$a=(r_p+r_a)/2$；近远心点有$r_pv_p=r_av_a$。",
+      "positives": [
+        "椭圆轨道近日点速率大于远日点速率。"
+      ],
+      "negatives": [
+        "椭圆轨道周期公式中的$a$是轨道长轴的全长。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+          "analysis": "近远地点速度垂直径向，面积定律给$2Rv_p=6Rv_a$，所以$v_p:v_a=3:1$。椭圆半长轴$a=(2R+6R)/2=4R$，与半径$4R$圆轨道半长轴相同，因此周期相等。"
+        }
+      ],
+      "examHow": [
+        "面积定律、周期比较、轨道交点与近远点速度。"
+      ],
+      "examTraps": [
+        "用相等弧长替换相等扫过面积。"
+      ],
+      "pitfalls": [
+        "把焦点画成几何中心。",
+        "把长轴直接代入半长轴公式。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "半长轴与瞬时半径",
+          "diff": "半长轴是整条椭圆的几何参数；瞬时半径随位置变化。"
+        }
+      ],
+      "typicalErrors": [
+        "“轨道上距中心近就满足该处圆轨道速率”→椭圆速度还取决于整体轨道能量。"
+      ],
+      "trainItems": [
+        "【原创训练题】同中心天体两轨道半长轴之比为$1:9$，周期比是多少？",
+        "【答案与解析；作答后显示】$T_1:T_2=1:27$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】卫星在椭圆轨道近地点能用$GM/r^2=v^2/r$求速率吗？",
+        "【答案与解析；作答后显示】不能一般使用该式。椭圆的曲率半径不等于到焦点的距离，且圆轨道速率关系不适用于任意椭圆点。",
+        "【评价要点】能区分椭圆几何参数并用面积和周期定律作定量比较；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能区分椭圆几何参数并用面积和周期定律作定量比较；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0029",
+        "PHY-MECH-0026",
+        "PHY-MECH-0028"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "万有引力与航天",
+      "learning_objectives": [
+        "解释开普勒定律与椭圆轨道的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能区分椭圆几何参数并用面积和周期定律作定量比较。"
+      ],
+      "memory_tips": "焦点定中心，面积定快慢，半长轴定周期。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0028": {
+      "id": "PHY-MECH-0028",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "同步卫星与地表随转物体",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0026"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "相对地面某点保持静止的地球同步静止卫星，必须在赤道平面顺地球自转做圆周运动，周期与地球自转周期相同。",
+      "why": "“周期相同”只是地球同步轨道的一个条件，不能单独推出相对地面静止；地面物体与卫星受力也不同。",
+      "rules": [
+        "地球静止轨道须同时满足圆形、赤道面、同向和同自转周期。",
+        "这些条件确定唯一的理想轨道半径，不因卫星质量或任意选择纬度而改变。",
+        "地面随转物体的向心力由引力和支持力等合成，不是仅由万有引力提供。"
+      ],
+      "conditions": [
+        "忽略地球非球形和其他扰动，讨论理想轨道。",
+        "周期应取地球相对恒星的自转周期；不必在未要求时用近似$24$小时作高精度计算。"
+      ],
+      "formula": "$r_{\\text{同步}}=[GM T_{\\text{自转}}^2/(4\\pi^2)]^{1/3}$；赤道地面近似$GMm/R^2-N=m\\omega^2R$。",
+      "positives": [
+        "两个理想地球静止卫星可经度不同，但轨道半径相同。"
+      ],
+      "negatives": [
+        "同步静止卫星能停在北京正上方并始终不动。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+          "analysis": "同一地球要求相同自转周期，因此角速度相同。由引力提供向心力得同一轨道半径，与卫星质量无关；再由$v=\\omega r$可知线速度也相同，三者均为$1:1$。"
+        }
+      ],
+      "examHow": [
+        "同步轨道条件、地面点与各类卫星比较。"
+      ],
+      "examTraps": [
+        "只凭周期相等认定“悬停”。"
+      ],
+      "pitfalls": [
+        "将地面物体引力全部当向心力。",
+        "忽略纬度导致地面点到自转轴距离改变。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "极轨卫星",
+          "diff": "轨道接近经过地球两极，不能同时成为相对地面固定的赤道静止卫星。"
+        }
+      ],
+      "typicalErrors": [
+        "“卫星可调高度以静止在任意纬度上空”→理想静止轨道被赤道与周期条件共同限制。"
+      ],
+      "trainItems": [
+        "【原创训练题】赤道地面物体与地球静止卫星角速度相同，谁的线速度更大？",
+        "【答案与解析；作答后显示】卫星距地轴更远，$v=\\omega r$，因此卫星线速度更大。"
+      ],
+      "testItems": [
+        "【闭卷检测题】一颗倾斜椭圆轨道卫星周期等于地球自转周期，必然相对地面静止吗？",
+        "【答案与解析；作答后显示】不必。它不满足赤道圆轨道等条件，其地面投影会变化；要区分广义地球同步与地球静止。",
+        "【评价要点】能列全静止卫星条件并区分随地转地面物体的受力；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能列全静止卫星条件并区分随地转地面物体的受力；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0026",
+        "PHY-MECH-0025",
+        "PHY-MECH-0027"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "万有引力与航天",
+      "learning_objectives": [
+        "解释同步卫星与地表随转物体的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能列全静止卫星条件并区分随地转地面物体的受力。"
+      ],
+      "memory_tips": "同周期不够，还要赤道圆轨道同向。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "PHY-MECH-0038": {
+      "id": "PHY-MECH-0038",
+      "module": "MECH",
+      "kb": "physics",
+      "nameCn": "摩擦功、相对位移与内能增加",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037"
+      ],
+      "skillIds": [],
+      "unitIds": [],
+      "what": "相互滑动的一对接触面将部分机械能转化为内能。单个物体所受摩擦力的功，与接触双方产生的总摩擦热不是同一个量。",
+      "why": "传送带、板块和推动物体题中，摩擦可对一个物体做正功，同时接触系统仍产生热。",
+      "rules": [
+        "计算某物体的摩擦功，用该物体受力点相对选定参考系的位移。",
+        "恒定滑动摩擦下，接触对产生的内能增量为摩擦大小乘累计相对滑动路程。",
+        "两物体上成对摩擦功之和等于该接触对机械能损失的负值。"
+      ],
+      "conditions": [
+        "干滑动摩擦近似，忽略接触处其他能量储存机制。",
+        "相对运动反向时要分段累计路程，不能用净相对位移代替。"
+      ],
+      "formula": "$W_{f,1}+W_{f,2}=-Q$；恒摩擦时$Q=f\\,s_{\\text{相对}}$。",
+      "positives": [
+        "加速传送带上的滑块受摩擦做正功，但电机额外供能中一部分转为热。"
+      ],
+      "negatives": [
+        "摩擦对物块做了$10\\,\\mathrm{J}$正功，所以产生了$-10\\,\\mathrm{J}$热量。"
+      ],
+      "examples": [
+        {
+          "en": "",
+          "zh": "【原创母题】水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+          "analysis": "滑块受向右摩擦，$W_{\\text{块}}=3\\times4=12\\,\\mathrm{J}$；带受向左摩擦，$W_{\\text{带}}=-3\\times6=-18\\,\\mathrm{J}$。相对路程$2\\,\\mathrm{m}$，$Q=3\\times2=6\\,\\mathrm{J}$，两功之和$-6\\,\\mathrm{J}$与之对应。"
+        }
+      ],
+      "examHow": [
+        "传送带、板块系统与相对运动能量核算。"
+      ],
+      "examTraps": [
+        "把滑块对地位移直接当作相对滑动路程。"
+      ],
+      "pitfalls": [
+        "相对运动反向后不分段。",
+        "只看单边摩擦功就判断系统发热。"
+      ],
+      "vsSimilar": [
+        {
+          "name": "克服摩擦做功",
+          "diff": "常是某物体的功的描述，只有固定另一表面等特定情境才直接等于接触总热量。"
+        }
+      ],
+      "typicalErrors": [
+        "“摩擦热等于滑块动能变化”→动能变化还可能由外界供能，热量由接触对相对滑动决定。"
+      ],
+      "trainItems": [
+        "【原创训练题】物块在固定粗糙面上滑行$5\\,\\mathrm{m}$，摩擦$2\\,\\mathrm{N}$，热量多少？",
+        "【答案与解析；作答后显示】另一接触面不动，相对路程为$5\\,\\mathrm{m}$，$Q=10\\,\\mathrm{J}$；物块摩擦功为$-10\\,\\mathrm{J}$。"
+      ],
+      "testItems": [
+        "【闭卷检测题】一对静摩擦力的总功一定是负数吗？",
+        "【答案与解析；作答后显示】不是。理想无滑动接触中对应接触点无相对位移，成对静摩擦可分别做正负功但总功为零，不按干滑动公式产生摩擦热。",
+        "【评价要点】能分别计算两侧摩擦功、相对路程与内能增加并核对能量账；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "mastery": "能分别计算两侧摩擦功、相对路程与内能增加并核对能量账；概念、适用条件、建模列式、结果解释四项各1分，连续两次间隔至少1天的不同变式均得4分，才标记为稳定掌握；同题记忆性复答不计为独立迁移。",
+      "related": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-MECH-0039",
+        "PHY-SYN-0001",
+        "PHY-SYN-0002",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "reviewRule": "默认工程策略：学习当日先闭卷提取定义、条件与反例，再于第1、3、7、14、30、60天复习；每次先答后看解析，交替使用概念辨析、定量计算和情境迁移。独立正确且理由完整才延长间隔；猜对或依赖提示不记为掌握；错误回到最近短间隔，连续2次错误进入REINFORCEMENT并检查前置知识。此间隔表是可调整配置，不宣称适合所有人的最优规律。",
+      "domain": "力学",
+      "topic": "功与能",
+      "learning_objectives": [
+        "解释摩擦功、相对位移与内能增加的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能分别计算两侧摩擦功、相对路程与内能增加并核对能量账。"
+      ],
+      "memory_tips": "单体功看对地，摩擦热看相对。",
+      "question_ids": [],
+      "source_refs": [
+        "原创知识阐释与原创例题；examHow是可考查方式，不是历年频次统计；importance是建库教学优先级，不是官方必考承诺。",
+        "范围基线：按《普通高中物理课程标准（2017年版2020年修订）》所对应的必修与选择性必修知识主干组织；未指定省份和考试年份的地方细则。本次2026-09-20访问教育部原文未成功，未完成现行版本及逐条课程条目的外部核验；需教研人员复核，不代表官方考纲或官方审定。",
+        "字段约定：level=1为基础辨析，2为常规应用，3为多条件或综合建模；importance仅表示教学优先级。skillIds、unitIds、question_ids暂空，待与目标系统真实技能、课程和外部题库ID映射，卡内已有自包含原创题及解析。nameEn及examples.en保留原样例字符串类型，中文物理内容在nameCn、zh与analysis中。",
+        "教研状态：本库已做结构、引用关系和公式语法检查；数值与符号只做选定算例交叉核算，不声称全部题目已独立复核、通过人工审定或与现行各省考纲逐条对齐。外部教材链接只支持相应原理，不是中国高考范围依据。"
+      ],
+      "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    }
+  },
+  "source_lessons": {
+    "PHY-MECH-0026": {
+      "id": "PHY-MECH-0026",
+      "subject": "physics",
+      "title": "圆轨道卫星与中心天体测量",
+      "module": "MECH",
+      "topic": "万有引力与航天",
+      "objectives": [
+        "解释圆轨道卫星与中心天体测量的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能从引力方程推导轨道公式并正确进行同天体比例比较。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0023"
+      ],
+      "related": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0023",
+        "PHY-MECH-0028",
+        "PHY-MECH-0029",
+        "PHY-MECH-0027"
+      ],
+      "question_ids": [
+        "PHY-MECH-0026-practice",
+        "PHY-MECH-0026-check"
+      ],
+      "minutes": 25,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0027": {
+      "id": "PHY-MECH-0027",
+      "subject": "physics",
+      "title": "开普勒定律与椭圆轨道",
+      "module": "MECH",
+      "topic": "万有引力与航天",
+      "objectives": [
+        "解释开普勒定律与椭圆轨道的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能区分椭圆几何参数并用面积和周期定律作定量比较。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0025"
+      ],
+      "related": [
+        "PHY-MECH-0025",
+        "PHY-MECH-0029",
+        "PHY-MECH-0026",
+        "PHY-MECH-0028"
+      ],
+      "question_ids": [
+        "PHY-MECH-0027-practice",
+        "PHY-MECH-0027-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0028": {
+      "id": "PHY-MECH-0028",
+      "subject": "physics",
+      "title": "同步卫星与地表随转物体",
+      "module": "MECH",
+      "topic": "万有引力与航天",
+      "objectives": [
+        "解释同步卫星与地表随转物体的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能列全静止卫星条件并区分随地转地面物体的受力。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0026"
+      ],
+      "related": [
+        "PHY-MECH-0026",
+        "PHY-MECH-0025",
+        "PHY-MECH-0027"
+      ],
+      "question_ids": [
+        "PHY-MECH-0028-practice",
+        "PHY-MECH-0028-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    },
+    "PHY-MECH-0038": {
+      "id": "PHY-MECH-0038",
+      "subject": "physics",
+      "title": "摩擦功、相对位移与内能增加",
+      "module": "MECH",
+      "topic": "功与能",
+      "objectives": [
+        "解释摩擦功、相对位移与内能增加的核心定义与物理量含义。",
+        "根据条件判断规则能否使用，并指出反例的错误。",
+        "能分别计算两侧摩擦功、相对路程与内能增加并核对能量账。"
+      ],
+      "prerequisites": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037"
+      ],
+      "related": [
+        "PHY-MECH-0009",
+        "PHY-MECH-0031",
+        "PHY-MECH-0037",
+        "PHY-MECH-0039",
+        "PHY-SYN-0001",
+        "PHY-SYN-0002",
+        "PHY-MECH-0032",
+        "PHY-MECH-0033"
+      ],
+      "question_ids": [
+        "PHY-MECH-0038-practice",
+        "PHY-MECH-0038-check"
+      ],
+      "minutes": 35,
+      "completion": "每道题选择“学会了”或“有疑惑”，自动记录本课进度；答案、笔记与复盘均可选。"
+    }
+  },
+  "source_questions": {
+    "PHY-MECH-0002-check": {
+      "id": "PHY-MECH-0002-check",
+      "knowledge_id": "PHY-MECH-0002",
+      "type": "open",
+      "stage": "check",
+      "prompt": "匀速圆周运动的平均速率不变，能推出加速度为零吗？",
+      "context": "某物体沿直线运动，初速度$-6\\,\\mathrm{m/s}$，加速度恒为$2\\,\\mathrm{m/s^2}$。前$2\\,\\mathrm{s}$速率怎样变化？",
+      "answer": "不能。速度方向不断变化，具有指向圆心的加速度。",
+      "plain_explanation": "速度看运动，加速度看变化。",
+      "rubric": [
+        "能依据速度和加速度方向判断速率变化并解释零速非零加速度；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0009-practice": {
+      "id": "PHY-MECH-0009-practice",
+      "knowledge_id": "PHY-MECH-0009",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "水平面上滑块正向右滑，一水平向左拉力增大，摩擦方向立即改变吗？",
+      "context": "$2\\,\\mathrm{kg}$物块放水平地面，$\\mu_s=0.4$、$\\mu_k=0.3$，$g=10\\,\\mathrm{m/s^2}$。施加$6\\,\\mathrm{N}$水平拉力时摩擦是多少？增到$10\\,\\mathrm{N}$后呢？",
+      "answer": "不改变；只要相对地面仍向右滑，滑动摩擦仍向左。速度变号后才改变方向。",
+      "plain_explanation": "先问相对谁，再问滑没滑。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0009-check": {
+      "id": "PHY-MECH-0009-check",
+      "knowledge_id": "PHY-MECH-0009",
+      "type": "open",
+      "stage": "check",
+      "prompt": "静摩擦力能对物体做正功吗？举一个条件明确的例子。",
+      "context": "$2\\,\\mathrm{kg}$物块放水平地面，$\\mu_s=0.4$、$\\mu_k=0.3$，$g=10\\,\\mathrm{m/s^2}$。施加$6\\,\\mathrm{N}$水平拉力时摩擦是多少？增到$10\\,\\mathrm{N}$后呢？",
+      "answer": "能。水平加速车厢内箱子不打滑时，向前静摩擦与箱子的对地位移同向，对箱子做正功。",
+      "plain_explanation": "先问相对谁，再问滑没滑。",
+      "rubric": [
+        "能根据相对运动判定摩擦类型、方向和大小并检查极限；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0014-check": {
+      "id": "PHY-MECH-0014-check",
+      "knowledge_id": "PHY-MECH-0014",
+      "type": "open",
+      "stage": "check",
+      "prompt": "叠放两物块共同加速后算出的所需静摩擦超过最大值，该如何处理？",
+      "context": "光滑水平面上$2\\,\\mathrm{kg}$物块推着$3\\,\\mathrm{kg}$物块，外力$10\\,\\mathrm{N}$水平作用在前者上，二者保持接触。求加速度及相互作用力。",
+      "answer": "共同运动假设失效；改为相对滑动，分别列两物块动力学方程，不能继续使用同一加速度。",
+      "plain_explanation": "整体求运动，隔离求内力。",
+      "rubric": [
+        "能依据约束选整体与隔离对象，并检查共加速度假设；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0017-check": {
+      "id": "PHY-MECH-0017-check",
+      "knowledge_id": "PHY-MECH-0017",
+      "type": "open",
+      "stage": "check",
+      "prompt": "某时刻合力垂直速度，能推出随后全过程速率保持不变吗？",
+      "context": "某时刻物体速度为向东$3\\,\\mathrm{m/s}$与向北$4\\,\\mathrm{m/s}$的合成，求速率与相对东向的夹角。",
+      "answer": "不能。只能说明该瞬间合力无切向分量；全过程是否等速还需后续每个时刻都保持该关系。",
+      "plain_explanation": "分运动同时间，合成按矢量。",
+      "rubric": [
+        "能识别曲线运动条件并同步合成位移、速度与加速度；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0026-practice": {
+      "id": "PHY-MECH-0026-practice",
+      "knowledge_id": "PHY-MECH-0026",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "近地圆轨道卫星速度如何用地表$g$与半径$R$表示？",
+      "context": "同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+      "answer": "取$r\\approx R$、$GM=gR^2$，得$v\\approx\\sqrt{gR}$，为第一宇宙速度的理想模型。",
+      "plain_explanation": "圆轨道越高，跑得越慢，周期越长。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0026-check": {
+      "id": "PHY-MECH-0026-check",
+      "knowledge_id": "PHY-MECH-0026",
+      "type": "open",
+      "stage": "check",
+      "prompt": "根据一颗卫星的周期和轨道半径能求出它自身的质量吗？",
+      "context": "同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+      "answer": "在忽略卫星质量的模型中不能。卫星质量在引力与向心力等式中约去，可反推的是中心天体质量。",
+      "plain_explanation": "圆轨道越高，跑得越慢，周期越长。",
+      "rubric": [
+        "能从引力方程推导轨道公式并正确进行同天体比例比较；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0027-practice": {
+      "id": "PHY-MECH-0027-practice",
+      "knowledge_id": "PHY-MECH-0027",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "同中心天体两轨道半长轴之比为$1:9$，周期比是多少？",
+      "context": "卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "answer": "$T_1:T_2=1:27$。",
+      "plain_explanation": "焦点定中心，面积定快慢，半长轴定周期。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0027-check": {
+      "id": "PHY-MECH-0027-check",
+      "knowledge_id": "PHY-MECH-0027",
+      "type": "open",
+      "stage": "check",
+      "prompt": "卫星在椭圆轨道近地点能用$GM/r^2=v^2/r$求速率吗？",
+      "context": "卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "answer": "不能一般使用该式。椭圆的曲率半径不等于到焦点的距离，且圆轨道速率关系不适用于任意椭圆点。",
+      "plain_explanation": "焦点定中心，面积定快慢，半长轴定周期。",
+      "rubric": [
+        "能区分椭圆几何参数并用面积和周期定律作定量比较；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0028-practice": {
+      "id": "PHY-MECH-0028-practice",
+      "knowledge_id": "PHY-MECH-0028",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "赤道地面物体与地球静止卫星角速度相同，谁的线速度更大？",
+      "context": "两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+      "answer": "卫星距地轴更远，$v=\\omega r$，因此卫星线速度更大。",
+      "plain_explanation": "同周期不够，还要赤道圆轨道同向。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0028-check": {
+      "id": "PHY-MECH-0028-check",
+      "knowledge_id": "PHY-MECH-0028",
+      "type": "open",
+      "stage": "check",
+      "prompt": "一颗倾斜椭圆轨道卫星周期等于地球自转周期，必然相对地面静止吗？",
+      "context": "两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+      "answer": "不必。它不满足赤道圆轨道等条件，其地面投影会变化；要区分广义地球同步与地球静止。",
+      "plain_explanation": "同周期不够，还要赤道圆轨道同向。",
+      "rubric": [
+        "能列全静止卫星条件并区分随地转地面物体的受力；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0029-check": {
+      "id": "PHY-MECH-0029-check",
+      "knowledge_id": "PHY-MECH-0029",
+      "type": "open",
+      "stage": "check",
+      "prompt": "卫星无动力从近地点飞向远地点，机械能是否因速度变小而减少？",
+      "context": "卫星由半径$r$的圆轨道转移至半径$2r$的圆轨道，比较初末速率和机械能，说明是否需要外界净做正功。",
+      "answer": "没有。动能减小，引力势能增大，两者之和保持不变。",
+      "plain_explanation": "同点看推进，跨轨看能量。",
+      "rubric": [
+        "能分段解释推进与无动力飞行的能量和速度变化；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0031-check": {
+      "id": "PHY-MECH-0031-check",
+      "knowledge_id": "PHY-MECH-0031",
+      "type": "open",
+      "stage": "check",
+      "prompt": "合力始终垂直瞬时速度，它对质点做功吗？",
+      "context": "物块沿水平面移动$4\\,\\mathrm{m}$，受到大小$10\\,\\mathrm{N}$、与水平方向夹$60^\\circ$的恒拉力。拉力做功多少？",
+      "answer": "不做功。每个微小位移沿速度切线方向，力的切向分量为零，动能不因该合力改变。",
+      "plain_explanation": "做功看力沿位移的分量。",
+      "rubric": [
+        "能判定功的正负并选择恒力公式或变力面积法；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0034-check": {
+      "id": "PHY-MECH-0034-check",
+      "knowledge_id": "PHY-MECH-0034",
+      "type": "open",
+      "stage": "check",
+      "prompt": "合外力总功为零，能推出合外力为零吗？",
+      "context": "$2\\,\\mathrm{kg}$物块初速$3\\,\\mathrm{m/s}$，在水平面运动$4\\,\\mathrm{m}$，拉力做功$30\\,\\mathrm{J}$，摩擦恒为$3\\,\\mathrm{N}$且始终反向。求末速率。",
+      "answer": "不能。匀速圆周运动的合力不为零，但始终垂直速度，总功为零、速率不变。",
+      "plain_explanation": "合功看总账，动能看两端。",
+      "rubric": [
+        "能完整累计各力功并用初末动能关系解决变力或多段问题；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0038-practice": {
+      "id": "PHY-MECH-0038-practice",
+      "knowledge_id": "PHY-MECH-0038",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "物块在固定粗糙面上滑行$5\\,\\mathrm{m}$，摩擦$2\\,\\mathrm{N}$，热量多少？",
+      "context": "水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+      "answer": "另一接触面不动，相对路程为$5\\,\\mathrm{m}$，$Q=10\\,\\mathrm{J}$；物块摩擦功为$-10\\,\\mathrm{J}$。",
+      "plain_explanation": "单体功看对地，摩擦热看相对。",
+      "rubric": [
+        "研究对象和条件明确；列式、方向、单位与结论有依据。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-MECH-0038-check": {
+      "id": "PHY-MECH-0038-check",
+      "knowledge_id": "PHY-MECH-0038",
+      "type": "open",
+      "stage": "check",
+      "prompt": "一对静摩擦力的总功一定是负数吗？",
+      "context": "水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+      "answer": "不是。理想无滑动接触中对应接触点无相对位移，成对静摩擦可分别做正负功但总功为零，不按干滑动公式产生摩擦热。",
+      "plain_explanation": "单体功看对地，摩擦热看相对。",
+      "rubric": [
+        "能分别计算两侧摩擦功、相对路程与内能增加并核对能量账；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-SYN-0001-check": {
+      "id": "PHY-SYN-0001-check",
+      "knowledge_id": "PHY-SYN-0001",
+      "type": "open",
+      "stage": "check",
+      "prompt": "本题滑块共速前对地位移8米、木板位移2米，为何热量不是$2\\times8=16$焦耳？",
+      "context": "滑块质量1千克、木板2千克，板长8米，滑块以6米每秒从静止木板左端向右滑入，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。能否共速而不滑出？求共速和总热量。",
+      "answer": "热量对应界面相对位移$8-2=6$米，而不是滑块单体的摩擦功绝对值；木板也从摩擦获得动能。",
+      "plain_explanation": "先求相对何时停，再看板够不够长，热量只认相对滑程。",
+      "rubric": [
+        "能分段求共速、核验边界，并用相对运动与能量差交叉核对热量；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-SYN-0002-check": {
+      "id": "PHY-SYN-0002-check",
+      "knowledge_id": "PHY-SYN-0002",
+      "type": "open",
+      "stage": "check",
+      "prompt": "传送带改为斜面，同速后能否直接断言摩擦为零？",
+      "context": "1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+      "answer": "不能。沿斜面重力分力可能需要静摩擦平衡，还须检查最大静摩擦是否足够，否则仍可能产生相对滑动。",
+      "plain_explanation": "物块路程定停留，相对路程定生热，带走路程算电机功。",
+      "rubric": [
+        "能按带长分段求运动，并分别核算电机功、动能增量和滑动热；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    },
+    "PHY-SYN-0008-check": {
+      "id": "PHY-SYN-0008-check",
+      "knowledge_id": "PHY-SYN-0008",
+      "type": "open",
+      "stage": "check",
+      "prompt": "为什么不应从一开始就写$f_s=\\mu_sN$求唯一推力？",
+      "context": "1千克物块位于固定斜面，$\\sin\\theta=0.60$、$\\cos\\theta=0.80$，最大静摩擦系数0.50，水平向右推力$F\\ge0$，取$g=10\\,\\mathrm{m/s^2}$。求保持静止的推力范围。",
+      "answer": "该等式只描述某个极限状态。一般静止时摩擦会按平衡需求调整，正确条件是不等式，通常给一段可行区间。",
+      "plain_explanation": "先算压力再算需求，摩擦取范围，双向临界都要查。",
+      "rubric": [
+        "能用支持力和静摩擦不等式求可行区间并识别两端临界与中间方向变化；列式前说明对象、条件和符号约定，结果检查单位或数量级。"
+      ],
+      "source": "原物理知识库原创练习",
+      "review_status": "待独立审校"
+    }
+  },
+  "knowledge_ids": [
+    "PHY-MECH-0026",
+    "PHY-MECH-0027",
+    "PHY-MECH-0028",
+    "PHY-MECH-0038"
+  ]
+}

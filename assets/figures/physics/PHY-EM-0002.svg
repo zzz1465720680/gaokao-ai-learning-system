@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="近距离带电金属球的电荷重分布效应">
+  <title>近距离带电金属球的电荷重分布效应</title>
+  <desc>近距离带电金属球的电荷重分布效应：近距金属球不可视作点电荷：同种互斥等效距变大(F&lt;F₀)，异种相吸等效距变小(F&gt;F₀)。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#087f80"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-EM-0002</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">近距离带电金属球的电荷重分布效应</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">电磁 · 点电荷近似条件</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="306" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">① 近距离同种电荷：排斥向外偏</text>
+    <circle cx="122" cy="180" r="38" fill="#fee2e2" stroke="#b04437" stroke-width="2"/>
+    <circle cx="242" cy="180" r="38" fill="#fee2e2" stroke="#b04437" stroke-width="2"/>
+    <circle cx="122" cy="180" r="3.5" fill="#173047"/><circle cx="242" cy="180" r="3.5" fill="#173047"/>
+    <text x="98.0" y="184.0" font-size="14" fill="#b04437" text-anchor="middle" font-weight="bold">++</text>
+    <text x="266.0" y="184.0" font-size="14" fill="#b04437" text-anchor="middle" font-weight="bold">++</text>
+    <line x1="122.0" y1="230.0" x2="242.0" y2="230.0" stroke="#334155" stroke-width="1.6" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+    <text x="182.0" y="224.0" font-size="12" fill="#334155" text-anchor="middle">球心距 r</text>
+    <line x1="98.0" y1="252.0" x2="266.0" y2="252.0" stroke="#b04437" stroke-width="2.2" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+    <text x="182.0" y="270.0" font-size="12.5" fill="#b04437" text-anchor="middle" font-weight="bold">等效距离 r' &gt; r</text>
+    <text x="182.0" y="300.0" font-size="13" fill="#b04437" text-anchor="middle" font-weight="bold">库仑力 F &lt; k|q₁q₂|/r²</text>
+    <rect x="344" y="66" width="310" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="356.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">② 近距离异种电荷：吸引向内聚</text>
+    <circle cx="438" cy="180" r="38" fill="#fee2e2" stroke="#b04437" stroke-width="2"/>
+    <circle cx="558" cy="180" r="38" fill="#dbeafe" stroke="#1268b3" stroke-width="2"/>
+    <circle cx="438" cy="180" r="3.5" fill="#173047"/><circle cx="558" cy="180" r="3.5" fill="#173047"/>
+    <text x="462.0" y="184.0" font-size="14" fill="#b04437" text-anchor="middle" font-weight="bold">++</text>
+    <text x="534.0" y="184.0" font-size="14" fill="#1268b3" text-anchor="middle" font-weight="bold">−−</text>
+    <line x1="438.0" y1="230.0" x2="558.0" y2="230.0" stroke="#334155" stroke-width="1.6" marker-start="url(#arr-slate)" marker-end="url(#arr-slate)"/>
+    <text x="498.0" y="224.0" font-size="12" fill="#334155" text-anchor="middle">球心距 r</text>
+    <line x1="462.0" y1="252.0" x2="534.0" y2="252.0" stroke="#087f80" stroke-width="2.2" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <text x="498.0" y="270.0" font-size="12.5" fill="#087f80" text-anchor="middle" font-weight="bold">等效距离 r'' &lt; r</text>
+    <text x="498.0" y="300.0" font-size="13" fill="#087f80" text-anchor="middle" font-weight="bold">库仑力 F &gt; k|q₁q₂|/r²</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#ecfdf5" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#087f80">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">近距金属球不可视作点电荷：同种互斥等效距变大(F&lt;F₀)，异种相吸等效距变小(F&gt;F₀)。</text>
+  </g>
+</svg>

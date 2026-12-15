@@ -1,0 +1,879 @@
+/* ==========================================================================
+   dark-lamp-paper.css — 暗夜模式「台灯暖纸 / 全屏护眼暮纸」
+   仅在 html[data-theme="dark"][data-dark-paper="lamp"] 激活：
+     1. 纯净上课/复习/做题/试卷/专注页 (body[data-scene-mode="calm"])：
+        整屏铺展低蓝光降亮护眼暮纸底 (#c5bcab) + 温润台灯书页 (#ddd5c3) + 深墨字，
+        彻底消除宽屏左右大黑边，课内悬浮条、大纲胶囊、草稿纸、手写板与伴读同频协调；
+     2. 夜景画卷展示页中的长文书页 (语文训练台读写双栏 .cwb-panel-left/right、
+        课外拓展长文 .ec-book-sheet)：窗外保留夜景水彩画卷，案头书页铺台灯暖纸；
+     3. 所有白底 SVG、物理交互模型与真题配图以 mix-blend-mode: multiply 自然融纸。
+   ========================================================================== */
+
+/* ---------- 1. 暗夜台灯纸上课区极简防分心：隐去角落竹影 ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-bamboo-accent {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* ---------- 2. 全站暗夜护眼暮纸 Token（清除所有深墨/炭黑底，仅保留 charcoal 档为深黑纸） ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"],
+html[data-theme="dark"][data-dark-paper="lamp"] body,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"],
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-overlay,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-welcome-overlay,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-overlay,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-fig-lb-card,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-left,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-right,
+html[data-theme="dark"][data-dark-paper="lamp"] .ec-book-sheet {
+  color-scheme: light;
+  --bg: #c5bcab;
+  --surface: #ddd5c3;
+  --surface-2: #d2cab6;
+  --surface-mist: #d5cdba;
+  --border: #beb49e;
+  --border-strong: #a49a84;
+  --text: #1c2420;
+  --text-2: #434c46;
+  --text-3: #636b65;
+  --accent: #185a4e;
+  --accent-hover: #12483e;
+  --accent-soft: #c9d9ce;
+  --cobalt: #234d8c;
+  --cobalt-soft: #cbd3de;
+  --gold: #8c5c12;
+  --gold-soft: #d9cca9;
+  --ok: #156c4a;
+  --ok-soft: #c6d9cb;
+  --warn: #8f4d0e;
+  --warn-soft: #dacab0;
+  --bad: #a1291f;
+  --bad-soft: #dcc5bd;
+  --info: #175d76;
+  --info-soft: #c6d6da;
+  --subj-english: #234982;
+  --subj-english-soft: #ccd6e2;
+  --subj-math: #5e3d7a;
+  --subj-math-soft: #d7cde0;
+  --subj-physics: #155c6d;
+  --subj-physics-soft: #c5d7db;
+  --subj-chemistry: #964e26;
+  --subj-chemistry-soft: #e0cec0;
+  --subj-biology: #3b6b2c;
+  --subj-biology-soft: #cddbc5;
+  --subj-chinese: #a62545;
+  --subj-chinese-soft: #e0c8cc;
+  --nav-gold: #8c5c12;
+  --nav-gold-text: #734a0c;
+  --nav-gold-soft: #d9cca9;
+  --nav-row-active: #cddbd2;
+  --nav-row-active-border: #9eb9ab;
+  --cwb-on-accent: #f7f3e8;
+  --cwb-on-ok: #f7f3e8;
+  --ec-ink: #1c2420;
+  --ec-muted: #434c46;
+  --ec-subtle: #636b65;
+  --ec-surface: #ddd5c3;
+  --ec-paper: #d2cab6;
+  --ec-mist: #d5cdba;
+  --ec-chip: #d2cab6;
+  --ec-on-accent: #f7f3e8;
+  --glass-surface: rgba(221, 213, 195, .86);
+  --glass-surface-hover: rgba(226, 218, 200, .94);
+  --glass-surface-strong: rgba(221, 213, 195, .94);
+  --glass-surface-strong-hover: rgba(228, 221, 204, .98);
+  --glass-surface-2: rgba(210, 202, 182, .82);
+  --glass-surface-2-hover: rgba(216, 208, 190, .92);
+  --glass-chrome: rgba(213, 205, 186, .88);
+  --glass-chrome-hover: rgba(221, 213, 195, .95);
+  --glass-island: rgba(221, 213, 195, .90);
+  --glass-island-hover: rgba(228, 221, 204, .96);
+  --glass-border: rgba(42, 36, 26, .14);
+  --glass-border-strong: rgba(42, 36, 26, .24);
+  --glass-highlight: inset 0 1px 0 rgba(255, 250, 238, .48);
+  --glass-shadow: 0 8px 24px rgba(42, 36, 26, .10), 0 1px 3px rgba(42, 36, 26, .06);
+  --glass-shadow-hover: 0 12px 30px rgba(42, 36, 26, .14), 0 2px 6px rgba(42, 36, 26, .08);
+  --glass-blur: none;
+  --glass-blur-soft: none;
+  --shadow: 0 4px 18px rgba(42, 36, 26, .09), 0 1px 3px rgba(42, 36, 26, .06);
+  --shadow-lg: 0 14px 36px rgba(34, 28, 20, .18);
+  color: var(--text);
+}
+
+/* 全站底色、画卷底板与柔光罩：彻底清除 #161817 / 黑雾蒙版，改用温润低亮护眼暮纸 */
+html[data-theme="dark"][data-dark-paper="lamp"] body,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] {
+  background-color: #c5bcab;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .scene-backdrop {
+  background-color: #c5bcab;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .scene-wash,
+html[data-theme="dark"][data-dark-paper="lamp"] .scene-veil,
+html[data-theme="dark"][data-dark-paper="lamp"] .scene-backdrop[data-variant="night"] .scene-wash,
+html[data-theme="dark"][data-dark-paper="lamp"] .scene-backdrop[data-variant="night"] .scene-veil {
+  background: linear-gradient(
+    180deg,
+    rgba(197, 188, 171, .36) 0%,
+    rgba(197, 188, 171, .20) 48%,
+    rgba(197, 188, 171, .42) 100%
+  );
+}
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] #app,
+html[data-theme="dark"][data-dark-paper="lamp"] #app {
+  background:
+    radial-gradient(ellipse 74% 340px at 50% -40px, rgba(238, 220, 180, .34) 0%, transparent 72%),
+    #c5bcab;
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] {
+  background-color: transparent;
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] #app {
+  background: transparent;
+}
+
+/* 全站侧栏、顶栏与倒计时卡同步柔和暮纸，避免任何页面出现黑条压边或暗黑倒计时卡 */
+html[data-theme="dark"][data-dark-paper="lamp"] .sidebar,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .sidebar {
+  background: #cfc6b4;
+  border-right-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .topbar,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .topbar {
+  background: rgba(213, 205, 186, .92);
+  border-bottom-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .sidebar-countdown-card {
+  background: linear-gradient(155deg, #d7cfbc 0%, #cddad2 100%);
+  border-color: var(--border-strong);
+  box-shadow: inset 0 1px 0 rgba(255, 250, 238, .48);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .nav-chinese-drill-card {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+/* 全站悬浮条、大纲胶囊、吸顶题干条、伴读与草稿纸外框同频暮纸，零黑块割裂 */
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-floating-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .focus-floating-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-outline-pill,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .lesson-outline-pill,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-outline-menu,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .lesson-outline-menu,
+html[data-theme="dark"][data-dark-paper="lamp"] .question-stem-dock,
+html[data-theme="dark"][data-dark-paper="lamp"] .topic-navigator {
+  background: rgba(221, 213, 195, .95);
+  border-color: var(--border-strong);
+  box-shadow: 0 8px 24px rgba(42, 36, 26, .14), inset 0 1px 0 rgba(255, 250, 238, .42);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .question-stem-dock-btn {
+  background: var(--surface);
+  color: var(--text-2);
+  border-color: var(--border-strong);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .question-stem-dock-partial {
+  background: color-mix(in srgb, var(--warn-soft) 58%, var(--surface));
+  border-color: color-mix(in srgb, var(--warn) 32%, var(--border));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-panel,
+html[data-theme="dark"][data-dark-paper="lamp"] body.focus-mode-active .study-assist-panel:not(.is-docked),
+html[data-theme="dark"][data-dark-paper="lamp"] .study-selection-menu,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-popover,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-popover.wl-popover-sentence,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-sel-bar {
+  background: rgba(221, 213, 195, .97);
+  border-color: var(--border-strong);
+  box-shadow: 0 14px 36px rgba(42, 36, 26, .18), inset 0 1px 0 rgba(255, 250, 238, .42);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-sent-origin {
+  background: var(--surface-2);
+  border-left-color: var(--border-strong);
+  color: var(--text-2);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-notes-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-input-box,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-attach,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-chat-turn,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-trans-section,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-nb-list {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .study-chat-turn.user,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-trans-card,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-excerpt,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-notes-bar.is-on,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-assist-tool-pill.is-active {
+  background: color-mix(in srgb, var(--accent-soft) 58%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .study-chat-figure {
+  background: var(--surface);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .study-chat-figure svg {
+  filter: none;
+  mix-blend-mode: multiply;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] #study-plot-board {
+  background: var(--surface);
+  filter: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-panel,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-sel-actions,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-locate-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-annot-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .scratchpad-annot-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-hint {
+  background: rgba(213, 205, 186, .96);
+  border-color: var(--border-strong);
+  box-shadow: 0 12px 32px rgba(42, 36, 26, .18), inset 0 1px 0 rgba(255, 250, 238, .40);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-region-overlay {
+  background: rgba(96, 89, 76, .24);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-region-hint,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-capture-popover,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-detail-popover {
+  background: rgba(221, 213, 195, .97);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-mini-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-quote-preview,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-stage-tools.is-quick,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-pin-tag {
+  background: var(--surface-2);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-pin-tag.has-gemini-msg {
+  background: color-mix(in srgb, var(--bad-soft) 62%, var(--surface));
+  border-color: color-mix(in srgb, var(--bad) 36%, var(--border));
+  color: var(--bad);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-stage-box,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-stage-box.is-hero,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-note-input,
+html[data-theme="dark"][data-dark-paper="lamp"] .doubt-detail-thumb-wrap,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-doubt-thumb {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-mode-hint,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .tablet-mode-hint,
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-lookup-badge,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .tablet-lookup-badge,
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-annot-badge,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .tablet-annot-badge,
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-clear-hold-pill {
+  background: rgba(221, 213, 195, .96);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-pref-grid,
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-tester-signal,
+html[data-theme="dark"][data-dark-paper="lamp"] .tablet-key-row {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ec-figure-trigger {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .completion-fact-pill,
+html[data-theme="dark"][data-dark-paper="lamp"] .empty-state .es-actions .btn {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .science-completion-panel {
+  background: var(--surface);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .science-completion-panel.is-minimal-stage {
+  background: transparent;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .completion-next-stage .completion-next-strip,
+html[data-theme="dark"][data-dark-paper="lamp"] .completion-next-stage .focus-next-preview {
+  background: rgba(221, 213, 195, .94);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+/* ESC 专注暂停遮罩、入座欢迎仪式与课内弹窗遮罩：统一护眼暖暮纸，彻底消除黑屏/黑卡片 */
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-overlay {
+  background:
+    radial-gradient(ellipse 62% 48% at 32% 36%, rgba(238, 214, 160, .28) 0%, transparent 70%),
+    rgba(164, 155, 138, .82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-dialog {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  box-shadow: 0 24px 60px rgba(42, 36, 26, .24), inset 0 1px 0 rgba(255, 250, 238, .48);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-stage {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(238, 204, 128, .22) 0%, rgba(238, 204, 128, 0) 62%),
+    linear-gradient(160deg, #ddd5c3 0%, #cfc6b4 100%);
+  border-right-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ft-pause-medallion-bg {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(242, 210, 136, .34) 0%, rgba(226, 218, 200, .94) 66%, rgba(208, 199, 180, .98) 100%);
+  border-color: var(--border-strong);
+  box-shadow:
+    inset 0 8px 20px rgba(42, 36, 26, .08),
+    inset 0 1px 0 rgba(255, 250, 238, .68),
+    0 8px 22px rgba(42, 36, 26, .10);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ft-pause-hero .ft-art-night {
+  filter: drop-shadow(0 6px 14px rgba(42, 36, 26, .18));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-svg-medallion {
+  fill: #cfc6b4;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-svg-lampshade {
+  fill: #245f52;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-resume-btn .focus-kbd,
+html[data-theme="dark"][data-dark-paper="lamp"] .nav-page-today .today-focus .btn.primary[data-kbd]::after,
+html[data-theme="dark"][data-dark-paper="lamp"] .nav-page-today .today-item .btn.primary[data-kbd]::after {
+  background: rgba(247, 243, 232, .18);
+  border-color: rgba(247, 243, 232, .30);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-welcome-overlay {
+  background:
+    radial-gradient(ellipse 68% 50% at 50% 18%, rgba(240, 212, 148, .26) 0%, rgba(240, 212, 148, 0) 68%),
+    radial-gradient(ellipse 84% 58% at 50% 100%, rgba(24, 90, 78, .08) 0%, rgba(24, 90, 78, 0) 70%),
+    linear-gradient(180deg, #cfc6b4 0%, #c5bcab 100%);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-welcome-overlay::before {
+  opacity: .14;
+  filter: saturate(.75) brightness(.92);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-welcome-preview {
+  background:
+    radial-gradient(ellipse 64% 42% at 50% 0%, rgba(240, 210, 142, .18) 0%, rgba(240, 210, 142, 0) 74%),
+    rgba(221, 213, 195, .94);
+  border-color: var(--border-strong);
+  box-shadow: 0 18px 42px rgba(42, 36, 26, .14), inset 0 1px 0 rgba(255, 250, 238, .50);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-block-pill,
+html[data-theme="dark"][data-dark-paper="lamp"] .completion-alt-block-btn {
+  background: rgba(226, 218, 200, .86);
+  border-color: var(--border-strong);
+  color: var(--text);
+  box-shadow: 0 2px 6px rgba(42, 36, 26, .06), inset 0 1px 0 rgba(255, 250, 238, .48);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-block-pill:hover,
+html[data-theme="dark"][data-dark-paper="lamp"] .completion-alt-block-btn:hover {
+  background: rgba(235, 228, 212, .96);
+  border-color: var(--sc, var(--accent));
+  color: var(--text);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-block-pill.is-active {
+  background: color-mix(in srgb, var(--sc-soft, var(--accent-soft)) 78%, #efe8d8);
+  border-color: var(--sc, var(--accent));
+  color: var(--text);
+  box-shadow: 0 4px 12px rgba(42, 36, 26, .11), inset 0 1px 0 rgba(255, 250, 238, .62);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-welcome-overlay .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-overlay .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pause-overlay .focus-notes-count {
+  color: #f7f3e8;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ft-glow-core {
+  background: radial-gradient(
+    ellipse 56% 52% at 50% 44%,
+    rgba(242, 206, 126, .34) 0%,
+    rgba(226, 178, 90, .12) 48%,
+    rgba(226, 178, 90, 0) 76%
+  );
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ft-art-night {
+  filter: drop-shadow(0 10px 22px rgba(42, 36, 26, .18));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .modal-back,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-modal-backdrop,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-fig-lightbox {
+  background: rgba(96, 89, 76, .56);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .modal {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+/* 书页主卡片实体纸面 */
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player,
+html[data-theme="dark"][data-dark-paper="lamp"] .teaching-sheet,
+html[data-theme="dark"][data-dark-paper="lamp"] .science-reading > .card,
+html[data-theme="dark"][data-dark-paper="lamp"] .science-study .question-single,
+html[data-theme="dark"][data-dark-paper="lamp"] .course-study .question-single,
+html[data-theme="dark"][data-dark-paper="lamp"] .paper-study .card,
+html[data-theme="dark"][data-dark-paper="lamp"] .topic-test .card,
+html[data-theme="dark"][data-dark-paper="lamp"] .learning-focus .card,
+html[data-theme="dark"][data-dark-paper="lamp"] .learning-focus .question-single {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* 嵌入 .teaching-sheet 内的播放器保持透明融合，不叠双框 */
+html[data-theme="dark"][data-dark-paper="lamp"] .teaching-sheet > .unified-lesson-player {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+/* 全站强调按钮：深竹青底配温润纸白字 */
+html[data-theme="dark"][data-dark-paper="lamp"] .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pill-scratch.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-pill-annotate.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .focus-notes-count,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-pill-btn.is-accent:hover:not(:disabled),
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-tool-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-locate-btn:hover,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-pill-btn.is-annot-toggle.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-mode-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-selection-menu .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-selection-menu .btn.primary:hover,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-sel-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-sel-btn:hover,
+html[data-theme="dark"][data-dark-paper="lamp"] .nav-sprint-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .nav-sprint-btn:hover,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-trans-badge.is-accent,
+html[data-theme="dark"][data-dark-paper="lamp"] .study-trans-tip-label,
+html[data-theme="dark"][data-dark-paper="lamp"] .topic-nav-btn.done,
+html[data-theme="dark"][data-dark-paper="lamp"] .topic-nav-btn.wrong,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-act-btn.is-primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-micro-btn.is-primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-left .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-right .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .ec-book-sheet .btn.primary,
+html[data-theme="dark"][data-dark-paper="lamp"] .question-split-toggle.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .science-example-tabs .active-example-tab,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-example-mask-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .phy-model-presets .btn.phy-model-play,
+html[data-theme="dark"][data-dark-paper="lamp"] .phy-opt-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .phy-playbar .phy-model-play,
+html[data-theme="dark"][data-dark-paper="lamp"] .review-retry-capsule.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-read-mode-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-dual-switch-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-q-dot.is-correct,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-q-dot.is-wrong,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-pill-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-save-btn.is-saved {
+  color: #f7f3e8;
+}
+
+/* ---------- 3. 书页内部子卡片：清除旧暗色硬编码，统一归入台灯暖纸层级 ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"] .teaching-callout {
+  background: color-mix(in srgb, var(--accent-soft) 52%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .teaching-callout.answer {
+  background: color-mix(in srgb, var(--ok-soft) 52%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .teaching-callout.caution {
+  background: color-mix(in srgb, var(--warn-soft) 54%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ai-grading-card,
+html[data-theme="dark"][data-dark-paper="lamp"] .fb-flow {
+  background: transparent;
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .q-attr {
+  background: color-mix(in srgb, var(--warn-soft) 58%, var(--surface));
+  border-left-color: var(--warn);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .math-answer-preview,
+html[data-theme="dark"][data-dark-paper="lamp"] .submitted-answer-box {
+  background: var(--surface-2);
+  border-color: var(--border);
+  box-shadow: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .submitted-answer-copy,
+html[data-theme="dark"][data-dark-paper="lamp"] .question-split-toggle:not(.is-active),
+html[data-theme="dark"][data-dark-paper="lamp"] .review-retry-capsule:not(.is-active) {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  color: var(--text-2);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] [data-stem-dock-question="1"].is-split-compare:not(.is-split-compact) > .question-stem-pane {
+  background: var(--surface-2);
+  border-color: var(--border);
+  box-shadow: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-positioning-card {
+  background: color-mix(in srgb, var(--accent-soft) 48%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-distinction-card {
+  background: color-mix(in srgb, var(--surface-2) 48%, var(--surface));
+  border-color: var(--border);
+  border-top-color: var(--accent);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-distinction-table-wrap {
+  background: var(--surface);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-distinction-table tbody th.lesson-distinction-dim {
+  background: var(--surface-2);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-distinction-takeaway {
+  background: color-mix(in srgb, var(--accent-soft) 48%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-distinction-takeaway-badge {
+  background: var(--surface);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-pitfalls {
+  background: color-mix(in srgb, var(--warn-soft) 52%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-summary {
+  background: color-mix(in srgb, var(--ok-soft) 48%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-tips-card,
+html[data-theme="dark"][data-dark-paper="lamp"] .review-brief-bridge,
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-note-aside {
+  background: color-mix(in srgb, var(--gold-soft) 52%, var(--surface));
+  border-color: color-mix(in srgb, var(--gold) 24%, var(--border));
+  border-left-color: var(--gold);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .review-retry-stepper {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-review-prev-wrong {
+  background: color-mix(in srgb, var(--warn-soft) 48%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-review-banner.is-gap {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--bad-soft) 64%, var(--surface)), var(--surface-2));
+  border-color: color-mix(in srgb, var(--bad) 26%, var(--border));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player strong.lesson-key {
+  background: linear-gradient(transparent 66%, rgba(24, 90, 78, .16) 66%);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player p.lesson-lead-question {
+  background: color-mix(in srgb, var(--accent-soft) 48%, var(--surface));
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-formula-block {
+  background: var(--surface-2);
+  border-color: color-mix(in srgb, var(--accent) 18%, var(--border));
+  border-left-color: var(--accent);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .english-review-aid,
+html[data-theme="dark"][data-dark-paper="lamp"] .review-active-recall,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-pair-cta-card {
+  background: var(--surface-2);
+  border-color: var(--border);
+  box-shadow: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player.chinese-dual-classroom {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-dual-left {
+  background: var(--surface);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-dual-right {
+  background: var(--surface-2);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-dual-left-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-dual-right-bar {
+  border-bottom-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .q-hint-panel,
+html[data-theme="dark"][data-dark-paper="lamp"] .en-meaning-panel,
+html[data-theme="dark"][data-dark-paper="lamp"] .chinese-micro-entry {
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--surface));
+  border-left-color: var(--accent);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .v4-mark {
+  border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+  background: color-mix(in srgb, var(--accent-soft) 56%, transparent);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-practice-bar,
+html[data-theme="dark"][data-dark-paper="lamp"] .wl-pill-btn:not(.is-active) {
+  background: var(--surface-2);
+  border-color: var(--border-strong);
+  color: var(--text-2);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-figure-zoom-hint {
+  background: rgba(221, 213, 195, .92);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 26%, transparent);
+  box-shadow: 0 4px 12px rgba(28, 36, 32, .12);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-focus-bar {
+  background: rgba(210, 202, 182, .94);
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .14);
+}
+
+/* 书页内聚焦读：柔和退隐 + 微亮暖纸底与左侧深竹青竖脊 */
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-part.is-focus-reading [data-read-block="1"]:not(.is-focus-active) {
+  opacity: .42;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-part.is-focus-reading [data-read-block="1"].is-focus-active {
+  box-shadow: inset 3px 0 0 var(--accent), 0 4px 14px rgba(28, 36, 32, .08);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-part.is-focus-reading .lesson-section > p[data-read-block="1"].is-focus-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-part.is-focus-reading .lesson-rail-lead[data-read-block="1"].is-focus-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-part.is-focus-reading .lesson-rail-outro[data-read-block="1"].is-focus-active {
+  background: #e3dccb;
+}
+
+/* 书页内题后追问归因卡同步暖纸 */
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-box {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-chip,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-note-input,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-input,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-chat-panel,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-msg.is-ai,
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] .qfu-quick-btn {
+  background: var(--surface);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+/* 书页内文本选中质感 */
+html[data-theme="dark"][data-dark-paper="lamp"] body[data-scene-mode="calm"] ::selection,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-left ::selection,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-right ::selection,
+html[data-theme="dark"][data-dark-paper="lamp"] .ec-book-sheet ::selection {
+  background-color: rgba(24, 90, 78, 0.16);
+  text-decoration-color: rgba(24, 90, 78, 0.80);
+}
+
+/* ---------- 4. 白底图件与物理交互模型：multiply 自然融纸（零白块、零反色） ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"] .unified-lesson-player .lesson-figure img,
+html[data-theme="dark"][data-dark-paper="lamp"] .question-figure img,
+html[data-theme="dark"][data-dark-paper="lamp"] .topic-figure img,
+html[data-theme="dark"][data-dark-paper="lamp"] .question-stem-dock-fig-thumb {
+  background: transparent;
+  filter: none;
+  mix-blend-mode: multiply;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .phy-model-canvas {
+  background: var(--surface);
+  border-color: var(--border);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .phy-model-canvas .phy-model-svg {
+  filter: none;
+  mix-blend-mode: multiply;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-fig-lb-card {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, .54);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-fig-lb-img {
+  background: transparent;
+  filter: none;
+  mix-blend-mode: multiply;
+  box-shadow: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .lesson-fig-lightbox.is-raw-color .lesson-fig-lb-img {
+  background: #fff;
+  filter: none;
+  mix-blend-mode: normal;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
+}
+
+/* 内嵌手写输入法：同步台灯暖纸 + 深墨笔迹，彻底清除深炭黑底 */
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-root,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-root.is-minimal,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-root.is-wide {
+  background: #d5cdba;
+  border-color: #b7ad96;
+  box-shadow: var(--shadow);
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-cands {
+  background: #cfc6b4;
+  border-color: #b7ad96;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-cand-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-punct-btn,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-act-btn {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-ime-stage {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+}
+
+/* ---------- 5. 草稿纸画布 & 题内手写板：纸笔同纸（台灯暖纸 + 深墨笔迹） ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"] .scratchpad-stage {
+  background: #ddd5c3;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-pad-root {
+  background: #d5cdba;
+  border-color: #b7ad96;
+  box-shadow: none;
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-pad-root.is-handwrite.is-active {
+  border-color: #185a4e;
+  box-shadow: 0 0 0 2px rgba(24, 90, 78, .18);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-mode-switch {
+  background: rgba(28, 36, 32, .08);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-mode-btn {
+  color: #434c46;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-mode-btn.is-active {
+  background: #185a4e;
+  color: #f7f3e8;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-tool-group {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-tool-btn {
+  color: #2c3530;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-tool-btn:hover:not(:disabled) {
+  background: #c9d9ce;
+  color: #185a4e;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-tool-btn.is-active,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-tool-btn.is-active:hover:not(:disabled) {
+  background: #185a4e;
+  color: #f7f3e8;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-pill-btn {
+  color: #185a4e;
+  border-color: rgba(24, 90, 78, .32);
+  background: rgba(24, 90, 78, .10);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-slot-stage {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-slot-tag {
+  color: #185a4e;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-submitted-box,
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-inline-regrade {
+  background: #d2cab6;
+  border-color: #b7ad96;
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-submitted-label {
+  color: #185a4e;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-inline-regrade-title {
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-regrade-btn {
+  background: #ddd5c3;
+  color: #185a4e;
+  border-color: rgba(24, 90, 78, .32);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-overlay {
+  background:
+    radial-gradient(ellipse 74% 320px at 50% -40px, rgba(238, 220, 180, .32) 0%, transparent 72%),
+    #c5bcab;
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-bar {
+  background: rgba(213, 205, 186, .95);
+  border-bottom-color: #b7ad96;
+  box-shadow: 0 2px 10px rgba(42, 36, 26, .08), inset 0 1px 0 rgba(255, 250, 238, .42);
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-stem {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+  box-shadow: 0 3px 12px rgba(42, 36, 26, .07);
+  color: #1c2420;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-col-card {
+  background: #ddd5c3;
+  border-color: #b7ad96;
+  box-shadow: 0 4px 16px rgba(42, 36, 26, .08);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-col-scroll .hw-slot-stage {
+  background: transparent;
+  border: none;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-col-tag {
+  background: rgba(210, 202, 182, .94);
+  border-color: rgba(24, 90, 78, .30);
+  color: #185a4e;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .hw-dual-submit-btn {
+  background: #185a4e;
+  color: #f7f3e8;
+}
+
+/* ---------- 6. 语文训练台读写双栏 & 课外拓展长文书页：夜景画卷环绕 + 案头台灯暖纸 ---------- */
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-left,
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-panel-right,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-left,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-right {
+  background: rgba(221, 213, 195, .94);
+  border-color: #b7ad96;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .42);
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-left:hover,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-left:focus-within,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-right:hover,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-right:focus-within {
+  background: rgba(221, 213, 195, .97);
+  border-color: #a79d87;
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-read-toolbar,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-read-footer,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-essay-toolbar {
+  background: rgba(210, 202, 182, .88);
+  border-color: #c1b7a1;
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-panel-right .cwb-textarea-wrapper,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-sheet-frame,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-sheet-row,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-sheet-editor-host.is-plain-mode .cwb-textarea-essay {
+  background: #ddd5c3;
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .cwb-callout-guide {
+  background: #d2cab6;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-exam-sheet {
+  --cwb-sheet-border: #a54d3d;
+  --cwb-sheet-cell-border: rgba(165, 77, 61, 0.30);
+  --cwb-sheet-row-border: rgba(165, 77, 61, 0.48);
+  --cwb-sheet-head-bg: #d2cab6;
+  --cwb-sheet-sep: rgba(165, 77, 61, 0.22);
+  --cwb-sheet-active-row: rgba(24, 90, 78, 0.08);
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .cwb-micro-view {
+  background: #d5cdba;
+  border-color: #b7ad96;
+}
+html[data-theme="dark"][data-dark-paper="lamp"] .ec-book-sheet,
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet {
+  background: rgba(221, 213, 195, .94);
+  border-color: #b7ad96;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .42);
+}
+html[data-theme="dark"][data-dark-paper="lamp"][data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet:hover {
+  background: rgba(221, 213, 195, .97);
+}

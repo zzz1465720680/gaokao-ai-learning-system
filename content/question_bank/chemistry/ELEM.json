@@ -1,0 +1,71 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "chemistry",
+  "module": "ELEM",
+  "module_name": "元素及其化合物",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-CHEM-ELEM-ORIG01",
+      "knowledge_id": "CHEM-ELEM-0008",
+      "chapter": "元素及其化合物",
+      "section": "铁及其化合物",
+      "subject": "chemistry",
+      "type": "open",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（废旧磷酸铁锂电池正极废渣绿色回收工艺）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "电池回收",
+        "磷酸铁锂",
+        "绿色化学",
+        "跨模块融合"
+      ],
+      "stem": "动力电池报废潮背景下，退役磷酸铁锂（$\\text{LiFePO}_4$）正极材料的高效清洁回收具有重大战略价值。福建某资源再生企业采用“硫酸+双氧水氧化酸浸-选择性沉淀”工艺从废渣中回收铁和锂。\n(1) 预处理后的废渣在 $\\text{H}_2\\text{SO}_4$ 和 $\\text{H}_2\\text{O}_2$ 混合液中浸出，铁元素全部转化为 $\\text{Fe}^{3+}$，磷元素转化为 $\\text{H}_3\\text{PO}_4$，锂转化为 $\\text{Li}^+$。写出该酸浸过程的化学反应方程式；\n(2) 滤液中加入氨水调节 $\\text{pH} = 2.0\\sim 2.5$，铁与磷以白色二水合磷酸铁（$\\text{FePO}_4\\cdot 2\\text{H}_2\\text{O}$）沉淀析出。写出沉淀反应的离子方程式；\n(3) 沉铁后的母液浓缩后加入饱和碳酸钠溶液并加热至 $90\\,^\\circ\\text{C}$，析出碳酸锂（$\\text{Li}_2\\text{CO}_3$）沉淀。解释为什么沉淀 $\\text{Li}_2\\text{CO}_3$ 必须在较高温度下进行。",
+      "answer": "(1) 2LiFePO_4 + H_2O_2 + 3H_2SO_4 = 2FePO_4 + Li_2SO_4 + 4H_2O 或 2LiFePO_4 + H_2O_2 + 3H_2SO_4 = 2Fe^3+ + 2H_3PO_4 + 2Li^+ + 3SO_4^2- + 2H_2O; (2) Fe^3+ + H_3PO_4 + 2H_2O = FePO_4*2H_2O v + 3H^+ (或结合氨水生成 NH_4^+); (3) 碳酸锂的溶解度随温度升高而显著降低，加热至90℃可降低其溶解度，使碳酸锂沉淀更彻底，提高回收产率",
+      "thinking": {
+        "breakthrough": "明确 $\\text{LiFePO}_4$ 中铁为 +2 价，双氧水作为氧化剂将其氧化为 +3 价。碳酸锂不同于大多数无机盐，其溶解度具有特殊的“逆温度性”（温度升高溶解度反而降低）。",
+        "pitfall": "误以为所有盐类沉淀都要降温结晶，忽略碳酸锂高温析出的反常热力学性质。"
+      },
+      "analysis": [
+        "第一步（氧化酸浸方程式书写）：磷酸铁锂中 $\\text{Fe}$ 为 +2 价，双氧水为强氧化剂将其氧化为 +3 价。反应物为 $\\text{LiFePO}_4, \\text{H}_2\\text{O}_2, \\text{H}_2\\text{SO}_4$。化学方程式配平为：$2\\text{LiFePO}_4 + \\text{H}_2\\text{O}_2 + 3\\text{H}_2\\text{SO}_4 = \\text{Fe}_2(\\text{SO}_4)_3 + 2\\text{H}_3\\text{PO}_4 + \\text{Li}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$。",
+        "第二步（沉淀磷酸铁离子方程式）：在酸浸液中，铁离子与磷酸分子在弱酸性环境下发生沉淀反应析出二水合磷酸铁：$\\text{Fe}^{3+} + \\text{H}_3\\text{PO}_4 + 2\\text{H}_2\\text{O} \\xlongequal{\\text{调pH}} \\text{FePO}_4\\cdot 2\\text{H}_2\\text{O}\\downarrow + 3\\text{H}^+$（加入的氨水用于中和产生的 $\\text{H}^+$，促进沉淀完全）。",
+        "第三步（碳酸锂反常溶解度解析）：碳酸锂属于溶解度随温度升高而反常降低的特异无机盐（放热溶解）。在 $90\\,^\\circ\\text{C}$ 的较高温度下，$\\text{Li}_2\\text{CO}_3$ 的溶解度显著降低，促使碳酸锂沉淀充分析出，从而大幅提高锂离子的沉淀回收率并减少母液残留损失。"
+      ],
+      "rubric": [
+        {
+          "point": "规范书写磷酸铁锂被双氧水氧化酸浸的化学方程式",
+          "score": 4
+        },
+        {
+          "point": "正确书写磷酸铁水合物沉淀离子方程式",
+          "score": 3
+        },
+        {
+          "point": "准确从碳酸锂反常热力学溶解度特性（随升温溶解度下降）解释高温沉淀的原因",
+          "score": 3
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "options": [],
+      "secondary_ids": [
+        "CHEM-ELEM-0001",
+        "CHEM-PRIN-0011"
+      ]
+    }
+  ]
+}

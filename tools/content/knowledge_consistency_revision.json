@@ -1,0 +1,779 @@
+{
+  "version": "knowledge-consistency-20261002-v1",
+  "base_commit": "410ffac0e4d84d67d72a7943e7113a8c8f040c7d",
+  "review_status": "INDEPENDENT_AI_NARROW_REVIEW_PASSED",
+  "revisions": [
+    {
+      "id": "GRAM-0009",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "field": "conditions",
+          "before": [
+            "表计划用 be going to；表临时决定或预测用 will"
+          ],
+          "after": [
+            "先看是事先打算、现场决定、安排还是预测；be going to 与 will 有重叠，不能只凭一个中文词排除另一形式"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "will do 表单纯将来或临时决定；be going to do 表计划或有迹象的预测。",
+            "将来进行时强调「将来某时正在进行」，语气更委婉礼貌。",
+            "时间/条件状语从句中用一般现在时代替将来时（主将从现）。"
+          ],
+          "after": [
+            "will do 表单纯将来或临时决定；be going to do 表计划或有迹象的预测。",
+            "将来进行时常描写将来某时正在进行的活动，也可谈预期安排；询问安排时有时较委婉，并非所有 will be doing 都比 will do 礼貌。",
+            "表示将来时间或条件的状语从句通常用现在时形式；will 表意愿等用法以及宾语从句不机械套用「主将从现」。"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "vsSimilar",
+          "before": [
+            {
+              "name": "一般现在时表将来",
+              "diff": "时刻表类（timetable）用一般现在时表将来；个人计划用 be going to。"
+            }
+          ],
+          "after": [
+            {
+              "name": "一般现在时表将来",
+              "diff": "时刻表或固定安排可用一般现在时表将来；个人打算常用 be going to，已安排好的活动也常用现在进行时，如 I’m meeting her tomorrow。"
+            }
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "I will waiting for you. → will be waiting",
+            "I will tell him when he will come. → when he comes"
+          ],
+          "after": [
+            "I will waiting for you. → will be waiting",
+            "先区分when的职能：I will tell him when the train will arrive.是所告知的内容；I will tell him the news when he arrives.才是时间状语从句"
+          ],
+          "origin": "verbatim old authored source"
+        }
+      ]
+    },
+    {
+      "id": "GRAM-0205",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "field": "conditions",
+          "before": [
+            "主句有 will，从句引导词为 when/if/as soon as → 从句用一般现在时"
+          ],
+          "after": [
+            "先确定是表示将来时间或条件的状语从句；宾语从句及will表示意愿等情况不能机械套用"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "主句将来时，时间/条件状语从句用一般现在时（主将从现）。",
+            "while 引导的从句谓语常用进行时；as soon as 表「一……就」。",
+            "until 用于否定句（not...until）；unless = if...not。"
+          ],
+          "after": [
+            "谈将来时，普通时间/条件状语从句通常用现在时形式，主句可用 will、can 或祈使句等；如强调届时已完成，可用现在完成时。先确认从句功能，不能把 when/if 引出的间接问题内容套入这条规则。",
+            "while 引导的从句谓语常用进行时；as soon as 表「一……就」。",
+            "until可用于肯定或否定句：肯定句表示持续到某时，not...until常表示直到某时才发生；unless改写为if...not仍须检查句意。"
+          ],
+          "origin": "proposal synthesis from current GRAM-0205 guide concepts[2:4] and current GRAM-0004.rules[3]; old rules[1:3] retained"
+        },
+        {
+          "field": "formula",
+          "before": "主将从现：主句 will do，从句 do/does",
+          "after": "先确认将来时间/条件状语从句 → 用合适的现在时形式；主句可为将来、情态或祈使表达",
+          "origin": "post-outline consistency review: remove surviving rigid will-only formula"
+        },
+        {
+          "field": "why",
+          "before": "语法填空与写作高频；「主将从现」是最常考的规则。",
+          "after": "区分从句在句中的工作，才能正确表达时间、条件和所询问的内容，并理解until与unless的整体句意。",
+          "origin": "post-outline consistency review: remove unsupported frequency superlative"
+        },
+        {
+          "field": "examples",
+          "before": [
+            {
+              "en": "I will tell him the news as soon as he comes back.",
+              "zh": "他一回来我就告诉他这个消息。",
+              "analysis": "主句 will tell，as soon as 从句用一般现在时 comes。"
+            },
+            {
+              "en": "You will fail unless you work harder.",
+              "zh": "除非你更努力，否则会失败。",
+              "analysis": "unless = if not，从句中不用 will。"
+            }
+          ],
+          "after": [
+            {
+              "en": "I will tell him the news as soon as he comes back.",
+              "zh": "他一回来我就告诉他这个消息。",
+              "analysis": "主句 will tell，as soon as 从句用一般现在时 comes。"
+            },
+            {
+              "en": "You will fail unless you work harder.",
+              "zh": "除非你更努力，否则会失败。",
+              "analysis": "这里unless引出普通将来条件，可理解为if you do not work harder；work用一般现在时，不把will仅作将来标记放入该从句。"
+            }
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "vsSimilar",
+          "before": [
+            {
+              "name": "宾语从句",
+              "diff": "宾语从句不受主将从现限制（I don’t know when he will come）；只有时间/条件状语从句受限。"
+            }
+          ],
+          "after": [
+            {
+              "name": "宾语从句",
+              "diff": "先看从句职能：I don’t know when he will come 中when从句表达所问内容；普通将来时间/条件状语从句通常用现在形式，will表示意愿等特殊意义需另判。"
+            }
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "negatives",
+          "before": [
+            "I will call you as soon as I will arrive.",
+            "Unless you will hurry, you will be late."
+          ],
+          "after": [
+            "在普通将来时间读法中，I will call you as soon as I will arrive. 应去掉从句的will。",
+            "在普通将来条件读法中，Unless you will hurry, you will be late. 应用Unless you hurry。"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "I will call you as soon as I will arrive. → arrive",
+            "Unless you will hurry, you will be late. → hurry"
+          ],
+          "after": [
+            "只把will当作将来标记时：I will call you as soon as I will arrive. → I will call you as soon as I arrive.",
+            "表达一般将来条件时：Unless you will hurry, you will be late. → Unless you hurry, you will be late.；若will表达意愿，应重新核对句意，不能机械删除。"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        }
+      ]
+    },
+    {
+      "id": "FILL-0002",
+      "source": "tools/kbdata/filling.py",
+      "fields": [
+        {
+          "field": "what",
+          "before": "括号给动词原形时，第一步是找时间状语与上下文给出的「过去锚点」，把动作放回时间轴，再定时态。",
+          "after": "确认空处需要限定谓语后，结合时间状语、分句归属和事件先后，把动作放回时间轴，再选择时态。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "why",
+          "before": "这是语法填空有提示词题的第一高频考点，也是只看本句不看上下文的典型失分处。",
+          "after": "时间状语只是证据之一；把背景过程、更早事件和当前结果分清，比机械跟随邻句时态更可靠。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "划出时间状语：last year / since / so far / by the time / over the past…。",
+            "没有时间状语时，看上下文谓语时态并保持一致。",
+            "since / so far → 现在完成时；by + 过去时间 → 过去完成时。",
+            "主句将来时，时间/条件状语从句用一般现在时。"
+          ],
+          "after": [
+            "划出时间状语：last year / since / so far / by the time / over the past…。",
+            "没有直接时间状语时，依靠上下文建立参照点；背景、主线和更早事件可以合理使用不同时态。",
+            "since / so far 所指范围若延伸到现在，相关主句常用现在完成时；by 给出截止点，但不单独强制完成时，如 By nine, everyone was ready。",
+            "谈将来的普通时间/条件状语从句通常用现在形式，具体可为一般现在或现在完成；表示所问内容的 when 从句则可用 will，如 I do not know when he will arrive。"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "formula",
+          "before": "时间状语 → 时间轴 → 定时态；无状语则随上下文",
+          "after": "分句职能 → 时间参照 → 事件/过程/回看关系 → 主谓形式",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examples",
+          "before": [
+            {
+              "en": "（原创模拟）Over the past five years, the city ____ (change) a lot.",
+              "zh": "过去五年，这座城市变化很大。",
+              "analysis": "over the past five years 是现在完成时标志 → has changed。"
+            },
+            {
+              "en": "（原创模拟）By the time we arrived, the film ____ (begin).",
+              "zh": "我们到时，电影已经开始了。",
+              "analysis": "by the time + 过去时 → 主句用过去完成时 had begun。"
+            }
+          ],
+          "after": [
+            {
+              "en": "（原创模拟）Over the past five years, the city ____ (change) a lot.",
+              "zh": "过去五年，这座城市变化很大。",
+              "analysis": "若指截至现在的五年，has changed 概括已发生的变化；has been changing 也可强调持续变化过程。时间范围与想表达的视角共同决定形式。"
+            },
+            {
+              "en": "（原创模拟）By the time we arrived, the film ____ (begin).",
+              "zh": "我们到时，电影已经开始了。",
+              "analysis": "把到达设为过去参照点，若电影在到达前已开始，常用 had begun 明示更早事件；不能把 by 独自当作任何语境都必须用完成时的开关。"
+            }
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examTraps",
+          "before": [
+            "只看本句不看上下文时间轴",
+            "since 后误用一般过去时"
+          ],
+          "after": [
+            "只看本句不看上下文时间轴",
+            "混淆主句与since从句：持续到现在的主句常用现在完成时，since引出的过去起点事件常用一般过去时"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "negatives",
+          "before": [
+            "Since 2019, the number doubled."
+          ],
+          "after": [
+            "若since 2019的范围持续到现在，并要概括到现在的变化，不能只用Since 2019, the number doubled.代替Since 2019, the number has doubled。"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "Since 2019, the number doubled. → has doubled",
+            "I will call you when he will come. → when he comes"
+          ],
+          "after": [
+            "若时间范围持续到现在：Since 2019, the number doubled. → Since 2019, the number has doubled.；若叙事参照点在过去，要另据上下文选时态。",
+            "先分从句功能：I will call you when he arrives.中的when从句说明打电话的时间；I will tell you when he will arrive.中的when从句说明所告知的内容，will可以保留。"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        }
+      ]
+    },
+    {
+      "id": "GRAM-0113",
+      "source": "tools/kbdata/grammar.py",
+      "fields": [
+        {
+          "field": "what",
+          "before": "汇总非谓语四大高频错误：一句两谓语、分词悬垂、done/doing 混用、to do 与 doing 混用。",
+          "after": "检查没有合法连接关系却堆叠谓语、分词主语错位、主被动/时间关系误判及动词搭配混用。一个句子可以合法包含多个分句或并列谓语。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "conditions",
+          "before": [
+            "写完一句后回读：数一遍谓语动词个数"
+          ],
+          "after": [
+            "写完先标出连接关系与各分句，再检查每处动词职能"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "一句两谓语：主句已有谓语，另一动词必须降级为非谓语。",
+            "分词悬垂：分词逻辑主语必须与主句主语一致。",
+            "done/doing：判断主动被动，不能凭语感。",
+            "to do 表未做或目的，doing 表已做或进行。"
+          ],
+          "after": [
+            "先划分主从句和并列结构：She opened the door and walked in.的两个谓语合法，不应一概改成非谓语。",
+            "一般分词状语的逻辑主语应与主句主语合理对应；独立主格可有自带逻辑主语，要区分结构。",
+            "done/doing：判断主动被动，不能凭语感。",
+            "to do与doing的选择还取决于职能和动词搭配，不以未做/已做一条口诀代替句意。"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "formula",
+          "before": "每句只允许一个谓语；修饰动作一律降级为非谓语",
+          "after": "分句与并列关系 → 谓语/非谓语 → 逻辑主语 → 搭配与时间关系",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examTraps",
+          "before": [
+            "一句两谓语（× He sat there, read a book）",
+            "分词悬垂"
+          ],
+          "after": [
+            "没有合法连接关系却直接拼接两个分句",
+            "分词状语的逻辑主语与所修饰的主句不对应"
+          ],
+          "origin": "post-outline consistency review: remove surviving one-predicate myth"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "He sat there, read a book. → reading a book",
+            "Moved by his words, the story made her cry. → she cried"
+          ],
+          "after": [
+            "He sat there he read a book. 可改为 He sat there and read a book.；若表达坐在那里读书，也可改为 He sat there, reading a book。改法取决于原意，不设无语境唯一答案。",
+            "Moved by his words, the story made her cry. 中被感动的是人，不能让the story承担该分词状语的逻辑主语。可按要表达的事件改为 Moved by his words, she cried。"
+          ],
+          "origin": "post-outline consistency review: align with restored nonfinite ambiguity correction; explanatory notes not unique-answer exercises"
+        }
+      ]
+    },
+    {
+      "id": "FILL-0004",
+      "source": "tools/kbdata/filling.py",
+      "fields": [
+        {
+          "field": "what",
+          "before": "若句中已有谓语，括号给的动词必须降级为非谓语：目的/将来 → to do；主动/进行 → doing；被动/完成 → done。",
+          "after": "先划分主从句和并列结构，确定空处是否仍需限定动词；确认是非谓语位置后，再按职能、搭配、逻辑主语与先后关系选形式。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "conditions",
+          "before": [
+            "括号给动词，但句中已有谓语 → 填非谓语"
+          ],
+          "after": [
+            "确定空处不承担新分句或并列谓语，再选择合适的非谓语形式"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "先数谓语：句中已有谓语 → 该空填非谓语。",
+            "判断与逻辑主语的关系：主动 → doing；被动/完成 → done。",
+            "表目的或将来 → to do。",
+            "回读确认整句只有一个谓语动词。"
+          ],
+          "after": [
+            "先看连接关系：新分句或并列谓语仍可能需要另一个限定动词。",
+            "确定非谓语的句法职能、动词搭配和逻辑主语，再看主动/被动及状态。",
+            "不定式可以表示目的等意义；主动动作先于主句时可用having done，不能只凭已完成选done。",
+            "回读检查各分句与并列结构是否完整，不要求整句只有一个谓语。"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "formula",
+          "before": "有谓语 → 非谓语；主动 → doing；被动/完成 → done；目的 → to do",
+          "after": "分句与连接 → 谓语/非谓语 → 职能与搭配 → 主被动及时间关系",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "vsSimilar",
+          "before": [
+            {
+              "name": "谓语形式",
+              "diff": "谓语有时态语态变化；非谓语没有时态变化。判断第一步就是数谓语个数。"
+            }
+          ],
+          "after": [
+            {
+              "name": "谓语形式",
+              "diff": "谓语在分句中承担时态等作用；非谓语形式的时间关系依赖主句与上下文。先划分结构，不能只数全句动词数量。"
+            }
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examTraps",
+          "before": [
+            "句中已有谓语仍再填一个谓语",
+            "被动误判为主动"
+          ],
+          "after": [
+            "没有合法连接关系却另加谓语，或误把有连接的并列谓语当错误",
+            "被动误判为主动"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examHow",
+          "before": [
+            "题干：括号给动词，句中已有谓语",
+            "常考：状语位置的 doing/done/to do"
+          ],
+          "after": [
+            "括号给动词时先划分分句与连接；确认空处为非谓语后再选择形式",
+            "定语、状语、补语等不同位置的非谓语形式与搭配"
+          ],
+          "origin": "post-outline consistency review: remove predicate-count trigger"
+        },
+        {
+          "field": "why",
+          "before": "语法填空第二个高频考点，也是本学生需要固化的核心流程。",
+          "after": "非谓语形式取决于句法职能、搭配和语境。把空格放回完整结构，才能解释为什么选某种形式。",
+          "origin": "post-outline consistency review: remove unsupported personal assessment"
+        }
+      ]
+    },
+    {
+      "id": "WRITE-0013",
+      "source": "tools/kbdata/writing.py",
+      "fields": [
+        {
+          "field": "what",
+          "before": "写作的句子必须建立在五种基本句型之上；先保证主谓完整，再谈修饰与升级。",
+          "after": "五种基本句型是分析常见分句骨架的入门框架：主谓、主系表、主谓宾、主谓双宾、主谓宾补。一个句子可以有并列谓语或多个分句，不能按动词数量判断对错。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "why",
+          "before": "学生作文的多数语法错源自句型不完整或一句两谓语，而非高级句式不会用。",
+          "after": "先看动词需要什么成分、各分句怎样连接，才能区分完整表达、缺项和错误拼接。正确的基本句与复杂句都应服务于写作内容。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "每句先确认主语 + 谓语齐全。",
+            "一个句子只能有一个谓语动词，其余动词降级为非谓语。",
+            "系动词后接形容词作表语，不接副词。"
+          ],
+          "after": [
+            "完整陈述分句通常有主语与限定谓语；祈使句可以省略主语 you。will hold / has been held 等共同组成谓语结构，不能按单词数算谓语。",
+            "动词用法决定必要成分：smile 可不带宾语，read 可带宾语，give 可接人和物，make 可接宾语与宾补。",
+            "一个主语可带由 and/but 等连接的并列谓语；主从复合句与并列句可有多个限定谓语，要逐个检查分句与连接。",
+            "系动词后补足主语信息：She feels happy / She is a volunteer / She is in the hall。说明感受用 happy，不能用 happily 替代形容词表语。",
+            "叙述同一过去事件时核对相应动词形式；不同时间的动作可用不同时态，不能为形式整齐改变时间含义。"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "formula",
+          "before": "主语 + 谓语（+ 宾/表）；一句一谓语",
+          "after": "S+V；S+系动词+表语；S+V+O；S+V+间宾+直宾；S+V+O+宾补 → 核对分句边界",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "positives",
+          "before": [
+            "The activity was meaningful and helped us relax."
+          ],
+          "after": [
+            "The activity was meaningful and helped us relax.（共享主语的并列谓语）",
+            "We stayed indoors because it was raining.（主句和原因从句各有自己的谓语）"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "negatives",
+          "before": [
+            "The activity was meaningful and help us relax.（主谓不一致）"
+          ],
+          "after": [
+            "The activity was meaningful helped us relax.（两个谓语结构缺少连接）",
+            "The activity was meaningful, it helped us relax.（正式写作中不能只用逗号拼接两个独立分句）"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "examTraps",
+          "before": [
+            "一句两谓语",
+            "主谓不一致"
+          ],
+          "after": [
+            "看到多个动词就删去谓语或全部改成非谓语",
+            "独立分句之间缺少合适的连接或标点"
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "The activity was meaningful and help us relax. → helped",
+            "He very likes English. → He likes English very much"
+          ],
+          "after": [
+            "The activity was meaningful and help us relax. → The activity was meaningful and helped us relax.（同一过去活动用相应过去式；错误不是出现两个谓语。）",
+            "We stayed indoors, it was raining. 只用逗号拼接两个独立分句需修复；表达原因可用 We stayed indoors because it was raining.，分别陈述也可用句号。两种写法按表达意图选择，不作为无语境唯一改写题。",
+            "The news made us happily. → The news made us happy.（happy 描述 us 的状态。）"
+          ],
+          "origin": "parser-aware proposal preserving old authored correction meanings; full-sentence answer before Chinese parenthesis; multi-answer case has no arrow and is not emitted as unique-answer qTypicalError"
+        },
+        {
+          "field": "mastery",
+          "before": "作文中不出现一句两谓语、主谓不一致、缺谓语三类错误。",
+          "after": "能按分句检查主谓及必要成分，正确连接并列或从属结构，不再把多个谓语本身判为错误。",
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "conditions",
+          "before": [
+            "写完每句检查主谓是否齐全"
+          ],
+          "after": [
+            "写完逐个分句检查必要成分与连接；祈使句、并列结构及语境允许的省略需结合结构判断"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "examples",
+          "before": [
+            {
+              "en": "The activity not only enriched our life but also helped us relax.",
+              "zh": "这项活动不仅丰富了我们的生活，也帮助我们放松。",
+              "analysis": "并列谓语时态一致；not only...but also 连接对等成分。"
+            },
+            {
+              "en": "Our school will hold a culture festival next month.",
+              "zh": "我们学校下个月将举办文化节。",
+              "analysis": "主谓宾结构完整，时态正确，是保证不扣分的基础句。"
+            }
+          ],
+          "after": [
+            {
+              "en": "The activity not only enriched our life but also helped us relax.",
+              "zh": "这项活动不仅丰富了我们的生活，也帮助我们放松。",
+              "analysis": "not only...but also连接共享主语的两个谓语，两者都叙述同一过去活动，分别用enriched与helped；不能推广成所有并列动作都必须用相同时态。"
+            },
+            {
+              "en": "Our school will hold a culture festival next month.",
+              "zh": "我们学校下个月将举办文化节。",
+              "analysis": "Our school是主语，will hold是谓语，a culture festival是宾语，next month说明时间。主干完整仍须核对题意、搭配和上下文，不能保证某个句式自动得分。"
+            }
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "vsSimilar",
+          "before": [
+            {
+              "name": "句式升级",
+              "diff": "基本句型负责「不出错」；升级句式负责「加分」。先保证前者。"
+            }
+          ],
+          "after": [
+            {
+              "name": "复杂表达",
+              "diff": "基本句与复杂句都要准确表达内容。先保证必要成分和连接，再按信息关系选择句式；复杂形式本身不保证加分。"
+            }
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        }
+      ]
+    },
+    {
+      "id": "READ-0003",
+      "source": "tools/kbdata/reading.py",
+      "fields": [
+        {
+          "field": "examples",
+          "before": [
+            {
+              "en": "（原创模拟）定位句：Regular exercise benefits mental health. 选项：Working out regularly does good to one's mind.",
+              "zh": "规律运动有益心理健康。→ 规律锻炼对心智有好处。",
+              "analysis": "benefits ↔ does good to；mental health ↔ one's mind，双重同义替换 → 正确项。"
+            },
+            {
+              "en": "（原创模拟）定位句：The number of students staying after school has tripled. 选项：The library has become popular.",
+              "zh": "放学后留校的学生人数增长了两倍。→ 图书馆变得受欢迎。",
+              "analysis": "由数据（人数三倍）推结论（受欢迎）属合法推理；但若选项写 students dislike reading 则属过度推断。"
+            }
+          ],
+          "after": [
+            {
+              "en": "（原创模拟）原文：Regular exercise can improve mental health. 选项：Exercising regularly can help improve mental health.",
+              "zh": "原文与选项都说规律运动可以帮助改善心理健康。",
+              "analysis": "regular exercise与exercising regularly表达相同活动，can所表示的可能性得到保留；两句的对象都是mental health，没有把“可以”扩大成“必然”，也没有扩大到所有健康效果。"
+            },
+            {
+              "en": "（原创模拟）定位句：The number of students staying after school has tripled. 选项：The library has become popular.",
+              "zh": "留校学生人数变为原来的三倍；选项却断言图书馆受欢迎。",
+              "analysis": "人数三倍可改述为The number is three times its previous level。原句没说明留校目的或图书馆使用情况，不能推出图书馆受欢迎；这不是等义改写。"
+            }
+          ],
+          "origin": "verbatim old authored source"
+        },
+        {
+          "field": "what",
+          "before": "正确选项几乎不照抄原文，而是用同义词、近义短语或句式改写表达同一意思；识别同义替换是提高正确率的核心能力。",
+          "after": "阅读选项可能改写原文，也可能保留原词。判断依据是原文是否支持选项的完整意思，包括主体、动作、时间、范围、程度及逻辑关系。",
+          "origin": "post-outline consistency review: remove lexical-overlap shortcut"
+        },
+        {
+          "field": "why",
+          "before": "学生常因「选项里没有原文的词」而排除正确项，恰好落入命题人设计。",
+          "after": "把选项与原文的意思和证据位置逐项对照，才能区分等义改写、范围变化和没有依据的新结论。",
+          "origin": "post-outline consistency review: focus on evidence rather than guessed test-setting intent"
+        },
+        {
+          "field": "rules",
+          "before": [
+            "建立常见替换对：benefit ↔ do good to；important ↔ of great significance。",
+            "关注名词与动词的同义改写，而非字面对应。",
+            "选项若与原文原词大量重复，需警惕张冠李戴。"
+          ],
+          "after": [
+            "先定位相关信息，再核对选项的主体、动作、时间和范围。",
+            "同义词或近义短语只提供改写线索，放回语境后仍要检查意思是否保持。",
+            "原词重复本身不能证明对错；新加的程度、因果、动机或结论都需要原文证据。"
+          ],
+          "origin": "post-outline consistency review: consistent with current full reading guide"
+        },
+        {
+          "field": "conditions",
+          "before": [
+            "选项与定位句词形不同但意思相同 → 优先考虑正确"
+          ],
+          "after": [
+            "需要比较原文与选项是否表达同一意思，或检查选项是否加入了原文未支持的信息"
+          ],
+          "origin": "post-outline consistency review: remove preference rule for changed word forms"
+        },
+        {
+          "field": "typicalErrors",
+          "before": [
+            "因无原词而排除正确项 → 正确率下降",
+            "选原词照搬项 → 落入张冠李戴陷阱"
+          ],
+          "after": [
+            "选项出现原词就认定正确：还要核对主体、范围和逻辑关系。",
+            "选项用了不同词就排除：应回到语境检查是否准确改写，而不是只看拼写是否一样。"
+          ],
+          "origin": "post-outline consistency review: instructional misconceptions, not sentence correction prompts"
+        },
+        {
+          "field": "trainItems",
+          "before": [
+            "整理 40 组同义替换对",
+            "精做 10 题并标注替换关系",
+            "限时 1 篇并统计替换类题正确率"
+          ],
+          "after": [
+            "对照本课两组原文与选项，标出信息保持或变化的位置。",
+            "用原文证据解释一个选项为什么成立或不成立。",
+            "检查改写有没有增加原文没有说明的原因、动机或程度。"
+          ],
+          "origin": "post-outline consistency review: replace standalone synonym memorization with contextual reading support"
+        },
+        {
+          "field": "testItems",
+          "before": [
+            "40 组替换对默写 ≥90%",
+            "10 题 ≥8 对"
+          ],
+          "after": [
+            "在未见语境中判断改写是否保持原文信息，并说明证据。",
+            "遇到原词重复或换词表达时，仍能核对主体、范围与逻辑关系。"
+          ],
+          "origin": "post-outline consistency review: no new standalone word-list drill"
+        },
+        {
+          "field": "mastery",
+          "before": "能识别常见同义替换，替换类题正确率 ≥80%。",
+          "after": "能在未见语境中对照原文与选项的主体、动作、时间、范围和程度，并给出支持或排除的文本证据；记住示例或替换表不作为新的独立掌握证据。",
+          "origin": "post-outline consistency review: separate meaning comprehension from memorized word pairs"
+        },
+        {
+          "field": "positives",
+          "before": [
+            "Benefit ↔ do good to；cause ↔ lead to；reduce ↔ cut down"
+          ],
+          "after": [
+            "在具体语境中，benefit与do good to可能表达相近意思；cause与lead to也可能描述同一因果关系。仍须核对对象、程度和整句意思。"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        },
+        {
+          "field": "examHow",
+          "before": [
+            "题干：正确项为改写表达",
+            "四类题型均涉及同义替换"
+          ],
+          "after": [
+            "题干或选项可能改写原文信息，也可能保留原词",
+            "比较整句意思与证据，结合具体题目要求作答"
+          ],
+          "origin": "whole-card follow-through: remove the same absolute rule from examples and checks"
+        }
+      ]
+    }
+  ],
+  "memory_tip": {
+    "id": "GRAM-0205",
+    "source": "tools/kb/memory_tips.json",
+    "before": "主将从现：主句用 will，时间 / 条件状语从句用一般现在时；unless = if...not。",
+    "after": "先判从句功能：普通将来时间/条件状语从句通常用现在形式；宾语从句和will表意愿等另看语境。until可用于肯定或否定，unless改写要核对完整句意。"
+  },
+  "objective_refresh_ids": [
+    "CLOZE-0004",
+    "CLOZE-0005",
+    "FILL-0001",
+    "FILL-0002",
+    "FILL-0004",
+    "GRAM-0009",
+    "GRAM-0101",
+    "GRAM-0108",
+    "GRAM-0109",
+    "GRAM-0110",
+    "GRAM-0111",
+    "GRAM-0112",
+    "GRAM-0113",
+    "GRAM-0201",
+    "GRAM-0203",
+    "GRAM-0205",
+    "READ-0002",
+    "READ-0003",
+    "READ-0005",
+    "READ-0006",
+    "READ-0014",
+    "STRAT-0005",
+    "WRITE-0013",
+    "WRITE-0029",
+    "WRITE-0031"
+  ],
+  "references": [
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses",
+      "scope": "future-time/condition clauses, present forms and will exceptions"
+    },
+    {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns",
+      "scope": "clause structure and verb patterns"
+    },
+    {
+      "source": "English standard 2017 edition 2025 revision",
+      "printed_pages": [
+        20,
+        22,
+        32,
+        34,
+        133,
+        137
+      ],
+      "scope": "grammar form/meaning/use, evidence-based comprehension and stage distinctions"
+    }
+  ],
+  "history_policy": "Keep all IDs, fixed question/material objects, existing attempts, scores and started lesson snapshots. Source corrections apply to future generated views; do not regrade old attempts.",
+  "independent_review": {
+    "reviewer": "parent agent",
+    "as_of_utc": "2026-10-02T02:40:56Z",
+    "scope": "Seven-card content boundaries and narrow builder; independently reran 10 source/difference tests. Not teacher review, full question audit or real browser verification."
+  }
+}

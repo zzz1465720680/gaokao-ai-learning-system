@@ -1,0 +1,141 @@
+{
+  "id": "LLM-L01",
+  "course_id": "llm-from-scratch",
+  "order": 1,
+  "part_id": "part-1",
+  "part_title": "第一篇 · 筑基：语言如何进入芯片",
+  "title": "语料工程：在大模型认字之前，先建一座人类文明图书馆",
+  "subtitle": "从 Common Crawl 网页荒野到米其林级别的清洗、去重、质检与退火配餐",
+  "estimated_minutes": 14,
+  "tags": ["语料工程", "数据清洗", "MinHash去重", "数据配比", "合成数据"],
+  "lead": "如果你想培养一位通晓古今的学者，在他认出第一个字之前，你绝不会直接把他扔进喧闹混乱的菜市场，而是会先为他修建一座典籍丰厚、分类严谨的图书馆。大语言模型的成长也是如此。很多人误以为预训练就是把整个互联网一股脑塞进服务器，却不知真实网络里绝大多数文本充斥着营销灌水、乱码与复读抄袭。在顶级模型动辄数万亿字节的“食谱”背后，是一场堪称米其林后厨备菜的数据工程：从百 PB 级的网页荒野采买底料，搭配百科、长篇图书与能够锤炼日常逻辑的开源代码，用精确哈希与 MinHash 筛掉洗稿并严防测试集泄题，请小模型质检员打分去粗取精，再在训练末期借“退火配餐”与高质量合成数据实现智力跃升，筑牢模型通晓万物的认知底座。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、菜市场与图书馆：为什么不能直接“吞下整个互联网”",
+      "paragraphs": [
+        "在大模型的世界里，那座在一切训练开始之前必须建好的藏书馆，有一个专门的名字叫“语料”，英文称为 Corpus。无论是写诗、写代码还是推导物理题，模型日后展现出的所有知识视野与语言分寸，追根溯源都来自它幼年时期“读”过的这批藏书。",
+        "很多人听到“大模型读过全人类互联网”，便顺理成章地以为工程师只要写个爬虫脚本，把网上的全部网页统统下载下来，直接倒进显卡集群里训练就大功告成了。其实恰恰相反，如果真的这么干，最终训出来的模型大概率会变成一个满嘴弹窗广告、语无伦次、动不动就原地卡壳当复读机的怪胎。",
+        "原因非常简单而残酷：真实的互联网上，绝大部分文本其实都是毫无营养的噪声甚至垃圾。只要你点开网页源代码背后看一眼，就会发现里面充斥着为了搜索引擎排名东拼西凑出来的营销号软文、几百个采集站互相抄袭复制的重复段落、爬网页时顺带卷进来的乱码与导航栏代码，以及论坛评论区里毫无逻辑的骂战和灌水。在计算机科学里，有一句流传甚广的铁律叫“垃圾进，垃圾出（Garbage In, Garbage Out）”。面对泥沙俱下的原始网络文本，哪怕神经网络参数再庞大、算力再充沛，模型学到的也只是人类的坏习惯。",
+        "正因如此，在模型真正开始看第一行字之前，一线实验室的工程师往往要耗费整条研发周期中相当大比例的精力，去做一件听起来不那么炫酷、实则决定成败的事——数据清洗与配比，业内统称为“数据工程（Data Engineering）”。你可以把大模型的预训练想象成烹饪一顿顶级的法式大餐：算力集群是灶台的火候，神经网络架构和算法是厨师的手艺，而语料就是案板上的食材。食材如果不新鲜、带着泥巴和腐叶，厨艺再出神入化的名厨，也绝对炒不出一盘好菜。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "算法趋同之后，真正的护城河在案板上",
+        "body": "今天的开源与闭源顶级模型在核心网络结构上高度相似，几乎都站在同一套 Transformer 蓝图之上。各家实验室真正能拉开代际差距的秘密，往往不在公开论文的公式里，而藏在谁也不肯外传的数据清洗流水线与语料配比配方中。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、法餐食材单：网页底料、知识硬菜与代码的推理魔法",
+      "paragraphs": [
+        "既然要备出一桌足以喂养全才学者的盛宴，这顿大餐的食材究竟从哪里来？体量最大的一块基础来源，是公开网页快照，其中最著名、历史最悠久的代表就是 Common Crawl。你可以把它想象成一只十几年如一日、不知疲倦的电子蜘蛛，定期把全球几十亿个公开网页拍下快照并免费存档，单次累积下来的原始数据体积动辄达到几百个 TB 甚至数个 PB 级别。它覆盖了人类的日常对话、生活常识、新闻报道与五花八门的百科琐事，是大模型认识世俗世界不可或缺的底料。",
+        "但光靠网页底料，只能养出一个消息灵通却谈吐浅薄的“闲聊达人”。为了让模型具备知识深度、严密逻辑与专业素养，工程师还必须往里加入精挑细选的“硬菜”。比如维基百科，它的事实密度极高，行文客观克制，每一段话几乎都经过社区反复校对，是极佳的常识锚点；比如海量的出版级电子书与长篇小说，网页文章往往只有几百字，而长篇著作能够教会模型如何在数万字的篇幅里维持人物关系、伏笔照应与连贯叙事；再比如以 arXiv 为代表的物理学、数学和计算机科学学术论文，则是专门用来拉高模型科研推理上限的高蛋白补剂。",
+        "除此之外，现代语料配方里还有一块极其关键、起初甚至让人觉得有点反直觉的食材——开源代码。你可能会疑惑：我平时只是用大模型润色公文、翻译英文或者梳理生活问题，并不打算让它写软件程序，干嘛非要让它把 GitHub 上几乎所有开源代码都通读一遍呢？",
+        "科学家们在大量消融实验里发现了一个非常迷人的现象：大量读过代码的模型，哪怕在回答完全和编程风马牛不相及的日常逻辑题时，推理严谨度也会明显高出一截。仔细一想其实并不奇怪：自然语言充满了双关、省略和情绪化跳跃，而编程语言是人类创造出的最严谨、最没有歧义的逻辑表达系统。每一行代码里都密布着因果链条、条件判断、边界检查、函数嵌套与结构化抽象——少了一个分号或漏掉一种分支条件，程序就会当场报错。让大模型大量研读代码，就像让一个平时喜欢天马行空的文科生每天坚持练习几何证明题：练久了，他看待问题的结构感、说话办事的条理性与因果推演能力，自然就变得清晰扎实起来。"
+      ],
+      "table": {
+        "title": "大模型预训练核心语料食材图谱",
+        "headers": ["食材类别", "代表来源", "核心营养价值", "常见杂质与风险"],
+        "rows": [
+          ["网页底料", "Common Crawl 等公开网页快照", "覆盖全行业日常常识、新鲜事件与多元口语表达", "营销软文、HTML 标签、机器翻译垃圾与重复转载"],
+          ["百科知识", "维基百科、高质量辞书", "极高的事实密度、客观稳定的书面叙述风格", "体量相对有限，早期历史词条更新有滞后"],
+          ["长篇图书", "出版电子书、小说、教材专著", "锻炼数万字跨度的长距离叙事与深层概念展开", "扫描 OCR 错字、页眉页脚断行及版权合规筛选"],
+          ["学术论文", "arXiv 预印本、期刊文献", "拉高数学推导、科研术语与严密论证上限", "LaTeX 源码格式错乱、PDF 双栏抽取顺序混乱"],
+          ["开源代码", "GitHub 等代码仓库", "强化因果逻辑、条件分支与结构化推演能力", "自动生成的配置文件、无意义测试数据或密钥残留"]
+        ]
+      },
+      "diagram": {
+        "id": "diag-l01-1",
+        "title": "大模型语料来源与三级清洗漏斗流水线",
+        "caption": "原始多源食材从百 PB 级起步，依次穿过精确与 MinHash 去重、规则与小模型质检、数据配比与退火精配三道漏斗，最终提纯为高含金量的 TB 级训练语料。",
+        "svg": "<svg viewBox='0 0 760 260' xmlns='http://www.w3.org/2000/svg'><rect x='14' y='24' width='148' height='212' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='88' y='46' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>原始语料源 (PB级)</text><rect x='24' y='58' width='128' height='36' rx='6' fill='var(--ec-rose)' fill-opacity='0.14' stroke='var(--ec-rose)' stroke-width='1'/><text x='88' y='74' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>Common Crawl 网页</text><text x='88' y='88' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>体量最大 · 杂草丛生</text><rect x='24' y='102' width='128' height='36' rx='6' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1'/><text x='88' y='118' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>百科 / 图书 / 论文</text><text x='88' y='132' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>高事实密度与长叙事</text><rect x='24' y='146' width='128' height='36' rx='6' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1'/><text x='88' y='162' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>GitHub 开源代码</text><text x='88' y='176' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>因果条件与结构思维</text><rect x='24' y='190' width='128' height='36' rx='6' fill='var(--ec-gold)' fill-opacity='0.15' stroke='var(--ec-gold)' stroke-width='1'/><text x='88' y='206' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>合成教材与题解</text><text x='88' y='220' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>高纯度推理示范</text><line x1='164' y1='130' x2='188' y2='130' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='186,125 195,130 186,135' fill='var(--ec-muted)'/><rect x='197' y='38' width='122' height='184' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='258' y='62' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>第一关 · 去重</text><text x='258' y='92' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>精确哈希去重</text><text x='258' y='112' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>MinHash 模糊去重</text><rect x='209' y='132' width='98' height='74' rx='6' fill='var(--ec-rose)' fill-opacity='0.12' stroke='var(--ec-rose)' stroke-width='1'/><text x='258' y='154' text-anchor='middle' font-size='10.5' fill='var(--ec-rose)'>剔除洗稿转载</text><text x='258' y='173' text-anchor='middle' font-size='10' fill='var(--ec-muted)'>防止模型死记硬背</text><text x='258' y='191' text-anchor='middle' font-size='10' fill='var(--ec-muted)'>严防测试集泄题</text><line x1='321' y1='130' x2='345' y2='130' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='343,125 352,130 343,135' fill='var(--ec-muted)'/><rect x='354' y='52' width='122' height='156' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='415' y='76' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>第二关 · 质检</text><text x='415' y='104' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>启发式规则过滤</text><text x='415' y='124' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>小模型分类器打分</text><rect x='366' y='142' width='98' height='50' rx='6' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1'/><text x='415' y='163' text-anchor='middle' font-size='10.5' fill='var(--ec-accent)'>剔除低质水文</text><text x='415' y='181' text-anchor='middle' font-size='10' fill='var(--ec-muted)'>留下讲道理的文本</text><line x1='478' y1='130' x2='502' y2='130' stroke='var(--ec-muted)' stroke-width='1.8'/><polygon points='500,125 509,130 500,135' fill='var(--ec-muted)'/><rect x='511' y='66' width='122' height='128' rx='10' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='572' y='90' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>第三关 · 配餐</text><text x='572' y='116' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>Data Mixture 配比</text><text x='572' y='136' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>末期退火提纯</text><rect x='523' y='150' width='98' height='32' rx='6' fill='var(--ec-gold)' fill-opacity='0.16' stroke='var(--ec-gold)' stroke-width='1'/><text x='572' y='170' text-anchor='middle' font-size='10.5' fill='var(--ec-gold)'>动态调优营养比例</text><line x1='635' y1='130' x2='655' y2='130' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='653,125 662,130 653,135' fill='var(--ec-accent)'/><rect x='664' y='78' width='84' height='104' rx='10' fill='var(--ec-accent)' fill-opacity='0.15' stroke='var(--ec-accent)' stroke-width='1.8'/><text x='706' y='108' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>纯净图书馆</text><text x='706' y='134' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>TB 级精炼</text><text x='706' y='152' text-anchor='middle' font-size='11' fill='var(--ec-ink)'>正式语料</text><text x='706' y='170' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>送入分词器</text></svg>"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、米其林后厨的大清洗：去重、质检打分与防测试集泄题",
+      "paragraphs": [
+        "把这些原始素材从四面八方采买回来，仅仅算完成了备菜的第一步。紧接着等待工程师的，是一场极其严酷的大清洗——就像米其林餐厅后厨挑菜一样，必须一筐一筐地翻检筛选。",
+        "第一关叫做“去重”。互联网上同一篇热点新闻或爆款鸡汤，往往会被成千上万个网站转载。如果模型在预训练时反反复复读到完全相同的一段话，它就会偷懒去“死记硬背”这段文字，而不是从语言里提炼通用规律——这在机器学习里称为“过拟合（Overfitting）”，既损伤了泛化推理能力，又白白烧掉了极其昂贵的显卡算力。于是工程师会架起两套筛子：第一套叫精确去重，通过指纹哈希把一模一样的网页或段落直接斩草除根；第二套叫模糊去重，专门用上名叫 MinHash 的巧妙算法，把那些偷偷改了几个形容词、换了个耸动标题、但核心正文高度雷同的“洗稿文”一并揪出来清理干净。",
+        "在去重这道关卡里，还有一项不可逾越的行业底线——严防“测试集污染（Benchmark Contamination）”。这就像一场全国统考之前的严格保密安检：如果诸如高考真题、MMLU 综合知识评测、GSM8K 数学题或编程竞赛题库不小心混进了预训练语料里，模型在评测榜上看似轻松拿了高分，其实只是在凭死记硬背默写见过的原题，宛如考前泄题。一旦走到真实世界面对一道从未出现过的新题，它立刻就会原形毕露。因此，工程团队在发车前必须把所有公开评测集及改写变体放进隔离安检池，借助 $n$-gram 重叠检测和模糊匹配，把混进训练集里的考题连根拔除。",
+        "闯过第一关，第二关叫做“质量过滤”。工程师先用一套简单利落的启发式规则把明显不对劲的页面剔除：比如整页全是感叹号和全角乱码、平均词长异常偏高或偏低、正文里夹杂大量网页菜单标签、或者带有敏感低俗诱导内容的垃圾页面。规则筛完一轮之后，真正体现现代工程巧思的重头戏登场了——“小模型打分”。工程师会先请人工或顶级模型标出一批公认的高质量教育类文本、硬核科普文章与严谨技术博客，以此训练出一个小巧轻快的文本分类器。随后让这位“金牌质检员”把剩下几百亿篇网页通读一遍，给每一篇文章打出 0 到 5 分不等的“含金量分数”。分数不及格的文章直接送进回收站，只留下那些真正有信息密度、前后有逻辑支撑、像是在认真跟人讲道理的好文字。"
+      ],
+      "math_window": {
+        "title": "数理小窗：用高中集合 Jaccard 相似度理解 MinHash 模糊去重",
+        "paragraphs": [
+          "假设我们要判断两篇网页 $D_1$ 和 $D_2$ 是不是“改了几个字的洗稿文”。在工程上，先把每篇文章切成一串连续的词组集合（例如每 5 个字或 5 个词为一滑窗，称为 $k$-shingles），分别记作高中数学里熟悉的集合 $A$ 与集合 $B$。两篇文章的字面重合度，可以用集合的交并比——Jaccard 相似度精确度量：$$J(A, B) = \\frac{|A \\cap B|}{|A \\cup B|}$$当两篇文章完全一样时，$J(A, B) = 1$；如果只改了标题和少数虚词，交集元素依然占绝大多数，相似度往往仍在 $0.85$ 以上。",
+          "难题在于体量：面对 $N = 100$ 亿篇网页，如果老老实实两两求交集和并集，计算次数高达 $\\binom{N}{2} \\approx 5 \\times 10^{19}$ 次，哪怕调动全球算力也算不到头。MinHash 的天才直觉在于“随机抽样保概率”：想象我们用同一个随机哈希函数 $h$ 把集合里所有词组打乱成整数编号，并只记下每篇文章各自最小的那个编号 $\\min h(A)$ 与 $\\min h(B)$。对于并集 $A \\cup B$ 里的任何元素，它抽中成为整体最小值的概率是均等的；因此两个最小值恰好撞车的概率，数学上严格等于两者的 Jaccard 相似度：$$P\\bigl(\\min h(A) = \\min h(B)\\bigr) = \\frac{|A \\cap B|}{|A \\cup B|} = J(A, B)$$只要换用比如 $128$ 个彼此独立的哈希函数，每篇长达数万字的文章就被压缩成了一枚仅由 $128$ 个整数构成的“指纹胶囊”。先按若干小段指纹分桶（LSH，局部敏感哈希），只有掉进同一桶里的候选文章才需要彼此核对，瞬间把百亿级洗稿查重变成了几小时内就能跑完的线性流水线。"
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、米其林营养师配餐：Data Mixture 与训练末期的“退火冲刺”",
+      "paragraphs": [
+        "食材挑干净了，紧接着进入第三关——数据配比，英文叫 Data Mixture。这就像国家队营养师在给马拉松运动员调配每日食谱：碳水化合物、优质蛋白、膳食纤维与微量元素的比例必须拿捏得死死的，缺了哪一味都会影响赛场表现。",
+        "在这张营养配餐单上，Common Crawl 网页底料占多少、百科与出版书籍占多少、开源代码与数学推导占多少、中文英文以及其他小语种各自占据多少权重，甚至同一类语料允许模型重复看几遍（Epoch 次数），全都是各大模型实验室严防死守的最高机密。网页比例过高，模型容易显得浮躁琐碎；书籍比例太重，模型可能学会古奥的书面腔却不懂现代工具术语；中文语料给少了，中文语境下的成语典故、文化常识与行文习惯就会立刻变得生硬蹩脚。",
+        "更精妙的是，配比并不是从头到尾一成不变的。如今几乎所有顶尖大模型都会采用一种极具智慧的动态策略，叫做“退火（Annealing）”或“课程学习（Curriculum Learning）”。你可以把长达数月的预训练拆成两个鲜明的阶段：在漫长的前半段与中段，模型需要吃下海量广泛多样的基础语料，海纳百川地建立起对人类社会、日常对话、物理常识和基础语法的通识底子，就像学生时代广泛阅读各科科普读物，先把认知版图铺开。",
+        "而当训练走到最后冲刺的那一小段里程时，随着学习率逐步下降收窄，工程师会突然改变食谱——大幅压低普通网页的占比，转而把高质量教科书、硬核数学题解、精选高分代码以及高纯度合成推理数据的比例猛地拉高。这个过程像极了高三同学在高考前最后一个月里的备考节奏：果断收起五花八门的课外杂志，专心刷透最经典的真题卷与个人错题本。由于此时模型的权重更新步幅变小、知识即将定型，这一轮高浓度的精华冲刺，往往能让模型在逻辑推理与专业问答上的水平在最后关头猛地往上蹿出一大截。"
+      ],
+      "diagram": {
+        "id": "diag-l01-2",
+        "title": "训练前期通识配比 vs 退火冲刺期配比跃升对比",
+        "caption": "在训练末期的退火（Annealing）阶段，普通网页占比显著回落，精选代码、数学推理与合成教科书数据的权重骤然抬升，配合学习率收窄将高阶能力稳固下来。",
+        "svg": "<svg viewBox='0 0 760 260' xmlns='http://www.w3.org/2000/svg'><rect x='16' y='16' width='344' height='228' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='188' y='42' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>训练前期 · 广泛通识打底</text><text x='188' y='60' text-anchor='middle' font-size='10.5' fill='var(--ec-muted)'>高学习率探索 · 吸收宽广世界常识与语感</text><text x='30' y='92' text-anchor='start' font-size='11' fill='var(--ec-ink)'>通用清洗网页</text><rect x='120' y='80' width='146' height='16' rx='4' fill='var(--ec-muted)' fill-opacity='0.35' stroke='var(--ec-muted)' stroke-width='0.8'/><text x='274' y='92' text-anchor='start' font-size='10.5' fill='var(--ec-muted)'>~65% 主力底料</text><text x='30' y='122' text-anchor='start' font-size='11' fill='var(--ec-ink)'>百科与出版书</text><rect x='120' y='110' width='42' height='16' rx='4' fill='var(--ec-accent)' fill-opacity='0.28' stroke='var(--ec-accent)' stroke-width='0.8'/><text x='170' y='122' text-anchor='start' font-size='10.5' fill='var(--ec-muted)'>~18% 事实支撑</text><text x='30' y='152' text-anchor='start' font-size='11' fill='var(--ec-ink)'>代码与数学题</text><rect x='120' y='140' width='28' height='16' rx='4' fill='var(--ec-gold)' fill-opacity='0.32' stroke='var(--ec-gold)' stroke-width='0.8'/><text x='156' y='152' text-anchor='start' font-size='10.5' fill='var(--ec-muted)'>~12% 逻辑铺垫</text><text x='30' y='182' text-anchor='start' font-size='11' fill='var(--ec-ink)'>合成教材精讲</text><rect x='120' y='170' width='12' height='16' rx='4' fill='var(--ec-rose)' fill-opacity='0.32' stroke='var(--ec-rose)' stroke-width='0.8'/><text x='140' y='182' text-anchor='start' font-size='10.5' fill='var(--ec-muted)'>~5% 少量点缀</text><rect x='30' y='198' width='316' height='32' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='188' y='218' text-anchor='middle' font-size='10.5' fill='var(--ec-muted)'>目标：像广泛涉猎课外书一样把认知底座铺宽</text><line x1='366' y1='130' x2='390' y2='130' stroke='var(--ec-accent)' stroke-width='2.2'/><polygon points='388,125 397,130 388,135' fill='var(--ec-accent)'/><text x='380' y='114' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>退火</text><rect x='400' y='16' width='344' height='228' rx='10' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1.6'/><text x='572' y='42' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-accent)'>末期退火冲刺 · 高密度提纯跃升</text><text x='572' y='60' text-anchor='middle' font-size='10.5' fill='var(--ec-muted)'>学习率平滑降至近零 · 强密度智力定型</text><text x='414' y='92' text-anchor='start' font-size='11' fill='var(--ec-ink)'>通用清洗网页</text><rect x='504' y='80' width='32' height='16' rx='4' fill='var(--ec-muted)' fill-opacity='0.28' stroke='var(--ec-muted)' stroke-width='0.8'/><text x='544' y='92' text-anchor='start' font-size='10.5' fill='var(--ec-muted)'>~15% 大幅压缩</text><text x='414' y='122' text-anchor='start' font-size='11' fill='var(--ec-ink)'>百科与出版书</text><rect x='504' y='110' width='40' height='16' rx='4' fill='var(--ec-accent)' fill-opacity='0.32' stroke='var(--ec-accent)' stroke-width='0.8'/><text x='552' y='122' text-anchor='start' font-size='10.5' fill='var(--ec-accent)'>~18% 保留精华</text><text x='414' y='152' text-anchor='start' font-size='11' fill='var(--ec-ink)'>代码与数学题</text><rect x='504' y='140' width='90' height='16' rx='4' fill='var(--ec-gold)' fill-opacity='0.38' stroke='var(--ec-gold)' stroke-width='1'/><text x='602' y='152' text-anchor='start' font-size='10.5' font-weight='bold' fill='var(--ec-gold)'>~40% 骤然跃升</text><text x='414' y='182' text-anchor='start' font-size='11' fill='var(--ec-ink)'>合成教材精讲</text><rect x='504' y='170' width='62' height='16' rx='4' fill='var(--ec-rose)' fill-opacity='0.35' stroke='var(--ec-rose)' stroke-width='1'/><text x='574' y='182' text-anchor='start' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>~27% 集中加码</text><rect x='414' y='198' width='316' height='32' rx='6' fill='var(--ec-accent)' fill-opacity='0.1' stroke='var(--ec-accent)' stroke-width='1'/><text x='572' y='218' text-anchor='middle' font-size='10.5' fill='var(--ec-accent)'>效果：宛如考前专刷真题与错题本，能力陡升</text></svg>"
+      },
+      "callout": {
+        "type": "tip",
+        "title": "为什么不能从第一天起就只喂高密度教材？",
+        "body": "就像不能让刚识字的小学生直接啃高等数学讲义一样，如果一开始就只用高难论文和代码训练，模型连基本的自然语言表达、人类社会常理和丰富句式都尚未站稳，反而学不扎实。先广谱通识、后高纯度退火，才是经过反复验证的课程节奏。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、当自然语料逼近天花板：高质量合成数据的崛起",
+      "paragraphs": [
+        "顺着刚才提到的“退火配餐”，还有一个近两年彻底改写大模型竞争格局的话题值得展开——高质量合成数据（Synthetic Data）。人类几千年积累下来、又恰好公开在网上可供合法抓取的高质量文本，其实是一个有限的蓄水池。随着模型参数越来越大、胃口翻着倍地增长，顶级实验室很快意识到，纯粹靠“大自然的馈赠”迟早会撞上高质量人类文字存量见底的瓶颈。",
+        "更现实的痛点在于，哪怕是一篇本身正确率不错的网页技术博客或习题解答，人类作者在落笔时也常常跳步。写文章的人默认读者已经懂了某些中间常识，于是把三步推演缩成了一句话；或者夹杂着许多闲谈感叹，信息密度并不算高。如果模型靠这样零散跳跃的材料硬学，往往事倍功半。",
+        "于是，工程师开始用已经具备较强推理能力的老师模型，充当“教材编写委员会”：把原始网页里杂乱无章但包含干货的知识，重新改写成条理分明、循序渐进的“教科书体（Textbook-style）”讲义；或者把一道竞赛题原本一笔带过的解析，彻底展开成每一步都有据可依的完整推演链条。更为关键的是，在数学和编程领域，合成出来的解答并不是写完就万事大吉——工程师会把它丢进沙盒编译器、符号计算器或单元测试里真正跑一遍，只有程序顺利通过测试、答案严丝合缝被验证正确的推理路径，才有资格写进合成语料库。",
+        "从这个意义上讲，高质量合成数据绝对不是毫无营养的“左脚踩右脚”，而是借助算力与客观环境校验，把原本稀疏散落在人类文字里的逻辑密度强行提纯十倍。说到这里，你已经能真切感受到一件事了：大模型之所以显得上知天文、下知地理、逻辑缜密，并不是芯片硅片里藏着什么玄学魔法，而是因为它真的在人类工程师近乎苛刻的筛选与提纯下，“吃”下了整个人类文明最浓缩的精华。",
+        "然而，这座精心建好的图书馆虽然书香满架，摆在面前的下一道硬核难题却接踵而至：人类看得懂汉字、英文单词与标点符号，可显卡里的芯片根本不认识什么“春天”或者“apple”。在芯片冰冷的电路眼里，整个世界只有 0 和 1 构成的一串串数字。怎么把人类写了五千年的文字，变成计算机能顺畅吞咽的数字呢？下一课，我们就请出坐在大模型大门口的“翻译官兼切菜师傅”——分词器。"
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "警惕低质合成导致的“模型崩溃（Model Collapse）”",
+        "body": "合成数据绝不能无脑循环自产自销。如果直接拿未经过滤、带有幻觉的 AI 生成灌水文去喂养下一代模型，罕见但真实的语言长尾细节会在代际传递中越洗越淡，最终退化成空洞千篇一律的套话。唯有“强改写 + 客观验证/质检”双管齐下，合成数据才是神兵利器。"
+      }
+    }
+  ],
+  "takeaways": [
+    "预训练不是把整个互联网直接倒进显卡：真实网页充斥广告、乱码与抄袭，语料工程决定了大模型能力的真实上限。",
+    "高质量语料靠“采买 + 清洗 + 配餐”三步走：网页做底料、百科书论文提深度、代码练日常逻辑，经精确/MinHash 去重（兼防测试集泄题）与小模型质检后，再于训练末期用高密度教材与合成数据做“退火冲刺”。",
+    "大模型博学并非芯片魔法，而是对人类文明精华进行极致去噪、提纯与结构化重组的结果。"
+  ],
+  "glossary": [
+    {
+      "term": "语料（Corpus）",
+      "brief": "供大模型预训练或微调使用的海量文本与代码集合，相当于模型认字前先修建的人类知识图书馆。"
+    },
+    {
+      "term": "Common Crawl",
+      "brief": "一个非营利开放网页快照项目，长期定期抓取全球数十亿公开网页，是大模型最核心的底层网页语料来源。"
+    },
+    {
+      "term": "MinHash 模糊去重",
+      "brief": "基于集合 Jaccard 相似度与随机最小哈希签名的快速查重技术，能在百亿级网页中高效揪出改头换面的洗稿文本。"
+    },
+    {
+      "term": "测试集污染（Benchmark Contamination）",
+      "brief": "评测基准中的考题意外混入预训练语料的现象，相当于“考前泄题”，会导致模型靠背题虚高得分。"
+    },
+    {
+      "term": "数据配比与退火（Data Mixture & Annealing）",
+      "brief": "动态调整网页、书籍、代码、教材等不同语料权重；在训练末期随学习率降低骤然拉高高密度精品语料比例以完成能力跃升。"
+    },
+    {
+      "term": "合成数据（Synthetic Data）",
+      "brief": "利用强模型改写为教科书体、补全推理步骤并经代码/数学环境验证的高纯度人工生成语料。"
+    }
+  ]
+}

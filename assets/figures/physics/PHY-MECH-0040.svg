@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="动量变化量 Δp = p₂ − p₁ 的一维与二维求法">
+  <title>动量变化量 Δp = p₂ − p₁ 的一维与二维求法</title>
+  <desc>动量变化量 Δp = p₂ − p₁ 的一维与二维求法：动量是矢量，一维问题必须规定正方向并代入正负号；二维问题用共起点矢量三角形求 Δp。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0040</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">动量变化量 Δp = p₂ − p₁ 的一维与二维求法</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 动量矢量性</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="306" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">① 一维碰撞/反弹：先定正方向再代符号</text>
+    <line x1="48.0" y1="128.0" x2="306.0" y2="128.0" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+    <text x="308.0" y="132.0" font-size="12.5" fill="#334155" text-anchor="start" font-weight="bold">+x</text>
+    <circle cx="100" cy="170" r="12" fill="#dbeafe" stroke="#1268b3" stroke-width="2"/>
+    <line x1="114.0" y1="170.0" x2="198.0" y2="170.0" stroke="#1268b3" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+    <text x="156.0" y="158.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">p₁ = +mv₁</text>
+    <line x1="268.0" y1="146.0" x2="268.0" y2="240.0" stroke="#173047" stroke-width="2.2"/>
+    <line x1="268.0" y1="150.0" x2="275.0" y2="155.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="160.0" x2="275.0" y2="165.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="170.0" x2="275.0" y2="175.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="180.0" x2="275.0" y2="185.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="190.0" x2="275.0" y2="195.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="200.0" x2="275.0" y2="205.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="210.0" x2="275.0" y2="215.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="220.0" x2="275.0" y2="225.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="268.0" y1="230.0" x2="275.0" y2="235.0" stroke="#64748b" stroke-width="1.1"/>
+    <circle cx="248" cy="216" r="12" fill="#fee2e2" stroke="#b04437" stroke-width="2"/>
+    <line x1="234.0" y1="216.0" x2="134.0" y2="216.0" stroke="#b04437" stroke-width="2.6" marker-end="url(#arr-red)"/>
+    <text x="182.0" y="206.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">p₂ = −mv₂</text>
+    <text x="44.0" y="268.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">Δp = p₂ − p₁ = −mv₂ − (+mv₁)</text>
+    <text x="44.0" y="292.0" font-size="12" fill="#b04437" text-anchor="start" font-weight="bold">大小 |Δp| = m(v₁ + v₂)，负号表方向向左</text>
+    <rect x="344" y="66" width="310" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="356.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">② 二维折转：矢量三角形 Δp = p₂ − p₁</text>
+    <circle cx="400" cy="224" r="4" fill="#173047"/>
+    <text x="388.0" y="230.0" font-size="12.5" fill="#173047" text-anchor="end" font-weight="bold">O</text>
+    <line x1="400.0" y1="224.0" x2="540.0" y2="224.0" stroke="#1268b3" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+    <text x="476.0" y="244.0" font-size="12.5" fill="#1268b3" text-anchor="middle" font-weight="bold">p₁ (初动量)</text>
+    <line x1="400.0" y1="224.0" x2="470.0" y2="118.0" stroke="#087f80" stroke-width="2.8" marker-end="url(#arr-teal)"/>
+    <text x="422.0" y="162.0" font-size="12.5" fill="#087f80" text-anchor="end" font-weight="bold">p₂ (末动量)</text>
+    <line x1="540.0" y1="224.0" x2="473.0" y2="122.0" stroke="#b04437" stroke-width="3.0" marker-end="url(#arr-red)"/>
+    <text x="520.0" y="168.0" font-size="12.5" fill="#b04437" text-anchor="start" font-weight="bold">Δp = p₂ − p₁</text>
+    <text x="360.0" y="276.0" font-size="12" fill="#173047" text-anchor="start" font-weight="bold">几何法：p₁ 末端指向 p₂ 末端</text>
+    <text x="360.0" y="298.0" font-size="12" fill="#6d28d9" text-anchor="start" font-weight="bold">若 |p₁|=|p₂| 且夹角 90° → |Δp|=√2 mv</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">动量是矢量，一维问题必须规定正方向并代入正负号；二维问题用共起点矢量三角形求 Δp。</text>
+  </g>
+</svg>

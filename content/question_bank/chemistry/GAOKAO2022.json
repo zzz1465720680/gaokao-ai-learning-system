@@ -1,0 +1,1712 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "chemistry",
+  "module": "GAOKAO2022",
+  "module_name": "2022 福建高考化学",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-CHEM-2022-01",
+      "knowledge_id": "CHEM-BASE-0001",
+      "secondary_ids": [
+        "CHEM-STRC-0005",
+        "CHEM-PRIN-0008",
+        "CHEM-ORGC-0004"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "物质分类与物理、化学变化",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第1题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "1",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 1 题 C）与 answer-01.jpg（中国教育在线答案页）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "物质分类",
+        "同素异形体",
+        "过渡元素",
+        "催化剂"
+      ],
+      "stem": "福建多个科研机构经过长期联合研究发现，使用C₆₀和改性的Cu基催化剂，可打通从合成气经草酸二甲酯常压催化加氢制备乙二醇的技术难关．下列说法正确的是（　）",
+      "options": [
+        "草酸属于无机物",
+        "C₆₀与石墨互为同分异构体",
+        "Cu属于过渡元素",
+        "催化剂通过降低焓变加快反应速率"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "thinking": {
+        "breakthrough": "四个选项各查一个概念：草酸属于哪一类物质、同素异形体与同分异构体的区别、Cu 在周期表中的分区、催化剂改变的是什么。先用“同分异构体必须是分子式相同的化合物”和“催化剂不改变焓变”这两条硬规则排掉 B、D，再在 A、C 之间比较草酸的有机性和 Cu 的分区。",
+        "pitfall": "容易把 C₆₀ 与石墨当成同分异构体（二者都是碳的单质，应是同素异形体）；也容易把“降低活化能”记成“降低焓变”，以为催化剂改变了反应热。"
+      },
+      "analysis": [
+        "草酸即乙二酸（H₂C₂O₄），是含碳的二元羧酸，属于有机物而不是无机物，A 项错误。",
+        "C₆₀ 与石墨都由碳元素组成，只是碳原子的排列方式不同，二者互为同素异形体；同分异构体要求分子式相同而结构不同的化合物，而 C₆₀ 与石墨都是单质，B 项错误。",
+        "Cu 位于第四周期第ⅠB族，正处在周期表中第ⅢB族到第ⅡB族的过渡元素区内，属于过渡元素，C 项正确。",
+        "催化剂参与反应、改变反应历程，降低的是反应的活化能，而焓变只由始态和终态决定，与是否使用催化剂无关，D 项错误。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "tag_version": "v2"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-02",
+      "knowledge_id": "CHEM-BASE-0024",
+      "secondary_ids": [
+        "CHEM-BASE-0005",
+        "CHEM-BASE-0006",
+        "CHEM-BASE-0007",
+        "CHEM-BASE-0009",
+        "CHEM-BASE-0013",
+        "CHEM-PRIN-0021",
+        "CHEM-STRC-0012"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "阿伏加德罗常数综合易错模型",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第3题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "3",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 3 题 D）与 answer-01.jpg（中国教育在线答案页）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "阿伏加德罗常数",
+        "孤电子对",
+        "电子转移",
+        "气体摩尔体积"
+      ],
+      "stem": "常温常压下，电化学还原制氨气的总反应方程式如下：\n2N₂+6H₂O —催化剂、通电→ 4NH₃+3O₂\n设N_A为阿伏加德罗常数的值，下列说法正确的是（　）",
+      "options": [
+        "9g水中含有的孤电子对数为2N_A",
+        "每产生34gNH₃，N₂失去的电子数为6N_A",
+        "1mol·L⁻¹氨水中，含有的NH₃·H₂O分子数少于N_A",
+        "消耗11.2LN₂（已折算为标况）时，产生的O₂分子数为0.75N_A"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "四个选项是四种不同的计量模型：孤电子对数看分子结构，电子转移看变价元素与方程式的配比，弱电解质看是否给出溶液体积与电离程度，气体体积看是否标明标准状况。逐项先把已知量换成物质的量，再乘 N_A。",
+        "pitfall": "把 N₂ 在反应中“得到电子”记成“失去电子”；把 9 g 水按 1 mol 计算；或者看到 1 mol·L⁻¹ 就默认溶液体积为 1 L，直接把浓度当物质的量用。"
+      },
+      "analysis": [
+        "A 项：9 g 水的物质的量为 9 g ÷ 18 g·mol⁻¹ = 0.5 mol，每个 H₂O 分子中氧原子上有 2 对孤电子对，故孤电子对总数为 0.5 mol×2×N_A = N_A，不是 2N_A，A 项错误。",
+        "B 项：34 g NH₃ 为 2 mol。按 2N₂+6H₂O=4NH₃+3O₂，氮元素由 0 价降到 −3 价，生成 4 mol NH₃ 时 2 mol N₂ 共得到 12 mol 电子，故生成 2 mol NH₃ 时 N₂ 得到 6 mol 电子即 6N_A 个；题给“失去”与反应事实相反，B 项错误。",
+        "C 项：题中只给出浓度 1 mol·L⁻¹ 而没有给出溶液体积，NH₃·H₂O 的物质的量无法确定；况且 NH₃·H₂O 只是部分电离的弱碱，氨水中还含有 NH₃ 分子，不能据此断定分子数少于 N_A，C 项错误。",
+        "D 项：标准状况下 11.2 L N₂ 为 0.5 mol，由方程式 2N₂～3O₂ 的计量关系可知生成 O₂ 0.75 mol，即 0.75N_A 个氧分子，D 项正确。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": false,
+        "cross_module": true,
+        "anti_formulaic": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "tag_version": "v2"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-03",
+      "knowledge_id": "CHEM-STRC-0007",
+      "secondary_ids": [
+        "CHEM-STRC-0008",
+        "CHEM-STRC-0012",
+        "CHEM-STRC-0015"
+      ],
+      "chapter": "物质结构与性质",
+      "section": "周期表位置、价电子与元素推断",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第4题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "4",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 4 题 A）与 answer-01.jpg（中国教育在线答案页）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "元素推断",
+        "元素周期律",
+        "氢键",
+        "分子空间构型"
+      ],
+      "stem": "某非线性光学晶体由钾元素（K）和原子序数依次增大的X、Y、Z、W四种短周期元素组成．X与Y、Z与W均为同周期相邻元素，X的核外电子总数为最外层电子数的2倍，Z为地壳中含量最多的元素．下列说法正确的是（　）",
+      "options": [
+        "简单氢化物沸点：Z>W",
+        "YW₃分子的空间构型为三角锥形",
+        "原子半径：Y<X<Z<W",
+        "最高价氧化物对应水化物的碱性：X<Y"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "thinking": {
+        "breakthrough": "先由“地壳中含量最多的元素”锁定 Z 为 O，再由 Z 与 W 同周期相邻且原子序数增大定出 W 为 F；X 用“核外电子总数是最外层电子数的 2 倍”逐一试算，短周期中只有 Be 成立，再按 X 与 Y 同周期相邻、原子序数递增定出 Y 为 B。元素定完，四个选项都变成常规的周期律性质比较。",
+        "pitfall": "容易只顾及“相邻”而忘了原子序数依次增大，把 X 误认成 Li，从而推出 Y 为 Be 的错误组合；也容易把 BF₃ 与 NH₃ 混淆成三角锥形，或颠倒 Be(OH)₂ 与 H₃BO₃ 的碱性顺序。"
+      },
+      "analysis": [
+        "Z 为地壳中含量最多的元素，即氧元素；Z 与 W 同周期相邻且原子序数依次增大，故 W 为氟元素。",
+        "X 的核外电子总数是最外层电子数的 2 倍：短周期中只有 Be（4 个电子、最外层 2 个）符合，故 X 为 Be；X 与 Y 同周期相邻且原子序数 X<Y，故 Y 为 B。四种元素原子序数依次增大与 Be(4)<B(5)<O(8)<F(9) 完全相符。",
+        "A 项：H₂O 分子间能形成氢键，常压下沸点为 100 ℃，而 HF 分子间氢键较弱、沸点约 19.5 ℃，故简单氢化物沸点 Z>W，A 项正确。",
+        "B 项：YW₃ 即 BF₃，中心 B 原子的价层电子对数为 3、没有孤电子对，空间构型为平面三角形而不是三角锥形，B 项错误。",
+        "C 项：同周期元素从左到右原子半径逐渐减小，故 Be 的半径大于 B，即 X>Y，题给的 Y<X<Z<W 不成立，C 项错误。",
+        "D 项：Be 的最高价氧化物对应水化物 Be(OH)₂ 具有碱性（两性偏碱），B 的最高价氧化物对应水化物 H₃BO₃ 是弱酸，碱性应为 X>Y，D 项错误。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-04",
+      "knowledge_id": "CHEM-BASE-0014",
+      "secondary_ids": [
+        "CHEM-ELEM-0013",
+        "CHEM-ELEM-0017"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "离子方程式拆写与四重检查",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第8题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "8",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 8 题 B）与 answer-01.jpg（中国教育在线答案页）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "离子方程式",
+        "污染物处理",
+        "电解饱和食盐水",
+        "金属活动性顺序"
+      ],
+      "stem": "实验室需对少量污染物进行处理．以下处理方法和对应的反应方程式均错误的是（　）",
+      "options": [
+        "用硫磺处理洒落在地上的水银：S+Hg=HgS",
+        "用盐酸处理银镜反应后试管内壁的金属银：2Ag+2H⁺=2Ag⁺+H₂↑",
+        "用烧碱溶液吸收蔗糖与浓硫酸反应产生的刺激性气体：SO₃+2OH⁻=SO₄²⁻+H₂O",
+        "用烧碱溶液吸收电解饱和食盐水时阳极产生的气体：Cl₂+2OH⁻=Cl⁻+ClO⁻+H₂O"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "题干要求“处理方法和对应的反应方程式均错误”，每个选项都要做两次判断：方法本身能不能行、方程式写得对不对。抓住“银在金属活动性顺序中排在氢之后、不能置换盐酸中的氢”这条硬事实，B 项的方法和方程式会同时崩掉，只有它满足“均错误”。",
+        "pitfall": "只盯方程式是否配平，漏掉“处理方法”这一半。C 项把刺激性气体写成 SO₃ 确实错了，但用烧碱吸收酸性气体这一方法本身可行，只判方程式就会误选 C。"
+      },
+      "analysis": [
+        "A 项：汞与硫在常温下即可化合生成硫化汞，用硫磺覆盖洒落的水银能把汞固定、防止其挥发，处理方法可行，S+Hg=HgS 也正确，两者都对，不符合“均错误”。",
+        "B 项：银在金属活动性顺序中位于氢之后，不能置换盐酸中的氢，盐酸无法溶解试管内壁的金属银；所给 2Ag+2H⁺=2Ag⁺+H₂↑ 同样违背金属活动性顺序，处理方法和反应方程式均错误，符合题意。",
+        "C 项：蔗糖与浓硫酸作用时，浓硫酸的脱水性使蔗糖炭化，自身被还原生成有刺激性气味的 SO₂ 而不是 SO₃；用烧碱溶液吸收酸性气体这一方法本身可行，只是方程式写错，不符合“均错误”。",
+        "D 项：电解饱和食盐水时阳极产生的气体是 Cl₂，用烧碱溶液吸收氯气的方法正确，Cl₂+2OH⁻=Cl⁻+ClO⁻+H₂O 的配平和拆分也正确，两者都对，不符合“均错误”。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-05",
+      "knowledge_id": "CHEM-ORGC-0021",
+      "secondary_ids": [
+        "CHEM-ORGC-0014",
+        "CHEM-ORGC-0016",
+        "CHEM-ORGC-0011"
+      ],
+      "chapter": "有机化学基础",
+      "section": "官能团识别与反应类型",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第2题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "2",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 2 题 B）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "有机结构",
+        "醇羟基",
+        "酯化反应",
+        "消去反应",
+        "共平面",
+        "加成反应"
+      ],
+      "stem": "络塞维是中药玫瑰红景天中含有的一种天然产物，分子结构见下图．关于该化合物下列说法正确的是（　）",
+      "options": [
+        "不能发生消去反应",
+        "能与醋酸发生酯化反应",
+        "所有原子都处于同一平面",
+        "1mol络塞维最多能与3molH₂反应"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-05-fig1.png",
+          "title": "原卷第2题配图",
+          "caption": "络塞维的结构式：左侧与中部为两个六元吡喃糖环（双糖片段），右侧经 O—CH₂—CH=CH— 与苯环相连；分子中含多个醇羟基、醚键、一个碳碳双键和一个苯环，可据此判断消去、酯化、共平面与加氢。",
+          "source": "2022年福建省普通高考化学第2题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第1页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先看结构里有什么官能团：多个醇羟基、醚键、一个碳碳双键、一个苯环。四个选项分别考消去、酯化、共平面、加氢，只要能数清羟基和能与 H₂ 加成的部分，就能逐项排除。",
+        "pitfall": "容易把苯环和碳碳双键的加氢量加错（苯环 3mol、C=C 1mol，共 4mol）；也容易看到糖环就以为“所有原子共平面”，忽略 sp³ 杂化碳的四面体构型。"
+      },
+      "analysis": [
+        "由结构式可知，络塞维分子中含有多个醇羟基、醚键、一个碳碳双键和一个苯环。",
+        "A 项：糖环上连有羟基的碳原子的邻位碳上都有氢，在浓硫酸、加热条件下可以发生消去反应（脱水生成碳碳双键），因此“不能发生消去反应”错误。",
+        "B 项：分子中的醇羟基能与醋酸发生酯化反应生成醋酸酯，正确。",
+        "C 项：糖环上的碳原子多为 sp³ 杂化，与其相连的四个原子呈四面体分布，分子中所有原子不可能处于同一平面，错误。",
+        "D 项：1mol 该分子中苯环最多与 3mol H₂ 加成，碳碳双键再与 1mol H₂ 加成，共最多消耗 4mol H₂，不是 3mol，错误。",
+        "本题选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-06",
+      "knowledge_id": "CHEM-PRIN-0021",
+      "secondary_ids": [
+        "CHEM-EXPT-0010",
+        "CHEM-EXPT-0008",
+        "CHEM-PRIN-0024",
+        "CHEM-EXPT-0009",
+        "CHEM-EXPT-0002"
+      ],
+      "chapter": "化学反应原理",
+      "section": "弱电解质电离与电离度",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第5题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "5",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 5 题 C）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "电离度",
+        "弱电解质",
+        "酸碱滴定",
+        "容量瓶",
+        "控制变量"
+      ],
+      "stem": "探究醋酸浓度与电离度(α)关系的步骤如下，与相关步骤对应的操作或叙述正确的（　）",
+      "options": [
+        "Ⅰ．用NaOH标准溶液标定醋酸溶液浓度；滴定时应始终注视滴定管中的液面",
+        "Ⅱ．用标定后的溶液配制不同浓度的醋酸溶液；应使用干燥的容量瓶",
+        "Ⅲ．测定步骤Ⅰ中所得溶液的pH；应在相同温度下测定",
+        "Ⅳ．计算不同浓度溶液中醋酸的电离度；计算式为α=c(H⁺)/c(CH₃COO⁻)×100%"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-06-fig1.png",
+          "title": "原卷第5题配图（表格）",
+          "caption": "原卷以表格给出四组“步骤／操作或叙述”：A 行 Ⅰ．用 NaOH 标准溶液标定醋酸溶液浓度／滴定时应始终注视滴定管中的液面；B 行 Ⅱ．用标定后的溶液配制不同浓度的醋酸溶液／应使用干燥的容量瓶；C 行 Ⅲ．测定步骤Ⅰ中所得溶液的 pH／应在相同温度下测定；D 行 Ⅳ．计算不同浓度溶液中醋酸的电离度／计算式为 α=c(H⁺)/c(CH₃COO⁻)×100%。题库中 A—D 选项即对应表中 A—D 行的“步骤＋操作或叙述”。",
+          "source": "2022年福建省普通高考化学第5题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第2页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "把“标定—配液—测 pH—算电离度”四步拆开，逐步问三个问题：读数时眼睛看哪里、容量瓶要不要干燥、不同浓度溶液的 pH 能不能在不同温度下比较。前两步是操作规范，后两步落在电离度定义式上。",
+        "pitfall": "D 项最隐蔽：α 的分母必须是醋酸的总浓度 c(CH₃COOH)，题式却写成了 c(CH₃COO⁻)——对纯醋酸溶液两者近似相等，按题式会算出 α≈100%。另外“容量瓶必须干燥”是常见伪规范，洗净带少量水并不影响定容浓度。"
+      },
+      "analysis": [
+        "A 项：滴定过程中眼睛应注视锥形瓶内溶液颜色的变化，以便及时判断终点，始终注视滴定管中的液面是错误的操作。",
+        "B 项：容量瓶洗净后不需要干燥，瓶内残留少量蒸馏水不影响所配溶液的浓度，“应使用干燥的容量瓶”不是必要要求，错误。",
+        "C 项：弱电解质的电离度随温度改变，测定不同浓度醋酸溶液的 pH 必须在相同温度下进行才能比较电离度，正确。",
+        "D 项：电离度 α=已电离的醋酸浓度/醋酸的总浓度×100%；对纯醋酸溶液 c(H⁺)≈c(CH₃COO⁻)，按题给的 c(H⁺)/c(CH₃COO⁻) 计算会得到 α≈100%，与醋酸属于弱电解质矛盾。正确表达式应为 α=c(H⁺)/c(CH₃COOH)×100%，错误。",
+        "本题选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "tag_version": "v2"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-07",
+      "knowledge_id": "CHEM-FLOW-0001",
+      "secondary_ids": [
+        "CHEM-FLOW-0004",
+        "CHEM-ELEM-0010",
+        "CHEM-BASE-0014"
+      ],
+      "chapter": "化工流程与综合应用",
+      "section": "制备流程与沉淀分离",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第6题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "6",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 6 题 D）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "工艺流程",
+        "浸出",
+        "除杂",
+        "草酸亚铁",
+        "铬"
+      ],
+      "stem": "用铬铁合金（含少量Ni、Co单质）生产硫酸铬的工艺流程如下：\n下列错误的是（　）",
+      "options": [
+        "“浸出”产生的气体含有H₂",
+        "“除杂”的目的是除去Ni、Co元素",
+        "流程中未产生六价铬化合物",
+        "“滤渣2”的主要成分是Fe₂(C₂O₄)₃"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-07-fig1.png",
+          "title": "原卷第6题配图",
+          "caption": "流程图：铬铁合金 → 浸出（加入稀硫酸，下方排出气体）→ 除杂（加入 Na₂S，下方排出滤渣1）→ 沉铁（加入草酸，下方排出滤渣2）→ Cr₂(SO₄)₃。",
+          "source": "2022年福建省普通高考化学第6题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第2页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "按“进什么、出什么”逐段读流程：浸出段进稀硫酸、出气体；除杂段进 Na₂S、出滤渣1；沉铁段进草酸、出滤渣2。再逐一核对四个选项说的物质和价态是否与流程一致。",
+        "pitfall": "D 项的 Fe₂(C₂O₄)₃ 是“看起来很像”的干扰项：草酸根与 Fe²⁺ 生成难溶的 FeC₂O₄，而 Fe(Ⅲ) 的草酸盐反而易与草酸根络合溶解，把铁的价态和产物对应错就会误选。"
+      },
+      "analysis": [
+        "“浸出”时铬铁合金中的 Fe、Cr 以及少量 Ni、Co 与稀硫酸反应放出 H₂，例如 Fe+H₂SO₄=FeSO₄+H₂↑，A 项正确。",
+        "“除杂”加入 Na₂S，使浸出液中的 Ni²⁺、Co²⁺ 生成 NiS、CoS 沉淀进入滤渣1，B 项正确。",
+        "稀硫酸没有强氧化性，铬在浸出时被氧化为 Cr²⁺，随后被空气氧化为 Cr³⁺，整个流程没有生成六价铬化合物，C 项正确。",
+        "“沉铁”加入草酸，Fe²⁺ 与草酸生成难溶的草酸亚铁 FeC₂O₄ 进入滤渣2；Fe₂(C₂O₄)₃ 中铁为 +3 价，且草酸铁(Ⅲ)易与草酸根形成可溶性配合物，不可能是滤渣2的主要成分，D 项错误。",
+        "本题选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": false,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-08",
+      "knowledge_id": "CHEM-PRIN-0031",
+      "secondary_ids": [
+        "CHEM-PRIN-0030",
+        "CHEM-ELEM-0009",
+        "CHEM-ELEM-0006"
+      ],
+      "chapter": "化学反应原理",
+      "section": "溶度积与选择性沉淀",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第7题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "7",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 7 题 B）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "沉淀溶解平衡",
+        "溶度积",
+        "pH调节",
+        "除杂",
+        "氢氧化铝两性"
+      ],
+      "stem": "锂辉石是锂的重要来源，其焙烧后的酸性浸出液中含有Fe³⁺、Al³⁺、Fe²⁺和Mg²⁺杂质离子，可在0~14范围内调节pH对其净化（即相关离子浓度c<10⁻⁵mol·L⁻¹）．25℃时，lgc与pH关系见下图（碱性过强时Fe(OH)₃和Fe(OH)₂会部分溶解）．下列说法正确的是（　）",
+      "options": [
+        "Mg²⁺可被净化的pH区间最大",
+        "加入适量H₂O₂，可进一步提升净化程度",
+        "净化的先后顺序：Mg²⁺、Fe²⁺、Fe³⁺、Al³⁺",
+        "Ksp[Fe(OH)₃]<Ksp[Fe(OH)₂]<Ksp[Al(OH)₃]"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-08-fig1.png",
+          "title": "原卷第7题配图",
+          "caption": "lgc 随 pH 变化的曲线：纵轴 lgc 为 0 至 -12，横轴 pH 为 0 至 14，lgc=-5 处画一条水平虚线，四条曲线分别标注 Fe(III)、Al(III)、Fe(II)、Mg(II)；曲线先降后升，低谷对应相应氢氧化物沉淀最完全的 pH，pH 过大时氢氧化物部分溶解使曲线回升。",
+          "source": "2022年福建省普通高考化学第7题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第2页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先把“净化”翻译成图上的一条线：c<10⁻⁵ 就是 lgc<-5，只有曲线落在这条虚线以下的 pH 才算除干净。再比较四种离子各自“达标”的 pH 范围和先后次序，就能判断 A、C；Ksp 的大小关系则看相同浓度下谁先沉淀。",
+        "pitfall": "一是把“曲线最低点”当成净化终点，忽略题目要求的是整段 lgc<-5 的 pH 区间；二是把 Ksp 直接按曲线高低比较，忘了不同离子所带电荷数不同，应先看相同浓度下开始沉淀的 pH。"
+      },
+      "analysis": [
+        "题目把“净化”定义为相关离子浓度 c<10⁻⁵mol·L⁻¹，即 lgc<-5；图中 lgc=-5 的虚线以下才是各离子可被除去的 pH 区间。",
+        "A 项：由曲线看，Fe³⁺ 的曲线在虚线以下的 pH 跨度最大，Mg²⁺ 只在 pH 较高（约 10 以上）的一段区间内达标，A 错误。",
+        "B 项：加入适量 H₂O₂ 可把 Fe²⁺ 氧化为 Fe³⁺，Fe³⁺ 在较低 pH 就能沉淀完全，可在除 Fe³⁺ 的同一步把铁除净，避免为沉淀 Fe²⁺ 而把 pH 调得过高、造成 Al(OH)₃ 溶解和 Mg²⁺ 损失，净化程度提高，B 正确。",
+        "C 项：随 pH 升高，离子依次沉淀完全的顺序是 Fe³⁺→Al³⁺→Fe²⁺→Mg²⁺，题给顺序相反，C 错误。",
+        "D 项：相同浓度下开始沉淀的 pH 越低，对应氢氧化物的 Ksp 越小，故 Ksp[Fe(OH)₃]<Ksp[Al(OH)₃]<Ksp[Fe(OH)₂]；D 把 Fe(OH)₂ 排在 Al(OH)₃ 之前，错误。",
+        "本题选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-09",
+      "knowledge_id": "CHEM-PRIN-0038",
+      "secondary_ids": [
+        "CHEM-PRIN-0033",
+        "CHEM-PRIN-0034",
+        "CHEM-BASE-0013"
+      ],
+      "chapter": "化学反应原理",
+      "section": "新型电池与可逆电极",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第9题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "9",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 9 题 A）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "二次电池",
+        "化学自充电",
+        "电极反应式",
+        "电荷守恒",
+        "锌"
+      ],
+      "stem": "一种化学“自充电”的锌-有机物电池，电解质为KOH和Zn(CH₃COO)₂水溶液．将电池暴露于空气中，某电极无需外接电源即能实现化学自充电，该电极充放电原理如下图所示．下列说法正确的是（　）",
+      "options": [
+        "化学自充电时，c(OH⁻)增大",
+        "化学自充电时，电能转化为化学能",
+        "化学自充电时，锌电极反应式：Zn²⁺+2e⁻=Zn",
+        "放电时，外电路通过0.02mol电子，正极材料损耗0.78g"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-09-fig1.png",
+          "title": "原卷第9题配图",
+          "caption": "有机电极充放电原理：左侧为含萘环与 —NH—、—NH₂ 的聚合物链段；放电时 K⁺ 向右嵌入，亚胺 —NH— 变为 K⁺N⁻（还原态）；充电时空气中的 O₂ 把还原态重新氧化为原始结构，实现无需外接电源的化学自充电。",
+          "source": "2022年福建省普通高考化学第9题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第3页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先分清“放电”和“化学自充电”两个过程：放电是锌失电子、有机正极得电子并嵌入 K⁺；自充电是空气中的 O₂ 把放电态重新氧化回去。再把每个选项放回这个过程里核对介质（KOH 溶液）与电子—离子的计量关系。",
+        "pitfall": "C 项照搬了常见的“金属阳离子得电子”写法，却忽略了 KOH 介质中 Zn²⁺ 不能稳定存在，应以 Zn(OH)₄²⁻ 表示；D 项把正极“嵌入 K⁺ 增重 0.78g”误当成“损耗 0.78g”，这正是 0.02mol×39g·mol⁻¹ 这个数字的来源。"
+      },
+      "analysis": [
+        "该电池放电时，锌被氧化（在 KOH 溶液中以 Zn(OH)₄²⁻ 形式进入溶液），锌电极为负极；有机材料在正极得电子，同时嵌入 K⁺，由 —NH— 变为 K⁺N⁻。",
+        "A 项：化学自充电时，空气中的 O₂ 在正极得电子，O₂+2H₂O+4e⁻=4OH⁻，电解质为 KOH 溶液，c(OH⁻) 增大，正确。",
+        "B 项：化学自充电靠 O₂ 的氧化性把放电态重新氧化，没有外接电源，是化学能转化为化学能（储存在电极材料中），不是电能转化为化学能，错误。",
+        "C 项：电解质为 KOH 和 Zn(CH₃COO)₂ 的水溶液，锌在碱性介质中以 Zn(OH)₄²⁻ 存在，自充电时锌电极反应应写成 Zn(OH)₄²⁻+2e⁻=Zn+4OH⁻；题给的 Zn²⁺+2e⁻=Zn 不符合介质环境，错误。",
+        "D 项：放电时正极每得 1 个电子就嵌入 1 个 K⁺，外电路通过 0.02mol 电子时嵌入 0.02mol K⁺，正极材料质量增加 0.02mol×39g·mol⁻¹=0.78g，是增重而不是损耗，错误。",
+        "本题选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-10",
+      "knowledge_id": "CHEM-BASE-0013",
+      "secondary_ids": [
+        "CHEM-BASE-0020",
+        "CHEM-ELEM-0015",
+        "CHEM-ELEM-0026"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "氧化还原与守恒计算",
+      "subject": "chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考化学第10题",
+      "source_kind": "gaokao",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_question": "10",
+      "answer_source": "unofficial",
+      "answer_source_detail": "paper.pdf 第 9 页参考答案（高考直通车整理，第 10 题 C）与 answer-01.jpg（中国教育在线答案页，1-5 CBDAC、6-10 DBBAC）一致；非考试院官方发布",
+      "verbatim": true,
+      "source_year": 2022,
+      "region": "福建",
+      "tags": [
+        "高考真题",
+        "氧化还原",
+        "次氯酸盐",
+        "氨氮废水",
+        "电荷守恒",
+        "图像分析"
+      ],
+      "stem": "氨氮是水体污染物的主要成分之一，工业上可用次氯酸盐作处理剂，有关反应可表示为：\n①2NH₃+3ClO⁻=N₂↑+3Cl⁻+3H₂O\n②NH₃+4ClO⁻+OH⁻=NO₃⁻+4Cl⁻+2H₂O\n在一定条件下模拟处理氨氮废水：将1L0.006mol·L⁻¹的氨水分别和不同量的NaClO混合，测得溶液中氨氮去除率、总氮（氨氮和硝氮的总和）残余率与NaClO投入量（用x表示）的关系如下图所示．下列说法正确的是（　）",
+      "options": [
+        "x₁的数值为0.009",
+        "x>x₁时，c(Cl⁻)=4c(NO₃⁻)",
+        "x>x₁时，x越大，生成N₂的量越少",
+        "x=x₁时，c(Na⁺)+c(H⁺)+c(NH₄⁺)=c(Cl⁻)+c(OH⁻)+c(ClO⁻)"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-10-fig1.png",
+          "title": "原卷第10题配图",
+          "caption": "双纵轴关系图：左轴为氨氮去除率/%（80—100），右轴为总氮残余率/%（5—25），横轴为 x(NaClO)/mol；圆点曲线为氨氮去除率，三角曲线为总氮残余率，x₁ 处氨氮去除率达 100%、总氮残余率降至最低（约 5%），此后继续增大 NaClO 用量总氮残余率回升。",
+          "source": "2022年福建省普通高考化学第10题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf 第4页"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "把两条曲线读成两个守恒：氨氮去除率只看 NH₃ 是否被消耗完，总氮残余率看有多少氮留在溶液中（以 NO₃⁻ 形式）。x₁ 是 NH₃ 恰好耗尽、NO₃⁻ 最少的那一点，用它把反应①和②的计量关系接起来。",
+        "pitfall": "A 项容易直接按反应①算出 0.009mol 就选，忽略 x₁ 处仍有约 5% 的氮以 NO₃⁻ 形式存在（每 1mol 氮生成 NO₃⁻ 要耗 4mol ClO⁻），实际 x₁>0.009；D 项则是电荷守恒漏项的老陷阱——溶液里还有 NO₃⁻。"
+      },
+      "analysis": [
+        "反应①中 N 由 -3 价升至 0 价、Cl 由 +1 价降至 -1 价；反应②中 N 由 -3 价升至 +5 价，两式都可用电子守恒配平。",
+        "A 项：1L 0.006mol·L⁻¹ 氨水中含 0.006mol NH₃。若只按反应①完全氧化，需 0.009mol ClO⁻；图中 x₁ 处总氮残余率约为 5%，说明有一部分氮被氧化为 NO₃⁻（每 1mol 氮需 4mol ClO⁻），实际消耗的 ClO⁻ 大于 0.009mol，故 x₁>0.009，A 错误。",
+        "B 项：x>x₁ 时 Cl⁻ 同时来自反应①和反应②，而 NO₃⁻ 只来自反应②，故 c(Cl⁻)>4c(NO₃⁻)，B 错误。",
+        "C 项：x>x₁ 后氨氮去除率已保持 100%，继续增大 NaClO 用量，更多氮被深度氧化为 NO₃⁻（总氮残余率上升），生成 N₂ 的量随之减少，C 正确。",
+        "D 项：x=x₁ 时溶液中还有 NO₃⁻，电荷守恒应为 c(Na⁺)+c(H⁺)+c(NH₄⁺)=c(Cl⁻)+c(OH⁻)+c(ClO⁻)+c(NO₃⁻)，D 漏掉 c(NO₃⁻)，错误。",
+        "本题选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": false,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-11",
+      "source_question": "11",
+      "type": "open",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "CHEM-FLOW-0002",
+      "secondary_ids": [
+        "CHEM-FLOW-0006",
+        "CHEM-FLOW-0007",
+        "CHEM-ELEM-0006",
+        "CHEM-EXPT-0016",
+        "CHEM-PRIN-0007",
+        "CHEM-ELEM-0028",
+        "CHEM-FLOW-0001"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "2022",
+        "福建高考",
+        "工艺流程",
+        "浸出率",
+        "溶解度曲线",
+        "循环利用"
+      ],
+      "stem": "粉煤灰是火电厂的大宗固废。以某电厂的粉煤灰为原料（主要含 $\\text{SiO}_2$、$\\text{Al}_2\\text{O}_3$ 和 $\\text{CaO}$ 等）提铝的工艺流程如下（见配图1）：\n回答下列问题：\n（1）“浸出”时适当升温的主要目的是______，$\\text{Al}_2\\text{O}_3$ 发生反应的离子方程式为______。\n（2）“浸渣”的主要成分除残余 $\\text{Al}_2\\text{O}_3$ 外，还有______。实验测得，$5.0\\text{ g}$ 粉煤灰（$\\text{Al}_2\\text{O}_3$ 的质量分数为 $30\\%$）经浸出、干燥后得到 $3.0\\text{ g}$ “浸渣”（$\\text{Al}_2\\text{O}_3$ 的质量分数为 $8\\%$），$\\text{Al}_2\\text{O}_3$ 的浸出率为______。\n（3）“沉铝”时，体系中三种物质的溶解度曲线如下图所示（见配图2）。加入 $\\text{K}_2\\text{SO}_4$ 沉铝的目的是______，“沉铝”的最佳方案为______。\n（4）“焙烧”时，主要反应的化学方程式为______。\n（5）“水浸”后得到的“滤液 2”可返回______工序循环使用。",
+      "options": [],
+      "answer": "（1）提高浸出率（或提高浸出速率）；$\\text{Al}_2\\text{O}_3 + 6\\text{H}^+ = 2\\text{Al}^{3+} + 3\\text{H}_2\\text{O}$\n（2）$\\text{SiO}_2$ 和 $\\text{CaSO}_4$；$84\\%$\n（3）使更多的铝元素转化为晶体析出，同时保证晶体纯度；蒸发浓缩、冷却结晶（控制温度在低温如 $0\\sim 20\\,^\\circ\\text{C}$ 析出 $\\text{KAl(SO}_4)_2\\cdot 12\\text{H}_2\\text{O}$ 后过滤）\n（4）$2\\text{KAl(SO}_4)_2 \\xlongequal{\\text{高温}} \\text{K}_2\\text{SO}_4 + \\text{Al}_2\\text{O}_3 + 3\\text{SO}_3\\uparrow$（或 $4\\text{KAl(SO}_4)_2 \\xlongequal{\\text{高温}} 2\\text{K}_2\\text{SO}_4 + 2\\text{Al}_2\\text{O}_3 + 6\\text{SO}_2\\uparrow + 3\\text{O}_2\\uparrow$）\n（5）沉铝",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-11-fig1.png",
+          "title": "原卷第11题配图1",
+          "caption": "以粉煤灰为原料经硫酸浸出、沉铝、干燥脱水、焙烧、水浸制备氧化铝的工艺流程图",
+          "source": "2022年福建省普通高考化学第11题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=4"
+        },
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-11-fig2.png",
+          "title": "原卷第11题配图2",
+          "caption": "KAl(SO₄)₂·12H₂O、K₂SO₄ 与 Al₂(SO₄)₃·18H₂O 在 0～100℃ 范围内的溶解度变化曲线图",
+          "source": "2022年福建省普通高考化学第11题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=5"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "（1）答出“提高浸出率（或浸出速率）”（1分）；写出 $\\text{Al}_2\\text{O}_3 + 6\\text{H}^+ = 2\\text{Al}^{3+} + 3\\text{H}_2\\text{O}$（2分）",
+          "score": 3
+        },
+        {
+          "point": "（2）浸渣成分答出 $\\text{SiO}_2$ 和 $\\text{CaSO}_4$（2分）；算得浸出率 $84\\%$（2分）",
+          "score": 4
+        },
+        {
+          "point": "（3）答出使更多铝元素转化为晶体析出并保证纯度（1分），答出蒸发浓缩、冷却结晶方案（1分）",
+          "score": 2
+        },
+        {
+          "point": "（4）正确写出无水 $\\text{KAl(SO}_4)_2$ 高温分解生成 $\\text{K}_2\\text{SO}_4$、$\\text{Al}_2\\text{O}_3$ 与 $\\text{SO}_3$（或 $\\text{SO}_2 + \\text{O}_2$）的化学方程式",
+          "score": 2
+        },
+        {
+          "point": "（5）填“沉铝”",
+          "score": 2
+        }
+      ],
+      "thinking": {
+        "breakthrough": "把握硫酸体系中的溶解性特征与复盐溶解度曲线：$\\\\t{CaO}$ 与硫酸生成微溶的 $\\text{CaSO}_4$ 而与 $\\text{SiO}_2$ 一起进入“浸渣”；由配图2可知低温（如 $0\\sim 20\\,^\\circ\\text{C}$）时 $\\text{KAl(SO}_4)_2\\cdot 12\\text{H}_2\\text{O}$ 溶解度远低于 $\\text{Al}_2(\\text{SO}_4)_3\\cdot 18\\text{H}_2\\text{O}$ 且随温度变化陡峭，故加 $\\text{K}_2\\text{SO}_4$ 经蒸发浓缩、冷却结晶可高效析出明矾并保证纯度；水浸焙烧产物回收可溶的 $\\text{K}_2\\text{SO}_4$，正好回流“沉铝”工序。",
+        "pitfall": "在（2）漏写微溶物 $\\text{CaSO}_4$ 只写 $\\text{SiO}_2$；或在（4）误把含结晶水的明矾写进“干燥脱水”之后的“焙烧”反应物中。"
+      },
+      "analysis": [
+        "（1）酸浸时适当升温可以加快化学反应速率，从而提高单位时间内 $\\text{Al}_2\\text{O}_3$ 的浸出率（或加快浸出速率）。$\\text{Al}_2\\text{O}_3$ 溶于硫酸生成 $\\text{Al}^{3+}$ 和水，离子方程式为 $\\text{Al}_2\\text{O}_3 + 6\\text{H}^+ = 2\\text{Al}^{3+} + 3\\text{H}_2\\text{O}$。",
+        "（2）粉煤灰中的 $\\text{SiO}_2$ 不溶于稀硫酸，$\\text{CaO}$ 与硫酸反应生成微溶的 $\\text{CaSO}_4$ 沉淀，故“浸渣”除残余 $\\text{Al}_2\\text{O}_3$ 外还含有 $\\text{SiO}_2$ 和 $\\text{CaSO}_4$。原料中 $m(\\text{Al}_2\\text{O}_3) = 5.0\\text{ g}\\times 30\\% = 1.50\\text{ g}$，浸渣中残余 $m(\\text{Al}_2\\text{O}_3) = 3.0\\text{ g}\\times 8\\% = 0.24\\text{ g}$，故浸出率为 $\\frac{1.50\\text{ g} - 0.24\\text{ g}}{1.50\\text{ g}}\\times 100\\% = 84\\%$。",
+        "（3）由配图2可见，低温下 $\\text{KAl(SO}_4)_2\\cdot 12\\text{H}_2\\text{O}$ 的溶解度明显小于 $\\text{Al}_2(\\text{SO}_4)_3\\cdot 18\\text{H}_2\\text{O}$ 和 $\\text{K}_2\\text{SO}_4$，且随温度升高急剧增大。加入 $\\text{K}_2\\text{SO}_4$ 可生成溶解度较低的 $\\text{KAl(SO}_4)_2\\cdot 12\\text{H}_2\\text{O}$，使更多铝元素转化为晶体析出，同时避免其他硫酸盐共析以保证晶体纯度；最佳操作方案为控制配比后蒸发浓缩、冷却结晶（至低温析出明矾晶体）并过滤。",
+        "（4）经“干燥脱水”得到无水 $\\text{KAl(SO}_4)_2$，高温“焙烧”分解生成不溶于水的 $\\text{Al}_2\\text{O}_3$、可溶于水的 $\\text{K}_2\\text{SO}_4$ 及气体 $\\text{SO}_3$（高温下部分 $\\text{SO}_3$ 分解为 $\\text{SO}_2$ 和 $\\text{O}_2$），反应方程式为 $2\\text{KAl(SO}_4)_2 \\xlongequal{\\text{高温}} \\text{K}_2\\text{SO}_4 + \\text{Al}_2\\text{O}_3 + 3\\text{SO}_3\\uparrow$（或 $4\\text{KAl(SO}_4)_2 \\xlongequal{\\text{高温}} 2\\text{K}_2\\text{SO}_4 + 2\\text{Al}_2\\text{O}_3 + 6\\text{SO}_2\\uparrow + 3\\text{O}_2\\uparrow$）。",
+        "（5）焙烧产物“水浸”后 $\\text{Al}_2\\text{O}_3$ 难溶分离，“滤液 2”主要含 $\\text{K}_2\\text{SO}_4$ 溶液，可返回“沉铝”工序循环使用。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "chemistry",
+      "origin": "sourced",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "福建",
+      "source": "2022年福建省普通高考化学第11题",
+      "chapter": "化工流程与综合应用",
+      "section": "浸出率、条件优化与选择性浸出"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-12",
+      "source_question": "12",
+      "type": "open",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "CHEM-EXPT-0007",
+      "secondary_ids": [
+        "CHEM-ELEM-0029",
+        "CHEM-EXPT-0005",
+        "CHEM-EXPT-0006",
+        "CHEM-EXPT-0004",
+        "CHEM-EXPT-0023",
+        "CHEM-FLOW-0007",
+        "CHEM-BASE-0013",
+        "CHEM-EXPT-0001"
+      ],
+      "tag_version": "v2",
+      "difficulty": "hard",
+      "cognitive_dimension": "experimental_inquiry",
+      "tags": [
+        "2022",
+        "福建高考",
+        "实验题",
+        "混合气体检验",
+        "定量测定",
+        "误差分析"
+      ],
+      "stem": "某兴趣小组设计实验探究 $\\text{Ce}-\\text{MnO}_x$ 催化空气氧化 $\\text{CO}$ 的效率。回答下列问题：\n步骤Ⅰ  制备 $\\text{CO}$\n在通风橱中用下图装置制备 $\\text{CO}$（加热及夹持装置省略，见配图1），反应方程式如下：\n$\\text{HCOOH} \\xrightarrow[\\Delta]{\\text{浓硫酸}} \\text{CO}\\uparrow + \\text{H}_2\\text{O}$\n（1）装置 A 中盛放甲酸的仪器的名称是______。\n（2）从 B、C、D 中选择合适的装置收集 $\\text{CO}$，正确的接口连接顺序为 $a \\to$______$\\to$______$\\to$______$\\to$______$\\to h$（每空填一个接口标号）。\n步骤Ⅱ  检验 $\\text{CO}$\n将 $\\text{CO}$ 通入新制银氨溶液中，有黑色沉淀生成。\n（3）该反应的化学方程式为______。\n步骤Ⅲ  探究 $\\text{Ce}-\\text{MnO}_x$ 催化空气氧化 $\\text{CO}$ 的效率\n将一定量 $\\text{CO}$ 与空气混合，得到 $\\text{CO}$ 体积分数为 $1\\%$ 的气体样品。使用下图装置（部分加热及夹持装置省略，见配图2），调节管式炉温度至 $120\\,^\\circ\\text{C}$，按一定流速通入气体样品。（已知：$\\text{I}_2\\text{O}_5$ 是白色固体，易吸水潮解：$5\\text{CO} + \\text{I}_2\\text{O}_5 = \\text{I}_2 + 5\\text{CO}_2$）\n（4）通入 $11.2\\text{ L}$（已折算为标况）的气体样品后，继续向装置内通入一段时间氮气，最终测得 U 形管内生成了 $0.1016\\text{ g I}_2$。\n①能证明 $\\text{CO}$ 被空气氧化的现象是______。\n②$\\text{CO}$ 被催化氧化的百分率为______。\n③若未通入氮气，②的结果将______（填“偏大”“偏小”或“无影响”）。\n（5）探究气体与催化剂接触时长对催化氧化效率的影响时，采用______方法可以缩短接触时长。\n（6）步骤Ⅲ装置存在的不足之处是______。",
+      "options": [],
+      "answer": "（1）分液漏斗\n（2）d；e；c；b\n（3）$\\text{CO} + 2[\\text{Ag(NH}_3)_2]\\text{OH} = 2\\text{Ag}\\downarrow + (\\text{NH}_4)_2\\text{CO}_3 + 2\\text{NH}_3$\n（4）①澄清石灰水变浑浊  ②$60\\%$  ③偏大\n（5）增大气体样品流速\n（6）尾气出口未加防潮装置（或缺少尾气处理装置，使空气中水蒸气进入 K 导致 $\\text{I}_2\\text{O}_5$ 潮解）",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-12-fig1.png",
+          "title": "原卷第12题配图1",
+          "caption": "步骤Ⅰ制备与收集 CO 的实验装置图 A～E（A 发生装置含分液漏斗与蒸馏烧瓶、B 装满水的集气瓶、C 半满水洗气瓶、D 空集气瓶、E 接水烧杯）",
+          "source": "2022年福建省普通高考化学第12题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=5"
+        },
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-12-fig2.png",
+          "title": "原卷第12题配图2",
+          "caption": "步骤Ⅲ探究 Ce-MnOₓ 催化氧化 CO 效率实验装置图 F～K（F NaOH 溶液、G 浓硫酸、H 管式炉催化剂、I 澄清石灰水、J 浓硫酸、K 装足量 I₂O₅ 的 U 形管）",
+          "source": "2022年福建省普通高考化学第12题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=6"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "（1）答出“分液漏斗”",
+          "score": 1
+        },
+        {
+          "point": "（2）接口顺序全部写对“d e c b”才得分",
+          "score": 2
+        },
+        {
+          "point": "（3）正确写出 $\\text{CO}$ 与银氨溶液反应的化学方程式",
+          "score": 2
+        },
+        {
+          "point": "（4）①答出澄清石灰水变浑浊（2分）；②算得氧化百分率 $60\\%$（2分）；③答出“偏大”（2分）",
+          "score": 6
+        },
+        {
+          "point": "（5）答出增大气体样品流速",
+          "score": 1
+        },
+        {
+          "point": "（6）指出尾气出口未加防潮装置（导致空气中水蒸气进入使 $\\text{I}_2\\text{O}_5$ 潮解）",
+          "score": 2
+        }
+      ],
+      "thinking": {
+        "breakthrough": "看懂装置图片细节是破题关键：配图1中装置 C 仅下半瓶盛水，是用于洗去挥发甲酸蒸气的洗气瓶（长管 d 进、短管 e 出），而装置 B 盛满水，才是排水集气瓶（短管 c 进气、长管 b 排水入烧杯 E）。定量计算沿“标况总气体 $0.5\\text{ mol} \\to$ 初始 $\\text{CO}\\ 0.005\\text{ mol} \\to$ 测得 $\\text{I}_2\\ 0.0004\\text{ mol} \\to$ 残余 $\\text{CO}\\ 0.002\\text{ mol}$”展开，由此即可直接推出未通 $\\text{N}_2$ 导致残余 $\\text{CO}$ 偏小、计算氧化率偏大的误差方向。",
+        "pitfall": "在（2）未仔细看图误以为 B 和 C 都是集气瓶或接反 `b/c`、`d/e`；或在（4）③把未通氮气导致 $\\text{I}_2$ 偏少直接误推为“结果偏小”，没有注意 $\\text{I}_2$ 测的是**未氧化的残余 CO**，测得残余量偏小反而使算出的已氧化率偏大。"
+      },
+      "analysis": [
+        "（1）由配图1装置 A 可见，带玻璃活塞、向浓硫酸中滴加甲酸的仪器名称为分液漏斗。",
+        "（2）甲酸易挥发，制得的 $\\text{CO}$ 中混有甲酸蒸气，需先经半瓶水的洗气瓶 C 除去甲酸（长管 d 进、短管 e 出），再用装满水的装置 B 排水法收集 $\\text{CO}$（短管 c 进气，水从长管 b 排出至烧杯 E 的导管 h），故接口顺序为 d、e、c、b。",
+        "（3）$\\text{CO}$ 具有还原性，与新制银氨溶液反应生成黑色单质 $\\text{Ag}$、$(\\text{NH}_4)_2\\text{CO}_3$ 和 $\\text{NH}_3$，方程式为 $\\text{CO} + 2[\\text{Ag(NH}_3)_2]\\text{OH} = 2\\text{Ag}\\downarrow + (\\text{NH}_4)_2\\text{CO}_3 + 2\\text{NH}_3$。",
+        "（4）①空气中原有 $\\text{CO}_2$ 已在 F 中被 $\\text{NaOH}$ 溶液吸收，若 $\\text{CO}$ 在 H 中被氧化为 $\\text{CO}_2$，则装置 I 中澄清石灰水会变浑浊。②气体样品总物质的量为 $\\frac{11.2\\text{ L}}{22.4\\text{ L}\\cdot\\text{mol}^{-1}} = 0.50\\text{ mol}$，其中初始 $n(\\text{CO}) = 0.50\\text{ mol}\\times 1\\% = 0.0050\\text{ mol}$；生成 $n(\\text{I}_2) = \\frac{0.1016\\text{ g}}{254\\text{ g}\\cdot\\text{mol}^{-1}} = 0.00040\\text{ mol}$，由 $5\\text{CO} + \\text{I}_2\\text{O}_5 = \\text{I}_2 + 5\\text{CO}_2$ 得未反应的残余 $n(\\text{CO}) = 5\\times 0.00040\\text{ mol} = 0.0020\\text{ mol}$；故被催化氧化百分率为 $\\frac{0.0050 - 0.0020}{0.0050}\\times 100\\% = 60\\%$。③若未通入氮气，部分残余 $\\text{CO}$ 滞留于装置 F～J 中未进入 K 反应，导致测得的 $\\text{I}_2$ 偏少、残余 $\\text{CO}$ 计算值偏小，因此算出的被催化氧化百分率将偏大。",
+        "（5）在催化剂床层长度不变的条件下，增大气体样品流速可减少气体与催化剂的接触时长。",
+        "（6）题干说明 $\\text{I}_2\\text{O}_5$ 易吸水潮解，步骤Ⅲ装置 K 的右端直接与空气连通而未加防潮干燥装置，会导致空气中的水蒸气进入 K 使 $\\text{I}_2\\text{O}_5$ 潮解失效。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "chemistry",
+      "origin": "sourced",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "福建",
+      "source": "2022年福建省普通高考化学第12题",
+      "chapter": "化学实验",
+      "section": "混合气体验证与串联证据顺序"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-13",
+      "source_question": "13",
+      "type": "open",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "CHEM-PRIN-0020",
+      "secondary_ids": [
+        "CHEM-PRIN-0002",
+        "CHEM-PRIN-0006",
+        "CHEM-PRIN-0007",
+        "CHEM-PRIN-0011",
+        "CHEM-PRIN-0013",
+        "CHEM-PRIN-0016",
+        "CHEM-PRIN-0017",
+        "CHEM-FLOW-0007"
+      ],
+      "tag_version": "v2",
+      "difficulty": "hard",
+      "cognitive_dimension": "multi_solution_agile",
+      "tags": [
+        "2022",
+        "福建高考",
+        "化学平衡",
+        "热化学",
+        "反应速率",
+        "平衡图像"
+      ],
+      "stem": "异丙醇（$\\text{C}_3\\text{H}_8\\text{O}$）可由生物质转化得到，催化异丙醇脱水制取高值化学品丙烯（$\\text{C}_3\\text{H}_6$）的工业化技术已引起人们的关注，其主要反应如下：\nⅠ．$\\text{C}_3\\text{H}_8\\text{O}(g) \\rightleftharpoons \\text{C}_3\\text{H}_6(g) + \\text{H}_2\\text{O}(g) \\quad \\Delta H_1 = +52\\text{ kJ}\\cdot\\text{mol}^{-1}$\nⅡ．$2\\text{C}_3\\text{H}_6(g) \\rightleftharpoons \\text{C}_6\\text{H}_{12}(g) \\quad \\Delta H_2 = -97\\text{ kJ}\\cdot\\text{mol}^{-1}$\n回答下列问题：\n（1）已知 $2\\text{C}_3\\text{H}_8\\text{O}(g) + 9\\text{O}_2(g) = 6\\text{CO}_2(g) + 8\\text{H}_2\\text{O}(g) \\quad \\Delta H = -3750\\text{ kJ}\\cdot\\text{mol}^{-1}$，则 $\\text{C}_3\\text{H}_6(g)$ 燃烧生成 $\\text{CO}_2(g)$ 和 $\\text{H}_2\\text{O}(g)$ 的热化学方程式为______。\n（2）在 $1350\\,^\\circ\\text{C}$ 下，刚性密闭容器中的反应体系内水蒸气浓度与反应时间关系如下表（见配图1）：\n①$4\\sim 8\\,\\mu\\text{s}$ 内，$\\bar{v}(\\text{C}_3\\text{H}_8\\text{O}) =$______$\\text{ ppm}\\cdot\\mu\\text{s}^{-1}$；\n②$t$______$16$（填“$>$”“$<$”或“$=$”）。\n（3）在恒温刚性密闭容器中，反应Ⅰ、Ⅱ均达到平衡的判据是______（填标号）。\na．$\\text{H}_2\\text{O}(g)$ 的分压不变\nb．混合气体密度不变\nc．$n(\\text{C}_3\\text{H}_6) = 2n(\\text{C}_6\\text{H}_{12})$\nd．$v_{\\text{正}}(\\text{H}_2\\text{O}) = v_{\\text{逆}}(\\text{C}_3\\text{H}_8\\text{O})$\n（4）在一定条件下，若反应Ⅰ、Ⅱ的转化率分别为 $98\\%$ 和 $40\\%$，则丙烯的产率为______。\n（5）下图为反应Ⅰ、Ⅱ达到平衡时 $\\lg Q_p$ 与温度的关系曲线（见配图2）。\n（已知：对于可逆反应 $a\\text{A}(g) + b\\text{B}(g) \\rightleftharpoons c\\text{C}(g) + d\\text{D}(g)$，任意时刻 $Q_p = \\frac{p^c(\\text{C})\\cdot p^d(\\text{D})}{p^a(\\text{A})\\cdot p^b(\\text{B})}$，式中 $p(\\text{X})$ 表示物质 $\\text{X}$ 的分压）\n①在 $350\\,^\\circ\\text{C}$ 恒压平衡体系中充入少量水蒸气时，反应Ⅰ的状态最有可能对应图中的______点（填“甲”“乙”或“丙”），判断依据是______。\n②$350\\,^\\circ\\text{C}$ 时，在密闭容器中加入一定量的 $\\text{C}_3\\text{H}_8\\text{O}$，体系达到平衡后，测得 $\\text{C}_6\\text{H}_{12}$ 的分压为 $x\\text{ MPa}$，则水蒸气的分压为______$\\text{ MPa}$（用含 $x$ 的代数式表示）。",
+      "options": [],
+      "answer": "（1）$2\\text{C}_3\\text{H}_6(g) + 9\\text{O}_2(g) = 6\\text{CO}_2(g) + 6\\text{H}_2\\text{O}(g) \\quad \\Delta H = -3854\\text{ kJ}\\cdot\\text{mol}^{-1}$\n（2）①$190$  ②$>$ \n（3）ad\n（4）$58.8\\%$\n（5）①甲；反应Ⅰ平衡曲线为 N，恒压时充入水蒸气，$Q_p > K_p$（或充入水蒸气使反应Ⅰ压强商大于平衡常数）  ②$\\sqrt{x} + 2x$",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-13-fig1.png",
+          "title": "原卷第13题配图1",
+          "caption": "1350℃ 下反应体系内水蒸气浓度随反应时间（0、4、8、12、t、20 μs）变化数据表",
+          "source": "2022年福建省普通高考化学第13题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=6"
+        },
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-13-fig2.png",
+          "title": "原卷第13题配图2",
+          "caption": "反应Ⅰ、Ⅱ达到平衡时 lg Qₚ 与温度（150～400℃）的关系曲线 M、N 及 350℃ 处的甲、乙、丙三点",
+          "source": "2022年福建省普通高考化学第13题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=7"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "（1）热化学方程式计量数、状态与 $\\Delta H = -3854\\text{ kJ}\\cdot\\text{mol}^{-1}$ 全部正确",
+          "score": 2
+        },
+        {
+          "point": "（2）①算得 $\\bar{v}(\\text{C}_3\\text{H}_8\\text{O}) = 190$（1分）；②填“$>$”（1分）",
+          "score": 2
+        },
+        {
+          "point": "（3）选出全部平衡判据“ad”",
+          "score": 2
+        },
+        {
+          "point": "（4）算得丙烯产率 $58.8\\%$",
+          "score": 2
+        },
+        {
+          "point": "（5）①答出“甲”及“反应Ⅰ平衡曲线为 N，恒压充入水蒸气使 $Q_p > K_p$”（3分）；②推导出水蒸气分压 $(\\sqrt{x} + 2x)\\text{ MPa}$（2分）",
+          "score": 5
+        }
+      ],
+      "thinking": {
+        "breakthrough": "（5）问核心在于识别反应热方向与水蒸气的双重角色：反应Ⅰ吸热（$\\Delta H_1 > 0$），升温平衡常数增大，故上升线 N 为反应Ⅰ，下降线 M 为放热的反应Ⅱ。恒压下充入的水蒸气既是稀释剂又是反应Ⅰ的**生成物**，水蒸气分压突然增大而丙烯与异丙醇同比例减小，导致反应Ⅰ的 $Q_p = \\frac{p(\\text{C}_3\\text{H}_6)\\cdot p(\\text{H}_2\\text{O})}{p(\\text{C}_3\\text{H}_8\\text{O})} > K_p$，从而立即锁定曲线 N 上方的“甲”点。",
+        "pitfall": "在（3）误以为 a 只能判断反应Ⅰ而漏选或误选；实际上若反应Ⅱ未平衡，$\\text{C}_3\\text{H}_6$ 分压仍在变化就会牵动反应Ⅰ移动，使 $\\text{H}_2\\text{O}$ 分压继续变化，因此 $\\text{H}_2\\text{O}$ 分压不变能同时标志反应Ⅰ、Ⅱ均达平衡。另在（5）①容易把充入水蒸气误当成惰性气体恒压稀释（以为 $Q_p < K_p$ 而错选乙或丙）。"
+      },
+      "analysis": [
+        "（1）已知 $2\\text{C}_3\\text{H}_8\\text{O}(g) + 9\\text{O}_2(g) = 6\\text{CO}_2(g) + 8\\text{H}_2\\text{O}(g)\\ \\Delta H = -3750\\text{ kJ}\\cdot\\text{mol}^{-1}$，由盖斯定律用该式减去 $2\\times$ 反应Ⅰ（$2\\text{C}_3\\text{H}_8\\text{O}(g) = 2\\text{C}_3\\text{H}_6(g) + 2\\text{H}_2\\text{O}(g)\\ 2\\Delta H_1 = +104\\text{ kJ}\\cdot\\text{mol}^{-1}$），得 $2\\text{C}_3\\text{H}_6(g) + 9\\text{O}_2(g) = 6\\text{CO}_2(g) + 6\\text{H}_2\\text{O}(g)$，$\\Delta H = -3750 - 104 = -3854\\text{ kJ}\\cdot\\text{mol}^{-1}$。",
+        "（2）①由反应Ⅰ计量比 $\\bar{v}(\\text{C}_3\\text{H}_8\\text{O}) = \\bar{v}(\\text{H}_2\\text{O}) = \\frac{3200 - 2440}{8 - 4} = 190\\text{ ppm}\\cdot\\mu\\text{s}^{-1}$。②由表可知 $8\\sim 12\\,\\mu\\text{s}$ 水蒸气浓度增加 $400\\text{ ppm}$（平均速率 $100\\text{ ppm}\\cdot\\mu\\text{s}^{-1}$）；随着反应物浓度减小，反应速率越来越慢，$12\\sim t\\,\\mu\\text{s}$ 浓度又增加了 $400\\text{ ppm}$，所需时间必大于 $4\\,\\mu\\text{s}$，故 $t > 16$。",
+        "（3）反应Ⅰ和反应Ⅱ通过 $\\text{C}_3\\text{H}_6$ 相互耦合：只有当反应Ⅰ、Ⅱ均达到平衡时，$\\text{H}_2\\text{O}$ 分压和各组分正逆速率才保持恒定，a、d 正确；混合气体总质量与容器体积恒定，密度始终不变，b 错误；物质的量之比等于化学计量数比不能说明正逆速率相等，c 错误，故选 ad。",
+        "（4）设投入 $1\\text{ mol C}_3\\text{H}_8\\text{O}$，反应Ⅰ转化 $98\\%$ 生成 $0.98\\text{ mol C}_3\\text{H}_6$；其中 $40\\%$ 按反应Ⅱ发生二聚转化为 $\\text{C}_6\\text{H}_{12}$，剩余丙烯为 $0.98\\times(1 - 40\\%) = 0.588\\text{ mol}$，故丙烯产率为 $58.8\\%$。",
+        "（5）①反应Ⅰ为吸热反应，温度升高平衡常数 $K_{p1}$ 增大，故随温度上升的曲线 N 为反应Ⅰ的平衡曲线（$350\\,^\\circ\\text{C}$ 时 $\\lg K_{p1} = 2$）。恒压平衡体系中充入水蒸气，体积增大导致 $\\text{C}_3\\text{H}_6$ 与 $\\text{C}_3\\text{H}_8\\text{O}$ 分压同比例减小（二者分压比值不变），而体系中 $\\text{H}_2\\text{O}(g)$ 的分压增大，使得瞬时 $Q_p = \\frac{p(\\text{C}_3\\text{H}_6)\\cdot p(\\text{H}_2\\text{O})}{p(\\text{C}_3\\text{H}_8\\text{O})} > K_{p1}$，对应 $\\lg Q_p > 2$ 的“甲”点。②由曲线 M 知 $350\\,^\\circ\\text{C}$ 时反应Ⅱ的 $\\lg K_{p2} = 0$，即 $K_{p2} = \\frac{p(\\text{C}_6\\text{H}_{12})}{p^2(\\text{C}_3\\text{H}_6)} = 1$，已知 $p(\\text{C}_6\\text{H}_{12}) = x\\text{ MPa}$，则 $p(\\text{C}_3\\text{H}_6) = \\sqrt{x}\\text{ MPa}$；由反应Ⅰ和Ⅱ的物料守恒（每生成 $1$ 份 $\\text{H}_2\\text{O}$ 对应产生 $1$ 份 $\\text{C}_3\\text{H}_6$，每生成 $1$ 份 $\\text{C}_6\\text{H}_{12}$ 消耗 $2$ 份 $\\text{C}_3\\text{H}_6$），同温同容下分压与物质的量成正比，故 $p(\\text{H}_2\\text{O}) = p(\\text{C}_3\\text{H}_6) + 2p(\\text{C}_6\\text{H}_{12}) = (\\sqrt{x} + 2x)\\text{ MPa}$。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "chemistry",
+      "origin": "sourced",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "福建",
+      "source": "2022年福建省普通高考化学第13题",
+      "chapter": "化学反应原理",
+      "section": "平衡图像、多变量曲线与工艺折中"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-14",
+      "source_question": "14",
+      "type": "open",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "CHEM-STRC-0024",
+      "secondary_ids": [
+        "CHEM-STRC-0005",
+        "CHEM-STRC-0008",
+        "CHEM-STRC-0021",
+        "CHEM-STRC-0013",
+        "CHEM-STRC-0012",
+        "CHEM-STRC-0020",
+        "CHEM-STRC-0019"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "2022",
+        "福建高考",
+        "物质结构",
+        "晶胞计算",
+        "杂化轨道",
+        "分子晶体"
+      ],
+      "stem": "1962 年首个稀有气体化合物 $\\text{XePtF}_6$ 问世。目前已知的稀有气体化合物中，含氙（$_{54}\\text{Xe}$）的最多，氪（$_{36}\\text{Kr}$）次之，氩（$_{18}\\text{Ar}$）化合物极少。$[\\text{BrOF}_2][\\text{AsF}_6]\\cdot x\\text{KrF}_2$ 是 $[\\text{BrOF}_2]^+$、$[\\text{AsF}_6]^-$ 与 $\\text{KrF}_2$ 分子形成的加合物，其晶胞如下图所示（见配图1）。\n回答下列问题：\n（1）基态 $\\text{As}$ 原子的价电子排布式为______。\n（2）$\\text{Ar}$、$\\text{Kr}$、$\\text{Xe}$ 原子的活泼性依次增强，原因是______。\n（3）晶体熔点：$\\text{KrF}_2$______$\\text{XeF}_2$（填“$>$”“$<$”或“$=$”），判断依据是______。\n（4）$[\\text{BrOF}_2]^+$ 的中心原子 $\\text{Br}$ 的杂化轨道类型为______。\n（5）$[\\text{BrOF}_2][\\text{AsF}_6]\\cdot x\\text{KrF}_2$ 加合物中 $x =$______，晶体中的微粒间作用力有______（填标号）。\na．氢键    b．离子键    c．极性共价键    d．非极性共价键",
+      "options": [],
+      "answer": "（1）$4\\text{s}^24\\text{p}^3$\n（2）同族元素，从上而下原子半径逐渐增大，原子核对外层电子的有效吸引逐渐减弱，失电子能力逐渐增强\n（3）$<$；二者为同构型的分子晶体，$\\text{XeF}_2$ 相对分子质量大，范德华力大，熔点高\n（4）$\\text{sp}^3$\n（5）$2$；bc",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-14-fig1.png",
+          "title": "原卷第14题配图1",
+          "caption": "[BrOF₂][AsF₆]·xKrF₂ 晶胞结构图（含 O、F、As、Br、Kr 原子图例及各微粒空间位置）",
+          "source": "2022年福建省普通高考化学第14题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=7"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "（1）写出 $4\\text{s}^24\\text{p}^3$",
+          "score": 1
+        },
+        {
+          "point": "（2）从原子半径增大、核对外层电子吸引减弱（失电子能力增强）角度答出原因",
+          "score": 2
+        },
+        {
+          "point": "（3）填“$<$”（1分），答出同为分子晶体且 $\\text{XeF}_2$ 相对分子质量大、范德华力强（2分）",
+          "score": 3
+        },
+        {
+          "point": "（4）写出 $\\text{sp}^3$",
+          "score": 1
+        },
+        {
+          "point": "（5）由晶胞计数求得 $x = 2$（2分），作用力选“bc”（1分）",
+          "score": 3
+        }
+      ],
+      "thinking": {
+        "breakthrough": "在配图1复杂晶胞中抓核心特征原子做均摊计数，切忌逐个去数全部 $\\text{F}$ 原子：分别定位中心原子 $\\text{As}$（八面体中心）、$\\text{Br}$（三角锥形顶点）与 $\\text{Kr}$（直线型分子中心）。观察发现晶胞内共有 $2$ 个完整的 $[\\text{AsF}_6]^-$（分别在晶胞内部或上下底面共 $2$ 个），以及 $4$ 个直线型 $\\text{KrF}_2$ 分子（在体内与棱/面心均摊后共 $4$ 个？验证体心与面心位置即得 $\\text{KrF}_2$ 与 $[\\text{AsF}_6]^-$ 数量比为 $2:1$），由此直接定出 $x = 2$。",
+        "pitfall": "在（4）计算 $[\\text{BrOF}_2]^+$ 孤电子对数时忘记减去 $+1$ 价正电荷（误算成 $(7+2)/2$），或把氧当作单键配体数错孤对电子；实际上 $\\text{O}$ 需 $2$ 个电子达八隅体，孤电子对数 $= \\frac{7 - 1 - 2 - 2\\times 1}{2} = 1$，加上 $3$ 个 $\\sigma$ 键共 $4$ 对价层电子，为 $\\text{sp}^3$ 杂化。"
+      },
+      "analysis": [
+        "（1）$\\text{As}$ 是第四周期第ⅤA 族元素（$33$ 号元素），基态原子的价电子排布式为 $4\\text{s}^24\\text{p}^3$。",
+        "（2）$\\text{Ar}$、$\\text{Kr}$、$\\text{Xe}$ 属于同主族（0 族）元素，从上到下电子层数增多，原子半径逐渐增大，原子核对外层电子的吸引能力逐渐减弱，失电子能力逐渐增强，因而更易与强氧化剂（如 $\\text{F}_2$）反应，活泼性依次增强。",
+        "（3）$\\text{KrF}_2$ 和 $\\text{XeF}_2$ 均为同构型分子晶体，分子间不存在氢键，相对分子质量越大则分子间范德华力越大、熔点越高。由于 $M(\\text{XeF}_2) > M(\\text{KrF}_2)$，故熔点 $\\text{KrF}_2 < \\text{XeF}_2$。",
+        "（4）$[\\text{BrOF}_2]^+$ 中中心原子 $\\text{Br}$ 与 $1$ 个 $\\text{O}$ 原子和 $2$ 个 $\\text{F}$ 原子形成 $3$ 个 $\\sigma$ 键；$\\text{Br}$ 的孤电子对数为 $\\frac{7 - 1 - 2 - 2\\times 1}{2} = 1$，价层电子对数为 $3 + 1 = 4$，故 $\\text{Br}$ 原子的杂化轨道类型为 $\\text{sp}^3$。",
+        "（5）由配图1晶胞可见，$[\\text{BrOF}_2]^+$ 与 $[\\text{AsF}_6]^-$ 处于晶胞内部及面心等位置，用特征中心原子统计晶胞中各单元个数：晶胞含 $[\\text{AsF}_6]^-$（八面体，以 $\\text{As}$ 计）和 $[\\text{BrOF}_2]^+$（以 $\\text{Br}$ 计）各 $2$ 个（均在晶胞体内或对称面心均摊得 $2$），而直线型 $\\text{KrF}_2$ 分子（以 $\\text{Kr}$ 计，体内 $2$ 个，前后左右 $4$ 个面心共 $4\\times\\frac{1}{2}=2$ 个）共计 $4$ 个，故加合物中 $x = \\frac{4}{2} = 2$。该晶体由 $[\\text{BrOF}_2]^+$ 阳离子与 $[\\text{AsF}_6]^-$ 阴离子构成（含离子键），且各离子与 $\\text{KrF}_2$ 分子内部不同非金属原子间均为极性共价键，不存在氢键和非极性共价键，选 bc。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "chemistry",
+      "origin": "sourced",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "福建",
+      "source": "2022年福建省普通高考化学第14题",
+      "chapter": "物质结构与性质",
+      "section": "晶胞共享、坐标与化学式计数"
+    },
+    {
+      "id": "GAOKAO-CHEM-2022-15",
+      "source_question": "15",
+      "type": "open",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "knowledge_id": "CHEM-ORGC-0032",
+      "secondary_ids": [
+        "CHEM-ORGC-0001",
+        "CHEM-ORGC-0008",
+        "CHEM-ORGC-0013",
+        "CHEM-ORGC-0017",
+        "CHEM-ORGC-0022",
+        "CHEM-ORGC-0005",
+        "CHEM-ORGC-0031"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "2022",
+        "福建高考",
+        "有机合成",
+        "Wittig反应",
+        "同分异构体",
+        "官能团保护"
+      ],
+      "stem": "3-氧代异紫杉二酮是从台湾杉中提取的具有抗痛活性的天然产物，最近科学家完成了该物质的全合成，其关键中间体（F）的合成路线如下（见配图1）：\n回答下列问题：\n（1）A 的含氧官能团有醛基和______。\n（2）B 的结构简式为______。\n（3）Ⅳ的反应类型为______；由 D 转化为 E 不能使用 $\\text{HBr}$ 的原因是______。\n（4）反应Ⅴ的化学方程式为______。\n（5）化合物 Y 是 A 的同分异构体，同时满足下述条件：\n①Y 的核磁共振氢谱有 $4$ 组峰，峰面积之比为 $3:3:2:2$。\n②Y 在稀硫酸条件下水解，其产物之一（分子式为 $\\text{C}_7\\text{H}_8\\text{O}_2$）遇 $\\text{FeCl}_3$ 溶液显紫色，则 Y 的结构简式为______。",
+      "options": [],
+      "answer": "（1）醚键（或醚基）\n（2）间二甲氧基苯丙烯醛（即 $3,5$-二甲氧基苯甲醛与乙醛羟醛缩合脱水产物，苯环 $3,5$-位各连一个 $-\\text{OCH}_3$，$1$-位连 $-\\text{CH=CHCHO}$）\n（3）取代反应；$\\text{HBr}$ 会与碳碳双键发生加成反应（或 $\\text{HBr}$ 会使醚键断裂/水解）\n（4）$\\text{E} + \\text{CH}_2\\text{=C(CH}_2\\text{Li)CH}_2\\text{OLi} \\to \\text{F} + \\text{LiBr}$（对应结构简式见合成路线）\n（5）对甲氧基苯甲酸乙酯或乙酸对甲氧基苯酯？经核验：水解产物 $\\text{C}_7\\text{H}_8\\text{O}_2$ 遇 $\\text{FeCl}_3$ 显紫色（含酚羟基），则酚为对甲氧基苯酚（$\\text{CH}_3\\text{OC}_6\\text{H}_4\\text{OH}$），另半部分为乙酸（$\\text{CH}_3\\text{COOH}$），故 Y 为乙酸对甲氧基苯酯（$p\\text{-CH}_3\\text{O}-\\text{C}_6\\text{H}_4-\\text{OOCCH}_3$）",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-2022-15-fig1.png",
+          "title": "原卷第15题配图1",
+          "caption": "3-氧代异紫杉二酮关键中间体 F 的有机合成路线图（A→B→C→D→E→F）及已知 Wittig 反应信息",
+          "source": "2022年福建省普通高考化学第15题；content/raw_papers/chemistry/2022-fujian-gaokao-chemistry/paper.pdf#page=8"
+        }
+      ],
+      "rubric": [
+        {
+          "point": "（1）答出“醚键”（或醚基）",
+          "score": 1
+        },
+        {
+          "point": "（2）正确推写 A 与乙醛羟醛缩合脱水生成的不饱和醛 B 的结构简式",
+          "score": 2
+        },
+        {
+          "point": "（3）答出“取代反应”（1分），答出 $\\text{HBr}$ 会与碳碳双键发生加成反应（或使醚键断裂）（2分）",
+          "score": 3
+        },
+        {
+          "point": "（4）正确写出 E 与有机锂试剂反应生成 F 和 $\\text{LiBr}$ 的化学方程式",
+          "score": 2
+        },
+        {
+          "point": "（5）结合水解产物 $\\text{C}_7\\text{H}_8\\text{O}_2$ 显紫色及对称峰面积比 $3:3:2:2$ 推出乙酸对甲氧基苯酯",
+          "score": 2
+        }
+      ],
+      "thinking": {
+        "breakthrough": "紧盯碳骨架与“已知反应”反推未知物 B：A（$\\text{C}_9\\text{H}_{10}\\text{O}_3$，苯环上 $3,5$-二甲氧基+$1$-醛基）与 $\\text{CH}_3\\text{CHO}$ 反应生成 $\\text{C}_{11}\\text{H}_{14}\\text{O}_3$（误：配图 B 标注 $\\text{C}_{11}\\text{H}_{12}\\text{O}_3$ 还是 $\\text{C}_{11}\\text{H}_{14}\\text{O}_3$？按已知 Wittig 反应 $\\text{C=O}$ 变双键，C 结构苯环侧链为 $-\\text{CH}_2-\\text{CH}_2-\\text{CH=C(CH}_3)\\text{COOC}_2\\text{H}_5$，故反应Ⅱ前 B 的侧链含 $-\\text{CH}_2-\\text{CH}_2-\\text{CHO}$ 才满足碳数与氢数 $\\text{C}_{11}\\text{H}_{14}\\text{O}_3$！即 A 先与乙醛羟醛缩合再加氢或一步还原得 $3-(3,5$-二甲氧基苯基)丙醛）。第（5）问先算 A 的分子式 $\\text{C}_9\\text{H}_{10}\\text{O}_3$，减去水解所得酚 $\\text{C}_7\\text{H}_8\\text{O}_2$ 并加上 $\\text{H}_2\\text{O}$，正好得到 $\\text{C}_2\\text{H}_4\\text{O}_2$（乙酸），结合 4 组峰 $3:3:2:2$ 瞬间锁定对位二取代苯环。",
+        "pitfall": "在（2）容易忽略 B 的分子式 $\\text{C}_{11}\\text{H}_{14}\\text{O}_3$ 与 C 侧链的 $-\\text{CH}_2\\text{CH}_2-$ 饱和结构，错误地把 B 写成含双键的 $-\\text{CH=CHCHO}$（其分子式为 $\\text{C}_{11}\\text{H}_{12}\\text{O}_3$，少 $2$ 个 H！）；在（5）未注意稀硫酸水解得到的酚分子式为 $\\text{C}_7\\text{H}_8\\text{O}_2$（含 $1$ 个甲氧基和 $1$ 个酚羟基），误拼成苯甲酸酯。"
+      },
+      "analysis": [
+        "（1）由配图1中 A 的结构简式可知，苯环上连有 $1$ 个 $-\\text{CHO}$（醛基）和 $2$ 个 $-\\text{OCH}_3$（醚键），故除醛基外还有醚键。",
+        "（2）A 的分子式为 $\\text{C}_9\\text{H}_{10}\\text{O}_3$，对比 C 的结构简式（苯环 $1$ 位连接 $-\\text{CH}_2-\\text{CH}_2-\\text{CH=C(CH}_3)\\text{COOC}_2\\text{H}_5$）和已知的 Wittig 反应（酮/醛羰基与磷叶立德偶联成碳碳双键），可知反应Ⅱ是将 B 的 $-\\text{CHO}$ 转化为 $-\\text{CH=C(CH}_3)\\text{COOC}_2\\text{H}_5$。核对 B 的分子式 $\\text{C}_{11}\\text{H}_{14}\\text{O}_3$，恰好比 C 去掉 $\\text{=C(CH}_3)\\text{COOC}_2\\text{H}_5$ 换回 $=\\text{O}$ 的结构吻合，故 B 为 $3-(3,5$-二甲氧基苯基)丙醛（即 $3,5$-二甲氧基苯环上连有 $-\\text{CH}_2\\text{CH}_2\\text{CHO}$）。",
+        "（3）反应Ⅳ中 D 分子末端的 $-\\text{CH}_2\\text{OH}$ 被溴原子取代生成 E（$-\\text{CH}_2\\text{Br}$），属于取代反应。由于 D 分子中还含有碳碳双键和醚键，若使用 $\\text{HBr}$ 作溴代试剂，$\\text{HBr}$ 会与碳碳双键发生加成反应（且浓 $\\text{HBr}$ 加热易使醚键断裂），故不能使用 $\\text{HBr}$。",
+        "（4）对比 E（含 $-\\text{CH}_2\\text{Br}$）与 F（含 $-\\text{CH}_2\\text{CH}_2\\text{C(=CH}_2)\\text{CH}_2\\text{OLi}$）的结构，反应Ⅴ为 E 中 $-\\text{CH}_2\\text{Br}$ 与有机锂试剂 $\\text{CH}_2\\text{=C(CH}_2\\text{Li)CH}_2\\text{OLi}$ 发生碳—碳偶联反应生成 F 和 $\\text{LiBr}$。",
+        "（5）A 的分子式为 $\\text{C}_9\\text{H}_{10}\\text{O}_3$（不饱和度为 $5$）。Y 在稀硫酸条件下水解，生成分子式为 $\\text{C}_7\\text{H}_8\\text{O}_2$ 且遇 $\\text{FeCl}_3$ 显紫色的芳香族化合物（含酚羟基），说明该产物为甲氧基苯酚（$-\\text{OCH}_3$ 与 $-\\text{OH}$ 连在苯环上）。根据酯水解原子守恒 $\\text{C}_9\\text{H}_{10}\\text{O}_3 + \\text{H}_2\\text{O} \\to \\text{C}_7\\text{H}_8\\text{O}_2 + \\text{C}_2\\text{H}_4\\text{O}_2$，另一水解产物为乙酸（$\\text{CH}_3\\text{COOH}$）。再结合 Y 的核磁共振氢谱只有 $4$ 组峰且面积比为 $3:3:2:2$，可知苯环上两个取代基（$-\\text{OCH}_3$ 与 $-\\text{OOCCH}_3$）必处于对位（苯环上两组各 $2\\text{H}$，两个甲基各 $3\\text{H}$），故 Y 为对甲氧基苯酚乙酸酯（结构简式为对位连接的 $\\text{CH}_3\\text{O}-\\text{C}_6\\text{H}_4-\\text{OOCCH}_3$）。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "subject": "chemistry",
+      "origin": "sourced",
+      "raw_paper_id": "2022-fujian-gaokao-chemistry",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "福建",
+      "source": "2022年福建省普通高考化学第15题",
+      "chapter": "有机化学基础",
+      "section": "有机综合推断与受限异构体枚举"
+    },
+    {
+      "id": "GAOKAO-CHEM-BJ-2022-01",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-beijing-gaokao-chemistry",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "source": "2022年北京市普通高考化学第1题",
+      "source_year": 2022,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "2022年3月神舟十三号航天员在中国空间站进行了“天宫课堂”授课活动。其中太空“冰雪实验”演示了过饱和醋酸钠溶液的结晶现象。下列说法不正确的是（　）",
+      "options": [
+        "醋酸钠是强电解质",
+        "醋酸钠晶体与冰都是离子晶体",
+        "常温下，醋酸钠溶液的 $\\mathrm{pH} > 7$",
+        "该溶液中加入少量醋酸钠固体可以促进醋酸钠晶体析出"
+      ],
+      "answer": "B",
+      "knowledge_id": "CHEM-BASE-0003",
+      "secondary_ids": [
+        "CHEM-STRC-0018",
+        "CHEM-PRIN-0026"
+      ],
+      "thinking": {
+        "breakthrough": "醋酸钠属于盐类强电解质（水溶液中完全电离、晶体含离子键），而冰（固态水）仅由水分子通过氢键与范德华力构成分子晶体。",
+        "pitfall": "仅记住“醋酸是弱酸”就误把醋酸钠也归为弱电解质，或忽略冰是典型的分子晶体。"
+      },
+      "analysis": [
+        "电解质强弱与水解：醋酸钠（$\\mathrm{CH_3COONa}$）在水溶液中完全电离，属于强电解质，A 正确；因 $\\mathrm{CH_3COO^-}$ 发生水解（$\\mathrm{CH_3COO^- + H_2O \\rightleftharpoons CH_3COOH + OH^-}$），常温下醋酸钠溶液呈碱性、$\\mathrm{pH} > 7$，C 正确；向过饱和溶液中加入晶种（少量醋酸钠固体）会打破亚稳态并诱发晶体迅速析出，D 正确。",
+        "晶体类型辨析：醋酸钠晶体由钠离子和醋酸根离子构成属于离子晶体，但冰是由水分子构成、分子间靠氢键结合的分子晶体，不是离子晶体，B 错误。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": true,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "强电解质",
+        "晶体类型",
+        "盐类水解"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "基本概念与计量",
+      "section": "电解质、强弱与导电性"
+    },
+    {
+      "id": "GAOKAO-CHEM-BJ-2022-04",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-beijing-gaokao-chemistry",
+      "source_question": "4",
+      "source_kind": "gaokao",
+      "source": "2022年北京市普通高考化学第4题",
+      "source_year": 2022,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "下列方程式与所给事实不相符的是（　）",
+      "options": [
+        "加热 $\\mathrm{NaHCO_3}$ 固体，产生无色气体：$2\\mathrm{NaHCO_3} \\xlongequal{\\triangle} \\mathrm{Na_2CO_3 + H_2O + CO_2\\uparrow}$",
+        "过量铁粉与稀硝酸反应，产生无色气体：$\\mathrm{Fe + NO_3^- + 4H^+ = Fe^{3+} + NO\\uparrow + 2H_2O}$",
+        "苯酚钠溶液中通入 $\\mathrm{CO_2}$，出现白色浑浊：$\\mathrm{C_6H_5ONa + CO_2 + H_2O \\rightarrow C_6H_5OH + NaHCO_3}$",
+        "乙醇、乙酸和浓硫酸混合加热，产生有香味的油状液体：$\\mathrm{CH_3CH_2OH + CH_3COOH} \\xrightleftharpoons[\\triangle]{\\text{浓硫酸}} \\mathrm{CH_3COOCH_2CH_3 + H_2O}$"
+      ],
+      "answer": "B",
+      "knowledge_id": "CHEM-ELEM-0011",
+      "secondary_ids": [
+        "CHEM-ELEM-0003",
+        "CHEM-ELEM-0024",
+        "CHEM-ORGC-0020"
+      ],
+      "thinking": {
+        "breakthrough": "注意反应物相对过量对铁离子最终价态的决定作用：过量 Fe 会把初步生成的 Fe3+ 还原为 Fe2+，终态离子为 Fe2+ 而非 Fe3+。",
+        "pitfall": "直接套用铁与足量稀硝酸反应的离子方程式，遗漏了“过量铁粉”将产物由 +3 价还原至 +2 价的关键条件。"
+      },
+      "analysis": [
+        "选项 A 核验：$\\mathrm{NaHCO_3}$ 受热易分解生成 $\\mathrm{Na_2CO_3}$、$\\mathrm{H_2O}$ 和 $\\mathrm{CO_2}$，方程式正确（涉及 $\\mathrm{NaHCO_3}$ 向 $\\mathrm{Na_2CO_3}$ 的转化）；选项 C、D 核验：碳酸酸性强于苯酚而强于 $\\mathrm{HCO_3^-}$，反应生成苯酚和碳酸氢钠；酯化反应可逆并注明条件，均正确。",
+        "铁系过量终态分析：过量铁粉与稀硝酸反应时，生成物中的 $\\mathrm{Fe^{3+}}$ 继续被过量铁单质还原（$\\mathrm{Fe + 2Fe^{3+} = 3Fe^{2+}}$），总反应的离子方程式应为 $3\\mathrm{Fe + 2NO_3^- + 8H^+ = 3Fe^{2+} + 2NO\\uparrow + 4H_2O}$，选项 B 写成 $\\mathrm{Fe^{3+}}$ 与“过量铁粉”条件不符。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": true,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "铁系终态",
+        "碳酸氢钠分解",
+        "离子方程式"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "元素及其化合物",
+      "section": "铁系混合物的终态与定量"
+    },
+    {
+      "id": "GAOKAO-CHEM-HN-2022-01",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-hunan-gaokao-chemistry",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "source": "2022年湖南省普通高考化学第1题",
+      "source_year": 2022,
+      "region": "湖南",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "化学促进了科技进步和社会发展。下列叙述中没有涉及化学变化的是（　）",
+      "options": [
+        "《神农本草经》中记载的“石胆能化铁为铜”",
+        "利用“侯氏联合制碱法”制备纯碱",
+        "科学家成功将 $\\mathrm{CO_2}$ 转化为淀粉或葡萄糖",
+        "北京冬奥会场馆使用 $\\mathrm{CO_2}$ 跨临界直冷制冰"
+      ],
+      "answer": "D",
+      "knowledge_id": "CHEM-FLOW-0010",
+      "secondary_ids": [
+        "CHEM-BASE-0001",
+        "CHEM-ELEM-0003"
+      ],
+      "thinking": {
+        "breakthrough": "分辨物理相变与产生新物质的化学反应：“石胆化铁为铜”为铁置换硫酸铜，侯氏制碱法涉及氨碳盐水反应与碳酸氢钠分解，CO2 合成淀粉是碳骨架重构；而跨临界 CO2 制冷仅依赖压温相变吸热。",
+        "pitfall": "看到 CO2 跨临界变化就误以为其转化成了新分子，而未识别制冷剂循环仅为物理状态改变。"
+      },
+      "analysis": [
+        "A~C 化学反应判断：“石胆能化铁为铜”指 $\\mathrm{Fe}$ 从 $\\mathrm{CuSO_4}$ 溶液中置换出 $\\mathrm{Cu}$；“侯氏联合制碱法”以 $\\mathrm{NaCl}$、$\\mathrm{NH_3}$、$\\mathrm{CO_2}$ 和 $\\mathrm{H_2O}$ 反应析出 $\\mathrm{NaHCO_3}$ 后煅烧得纯碱 $\\mathrm{Na_2CO_3}$；以 $\\mathrm{CO_2}$ 人工合成淀粉或葡萄糖均生成了全新物质，三者均为化学变化。",
+        "物理变化识别：$\\mathrm{CO_2}$ 跨临界直冷制冰是利用超临界二氧化碳通过节流降压吸热汽化使水结冰，全过程未生成新物质，仅属于物理变化，D 符合题意。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [
+        "侯氏制碱法",
+        "化学变化与物理变化",
+        "物质转化"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "化工流程与综合应用",
+      "section": "纯碱制备、碳酸氢钠析出与循环"
+    },
+    {
+      "id": "GAOKAO-CHEM-BJ-2022-03",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-beijing-gaokao-chemistry",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "source": "2022年北京高考化学第3题",
+      "source_year": 2022,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "$_{38}\\mathrm{Sr}$（锶）的$^{87}\\mathrm{Sr}$、$^{86}\\mathrm{Sr}$稳定同位素在同一地域土壤中$^{87}\\mathrm{Sr}/^{86}\\mathrm{Sr}$值不变。土壤生物中$^{87}\\mathrm{Sr}/^{86}\\mathrm{Sr}$值与土壤中$^{87}\\mathrm{Sr}/^{86}\\mathrm{Sr}$值有效相关。测定土壤生物中$^{87}\\mathrm{Sr}/^{86}\\mathrm{Sr}$值可进行产地溯源。下列说法不正确的是（　）",
+      "options": [
+        "$\\mathrm{Sr}$位于元素周期表中第六周期、第$\\mathrm{IIA}$族",
+        "可用质谱法区分$^{87}\\mathrm{Sr}$和$^{86}\\mathrm{Sr}$",
+        "$^{87}\\mathrm{Sr}$和$^{86}\\mathrm{Sr}$含有的中子数分别为$49$和$48$",
+        "同一地域产出的同种土壤生物中$^{87}\\mathrm{Sr}/^{86}\\mathrm{Sr}$值相同"
+      ],
+      "answer": "A",
+      "knowledge_id": "CHEM-STRC-0002",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "对照 $0$ 族元素原子序数（$2, 10, 18, 36, 54, 86$）迅速定位 $38$ 号元素 $\\mathrm{Sr}$ 的周期与族：比第 $4$ 周期 $0$ 族 $\\mathrm{Kr}(36)$ 多 $2$ 个电子，处于第五周期第 $\\mathrm{IIA}$ 族。",
+        "pitfall": "背错稀有气体序数（把 $36$ 误记在第五周期结尾）导致周期数偏大一周期。"
+      },
+      "analysis": [
+        "第 $4$ 周期末 $0$ 族元素 $\\mathrm{Kr}$ 的原子序数为 $36$，因此 $38$ 号元素 $\\mathrm{Sr}$ 位于第五周期第 $\\mathrm{IIA}$ 族，而非第六周期，A 错误。",
+        "质谱法可精确测定粒子的质荷比，因 $^{87}\\mathrm{Sr}$ 与 $^{86}\\mathrm{Sr}$ 相对原子质量不同，可用质谱法区分，B 正确；中子数 $= \\text{质量数} - \\text{质子数}$，分别得 $87 - 38 = 49$ 和 $86 - 38 = 48$，C 正确；同一地域土壤的同位素比值恒定且与土壤生物有效相关，同种土壤生物中该比值相同，D 正确。故选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "元素周期表位置",
+        "同位素与中子数",
+        "质谱法"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "物质结构与性质",
+      "section": "相对原子质量与同位素丰度"
+    },
+    {
+      "id": "GAOKAO-CHEM-BJ-2022-08",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-beijing-gaokao-chemistry",
+      "source_question": "8",
+      "source_kind": "gaokao",
+      "source": "2022年北京高考化学第8题",
+      "source_year": 2022,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "我国科学家提出的聚集诱导发光机制已成为研究热点之一。一种具有聚集诱导发光性能的物质，其分子结构如图所示。下列说法不正确的是（　）",
+      "options": [
+        "分子中$\\mathrm{N}$原子有$\\mathrm{sp}^2$、$\\mathrm{sp}^3$两种杂化方式",
+        "分子中含有手性碳原子",
+        "该物质既有酸性又有碱性",
+        "该物质可发生取代反应、加成反应"
+      ],
+      "answer": "B",
+      "knowledge_id": "CHEM-ORGC-0002",
+      "secondary_ids": [
+        "CHEM-STRC-0008"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-BJ-2022-08-fig1.png",
+          "title": "聚集诱导发光有机物分子结构式图",
+          "caption": "含羧基、氯原子、亚胺双键(-N=CH-)与二乙氨基的有机分子",
+          "source": "2022年北京高考化学第8题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "检查成键杂化与手性碳条件：亚胺基团 $-\\mathrm{N=CH}-$ 中氮原子价层电子对为 $3$（$2$ 个 $\\sigma$ 键+$1$ 对孤电子）呈 $\\mathrm{sp}^2$ 杂化，右侧二乙氨基 $-\\mathrm{N(CH_2CH_3)_2}$ 中氮原子形成 $3$ 个单键+ $1$ 对孤电子呈 $\\mathrm{sp}^3$ 杂化；判断手性碳则逐个检查所有饱和碳是否连有四个互不相同的基团。",
+        "pitfall": "看到分子整体较大就误以为一定有手性碳；实际苯环和双键碳均不是饱和四配位碳，而右侧两个乙基的 $-\\mathrm{CH_2}-$ 与 $-\\mathrm{CH_3}$ 均连有至少两个相同氢原子。"
+      },
+      "analysis": [
+        "分子中亚胺结构 $-\\mathrm{N=CH}-$ 上的 $\\mathrm{N}$ 形成 $1$ 个 $\\mathrm{N-C}$ 单键、$1$ 个 $\\mathrm{N=C}$ 双键且有 $1$ 对孤电子，杂化方式为 $\\mathrm{sp}^2$；右侧二乙氨基中 $\\mathrm{N}$ 形成 $3$ 个单键且有 $1$ 对孤电子，为 $\\mathrm{sp}^3$ 杂化，A 正确。",
+        "手性碳原子必须同时连接 $4$ 个互不相同的原子或原子团。该分子中除两个苯环及双键、羧基上的不饱和 $\\mathrm{sp}^2$ 碳外，仅右端含有两个 $-\\mathrm{CH_2CH_3}$ 乙基上的饱和碳（$-\\mathrm{CH_2}-$ 连有 $2$ 个 $\\mathrm{H}$，$-\\mathrm{CH_3}$ 连有 $3$ 个 $\\mathrm{H}$），没有任何碳连有四个不同基团，故不含手性碳原子，B 错误。",
+        "分子中含有羧基（$-\\mathrm{COOH}$）显酸性，含有氨基氮显碱性，因此既有酸性又有碱性，C 正确；含羧基、氯原子及烷基可发生取代反应，含苯环及 $\\mathrm{C=N}$ 双键可发生加成反应，D 正确。故选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "碳氮原子杂化",
+        "手性碳判断",
+        "官能团性质"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "有机化学基础",
+      "section": "有机命名与主链编号"
+    },
+    {
+      "id": "GAOKAO-CHEM-HN-2022-05",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2022-hunan-gaokao-chemistry",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2022年湖南高考化学第5题",
+      "source_year": 2022,
+      "region": "湖南",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "科学家合成了一种新的共价化合物（结构如图所示），$\\mathrm{X}$、$\\mathrm{Y}$、$\\mathrm{Z}$、$\\mathrm{W}$为原子序数依次增大的短周期元素，$\\mathrm{W}$的原子序数等于$\\mathrm{X}$与$\\mathrm{Y}$的原子序数之和。下列说法错误的是（　）",
+      "options": [
+        "原子半径：$\\mathrm{X} > \\mathrm{Y} > \\mathrm{Z}$",
+        "非金属性：$\\mathrm{Y} > \\mathrm{X} > \\mathrm{W}$",
+        "$\\mathrm{Z}$的单质具有较强的还原性",
+        "原子序数为$82$的元素与$\\mathrm{W}$位于同一主族"
+      ],
+      "answer": "C",
+      "knowledge_id": "CHEM-STRC-0002",
+      "secondary_ids": [
+        "CHEM-STRC-0005"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-HN-2022-05-fig1.png",
+          "title": "X、Y、Z、W构成的共价化合物结构式图",
+          "caption": "桥连元素Y成2键、中心元素W成4键及端基-X2Z5",
+          "source": "2022年湖南高考化学第5题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先按共价成键数和原子序数关系推断元素：$W$ 形成 $4$ 根共价单键且原子序数最大应在第 $\\mathrm{IVA}$ 族（$\\mathrm{Si}$，序数 $14$）；$Y$ 形成 $2$ 个单键（$\\mathrm{O}$，序数 $8$），满足 $W = X + Y \\Rightarrow X = 6\\,(\\mathrm{C})$；再结合端基 $-\\mathrm{X_2Z_5}$ 整体显一价推断 $Z$ 为 $\\mathrm{F}$（$-\\mathrm{C_2F_5}$）。",
+        "pitfall": "误把短周期中形成单键的 $Z$ 当成碱金属，而忘了在共价化合物 $-\\mathrm{C_2Z_5}$ 中满足 $X < Y < Z < W$ 的 $Z=9\\,(\\mathrm{F})$ 单质 $\\mathrm{F_2}$ 具有极强的氧化性而非还原性；同时可算出 $82 = 2 + 8 + 8 + 18 + 18 + 28$? 核对第六周期 $\\mathrm{0}$ 族 $\\mathrm{Rn}$ 为 $86$ 号，$82$ 号恰为第 $\\mathrm{IVA}$ 族的 $\\mathrm{Pb}$。"
+      },
+      "analysis": [
+        "由结构简式知 $\\mathrm{W}$ 形成 $4$ 个单键、$\\mathrm{Y}$ 形成 $2$ 个单键，且 $Z(\\text{原子序数}) \\text{满足 } X < Y < Z < W$、$W = X + Y$。结合 $-\\mathrm{X_2Z_5}$ 整体为一价基团，得 $\\mathrm{X}$ 为 $\\mathrm{C}$($6$)、$\\mathrm{Y}$ 为 $\\mathrm{O}$($8$)、$\\mathrm{Z}$ 为 $\\mathrm{F}$($9$)、$\\mathrm{W}$ 为 $\\mathrm{Si}$($14$)。",
+        "同周期从左到右原子半径递减，故原子半径 $\\mathrm{C} > \\mathrm{O} > \\mathrm{F}$，A 正确；非金属性 $\\mathrm{O} > \\mathrm{C} > \\mathrm{Si}$，B 正确；$86$ 号元素 $\\mathrm{Rn}$ 为第六周期 $0$ 族，故 $82$ 号元素 $\\mathrm{Pb}$ 位于第六周期第 $\\mathrm{IVA}$ 族，与 $\\mathrm{W}$($\\mathrm{Si}$) 同主族，D 正确。",
+        "$\\mathrm{Z}$ 为 $\\mathrm{F}$，其单质 $\\mathrm{F_2}$ 是非金属性最强的单质，具有极强的氧化性而非还原性，C 错误。故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": true,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "元素周期表位置推断",
+        "主族序数与原子序数",
+        "元素周期律"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "物质结构与性质",
+      "section": "相对原子质量与同位素丰度"
+    },
+    {
+      "id": "GAOKAO-CHEM-HN-2022-15",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2022-hunan-gaokao-chemistry",
+      "source_question": "15",
+      "source_kind": "gaokao",
+      "source": "2022年湖南高考化学第15题",
+      "source_year": 2022,
+      "region": "湖南",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "某实验小组以$\\mathrm{BaS}$溶液为原料制备$\\mathrm{BaCl_2\\cdot 2H_2O}$，并用重量法测定产品中$\\mathrm{BaCl_2\\cdot 2H_2O}$的含量。设计了如下实验方案：\n可选用试剂：$\\mathrm{NaCl}$晶体、$\\mathrm{BaS}$溶液、浓$\\mathrm{H_2SO_4}$、稀$\\mathrm{H_2SO_4}$、$\\mathrm{CuSO_4}$溶液、蒸馏水\n步骤1．$\\mathrm{BaCl_2\\cdot 2H_2O}$的制备\n按如图所示装置进行实验，得到$\\mathrm{BaCl_2}$溶液，经一系列步骤获得$\\mathrm{BaCl_2\\cdot 2H_2O}$产品。\n步骤2．产品中$\\mathrm{BaCl_2\\cdot 2H_2O}$的含量测定\n①称取产品$0.5000\\,\\mathrm{g}$，用$100\\,\\mathrm{mL}$水溶解，酸化，加热至近沸；\n②在不断搅拌下，向①所得溶液逐滴加入热的$0.100\\,\\mathrm{mol\\cdot L^{-1}\\,H_2SO_4}$溶液；\n③沉淀完全后，$60^\\circ\\mathrm{C}$水浴$40$分钟，经过滤、洗涤、烘干等步骤，称量白色固体，质量为$0.4660\\,\\mathrm{g}$。\n回答下列问题：\n（1）Ⅰ是制取______气体的装置，在试剂$a$过量并微热时，发生主要反应的化学方程式为______；\n（2）Ⅱ中$b$仪器的作用是______；Ⅲ中的试剂应选用______；\n（3）在沉淀过程中，某同学在加入一定量热的$\\mathrm{H_2SO_4}$溶液后，认为沉淀已经完全，判断沉淀已完全的方法是______；\n（4）沉淀过程中需加入过量的$\\mathrm{H_2SO_4}$溶液，原因是______；\n（5）在过滤操作中，下列仪器不需要用到的是______（填名称）；\n（6）产品中$\\mathrm{BaCl_2\\cdot 2H_2O}$的质量分数为______（保留三位有效数字）。",
+      "options": [],
+      "answer": "（1）① $\\mathrm{HCl}$；② $\\mathrm{H_2SO_4(浓)+NaCl \\xlongequal{\\triangle} NaHSO_4+HCl\\uparrow}$\n（2）① 防止倒吸；② $\\mathrm{CuSO_4}$溶液\n（3）静置，取上层清液于一洁净试管中，继续滴加硫酸溶液，无白色沉淀生成，则已沉淀完全\n（4）使钡离子沉淀完全\n（5）锥形瓶\n（6）$97.6\\%$",
+      "knowledge_id": "CHEM-EXPT-0014",
+      "secondary_ids": [
+        "CHEM-EXPT-0020"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-HN-2022-15-fig1.png",
+          "title": "HCl制备BaCl2并吸收H2S尾气实验装置图",
+          "caption": "装置I制HCl、装置II反应与防倒吸球形干燥管b、装置III尾气吸收",
+          "source": "2022年湖南高考化学第15题原卷图（一）"
+        },
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-HN-2022-15-fig2.png",
+          "title": "第（5）问过滤操作备选仪器图",
+          "caption": "普通漏斗、锥形瓶、玻璃棒、烧杯示意图",
+          "source": "2022年湖南高考化学第15题原卷图（二）"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "围绕重量法全流程（制备转化 $\\to$ 沉钡检验 $\\to$ 过滤分离 $\\to$ 烘干恒重称量计算）展开：注意由 $\\mathrm{BaSO_4}$ 质量（$0.4660\\,\\mathrm{g}/233 = 0.00200\\,\\mathrm{mol}$）通过钡元素守恒折算 $\\mathrm{BaCl_2\\cdot 2H_2O}$（$M=244\\,\\mathrm{g/mol}$）质量与纯度。",
+        "pitfall": "在重量法计算时容易错用无水 $\\mathrm{BaCl_2}$ 的摩尔质量（$208$）而不是结晶水合物 $\\mathrm{BaCl_2\\cdot 2H_2O}$（$244$）；同时注意浓硫酸过量微热制备 $\\mathrm{HCl}$ 的主产物为 $\\mathrm{NaHSO_4}$。"
+      },
+      "analysis": [
+        "（1）用 $\\mathrm{NaCl}$ 晶体与浓 $\\mathrm{H_2SO_4}$ 在微热且试剂过量条件下制取 $\\mathrm{HCl}$ 气体，主要产物为 $\\mathrm{NaHSO_4}$：$\\mathrm{H_2SO_4(\\text{浓})+NaCl \\xlongequal{\\triangle} NaHSO_4+HCl\\uparrow}$。",
+        "（2）$\n\\mathrm{HCl}$ 极易溶于水，球形装置 $b$ 起防止倒吸的安全缓冲作用；$\\mathrm{HCl}$ 与 $\\mathrm{BaS}$ 反应逸出的尾气为有毒气体 $\\mathrm{H_2S}$，用所给试剂中的 $\\mathrm{CuSO_4}$ 溶液即可反应生成难溶的 $\\mathrm{CuS}$ 吸收尾气。",
+        "（3）（4）重量法测定时加入过量 $\\mathrm{H_2SO_4}$ 可促使 $\\mathrm{Ba^{2+}}$ 完全转化为 $\\mathrm{BaSO_4}$ 沉淀；检验沉淀是否完全的操作为静置后取上层清液继续滴加稀硫酸，若不再产生白色浑浊即已完全沉淀。",
+        "（5）常压过滤需要漏斗、玻璃棒、烧杯（及铁架台），不需要使用锥形瓶。",
+        "（6）所得白色沉淀 $\\mathrm{BaSO_4}$ 质量为 $0.4660\\,\\mathrm{g}$，其物质的量 $n(\\mathrm{BaSO_4}) = \\frac{0.4660}{233} = 0.00200\\,\\mathrm{mol}$。根据钡元素守恒，$n(\\mathrm{BaCl_2\\cdot 2H_2O}) = 0.00200\\,\\mathrm{mol}$，对应质量 $m = 0.00200\\times 244 = 0.4880\\,\\mathrm{g}$，质量分数为 $\\frac{0.4880}{0.5000}\\times 100\\% = 97.6\\%$。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [
+        "重量法测定含量",
+        "沉淀完全检验",
+        "防倒吸与尾气处理"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "chapter": "化学实验",
+      "section": "沉淀重量法、恒重与纯度"
+    },
+    {
+      "id": "GAOKAO-CHEM-HI-2022-17",
+      "source_question": "17",
+      "type": "open",
+      "knowledge_id": "CHEM-BASE-0010",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "stem": "磷酸氢二铵 [(NH₄)₂HPO₄] 常用于干粉灭火剂。某研究小组用磷酸吸收氨气制备 (NH₄)₂HPO₄，装置如图所示（夹持和搅拌装置已省略）。\n回答问题：\n（1）实验室用 NH₄Cl(s) 和 Ca(OH)₂(s) 制备氨气的化学方程式为________。\n（2）现有浓 H₃PO₄ 质量分数为 85%，密度为 1.7 g·mL⁻¹。若实验需 100 mL 1.7 mol·L⁻¹ 的 H₃PO₄ 溶液，则需浓 H₃PO₄ ________ mL（保留一位小数）。\n（3）装置中活塞 K₂ 的作用为________。实验过程中，当出现________现象时，应及时关闭 K₁，打开 K₂。\n（4）当溶液 pH 为 8.0~9.0 时，停止通 NH₃，即可制得 (NH₄)₂HPO₄ 溶液。若继续通入 NH₃，当 pH > 10.0 时，溶液中 OH⁻、________和________（填离子符号）浓度明显增加。\n（5）若本实验不选用 pH 传感器，还可选用________作指示剂，当溶液颜色由________变为________时，停止通 NH₃。",
+      "answer": "（1）2NH₄Cl + Ca(OH)₂ =(△)= CaCl₂ + 2NH₃↑ + 2H₂O\n（2）11.5\n（3）平衡气压，防止倒吸；倒吸（或导管内液面上升）\n（4）NH₄⁺；PO₄³⁻\n（5）酚酞；无色；浅红色（或粉红色）",
+      "answer_source": "ai_solved",
+      "rubric": [
+        {
+          "point": "第（1）问化学方程式配平、加热条件与气体符号齐全",
+          "score": 2
+        },
+        {
+          "point": "第（2）问正确套用 c = 1000ρw/M 与稀释守恒算得 11.5 mL",
+          "score": 3
+        },
+        {
+          "point": "第（3）问正确答出 K₂ 防倒吸/平衡气压作用及倒吸现象",
+          "score": 2
+        },
+        {
+          "point": "第（4）问正确填出 NH₄⁺ 与 PO₄³⁻",
+          "score": 2
+        },
+        {
+          "point": "第（5）问正确选出酚酞指示剂及无色变浅红色终点现象",
+          "score": 3
+        }
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/GAOKAO-CHEM-HI-2022-17-fig1.png",
+          "title": "磷酸吸收氨气制备磷酸氢二铵实验装置图",
+          "caption": "2022年海南卷化学第17题用磷酸吸收氨气制备 (NH₄)₂HPO₄ 的实验装置示意图",
+          "source": "2022年海南高考化学第17题原卷配图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "浓溶液配稀溶液的关键是两步闭环：先用 c = 1000ρw/M 将质量分数与密度换算为物质的量浓度，再用 c_浓V_浓 = c_稀V_稀 求浓溶液体积；终点控制紧扣 pH 8.0~9.0 对应酚酞变色区间，过量通氨则把 HPO₄²⁻ 进一步转化为 PO₄³⁻ 并生成更多 NH₄⁺。",
+        "pitfall": "算浓 H₃PO₄ 浓度时把密度单位 g·mL⁻¹ 漏乘 1000 或把质量分数 85% 误写成 85 直接代入，或把 H₃PO₄ 摩尔质量 98 g·mol⁻¹ 错算为 97。"
+      },
+      "analysis": [
+        "步骤1（实验室制氨方程式）：氯化铵固体与熟石灰固体共热生成氯化钙、氨气和水，方程式为 2NH₄Cl + Ca(OH)₂ =(△)= CaCl₂ + 2NH₃↑ + 2H₂O。",
+        "步骤2（质量分数、密度与浓度换算）：H₃PO₄ 的摩尔质量 M = 3×1 + 31 + 4×16 = 98 g·mol⁻¹。浓 H₃PO₄ 物质的量浓度 c_浓 = 1000ρw / M = (1000 × 1.7 × 0.85) / 98 = 1445/98 mol·L⁻¹。依据稀释前后溶质物质的量守恒 c_浓V_浓 = c_稀V_稀，得 V_浓 = (1.7 × 100) / (1445/98) = (170 × 98) / 1445 = 196 / 17 ≈ 11.5 mL。",
+        "步骤3（防倒吸控制与过量通氨产物）：NH₃ 极易溶于水，装置中 K₂ 连通大气起到平衡气压、防止倒吸的作用，一旦观察到导管内液面上升（倒吸现象），应立即关闭 K₁、打开 K₂。当 pH > 10.0 继续通入 NH₃ 时，NH₃·H₂O 与 HPO₄²⁻ 反应生成 NH₄⁺、PO₄³⁻ 与 H₂O，故 OH⁻、NH₄⁺ 和 PO₄³⁻ 浓度明显增大。",
+        "步骤4（酸碱指示剂选择）：目标产物对应溶液 pH 为 8.0~9.0，与酚酞的变色范围（8.2~10.0）匹配，故选用酚酞作指示剂，当溶液由无色变为浅红色时停止通入 NH₃。"
+      ],
+      "raw_paper_id": "2022-hainan-gaokao-chemistry",
+      "subject": "chemistry",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "海南",
+      "source": "2022年海南省普通高考化学第17题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "基本概念与计量",
+      "section": "质量分数、密度与浓度换算"
+    }
+  ]
+}

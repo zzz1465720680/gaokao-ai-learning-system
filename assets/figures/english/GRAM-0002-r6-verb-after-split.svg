@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 426" width="760" height="426" role="img" aria-label="英语句子成分动词后三路分流与介词短语定位速判图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-amber { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.2; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .hdr-amber-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-hi { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .title-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .ex-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .ex-em { fill: #245f52; font-weight: 700; }
+      .ex-amber { fill: #9c6514; font-weight: 700; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.2px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="426" rx="10"/>
+
+  <!-- 区块一：动词后空格三路分流 -->
+  <rect class="panel" x="18" y="14" width="724" height="178" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="390" height="26" rx="13"/>
+  <text class="hdr-txt" x="227" y="37">一、动词后面的空格：先看“说明谁”，三路一步分清</text>
+
+  <rect class="box-hi" x="32" y="60" width="224" height="118" rx="8"/>
+  <text class="title-amber" x="144" y="80">路 1：系动词后 → 表语</text>
+  <text class="sub-mid" x="144" y="102">动词能换 is（remains / looks /</text>
+  <text class="sub-mid" x="144" y="120">smells / tastes / feels）</text>
+  <text class="ex-txt" x="144" y="144">The bridge <tspan class="ex-amber">remains steady</tspan>.</text>
+  <text class="title-c" x="144" y="164">填形容词（去 -ness）</text>
+
+  <rect class="box-w" x="268" y="60" width="224" height="118" rx="8"/>
+  <text class="title-c" x="380" y="80">路 2：实义动词后 → 状语</text>
+  <text class="sub-mid" x="380" y="102">回答“怎样做 / 在哪做”</text>
+  <text class="sub-mid" x="380" y="120">（walk / check / practice）</text>
+  <text class="ex-txt" x="380" y="144">Visitors <tspan class="ex-em">walk slowly</tspan>.</text>
+  <text class="title-c" x="380" y="164">填副词（加 -ly）</text>
+
+  <rect class="box-w" x="504" y="60" width="224" height="118" rx="8"/>
+  <text class="title-c" x="616" y="80">路 3：keep+宾语+___ → 宾补</text>
+  <text class="sub-mid" x="616" y="102">宾语与空格间插 is/are 成立</text>
+  <text class="sub-mid" x="616" y="120">（keep / make / leave / find）</text>
+  <text class="ex-txt" x="616" y="144"><tspan class="ex-em">keeps</tspan> the paths <tspan class="ex-amber">tidy</tspan>.</text>
+  <text class="title-c" x="616" y="164">填形容词（去 -ness）</text>
+
+  <!-- 区块二：介词短语的唯一两种归宿 -->
+  <rect class="panel" x="18" y="204" width="724" height="154" rx="10"/>
+  <rect class="hdr-amber" x="32" y="214" width="440" height="26" rx="13"/>
+  <text class="hdr-amber-txt" x="252" y="227">二、介词短语铁律：永不当主语、永不当宾语（只有两种归宿）</text>
+
+  <rect class="box-w" x="32" y="252" width="340" height="92" rx="8"/>
+  <text class="title-c" x="202" y="272">归宿 A：紧贴名词后 → 后置定语</text>
+  <text class="ex-txt" x="202" y="298">The bridge <tspan class="ex-em">"across the north river"</tspan></text>
+  <text class="sub-mid" x="202" y="324">回答“哪一座桥？” → 限定名词，叫定语</text>
+
+  <rect class="box-w" x="388" y="252" width="340" height="92" rx="8"/>
+  <text class="title-c" x="558" y="272">归宿 B：跟在动作后 → 地点/时间状语</text>
+  <text class="ex-txt" x="558" y="298">Our team practiced <tspan class="ex-amber">"across the north river"</tspan>.</text>
+  <text class="sub-mid" x="558" y="324">回答“在哪里训练？” → 修饰动作，绝不是宾语</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="368" width="724" height="46" rx="8"/>
+  <text class="foot-txt" x="34" y="391"><tspan class="foot-em">变形速记：</tspan>表语和宾补用形容词（-ness 摘掉，i+ness 变 y）；修饰实义动作作状语用副词（形容词加 -ly）。</text>
+</svg>

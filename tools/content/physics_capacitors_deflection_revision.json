@@ -1,0 +1,1776 @@
+{
+  "version": "physics-capacitors-deflection-four-20261006-v1",
+  "knowledge_ids": [
+    "PHY-EM-0010",
+    "PHY-EM-0012",
+    "PHY-EM-0013",
+    "PHY-EM-0014"
+  ],
+  "guides": {
+    "PHY-EM-0010": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0010",
+      "title": "电容定义与平行板电容器",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-capacitors-deflection-four-20261006-v1",
+      "hook": "电容表示电容器储存电荷的能力，在几何结构和介质一定的线性模型中由器件本身决定，等于所带电荷量与两极板电势差之比。",
+      "reading_goal": "固定结构、线性介质，平行板中央区忽略边缘；Q与U在电容大小公式中均取非负大小。",
+      "prerequisites": [
+        "PHY-EM-0007"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/lesson.json",
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "cap",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+          "locator": "8.1，式8.1、8.3，Parallel-Plate Capacitor与式8.3后段",
+          "supports": [
+            "电容定义、单板Q、平行板几何及固定结构属性"
+          ],
+          "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "一个器件，两种描述",
+          "body": "电容$C$描述给定结构和介质的储电比例；$Q$和$U$描述某次充电状态。固定线性器件满足$Q=CU$，状态沿同一直线变化，直线斜率才是电容。"
+        },
+        {
+          "title": "Q只数一个极板",
+          "body": "两板分别带$+Q$、$-Q$，电容公式中的Q取其中一板电荷量的绝对值。整体净电荷可以为零，但两板间仍有电场和能量；既不把Q取零，也不取两板绝对值之和2Q。"
+        },
+        {
+          "title": "定义不等于单向因果",
+          "body": "$C=Q/U$并不是“多充一些电就增大电容”。同一结构中Q增大时U同步增大，比例保持；只有结构、介质或线性适用条件改变，才重新判断C。"
+        },
+        {
+          "title": "未充电仍有电容",
+          "body": "零电压时Q=0，不能在单个原点用0/0计算C。可从邻近非零充电状态的比值或Q-U直线的斜率确定C；没有已存电荷不等于没有储电能力。"
+        },
+        {
+          "title": "平行板公式的几何",
+          "body": "面积S是相对极板的有效重叠面积，d是法向板距。在均匀线性介质填满且边缘可忽略时，$C=\\varepsilon_0\\varepsilon_r S/d$；板的长边不是面积，斜穿板间的距离不是d。"
+        },
+        {
+          "title": "倍率必须逐项相乘",
+          "body": "比较相同模型的两状态，$C_2/C_1=(\\varepsilon_{r2}/\\varepsilon_{r1})(S_2/S_1)(d_1/d_2)$。面积和板距同时改变时，两种效应可能抵消，不能只挑一个趋势。"
+        },
+        {
+          "title": "单位从定义检查",
+          "body": "$1\\,\\mathrm F=1\\,\\mathrm{C/V}$，$1\\,\\mu\\mathrm F=10^{-6}\\,\\mathrm F$。因此微法乘伏得到微库仑。若给边长加倍且相似放大，面积倍率是四，不是二。"
+        },
+        {
+          "title": "模型边界不是零件额定值",
+          "body": "固定C的线性模型没有给出允许的最大工作电压。击穿、非线性或边缘显著时要换模型；不能从C=Q/U推出电压可以任意增大。"
+        }
+      ],
+      "scope": [
+        "固定结构、线性介质，平行板中央区忽略边缘；Q与U在电容大小公式中均取非负大小。",
+        "保留完整原题与原解；讲解优先，练习自愿，不把看过答案当作独立掌握。"
+      ],
+      "recap": [
+        "线性固定结构中Q=CU，Q、U是状态，C是比例系数。",
+        "平行板比较先看重叠面积、法向板距及介质，再算倍率。"
+      ],
+      "pitfalls": [
+        "把两板电荷相加为零后断言C=0。",
+        "把定义式当成增加Q必然增加C的因果规律。",
+        "混淆面积倍率与边长倍率。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电容定义与平行板电容器",
+          "problem": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+          "question_preview": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+          "answer": "$Q=CU=5\\times10^{-6}\\times20=100\\,\\mu\\mathrm C$。几何和介质不变时电容仍为$5\\,\\mu\\mathrm F$，电压减半使电荷量减半为$50\\,\\mu\\mathrm C$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：电容器几何和介质在调压前后不变，按线性器件处理。\n求单个极板电荷大小；两板电荷符号相反。\n读出$C=5\\,\\mu\\mathrm F$、$U_1=20\\,\\mathrm V$，先区分C是属性而U是状态。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "用单板电荷大小列$Q_1=CU_1$，不使用整体净电荷。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "换单位$C=5\\times10^{-6}\\,\\mathrm F$，电容单位乘伏给库仑。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "代入$Q_1=5\\times10^{-6}\\times20=1.0\\times10^{-4}\\,\\mathrm C$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "化成$100\\,\\mu\\mathrm C$；两板分别为正负100微库仑，不是每板50。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "电压减半为$U_2=10\\,\\mathrm V$，但结构和介质未变，所以$C_2=C_1$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "再算$Q_2=5\\times10^{-6}\\times10=50\\,\\mu\\mathrm C$；Q-U图中状态移到同一直线的中点。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "回代$100/20=50/10=5\\,\\mu\\mathrm F$，状态改变而比例不变。\n核对：两板代数和为零但每板大小非零。\nQ与U同时减半，C不变。\n作者结论：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。"
+            }
+          ],
+          "transfer": "先固定器件条件，再谈状态；从原点以外的比值判断电容。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0010-mother",
+              "knowledge_id": "PHY-EM-0010",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。",
+              "snapshot": {
+                "id": "PHY-EM-0010-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0010",
+                "type": "open",
+                "prompt": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+                "context": "",
+                "answer": "$Q=CU=5\\times10^{-6}\\times20=100\\,\\mu\\mathrm C$。几何和介质不变时电容仍为$5\\,\\mu\\mathrm F$，电压减半使电荷量减半为$50\\,\\mu\\mathrm C$。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0010-practice",
+              "knowledge_id": "PHY-EM-0010",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。"
+            },
+            {
+              "question_id": "PHY-EM-0010-check",
+              "knowledge_id": "PHY-EM-0010",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。\npartial-answer：由非零状态比值确定C，提示未充电仍可有C。\n/examples/0/transfer：先固定器件条件，再谈状态；从原点以外的比值判断电容。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：Q-U直线的斜率是C Q / μC U / V 20 10 100 50 Q = CU 【stage-conclusion-1】例1 · 结论：状态变，电容不变 初态 Q = 100 μC 调压后 Q = 50 μC C = 5 μF，仍为同一直线的斜率 Q只取单板大小，不取两板之和",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em10-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 电容定义与平行板电容器",
+          "problem": "【原创训练题】平行板重叠面积加倍、板距也加倍，介质不变，电容变为几倍？",
+          "question_preview": "【原创训练题】平行板重叠面积加倍、板距也加倍，介质不变，电容变为几倍？",
+          "answer": "【答案与解析；作答后显示】$C\\propto S/d$，二者倍率抵消，电容不变。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：重叠面积变为2S，板距变为2d，均匀介质不变。\n变化前后仍满足忽略边缘的平行板模型。\n将初态写为$C_1=\\varepsilon_0\\varepsilon_r S/d$。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "将题给“面积加倍”直接写为$S_2=2S$，没有将它误读为边长加倍。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "板距加倍给$d_2=2d$，介电常数保持。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "末态$C_2=\\varepsilon_0\\varepsilon_r(2S)/(2d)$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "取比值$C_2/C_1=2/2=1$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "面积增大提高电容，距离增大降低电容，本题倍率恰好抵消。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "原题未指定电源连接和电荷历史；这里只回答电容，不凭空报出末电荷或电压。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "检查两状态仍须板距相对横向尺度足够小；几何示意不能替代这一近似条件。\n核对：固定d只增S应增C；固定S只增d应减C，两趋势一致。\n结果是无量纲倍率。\n作者结论：电容变为原来的1倍，即不变。"
+            }
+          ],
+          "transfer": "多参数变化用末态/初态，逐项写比值最不易漏掉分母。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0010/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0010-practice",
+              "knowledge_id": "PHY-EM-0010",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：电容变为原来的1倍，即不变。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：两个倍率相除 S 2S 面积增大×2；距离增大使C×1/2 【stage-conclusion-2】例2 · 结论：电容倍率1 C₂/C₁ = (2S/S) × (d/2d) = 1 电容不变 未给电路边界，不推断末Q、U",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em10-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+      "author_provenance": {
+        "head": "b7ad31b5f7bdcc9bc76708e3b16c9d193e08921d",
+        "task": "physics-capacitors-deflection-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0010-practice",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：比较相同模型的两状态，$C_2/C_1=(\\varepsilon_{r2}/\\varepsilon_{r1})(S_2/S_1)(d_1/d_2)$。面积和板距同时改变时，两种效应可能抵消，不能只挑一个趋势。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/1：平行板比较先看重叠面积、法向板距及介质，再算倍率。"
+        },
+        {
+          "question_id": "PHY-EM-0010-check",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：零电压时Q=0，不能在单个原点用0/0计算C。可从邻近非零充电状态的比值或Q-U直线的斜率确定C；没有已存电荷不等于没有储电能力。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：线性固定结构中Q=CU，Q、U是状态，C是比例系数。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-practice",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给介质、结构与电容关系，为接源介质题提供第一步。\n/concepts/4/body：面积S是相对极板的有效重叠面积，d是法向板距。在均匀线性介质填满且边缘可忽略时，$C=\\varepsilon_0\\varepsilon_r S/d$；板的长边不是面积，斜穿板间的距离不是d。\npartial-answer：提供电容结构变化入口，没有代入介质倍率。\n/recap/1：平行板比较先看重叠面积、法向板距及介质，再算倍率。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0010-mother",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/2/body：$C=Q/U$并不是“多充一些电就增大电容”。同一结构中Q增大时U同步增大，比例保持；只有结构、介质或线性适用条件改变，才重新判断C。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：线性固定结构中Q=CU，Q、U是状态，C是比例系数。",
+          "snapshot": {
+            "id": "PHY-EM-0010-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0010",
+            "type": "open",
+            "prompt": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+            "context": "",
+            "answer": "$Q=CU=5\\times10^{-6}\\times20=100\\,\\mu\\mathrm C$。几何和介质不变时电容仍为$5\\,\\mu\\mathrm F$，电压减半使电荷量减半为$50\\,\\mu\\mathrm C$。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0010-practice",
+        "PHY-EM-0010-check",
+        "PHY-EM-0011-practice"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0010-practice",
+          "PHY-EM-0010-check",
+          "PHY-EM-0024-practice"
+        ],
+        [
+          "PHY-EM-0010-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0010-practice",
+            "knowledge_id": "PHY-EM-0010",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。"
+          },
+          {
+            "question_id": "PHY-EM-0010-check",
+            "knowledge_id": "PHY-EM-0010",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。\npartial-answer：由非零状态比值确定C，提示未充电仍可有C。\n/examples/0/transfer：先固定器件条件，再谈状态；从原点以外的比值判断电容。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0010-practice",
+            "knowledge_id": "PHY-EM-0010",
+            "scope": "core-answer",
+            "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：电容变为原来的1倍，即不变。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0010-practice",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：比较相同模型的两状态，$C_2/C_1=(\\varepsilon_{r2}/\\varepsilon_{r1})(S_2/S_1)(d_1/d_2)$。面积和板距同时改变时，两种效应可能抵消，不能只挑一个趋势。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/1：平行板比较先看重叠面积、法向板距及介质，再算倍率。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。\ncore-answer：该原例完整八步解答与结论。\n/examples/1/answer：电容变为原来的1倍，即不变。"
+        },
+        {
+          "question_id": "PHY-EM-0010-check",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：零电压时Q=0，不能在单个原点用0/0计算C。可从邻近非零充电状态的比值或Q-U直线的斜率确定C；没有已存电荷不等于没有储电能力。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：线性固定结构中Q=CU，Q、U是状态，C是比例系数。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。\npartial-answer：由非零状态比值确定C，提示未充电仍可有C。\n/examples/0/transfer：先固定器件条件，再谈状态；从原点以外的比值判断电容。"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0024-practice",
+            "knowledge_id": "PHY-EM-0024",
+            "scope": "partial-answer",
+            "detail": "partial-answer：展示固定C改变U得到Q变化，数值不同，不给9 μC答案。\n/examples/0/steps/6：再算$Q_2=5\\times10^{-6}\\times10=50\\,\\mu\\mathrm C$；Q-U图中状态移到同一直线的中点。"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-practice",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给介质、结构与电容关系，为接源介质题提供第一步。\n/concepts/4/body：面积S是相对极板的有效重叠面积，d是法向板距。在均匀线性介质填满且边缘可忽略时，$C=\\varepsilon_0\\varepsilon_r S/d$；板的长边不是面积，斜穿板间的距离不是d。\npartial-answer：提供电容结构变化入口，没有代入介质倍率。\n/recap/1：平行板比较先看重叠面积、法向板距及介质，再算倍率。"
+        },
+        {
+          "question_id": "PHY-EM-0024-practice",
+          "knowledge_id": "PHY-EM-0024",
+          "scope": "partial-answer",
+          "detail": "partial-answer：展示固定C改变U得到Q变化，数值不同，不给9 μC答案。\n/examples/0/steps/6：再算$Q_2=5\\times10^{-6}\\times10=50\\,\\mu\\mathrm C$；Q-U图中状态移到同一直线的中点。"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0010-mother",
+          "knowledge_id": "PHY-EM-0010",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/2/body：$C=Q/U$并不是“多充一些电就增大电容”。同一结构中Q增大时U同步增大，比例保持；只有结构、介质或线性适用条件改变，才重新判断C。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：线性固定结构中Q=CU，Q、U是状态，C是比例系数。\ncore-answer：该原例完整八步解答与结论。\n/examples/0/answer：初态单板电荷大小100 μC；电压减半后C仍为5 μF，单板电荷大小50 μC。",
+          "snapshot": {
+            "id": "PHY-EM-0010-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0010",
+            "type": "open",
+            "prompt": "【原创母题】电容器电容$5\\,\\mu\\mathrm F$，两极板电压$20\\,\\mathrm V$，求一极板电荷量大小。若电压减半，电容怎样变化？",
+            "context": "",
+            "answer": "$Q=CU=5\\times10^{-6}\\times20=100\\,\\mu\\mathrm C$。几何和介质不变时电容仍为$5\\,\\mu\\mathrm F$，电压减半使电荷量减半为$50\\,\\mu\\mathrm C$。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0010-practice",
+        "PHY-EM-0010-check",
+        "PHY-EM-0011-practice",
+        "PHY-EM-0024-practice"
+      ]
+    },
+    "PHY-EM-0012": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0012",
+      "title": "电容储能、外界做功与充电能量",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-capacitors-deflection-four-20261006-v1",
+      "hook": "电容器把能量储存在电场中，理想线性电容的储能可用电压、电荷和电容的不同等价形式表示。结构变化时还可能与电源及机械装置交换能量。",
+      "reading_goal": "固定线性电容经电阻由理想恒压源从零充至终态；忽略其他能量通道。",
+      "prerequisites": [
+        "PHY-EM-0010",
+        "PHY-EM-0011",
+        "PHY-MECH-0039"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/lesson.json",
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "energy",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor",
+          "locator": "8.3，式8.10及由充电功积分求储能段落",
+          "supports": [
+            "储能三个等价式与Uc随电荷变化；源功和热按本题边界另行推导"
+          ],
+          "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "储能是终态量",
+          "body": "线性电容电场能$E_C=CU^2/2=Q^2/(2C)=QU/2$。三式由Q=CU互换，但比较变化时应选含不变量的一式；C不变时U加倍，储能四倍。"
+        },
+        {
+          "title": "一半从哪里来",
+          "body": "充电过程中电容电压由0逐步升到U，在Q横轴、Uc纵轴上沿直线Uc=q/C。每小份电荷需要的储能增量是Uc乘电荷增量，总和为三角形面积QU/2；不是所有电荷都在末态电压下存入。"
+        },
+        {
+          "title": "电源工作电压不同",
+          "body": "理想恒压源在整段充电中始终以U提供能量，累计输送电荷Q，所以电源功为UQ。Q-U图的矩形源功大于三角形储能，不能把两者都写成QU/2。"
+        },
+        {
+          "title": "热量由差额核对",
+          "body": "固定C从零经电阻充至U，无机械变化且无其他损失时，$Q_{\\rm heat}=W_{\\rm source}-\\Delta E_C=CU^2/2$。这里热量符号带下标，避免与电荷Q混同。"
+        },
+        {
+          "title": "一半结论的限定",
+          "body": "源恒压、初始电容电压为零、最终充足、固定C且唯有电阻耗散，才得到源功的一半存储、一半成热。非零初电压、缓慢调压、振荡回收或机械移动须重新算能量流。"
+        },
+        {
+          "title": "孤立减C为什么增能",
+          "body": "孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。"
+        },
+        {
+          "title": "系统边界写在式子旁",
+          "body": "以电容为储能对象，可写$\\Delta E_C=W_{\\rm source}+W_{\\rm ext}-Q_{\\rm heat}$，外界机械功取对系统输入为正。恒压变C时也有电荷迁移，不能只算ΔEc就得机械功。"
+        },
+        {
+          "title": "单位与能量守恒一起验",
+          "body": "法拉乘伏平方得到焦耳，库仑乘伏也为焦耳。两种电压U需分清：充电过程电容Uc变化，而电源U恒定；只有最终二者相等。"
+        }
+      ],
+      "scope": [
+        "固定线性电容经电阻由理想恒压源从零充至终态；忽略其他能量通道。",
+        "结构变化另列机械功与电源功，不把零电阻极限当作本题电路；练习自愿。"
+      ],
+      "recap": [
+        "储能是QU/2，恒压源输送同一Q的功是UQ。",
+        "先划系统与不变量，再列源功、机械功、储能差和热。"
+      ],
+      "pitfalls": [
+        "把电源功UQ直接当电容储能。",
+        "看到“一半成热”便推广到任意充电方式。",
+        "恒压结构改变时漏掉电源功。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电容储能、外界做功与充电能量",
+          "problem": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+          "question_preview": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+          "answer": "储能$E_C=\\frac12\\times10^{-5}\\times12^2=7.2\\times10^{-4}\\,\\mathrm J$。最终$Q=CU=1.2\\times10^{-4}\\,\\mathrm C$，电源功$UQ=1.44\\times10^{-3}\\,\\mathrm J$。差额$7.2\\times10^{-4}\\,\\mathrm J$转为电阻热，假设无其他能量通道。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：固定C=10 μF，初电压0，理想12 V恒压源，经非零电阻充至终态。\n无机械形变、其他储能或辐射通道，热归电阻。\n先列终态：$U_C=12\\,\\mathrm V$，$C=10^{-5}\\,\\mathrm F$，初始电场能为零。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "终态电荷$Q=CU=10^{-5}\\times12=1.2\\times10^{-4}\\,\\mathrm C$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "储能$E_C=CU^2/2=10^{-5}\\times144/2=7.2\\times10^{-4}\\,\\mathrm J$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "电源在12 V下转移全部Q，$W_{\\rm source}=UQ=12\\times1.2\\times10^{-4}=1.44\\times10^{-3}\\,\\mathrm J$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "固定几何无机械功，用$W_{\\rm source}=\\Delta E_C+Q_{\\rm heat}$列总账。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "热量$Q_{\\rm heat}=1.44\\times10^{-3}-0.72\\times10^{-3}=7.2\\times10^{-4}\\,\\mathrm J$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "能量流中源输入1.44 mJ，分成储能0.72 mJ与热0.72 mJ，箭头宽度按2:1:1表示。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "未给电阻值也可算总热；电阻会影响充电快慢，不改变本理想完整充电的总能量差。\n核对：0.72+0.72=1.44 mJ，能量闭合。\nQU/2与CU²/2同得0.72 mJ。\n作者结论：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。"
+            }
+          ],
+          "transfer": "充电过程分清电源恒压和电容变压；先算两个能量再求差。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0012-mother",
+              "knowledge_id": "PHY-EM-0012",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。",
+              "snapshot": {
+                "id": "PHY-EM-0012-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0012",
+                "type": "open",
+                "prompt": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+                "context": "",
+                "answer": "储能$E_C=\\frac12\\times10^{-5}\\times12^2=7.2\\times10^{-4}\\,\\mathrm J$。最终$Q=CU=1.2\\times10^{-4}\\,\\mathrm C$，电源功$UQ=1.44\\times10^{-3}\\,\\mathrm J$。差额$7.2\\times10^{-4}\\,\\mathrm J$转为电阻热，假设无其他能量通道。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0012-practice",
+              "knowledge_id": "PHY-EM-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。"
+            },
+            {
+              "question_id": "PHY-EM-0012-check",
+              "knowledge_id": "PHY-EM-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：三角形储能与矩形源功 U / V 12 Q / μC 120 源：恒12 V 电容：q/C 【stage-conclusion-1】例1 · 结论：能量流守恒 源输入 1.44 mJ 储能0.72 mJ 热0.72 mJ 仅限本题固定C、恒压、从零经电阻充足",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em12-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 电容储能、外界做功与充电能量",
+          "problem": "【原创训练题】孤立电容器电容减半、电荷不变，储能变为几倍？",
+          "question_preview": "【原创训练题】孤立电容器电容减半、电荷不变，储能变为几倍？",
+          "answer": "【答案与解析；作答后显示】由$E_C=Q^2/(2C)$，储能变为$2$倍。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：孤立绝缘，单板自由电荷Q不变。\n电容由C变为C/2，比较同一线性模型的初末电场能；未给具体变化过程。\n锁定$Q_2=Q_1=Q$，不能同时再锁定U。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "选择$E_{C1}=Q^2/(2C)$，只含已锁定的Q与变化的C。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "将末电容代入$E_{C2}=Q^2/[2(C/2)]$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "化简$E_{C2}=Q^2/C=2E_{C1}$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "用U=Q/C检查电压变两倍。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "再用$CU^2/2$复核倍率为$(1/2)\\times2^2=2$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "储能增加量为初始储能；若具体实现为无耗散缓慢拉板，这部分由外界正机械功提供。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "原题未给变化方式，不能无条件把所有过程的机械功都等同于储能差；有耗散还须补能量项。\n核对：C减半且Q固定，U不能不变。\n两种等价储能式得到相同比值2。\n作者结论：储能变为原来的2倍。"
+            }
+          ],
+          "transfer": "选含不变量的能量式；数值倍率与能量来源分别回答。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0012/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0012-practice",
+              "knowledge_id": "PHY-EM-0012",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：储能变为原来的2倍。"
+            },
+            {
+              "question_id": "PHY-EM-0012-check",
+              "knowledge_id": "PHY-EM-0012",
+              "scope": "partial-answer",
+              "detail": "partial-answer：强调耗散和具体过程，恒压时还需源功。\n/examples/1/steps/7：原题未给变化方式，不能无条件把所有过程的机械功都等同于储能差；有耗散还须补能量项。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：选含Q不变量的一式 E₁ = Q²/(2C) E₂ = Q²/[2(C/2)] E₂/E₁ = 2 【stage-conclusion-2】例2 · 结论：储能变两倍 0 初态 E₀ 1 末态 2E₀ 2 纵轴：E / E₀；零点相同",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em12-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+      "author_provenance": {
+        "head": "b7ad31b5f7bdcc9bc76708e3b16c9d193e08921d",
+        "task": "physics-capacitors-deflection-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0012-practice",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。"
+        },
+        {
+          "question_id": "PHY-EM-0012-check",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/6/body：以电容为储能对象，可写$\\Delta E_C=W_{\\rm source}+W_{\\rm ext}-Q_{\\rm heat}$，外界机械功取对系统输入为正。恒压变C时也有电荷迁移，不能只算ΔEc就得机械功。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。\ncore-answer：完整列出源功、机械功、储能差和热，否定只靠储能差。\n/recap/1：先划系统与不变量，再列源功、机械功、储能差和热。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-check",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "partial-answer",
+          "detail": "partial-answer：孤立定Q而结构改变，提示电压可变。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。"
+        },
+        {
+          "question_id": "PHY-SYN-0006-check",
+          "knowledge_id": "PHY-SYN-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：明确孤立拉板可由外界机械功增加储能。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。"
+        },
+        {
+          "question_id": "PHY-MECH-0039-practice",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "partial-answer：能量差用于耗散的记账框架，未给30 J和22 J计算。\n/concepts/6/body：以电容为储能对象，可写$\\Delta E_C=W_{\\rm source}+W_{\\rm ext}-Q_{\\rm heat}$，外界机械功取对系统输入为正。恒压变C时也有电荷迁移，不能只算ΔEc就得机械功。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0012-mother",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：固定C从零经电阻充至U，无机械变化且无其他损失时，$Q_{\\rm heat}=W_{\\rm source}-\\Delta E_C=CU^2/2$。这里热量符号带下标，避免与电荷Q混同。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。",
+          "snapshot": {
+            "id": "PHY-EM-0012-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0012",
+            "type": "open",
+            "prompt": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+            "context": "",
+            "answer": "储能$E_C=\\frac12\\times10^{-5}\\times12^2=7.2\\times10^{-4}\\,\\mathrm J$。最终$Q=CU=1.2\\times10^{-4}\\,\\mathrm C$，电源功$UQ=1.44\\times10^{-3}\\,\\mathrm J$。差额$7.2\\times10^{-4}\\,\\mathrm J$转为电阻热，假设无其他能量通道。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0012-practice",
+        "PHY-EM-0012-check",
+        "PHY-EM-0011-check",
+        "PHY-SYN-0006-check",
+        "PHY-MECH-0039-practice"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0012-practice",
+          "PHY-EM-0012-check"
+        ],
+        [
+          "PHY-EM-0012-practice",
+          "PHY-EM-0012-check",
+          "PHY-EM-0011-check",
+          "PHY-SYN-0006-check"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0012-practice",
+            "knowledge_id": "PHY-EM-0012",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。"
+          },
+          {
+            "question_id": "PHY-EM-0012-check",
+            "knowledge_id": "PHY-EM-0012",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0012-practice",
+            "knowledge_id": "PHY-EM-0012",
+            "scope": "core-answer",
+            "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：储能变为原来的2倍。"
+          },
+          {
+            "question_id": "PHY-EM-0012-check",
+            "knowledge_id": "PHY-EM-0012",
+            "scope": "partial-answer",
+            "detail": "partial-answer：强调耗散和具体过程，恒压时还需源功。\n/examples/1/steps/7：原题未给变化方式，不能无条件把所有过程的机械功都等同于储能差；有耗散还须补能量项。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0012-practice",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。\ncore-answer：该原例完整八步解答与结论。\n/examples/1/answer：储能变为原来的2倍。"
+        },
+        {
+          "question_id": "PHY-EM-0012-check",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/6/body：以电容为储能对象，可写$\\Delta E_C=W_{\\rm source}+W_{\\rm ext}-Q_{\\rm heat}$，外界机械功取对系统输入为正。恒压变C时也有电荷迁移，不能只算ΔEc就得机械功。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。\ncore-answer：完整列出源功、机械功、储能差和热，否定只靠储能差。\n/recap/1：先划系统与不变量，再列源功、机械功、储能差和热。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。\npartial-answer：强调耗散和具体过程，恒压时还需源功。\n/examples/1/steps/7：原题未给变化方式，不能无条件把所有过程的机械功都等同于储能差；有耗散还须补能量项。"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-EM-0011-check",
+            "knowledge_id": "PHY-EM-0011",
+            "scope": "core-answer",
+            "detail": "core-answer：固定Q减C时电压加倍，直接否定断源电压永远不变。\n/examples/1/steps/4：用U=Q/C检查电压变两倍。"
+          },
+          {
+            "question_id": "PHY-SYN-0006-check",
+            "knowledge_id": "PHY-SYN-0006",
+            "scope": "core-answer",
+            "detail": "partial-answer：说明新增场能的外界机械来源，未独立重建该综合题电路。\n/examples/1/steps/6：储能增加量为初始储能；若具体实现为无耗散缓慢拉板，这部分由外界正机械功提供。\ncore-answer：与本区steps/6合并，给出电压两倍及新增场能的外界机械来源。\n/examples/1/steps/4：用U=Q/C检查电压变两倍。\ncore-answer：与本区steps/4合并，完整覆盖断源拉板的电压与能量两问。\n/examples/1/steps/6：储能增加量为初始储能；若具体实现为无耗散缓慢拉板，这部分由外界正机械功提供。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-check",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "core-answer",
+          "detail": "partial-answer：孤立定Q而结构改变，提示电压可变。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。\ncore-answer：固定Q减C时电压加倍，直接否定断源电压永远不变。\n/examples/1/steps/4：用U=Q/C检查电压变两倍。"
+        },
+        {
+          "question_id": "PHY-SYN-0006-check",
+          "knowledge_id": "PHY-SYN-0006",
+          "scope": "core-answer",
+          "detail": "partial-answer：明确孤立拉板可由外界机械功增加储能。\n/concepts/5/body：孤立绝缘时Q固定，用$E_C=Q^2/(2C)$。减小C提高储能；如缓慢拉开相吸极板，外界需要做正功，能量不是由“断开的电源”凭空提供。\npartial-answer：说明新增场能的外界机械来源，未独立重建该综合题电路。\n/examples/1/steps/6：储能增加量为初始储能；若具体实现为无耗散缓慢拉板，这部分由外界正机械功提供。\ncore-answer：与本区steps/6合并，给出电压两倍及新增场能的外界机械来源。\n/examples/1/steps/4：用U=Q/C检查电压变两倍。\ncore-answer：与本区steps/4合并，完整覆盖断源拉板的电压与能量两问。\n/examples/1/steps/6：储能增加量为初始储能；若具体实现为无耗散缓慢拉板，这部分由外界正机械功提供。"
+        },
+        {
+          "question_id": "PHY-MECH-0039-practice",
+          "knowledge_id": "PHY-MECH-0039",
+          "scope": "partial-answer",
+          "detail": "partial-answer：能量差用于耗散的记账框架，未给30 J和22 J计算。\n/concepts/6/body：以电容为储能对象，可写$\\Delta E_C=W_{\\rm source}+W_{\\rm ext}-Q_{\\rm heat}$，外界机械功取对系统输入为正。恒压变C时也有电荷迁移，不能只算ΔEc就得机械功。"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0012-mother",
+          "knowledge_id": "PHY-EM-0012",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：固定C从零经电阻充至U，无机械变化且无其他损失时，$Q_{\\rm heat}=W_{\\rm source}-\\Delta E_C=CU^2/2$。这里热量符号带下标，避免与电荷Q混同。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：储能是QU/2，恒压源输送同一Q的功是UQ。\ncore-answer：该原例完整八步解答与结论。\n/examples/0/answer：储能7.2×10⁻⁴ J，电源功1.44×10⁻³ J，电阻热7.2×10⁻⁴ J。",
+          "snapshot": {
+            "id": "PHY-EM-0012-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0012",
+            "type": "open",
+            "prompt": "【原创母题】$10\\,\\mu\\mathrm F$电容通过电阻由理想$12\\,\\mathrm V$电源从零电压充满，求最终储能、电源做功和电阻热量。",
+            "context": "",
+            "answer": "储能$E_C=\\frac12\\times10^{-5}\\times12^2=7.2\\times10^{-4}\\,\\mathrm J$。最终$Q=CU=1.2\\times10^{-4}\\,\\mathrm C$，电源功$UQ=1.44\\times10^{-3}\\,\\mathrm J$。差额$7.2\\times10^{-4}\\,\\mathrm J$转为电阻热，假设无其他能量通道。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0012-practice",
+        "PHY-EM-0012-check",
+        "PHY-EM-0011-check",
+        "PHY-SYN-0006-check",
+        "PHY-MECH-0039-practice"
+      ]
+    },
+    "PHY-EM-0013": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0013",
+      "title": "带电粒子的电场加速与能量换算",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-capacitors-deflection-four-20261006-v1",
+      "hook": "电场加速把电势能转为动能，初末速率可由电场功与动能变化确定；不要求加速区域是匀强场，但加速度的具体过程可能不同。",
+      "reading_goal": "仅静电力做功，初速按题给为零；比较采用非相对论动能。",
+      "prerequisites": [
+        "PHY-EM-0006",
+        "PHY-MECH-0034"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/lesson.json",
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，Electric Potential Difference与The Electron-Volt",
+          "supports": [
+            "电势能差、带符号功、电子伏定义"
+          ],
+          "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "先看带符号功",
+          "body": "静电功$W=qU_{AB}=q(\\varphi_A-\\varphi_B)$。只有W>0才增加动能；电子q<0要沿电势升高方向获得正功，不能把负电荷机械套进正的qU。"
+        },
+        {
+          "title": "有效加速电压",
+          "body": "“从静止经U有效加速”把U作为使电场做正功的电压大小，因此末动能$E_k=|q|U$。这不是改掉电荷符号，而是已经用运动方向处理了符号。"
+        },
+        {
+          "title": "初动能不能失踪",
+          "body": "一般情形$mv^2/2-mv_0^2/2=qU_{AB}$。只有题给静止才能令初项为零；正功只说明动能增加，不自动说明末动能恰等于这份功。"
+        },
+        {
+          "title": "能量比和速率比两回事",
+          "body": "从静止时$E_k=|q|U$，同电压同电荷给相同动能。速率还要由$v=\\sqrt{2E_k/m}$求；质量更大，达到同样动能所需的速率更小。"
+        },
+        {
+          "title": "荷质比决定速率尺度",
+          "body": "$v=\\sqrt{2|q|U/m}$。相同U并不保证相同v；局部加速度还要看E及q/m，相同总电压也不保证相同加速时间。"
+        },
+        {
+          "title": "电子伏只表示能量",
+          "body": "$1\\,\\mathrm{eV}=e\\times1\\,\\mathrm V\\approx1.602\\times10^{-19}\\,\\mathrm J$。一个电子经历有效1 V获得1 eV；电荷为2e的粒子经过相同U时得到两倍能量。"
+        },
+        {
+          "title": "非匀强场也能用端点",
+          "body": "静电力为保守力，若其他功可忽略，端点电势差就能确定动能变化，即使中间场强不恒定。但轨迹、时间和瞬时加速度需要更多空间信息。"
+        },
+        {
+          "title": "经典速度要检查",
+          "body": "用mv²/2要求速率远小于光速，或能量远低于静能mc²。高能电子不能无条件套经典速率公式；本课的电场功和电子伏换算不依赖把运动认成匀加速。"
+        }
+      ],
+      "scope": [
+        "仅静电力做功，初速按题给为零；比较采用非相对论动能。",
+        "有效加速电压U取正大小，带下标U_AB仍取起点减终点；不额外假定场匀强。"
+      ],
+      "recap": [
+        "先用带符号功，静止有效加速才化为Ek=|q|U。",
+        "动能看电荷与电压；速率还看质量，时间另需场的过程。"
+      ],
+      "pitfalls": [
+        "相同电压就断言不同粒子同速。",
+        "把末动能和动能增量混同。",
+        "电子电荷负却不处理U_AB符号。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 带电粒子的电场加速与能量换算",
+          "problem": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+          "question_preview": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+          "answer": "两者电场功都为$eU$，因此末动能比为$1:1$。由$v=\\sqrt{2eU/m}$，速率比为$2:1$。相同动能不意味着相同速率。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：两粒子均+e，质量m与4m，初速零，经同一正的有效加速电压。\n只有电场力做功，采用经典动能，电场可以不均匀。\n分别记质量$m_1=m$、$m_2=4m$，电荷$q_1=q_2=e$。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "两粒子都被有效加速，电场功同为$eU>0$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "初动能为零，得$E_{k1}=eU$、$E_{k2}=eU$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "所以动能比$E_{k1}:E_{k2}=1:1$，质量未出现在这一步。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "速度由$v_1=\\sqrt{2eU/m}$、$v_2=\\sqrt{2eU/(4m)}$分别求。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "将第二式的4开方，$v_2=v_1/2$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "故速率比$v_1:v_2=2:1$，不能照搬动能比。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "回代第二粒子的动能$\\tfrac12(4m)(v_1/2)^2=\\tfrac12mv_1^2$，确实相等。\n核对：质量四倍、速率一半，mv²保持不变。\n两个粒子都为+e，不能误按质量比例给电场功。\n作者结论：动能比1:1，速率比2:1。"
+            }
+          ],
+          "transfer": "先比较电场功得到能量，再用动能定义比较速度。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0013-mother",
+              "knowledge_id": "PHY-EM-0013",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/0/answer：动能比1:1，速率比2:1。",
+              "snapshot": {
+                "id": "PHY-EM-0013-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0013",
+                "type": "open",
+                "prompt": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+                "context": "",
+                "answer": "两者电场功都为$eU$，因此末动能比为$1:1$。由$v=\\sqrt{2eU/m}$，速率比为$2:1$。相同动能不意味着相同速率。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0013-practice",
+              "knowledge_id": "PHY-EM-0013",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。"
+            },
+            {
+              "question_id": "PHY-EM-0013-check",
+              "knowledge_id": "PHY-EM-0013",
+              "scope": "core-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。\ncore-answer：明确能量法可用于非匀强电场且需其他功忽略。\n/examples/0/assumptions/1：只有电场力做功，采用经典动能，电场可以不均匀。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：电场输入相同能量 0 粒子1：m 1 粒子2：4m 1 每个粒子获得eU；纵轴Ek/(eU) 【stage-conclusion-1】例1 · 结论：能量同，速率不同 Ek₁ : Ek₂ = 1 : 1 v₁ v₂ v₁:v₂=2:1",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em13-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 带电粒子的电场加速与能量换算",
+          "problem": "【原创训练题】电子从静止经$100\\,\\mathrm V$有效加速电压，获得多少电子伏动能？",
+          "question_preview": "【原创训练题】电子从静止经$100\\,\\mathrm V$有效加速电压，获得多少电子伏动能？",
+          "answer": "【答案与解析；作答后显示】获得$100\\,\\mathrm{eV}$，约$1.60\\times10^{-17}\\,\\mathrm J$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：电子从静止经历100 V有效加速，只有电场力做功。\nU为大小；电子终点电势比起点高100 V，所以U_AB=-100 V。\n电子电荷$q=-e$，有效加速意味着末电势高于初电势。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "带符号电压$U_{AB}=-100\\,\\mathrm V$，而非正100 V。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "电场功$W=(-e)(-100\\,\\mathrm V)=100\\,\\mathrm{eV}>0$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "初动能零，所以末动能为100 eV，势能减少同样多。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "换算$100\\times1.602\\times10^{-19}=1.602\\times10^{-17}\\,\\mathrm J$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "按原题精度写约$1.60\\times10^{-17}\\,\\mathrm J$；eV与J都是能量。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "若只知道动能增加而未给静止，则100 eV是增量，不是末动能；本题静止条件允许二者相等。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "题目不要求速度或时间，不从仅给电压推断加速度恒定或加速时长。\n核对：q与U_AB都为负，乘积正；电子向高势处加速。\n100 eV不是100 V，也不是负能量。\n作者结论：获得100 eV动能，约1.60×10⁻¹⁷ J。"
+            }
+          ],
+          "transfer": "有效电压用大小算能量前，仍要能解释粒子符号和势差方向。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0013/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0013-practice",
+              "knowledge_id": "PHY-EM-0013",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：获得100 eV动能，约1.60×10⁻¹⁷ J。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：电子走向高电势 − φA φB = φA + 100 V UAB = −100 V；qUAB > 0 只画端点关系，不指定加速长度 【stage-conclusion-2】例2 · 结论：获得100电子伏 Ek = (−e) × (−100 V) = 100 eV ≈ 1.60×10⁻¹⁷ J 静止条件让末动能等于本次增量",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em13-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+      "author_provenance": {
+        "head": "b7ad31b5f7bdcc9bc76708e3b16c9d193e08921d",
+        "task": "physics-capacitors-deflection-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0013-practice",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：$1\\,\\mathrm{eV}=e\\times1\\,\\mathrm V\\approx1.602\\times10^{-19}\\,\\mathrm J$。一个电子经历有效1 V获得1 eV；电荷为2e的粒子经过相同U时得到两倍能量。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。"
+        },
+        {
+          "question_id": "PHY-EM-0013-check",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/6/body：静电力为保守力，若其他功可忽略，端点电势差就能确定动能变化，即使中间场强不恒定。但轨迹、时间和瞬时加速度需要更多空间信息。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。\ncore-answer：范围明确无需匀强场，配合仅静电力做功条件，直接回答检测可用端点能量法。\n/scope/1：有效加速电压U取正大小，带下标U_AB仍取起点减终点；不额外假定场匀强。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0006-check",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：明确静电端点功与中间场变化无关。\n/concepts/6/body：静电力为保守力，若其他功可忽略，端点电势差就能确定动能变化，即使中间场强不恒定。但轨迹、时间和瞬时加速度需要更多空间信息。"
+        },
+        {
+          "question_id": "PHY-EM-0006-practice",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给带符号qU_AB方法，未代入3 μC两端势。\n/concepts/0/body：静电功$W=qU_{AB}=q(\\varphi_A-\\varphi_B)$。只有W>0才增加动能；电子q<0要沿电势升高方向获得正功，不能把负电荷机械套进正的qU。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "partial-answer：动能变化与功的关系，未代入1 kg、2/6 m/s。\n/concepts/2/body：一般情形$mv^2/2-mv_0^2/2=qU_{AB}$。只有题给静止才能令初项为零；正功只说明动能增加，不自动说明末动能恰等于这份功。"
+        },
+        {
+          "question_id": "PHY-EM-0014-check",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给加速速度中的荷质比，未做偏转约消。\n/concepts/4/body：$v=\\sqrt{2|q|U/m}$。相同U并不保证相同v；局部加速度还要看E及q/m，相同总电压也不保证相同加速时间。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0013-mother",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：从静止时$E_k=|q|U$，同电压同电荷给相同动能。速率还要由$v=\\sqrt{2E_k/m}$求；质量更大，达到同样动能所需的速率更小。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。",
+          "snapshot": {
+            "id": "PHY-EM-0013-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0013",
+            "type": "open",
+            "prompt": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+            "context": "",
+            "answer": "两者电场功都为$eU$，因此末动能比为$1:1$。由$v=\\sqrt{2eU/m}$，速率比为$2:1$。相同动能不意味着相同速率。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0013-practice",
+        "PHY-EM-0013-check",
+        "PHY-EM-0006-check",
+        "PHY-EM-0006-practice",
+        "PHY-MECH-0034-practice",
+        "PHY-EM-0014-check"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0013-practice",
+          "PHY-EM-0013-check",
+          "PHY-EM-0014-check"
+        ],
+        [
+          "PHY-EM-0013-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0013-practice",
+            "knowledge_id": "PHY-EM-0013",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。"
+          },
+          {
+            "question_id": "PHY-EM-0013-check",
+            "knowledge_id": "PHY-EM-0013",
+            "scope": "core-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。\ncore-answer：明确能量法可用于非匀强电场且需其他功忽略。\n/examples/0/assumptions/1：只有电场力做功，采用经典动能，电场可以不均匀。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0013-practice",
+            "knowledge_id": "PHY-EM-0013",
+            "scope": "core-answer",
+            "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：获得100 eV动能，约1.60×10⁻¹⁷ J。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0013-practice",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/5/body：$1\\,\\mathrm{eV}=e\\times1\\,\\mathrm V\\approx1.602\\times10^{-19}\\,\\mathrm J$。一个电子经历有效1 V获得1 eV；电荷为2e的粒子经过相同U时得到两倍能量。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。\ncore-answer：该原例完整八步解答与结论。\n/examples/1/answer：获得100 eV动能，约1.60×10⁻¹⁷ J。"
+        },
+        {
+          "question_id": "PHY-EM-0013-check",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/6/body：静电力为保守力，若其他功可忽略，端点电势差就能确定动能变化，即使中间场强不恒定。但轨迹、时间和瞬时加速度需要更多空间信息。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。\ncore-answer：范围明确无需匀强场，配合仅静电力做功条件，直接回答检测可用端点能量法。\n/scope/1：有效加速电压U取正大小，带下标U_AB仍取起点减终点；不额外假定场匀强。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：动能比1:1，速率比2:1。\ncore-answer：明确能量法可用于非匀强电场且需其他功忽略。\n/examples/0/assumptions/1：只有电场力做功，采用经典动能，电场可以不均匀。"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0014-check",
+            "knowledge_id": "PHY-EM-0014",
+            "scope": "partial-answer",
+            "detail": "partial-answer：给静止加速v平方与q/m的关系，为组合题约消提供前半段。\n/examples/0/steps/4：速度由$v_1=\\sqrt{2eU/m}$、$v_2=\\sqrt{2eU/(4m)}$分别求。"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0006-check",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：明确静电端点功与中间场变化无关。\n/concepts/6/body：静电力为保守力，若其他功可忽略，端点电势差就能确定动能变化，即使中间场强不恒定。但轨迹、时间和瞬时加速度需要更多空间信息。"
+        },
+        {
+          "question_id": "PHY-EM-0006-practice",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给带符号qU_AB方法，未代入3 μC两端势。\n/concepts/0/body：静电功$W=qU_{AB}=q(\\varphi_A-\\varphi_B)$。只有W>0才增加动能；电子q<0要沿电势升高方向获得正功，不能把负电荷机械套进正的qU。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "partial-answer：动能变化与功的关系，未代入1 kg、2/6 m/s。\n/concepts/2/body：一般情形$mv^2/2-mv_0^2/2=qU_{AB}$。只有题给静止才能令初项为零；正功只说明动能增加，不自动说明末动能恰等于这份功。"
+        },
+        {
+          "question_id": "PHY-EM-0014-check",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给加速速度中的荷质比，未做偏转约消。\n/concepts/4/body：$v=\\sqrt{2|q|U/m}$。相同U并不保证相同v；局部加速度还要看E及q/m，相同总电压也不保证相同加速时间。\npartial-answer：给静止加速v平方与q/m的关系，为组合题约消提供前半段。\n/examples/0/steps/4：速度由$v_1=\\sqrt{2eU/m}$、$v_2=\\sqrt{2eU/(4m)}$分别求。"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0013-mother",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：从静止时$E_k=|q|U$，同电压同电荷给相同动能。速率还要由$v=\\sqrt{2E_k/m}$求；质量更大，达到同样动能所需的速率更小。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：先用带符号功，静止有效加速才化为Ek=|q|U。\ncore-answer：该原例完整八步解答与结论。\n/examples/0/answer：动能比1:1，速率比2:1。",
+          "snapshot": {
+            "id": "PHY-EM-0013-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0013",
+            "type": "open",
+            "prompt": "【原创母题】两个粒子电荷量均为$+e$，质量分别为$m$和$4m$，都从静止经同一电压加速，求动能比与速率比。",
+            "context": "",
+            "answer": "两者电场功都为$eU$，因此末动能比为$1:1$。由$v=\\sqrt{2eU/m}$，速率比为$2:1$。相同动能不意味着相同速率。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0013-practice",
+        "PHY-EM-0013-check",
+        "PHY-EM-0006-check",
+        "PHY-EM-0006-practice",
+        "PHY-MECH-0034-practice",
+        "PHY-EM-0014-check"
+      ]
+    },
+    "PHY-EM-0014": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0014",
+      "title": "匀强电场偏转与荧光屏位移",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-capacitors-deflection-four-20261006-v1",
+      "hook": "粒子垂直电场方向进入平行板匀强场时，若忽略重力，沿初速度方向匀速、沿场力方向匀加速；离开电场后按出口速度做直线运动。",
+      "reading_goal": "非零电荷、正质量、L和d及v0均正；入射方向平行板面且与匀强场垂直。",
+      "prerequisites": [
+        "PHY-EM-0013",
+        "PHY-MECH-0020"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/lesson.json",
+        "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "projectile",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+          "locator": "4.3，独立的水平/竖直运动与轨迹方程段落",
+          "supports": [
+            "恒定加速度的二维分量方法；本课将重力加速度换为qE/m独立推导"
+          ],
+          "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+          "read": true
+        },
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，Electric Potential Difference与The Electron-Volt",
+          "supports": [
+            "电势能差、带符号功、电子伏定义"
+          ],
+          "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "坐标跟装置走",
+          "body": "x沿入射方向，y沿选定横向。取$E_y$为有向分量，$a_y=qE_y/m$；板压大小Ud只能给$|a_y|=|q|U_d/(md)$，横向正负还要看极性和电荷。"
+        },
+        {
+          "title": "两个方向分别算",
+          "body": "x方向无力，$x=v_0t$；y方向初速零，$y=a_yt^2/2$。消去t得$y=a_yx^2/(2v_0^2)$，所以轨迹是抛物线，不是电场线。"
+        },
+        {
+          "title": "板内时间由x决定",
+          "body": "若粒子确实到达板尾，$t_L=L/v_0$。不能用增加后的合速率去除L，也不能把屏距加进仍受场力的时间。"
+        },
+        {
+          "title": "出口位移和出口方向",
+          "body": "$y_L=a_yL^2/(2v_0^2)$，$v_{yL}=a_yL/v_0$，$\\tan\\theta=v_{yL}/v_0=a_yL/v_0^2$。位移比与偏角正切比不同，偏角本身不随正切线性倍增。"
+        },
+        {
+          "title": "不撞板先判最大偏移",
+          "body": "本课初始vy=0、a_y恒定，|y|随x从零单调增大，板内最大值在尾端。中线到任一板距离d/2，因此严格不接触要求$|y_L|<d/2$；等号仅擦边临界。"
+        },
+        {
+          "title": "板外不再加速",
+          "body": "离板后保持出口速度沿切线走直线。屏距D从板尾量，飞行时间D/v0，新增横向位移$v_{yL}D/v_0$。不能继续用板内的匀加速式。"
+        },
+        {
+          "title": "屏上总位移",
+          "body": "相对于入射中线，$Y=y_L+v_{yL}D/v_0=a_yL(L/2+D)/v_0^2$。D若改从板中心量就不能再额外加L/2；每道题先核距离起点。"
+        },
+        {
+          "title": "组合题的约消有前提",
+          "body": "若粒子先从静止经同一有效电压Ua加速，代入$v_0^2=2|q|U_a/m$，得$|y_L|=U_dL^2/(4dU_a)$。荷质比可约去，但方向仍由符号决定，还须同装置、无碰板及其他理想条件。"
+        }
+      ],
+      "scope": [
+        "非零电荷、正质量、L和d及v0均正；入射方向平行板面且与匀强场垂直。",
+        "全程速率远小于光速，采用经典力学；由中线入射，忽略重力和边缘效应；离板后无场无其他力，先检查是否撞板。"
+      ],
+      "recap": [
+        "板内按两个方向分解，时间L/v0；先用d/2检查可达性。",
+        "板外沿出口切线匀速，屏偏移要加漂移；倍率别混位移与角度。"
+      ],
+      "pitfalls": [
+        "把屏距D当成距板中心的距离而重复加L/2。",
+        "离板后仍画抛物线或当作匀加速。",
+        "把tanθ加倍误说θ必加倍。",
+        "忽略擦边临界和严格不接触的区别。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "板外沿出口切线到屏",
+        "description": "【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线",
+        "nodes": [],
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "em14-concept-screen"
+        },
+        "review_question_ids": [
+          "PHY-EM-0014-practice",
+          "PHY-MECH-0020-practice"
+        ]
+      },
+      "examples": [
+        {
+          "title": "原母题 · 匀强电场偏转与荧光屏位移",
+          "problem": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+          "question_preview": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+          "answer": "偏转大小$|y|=|q|U_dL^2/(2mdv_0^2)$。沿程偏移单调，最大值在板尾，边界$|y|=d/2$，故$U_{d,\\max}=md^2v_0^2/(|q|L^2)$。严格不接触取小于该值，等号为擦边临界。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：从中线入射，vy初值零，板内匀强场、其他力忽略。\n所求“上限”解释为擦边临界值；严格不接触需小于此值。\n写板间场强大小$E=U_d/d$，横向加速度大小$|a_y|=|q|U_d/(md)$。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "x向速度恒v0，假定到达尾端的时间$t_L=L/v_0$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "横向偏移大小$|y_L|=|a_y|t_L^2/2=|q|U_dL^2/(2mdv_0^2)$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "由$|y(x)|\\propto x^2$确认在0到L上单调增加，最大偏移在尾端。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "中线入射时可用的横向间隙是$d/2$，不是d。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "临界令$|y_L|=d/2$，即$|q|U_dL^2/(2mdv_0^2)=d/2$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "整理得$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；d出现平方是场强与几何间隙同时含d。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "等号轨迹在板尾恰接触边缘；若要求严格不触板，应取$0\\le U_d<U_{d,\\rm crit}$，该临界为上确界。\n核对：U增大则偏转增大；v0增大则停留更短、容许电压更高。\n临界轨迹在x=L/2处偏移d/8，在尾端d/2，不会更早碰板。\n作者结论：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+            }
+          ],
+          "transfer": "可达性先于板外屏位移；“最大值”与严格不等式的上界要分清。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0014-mother",
+              "knowledge_id": "PHY-EM-0014",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。",
+              "snapshot": {
+                "id": "PHY-EM-0014-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0014",
+                "type": "open",
+                "prompt": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+                "context": "",
+                "answer": "偏转大小$|y|=|q|U_dL^2/(2mdv_0^2)$。沿程偏移单调，最大值在板尾，边界$|y|=d/2$，故$U_{d,\\max}=md^2v_0^2/(|q|L^2)$。严格不接触取小于该值，等号为擦边临界。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0014-practice",
+              "knowledge_id": "PHY-EM-0014",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+            },
+            {
+              "question_id": "PHY-EM-0014-check",
+              "knowledge_id": "PHY-EM-0014",
+              "scope": "partial-answer",
+              "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：最大偏移在板尾 d L v₀ |y| ∝ x² 临界点 【stage-conclusion-1】例1 · 结论：等号只属擦边临界 |yL| = |q|Ud L²/(2mdv₀²) 令 |yL| = d/2 Ud,crit = md²v₀²/(|q|L²) 严格不接触：Ud < Ud,crit",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em14-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 匀强电场偏转与荧光屏位移",
+          "problem": "【原创训练题】板长加倍，其余不变且仍不撞板，出口偏移和偏角正切各变为几倍？",
+          "question_preview": "【原创训练题】板长加倍，其余不变且仍不撞板，出口偏移和偏角正切各变为几倍？",
+          "answer": "【答案与解析；作答后显示】$y\\propto L^2$变为$4$倍，$\\tan\\theta\\propto L$变为$2$倍。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：其余量包含v0、板间距、电压、电荷和质量均不变。\n原题明确两种板长下仍不撞板；因此可以比较各自尾端。\n板长从L变2L，横向加速度a_y保持不变。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "板内时间由L/v0变2L/v0，是原来的两倍。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "位移$y=a_yt^2/2$随时间平方，故$y_2/y_1=2^2=4$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "横向出口速度$v_y=a_yt$变为两倍，x向速度v0仍相同。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "由$\\tan\\theta=v_y/v_0$，正切变为两倍。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "这不等于角度本身两倍；应写$\\theta_2=\\arctan(2\\tan\\theta_1)$，一般不等于2θ1。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "两条轨迹使用相同二次项系数，长板只是把同一抛物线延伸到两倍x；出口高度比例四。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "复核原题前提：若短板尾端已超过d/8的偏移，延长后将触板；本题“仍不撞板”排除了这种参数。\n核对：时间倍率2分别进入t²与t，解释4与2的来源。\n严格不接触且长板2L可通过时，原L端偏移须小于d/8。\n作者结论：出口偏移变为4倍，偏角正切变为2倍。"
+            }
+          ],
+          "transfer": "先判断是位移、横向速度、正切还是角度，再对应时间次数。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-capacitors-deflection-five/PHY-EM-0014/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0014-practice",
+              "knowledge_id": "PHY-EM-0014",
+              "scope": "core-answer",
+              "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：出口偏移变为4倍，偏角正切变为2倍。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：同一抛物线延长 L 2L y 4y 时间2倍，位移4倍，出口斜率2倍 【stage-conclusion-2】例2 · 结论：正切倍率不是角度倍率 y₂/y₁ = 4 tanθ₂/tanθ₁ = 2 一般 θ₂ ≠ 2θ₁ 长板通过要求原L端 |y| < d/8",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em14-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-capacitors-deflection-four-v1",
+      "author_provenance": {
+        "head": "b7ad31b5f7bdcc9bc76708e3b16c9d193e08921d",
+        "task": "physics-capacitors-deflection-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0014-practice",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：$y_L=a_yL^2/(2v_0^2)$，$v_{yL}=a_yL/v_0$，$\\tan\\theta=v_{yL}/v_0=a_yL/v_0^2$。位移比与偏角正切比不同，偏角本身不随正切线性倍增。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。"
+        },
+        {
+          "question_id": "PHY-EM-0014-check",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/7/body：若粒子先从静止经同一有效电压Ua加速，代入$v_0^2=2|q|U_a/m$，得$|y_L|=U_dL^2/(4dU_a)$。荷质比可约去，但方向仍由符号决定，还须同装置、无碰板及其他理想条件。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0020-practice",
+          "knowledge_id": "PHY-MECH-0020",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给出口位移与速度斜率的联系，可类比平抛，但未代入8m/4m。\n/concepts/3/body：$y_L=a_yL^2/(2v_0^2)$，$v_{yL}=a_yL/v_0$，$\\tan\\theta=v_{yL}/v_0=a_yL/v_0^2$。位移比与偏角正切比不同，偏角本身不随正切线性倍增。"
+        },
+        {
+          "question_id": "PHY-EM-0007-practice",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给E=Ud/d的一般关系，未算目标题。\n/concepts/0/body：x沿入射方向，y沿选定横向。取$E_y$为有向分量，$a_y=qE_y/m$；板压大小Ud只能给$|a_y|=|q|U_d/(md)$，横向正负还要看极性和电荷。"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0014-mother",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/4/body：本课初始vy=0、a_y恒定，|y|随x从零单调增大，板内最大值在尾端。中线到任一板距离d/2，因此严格不接触要求$|y_L|<d/2$；等号仅擦边临界。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。",
+          "snapshot": {
+            "id": "PHY-EM-0014-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0014",
+            "type": "open",
+            "prompt": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+            "context": "",
+            "answer": "偏转大小$|y|=|q|U_dL^2/(2mdv_0^2)$。沿程偏移单调，最大值在板尾，边界$|y|=d/2$，故$U_{d,\\max}=md^2v_0^2/(|q|L^2)$。严格不接触取小于该值，等号为擦边临界。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0014-practice",
+        "PHY-EM-0014-check",
+        "PHY-MECH-0020-practice",
+        "PHY-EM-0007-practice"
+      ],
+      "diagram_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0014-practice",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线"
+        }
+      ],
+      "diagram_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0020-practice",
+          "knowledge_id": "PHY-MECH-0020",
+          "scope": "partial-answer",
+          "detail": "partial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线"
+        }
+      ],
+      "diagram_reference_examples": [
+        {
+          "question_id": "PHY-EM-0014-mother",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "partial-answer",
+          "detail": "partial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线",
+          "snapshot": {
+            "id": "PHY-EM-0014-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0014",
+            "type": "open",
+            "prompt": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+            "context": "",
+            "answer": "偏转大小$|y|=|q|U_dL^2/(2mdv_0^2)$。沿程偏移单调，最大值在板尾，边界$|y|=d/2$，故$U_{d,\\max}=md^2v_0^2/(|q|L^2)$。严格不接触取小于该值，等号为擦边临界。"
+          }
+        }
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0014-practice",
+          "PHY-EM-0014-check"
+        ],
+        [
+          "PHY-EM-0014-practice",
+          "PHY-MECH-0020-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0014-practice",
+            "knowledge_id": "PHY-EM-0014",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+          },
+          {
+            "question_id": "PHY-EM-0014-check",
+            "knowledge_id": "PHY-EM-0014",
+            "scope": "partial-answer",
+            "detail": "partial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0014-practice",
+            "knowledge_id": "PHY-EM-0014",
+            "scope": "core-answer",
+            "detail": "core-answer：该原例完整八步解答与结论。\n/examples/1/answer：出口偏移变为4倍，偏角正切变为2倍。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0014-practice",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/3/body：$y_L=a_yL^2/(2v_0^2)$，$v_{yL}=a_yL/v_0$，$\\tan\\theta=v_{yL}/v_0=a_yL/v_0^2$。位移比与偏角正切比不同，偏角本身不随正切线性倍增。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。\npartial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。\ncore-answer：该原例完整八步解答与结论。\n/examples/1/answer：出口偏移变为4倍，偏角正切变为2倍。"
+        },
+        {
+          "question_id": "PHY-EM-0014-check",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "core-answer",
+          "detail": "core-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/7/body：若粒子先从静止经同一有效电压Ua加速，代入$v_0^2=2|q|U_a/m$，得$|y_L|=U_dL^2/(4dU_a)$。荷质比可约去，但方向仍由符号决定，还须同装置、无碰板及其他理想条件。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。\npartial-answer：解出了此题继承context里的母题，不等于独立完成当前训练/检测。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-MECH-0020-practice",
+            "knowledge_id": "PHY-MECH-0020",
+            "scope": "partial-answer",
+            "detail": "partial-answer：用横纵速度之比求偏角正切，未给45度答案。\n/examples/1/steps/4：由$\\tan\\theta=v_y/v_0$，正切变为两倍。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0020-practice",
+          "knowledge_id": "PHY-MECH-0020",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给出口位移与速度斜率的联系，可类比平抛，但未代入8m/4m。\n/concepts/3/body：$y_L=a_yL^2/(2v_0^2)$，$v_{yL}=a_yL/v_0$，$\\tan\\theta=v_{yL}/v_0=a_yL/v_0^2$。位移比与偏角正切比不同，偏角本身不随正切线性倍增。\npartial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线\npartial-answer：用横纵速度之比求偏角正切，未给45度答案。\n/examples/1/steps/4：由$\\tan\\theta=v_y/v_0$，正切变为两倍。"
+        },
+        {
+          "question_id": "PHY-EM-0007-practice",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给E=Ud/d的一般关系，未算目标题。\n/concepts/0/body：x沿入射方向，y沿选定横向。取$E_y$为有向分量，$a_y=qE_y/m$；板压大小Ud只能给$|a_y|=|q|U_d/(md)$，横向正负还要看极性和电荷。"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0014-mother",
+          "knowledge_id": "PHY-EM-0014",
+          "scope": "core-answer",
+          "detail": "partial-answer：本段给出该题结论或关键关系；未覆盖完整数值过程时只记部分。\n/concepts/4/body：本课初始vy=0、a_y恒定，|y|随x从零单调增大，板内最大值在尾端。中线到任一板距离d/2，因此严格不接触要求$|y_L|<d/2$；等号仅擦边临界。\npartial-answer：本课回顾的关键方法提示解题，但不作为完整作答。\n/recap/0：板内按两个方向分解，时间L/v0；先用d/2检查可达性。\npartial-answer：板内曲线、出口切线和板外直线提供偏转方法示意，未给临界电压、倍率或荷质比约去答案。\nsvg:#concept-screen：【concept-screen】概念补充 · 板外沿出口切线 D 屏 板内 板外：直线\ncore-answer：该原例完整八步解答与结论。\n/examples/0/answer：擦边临界电压$U_{d,\\rm crit}=md^2v_0^2/(|q|L^2)$；严格不接触取小于临界值。",
+          "snapshot": {
+            "id": "PHY-EM-0014-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0014",
+            "type": "open",
+            "prompt": "【原创母题】粒子以$v_0$从板间中线进入长度$L$、间距$d$的偏转电场，板压大小$U_d$。求恰不撞板的电压上限。",
+            "context": "",
+            "answer": "偏转大小$|y|=|q|U_dL^2/(2mdv_0^2)$。沿程偏移单调，最大值在板尾，边界$|y|=d/2$，故$U_{d,\\max}=md^2v_0^2/(|q|L^2)$。严格不接触取小于该值，等号为擦边临界。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0014-practice",
+        "PHY-EM-0014-check",
+        "PHY-MECH-0020-practice",
+        "PHY-EM-0007-practice"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "cap",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+      "locator": "8.1，式8.1、8.3，Parallel-Plate Capacitor与式8.3后段",
+      "supports": [
+        "电容定义、单板Q、平行板几何及固定结构属性"
+      ],
+      "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+      "read": true
+    },
+    {
+      "id": "energy",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor",
+      "locator": "8.3，式8.10及由充电功积分求储能段落",
+      "supports": [
+        "储能三个等价式与Uc随电荷变化；源功和热按本题边界另行推导"
+      ],
+      "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+      "read": true
+    },
+    {
+      "id": "potential",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+      "locator": "7.2，Electric Potential Difference与The Electron-Volt",
+      "supports": [
+        "电势能差、带符号功、电子伏定义"
+      ],
+      "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+      "read": true
+    },
+    {
+      "id": "projectile",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "locator": "4.3，独立的水平/竖直运动与轨迹方程段落",
+      "supports": [
+        "恒定加速度的二维分量方法；本课将重力加速度换为qE/m独立推导"
+      ],
+      "limits": "一般物理原理交叉参考；不复制外部教材例题或图，不证明中国考试范围或独立验收。本库原题演算、中文讲解及图均依据冻结源独立编写。",
+      "read": true
+    }
+  ]
+}

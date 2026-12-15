@@ -1,0 +1,159 @@
+{
+  "files": {
+    "tools/kbdata/comprehensive.py": {
+      "before_sha256": "a7a592cad060b243e9cb67f9a69bf06c9ceaf2c191a2f0f5f99614152a82474a",
+      "after_sha256": "71078159b615febf7c8dcfbc2f207519f7922d376bdb40d8ac26b9a646c04d52",
+      "hunks": [
+        {
+          "before_start": 122,
+          "before_end": 122,
+          "after_start": 122,
+          "after_end": 125,
+          "before": [],
+          "after": [
+            "\n",
+            "from content.comp_real_paper import amend_author_entries as amend_real_paper_entries\n",
+            "amend_real_paper_entries(ENTRIES)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_kb.py": {
+      "before_sha256": "d6b5d05a57f15440743e548f797e2c5bbbbcba3499e48ec3c3aa66d889f1322b",
+      "after_sha256": "5bda880f5459c24b681490e335ca567e8303c2be94913cfd95a8211f25004717",
+      "hunks": [
+        {
+          "before_start": 135,
+          "before_end": 135,
+          "after_start": 135,
+          "after_end": 137,
+          "before": [],
+          "after": [
+            "    from content.comp_real_paper import carry_revisions as carry_real_paper\n",
+            "    carry_real_paper(entries)\n"
+          ]
+        },
+        {
+          "before_start": 432,
+          "before_end": 432,
+          "after_start": 434,
+          "after_end": 436,
+          "before": [],
+          "after": [
+            "    from content.comp_real_paper import normalize_knowledge_source as normalize_real_paper_source, project_kb as project_real_paper_kb\n",
+            "    data = normalize_real_paper_source(data)\n"
+          ]
+        },
+        {
+          "before_start": 508,
+          "before_end": 508,
+          "after_start": 512,
+          "after_end": 513,
+          "before": [],
+          "after": [
+            "    data = project_real_paper_kb(data, True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_course_content.py": {
+      "before_sha256": "276d32eb73a9f10b748a1896907af3ce2e4c98bcc0b7a4a91bc32b2147155cd1",
+      "after_sha256": "3aa705dc89823b1c688df6ade5516c4af07208c3405b93287e3088e4bc76964d",
+      "hunks": [
+        {
+          "before_start": 35,
+          "before_end": 35,
+          "after_start": 35,
+          "after_end": 36,
+          "before": [],
+          "after": [
+            "from content.comp_real_paper import project_kb as project_real_paper_kb, project_course as project_real_paper_course\n"
+          ]
+        },
+        {
+          "before_start": 93,
+          "before_end": 94,
+          "after_start": 94,
+          "after_end": 95,
+          "before": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(project_logical_course(project_opinion_course(project_relative_course(project_adverbial_course(project_noun_course(project_inversion_course(project_emphasis_course(project_passive_course(project_transitions_course(project_opening_closing_course(project_emotion_course(project_format_course(project_pitfalls_course(project_suggestion_course(project_material_bank_course(project_progression_course(project_time_course(project_order_course(project_sheet_course(project_score_course(project_schedule_course(project_preexam_course(project_timed_course(project_full_paper_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ],
+          "after": [
+            "    return project_course(project_future_course(project_tag_course(project_forms_course(project_openings_course(project_structure_course(project_reading_course(project_inference_course(project_body_course(project_closings_course(project_speech_course(project_continuation_course(project_chart_course(project_cause_course(project_logical_course(project_opinion_course(project_relative_course(project_adverbial_course(project_noun_course(project_inversion_course(project_emphasis_course(project_passive_course(project_transitions_course(project_opening_closing_course(project_emotion_course(project_format_course(project_pitfalls_course(project_suggestion_course(project_material_bank_course(project_progression_course(project_time_course(project_order_course(project_sheet_course(project_score_course(project_schedule_course(project_preexam_course(project_timed_course(project_full_paper_course(project_real_paper_course(load_js('js/data/courseContent.js','COURSE_CONTENT'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False)\n"
+          ]
+        },
+        {
+          "before_start": 131,
+          "before_end": 131,
+          "after_start": 132,
+          "after_end": 133,
+          "before": [],
+          "after": [
+            "    final_kb=project_real_paper_kb(final_kb,True);final_course=project_real_paper_course(final_course,True)\n"
+          ]
+        },
+        {
+          "before_start": 139,
+          "before_end": 140,
+          "after_start": 141,
+          "after_end": 142,
+          "before": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(project_logical_kb(project_opinion_kb(project_relative_kb(project_adverbial_kb(project_noun_kb(project_inversion_kb(project_emphasis_kb(project_passive_kb(project_transitions_kb(project_opening_closing_kb(project_emotion_kb(project_format_kb(project_pitfalls_kb(project_suggestion_kb(project_material_bank_kb(project_progression_kb(project_time_kb(project_order_kb(project_sheet_kb(project_score_kb(project_schedule_kb(project_preexam_kb(project_timed_kb(project_full_paper_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ],
+          "after": [
+            "    kb=project_kb(project_future_kb(project_tag_kb(project_forms_kb(project_openings_kb(project_structure_kb(project_reading_kb(project_inference_kb(project_body_kb(project_closings_kb(project_speech_kb(project_continuation_kb(project_chart_kb(project_cause_kb(project_logical_kb(project_opinion_kb(project_relative_kb(project_adverbial_kb(project_noun_kb(project_inversion_kb(project_emphasis_kb(project_passive_kb(project_transitions_kb(project_opening_closing_kb(project_emotion_kb(project_format_kb(project_pitfalls_kb(project_suggestion_kb(project_material_bank_kb(project_progression_kb(project_time_kb(project_order_kb(project_sheet_kb(project_score_kb(project_schedule_kb(project_preexam_kb(project_timed_kb(project_full_paper_kb(project_real_paper_kb(load_js('js/data/knowledgeBase.js','KNOWLEDGE_BASE'),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False),False);kb['entries']=corrected(kb['entries'])\n"
+          ]
+        },
+        {
+          "before_start": 142,
+          "before_end": 143,
+          "after_start": 144,
+          "after_end": 145,
+          "before": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only','--refresh-logical-relations-only','--refresh-opinion-suggestion-only','--refresh-relative-clauses-only','--refresh-adverbial-clauses-only','--refresh-noun-clauses-only','--refresh-inversion-only','--refresh-emphasis-only','--refresh-passive-only','--refresh-transitions-only','--refresh-opening-closing-only','--refresh-emotion-only','--refresh-format-only','--refresh-pitfalls-only','--refresh-suggestion-only','--refresh-material-bank-only','--refresh-progression-only','--refresh-strategy-time-only','--refresh-strategy-order-only','--refresh-strategy-sheet-only','--refresh-strategy-score-only','--refresh-strategy-schedule-only','--refresh-strategy-preexam-only','--refresh-comp-timed-only','--refresh-comp-full-paper-only']):\n"
+          ],
+          "after": [
+            "    if any(flag in sys.argv for flag in ['--refresh-eight-patterns-only','--refresh-future-past-only','--refresh-question-tags-only','--refresh-basic-questions-only','--refresh-writing-openings-only','--refresh-writing-structure-only','--refresh-reading-sentences-only','--refresh-reading-inference-only','--refresh-writing-body-only','--refresh-writing-closings-only','--refresh-writing-speech-only','--refresh-continuation-reading-only','--refresh-chart-materials-only','--refresh-cause-comparison-only','--refresh-logical-relations-only','--refresh-opinion-suggestion-only','--refresh-relative-clauses-only','--refresh-adverbial-clauses-only','--refresh-noun-clauses-only','--refresh-inversion-only','--refresh-emphasis-only','--refresh-passive-only','--refresh-transitions-only','--refresh-opening-closing-only','--refresh-emotion-only','--refresh-format-only','--refresh-pitfalls-only','--refresh-suggestion-only','--refresh-material-bank-only','--refresh-progression-only','--refresh-strategy-time-only','--refresh-strategy-order-only','--refresh-strategy-sheet-only','--refresh-strategy-score-only','--refresh-strategy-schedule-only','--refresh-strategy-preexam-only','--refresh-comp-timed-only','--refresh-comp-full-paper-only','--refresh-comp-real-paper-only']):\n"
+          ]
+        },
+        {
+          "before_start": 205,
+          "before_end": 205,
+          "after_start": 207,
+          "after_end": 208,
+          "before": [],
+          "after": [
+            "    final_kb=project_real_paper_kb(final_kb,True)\n"
+          ]
+        },
+        {
+          "before_start": 314,
+          "before_end": 314,
+          "after_start": 317,
+          "after_end": 318,
+          "before": [],
+          "after": [
+            "    data=project_real_paper_course(data,True)\n"
+          ]
+        }
+      ]
+    },
+    "tools/build_teaching_guides.py": {
+      "before_sha256": "104838b7b32d7f3ae136b5f06362ebcce4d9663009ae351e826551afd227c9d1",
+      "after_sha256": "b017ef402fb4dc9a9fee79e1a04182cd7e0470286958418145bfbf13d4108aeb",
+      "hunks": [
+        {
+          "before_start": 161,
+          "before_end": 161,
+          "after_start": 161,
+          "after_end": 163,
+          "before": [],
+          "after": [
+            "    from content.comp_real_paper import project_teaching as project_real_paper_teaching\n",
+            "    english=project_real_paper_teaching(english,True)\n"
+          ]
+        }
+      ]
+    }
+  }
+}

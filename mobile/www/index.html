@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>高考备考 · 状态伴侣</title>
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="topbar-title">高考备考状态</div>
+      <div class="topbar-sub" id="topSub">正在载入五科目录…</div>
+    </div>
+    <button type="button" class="sync-btn is-empty" id="syncBtn">
+      <span class="sync-dot" aria-hidden="true"></span>
+      <span id="syncLabel">连接电脑</span>
+    </button>
+  </header>
+
+  <main class="view-main" id="viewMain"></main>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <button type="button" class="nav-tab is-active" data-tab="today">
+      <span class="nav-ico" aria-hidden="true">✓</span>
+      <span>今日完成</span>
+    </button>
+    <button type="button" class="nav-tab" data-tab="courses">
+      <span class="nav-ico" aria-hidden="true">☰</span>
+      <span>课程总览</span>
+    </button>
+  </nav>
+</div>
+
+<div class="sheet-backdrop" id="sheetBackdrop" hidden>
+  <div class="sheet-panel" id="sheetBody" role="dialog" aria-modal="true"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/mobileCatalog.js"></script>
+<script src="js/mobile-engine.js"></script>
+<script src="js/mobile-app.js"></script>
+</body>
+</html>

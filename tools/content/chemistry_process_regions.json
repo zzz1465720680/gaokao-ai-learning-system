@@ -1,0 +1,1439 @@
+{
+  "lessons": {
+    "CHEM-FLOW-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0001-APPLY-1",
+            "CHEM-FLOW-0001-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "core-answer",
+              "detail": "已说明有溶解度的目标固体会随反复洗涤逐渐溶失、降低回收量，给出该题所问的核心误差方向。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0001/lesson.json#/concepts/3/body: 在目标固体有溶解度条件下给出候选的损失方向，没有补洗涤操作参数。 Excerpt: 大量反复洗涤可能使目标逐渐溶解并流失 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0001/lesson.json#/pitfalls/1: 给出候选的目标固体溶失方向，区别本题保留液相。 Excerpt: 目标溶进大量洗液可能降低回收量 Scope: the displayed concept panel gives the error direction asked by the current target question: a slightly soluble target solid dissolves into repeated washings, lowering recovery. No wash temperature/volume calculation is required by that prompt. Target checked against js/data/chemistry.js#/questions/CHEM-EXPT-0015-APPLY-2."
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0001-APPLY-1",
+            "CHEM-EXPT-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "只提示保留固体时，洗下目标可能造成损失；未完整展开大量反复洗涤的溶失过程。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0001/lesson.json#/examples/0/transfer: 部分提示保留固体时的损失，不讲候选context的氯离子检验。 Excerpt: 洗下目标可能成为损失 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-EXPT-0015-APPLY-2."
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0001-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "provenance": []
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0001-APPLY-1",
+            "CHEM-FLOW-0001-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "provenance": []
+        }
+      },
+      "notes": [
+        "Concept is the union of /scope, /concepts, /pitfalls and /recap. EXPT0015-APPLY-2 has core-answer contact there: /concepts/3/body explicitly supplies target-solid dissolution and loss, while /pitfalls/1 supplies lower recovery. Its example0 contact is only partial-answer: /examples/0/transfer says that washing a solid target out can become loss, without fully repeating the target’s repeated-large-warm-wash mechanism.",
+        "Concept-only overlap excluded: example0 discusses filtration in the copper/silica setting but never supplies the Ni²⁺/Na⁺ lack-of-selectivity judgment; example1 mentions CuO/SiO₂ solely to exclude inherited conditions and does not answer the copper reaction or wash-liquor direction. Do not add the other own question to either example.",
+        "Diagram has neither target-solid solubility loss nor EXPT0015-APPLY-2 answer content; do not propagate that contact from concepts/examples into the combined SVG/fallback panel.",
+        "Acceptance source: docs/reviews/process-leaching-purification-five-20261004/acceptance.md, section “五区曝光”. Cross scopes are limited to core-answer/partial-answer; excluded concept-only overlap is documented above. The concept panel includes scope/concepts/pitfalls/recap; diagram includes the full fallback plus SVG."
+      ]
+    },
+    "CHEM-FLOW-0002": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0002-APPLY-2",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示同一元素的阶段保留量、衔接分母及连乘方法；未给出目标题三阶段的完整计算和结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已展示连续保留比例按前一步输出衔接，并区分阶段与全程；未展开目标题的选择性定义和完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已区分阶段回收率与全流程收率的分母；未计算目标题的五水物理论质量和结晶回收率。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/concepts/1/body: 曝光候选串联元素保留方法，没有补它的三段数据。 Excerpt: 把m₁/m₀和m₂/m₁相乘 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/concepts/0/body: 曝光元素量和盐质量不同的候选关键边界。 Excerpt: 铜元素质量也不是硫酸铜晶体总质量 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/recap/0: 给出候选连续保留方法的一部分。 Excerpt: 同元素、基准衔接时总比例 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/concepts/1/body: 部分曝光连续比例解法，未展开选择性的75%定义。 Excerpt: 不能把百分率相加 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/recap/0: 同口径比例相乘部分曝光0007方法。 Excerpt: 同元素、基准衔接时总比例 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0007-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/concepts/1/body: 曝光该步与全程基准的区别，不给候选五水物计量。 Excerpt: 某一步的回收率不能自动当作全流程收率 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/recap/1: 直接曝光候选的步骤/全程区别。 Excerpt: 该步回收率与全流程收率的分母不同 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示同一元素的阶段保留量、衔接分母及连乘方法；未给出目标题三阶段的完整计算和结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已展示连续保留比例按前一步输出衔接，并区分阶段与全程；未展开目标题的选择性定义和完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已区分阶段回收率与全流程收率的分母；未计算目标题的五水物理论质量和结晶回收率。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/examples/0/transfer: 曝光更多串联步骤的核心方法，不新增worked example。 Excerpt: 相邻基准衔接才连乘 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/examples/0/steps/3: 部分曝光0007第一题连乘所需条件；未解其摩尔数。 Excerpt: 是由于两步分母、分子恰好衔接 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0007-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/examples/0/steps/3: 展示全流程分母与前一步分母区别，部分曝光该候选。 Excerpt: 全流程以原料20.0 g铜为分母 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0002-APPLY-2",
+            "CHEM-FLOW-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已说明浸出率不能直接当作全过程产品收率；未计算目标题的五水物理论质量和结晶回收率。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "SUPPLEMENT docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/examples/1/steps/4: This repeats the accepted stage-versus-whole-flow distinction. It does not expose the target five-hydrate calculation or 90.0% result. Excerpt: 浸出率也不是全过程产品收率或反应速率。 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0002-APPLY-2",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示同一元素的阶段保留量、衔接分母及连乘方法；未给出目标题三阶段的完整计算和结果。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已展示连续保留比例按前一步输出衔接，并区分阶段与全程；未展开目标题的选择性定义和完整计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已区分阶段回收率与全流程收率的分母；未计算目标题的五水物理论质量和结晶回收率。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/diagram.svg#svg:text: 展示连续保留结果与元素量，部分曝光候选方法。 Excerpt: 总回收率14.4/20.0=72.0% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/diagram/fallback: 配合80%分母说明串联基准，部分曝光方法。 Excerpt: 90.0%的分母是20.0 g铜 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/diagram.svg#svg:text: 分流到下一段的衔接分母提供部分串联方法，不给候选选择性结果。 Excerpt: 浸出率18.0/20.0 = 90.0% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/diagram/fallback: 连续输入输出提供部分连乘解法，没有75%选择性数据。 Excerpt: 80.0%的分母是18.0 g铜 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0007-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/diagram.svg#svg:text: 该段分母与全程14.4/20.0同时可见，部分曝光基准区别。 Excerpt: 14.4/18.0=80.0% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/diagram/fallback: 与全程原料铜基准相对照，部分曝光候选分母判断。 Excerpt: 80.0%的分母是18.0 g铜 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Preserve accepted partial-answer scopes for three cross targets: the ratio-cancellation procedure is an actual accepted partial solution method for FLOW0012/FLOW0007; the stage-versus-whole-flow denominator distinction is part of FLOW0005-APPLY-1 reference. None gives those target questions’ full requested numerical result.",
+        "Concept-only overlap excluded: example1 /steps/3 gives mFe,液=ηFe×mFe,原 for unspecified iron. This is not the copper numerical subanswer in own APPLY-1, nor the target three-stage retention or selection-rate calculation. Do not turn that one-stage iron background into extra FLOW0012/FLOW0007 contact.",
+        "The accepted whole-examples union must not be copied onto both examples: example0 carries the serial calculation; example1 carries optimization evidence, plus the separately pointed stage-versus-whole-flow sentence.",
+        "SUPPLEMENT example1 → CHEM-FLOW-0005-APPLY-1: docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0002/lesson.json#/examples/1/steps/4; exact excerpt “浸出率也不是全过程产品收率或反应速率。”. This repeats the accepted stage-versus-whole-flow distinction. It does not expose the target five-hydrate calculation or 90.0% result.",
+        "Acceptance source: docs/reviews/process-leaching-purification-five-20261004/acceptance.md, section “五区曝光”. Cross scopes are limited to core-answer/partial-answer; excluded concept-only overlap is documented above. The concept panel includes scope/concepts/pitfalls/recap; diagram includes the full fallback plus SVG."
+      ]
+    },
+    "CHEM-FLOW-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "已给出Fe²⁺转成Fe³⁺时每个亚铁失去一个电子；未给出高锰酸根的电子数或目标题的完整计量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已讲解杂质达标下界与目标保留上界取交集；未计算目标题铁、镁的具体阈值和数值窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "已讲解除杂与目标保留条件要同时满足并取交集；未给出目标题的具体端点与变式结论。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/concepts/1/body: 部分曝光候选的Fe²⁺电子因子；未解高锰酸根问题。 Excerpt: 每1 mol亚铁失1 mol电子 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/pitfalls/0: 给出候选的Fe电子因子。 Excerpt: Fe²⁺每mol失1 mol电子 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-BASE-0013-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/concepts/3/body: 部分曝光下界/上界取交集方法，不用候选Fe/Mg数值。 Excerpt: pH条件交集 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/pitfalls/3: 给候选窗口方法，未给其数值。 Excerpt: 除铁下界与留铜上界求交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/concepts/3/body: 部分曝光0004第二题关键方法，没有带入4/5/6数值。 Excerpt: pH条件交集 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/pitfalls/3: 部分曝光0004第二题方法。 Excerpt: 除铁下界与留铜上界求交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0004-APPLY-2."
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "已给出Fe²⁺转成Fe³⁺时每个亚铁失去一个电子；未给出高锰酸根的电子数或目标题的完整计量。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/examples/0/steps/0: 部分曝光候选亚铁电子系数。 Excerpt: 每个Fe²⁺失一个电子 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-BASE-0013-APPLY-1."
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已讲解杂质达标下界与目标保留上界取交集；未计算目标题铁、镁的具体阈值和数值窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "已讲解除杂与目标保留条件要同时满足并取交集；未给出目标题的具体端点与变式结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "已明确铁由Fe²⁺转为Fe³⁺，提供目标电子衡算所需的铁氧化终态；未重述电子数或高锰酸根的完整计量。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/examples/1/steps/2: 部分曝光理想选择窗口的交集方法，未解Fe/Mg阈值。 Excerpt: 两类条件的交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/examples/1/steps/2: 部分曝光0004窗口方法，未解决其具体端点。 Excerpt: 两类条件的交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0004-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "source_detail": "SUPPLEMENT docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/examples/1/steps/1: This identifies the Fe(II) to Fe(III) oxidation endpoint used in the target electron balance. The one-electron factor is inferable from the explicit +2/+3 states but is not restated; the Mn factor, ratio and target numerical answer are absent. Excerpt: 先把Fe²⁺氧化为Fe³⁺ Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-BASE-0013-APPLY-1."
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0003-APPLY-1",
+            "CHEM-FLOW-0003-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "已给出Fe²⁺转成Fe³⁺时每个亚铁失去一个电子；未给出高锰酸根的电子数或目标题的完整计量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已讲解杂质达标下界与目标保留上界取交集；未计算目标题铁、镁的具体阈值和数值窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0004",
+              "scope": "partial-answer",
+              "detail": "已讲解除杂与目标保留条件要同时满足并取交集；未给出目标题的具体端点与变式结论。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/diagram.svg#svg:text: A板两条各1e⁻箭头给出亚铁电子因子，部分曝光。 Excerpt: 两份1e⁻配一份2e⁻ docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/diagram/fallback: 部分曝光候选亚铁电子数。 Excerpt: 各失1e⁻ Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-BASE-0013-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/diagram.svg#svg:text: B板给出选择窗口交集方法，不给Fe/Mg候选数值。 Excerpt: 铁达标下界 ∩ 铜保留上界 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/diagram/fallback: 提供候选窗口方法，未给候选参数。 Excerpt: 铁达标下界与铜保留上界需取交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/diagram.svg#svg:text: B板给出0004第二题的通用关键方法。 Excerpt: 铁达标下界 ∩ 铜保留上界 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/diagram/fallback: 提供0004第二题的部分解法。 Excerpt: 铁达标下界与铜保留上界需取交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0004-APPLY-2."
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Preserve accepted partial-answer scope for the Fe electron factor and the two window-intersection methods. No high-permanganate five-electron number, 0.100 mol target iron result, Fe/Mg numerical window or FLOW0004 numerical window is shown.",
+        "Concept-only overlap excluded: example0 creates Fe³⁺ but does not explain its preferential lower-pH precipitation against Cu²⁺, so it does not answer own APPLY-2. Example1 /checks/2 repeats 0.100 mol Fe²⁺ only as a non-inherited given quantity, not the 0.0500 mol H₂O₂ or 0.100 mol H⁺ computed answers; do not add own APPLY-1.",
+        "The example1 BASE0013 contact is deliberately partial, grounded in the explicit Fe²⁺→Fe³⁺ endpoint, not a full replication of example0’s electron-balancing derivation.",
+        "SUPPLEMENT example1 → CHEM-BASE-0013-APPLY-1: docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0003/lesson.json#/examples/1/steps/1; exact excerpt “先把Fe²⁺氧化为Fe³⁺”. This identifies the Fe(II) to Fe(III) oxidation endpoint used in the target electron balance. The one-electron factor is inferable from the explicit +2/+3 states but is not restated; the Mn factor, ratio and target numerical answer are absent.",
+        "Acceptance source: docs/reviews/process-leaching-purification-five-20261004/acceptance.md, section “五区曝光”. Cross scopes are limited to core-answer/partial-answer; excluded concept-only overlap is documented above. The concept panel includes scope/concepts/pitfalls/recap; diagram includes the full fallback plus SVG."
+      ]
+    },
+    "CHEM-FLOW-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-FLOW-0004-APPLY-2",
+            "CHEM-PRIN-0031-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-FLOW-0003-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已指出Fe(OH)₃应使用氢氧根三次幂，并按残留阈值求条件；未代入目标题的数据或给出其最低pH。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已给出杂质下界与目标上界取交集的方法及端点判断；未计算目标题铁、镁的具体阈值和数值窗口。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0003",
+              "scope": "partial-answer",
+              "detail": "已把调价与改变除杂条件联系起来，并提示需要性质及窗口依据；未给出铁铜体系完整的先氧化理由和所需数据。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/concepts/1/body: 给候选的三次方表达式与按残留求根的方法，不给其Ksp值或pH3。 Excerpt: Ksp=c(Fe³⁺)c³(OH⁻) Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/concepts/3/body: 部分曝光Fe/Mg窗口交集法，未解其数值。 Excerpt: 除杂达标下界与目标保留上界同时写出 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/recap/2: 部分曝光候选选择窗口关键方法。 Excerpt: 窗口须同时照顾杂质标准与目标保留 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-FLOW-0003-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/concepts/3/body: 部分提示0003第二题调价与窗口关联，明确还需性质依据。 Excerpt: 先调价改变除杂条件 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/pitfalls/3: 部分提示调价与分离条件关联；没有给0003的完整先氧化理由。 Excerpt: 改变调价或其他工艺还需题给依据 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0003-APPLY-2."
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-PRIN-0031-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已指出Fe(OH)₃应使用氢氧根三次幂，并按残留阈值求条件；未代入目标题的数据或给出其最低pH。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/examples/0/transfer: 部分提供候选的幂次/阈值方法，不给其数据。 Excerpt: 若改成Fe(OH)₃，幂次是3 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-1."
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0004-APPLY-2",
+            "CHEM-PRIN-0031-APPLY-2",
+            "CHEM-FLOW-0004-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已给出杂质下界与目标上界取交集的方法及端点判断；未计算目标题铁、镁的具体阈值和数值窗口。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/examples/1/transfer: 部分给候选窗口方法，没有搬入3≤pH<9。 Excerpt: 所有目标约束取交集 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            },
+            {
+              "question_id": "CHEM-FLOW-0004-APPLY-1",
+              "origin": "renderer-reference-closure",
+              "renderer": "js/ui/pages-physics.js:117-118",
+              "source_pointer": "js/data/chemistry.js#/questions/CHEM-FLOW-0004-APPLY-1/answer",
+              "reason": "Appended own reference upgrades the repeated pH≥9 source fragment to full own-reference exposure. No additional accepted cross answer contact follows this exact answer."
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0004-APPLY-1",
+            "CHEM-FLOW-0004-APPLY-2",
+            "CHEM-PRIN-0031-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0031",
+              "scope": "partial-answer",
+              "detail": "已给出杂质下界与目标上界取交集的方法及端点判断；未计算目标题铁、镁的具体阈值和数值窗口。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-PRIN-0031-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/diagram.svg#svg:text: 部分给Fe/Mg候选通用窗口方法，不展示其Fe阈值。 Excerpt: 杂质下界与目标上界取交集 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/diagram/fallback: 提供候选交集与端点方法的部分曝光，数值属于本题。 Excerpt: 交集只在[5,6) Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-PRIN-0031-APPLY-2."
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Preserve the accepted FLOW0003-APPLY-2 partial contact only in concept. /concepts/3/body explicitly links pre-adjusting oxidation state to changing removal conditions and needing property/window evidence; /pitfalls/3 repeats that limitation. It omits the Fe²⁺→Fe³⁺ direction, Fe-versus-Cu comparison and the specific missing-data list, so it is not a core answer. Its inclusion follows accepted actual causal content, not shared pH vocabulary.",
+        "Concept-only overlap excluded: example0 and diagram’s M(OH)₂ calculation are not the Fe/Mg window solution merely because the value 9 and a hydroxide square root also occur in the target. The accepted PRIN0031-APPLY-2 contact is grounded in the actual intersection explanation in concept, example1 and diagram.",
+        "PRIN0031-APPLY-1 Fe(OH)₃ cubic-power migration occurs only in concept and example0. It is absent from example1 and SVG/fallback; do not propagate it to those panels.",
+        "Own-question supplement example1→APPLY-1 starts as a partial source-text contact. If the unchanged renderer appends each mapped own question’s full current reference, this displayed region must record full own-reference exposure; do not treat the source fragment as a reason to omit the ID.",
+        "SUPPLEMENT example1 → CHEM-FLOW-0004-APPLY-1: docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0004/lesson.json#/examples/1/assumptions/0; exact excerpt “也不与第一题pH≥9合并”. The first question’s exact pH bound is repeated while keeping the independent contexts separate. The same bound is repeated in /examples/1/checks/2.",
+        "Acceptance source: docs/reviews/process-leaching-purification-five-20261004/acceptance.md, section “五区曝光”. Cross scopes are limited to core-answer/partial-answer; excluded concept-only overlap is documented above. The concept panel includes scope/concepts/pitfalls/recap; diagram includes the full fallback plus SVG.",
+        "RENDERER CLOSURE CHECK example1: js/ui/pages-physics.js:117–118 appends current own APPLY-1 through answerContent. js/data/chemistry.js#/questions/CHEM-FLOW-0004-APPLY-1/answer gives only the M(OH)₂ residual calculation, OH⁻ square, pOH≤5, pH≥9, and the distinction between first turbidity and the required residual. It contains no Fe(OH)₃ cubic-power migration, no oxidation-state conditioning, and no new Fe/Mg window solution. Thus no additional accepted cross target is added beyond the region’s existing PRIN0031-APPLY-2 intersection contact. The content_revision is not an answer_revision and is not appended by answerContent here."
+      ]
+    },
+    "CHEM-FLOW-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-2",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已示范相邻阶段输入输出衔接及连续比例相乘；未给出目标题的铜质量计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示统一目标或原料当量基准后连接阶段保留比例；未计算目标题的金属量和总回收率。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已对照该步回收率与全程收率的不同分母；未给出目标题五水物的理论质量和回收率计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已说明把粗样中的非目标质量当作产品会使收率偏高，并提示核查组成；未给出目标题全部异常称量原因。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/concepts/3/body: 部分曝光0002两段保留率方法，不给其铜数值。 Excerpt: 中间基准衔接才连乘 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/recap/1: 部分曝光0002连续比例方法。 Excerpt: 连续比值须按同一目标或原料当量连接 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0002-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/concepts/3/body: 结合衔接比例讲统一衡算对象，部分曝光候选串联方法。 Excerpt: 不同物种的摩尔数不能无条件相加守恒 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/recap/1: 部分曝光候选统一元素/当量基准的方法。 Excerpt: 连续比值须按同一目标或原料当量连接 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/concepts/2/body: 部分曝光该步/全程区别，不给候选五水物质量。 Excerpt: R只看该步输入，Y回看原料理论基准 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/recap/1: 与全程对照，给候选分母区别。 Excerpt: 54/60=90%只描述该步回收 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/concepts/0/body: 部分解释候选超理论称量的组成核查方向，不认定唯一原因。 Excerpt: 非目标杂质同样计入粗质量 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/recap/2: 部分解释候选粗质量偏大，不据此唯一认定附着水或杂质。 Excerpt: 把6.0 g非目标计作产品 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-2."
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-2",
+            "CHEM-FLOW-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已示范相邻阶段输入输出衔接及连续比例相乘；未给出目标题的铜质量计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示统一目标或原料当量基准后连接阶段保留比例；未计算目标题的金属量和总回收率。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已对照该步回收率与全程收率的不同分母；未给出目标题五水物的理论质量和回收率计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "本区附带的当前原题参考说明，把杂质算成产品会使粗质量收率偏高；这提供异常称量的部分原因，未列出目标题的全部核查方向。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/examples/0/steps/4: 部分曝光0002串联比值原理，不混用其质量和本题mol。 Excerpt: 这个式子来自条件下的约分 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0002-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/examples/0/transfer: 部分曝光候选统一对象后连接保留比例的方法。 Excerpt: 明确的原料/元素/指定产品基准 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/examples/0/transfer: 部分曝光候选的该步分母区别。 Excerpt: 该步回收率也不等于全程收率 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "origin": "renderer-reference-closure",
+              "renderer": "js/ui/pages-physics.js:117-118",
+              "answer_renderer": "js/ui/pages-physics.js:54-59",
+              "source_pointer": "js/data/chemistry.js#/questions/CHEM-FLOW-0007-APPLY-2/answer",
+              "excerpt": "用粗质量得到$83.3\\%$，把杂质算成产品而偏高；报告时应同时说明纯度及收率的基准。",
+              "reason": "The example0 own-question supplement includes CHEM-FLOW-0007-APPLY-2. Because its current answer differs from the expanded example0 answer, the unchanged renderer appends that full current answer. The concrete coarse-mass impurity inflation clause therefore adds the already-accepted FLOW0005-APPLY-2 partial contact to this displayed region, although the authored example0 body alone did not contain it."
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0007-APPLY-2",
+            "CHEM-FLOW-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已说明把粗样中的非目标质量当作产品会使收率偏高，并提示核查组成；未给出目标题全部异常称量原因。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/examples/1/transfer: 部分列组成核查方向，未提供其26.0g/104%完整题解。 Excerpt: 附着母液或杂质等可能使粗质量偏大 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-2."
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0007-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-2",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-1",
+            "CHEM-FLOW-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已示范相邻阶段输入输出衔接及连续比例相乘；未给出目标题的铜质量计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0012",
+              "scope": "partial-answer",
+              "detail": "已展示统一目标或原料当量基准后连接阶段保留比例；未计算目标题的金属量和总回收率。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已对照该步回收率与全程收率的不同分母；未给出目标题五水物的理论质量和回收率计算。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0005",
+              "scope": "partial-answer",
+              "detail": "已说明把粗样中的非目标质量当作产品会使收率偏高，并提示核查组成；未给出目标题全部异常称量原因。"
+            }
+          ],
+          "provenance": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/diagram.svg#svg:text: 串联支路示范上一段输出作下一段分母，部分曝光0002方法。 Excerpt: R=54/60=90% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/diagram/fallback: 阶段输出作为后段分母，部分曝光0002比例方法。 Excerpt: R=54/60 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0002-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0012-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/diagram.svg#svg:text: 以统一当量从阶段结果回到原料基准，部分曝光候选方法。 Excerpt: Y = 54/100 = 54% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/diagram/fallback: 统一对象的连续去向核算，部分曝光候选，不解其盐质量。 Excerpt: 原料当量合计100 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-1",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/diagram.svg#svg:text: 与全程54/100对照，部分曝光该步/全程区别。 Excerpt: R=54/60=90% docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/diagram/fallback: 直接对照该步与全程基准，部分曝光候选。 Excerpt: R=54/60，Y=54/100 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-1."
+            },
+            {
+              "question_id": "CHEM-FLOW-0005-APPLY-2",
+              "source_detail": "docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/diagram.svg#svg:text: B非目标质量与偏高收率并列，部分曝光组成核查原因。 Excerpt: 误用粗质量 docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/diagram/fallback: 说明粗样中的非目标进入分子造成偏高，部分曝光候选原因。 Excerpt: 误用粗质量的条长60.0/72.0 Scope: retain only this concrete intermediate result, causal fragment or accepted solution method; the target question’s complete requested answer is not displayed in this region. Target checked against js/data/chemistry.js#/questions/CHEM-FLOW-0005-APPLY-2."
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Preserve partial-answer scopes for all four cross targets. The stage/whole-flow denominators and serial retention answer methods are in example0; the specific coarse-mass inflation/composition check is in example1. Neither cross target’s distinct input values, salt formula or exact result is supplied.",
+        "Concept-only overlap excluded: example1’s generic pure-mass/theoretical-mass ratio does not provide FLOW0005-APPLY-1’s five-hydrate mass or the distinct stage-versus-whole-flow statement. Example0’s non-target reaction path is not a claim that such material was weighed into the final crude product, so it does not expose FLOW0005-APPLY-2’s coarse-mass error.",
+        "Own-question supplement example0→APPLY-2 starts as the repeated computed 54.0 g intermediate. If the unchanged renderer appends each mapped own question’s full current reference, the display becomes full own-reference exposure and the ID must remain recorded. Do not confuse the 54 mol of example0 with the explicitly named 54.0 g of example1.",
+        "SUPPLEMENT example0 → CHEM-FLOW-0007-APPLY-2: docs/collaboration/submissions/process-leaching-purification-five/CHEM-FLOW-0007/lesson.json#/examples/0/checks/2; exact excerpt “不用第二题54.0 g与其拼接”. The second question’s computed pure-target mass 54.0 g is explicitly repeated, although the example does not repeat its 75.0%/83.3% yields.",
+        "Acceptance source: docs/reviews/process-leaching-purification-five-20261004/acceptance.md, section “五区曝光”. Cross scopes are limited to core-answer/partial-answer; excluded concept-only overlap is documented above. The concept panel includes scope/concepts/pitfalls/recap; diagram includes the full fallback plus SVG.",
+        "RENDERER CLOSURE SUPPLEMENT example0 → CHEM-FLOW-0005-APPLY-2 (partial-answer): js/ui/pages-physics.js:117–118 appends mapped own APPLY-2’s current answer through answerContent at lines54–59. Exact source js/data/chemistry.js#/questions/CHEM-FLOW-0007-APPLY-2/answer contains “把杂质算成产品而偏高”. This closes the displayed-region exposure; earlier concept-only discussion refers only to the authored example0 body, not its appended current reference. No new aggregate cross target is introduced.",
+        "The appended current own APPLY-2 reference has no answer_revision, plain_explanation or target new numerical results beyond its displayed answer. Its generic rubric adds no additional accepted cross contact. Existing historical response snapshots are user-specific and are not synthesized or altered by this projection."
+      ]
+    },
+    "CHEM-FLOW-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0006-APPLY-1",
+            "CHEM-FLOW-0006-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "已讲新鲜量等于总需求减内部回用；未给该题CO2数值或全厂排放判断。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0006-APPLY-1",
+            "CHEM-FLOW-0006-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "已讲新鲜量等于总需求减内部回用；未给该题CO2数值或全厂排放判断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0006-APPLY-2",
+            "CHEM-FLOW-0006-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "已讲新鲜量等于总需求减内部回用；未给该题CO2数值或全厂排放判断。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0006-APPLY-1",
+            "CHEM-FLOW-0006-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0010-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0010",
+              "scope": "partial-answer",
+              "detail": "已讲新鲜量等于总需求减内部回用；未给该题CO2数值或全厂排放判断。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-FLOW-0010-APPLY-2\",\"locator\":\"/concepts/0/body\",\"excerpt\":\"R只在内部兜圈，不再算外部新投入\",\"reason\":\"部分曝光：提供两单元CO2回用题所需的内部循环抵消思路，未给该题数值。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-FLOW-0010-APPLY-2\",\"locator\":\"/examples/0/steps/0\",\"excerpt\":\"给混合点列T=100+R\",\"reason\":\"部分交叉曝光：展示总进料由新鲜与回用组成、内部回用不重复算外部投入，给出两单元CO2题扣除内部回用的关键路径；未给该题CO2数值或全厂排放结论。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-FLOW-0010-APPLY-2\",\"locator\":\"svg:text\",\"excerpt\":\"全流程边界（回用在内部）\",\"reason\":\"部分交叉曝光：展示总进料由新鲜与回用组成、内部回用不重复算外部投入，给出两单元CO2题扣除内部回用的关键路径；未给该题CO2数值或全厂排放结论。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-FLOW-0010-APPLY-2\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"全流程虚线边界内回用不跨边界\",\"reason\":\"部分交叉曝光：展示总进料由新鲜与回用组成、内部回用不重复算外部投入，给出两单元CO2题扣除内部回用的关键路径；未给该题CO2数值或全厂排放结论。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-FLOW-0010-APPLY-2\",\"locator\":\"/recap/0\",\"excerpt\":\"内部循环不跨全边界；T=F+R属于混合点的设备账\",\"reason\":\"部分交叉曝光：展示总进料由新鲜与回用组成、内部回用不重复算外部投入，给出两单元CO2题扣除内部回用的关键路径；未给该题CO2数值或全厂排放结论。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "补充 example0→本课APPLY-2：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/examples/0/steps/1“一遍反应把0.40T变成产品P，余下U=0.60T。”及/checks/1“总利用率100/100=100%，单程仍是40%”给出变式所需U、P与P/F基准；未单靠这些句子给排放10%答案。映射后现有渲染器同时附该原题完整参考。",
+        "补充 example1→本课APPLY-1：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/examples/1/checks/1“U=R+D；混合点闭合：T=F+R”及/steps/0“U=0.60T”重复基础题的关键混合及未反应账；不是把仅相同题设数字当答案。映射后现有渲染器附该题完整参考。",
+        "补充 example1→CHEM-FLOW-0010-APPLY-2：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0006/lesson.json#/examples/1/checks/1“混合点闭合：T=F+R”及/checks/0外部P+D=100账重复内部回用抵消的关键路径；该接触已在接纳examples聚合中，仅增加实际重复区域。",
+        "18条修复保留核对通过：FLOW0006→FLOW0010/APPLY2的examples/SVG/fallback/other_text四条；FLOW0009→PRIN0036/APPLY1五区五条；PRIN0036→FLOW0009/APPLY1的concepts/examples/SVG/fallback四条及other_text→FLOW0011/APPLY2一条；PRIN0040→BASE0020/APPLY1的examples/SVG/fallback/other_text四条。所有现有接纳目标在投影并集中保留，未新增候选题。"
+      ]
+    },
+    "CHEM-FLOW-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0008-APPLY-1",
+            "CHEM-FLOW-0008-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "core-answer",
+              "detail": "已给出“短时高温产物较多不能推出吸热”的判断及速率理由，并指出须先确认两组达到平衡。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0020-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0020",
+              "scope": "partial-answer",
+              "detail": "已区分短时速率与平衡，给出温度比较的解释方向；未完整解释先升后降曲线。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0008-APPLY-1"
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0008-APPLY-2",
+            "CHEM-PRIN-0015-APPLY-2",
+            "CHEM-PRIN-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0015-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0015",
+              "scope": "partial-answer",
+              "detail": "已指出短时转化不足以判断吸放热；未完整展开确认两组达到平衡的验证方法。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0020-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0020",
+              "scope": "partial-answer",
+              "detail": "已区分短时速率与平衡，给出温度比较的解释方向；未完整解释先升后降曲线。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0008-APPLY-1",
+            "CHEM-FLOW-0008-APPLY-2"
+          ],
+          "cross_question_exposures": []
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0008/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-PRIN-0015-APPLY-2\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"短时高温产物较多不能单独推出正向吸热\",\"reason\":\"关键判断及理由已曝光：短时高温产物较多不能单独推出正向吸热，应先确认是否达到平衡；未具体展开延长时间验证平台等实验判据。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0008/lesson.json#/exposure/concepts/reasons/3：{\"question_id\":\"CHEM-PRIN-0020-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"短时高温产物较多不能单独推出正向吸热\",\"reason\":\"部分曝光：提示动力学与平衡要分开，未提供候选实测数据或唯一机理。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0008/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-PRIN-0015-APPLY-2\",\"locator\":\"/examples/1/transfer\",\"excerpt\":\"短时数据不足以独立判定吸放热或最优工况\",\"reason\":\"部分曝光：指出短时转化证据的限制。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0008/lesson.json#/exposure/examples/reasons/3：{\"question_id\":\"CHEM-PRIN-0020-APPLY-1\",\"locator\":\"/examples/1/transfer\",\"excerpt\":\"短时数据不足以独立判定吸放热或最优工况\",\"reason\":\"部分曝光：指出短时转化证据的限制。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "拆分：examples聚合对PRIN-0015-APPLY-2及PRIN-0020-APPLY-1的定位均为docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0008/lesson.json#/examples/1/transfer，不扩散到example0或diagram。保留修复的concepts PRIN-0015-APPLY-2理由，concept按core-answer、example1按partial-answer。",
+        "三条修复reason原文按接纳记录保留：FLOW0008 /exposure/concepts/reasons对应PRIN0015/APPLY2；FLOW0009 /exposure/concepts/reasons与/exposure/other_text/reasons对应PRIN0040/APPLY1。投影前后源文件未写入。"
+      ]
+    },
+    "CHEM-FLOW-0009": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0009-APPLY-1",
+            "CHEM-FLOW-0009-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "已讲Na+迁入阴极室补偿OH−及电子计量；概念区未给0.200 mol迁移答案。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "已讲Cl2与电子的1∶2计量；未给Cu2+还原及铜量，只有阳极部分依据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0009-APPLY-1",
+            "CHEM-FLOW-0009-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "core-answer",
+              "detail": "已给出Na+补偿0.200 mol及H2 0.100 mol，覆盖该膜迁移题的关键数值和关系。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "已给出0.200 mol电子对应Cl2 0.100 mol；未给Cu2+还原及铜量，只有阳极部分答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0009-APPLY-2"
+          ],
+          "cross_question_exposures": []
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0009-APPLY-1",
+            "CHEM-FLOW-0009-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "core-answer",
+              "detail": "已给出Na+补偿0.200 mol及H2 0.100 mol，覆盖该膜迁移题的关键数值和关系。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "已给出0.200 mol电子对应Cl2 0.100 mol；未给Cu2+还原及铜量，只有阳极部分答案。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-PRIN-0040-APPLY-1\",\"locator\":\"/concepts/2/body\",\"excerpt\":\"Na+向阴极室迁移\",\"reason\":\"部分交叉曝光：给出Na+进入阴极室补偿OH−的方向和关系，并说明OH−/电子计量；本区未展示0.200 mol数值答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/concepts/reasons/3：{\"question_id\":\"CHEM-PRIN-0036-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"每2 mol电子对应1 mol H2及1 mol Cl2\",\"reason\":\"部分交叉曝光：本区展示氯离子氧化的电子/Cl2关系，与氯化铜题阳极部分相同；未展示Cu2+还原及铜量，不能视为该题完整答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-PRIN-0040-APPLY-1\",\"locator\":\"/examples/0/checks/2\",\"excerpt\":\"0.200 mol OH−需要0.200 mol单位正电荷补偿\",\"reason\":\"跨课曝光：本图文给出了0.20 mol OH−的Na+补偿及相应电子/氢气关系，与膜课第一题等价；没有据此写入用户记录。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/examples/reasons/3：{\"question_id\":\"CHEM-PRIN-0036-APPLY-1\",\"locator\":\"/examples/0/steps/3\",\"excerpt\":\"阳极2Cl−→Cl2+2e−，同一外电路仍是0.200 mol电子，n(Cl2)=0.100 mol。\",\"reason\":\"部分交叉曝光：本区展示氯离子氧化的电子/Cl2关系，与氯化铜题阳极部分相同；未展示Cu2+还原及铜量，不能视为该题完整答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-PRIN-0040-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"Na+ 0.200 mol\",\"reason\":\"跨课曝光：本图文给出了0.20 mol OH−的Na+补偿及相应电子/氢气关系，与膜课第一题等价；没有据此写入用户记录。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/diagram_svg/reasons/3：{\"question_id\":\"CHEM-PRIN-0036-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"Cl2 0.100 mol\",\"reason\":\"部分交叉曝光：本区展示氯离子氧化的电子/Cl2关系，与氯化铜题阳极部分相同；未展示Cu2+还原及铜量，不能视为该题完整答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-PRIN-0040-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"Na+ 0.200 mol从阳极室进入阴极室\",\"reason\":\"跨课曝光：本图文给出了0.20 mol OH−的Na+补偿及相应电子/氢气关系，与膜课第一题等价；没有据此写入用户记录。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/diagram_fallback/reasons/3：{\"question_id\":\"CHEM-PRIN-0036-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"Cl2 0.100 mol从左侧独立向上离开\",\"reason\":\"部分交叉曝光：本区展示氯离子氧化的电子/Cl2关系，与氯化铜题阳极部分相同；未展示Cu2+还原及铜量，不能视为该题完整答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-PRIN-0040-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"OH−/电子为1∶1\",\"reason\":\"部分交叉曝光：给出OH−/电子1∶1及Na+迁移而不还原的提示；本区未展示Na+迁移0.200 mol的数值答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/exposure/other_text/reasons/3：{\"question_id\":\"CHEM-PRIN-0036-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"两气/电子各为1∶2\",\"reason\":\"部分交叉曝光：本区展示氯离子氧化的电子/Cl2关系，与氯化铜题阳极部分相同；未展示Cu2+还原及铜量，不能视为该题完整答案。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "补充 example0→本课APPLY-2：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/examples/0/steps/5“检查两室保持分隔，Na+向阴极室迁移，而Cl2和H2各自从对应电极侧离开”及/transfer产品交叉损失补充了膜选择迁移/隔离产品这一部分答案；未单靠这段给稀碱歧化式。映射后现有渲染器附本课APPLY-2完整参考。",
+        "concept合并保留已修复的两条PRIN-0040-APPLY-1 reason（/exposure/concepts及/other_text），不把它们说成已见0.200 mol数值；example0及diagram才是等价数值core-answer。",
+        "concept-only排除：example1在docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0009/lesson.json#/examples/1/steps/3仅说膜须选择性离子传导以形成电荷补偿；未指出Na+、水还原OH−/电子1∶1或0.20 mol迁移量，不将聚合的PRIN-0040-APPLY-1接触扩散到该例。Cl歧化的内部电子平衡也不当作PRIN-0036阳极放电计量。"
+      ]
+    },
+    "CHEM-FLOW-0010": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "已讲NaHCO3分解的2∶1∶1∶1计量；未算该题0.20 mol原料对应的产物量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-ELEM-0003-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "已讲NaHCO3分解的2∶1∶1∶1计量；未算该题0.20 mol原料对应的产物量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0010-APPLY-2",
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-ELEM-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "已讲NaHCO3分解的2∶1∶1∶1计量；未算该题0.20 mol原料对应的产物量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0010-APPLY-1",
+            "CHEM-FLOW-0010-APPLY-2",
+            "CHEM-ELEM-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0003-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0003",
+              "scope": "partial-answer",
+              "detail": "已讲NaHCO3分解的2∶1∶1∶1计量；未算该题0.20 mol原料对应的产物量。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-ELEM-0003-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"2NaHCO3→Na2CO3+CO2+H2O\",\"reason\":\"部分曝光：给出NaHCO3完全分解的系数关系，能用于候选0.20 mol情境；未另算候选数值或气体物态。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-ELEM-0003-APPLY-1\",\"locator\":\"/examples/0/steps/1\",\"excerpt\":\"中间物与纯碱系数2∶1\",\"reason\":\"部分曝光：给出NaHCO3完全分解的系数关系，能用于候选0.20 mol情境；未另算候选数值或气体物态。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-ELEM-0003-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"2 mol中间物 → 1 mol纯碱\",\"reason\":\"部分曝光：给出NaHCO3完全分解的系数关系，能用于候选0.20 mol情境；未另算候选数值或气体物态。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-ELEM-0003-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"2.00 mol NaHCO3分出三支\",\"reason\":\"部分曝光：给出NaHCO3完全分解的系数关系，能用于候选0.20 mol情境；未另算候选数值或气体物态。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-ELEM-0003-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"系数2∶1∶1∶1\",\"reason\":\"部分曝光：给出NaHCO3完全分解的系数关系，能用于候选0.20 mol情境；未另算候选数值或气体物态。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "补充 example1→本课APPLY-1和CHEM-ELEM-0003-APPLY-1：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0010/lesson.json#/examples/1/checks/0“煅烧账2.00 mol NaHCO3→1.00 mol Na2CO3+1.00 mol CO2+1.00 mol H2O”实际重复原题1关键计量及候选2∶1∶1∶1关系。ELEM候选仍partial-answer，不能把2.00→1.00当成其0.20→0.10数值已展示。",
+        "渲染附加参考闭包：example0本来就显示本课APPLY-1完整当前参考；js/data/chemistry.js#/questions/CHEM-FLOW-0010-APPLY-1/answer末句“煅烧产生的气体若返回上游，必须在循环收支中扣除重复计算”直接给本课APPLY-2内部回用关键步骤，因此example0也登记APPLY-2；这会按现有渲染器附出完整APPLY-2参考。依据js/ui/pages-physics.js:113-115，非修改源讲义或题库。"
+      ]
+    },
+    "CHEM-FLOW-0011": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "已讲Cl2与Br2为1∶1、Br−与Br2为2∶1；概念区未给该题整组数值。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "core-answer",
+              "detail": "已给出Cl2和Br2各0.0500 mol、Br−和电子各0.100 mol，覆盖该题完整关键答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0011-APPLY-2"
+          ],
+          "cross_question_exposures": []
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "core-answer",
+              "detail": "已给出Cl2和Br2各0.0500 mol、Br−和电子各0.100 mol，覆盖该题完整关键答案。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0011/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-ELEM-0014-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"Cl2+2Br−→Br2+2Cl−\",\"reason\":\"与候选Cl2氧化Br−反应实质重合；例题、图及备用解释已给0.0500 mol Cl2→0.0500 mol Br2及0.100 mol Br−的完整关键答案，其余区给计量提示。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0011/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-ELEM-0014-APPLY-1\",\"locator\":\"/examples/0/steps/1\",\"excerpt\":\"n(Cl2)=0.100/2=0.0500 mol，同时n(Br2)=0.0500 mol\",\"reason\":\"与候选Cl2氧化Br−反应实质重合；例题、图及备用解释已给0.0500 mol Cl2→0.0500 mol Br2及0.100 mol Br−的完整关键答案，其余区给计量提示。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0011/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-ELEM-0014-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"Cl2 0.0500 mol，与Br2系数相同\",\"reason\":\"与候选Cl2氧化Br−反应实质重合；例题、图及备用解释已给0.0500 mol Cl2→0.0500 mol Br2及0.100 mol Br−的完整关键答案，其余区给计量提示。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0011/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-ELEM-0014-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"Br2 0.0500 mol\",\"reason\":\"与候选Cl2氧化Br−反应实质重合；例题、图及备用解释已给0.0500 mol Cl2→0.0500 mol Br2及0.100 mol Br−的完整关键答案，其余区给计量提示。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0011/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-ELEM-0014-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"Br−/Br2为2∶1\",\"reason\":\"与候选Cl2氧化Br−反应实质重合；例题、图及备用解释已给0.0500 mol Cl2→0.0500 mol Br2及0.100 mol Br−的完整关键答案，其余区给计量提示。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "拆分：CHEM-ELEM-0014-APPLY-1在concept为反应/比例提示，在example0及diagram为整组相同数值core-answer。example1独立镁模型，未显示Br/Cl2计量；不复制提溴接触。"
+      ]
+    },
+    "CHEM-FLOW-0012": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-2",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已讲先求目标元素初量、再逐步乘保留率；未给该铜矿题的18.0 g和14.4 g。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已讲分母衔接的比例相乘及总率基准；未给该题转化、选择性、回收的54%数值链。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已讲先求目标元素初量、再逐步乘保留率；未给该铜矿题的18.0 g和14.4 g。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已讲分母衔接的比例相乘及总率基准；未给该题转化、选择性、回收的54%数值链。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-FLOW-0012-APPLY-2",
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已讲先求目标元素初量、再逐步乘保留率；未给该铜矿题的18.0 g和14.4 g。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已讲分母衔接的比例相乘及总率基准；未给该题转化、选择性、回收的54%数值链。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-FLOW-0012-APPLY-1",
+            "CHEM-FLOW-0012-APPLY-2",
+            "CHEM-FLOW-0002-APPLY-1",
+            "CHEM-FLOW-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0002-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0002",
+              "scope": "partial-answer",
+              "detail": "已讲先求目标元素初量、再逐步乘保留率；未给该铜矿题的18.0 g和14.4 g。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0007-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0007",
+              "scope": "partial-answer",
+              "detail": "已讲分母衔接的比例相乘及总率基准；未给该题转化、选择性、回收的54%数值链。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-FLOW-0002-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"每步保留率的分母是上一步进入该步的目标元素量\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/concepts/reasons/3：{\"question_id\":\"CHEM-FLOW-0007-APPLY-1\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"每步保留率的分母是上一步进入该步的目标元素量\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-FLOW-0002-APPLY-1\",\"locator\":\"/examples/0/steps/4\",\"excerpt\":\"0.900×0.800×0.950\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/examples/reasons/3：{\"question_id\":\"CHEM-FLOW-0007-APPLY-1\",\"locator\":\"/examples/0/steps/4\",\"excerpt\":\"0.900×0.800×0.950\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-FLOW-0002-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"总回收68.4%\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/diagram_svg/reasons/3：{\"question_id\":\"CHEM-FLOW-0007-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"总回收68.4%\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-FLOW-0002-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"总回收率20.52/30.0=68.4%\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/diagram_fallback/reasons/3：{\"question_id\":\"CHEM-FLOW-0007-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"总回收率20.52/30.0=68.4%\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-FLOW-0002-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"串联比例先核来源与各步分母衔接\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/exposure/other_text/reasons/3：{\"question_id\":\"CHEM-FLOW-0007-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"串联比例先核来源与各步分母衔接\",\"reason\":\"部分曝光：展示依次保留再以初始目标量求总率的共同方法；没有搬入候选数字，且不把此元素回收定义无条件等同于候选X/S/R或循环模型。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "补充 example1→本课APPLY-1：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-FLOW-0012/lesson.json#/examples/1/checks/2“原子经济性与本课第一题68.4%元素回收率的分母、边界不同，不能混称。”直接重复第一题总回收率数值。",
+        "渲染附加参考闭包：example1映射本课APPLY-1后，js/ui/pages-physics.js:113-115附出js/data/chemistry.js#/questions/CHEM-FLOW-0012-APPLY-1/answer，其中“30.0×0.90×0.80×0.95=20.52”“0.90×0.80×0.95=68.4%”及初始目标金属30.0 g，重复接纳的CHEM-FLOW-0002-APPLY-1、CHEM-FLOW-0007-APPLY-1共同方法；故两跨题在example1亦为partial-answer。单独乙醇原子经济性并不构成这两候选答案接触。"
+      ]
+    },
+    "CHEM-PRIN-0036": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-FLOW-0011-APPLY-2",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-2",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "已指出水和介质会改变电极反应，不能直接套用熔盐半式；未给镁量及电子量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已讲铜量等于电子量除以2；未给电流与时间换算、80%效率处理及最终铜量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已讲铜的两电子计量及同电量换算；未给银的一电子关系和由银量求串联电量的起点。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已讲Cl2与电子的1∶2计量；未讲由NaOH求电子量及H2产量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已讲铜量等于电子量除以2；未给电流与时间换算、80%效率处理及最终铜量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cu 0.10 mol；未讲如何由银量确定串联电量。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cl2 0.10 mol；未讲由NaOH求电子量和H2产量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已讲铜量等于电子量除以2；未给电流与时间换算、80%效率处理及最终铜量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cu 0.10 mol；未讲如何由银量确定串联电量。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cl2 0.10 mol；未讲由NaOH求电子量和H2产量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已讲铜量等于电子量除以2；未给电流与时间换算、80%效率处理及最终铜量。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cu 0.10 mol；未讲如何由银量确定串联电量。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已给出0.20 mol电子对应Cl2 0.10 mol；未讲由NaOH求电子量和H2产量。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-FLOW-0011-APPLY-2\",\"locator\":\"/concepts/1/body\",\"excerpt\":\"换成水溶液/熔盐均可能改变候选反应\",\"reason\":\"部分曝光：提供镁盐水溶液不能直接套熔盐半式的介质判断，未给镁量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/concepts/reasons/3：{\"question_id\":\"CHEM-PRIN-0037-APPLY-1\",\"locator\":\"/concepts/2/body\",\"excerpt\":\"Cu和Cl2每生成1 mol都各对应2 mol电子\",\"reason\":\"部分曝光：给出铜的两电子计量，未展示候选的电流/时间或银的串联起始换算。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/concepts/reasons/4：{\"question_id\":\"CHEM-PRIN-0037-APPLY-2\",\"locator\":\"/concepts/2/body\",\"excerpt\":\"Cu和Cl2每生成1 mol都各对应2 mol电子\",\"reason\":\"部分曝光：给出铜的两电子计量，未展示候选的电流/时间或银的串联起始换算。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/concepts/reasons/5：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/concepts/2/body\",\"excerpt\":\"Cu和Cl2每生成1 mol都各对应2 mol电子\",\"reason\":\"部分交叉曝光：给出每1 mol Cl2对应2 mol电子的氯碱题关键计量，未给由NaOH确定电子量或H2产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-PRIN-0037-APPLY-1\",\"locator\":\"/examples/0/steps/3\",\"excerpt\":\"n(Cu)=0.20/2=0.10 mol\",\"reason\":\"部分曝光：铜量换算与候选有关；串联槽同电量的前提仍需另建立。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/examples/reasons/3：{\"question_id\":\"CHEM-PRIN-0037-APPLY-2\",\"locator\":\"/examples/0/steps/3\",\"excerpt\":\"n(Cu)=0.20/2=0.10 mol\",\"reason\":\"部分曝光：铜量换算与候选有关；串联槽同电量的前提仍需另建立。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/examples/reasons/4：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/examples/0/steps/4\",\"excerpt\":\"阳极每1 mol Cl2放出2 mol电子，同一电路通过0.20 mol，故n(Cl2)=0.10 mol。\",\"reason\":\"部分交叉曝光：给出氯离子氧化的电子/Cl2计量；数值区域还展示0.20 mol电子对应0.10 mol Cl2。未给氯碱题由NaOH确定电子量及阴极H2的完整路径。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-PRIN-0037-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"Cu沉积 0.10 mol\",\"reason\":\"部分曝光：给出与0.20 mol电子对应的铜量，但没有候选的完整条件链。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_svg/reasons/3：{\"question_id\":\"CHEM-PRIN-0037-APPLY-2\",\"locator\":\"svg:text\",\"excerpt\":\"Cu沉积 0.10 mol\",\"reason\":\"部分曝光：给出与0.20 mol电子对应的铜量，但没有候选的完整条件链。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_svg/reasons/4：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"Cl2 0.10 mol\",\"reason\":\"部分交叉曝光：给出氯离子氧化的电子/Cl2计量；数值区域还展示0.20 mol电子对应0.10 mol Cl2。未给氯碱题由NaOH确定电子量及阴极H2的完整路径。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-PRIN-0037-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"同一电路0.20 mol电子\",\"reason\":\"部分曝光：读者已见该电子量下铜为0.10 mol，未说明银槽如何给出电量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_fallback/reasons/3：{\"question_id\":\"CHEM-PRIN-0037-APPLY-2\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"同一电路0.20 mol电子\",\"reason\":\"部分曝光：读者已见该电子量下铜为0.10 mol，未说明银槽如何给出电量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/diagram_fallback/reasons/4：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"阳极生成Cl2 0.10 mol气泡\",\"reason\":\"部分交叉曝光：给出氯离子氧化的电子/Cl2计量；数值区域还展示0.20 mol电子对应0.10 mol Cl2。未给氯碱题由NaOH确定电子量及阴极H2的完整路径。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-FLOW-0011-APPLY-2\",\"locator\":\"/pitfalls/1\",\"excerpt\":\"水溶液中的水、电极材料、反应物耗尽与实际效率都可能改变主反应\",\"reason\":\"部分交叉曝光：明确水溶液中的水会改变电极主反应，提供镁盐水溶液不能直接套熔盐半式的关键介质判断；未给镁量、电子量或镁的完整制备路径。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "补充 example1→本课APPLY-1与两CHEM-PRIN-0037候选：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/examples/1/steps/3“若阴极主反应是Cu2++2e−→Cu”明确重复铜两电子还原关键式；不是只因同含铜而扩散。",
+        "渲染附加参考闭包：example1映射本课APPLY-1后附出js/data/chemistry.js#/questions/CHEM-PRIN-0036-APPLY-1/answer“两半反应每摩尔产物都对应两摩尔电子，因此各为0.10 mol”，从而该区域还有CHEM-FLOW-0009-APPLY-1的Cl2数值partial-answer；它未给NaOH确定电子量或H2量。此跨题已在接纳examples聚合中，只扩到真实重复区域。",
+        "保留18条修复中的other_text→FLOW-0011-APPLY-2：docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0036/lesson.json#/pitfalls/1“水溶液中的水…可能改变主反应”，故concept有partial-answer。example1 /transfer只泛称材料、介质、阶段改变要重建物料账，未再讲水参与阴极竞争，按concept-only留在notes，不扩散FLOW-0011-APPLY-2到example1或diagram。",
+        "候选区分：PRIN-0037-APPLY-1实际是1.00 A×9650 s及80%效率题，不是银/铜串联题；运行时detail分别说明缺电流时间效率链和缺银一电子起点。接纳原reason文本保持在上方provenance，不改原稿。"
+      ]
+    },
+    "CHEM-PRIN-0040": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "已讲二价离子按2n计入电荷账；未给Na/Mg/Cl组合或0.40 mol Cl−答案。"
+            },
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已讲OH−、电子、H2和Na+补偿关系；未给Cl2的阳极反应及产量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-FLOW-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已给出OH−、电子、Na+各0.20 mol和H2 0.10 mol；未给Cl2的阳极反应及产量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-BASE-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "已讲二价离子按2n计入电荷账；未给Na/Mg/Cl组合或0.40 mol Cl−答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-FLOW-0009-APPLY-1",
+            "CHEM-BASE-0020-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0009-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0009",
+              "scope": "partial-answer",
+              "detail": "已给出OH−、电子、Na+各0.20 mol和H2 0.10 mol；未给Cl2的阳极反应及产量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "已讲二价离子按2n计入电荷账；未给Na/Mg/Cl组合或0.40 mol Cl−答案。"
+            }
+          ]
+        }
+      },
+      "notes": [
+        "范围：concept只合并/scope、/concepts、/pitfalls、/recap；example0/1各自显示完整对应/examples项及现有渲染器附加的已映射本课原题当前参考；diagram合并/diagram/fallback与diagram.svg的实际文本。跨课题不会被渲染器附加完整参考。",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/concepts/reasons/2：{\"question_id\":\"CHEM-BASE-0020-APPLY-1\",\"locator\":\"/concepts/3/body\",\"excerpt\":\"二价M2+每mol为2 mol电荷当量\",\"reason\":\"部分曝光：提供电中性题中镁离子的电荷权重，未给Na/Mg/Cl完整数值解。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/concepts/reasons/3：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/concepts/2/body\",\"excerpt\":\"并生成0.5 mol H2\",\"reason\":\"部分交叉曝光：共享OH−/电子/Na+/H2计量，与氯碱题0.200 mol模型重合；本课未给Cl2的阳极半式和产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/examples/reasons/2：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/examples/0/steps/4\",\"excerpt\":\"n(H2)=0.20/2=0.10 mol\",\"reason\":\"部分交叉曝光：共享OH−/电子/Na+/H2计量，与氯碱题0.200 mol模型重合；本课未给Cl2的阳极半式和产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/examples/reasons/3：{\"question_id\":\"CHEM-BASE-0020-APPLY-1\",\"locator\":\"/examples/1/steps/1\",\"excerpt\":\"每1 mol M2+承载2 mol单位正电荷\",\"reason\":\"部分曝光：给出二价阳离子的电荷当量权重，直接支持候选中Mg2+按2n计入电中性账的关键步骤；未给Na/Mg/Cl完整组合或0.40 mol Cl−答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/diagram_svg/reasons/2：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"H2 0.10 mol\",\"reason\":\"部分交叉曝光：共享OH−/电子/Na+/H2计量，与氯碱题0.200 mol模型重合；本课未给Cl2的阳极半式和产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/diagram_svg/reasons/3：{\"question_id\":\"CHEM-BASE-0020-APPLY-1\",\"locator\":\"svg:text\",\"excerpt\":\"1 mol M2+ ↔ 2 mol单位正电荷\",\"reason\":\"部分曝光：给出二价阳离子的电荷当量权重，直接支持候选中Mg2+按2n计入电中性账的关键步骤；未给Na/Mg/Cl完整组合或0.40 mol Cl−答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/diagram_fallback/reasons/2：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"OH− 0.20 mol及H2 0.10 mol\",\"reason\":\"部分交叉曝光：共享OH−/电子/Na+/H2计量，与氯碱题0.200 mol模型重合；本课未给Cl2的阳极半式和产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/diagram_fallback/reasons/3：{\"question_id\":\"CHEM-BASE-0020-APPLY-1\",\"locator\":\"/diagram/fallback\",\"excerpt\":\"表示1 mol二价离子承载2 mol电荷当量\",\"reason\":\"部分曝光：给出二价阳离子的电荷当量权重，直接支持候选中Mg2+按2n计入电中性账的关键步骤；未给Na/Mg/Cl完整组合或0.40 mol Cl−答案。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/other_text/reasons/2：{\"question_id\":\"CHEM-FLOW-0009-APPLY-1\",\"locator\":\"/recap/0\",\"excerpt\":\"Na+迁入补偿\",\"reason\":\"部分交叉曝光：共享OH−/电子/Na+/H2计量，与氯碱题0.200 mol模型重合；本课未给Cl2的阳极半式和产量。\"}",
+        "接纳记录保留 docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/exposure/other_text/reasons/3：{\"question_id\":\"CHEM-BASE-0020-APPLY-1\",\"locator\":\"/pitfalls/0\",\"excerpt\":\"二价只决定电荷当量权重\",\"reason\":\"部分曝光：给出二价阳离子的电荷当量权重，直接支持候选中Mg2+按2n计入电中性账的关键步骤；未给Na/Mg/Cl完整组合或0.40 mol Cl−答案。\"}",
+        "现有接纳映射未发现仅声明concept-only的条目；其跨题条目都给出目标题的具体判断、关系或关键步骤。这里只把确实未给目标答案依据的额外主题重合记入notes，未加入答案接触映射。",
+        "拆分：BASE-0020-APPLY-1定位docs/collaboration/submissions/process-cycles-electrochemistry-eight/CHEM-PRIN-0040/lesson.json#/examples/1/steps/1“每1 mol M2+承载2 mol单位正电荷”，只在example1登记；FLOW-0009-APPLY-1定位/examples/0/steps/4“n(H2)=0.20/2=0.10 mol”，只在example0登记。concept与diagram各自都有两类内容。",
+        "concept-only排除：example0虽以+0.20与−0.20说明电荷补偿，但未给Mg2+/二价权重，不能将聚合BASE-0020-APPLY-1理由复制到它。example1只算二价载流量且明确不继承Na+身份、0.20 mol数字；未呈现OH−/H2计量，因此不登记FLOW-0009-APPLY-1或本课APPLY-1。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="破除虚假二元对立示意图：从一维直线顶死跃升到引入第三变量的二维坐标系">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #ffffff; stroke: #dce4e0; stroke-width: 1.2; }
+      .hdr-red { fill: #fdf1ef; stroke: #e3b3ab; stroke-width: 1; }
+      .hdr-red-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .hdr-teal { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-teal-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .line-1d { stroke: #8aa39a; stroke-width: 2.2; }
+      .collide-arr { stroke: #b84a39; stroke-width: 2.4; }
+      .pole-box { fill: #f4f6f5; stroke: #8aa39a; stroke-width: 1.5; }
+      .pole-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .dead-card { fill: #fdf9f8; stroke: #e8cbc5; stroke-width: 1.1; }
+      .dead-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .dead-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .dead-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .jump-arr { stroke: #c48b2e; stroke-width: 3; }
+      .jump-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .axis-2d { stroke: #52605b; stroke-width: 1.8; }
+      .axis-lbl { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .q-teal { fill: #edf5f1; stroke: #245f52; stroke-width: 1.7; }
+      .q-teal-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .q-amber { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.7; }
+      .q-amber-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .q-dim { fill: #f7f8f7; stroke: #d5dcd9; stroke-width: 1.1; stroke-dasharray: 4 3; }
+      .q-dim-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #7b8883; text-anchor: middle; dominant-baseline: central; }
+      .q-dim-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #8b9692; text-anchor: middle; dominant-baseline: central; }
+      .q-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#b84a39"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c48b2e"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#52605b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="440" rx="10"/>
+
+  <!-- 左面板：一维直线死局 -->
+  <rect class="panel" x="20" y="14" width="292" height="348" rx="10"/>
+  <rect class="hdr-red" x="32" y="24" width="268" height="30" rx="15"/>
+  <text class="hdr-red-txt" x="166" y="39">困局：一维直线迎面顶死</text>
+
+  <line class="line-1d" x1="48" y1="116" x2="284" y2="116"/>
+  <rect class="pole-box" x="32" y="98" width="88" height="36" rx="8"/>
+  <text class="pole-txt" x="76" y="116">快（效率）</text>
+  <rect class="pole-box" x="212" y="98" width="88" height="36" rx="8"/>
+  <text class="pole-txt" x="256" y="116">慢（沉淀）</text>
+
+  <line class="collide-arr" x1="122" y1="116" x2="150" y2="116" marker-end="url(#arr-red)"/>
+  <line class="collide-arr" x1="210" y1="116" x2="182" y2="116" marker-end="url(#arr-red)"/>
+  <circle cx="166" cy="116" r="12" fill="#fdf1ef" stroke="#b84a39" stroke-width="1.5"/>
+  <text x="166" y="116" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#b84a39" text-anchor="middle" dominant-baseline="central">×</text>
+
+  <rect class="dead-card" x="32" y="158" width="268" height="76" rx="8"/>
+  <text class="dead-title" x="166" y="178">死局一 · 极端站队</text>
+  <text class="dead-sub" x="166" y="201">逃离城市去过纯慢生活</text>
+  <text class="dead-sub" x="166" y="220">全盘否定快效率</text>
+
+  <rect class="dead-card" x="32" y="246" width="268" height="76" rx="8"/>
+  <text class="dead-amber" x="166" y="266">死局二 · 机械折中</text>
+  <text class="dead-sub" x="166" y="289">“既要快又要慢”</text>
+  <text class="dead-sub" x="166" y="308">无边界和稀泥，推不出深度</text>
+
+  <text class="dead-sub" x="166" y="343">在同一条直线上左右互掐</text>
+
+  <!-- 中间跃迁箭头 -->
+  <text class="jump-txt" x="346" y="148">引入纵轴</text>
+  <line class="jump-arr" x1="320" y1="174" x2="368" y2="174" marker-end="url(#arr-amber)"/>
+  <text class="jump-txt" x="346" y="200">第三变量</text>
+
+  <!-- 右面板：二维坐标系破局 -->
+  <rect class="panel" x="380" y="14" width="360" height="348" rx="10"/>
+  <rect class="hdr-teal" x="396" y="24" width="328" height="30" rx="15"/>
+  <text class="hdr-teal-txt" x="560" y="39">破局：跃升二维坐标系，各归其位</text>
+
+  <!-- 坐标轴 -->
+  <text class="axis-lbl" x="560" y="71">第三变量纵轴：实践场域</text>
+  <line class="axis-2d" x1="560" y1="296" x2="560" y2="88" marker-end="url(#arr-axis)"/>
+  <line class="axis-2d" x1="406" y1="192" x2="712" y2="192" marker-end="url(#arr-axis)"/>
+
+  <text class="axis-lbl" x="394" y="192">快</text>
+  <text class="axis-lbl" x="726" y="192">慢</text>
+
+  <!-- 四个象限 -->
+  <rect class="q-teal" x="408" y="94" width="142" height="86" rx="8"/>
+  <text class="q-teal-title" x="479" y="116">外在协作取“快”</text>
+  <text class="q-sub" x="479" y="141">公共职责</text>
+  <text class="q-sub" x="479" y="162">高效畅通不拖延</text>
+
+  <rect class="q-dim" x="570" y="94" width="142" height="86" rx="8"/>
+  <text class="q-dim-title" x="641" y="124">公共拖沓（失位）</text>
+  <text class="q-dim-sub" x="641" y="150">外在协同失于迟缓</text>
+
+  <rect class="q-dim" x="408" y="204" width="142" height="86" rx="8"/>
+  <text class="q-dim-title" x="479" y="234">内在浮躁（失位）</text>
+  <text class="q-dim-sub" x="479" y="260">精神世界急功近利</text>
+
+  <rect class="q-amber" x="570" y="204" width="142" height="86" rx="8"/>
+  <text class="q-amber-title" x="641" y="226">内在精神守“慢”</text>
+  <text class="q-sub" x="641" y="251">深度阅读</text>
+  <text class="q-sub" x="641" y="272">从容消化与沉淀</text>
+
+  <text class="dead-sub" x="560" y="317">还可切换纵轴：时间尺度（探索 ↔ 深耕）</text>
+  <text class="dead-sub" x="560" y="339">或认知能级（工具层 ↔ 价值层）</text>
+
+  <!-- 底部规律带（两行宽松排布） -->
+  <rect class="foot-bar" x="20" y="372" width="720" height="54" rx="8"/>
+  <text class="foot-txt" x="36" y="388">破局公式：<tspan class="foot-em">横轴放对立两极，纵轴引入第三变量</tspan>（时间尺度 / 内外场域 / 认知能级），</text>
+  <text class="foot-txt" x="36" y="411">让双方在各自边界象限内协同，跳出非此即彼与机械折中。</text>
+</svg>

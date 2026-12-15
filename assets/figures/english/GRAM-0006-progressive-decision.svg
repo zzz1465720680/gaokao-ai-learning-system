@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" width="760" height="468" role="img" aria-label="现在进行时与过去进行时语境分流与状态动词拦截决策图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-amber { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.2; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .hdr-amber-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-warn { fill: #fdf4f2; stroke: #e3b2aa; stroke-width: 1.2; }
+      .title-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-warn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .ex-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .ex-em { fill: #245f52; font-weight: 700; }
+      .ex-amber { fill: #9c6514; font-weight: 700; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .sub-l { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #4a5a55; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="468" rx="10"/>
+
+  <!-- 区块一：现在进行时 am/is/are + doing 四类场景 -->
+  <rect class="panel" x="18" y="14" width="724" height="134" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="276" height="26" rx="13"/>
+  <text class="hdr-txt" x="170" y="37">一、现在进行时（am / is / are + doing）</text>
+  <text class="sub-l" x="324" y="37">前 be 定时间与单复数，后 doing 呈动态画面</text>
+
+  <rect class="box-w" x="30" y="58" width="166" height="78" rx="7"/>
+  <text class="title-c" x="113" y="75">1. 此刻当下</text>
+  <text class="sub-mid" x="113" y="96">now / Look / Be quiet</text>
+  <text class="ex-txt" x="113" y="118">They <tspan class="ex-em">are recording</tspan>.</text>
+
+  <rect class="box-w" x="206" y="58" width="166" height="78" rx="7"/>
+  <text class="title-c" x="289" y="75">2. 现阶段临时</text>
+  <text class="sub-mid" x="289" y="96">this week / these days</text>
+  <text class="ex-txt" x="289" y="118">We <tspan class="ex-em">are preparing</tspan> it.</text>
+
+  <rect class="box-w" x="382" y="58" width="166" height="78" rx="7"/>
+  <text class="title-c" x="465" y="75">3. 已定将来行程</text>
+  <text class="sub-mid" x="465" y="96">leave / arrive + tomorrow</text>
+  <text class="ex-txt" x="465" y="118">She <tspan class="ex-em">is leaving</tspan> soon.</text>
+
+  <rect class="box-w" x="558" y="58" width="172" height="78" rx="7"/>
+  <text class="title-c" x="644" y="75">4. 情绪色彩</text>
+  <text class="sub-mid" x="644" y="96">be + always + doing</text>
+  <text class="ex-txt" x="644" y="118">He <tspan class="ex-amber">is always helping</tspan>.</text>
+
+  <!-- 区块二：过去进行时 was/were + doing 双骨架 -->
+  <rect class="panel" x="18" y="160" width="724" height="120" rx="10"/>
+  <rect class="hdr-amber" x="32" y="170" width="276" height="26" rx="13"/>
+  <text class="hdr-amber-txt" x="170" y="183">二、过去进行时（was / were + doing）</text>
+  <text class="sub-l" x="324" y="183">摄像机定格过去某一刻（at 8 yesterday / when / while）</text>
+
+  <rect class="box-w" x="30" y="204" width="344" height="64" rx="7"/>
+  <text class="title-c" x="202" y="222">长背景 + 突发短动作打断（高频续写骨架）</text>
+  <text class="ex-txt" x="202" y="248">I <tspan class="ex-em">was walking</tspan> home <tspan class="ex-amber">when</tspan> I <tspan class="ex-amber">heard</tspan> a cry.</text>
+
+  <rect class="box-w" x="386" y="204" width="344" height="64" rx="7"/>
+  <text class="title-c" x="558" y="222">双线同步展开（While 引导持续过程）</text>
+  <text class="ex-txt" x="558" y="248"><tspan class="ex-amber">While</tspan> he <tspan class="ex-em">was explaining</tspan>, I <tspan class="ex-em">was taking</tspan> notes.</text>
+
+  <!-- 区块三：状态动词拦截闸 -->
+  <rect class="panel" x="18" y="292" width="724" height="108" rx="10"/>
+  <rect class="hdr-pill" x="32" y="302" width="290" height="26" rx="13"/>
+  <text class="hdr-txt" x="177" y="315">三、填 doing 前必过：状态动词拦截闸</text>
+  <text class="sub-l" x="336" y="315">喊“停”测试：不能随时暂停再继续的词，退回一般时</text>
+
+  <rect class="box-warn" x="30" y="336" width="344" height="54" rx="7"/>
+  <text class="title-warn" x="202" y="354">常见状态动词（通常禁进行时）</text>
+  <text class="sub-mid" x="202" y="375">know / understand / believe / belong to / contain / seem</text>
+
+  <rect class="box-w" x="386" y="336" width="344" height="54" rx="7"/>
+  <text class="title-c" x="558" y="354">一词多义先辨静动（think / have）</text>
+  <text class="sub-mid" x="558" y="375">认为 / 拥有（静态 → 一般时）；思考 / 吃饭开会（动态 → 可进行）</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="410" width="724" height="46" rx="8"/>
+  <text class="foot-txt" x="34" y="433"><tspan class="foot-em">三步快检：</tspan>① 认信号（现场/阶段/过去某刻/when 打断）→ ② 过“喊停测试”防状态动词 → ③ 查 be 单复数与 -ing 拼写。</text>
+</svg>

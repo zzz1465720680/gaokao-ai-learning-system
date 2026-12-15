@@ -1,0 +1,247 @@
+{
+  "schema_version": "routed-v2",
+  "subject": "english",
+  "description": "从前排基础课静态迁出的跨考点/后置综合题，保留原题目 ID 与完整多考点标签，按最晚解锁课自动编排。",
+  "questions": [
+    {
+      "id": "GRAM-0002-P05",
+      "type": "fill",
+      "stem": "The wooden bridge connecting the two mountain villages _____ (repair) by local engineers last winter.",
+      "answer": "was repaired",
+      "accepted": [
+        "was repaired"
+      ],
+      "rubric": [
+        "括起后置定语 connecting the two mountain villages 并锁定单数主语 bridge",
+        "结合过去时间状语 last winter 与被动关系填入 was repaired"
+      ],
+      "analysis": [
+        "第一步（划分成分并定位主语中心词）：句中现在分词短语 connecting the two mountain villages 是后置定语，修饰单数主语 The wooden bridge；空格处在句中作主句谓语动词。",
+        "第二步（确定时态、语态与主谓一致）：主语 bridge 与 repair 构成被动关系，句末 last winter 锁定一般过去时，单数主语配一般过去时被动形式，故填 was repaired。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "english",
+      "origin_lesson_id": "GRAM-0002",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "GRAM-0002",
+        "GRAM-0005",
+        "GRAM-0011",
+        "GRAM-0108"
+      ],
+      "route_reason": "填空要求写出一般过去时被动语态并辨别现在分词后置定语，涉及 GRAM-0005/0011/0108。"
+    },
+    {
+      "id": "GRAM-0002-P06",
+      "type": "open",
+      "stem": "阅读下面长难句并完成两项任务：\"The digital archive, which stores over ten thousand historical maps donated by retired scholars, helps university researchers trace coastal changes accurately.\"\n（1）用括号缩句法剥离句中的修饰成分，写出主句的完整核心主干，并说明为什么句末的 \"trace coastal changes accurately\" 不能删掉；\n（2）指出主句谓语动词使用单数形式 \"helps\" 的语法依据。",
+      "answer": "（1）主句核心主干为 \"The digital archive helps university researchers trace coastal changes accurately.\"；句末 \"trace coastal changes accurately\" 在 \"help sb. do sth.\" 中作宾语补足语（构成 SVOC 框架），是主干核心成分，删去会导致句意残缺，因此不能删掉。\n（2）剥离非限制性定语从句 \"which stores ...\" 后，主句真正的主语中心词是单数名词 archive，因此谓语动词必须用第三人称单数 helps，不受从句内部复数名词 maps 或 scholars 的影响。",
+      "rubric": [
+        "准确剥离非限制性定语从句及后置定语，写出完整主句主干 \"The digital archive helps university researchers trace coastal changes accurately.\"（3分）",
+        "明确说明 \"trace coastal changes accurately\" 在 SVOC 结构中作宾语补足语，删去会导致句意残缺（3分）",
+        "指出主句真正主语中心词为单数名词 archive，不受从句中复数名词 maps 或 scholars 干扰（2分）"
+      ],
+      "max_score": 8,
+      "analysis": [
+        "第一步（识别并括起从句与修饰语）：双逗号之间的 which stores over ten thousand historical maps donated by retired scholars 是非限制性定语从句，修饰先行词 The digital archive（其中 donated by retired scholars 又作后置定语修饰 maps）；分析外层主干时应先将这部分定语从句括起。",
+        "第二步（保留 SVOC 复合宾语骨架）：剥离定语从句后，外层主句为 The digital archive helps university researchers trace coastal changes accurately；其中 helps 后接宾语 university researchers 及不带 to 的不定式短语作宾语补足语，缩句时不可删除宾补。",
+        "第三步（核对主谓一致依据）：确定主句主语中心词为单数名词 archive，故谓语动词用单数 helps，避免被定语从句里的复数名词干扰。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "english",
+      "origin_lesson_id": "GRAM-0002",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "GRAM-0002",
+        "GRAM-0013",
+        "GRAM-0201"
+      ],
+      "route_reason": "第 (2) 问考查跨越非限制性定语从句的主谓一致规则，涉及 GRAM-0013 与 GRAM-0201。"
+    },
+    {
+      "id": "GRAM-0002-P03",
+      "type": "mcq",
+      "stem": "In the sentence \"It is essential for high school graduates to cultivate critical thinking skills.\", the real subject (真正主语) is（　　）",
+      "options": [
+        "to cultivate critical thinking skills",
+        "It",
+        "high school graduates",
+        "essential"
+      ],
+      "answer": "A",
+      "analysis": [
+        "第一步（识别形式主语结构）：句型 \"It is + 形容词 + for sb. + to do sth.\" 是高中核心句式，句首 It 为形式主语，本身不指代具体内容，用于避免句子头重脚轻。",
+        "第二步（定位真正主语并排除干扰项）：真正的主语是句末不定式短语 to cultivate critical thinking skills（还原后为 To cultivate critical thinking skills is essential...），故 A 正确。It 只是形式主语（排除 B）；high school graduates 是介词 for 的宾语，作不定式的逻辑主语（排除 C）；essential 是系动词 is 后的表语（排除 D）。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "english",
+      "origin_lesson_id": "GRAM-0002",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "GRAM-0002",
+        "GRAM-0102",
+        "GRAM-0302"
+      ],
+      "route_reason": "考查形式主语 it 与不定式作真正主语结构，涉及 GRAM-0102 与 GRAM-0302。"
+    },
+    {
+      "id": "GRAM-0002-P04",
+      "type": "fill",
+      "stem": "The quality of the reports written by the three exchange students _____ (be) praised by the headmaster at yesterday's meeting.",
+      "answer": "was",
+      "accepted": [
+        "was",
+        "Was"
+      ],
+      "rubric": [
+        "确定主语中心词为单数名词 quality 而非修饰语中的复数名词",
+        "结合 yesterday's meeting 与被动语态填入单数过去时 was"
+      ],
+      "analysis": [
+        "第一步（括起修饰成分找主语中心词）：先将介词短语 of the reports 与后置定语 written by the three exchange students 暂时括起，外层主干变为 \"The quality ... praised by the headmaster...\"，真正的主语中心词是单数名词 quality，而非靠近空格的复数名词 reports 或 students。",
+        "第二步（结合时间状语与语态填词）：句末 at yesterday's meeting 确定为一般过去时，且 quality 与 praise 为被动关系，单数主语配一般过去时被动助动词 was，故填 was。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "english",
+      "origin_lesson_id": "GRAM-0002",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "GRAM-0002",
+        "GRAM-0005",
+        "GRAM-0011",
+        "GRAM-0013"
+      ],
+      "route_reason": "填空综合考查主谓一致、过去时与被动语态变形，涉及 GRAM-0005/0011/0013。"
+    },
+    {
+      "id": "GRAM-0004-P05",
+      "type": "fill",
+      "stem": "By the time the museum exhibition opens next Friday, the staff _____ (arrange) all fifty ink paintings in chronological order.",
+      "answer": "will have arranged",
+      "accepted": [
+        "will have arranged"
+      ],
+      "rubric": [
+        "识别时间状语从句 By the time ... opens next Friday 指向将来截止时间点",
+        "判断动作在该将来时间点前已完成，填入将来完成时 will have arranged"
+      ],
+      "analysis": [
+        "第一步（定位时间轴参考点）：从句 By the time the museum exhibition opens next Friday 用一般现在时表示将来时间点“到下周五展览开幕时”。",
+        "第二步（确定主句时态）：主句动作“工作人员按时间顺序布置好全部五十幅水墨画”必须在下周五开幕这个将来时间点之前已经完成，因此主句用将来完成时 will have arranged。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "english",
+      "origin_lesson_id": "GRAM-0004",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "GRAM-0004",
+        "GRAM-0009",
+        "GRAM-0010"
+      ],
+      "route_reason": "填空要求写出将来完成时 will have arranged，超出本课总览正文范围，移至 GRAM-0010 时态混合判断流程后解锁。"
+    },
+    {
+      "id": "GRAM-0002-P18",
+      "type": "mcq",
+      "stem": "阅读长句：\"The wooden bridge that local villagers built ten years ago remains safe in heavy rain.\" 关于该句的句子结构分析，完全正确的一项是（　　）",
+      "options": [
+        "\"that local villagers built ten years ago\" 是定语从句修饰 bridge；整句主句谓语是 remains，\"safe\" 作表语",
+        "整句的主语是 local villagers，主句谓语是 built，\"safe\" 作方式状语",
+        "\"that local villagers built ten years ago\" 是同位语；整句主句谓语是 built，\"safe\" 作宾语补足语",
+        "\"in heavy rain\" 作整句宾语；\"remains\" 是实义动词，\"safe\" 作直接宾语"
+      ],
+      "answer": "A",
+      "analysis": [
+        "第一步（把 that 定语从句打括号收拢）：名词 `The wooden bridge`（木桥）后面紧跟着引导词 `that`，从 `that` 括到第二个动词之前：`[that local villagers built ten years ago]`（当地村民十年前建的那座），这是修饰 `bridge` 的定语从句，`built` 只是从句内部的谓语。",
+        "第二步（看括号外主干并逐项排查）：括起从句与句末时间/条件状语 `(in heavy rain)` 后，外层主句骨架为 `The wooden bridge remains safe.`（木桥依然安全）。\nA 项正确：`remains` 是保持类系动词作主句谓语，形容词 `safe` 作表语；\nB 项错误：把定语从句里的 `villagers` 和 `built` 误当成了主句主谓，且把表语 `safe` 误判为状语；\nC 项错误：含主谓结构的 `that` 从句此处限定名词是定语从句，主句谓语是第二个动词 `remains`；\nD 项错误：介词短语 `in heavy rain` 绝不能作宾语，`remains` 在此为系动词。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "knowledge_ids": [
+        "GRAM-0002",
+        "GRAM-0001",
+        "GRAM-0201"
+      ],
+      "zh_chunks": [
+        {
+          "en": "local villagers",
+          "zh": "当地村民"
+        },
+        {
+          "en": "remains safe",
+          "zh": "依然安全"
+        },
+        {
+          "en": "in heavy rain",
+          "zh": "在大雨中"
+        }
+      ],
+      "hints": [
+        "把 that 引导的修饰成分先括起来，跨过它之后遇到的限定动词才是整句主句谓语。",
+        "判断 remains 是系动词还是实义动词，并确认介词短语 in heavy rain 不作宾语。"
+      ],
+      "origin_lesson_id": "GRAM-0002",
+      "origin_role": "retest",
+      "tier": "extension",
+      "pattern": "relative-clause-vs-appositive-main-verb",
+      "route_reason": "选项直接考查定语从句与同位语语法定性辨析，待 GRAM-0201 学完后自动解锁"
+    },
+    {
+      "id": "GRAM-0004-P12",
+      "type": "fill",
+      "zh_instruction": "阅读下面校园对话，用括号内动词的正确时态填空（两空之间用分号隔开）。",
+      "stem": "— Do you know if Professor Lin ①_____ (join) our evening book club tonight?\n— Not yet. We will move all the folding chairs into the hall if it ②_____ (rain) before seven.",
+      "zh_chunks": [
+        {
+          "en": "evening book club",
+          "zh": "晚间读书社活动"
+        },
+        {
+          "en": "folding chairs",
+          "zh": "折叠椅"
+        },
+        {
+          "en": "into the hall",
+          "zh": "搬进礼堂"
+        }
+      ],
+      "answer": "will join；rains",
+      "accepted": [
+        "will join；rains",
+        "will join; rains",
+        "will join，rains",
+        "will join, rains"
+      ],
+      "rubric": [
+        "第 ① 空识别 know 后的 if 意为“是否”引导宾语从句，结合 tonight 填一般将来时 will join",
+        "第 ② 空识别 if 意为“如果”引导条件状语从句，按“主将从现”结合单数主语 it 填一般现在时三单 rains"
+      ],
+      "hints": [
+        "先翻译两处 if 的中文含义：哪一个跟在动词 know 后面表示“是否”，哪一个表示条件假设“如果”。",
+        "分清宾语从句与条件状语从句后，确认哪一处按实际将来时间写将来时，哪一处须用一般现在时表将来。"
+      ],
+      "analysis": [
+        "分清两处 `if` 引导的从句成分与时态规则：\n① `Do you know if Professor Lin _____ our evening book club tonight?` 中，`if` 紧跟在动词 `know` 后作宾语，意为“是否”，引导宾语从句；宾语从句不套“主将从现”，结合句尾将来时间 `tonight` 表示今晚的意愿或安排，照常填一般将来时 `will join`；\n② `We will move ... if it _____ before seven.` 中，`if` 意为“如果”，引导条件状语从句，主句已用将来时 `will move`，从句须遵守“主将从现”，用一般现在时表将来；单数主语 `it` 配第三人称单数 `rains`。",
+        "综合两空依次填入 `will join；rains`。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "knowledge_ids": [
+        "GRAM-0004",
+        "GRAM-0001",
+        "GRAM-0204",
+        "GRAM-0205"
+      ],
+      "pattern": "if-adverbial-vs-if-object-clause-fill",
+      "origin_lesson_id": "GRAM-0004",
+      "origin_role": "retest",
+      "tier": "extension",
+      "route_reason": "题干对照考查 if 宾语从句与条件状语从句主将从现，待 GRAM-0204/GRAM-0205 学完后自动解锁"
+    }
+  ]
+}

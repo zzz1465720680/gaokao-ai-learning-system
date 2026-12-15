@@ -1,0 +1,643 @@
+/* =====================================================================
+   boot-splash.css — 全出血水彩开屏体验「山岚晨卷」
+   视觉语言：清透手绘水彩博物画卷 × 宣纸竹青 × 克制排印编排
+   结构：全出血山岚水彩直抵 y=0（零脏暗遮罩）-> 顶部单行极简眉栏与六科纯排印节拍
+        -> 左上/顶部晴空留白直落深青墨主标题与短句 -> 唯一实心竹青行动锚点（内嵌进度/倒计时）
+        -> 晨雾柔散退场，无缝衔接背后已提前就位的宣纸竹青书桌。
+   工程约束：
+     - 纯合成层动效（transform / opacity），零 Canvas 粒子争抢 defer 脚本解析；
+     - 最多两套字体（展示衬线 + 界面无衬线 tabular-nums），首屏无 < 13px 微字；
+     - 零暗色全屏遮罩、零装饰胶囊/边框、零 transition: all；
+     - 完整支持 prefers-reduced-motion: reduce 静帧直接淡出与 [hidden] 守卫。
+   ===================================================================== */
+
+html.boot-splash-on:not(.boot-revealing):not(.boot-leaving-bg),
+html.boot-splash-on:not(.boot-revealing):not(.boot-leaving-bg) body { background: #e2e9e7; }
+html.boot-splash-on:not(.boot-leaving-bg),
+html.boot-splash-on:not(.boot-leaving-bg) body { overflow: hidden; }
+html.boot-splash-waiting #app { visibility: hidden; }
+html.boot-splash-on .focus-welcome-overlay,
+.focus-welcome-overlay.is-boot-revealed { animation: none !important; }
+
+.app-boot-splash,
+.app-boot-splash *,
+.app-boot-splash *::before,
+.app-boot-splash *::after {
+  box-sizing: border-box;
+}
+
+.app-boot-splash {
+  --boot-sky: #e2e9e7;
+  --boot-ink: #122621;
+  --boot-ink-sub: #2e4741;
+  --boot-ink-muted: rgba(18, 38, 33, .42);
+  --boot-ink-hint: rgba(18, 38, 33, .64);
+  --boot-anchor: #1a5e52;
+  --boot-anchor-hover: #144d43;
+  --boot-anchor-text: #faf8f2;
+  --boot-gold: #f5d88c;
+  --boot-gutter: clamp(32px, 8.8vw, 138px);
+  --boot-font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --boot-font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --boot-ease: cubic-bezier(.22, 1, .36, 1);
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  overflow: hidden;
+  color: var(--boot-ink);
+  background: var(--boot-sky);
+  font-family: var(--boot-font-ui);
+  pointer-events: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+  transform-origin: 50% 48%;
+  will-change: opacity, transform;
+}
+
+.app-boot-splash[hidden] { display: none !important; }
+.app-boot-splash.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .34s ease, visibility .34s ease;
+}
+
+/* ---------------- 全出血手绘水彩画卷与极柔晨光斜拂 ---------------- */
+.boot-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--boot-sky);
+}
+
+.boot-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.boot-scene-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 55%;
+  transform-origin: 58% 52%;
+  transform: scale(1.055);
+  will-change: transform;
+  animation: bootSceneSettle 1.55s var(--boot-ease) forwards;
+}
+
+.boot-sunlight {
+  position: absolute;
+  inset: -8% -24%;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    118deg,
+    rgba(255, 253, 246, 0) 24%,
+    rgba(255, 252, 240, .28) 48%,
+    rgba(255, 253, 246, 0) 72%
+  );
+  transform: translate3d(-24%, 0, 0);
+  will-change: transform, opacity;
+  animation: bootMorningSweep 1.65s var(--boot-ease) .08s forwards;
+}
+
+/* ---------------- 顶部单行极简眉栏（直浮晴空，零底色/零边框） ---------------- */
+.boot-topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(22px, 3.2vh, 36px) var(--boot-gutter) 0;
+  opacity: 0;
+  animation: bootFadeIn .62s var(--boot-ease) .06s forwards;
+  transition: opacity .36s var(--boot-ease), transform .44s var(--boot-ease);
+}
+
+.boot-brand {
+  font-family: var(--boot-font-display);
+  font-size: clamp(15px, 1.18vw, 17px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .08em;
+  color: var(--boot-ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.boot-subjects {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: clamp(16px, 2.2vw, 30px);
+}
+
+.boot-subj {
+  position: relative;
+  padding-bottom: 5px;
+  font-family: var(--boot-font-ui);
+  font-size: clamp(13.5px, 1vw, 14.5px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: .08em;
+  color: var(--boot-ink-muted);
+  white-space: nowrap;
+  transition: color .36s var(--boot-ease);
+}
+
+.boot-subj::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--boot-anchor);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  opacity: 0;
+  transition: transform .42s var(--boot-ease), opacity .36s var(--boot-ease);
+}
+
+.boot-subj.is-lit {
+  color: var(--boot-ink);
+}
+
+.boot-subj.is-lit::after {
+  transform: scaleX(1);
+  opacity: .9;
+}
+
+/* ---------------- 左上晴空主视觉文案区（与顶栏同轴对齐） ---------------- */
+.boot-hero {
+  position: absolute;
+  z-index: 2;
+  left: var(--boot-gutter);
+  top: clamp(106px, 21.5vh, 214px);
+  max-width: min(580px, 46vw);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  transition: opacity .38s var(--boot-ease), transform .48s var(--boot-ease);
+}
+
+.boot-title {
+  margin: 0;
+  font-family: var(--boot-font-display);
+  font-weight: 700;
+  font-size: clamp(36px, 4.35vw, 62px);
+  line-height: 1.15;
+  letter-spacing: .04em;
+  color: var(--boot-ink);
+}
+
+.boot-title-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: .08em;
+}
+
+.boot-title-text {
+  display: block;
+  opacity: 0;
+  transform: translateY(104%);
+  will-change: transform, opacity;
+  animation: bootTitleRise .78s var(--boot-ease) .08s forwards;
+}
+
+.boot-subtitle {
+  margin: clamp(14px, 1.9vh, 22px) 0 0;
+  max-width: 30em;
+  text-wrap: balance;
+  font-family: var(--boot-font-ui);
+  font-size: clamp(14.5px, 1.15vw, 17px);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: .02em;
+  color: var(--boot-ink-sub);
+  opacity: 0;
+  transform: translateY(12px);
+  animation: bootRiseIn .68s var(--boot-ease) .22s forwards;
+}
+
+/* ---------------- 唯一实心高辨识度主锚点控件 ---------------- */
+.boot-action-wrap {
+  margin-top: clamp(22px, 3.2vh, 32px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: bootRiseIn .68s var(--boot-ease) .32s forwards;
+}
+
+.boot-anchor {
+  position: relative;
+  overflow: hidden;
+  display: inline-grid;
+  align-items: center;
+  justify-items: stretch;
+  min-width: 280px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 5px;
+  background-color: var(--boot-anchor);
+  color: var(--boot-anchor-text);
+  font-family: var(--boot-font-ui);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: .03em;
+  box-shadow: 0 8px 22px rgba(18, 38, 33, .16), 0 1px 2px rgba(18, 38, 33, .10);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: background-color .22s var(--boot-ease), transform .22s var(--boot-ease), box-shadow .22s var(--boot-ease);
+}
+
+.boot-anchor:hover {
+  background-color: var(--boot-anchor-hover);
+  box-shadow: 0 10px 26px rgba(18, 38, 33, .22), 0 2px 4px rgba(18, 38, 33, .12);
+  transform: translateY(-1px);
+}
+
+.boot-anchor:active {
+  transform: translateY(0);
+}
+
+.boot-anchor:focus-visible {
+  outline: 2px solid var(--boot-ink);
+  outline-offset: 3px;
+}
+
+.boot-fill {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(255, 255, 255, .06) 0%, rgba(184, 232, 214, .22) 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform, opacity;
+  transition: transform .28s linear, opacity .42s var(--boot-ease);
+}
+
+.boot-fill-edge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  pointer-events: none;
+  background: linear-gradient(90deg, #88cbb4 0%, var(--boot-gold) 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform, opacity;
+  transition: transform .28s linear, opacity .42s var(--boot-ease);
+}
+
+.app-boot-splash.is-ready .boot-fill {
+  opacity: .16;
+}
+
+.app-boot-splash.is-ready .boot-fill-edge {
+  opacity: .92;
+}
+
+.boot-anchor-face {
+  position: relative;
+  z-index: 1;
+  grid-area: 1 / 1;
+}
+
+.boot-meter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  opacity: 1;
+  transform: none;
+  transition: opacity .34s var(--boot-ease), transform .34s var(--boot-ease);
+}
+
+.boot-stage-text {
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.boot-pct {
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--boot-gold);
+  letter-spacing: .02em;
+  flex-shrink: 0;
+}
+
+.boot-ready-face {
+  display: inline-grid;
+  align-items: center;
+  justify-items: center;
+  opacity: 0;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity .42s var(--boot-ease), transform .42s var(--boot-ease);
+}
+
+.boot-countdown,
+.boot-ready-fallback {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .26em;
+  white-space: nowrap;
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: .04em;
+}
+
+.boot-countdown {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.boot-ready-fallback {
+  opacity: 1;
+  visibility: visible;
+}
+
+.app-boot-splash.has-days .boot-countdown {
+  opacity: 1;
+  visibility: visible;
+}
+
+.app-boot-splash.has-days .boot-ready-fallback {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.boot-days {
+  font-family: var(--boot-font-ui);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--boot-gold);
+  letter-spacing: -.01em;
+}
+
+.app-boot-splash.is-ready .boot-meter {
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+
+.app-boot-splash.is-ready .boot-ready-face {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.boot-skip {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: .08em;
+  color: var(--boot-ink-hint);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .42s var(--boot-ease), transform .42s var(--boot-ease);
+}
+
+.app-boot-splash.is-ready .boot-skip {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------------- 同会话刷新快速通道（直呈清晰静帧） ---------------- */
+.app-boot-splash.is-quick .boot-scene-img,
+.app-boot-splash.is-quick .boot-topbar,
+.app-boot-splash.is-quick .boot-title-text,
+.app-boot-splash.is-quick .boot-subtitle,
+.app-boot-splash.is-quick .boot-action-wrap {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+.app-boot-splash.is-quick .boot-sunlight {
+  display: none;
+}
+
+/* ---------------- 退场：极速轻柔淡出，立刻露出书桌 ---------------- */
+html.boot-revealing #app {
+  animation: bootAppSettle .22s var(--boot-ease);
+}
+
+.app-boot-splash.is-leaving { cursor: default; pointer-events: none; }
+.app-boot-splash.is-leaving {
+  opacity: 0;
+  transform: scale(1.016);
+  transition: opacity .18s var(--boot-ease), transform .20s var(--boot-ease);
+}
+
+.app-boot-splash.is-leaving .boot-topbar,
+.app-boot-splash.is-leaving .boot-hero {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.app-boot-splash.is-quick.is-leaving {
+  transition: opacity .14s var(--boot-ease), transform .16s var(--boot-ease);
+}
+
+/* ---------------- 关键帧（纯合成层单次落地，零空转循环） ---------------- */
+@keyframes bootSceneSettle {
+  from { transform: scale(1.055); }
+  to { transform: scale(1); }
+}
+
+@keyframes bootMorningSweep {
+  0% { opacity: 0; transform: translate3d(-24%, 0, 0); }
+  38% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(26%, 0, 0); }
+}
+
+@keyframes bootFadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes bootTitleRise {
+  0% { opacity: 0; transform: translateY(104%); }
+  36% { opacity: 1; }
+  100% { opacity: 1; transform: none; }
+}
+
+@keyframes bootRiseIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes bootAppSettle {
+  from { transform: scale(1.008); }
+  to { transform: none; }
+}
+
+/* ---------------- 减弱动态效果：静态构图 + 直接淡出 ---------------- */
+@media (prefers-reduced-motion: reduce) {
+  .app-boot-splash *,
+  .app-boot-splash *::before,
+  .app-boot-splash *::after,
+  html.boot-revealing #app {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .app-boot-splash .boot-scene-img,
+  .app-boot-splash .boot-topbar,
+  .app-boot-splash .boot-title-text,
+  .app-boot-splash .boot-subtitle,
+  .app-boot-splash .boot-action-wrap {
+    opacity: 1;
+    transform: none;
+  }
+
+  .app-boot-splash .boot-sunlight {
+    display: none;
+  }
+
+  .app-boot-splash .boot-subj {
+    color: var(--boot-ink);
+  }
+
+  .app-boot-splash .boot-subj::after {
+    transform: scaleX(1);
+    opacity: .75;
+  }
+
+  .app-boot-splash.is-leaving {
+    transform: none;
+    opacity: 0;
+    transition: opacity .12s linear !important;
+  }
+}
+
+/* ---------------- 平板与窄桌面适配 ---------------- */
+@media (max-width: 960px) {
+  .app-boot-splash {
+    --boot-gutter: clamp(24px, 6vw, 60px);
+  }
+
+  .boot-subjects {
+    gap: 14px;
+  }
+
+  .boot-hero {
+    max-width: min(520px, 56vw);
+  }
+}
+
+/* ---------------- 移动端 / 390px 窄屏适配：上半晴空居中，零溢出裁切 ---------------- */
+@media (max-width: 640px) {
+  .boot-scene-img {
+    object-position: 50% bottom;
+    transform-origin: 50% 62%;
+  }
+
+  .boot-topbar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: max(18px, env(safe-area-inset-top, 18px)) 20px 0;
+  }
+
+  .boot-brand {
+    font-size: 14.5px;
+    letter-spacing: .12em;
+  }
+
+  .boot-subjects {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .boot-subj {
+    font-size: 13.5px;
+    letter-spacing: .04em;
+  }
+
+  .boot-hero {
+    left: 0;
+    right: 0;
+    top: clamp(102px, 16vh, 152px);
+    max-width: none;
+    width: 100%;
+    padding: 0 24px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .boot-title {
+    font-size: clamp(32px, 8.6vw, 42px);
+    letter-spacing: .03em;
+  }
+
+  .boot-subtitle {
+    margin-top: 12px;
+    font-size: 14.5px;
+    line-height: 1.65;
+    max-width: 15.5em;
+    text-wrap: balance;
+  }
+
+  .boot-action-wrap {
+    margin-top: 22px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .boot-anchor {
+    min-width: min(100%, 284px);
+    max-width: 100%;
+    min-height: 46px;
+    padding: 0 18px;
+  }
+}
+
+/* ---------------- 矮横屏窗口兜底 ---------------- */
+@media (max-height: 600px) and (min-width: 641px) {
+  .boot-topbar {
+    padding-top: 16px;
+  }
+
+  .boot-hero {
+    top: clamp(72px, 16vh, 118px);
+  }
+
+  .boot-title {
+    font-size: clamp(30px, 5.2vh, 46px);
+  }
+
+  .boot-action-wrap {
+    margin-top: 16px;
+  }
+}

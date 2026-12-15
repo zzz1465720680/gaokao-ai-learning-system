@@ -1,0 +1,2504 @@
+{
+  "meta": {
+    "version": "KB v2.0",
+    "builtAt": "2026-09-15",
+    "total": 242,
+    "skillCoverage": {
+      "total": 80,
+      "covered": 80,
+      "missing": []
+    },
+    "modules": {
+      "B": {
+        "entries": 43,
+        "skills": 20,
+        "covered": 20
+      },
+      "E": {
+        "entries": 14,
+        "skills": 6,
+        "covered": 6
+      },
+      "D": {
+        "entries": 10,
+        "skills": 6,
+        "covered": 6
+      },
+      "C": {
+        "entries": 23,
+        "skills": 13,
+        "covered": 13
+      },
+      "F": {
+        "entries": 39,
+        "skills": 10,
+        "covered": 10
+      },
+      "A": {
+        "entries": 89,
+        "skills": 12,
+        "covered": 12
+      },
+      "G": {
+        "entries": 14,
+        "skills": 6,
+        "covered": 6
+      },
+      "H": {
+        "entries": 6,
+        "skills": 3,
+        "covered": 3
+      },
+      "I": {
+        "entries": 4,
+        "skills": 4,
+        "covered": 4
+      }
+    },
+    "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+  },
+  "entries": [
+    {
+      "id": "GRAM-0001",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "五种基本句型",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [],
+      "skillIds": [
+        "B1.1.1"
+      ],
+      "unitIds": [
+        "B-001",
+        "E-005"
+      ],
+      "what": "英语句子由「主语 + 谓语」为核心，按谓语后是否需要补足成分分为五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾补。",
+      "why": "从句、非谓语、语法填空的判断全都建立在「先找出主谓」之上；主语都找不准，后面所有考点都会连锁出错。",
+      "rules": [
+        "先找谓语动词，再往前找主语，句子主干即确定。",
+        "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+        "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+      ],
+      "conditions": [
+        "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+      ],
+      "formula": "主语 + 谓语 → 主干；再看谓语后缺什么成分",
+      "positives": [
+        "The news made us happy.",
+        "He gave me a book."
+      ],
+      "negatives": [
+        "The news made us happily.",
+        "He gave a book me."
+      ],
+      "examples": [
+        {
+          "en": "The new library, which was built last year, attracts many students.",
+          "zh": "去年建成的那座新图书馆吸引了很多学生。",
+          "analysis": "去掉 which 从句后主干是 The new library attracts many students —— 主谓宾。"
+        },
+        {
+          "en": "The reason why he was late remains a mystery.",
+          "zh": "他迟到的原因仍是个谜。",
+          "analysis": "去掉 why 从句后主干 The reason remains a mystery —— 主系表，mystery 是表语。"
+        }
+      ],
+      "examHow": [
+        "语法填空：判断空格该填谓语还是非谓语，先靠主干判断",
+        "阅读长难句：先剥出主干再读修饰成分"
+      ],
+      "examTraps": [
+        "看到 that/which 从句就忘了主干，误判谓语",
+        "把系动词后的表语当宾语，误用宾格代词"
+      ],
+      "pitfalls": [
+        "主谓一致判断错误（主干找错导致）",
+        "双宾语位置颠倒"
+      ],
+      "vsSimilar": [
+        {
+          "name": "从句分析",
+          "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+        }
+      ],
+      "typicalErrors": [
+        "The news made us happily. → happy（宾补与宾语构成逻辑主表关系，用形容词）",
+        "He gave a book me. → He gave me a book.（双宾语顺序：人 + 物）"
+      ],
+      "trainItems": [
+        "划出 10 个长句的主语与谓语并标句型",
+        "判断 15 个句子的句型类别",
+        "找出 8 个句中多余的谓语动词"
+      ],
+      "testItems": [
+        "10 句标句型全对",
+        "能口述「先找谓语再找主语」的判断顺序"
+      ],
+      "mastery": "10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。",
+      "related": [
+        "GRAM-0002",
+        "GRAM-0101"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "基本句型与成分",
+      "learning_objectives": [
+        "能识别：出现「句子较长、从句嵌套时，用括号括起所有从句，露出主干」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：先找谓语动词，再往前找主语，句子主干即确定。）。",
+        "能迁移：按「主语 + 谓语 → 主干；再看谓语后缺什么成分」的判断流程独立完成同类题目。",
+        "达标线：10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。"
+      ],
+      "memory_tips": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。",
+      "question_ids": [
+        "Q-GRAM-SENT-000001",
+        "Q-GRAM-SENT-000002",
+        "Q-GRAM-SENT-000003",
+        "Q-GRAM-SENT-000004",
+        "Q-GRAM-SENT-000005",
+        "Q-GRAM-SENT-000006",
+        "Q-GRAM-SENT-000007",
+        "Q-GRAM-SENT-000008",
+        "Q-GRAM-SENT-000017",
+        "Q-GRAM-SENT-000019"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK",
+      "foundation_condition_revisions": [
+        {
+          "id": "EFC-GRAM-0001",
+          "kind": "kb",
+          "entity_id": "GRAM-0001",
+          "knowledge_id": "GRAM-0001",
+          "source": "tools/kbdata/grammar.py",
+          "fields": [
+            {
+              "path": [
+                "rules"
+              ],
+              "before": [
+                "先找谓语动词，再往前找主语，句子主干即确定。",
+                "主系表：系动词（be/look/seem/become/get/turn）后接表语，不是宾语。",
+                "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+              ],
+              "after": [
+                "先找谓语动词，再往前找主语，句子主干即确定。",
+                "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+                "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+              ]
+            },
+            {
+              "path": [
+                "conditions"
+              ],
+              "before": [
+                "句子较长、从句嵌套时，用括号括起所有从句，露出主干"
+              ],
+              "after": [
+                "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+              ]
+            },
+            {
+              "path": [
+                "vsSimilar"
+              ],
+              "before": [
+                {
+                  "name": "从句分析",
+                  "diff": "基本句型只处理主干；从句属于附加层级，先主干后从句，顺序不能反。"
+                }
+              ],
+              "after": [
+                {
+                  "name": "从句分析",
+                  "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+                }
+              ]
+            }
+          ],
+          "anchors": {
+            "id": "GRAM-0001",
+            "skillIds": [
+              "B1.1.1"
+            ],
+            "unitIds": [
+              "B-001",
+              "E-005"
+            ],
+            "prereq": []
+          },
+          "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+          "references": [
+            "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+            "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+          ],
+          "answers_changed": false,
+          "previous_version": null,
+          "memory_tip": {
+            "source": "tools/kb/memory_tips.json",
+            "before": "系动词（be/look/sound/taste/smell/turn/become）后面接形容词，不接副词。",
+            "after": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。"
+          },
+          "version": "english-foundation-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "method": "verified_source_edit",
+          "human_reviewed": false,
+          "independent_review_status": "pending",
+          "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+        }
+      ],
+      "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+    },
+    {
+      "id": "GRAM-0002",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "句子成分划分",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0001"
+      ],
+      "skillIds": [
+        "B1.1.2"
+      ],
+      "unitIds": [
+        "B-001"
+      ],
+      "what": "句子成分包括主语、谓语、宾语、表语、定语、状语、补语、同位语；划分成分是读懂长难句的前置能力。",
+      "why": "定语和状语的位置最容易被误判成主干，是阅读长难句和语法填空词性转换的主要失分点。",
+      "rules": [
+        "定语修饰名词，可前置（形容词）也可后置（介词短语/从句/分词）。",
+        "状语修饰动词或整句，位置灵活，常由副词、介词短语、分词、从句充当。",
+        "同位语是对前面名词的解释，与它指同一对象。"
+      ],
+      "conditions": [
+        "句子读不通时，先划分分句，再辨认主语、谓语及必要的宾语、表语、宾补；只把修饰成分暂括起来，不能把宾补当作可随意删除的修饰。"
+      ],
+      "formula": "先分句；基本骨架含主语、谓语及所需的宾语/表语/宾补等；再辨认定语、状语、同位语，不能把其余成分全算作修饰。",
+      "positives": [
+        "Held in the hall, the meeting lasted two hours."
+      ],
+      "negatives": [
+        "Held in the hall, the meeting was lasted two hours."
+      ],
+      "examples": [
+        {
+          "en": "Determined to win, she trained every day.",
+          "zh": "决心获胜，她每天训练。",
+          "analysis": "Determined to win 是状语（修饰 trained），不是主语；主语是 she。"
+        },
+        {
+          "en": "The boy standing by the door is my brother.",
+          "zh": "站在门边的男孩是我弟弟。",
+          "analysis": "standing by the door 是后置定语，修饰 the boy；主干是 The boy is my brother。"
+        }
+      ],
+      "examHow": [
+        "语法填空：判断空格在句中充当什么成分，决定词性",
+        "阅读：长难句拆解的第一步"
+      ],
+      "examTraps": [
+        "未引入定语从句或并列结构，却把后置定语中的动作直接写成另一个限定谓语",
+        "把状语逻辑主语误当句子主语（悬垂）"
+      ],
+      "pitfalls": [
+        "状语与定语混淆",
+        "同位语与主语混淆"
+      ],
+      "vsSimilar": [
+        {
+          "name": "词性转换",
+          "diff": "成分划分解决「缺什么」，词性转换解决「填什么形式」；先定成分再定词性。"
+        }
+      ],
+      "typicalErrors": [
+        "把 The boy standing by the door is my brother 中的 standing 当谓语 → 它只是后置定语",
+        "Determined to win, she trained every day 误认为 Determined 是谓语 → 它是状语"
+      ],
+      "trainItems": [
+        "给 10 个长句划成分（主/谓/宾/定/状）",
+        "找出 10 个后置定语并说明修饰对象",
+        "改写 5 句把定语从句降级为分词短语"
+      ],
+      "testItems": [
+        "10 句成分标注全对",
+        "能指出每句状语修饰的对象"
+      ],
+      "mastery": "10 句成分标注全对，且能说明每个修饰成分修饰谁。",
+      "related": [
+        "GRAM-0001",
+        "GRAM-0108"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "基本句型与成分",
+      "learning_objectives": [
+        "能识别：出现「句子读不通时，先找修饰成分并暂时括起来」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：定语修饰名词，可前置（形容词）也可后置（介词短语/从句/分词）。）。",
+        "能迁移：按「主干 = 主 + 谓 (+ 宾/表)；其余皆为修饰」的判断流程独立完成同类题目。",
+        "达标线：10 句成分标注全对，且能说明每个修饰成分修饰谁。"
+      ],
+      "memory_tips": "先划分分句与并列结构；当前分句已有谓语，且该位置不是另一个从句或并列谓语时，才分析修饰名词的非谓语。定语从句可有自己的谓语。",
+      "question_ids": [
+        "Q-GRAM-SENT-000009",
+        "Q-GRAM-SENT-000010",
+        "Q-GRAM-SENT-000011",
+        "Q-GRAM-SENT-000012",
+        "Q-GRAM-SENT-000013",
+        "Q-GRAM-SENT-000014",
+        "Q-GRAM-SENT-000015",
+        "Q-GRAM-SENT-000016",
+        "Q-GRAM-SENT-000018",
+        "Q-GRAM-SENT-000020"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK",
+      "foundation_condition_revisions": [
+        {
+          "id": "EFC-GRAM-0002",
+          "kind": "kb",
+          "entity_id": "GRAM-0002",
+          "knowledge_id": "GRAM-0002",
+          "source": "tools/kbdata/grammar.py",
+          "fields": [
+            {
+              "path": [
+                "conditions"
+              ],
+              "before": [
+                "句子读不通时，先找修饰成分并暂时括起来"
+              ],
+              "after": [
+                "句子读不通时，先划分分句，再辨认主语、谓语及必要的宾语、表语、宾补；只把修饰成分暂括起来，不能把宾补当作可随意删除的修饰。"
+              ]
+            },
+            {
+              "path": [
+                "formula"
+              ],
+              "before": "主干 = 主 + 谓 (+ 宾/表)；其余皆为修饰",
+              "after": "先分句；基本骨架含主语、谓语及所需的宾语/表语/宾补等；再辨认定语、状语、同位语，不能把其余成分全算作修饰。"
+            },
+            {
+              "path": [
+                "examTraps"
+              ],
+              "before": [
+                "把后置定语误当谓语，导致「一句两谓语」",
+                "把状语逻辑主语误当句子主语（悬垂）"
+              ],
+              "after": [
+                "未引入定语从句或并列结构，却把后置定语中的动作直接写成另一个限定谓语",
+                "把状语逻辑主语误当句子主语（悬垂）"
+              ]
+            }
+          ],
+          "anchors": {
+            "id": "GRAM-0002",
+            "skillIds": [
+              "B1.1.2"
+            ],
+            "unitIds": [
+              "B-001"
+            ],
+            "prereq": [
+              "GRAM-0001"
+            ]
+          },
+          "reason": "保留宾补等必要成分；非谓语判断限定所在分句与连接结构，不排除定语从句自己的谓语。",
+          "references": [
+            "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+            "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+          ],
+          "answers_changed": false,
+          "previous_version": null,
+          "memory_tip": {
+            "source": "tools/kb/memory_tips.json",
+            "before": "后置定语不是谓语：句中已有谓语时，修饰名词的动作要降级为非谓语。",
+            "after": "先划分分句与并列结构；当前分句已有谓语，且该位置不是另一个从句或并列谓语时，才分析修饰名词的非谓语。定语从句可有自己的谓语。"
+          },
+          "version": "english-foundation-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "method": "verified_source_edit",
+          "human_reviewed": false,
+          "independent_review_status": "pending",
+          "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+        }
+      ],
+      "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+    },
+    {
+      "id": "GRAM-0003",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "并列句与并列连词",
+      "nameEn": "",
+      "level": 1,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0001"
+      ],
+      "skillIds": [
+        "B1.3.1"
+      ],
+      "unitIds": [
+        "B-001",
+        "E-006"
+      ],
+      "what": "两个或多个地位平等的句子用并列连词连接，构成并列句；并列连词包括 and/but/or/so/for 及相关关联词。",
+      "why": "语法填空无提示词空格常考并列连词；完形填空的逻辑方向判断也依赖并列与转折关系。",
+      "rules": [
+        "并列连词连接的两个部分结构必须对等（都是句子、都是名词、都是短语）。",
+        "both...and / either...or / neither...nor / not only...but also 连接对等成分。",
+        "or 在祈使句后可表「否则」：Hurry up, or we will be late."
+      ],
+      "conditions": [
+        "空格前后是两个完整句子且逻辑平等 → 填并列连词"
+      ],
+      "formula": "句 A + 并列连词 + 句 B；关联词须连接对等结构",
+      "positives": [
+        "Hurry up, or we will miss the train.",
+        "Not only did he pass the exam, but he also got an A."
+      ],
+      "negatives": [
+        "Hurry up, and we will be late.",
+        "Not only he passed the exam, but also got an A."
+      ],
+      "examples": [
+        {
+          "en": "Work hard, or you will regret it.",
+          "zh": "努力吧，否则你会后悔。",
+          "analysis": "or 在祈使句后表「否则」；前后是两个平等句子，属并列关系。"
+        },
+        {
+          "en": "Both the students and the teacher were excited.",
+          "zh": "学生和老师都很兴奋。",
+          "analysis": "both...and 连接对等名词；谓语用复数 were。"
+        }
+      ],
+      "examHow": [
+        "语法填空无提示词：判断前后句逻辑填 and/but/or/so",
+        "完形填空：转折与递进方向判断"
+      ],
+      "examTraps": [
+        "并列连词后误接非对等结构",
+        "not only 置于句首后未倒装"
+      ],
+      "pitfalls": [
+        "or 表「否则」被误判为单纯选择",
+        "关联词的对称结构不完整"
+      ],
+      "vsSimilar": [
+        {
+          "name": "从属连词",
+          "diff": "并列连词连接平等成分（可独立成句）；从属连词引导从句，从句不能独立存在。"
+        }
+      ],
+      "typicalErrors": [
+        "Hurry up, and we will be late. → or（否则）",
+        "Not only he passed the exam, but also got an A. → Not only did he pass the exam, but he also got an A."
+      ],
+      "trainItems": [
+        "填 10 个无提示词逻辑连词",
+        "改写 5 句使用 not only...but also 并倒装",
+        "辨析 and/but/or/so 12 题"
+      ],
+      "testItems": [
+        "10 空逻辑连词 ≥8 对",
+        "能解释每空是并列还是从属"
+      ],
+      "mastery": "10 题逻辑连词 ≥80%，且能区分并列与从属。",
+      "related": [
+        "GRAM-0004",
+        "CLOZE-0004"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "并列与连接",
+      "learning_objectives": [
+        "能识别：出现「空格前后是两个完整句子且逻辑平等 → 填并列连词」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：并列连词连接的两个部分结构必须对等（都是句子、都是名词、都是短语）。）。",
+        "能迁移：按「句 A + 并列连词 + 句 B；关联词须连接对等结构」的判断流程独立完成同类题目。",
+        "达标线：10 题逻辑连词 ≥80%，且能区分并列与从属。"
+      ],
+      "memory_tips": "就近原则三兄弟：either...or / neither...nor / not only...but also，谓语看最近的主语。",
+      "question_ids": [
+        "Q-GRAM-CONJ-000001",
+        "Q-GRAM-CONJ-000002",
+        "Q-GRAM-CONJ-000003",
+        "Q-GRAM-CONJ-000004",
+        "Q-GRAM-CONJ-000005",
+        "Q-GRAM-CONJ-000006",
+        "Q-GRAM-CONJ-000007",
+        "Q-GRAM-CONJ-000008",
+        "Q-GRAM-CONJ-000009",
+        "Q-GRAM-CONJ-000010"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0004",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "时态判断·时间轴与标志词",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0001"
+      ],
+      "skillIds": [
+        "B2.1.1"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "所有时态判断的本质是确定动作在时间轴上的位置；时间状语与上下文给出的「过去锚点」是判断依据。",
+      "why": "语法填空有提示词的第一空几乎必考时态；只看本句不看时间轴是 95 分段最典型的失分原因。",
+      "rules": [
+        "先找时间状语（last year / since / by the time / so far），确认它修饰哪个分句，再结合上下文确定参照点。",
+        "句中没有时间状语时，看上下文的参照点与动作关系；同一语篇可按事件关系使用不同时态，不能机械保持一致。",
+        "时间义 since 表起点；主句若回看延续至今的情况，常用现在完成时，since 从句可用一般过去时说明起点事件。by 表截止点；要用时态明确呈现过去参照点前已完成时，可用过去完成时，不能只见 by 就定时态。",
+        "时间/条件状语从句谈将来时，通常用现在时形式；如需强调届时已完成，也可用现在完成时。when 引导间接问句表示“何时”时可用 will，不能套用时间状语从句的口诀。"
+      ],
+      "conditions": [
+        "括号给动词原形 → 先问「这个动作发生在时间轴哪里」"
+      ],
+      "formula": "找时间状语 → 定位时间轴 → 定时间关系（同时/先后/延续）",
+      "positives": [
+        "Since 2019, the number has doubled.",
+        "By the time he arrived, the film had begun."
+      ],
+      "negatives": [
+        "若想说“人数从 2019 年到现在翻了一番”：Since 2019, the number doubled.（该意图通常用 has doubled）",
+        "若想说“等他来了我就告诉他”：I will tell him when he will come.（时间状语从句应改为 when he comes；若表示“告诉他他何时会来”，间接问句读法可成立）"
+      ],
+      "examples": [
+        {
+          "en": "The number of students has risen sharply over the past five years.",
+          "zh": "过去五年学生人数急剧上升。",
+          "analysis": "over the past five years 是现在完成时标志；rise 为不及物动词，无被动。"
+        },
+        {
+          "en": "I will call you as soon as I arrive.",
+          "zh": "我一到就给你打电话。",
+          "analysis": "主句将来时，as soon as 引导的时间状语从句用一般现在时 arrive。"
+        }
+      ],
+      "examHow": [
+        "语法填空：有提示词动词的第一空",
+        "短文改错类判断（本卷不考，仅作理解训练）"
+      ],
+      "examTraps": [
+        "只根据标志词判时态，忽略其作用的分句、参照点与上下文",
+        "误把 since 从句的一般过去时当错：We have not seen each other since we graduated. 中 graduated 说明起点事件，主句 have not seen 表截至现在的情况。"
+      ],
+      "pitfalls": [
+        "主将从现漏用",
+        "把现在完成时与一般过去时混用"
+      ],
+      "vsSimilar": [
+        {
+          "name": "语态",
+          "diff": "时态解决「什么时候」，语态解决「主语是主动还是被动」；两问必须分别回答。"
+        }
+      ],
+      "typicalErrors": [
+        "想表达从 2019 年到现在的累计变化时：Since 2019, the number doubled. → has doubled；先明确时间范围，再选时态。",
+        "想表达“等他来了我就告诉他”时：I will tell him when he will come. → I will tell him when he comes.；原句若是“告诉他他何时会来”的间接问句读法，则可用 will come。"
+      ],
+      "trainItems": [
+        "真题风格语法填空 10 空：先标时间状语再定时态",
+        "给 8 个句子补时间状语并改时态",
+        "口述「找时间状语→定时态」流程"
+      ],
+      "testItems": [
+        "10 空时态 ≥8 对",
+        "能把每空的判断依据写出来"
+      ],
+      "mastery": "10 空时态题正确率 ≥80%，且每空能指出时间依据。",
+      "related": [
+        "GRAM-0005",
+        "GRAM-0011",
+        "FILL-0002"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「括号给动词原形 → 先问「这个动作发生在时间轴哪里」」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 4 条核心规则（首条：先找时间状语（last year / since / by the time / so far）确定时间轴。）。",
+        "能迁移：按「找时间状语 → 定位时间轴 → 定时间关系（同时/先后/延续）」的判断流程独立完成同类题目。",
+        "达标线：10 空时态题正确率 ≥80%，且每空能指出时间依据。"
+      ],
+      "memory_tips": "先找参照点，再看完成、延续或先后；since 从句可用一般过去时交代起点，by 只给截止点，标志词不能单独决定时态。",
+      "question_ids": [
+        "Q-GRAM-TENSE-000001",
+        "Q-GRAM-TENSE-000002",
+        "Q-GRAM-TENSE-000003",
+        "Q-GRAM-TENSE-000004",
+        "Q-GRAM-TENSE-000005",
+        "Q-GRAM-TENSE-000006",
+        "Q-GRAM-TENSE-000007",
+        "Q-GRAM-TENSE-000008",
+        "Q-GRAM-TENSE-000033",
+        "Q-GRAM-TENSE-000049"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK",
+      "foundation_condition_revisions": [
+        {
+          "id": "EFC-GRAM-0004",
+          "kind": "kb",
+          "entity_id": "GRAM-0004",
+          "knowledge_id": "GRAM-0004",
+          "source": "tools/kbdata/grammar.py",
+          "fields": [
+            {
+              "path": [
+                "rules"
+              ],
+              "before": [
+                "先找时间状语（last year / since / by the time / so far）确定时间轴。",
+                "句中没有时间状语时，看上下文的谓语时态，保持一致。",
+                "since / so far / over the past years → 现在完成时；by + 过去时间 → 过去完成时。",
+                "主句将来时，时间/条件状语从句用一般现在时（主将从现）。"
+              ],
+              "after": [
+                "先找时间状语（last year / since / by the time / so far），确认它修饰哪个分句，再结合上下文确定参照点。",
+                "句中没有时间状语时，看上下文的参照点与动作关系；同一语篇可按事件关系使用不同时态，不能机械保持一致。",
+                "时间义 since 表起点；主句若回看延续至今的情况，常用现在完成时，since 从句可用一般过去时说明起点事件。by 表截止点；要用时态明确呈现过去参照点前已完成时，可用过去完成时，不能只见 by 就定时态。",
+                "时间/条件状语从句谈将来时，通常用现在时形式；如需强调届时已完成，也可用现在完成时。when 引导间接问句表示“何时”时可用 will，不能套用时间状语从句的口诀。"
+              ]
+            },
+            {
+              "path": [
+                "negatives"
+              ],
+              "before": [
+                "Since 2019, the number doubled.",
+                "I will tell him when he will come."
+              ],
+              "after": [
+                "若想说“人数从 2019 年到现在翻了一番”：Since 2019, the number doubled.（该意图通常用 has doubled）",
+                "若想说“等他来了我就告诉他”：I will tell him when he will come.（时间状语从句应改为 when he comes；若表示“告诉他他何时会来”，间接问句读法可成立）"
+              ]
+            },
+            {
+              "path": [
+                "examTraps"
+              ],
+              "before": [
+                "只根据本句判时态，忽略上下文时间轴",
+                "since 后用一般过去时"
+              ],
+              "after": [
+                "只根据标志词判时态，忽略其作用的分句、参照点与上下文",
+                "误把 since 从句的一般过去时当错：We have not seen each other since we graduated. 中 graduated 说明起点事件，主句 have not seen 表截至现在的情况。"
+              ]
+            },
+            {
+              "path": [
+                "typicalErrors"
+              ],
+              "before": [
+                "Since 2019, the number doubled. → has doubled",
+                "I will tell him when he will come. → when he comes"
+              ],
+              "after": [
+                "想表达从 2019 年到现在的累计变化时：Since 2019, the number doubled. → has doubled；先明确时间范围，再选时态。",
+                "想表达“等他来了我就告诉他”时：I will tell him when he will come. → I will tell him when he comes.；原句若是“告诉他他何时会来”的间接问句读法，则可用 will come。"
+              ]
+            }
+          ],
+          "anchors": {
+            "id": "GRAM-0004",
+            "skillIds": [
+              "B2.1.1"
+            ],
+            "unitIds": [
+              "B-002",
+              "E-001"
+            ],
+            "prereq": [
+              "GRAM-0001"
+            ]
+          },
+          "reason": "区分时间状语从句与间接问句，先定位参照点及表达目标；since 从句可用一般过去时，by 不是自动定时态指令。",
+          "references": [
+            "https://dictionary.cambridge.org/grammar/british-grammar/when",
+            "https://dictionary.cambridge.org/us/grammar/british-grammar/since",
+            "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+          ],
+          "answers_changed": false,
+          "previous_version": null,
+          "memory_tip": {
+            "source": "tools/kb/memory_tips.json",
+            "before": "时间轴口诀：since / so far / over the past → 现在完成；by + 过去时间 → 过去完成。",
+            "after": "先找参照点，再看完成、延续或先后；since 从句可用一般过去时交代起点，by 只给截止点，标志词不能单独决定时态。"
+          },
+          "version": "english-foundation-conditions-20261001-v1",
+          "date": "2026-10-01",
+          "method": "verified_source_edit",
+          "human_reviewed": false,
+          "independent_review_status": "pending",
+          "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+        }
+      ],
+      "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+    },
+    {
+      "id": "GRAM-0005",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "一般现在时与一般过去时",
+      "nameEn": "",
+      "level": 2,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0004"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "一般现在时表习惯、真理、客观陈述；一般过去时表过去某一时间发生并已结束的动作。",
+      "why": "语法填空与读后续写的时态底座：续写正文全篇用一般过去时，一旦混淆就是全篇硬伤。",
+      "rules": [
+        "一般现在时：主语第三人称单数，谓语加 -s/-es。",
+        "客观真理、自然规律永远用一般现在时，即使主句是过去时。",
+        "一般过去时：有明确过去时间状语，或叙事中已确立过去时基调。"
+      ],
+      "conditions": [
+        "叙事文本（读后续写）默认一般过去时"
+      ],
+      "formula": "过去时间点 → 一般过去时；习惯/真理 → 一般现在时",
+      "positives": [
+        "The teacher told us that the earth moves around the sun.",
+        "He worked in Beijing for three years."
+      ],
+      "negatives": [
+        "He worked in Beijing since 2020.",
+        "The teacher told us that the earth moved around the sun."
+      ],
+      "examples": [
+        {
+          "en": "The teacher told us that water boils at 100°C.",
+          "zh": "老师告诉我们水在 100 摄氏度沸腾。",
+          "analysis": "主句是过去时，但宾语从句是客观真理，仍用一般现在时 boils。"
+        },
+        {
+          "en": "She looked around and found nobody in the room.",
+          "zh": "她环顾四周，发现屋里没人。",
+          "analysis": "叙事动作依次发生，统一用一般过去时 looked / found。"
+        }
+      ],
+      "examHow": [
+        "语法填空：时间状语明确的动词空",
+        "读后续写：正文时态底盘"
+      ],
+      "examTraps": [
+        "客观真理被误改为过去时",
+        "续写中混用现在时造成时态断裂"
+      ],
+      "pitfalls": [
+        "第三人称单数漏加 -s",
+        "不规则动词过去式拼错"
+      ],
+      "vsSimilar": [
+        {
+          "name": "现在完成时",
+          "diff": "一般过去时强调「过去发生且已结束」，不与 since/so far 连用；现在完成时强调对现在的影响。"
+        }
+      ],
+      "typicalErrors": [
+        "The teacher told us that the earth moved around the sun. → moves",
+        "He worked in Beijing since 2020. → has worked"
+      ],
+      "trainItems": [
+        "默写 30 个不规则动词三态",
+        "10 空时态辨析（一般过去 vs 一般现在）",
+        "续写 1 段，刻意全用一般过去时并自查"
+      ],
+      "testItems": [
+        "不规则动词默写 ≥90%",
+        "10 空 ≥8 对"
+      ],
+      "mastery": "不规则动词默写 ≥90%，时态辨析题 ≥80%，续写正文无时态断裂。",
+      "related": [
+        "GRAM-0004",
+        "WRITE-0028"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「叙事文本（读后续写）默认一般过去时」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：一般现在时：主语第三人称单数，谓语加 -s/-es。）。",
+        "能迁移：按「过去时间点 → 一般过去时；习惯/真理 → 一般现在时」的判断流程独立完成同类题目。",
+        "达标线：不规则动词默写 ≥90%，时态辨析题 ≥80%，续写正文无时态断裂。"
+      ],
+      "memory_tips": "客观真理永远用一般现在时，不受主句过去时影响。",
+      "question_ids": [
+        "Q-GRAM-TENSE-000009",
+        "Q-GRAM-TENSE-000010",
+        "Q-GRAM-TENSE-000011",
+        "Q-GRAM-TENSE-000012",
+        "Q-GRAM-TENSE-000013",
+        "Q-GRAM-TENSE-000014",
+        "Q-GRAM-TENSE-000015",
+        "Q-GRAM-TENSE-000016",
+        "Q-GRAM-TENSE-000034",
+        "Q-GRAM-TENSE-000050"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0006",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "现在进行时与过去进行时",
+      "nameEn": "",
+      "level": 2,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0005"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002"
+      ],
+      "what": "进行时表示某一时刻正在进行的动作；现在进行时也可表按计划即将发生的将来动作。",
+      "why": "读后续写中「背景动作 + 突发动作」的经典写法依赖进行时，是提升语言分的重要句式。",
+      "rules": [
+        "进行时 = be + doing，必须与时间点（now / at that moment / when）呼应。",
+        "过去进行时 + when + 一般过去时：长动作被短动作打断，是续写高频句。",
+        "go/come/leave/arrive 等位移动词的现在进行时可表将来：I am leaving tomorrow."
+      ],
+      "conditions": [
+        "句中出现 when 时，先判断哪个是长动作（进行时）、哪个是短动作（一般过去时）"
+      ],
+      "formula": "was/were doing... when + did（长动作被短动作打断）",
+      "positives": [
+        "I was walking home when I heard a cry.",
+        "She is leaving for London tomorrow."
+      ],
+      "negatives": [
+        "I walked home when I heard a cry.",
+        "I was walking home when I heard a cry"
+      ],
+      "examples": [
+        {
+          "en": "I was walking home when I heard a cry for help.",
+          "zh": "我正走回家，突然听到呼救声。",
+          "analysis": "was walking 是背景长动作，heard 是突发短动作，when 引出打断事件。"
+        },
+        {
+          "en": "At that moment, the rain was pouring down.",
+          "zh": "那一刻，大雨倾盆。",
+          "analysis": "at that moment 明确过去某一时刻，用过去进行时描写环境。"
+        }
+      ],
+      "examHow": [
+        "读后续写：环境描写与被打断的动作",
+        "语法填空：when/while 引导的时间句"
+      ],
+      "examTraps": [
+        "长动作与短动作颠倒，导致逻辑不通",
+        "进行时缺少 be 动词"
+      ],
+      "pitfalls": [
+        "进行时与一般过去时混用",
+        "位移动词表将来被误判为错误"
+      ],
+      "vsSimilar": [
+        {
+          "name": "一般过去时",
+          "diff": "一般过去时叙述完整动作；过去进行时只提供背景画面，常被 when 打断。"
+        }
+      ],
+      "typicalErrors": [
+        "I walked home when I heard a cry. → was walking（长动作被短动作打断）",
+        "She leaving for London tomorrow. → is leaving（进行时缺 be）"
+      ],
+      "trainItems": [
+        "改写 8 句为「was doing... when」结构",
+        "续写 1 段环境描写（全用进行时）",
+        "辨析 10 题进行时 vs 一般过去时"
+      ],
+      "testItems": [
+        "8 句改写无语法错",
+        "能说明每句哪个是背景动作"
+      ],
+      "mastery": "改写句无语法错，且能指出背景动作与突发动作。",
+      "related": [
+        "GRAM-0005",
+        "WRITE-0030"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「句中出现 when 时，先判断哪个是长动作（进行时）、哪个是短动作（一般过去时）」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：进行时 = be + doing，必须与时间点（now / at that moment / when）呼应。）。",
+        "能迁移：按「was/were doing... when + did（长动作被短动作打断）」的判断流程独立完成同类题目。",
+        "达标线：改写句无语法错，且能指出背景动作与突发动作。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-TENSE-000037",
+        "Q-GRAM-TENSE-000038",
+        "Q-GRAM-TENSE-000039",
+        "Q-GRAM-TENSE-000040",
+        "Q-GRAM-TENSE-000041",
+        "Q-GRAM-TENSE-000042",
+        "Q-GRAM-TENSE-000051"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0007",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "现在完成时",
+      "nameEn": "",
+      "level": 3,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0005"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "现在完成时表示过去发生但对现在有影响的动作，或从过去持续到现在的状态；形式为 have/has + 过去分词。",
+      "why": "语法填空高频考点，也是中国学生最易与一般过去时混淆的时态。",
+      "rules": [
+        "延续性动词（live/work/know/be）可与 for/since 连用；终止性动词不能。",
+        "不能与明确过去时间状语连用（yesterday/last year/in 1990）。",
+        "have been to（去过，已回来）vs have gone to（去了，还没回）。"
+      ],
+      "conditions": [
+        "句中出现 since / so far / already / yet / ever / never / over the past… → 考虑现在完成时"
+      ],
+      "formula": "have/has + done；since + 时间点，for + 时间段",
+      "positives": [
+        "He has lived here since 2015.",
+        "I have already finished my homework."
+      ],
+      "negatives": [
+        "He has lived here since 2015 years ago.",
+        "I have finished my homework yesterday."
+      ],
+      "examples": [
+        {
+          "en": "Great changes have taken place in my hometown over the past decade.",
+          "zh": "过去十年我的家乡发生了巨大变化。",
+          "analysis": "over the past decade 是现在完成时标志；take place 无被动。"
+        },
+        {
+          "en": "He has been to London twice, but he has never lived there.",
+          "zh": "他去过伦敦两次，但从没在那儿住过。",
+          "analysis": "have been to 表经历（已回来）；live 是延续动词，可与 never 连用表经历。"
+        }
+      ],
+      "examHow": [
+        "语法填空：since / so far / over the past 出现时空格",
+        "写作：描述变化与成就"
+      ],
+      "examTraps": [
+        "与明确过去时间状语连用（× have done yesterday）",
+        "延续动词与终止动词混淆"
+      ],
+      "pitfalls": [
+        "have been to 与 have gone to 混用",
+        "终止性动词 + for + 时间段（× have bought for 3 years）"
+      ],
+      "vsSimilar": [
+        {
+          "name": "一般过去时",
+          "diff": "有时间点（last year）用一般过去时；表影响、经历或延续且无过去时间点，用现在完成时。"
+        }
+      ],
+      "typicalErrors": [
+        "I have finished my homework yesterday. → finished",
+        "He has bought the car for three years. → has had the car for three years"
+      ],
+      "trainItems": [
+        "10 空现在完成 vs 一般过去辨析",
+        "改写 8 句终止性动词为延续性表达",
+        "默写 since/for 用法各 5 例"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能说明为何不能用终止性动词"
+      ],
+      "mastery": "辨析题 ≥80%，且能正确改写终止性动词为延续表达。",
+      "related": [
+        "GRAM-0004",
+        "GRAM-0008",
+        "FILL-0002"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「句中出现 since / so far / already / yet / ever / never / over the past… → 考虑现在完成时」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：延续性动词（live/work/know/be）可与 for/since 连用；终止性动词不能。）。",
+        "能迁移：按「have/has + done；since + 时间点，for + 时间段」的判断流程独立完成同类题目。",
+        "达标线：辨析题 ≥80%，且能正确改写终止性动词为延续表达。"
+      ],
+      "memory_tips": "have been to 去过已回来，have gone to 去了还没回；终止性动词（buy/join/begin）不能与 for + 时间段连用。",
+      "question_ids": [
+        "Q-GRAM-TENSE-000017",
+        "Q-GRAM-TENSE-000018",
+        "Q-GRAM-TENSE-000019",
+        "Q-GRAM-TENSE-000020",
+        "Q-GRAM-TENSE-000021",
+        "Q-GRAM-TENSE-000022",
+        "Q-GRAM-TENSE-000023",
+        "Q-GRAM-TENSE-000024",
+        "Q-GRAM-TENSE-000035",
+        "Q-GRAM-TENSE-000052"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0008",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "过去完成时",
+      "nameEn": "",
+      "level": 3,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0007"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "过去完成时表示「过去的过去」：在过去某一时间点之前已完成的动作；形式为 had + 过去分词。",
+      "why": "语法填空常与 by the time / before / after 连考；读后续写中用于交代背景，是拉开语言分的手段。",
+      "rules": [
+        "必须先有一个过去时间参照点，才有过去的过去。",
+        "by the time + 过去时，主句用过去完成时。",
+        "hardly...when / no sooner...than 结构中，主句用过去完成时。"
+      ],
+      "conditions": [
+        "句中出现两个过去动作且有明显先后 → 先发生的用 had done"
+      ],
+      "formula": "had + done；by the time + past → had done",
+      "positives": [
+        "By the time we arrived, the film had begun.",
+        "He had hardly sat down when the phone rang."
+      ],
+      "negatives": [
+        "By the time we arrived, the film began.",
+        "He hardly sat down when the phone rang."
+      ],
+      "examples": [
+        {
+          "en": "By the time the firefighters arrived, the fire had spread to the second floor.",
+          "zh": "消防员赶到时，火已蔓延到二楼。",
+          "analysis": "arrived 是过去参照点，spread 发生在它之前，故用 had spread。"
+        },
+        {
+          "en": "She realized she had left her keys at home.",
+          "zh": "她意识到自己把钥匙落在家里了。",
+          "analysis": "realized 是过去，left 发生在更早，用 had left。"
+        }
+      ],
+      "examHow": [
+        "语法填空：by the time / before / after 引导的句子",
+        "读后续写：交代前情"
+      ],
+      "examTraps": [
+        "缺少过去参照点却用过去完成时",
+        "与一般过去时顺序颠倒"
+      ],
+      "pitfalls": [
+        "by the time 从句误用完成时",
+        "hardly...when 结构时态错位"
+      ],
+      "vsSimilar": [
+        {
+          "name": "现在完成时",
+          "diff": "现在完成时的参照点是「现在」；过去完成时的参照点是「过去某一时刻」。"
+        }
+      ],
+      "typicalErrors": [
+        "By the time we arrived, the film began. → had begun",
+        "He hardly sat down when the phone rang. → had hardly sat down"
+      ],
+      "trainItems": [
+        "10 空过去完成 vs 一般过去辨析",
+        "续写 1 段用过去完成时交代前情",
+        "改写 5 句合并两个过去动作并调整时态"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能指出每句的过去参照点"
+      ],
+      "mastery": "辨析题 ≥80%，续写中能正确用 2 处过去完成时。",
+      "related": [
+        "GRAM-0007",
+        "FILL-0002"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「句中出现两个过去动作且有明显先后 → 先发生的用 had done」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：必须先有一个过去时间参照点，才有过去的过去。）。",
+        "能迁移：按「had + done；by the time + past → had done」的判断流程独立完成同类题目。",
+        "达标线：辨析题 ≥80%，续写中能正确用 2 处过去完成时。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-TENSE-000043",
+        "Q-GRAM-TENSE-000044",
+        "Q-GRAM-TENSE-000045",
+        "Q-GRAM-TENSE-000046",
+        "Q-GRAM-TENSE-000047",
+        "Q-GRAM-TENSE-000048",
+        "Q-GRAM-TENSE-000053"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0009",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "一般将来时与将来进行时",
+      "nameEn": "",
+      "level": 2,
+      "importance": "normal",
+      "prereq": [
+        "GRAM-0005"
+      ],
+      "skillIds": [
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002"
+      ],
+      "what": "一般将来时表示将来要发生的动作（will do / be going to do）；将来进行时表示将来某一时刻正在进行的动作（will be doing）。",
+      "why": "应用文写作中通知活动时必备；语法填空偶考。",
+      "rules": [
+        "will do 表单纯将来或临时决定；be going to do 表计划或有迹象的预测。",
+        "将来进行时强调「将来某时正在进行」，语气更委婉礼貌。",
+        "时间/条件状语从句中用一般现在时代替将来时（主将从现）。"
+      ],
+      "conditions": [
+        "表计划用 be going to；表临时决定或预测用 will"
+      ],
+      "formula": "will do / be going to do / will be doing",
+      "positives": [
+        "The festival will be held on Friday.",
+        "I will be waiting for you at the gate at 6."
+      ],
+      "negatives": [
+        "The festival will be held on Friday, and I will waiting for you."
+      ],
+      "examples": [
+        {
+          "en": "The lecture will be held in Room 302 at 3 p.m.",
+          "zh": "讲座将于下午 3 点在 302 室举行。",
+          "analysis": "通知类应用文陈述未来安排，用一般将来时 will be held（被动）。"
+        },
+        {
+          "en": "This time next week, we will be sitting in the exam hall.",
+          "zh": "下周这个时候，我们会坐在考场里。",
+          "analysis": "this time next week 指向将来某时刻，用将来进行时表正在进行。"
+        }
+      ],
+      "examHow": [
+        "应用文通知：活动时间地点安排",
+        "语法填空：will 后的动词形式"
+      ],
+      "examTraps": [
+        "主将从现漏用",
+        "be going to 与 will 混用导致语义偏差"
+      ],
+      "pitfalls": [
+        "将来进行时漏 be",
+        "通知中误用过去时"
+      ],
+      "vsSimilar": [
+        {
+          "name": "一般现在时表将来",
+          "diff": "时刻表类（timetable）用一般现在时表将来；个人计划用 be going to。"
+        }
+      ],
+      "typicalErrors": [
+        "I will waiting for you. → will be waiting",
+        "I will tell him when he will come. → when he comes"
+      ],
+      "trainItems": [
+        "写 1 篇变更类通知（用将来时 + 被动）",
+        "10 空 will/be going to/主将从现辨析",
+        "改写 5 句为将来进行时"
+      ],
+      "testItems": [
+        "通知无时态错误",
+        "10 空 ≥8 对"
+      ],
+      "mastery": "通知类应用文时态全对，辨析题 ≥80%。",
+      "related": [
+        "GRAM-0005",
+        "WRITE-0011"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「表计划用 be going to；表临时决定或预测用 will」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：will do 表单纯将来或临时决定；be going to do 表计划或有迹象的预测。）。",
+        "能迁移：按「will do / be going to do / will be doing」的判断流程独立完成同类题目。",
+        "达标线：通知类应用文时态全对，辨析题 ≥80%。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0010",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "时态混合判断流程",
+      "nameEn": "",
+      "level": 3,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0004",
+        "GRAM-0007"
+      ],
+      "skillIds": [
+        "B2.1.1",
+        "B2.1.2"
+      ],
+      "unitIds": [
+        "B-002",
+        "T-001"
+      ],
+      "what": "把十种时态整合成一条可执行的判断流程：找时间状语 → 定时间轴 → 判同时/先后/延续 → 定时态。",
+      "why": "语法填空与完形填空都需要在语篇中判断时态，单靠记规则会漏；流程化才能稳定得分。",
+      "rules": [
+        "第 1 步：划出所有时间状语与过去锚点。",
+        "第 2 步：判断动作之间的关系（同时、先后、延续、被打断）。",
+        "第 3 步：代入时态并回读整句验证逻辑是否通顺。"
+      ],
+      "conditions": [
+        "一句话中出现两个动词 → 必须判断先后关系"
+      ],
+      "formula": "时间状语 → 时间轴 → 关系（同时/先后/延续）→ 时态",
+      "positives": [
+        "When I got there, they had already left."
+      ],
+      "negatives": [
+        "When I got there, they already left."
+      ],
+      "examples": [
+        {
+          "en": "When I arrived at the station, the train had already left.",
+          "zh": "我到车站时，火车已经开走了。",
+          "analysis": "arrived 是过去参照点；left 在它之前，用过去完成时 had left。"
+        },
+        {
+          "en": "He is reading while his sister is doing her homework.",
+          "zh": "他在看书，他妹妹在做作业。",
+          "analysis": "两个动作同时进行，两边都用进行时。"
+        }
+      ],
+      "examHow": [
+        "语法填空整篇：逐空标注时态依据",
+        "完形填空：语篇时态一致性判断"
+      ],
+      "examTraps": [
+        "只看单句不看语篇时间轴",
+        "忽略动作之间的先后关系"
+      ],
+      "pitfalls": [
+        "同时进行的动作误用先后时态",
+        "回读验证环节被省略"
+      ],
+      "vsSimilar": [
+        {
+          "name": "单点时态判断",
+          "diff": "单点判断只看一句话；混合判断必须把整段的时间状语串成一条时间轴。"
+        }
+      ],
+      "typicalErrors": [
+        "When I got there, they already left. → had already left",
+        "两个同时动作，一个用进行时一个用一般时 → 统一为进行时"
+      ],
+      "trainItems": [
+        "真题风格语法填空 3 篇，逐空写时态依据",
+        "给一段文字标出全部时间状语并画时间轴",
+        "限时 10 分钟完成 1 篇并归因"
+      ],
+      "testItems": [
+        "3 篇平均 ≥12/15",
+        "每空均能写出依据"
+      ],
+      "mastery": "语法填空 ≥12/15，且能对任一空说明判断依据。",
+      "related": [
+        "GRAM-0004",
+        "GRAM-0007",
+        "FILL-0001"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "时态",
+      "learning_objectives": [
+        "能识别：出现「一句话中出现两个动词 → 必须判断先后关系」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：第 1 步：划出所有时间状语与过去锚点。）。",
+        "能迁移：按「时间状语 → 时间轴 → 关系（同时/先后/延续）→ 时态」的判断流程独立完成同类题目。",
+        "达标线：语法填空 ≥12/15，且能对任一空说明判断依据。"
+      ],
+      "memory_tips": "三步定序：先划时间状语 → 再定时间轴 → 最后看动作关系（同时 / 先后 / 延续）。",
+      "question_ids": [
+        "Q-GRAM-TENSE-000025",
+        "Q-GRAM-TENSE-000026",
+        "Q-GRAM-TENSE-000027",
+        "Q-GRAM-TENSE-000028",
+        "Q-GRAM-TENSE-000029",
+        "Q-GRAM-TENSE-000030",
+        "Q-GRAM-TENSE-000031",
+        "Q-GRAM-TENSE-000032",
+        "Q-GRAM-TENSE-000036",
+        "Q-GRAM-TENSE-000054"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0011",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "被动语态构成与主被动判断",
+      "nameEn": "",
+      "level": 3,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0004",
+        "GRAM-0002"
+      ],
+      "skillIds": [
+        "B2.2.1"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "当主语是动作的承受者时用被动语态，构成为 be + 过去分词；时态体现在 be 上。",
+      "why": "语法填空有提示词动词题的核心考点之一；被动漏写 be 是最常见的失分形式。",
+      "rules": [
+        "先判断主语与动词是主动还是被动关系。",
+        "被动语态的时态变化全部落在 be 上：is done / was done / has been done / will be done。",
+        "不及物动词（happen/take place/rise/arrive/appear）没有被动。"
+      ],
+      "conditions": [
+        "主语是「物」且动作由人发出 → 考虑被动"
+      ],
+      "formula": "be + done（时态在 be 上）",
+      "positives": [
+        "The bridge was built in 1990.",
+        "Great changes have taken place in my hometown."
+      ],
+      "negatives": [
+        "The bridge was built in 1990 and repaired twice since then."
+      ],
+      "examples": [
+        {
+          "en": "The bridge was built in 1990 and has been repaired twice since then.",
+          "zh": "这座桥建于 1990 年，此后已维修两次。",
+          "analysis": "第一空 1990 是过去时间点 → was built；第二空 since then → has been repaired（现在完成 + 被动）。"
+        },
+        {
+          "en": "Great changes have taken place in my hometown.",
+          "zh": "我的家乡发生了巨大变化。",
+          "analysis": "take place 是不及物动词短语，没有被动，不能写成 have been taken place。"
+        }
+      ],
+      "examHow": [
+        "语法填空：括号给动词且主语为物",
+        "应用文：正式通知与客观表达"
+      ],
+      "examTraps": [
+        "被动漏写 be（× The bridge built in 1990）",
+        "不及物动词误用被动"
+      ],
+      "pitfalls": [
+        "完成时被动漏 been",
+        "主动被动判断只看中文不看逻辑主语"
+      ],
+      "vsSimilar": [
+        {
+          "name": "主动语态",
+          "diff": "判断依据是逻辑关系不是中文语序：「桥被建」→ 被动；「变化发生」→ 主动（不及物）。"
+        }
+      ],
+      "typicalErrors": [
+        "The bridge built in 1990 and repaired twice since then. → was built ... has been repaired",
+        "Great changes have been taken place. → have taken place"
+      ],
+      "trainItems": [
+        "10 空主被动判断 + 时态填空",
+        "圈出 10 个不及物动词并说明无被动",
+        "改写 8 句主动为被动（含完成时）"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能说明每空为何被动"
+      ],
+      "mastery": "10 空 ≥80%，且能解释主动被动判断依据。",
+      "related": [
+        "GRAM-0004",
+        "GRAM-0012",
+        "FILL-0003"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "语态",
+      "learning_objectives": [
+        "能识别：出现「主语是「物」且动作由人发出 → 考虑被动」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：先判断主语与动词是主动还是被动关系。）。",
+        "能迁移：按「be + done（时态在 be 上）」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，且能解释主动被动判断依据。"
+      ],
+      "memory_tips": "被动语态的时态变化全部落在 be 上：is done / was done / has been done / will be done；不及物动词无被动。",
+      "question_ids": [
+        "Q-GRAM-CLAU-000024",
+        "Q-GRAM-VOICE-000001",
+        "Q-GRAM-VOICE-000002",
+        "Q-GRAM-VOICE-000003",
+        "Q-GRAM-VOICE-000004",
+        "Q-GRAM-VOICE-000005",
+        "Q-GRAM-VOICE-000006",
+        "Q-GRAM-VOICE-000007",
+        "Q-GRAM-VOICE-000008",
+        "Q-GRAM-VOICE-000009",
+        "Q-GRAM-VOICE-000016",
+        "Q-GRAM-VOICE-000017",
+        "Q-GRAM-VOICE-000018",
+        "Q-GRAM-VOICE-000022"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0012",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "完成时被动与情态被动",
+      "nameEn": "",
+      "level": 4,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0011",
+        "GRAM-0007"
+      ],
+      "skillIds": [
+        "B2.2.1"
+      ],
+      "unitIds": [
+        "B-002",
+        "E-001"
+      ],
+      "what": "完成时被动为 have/has/had been done；情态被动为 情态动词 + be done；两者都是在 be 上体现被动。",
+      "why": "语法填空进阶考点，也是区分中等与高分的关键细节。",
+      "rules": [
+        "完成时被动：has/have/had + been + done。",
+        "情态被动：must/can/should + be + done。",
+        "情态 + 完成被动：must have been done（对过去的被动推测）。"
+      ],
+      "conditions": [
+        "空格前已有 have/has/had 或情态动词 → 后面接 been done / be done"
+      ],
+      "formula": "have/has/had + been + done；modal + be + done",
+      "positives": [
+        "The work must be finished today.",
+        "The problem has been solved."
+      ],
+      "negatives": [
+        "The problem has solved.",
+        "The work must finished today."
+      ],
+      "examples": [
+        {
+          "en": "The problem has been solved by the new method.",
+          "zh": "这个问题已被新方法解决。",
+          "analysis": "has been solved：现在完成 + 被动，been 不可省。"
+        },
+        {
+          "en": "The report must be handed in before Friday.",
+          "zh": "报告必须在周五前上交。",
+          "analysis": "情态动词 must 后接 be handed in，情态被动结构。"
+        }
+      ],
+      "examHow": [
+        "语法填空：have/has 或情态动词后的动词空",
+        "应用文：正式要求类表达"
+      ],
+      "examTraps": [
+        "漏 been（× has solved）",
+        "情态后漏 be（× must finished）"
+      ],
+      "pitfalls": [
+        "完成时被动与主动混淆",
+        "must have done 与 must be done 混用"
+      ],
+      "vsSimilar": [
+        {
+          "name": "一般时被动",
+          "diff": "一般时被动是 was/is done；完成时被动多了 been，情态被动用 be 而非 been。"
+        }
+      ],
+      "typicalErrors": [
+        "The problem has solved. → has been solved",
+        "The work must finished today. → must be finished"
+      ],
+      "trainItems": [
+        "10 空完成时被动 / 情态被动",
+        "改写 6 句为情态被动",
+        "口述 be 的三种形态（be/been/being）用法"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能说明 been 与 be 的使用条件"
+      ],
+      "mastery": "10 空 ≥80%，且能正确区分 be / been。",
+      "related": [
+        "GRAM-0011",
+        "FILL-0003"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "语态",
+      "learning_objectives": [
+        "能识别：出现「空格前已有 have/has/had 或情态动词 → 后面接 been done / be done」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：完成时被动：has/have/had + been + done。）。",
+        "能迁移：按「have/has/had + been + done；modal + be + done」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，且能正确区分 be / been。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-VOICE-000010",
+        "Q-GRAM-VOICE-000011",
+        "Q-GRAM-VOICE-000012",
+        "Q-GRAM-VOICE-000013",
+        "Q-GRAM-VOICE-000014",
+        "Q-GRAM-VOICE-000015",
+        "Q-GRAM-VOICE-000019",
+        "Q-GRAM-VOICE-000020",
+        "Q-GRAM-VOICE-000021",
+        "Q-GRAM-VOICE-000023"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0013",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "主谓一致",
+      "nameEn": "",
+      "level": 3,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0001"
+      ],
+      "skillIds": [
+        "B2.3.1"
+      ],
+      "unitIds": [
+        "B-002",
+        "T-001"
+      ],
+      "what": "谓语动词的人称与数必须与主语一致；难点在于找出真正的主语并处理特殊结构。",
+      "why": "语法填空与写作中都会失分，尤其是 there be、集合名词、the number of 结构。",
+      "rules": [
+        "先找真正的主语，忽略插入语与后置定语。",
+        "the number of + 复数名词 → 谓语用单数；a number of + 复数名词 → 谓语用复数。",
+        "either/neither/each/every + 单数名词 → 谓语用单数。",
+        "there be 句型遵循就近原则。"
+      ],
+      "conditions": [
+        "主语后有 with/together with/as well as 时，谓语与前面的主语一致"
+      ],
+      "formula": "真正主语决定数；插入语不影响谓语",
+      "positives": [
+        "The number of students is increasing.",
+        "There is a pen and two books on the desk."
+      ],
+      "negatives": [
+        "The number of students are increasing.",
+        "There are a pen and two books on the desk."
+      ],
+      "examples": [
+        {
+          "en": "The number of students in our school has increased by 20%.",
+          "zh": "我校学生人数增加了 20%。",
+          "analysis": "the number of 表「……的数量」，谓语用单数 has。"
+        },
+        {
+          "en": "A number of students have joined the club.",
+          "zh": "许多学生加入了俱乐部。",
+          "analysis": "a number of 表「许多」，谓语用复数 have。"
+        }
+      ],
+      "examHow": [
+        "语法填空：谓语动词形式判断",
+        "写作：长主语后的谓语一致性"
+      ],
+      "examTraps": [
+        "被插入语干扰，谓语与错误的主语一致",
+        "the number of 与 a number of 混用"
+      ],
+      "pitfalls": [
+        "集合名词（family/team）单复数误判",
+        "there be 就近原则违反"
+      ],
+      "vsSimilar": [
+        {
+          "name": "时态",
+          "diff": "时态决定形式的时间维度，主谓一致决定形式的数；两者在同一次填空里可能都要满足。"
+        }
+      ],
+      "typicalErrors": [
+        "The number of students are increasing. → is",
+        "The teacher, together with his students, are coming. → is"
+      ],
+      "trainItems": [
+        "10 空主谓一致专项",
+        "圈出 10 个句子的真正主语",
+        "辨析 the number of / a number of 8 题"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能指出被忽略的插入语"
+      ],
+      "mastery": "10 空 ≥80%，能说明真正主语是谁。",
+      "related": [
+        "GRAM-0001",
+        "FILL-0013"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "主谓一致",
+      "learning_objectives": [
+        "能识别：出现「主语后有 with/together with/as well as 时，谓语与前面的主语一致」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 4 条核心规则（首条：先找真正的主语，忽略插入语与后置定语。）。",
+        "能迁移：按「真正主语决定数；插入语不影响谓语」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，能说明真正主语是谁。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-AGRE-000001",
+        "Q-GRAM-AGRE-000002",
+        "Q-GRAM-AGRE-000003",
+        "Q-GRAM-AGRE-000004",
+        "Q-GRAM-AGRE-000005",
+        "Q-GRAM-AGRE-000006",
+        "Q-GRAM-AGRE-000007"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0014",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "情态动词表推测",
+      "nameEn": "",
+      "level": 4,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0004"
+      ],
+      "skillIds": [
+        "B2.4.1"
+      ],
+      "unitIds": [
+        "B-002"
+      ],
+      "what": "情态动词可表对现在、过去、将来的推测：must（一定）、may/might（可能）、can’t（不可能）、should（按理应该）。",
+      "why": "完形填空与听力中常作为「态度推断」的语言线索；语法填空偶考。",
+      "rules": [
+        "对现在推测：must/may/can’t + do。",
+        "对过去推测：must/may/might/can’t + have done。",
+        "must have done 只用于肯定句；否定与疑问用 can’t / can。"
+      ],
+      "conditions": [
+        "句中出现「依据 + 判断」关系时，考虑情态推测"
+      ],
+      "formula": "modal + do（现在）/ modal + have done（过去）",
+      "positives": [
+        "He must be at home now.",
+        "She can’t have finished it so soon."
+      ],
+      "negatives": [
+        "He must be at home now",
+        "She mustn’t have finished it so soon."
+      ],
+      "examples": [
+        {
+          "en": "The light is on, so he must be at home.",
+          "zh": "灯亮着，所以他一定在家。",
+          "analysis": "must 表有把握的肯定推测；否定推测不能用 mustn’t，要用 can’t。"
+        },
+        {
+          "en": "She can’t have finished the report so soon.",
+          "zh": "她不可能这么快就完成了报告。",
+          "analysis": "对过去的否定推测用 can’t have done。"
+        }
+      ],
+      "examHow": [
+        "完形填空：人物态度与后文推断",
+        "听力：说话人态度判断"
+      ],
+      "examTraps": [
+        "mustn’t have done 表否定推测（×）",
+        "should have done 与 must have done 混用"
+      ],
+      "pitfalls": [
+        "对过去推测漏 have",
+        "may 与 must 的把握程度颠倒"
+      ],
+      "vsSimilar": [
+        {
+          "name": "should have done",
+          "diff": "should have done 表「本该做却没做」（责备）；must have done 表「一定做过」（推测）。"
+        }
+      ],
+      "typicalErrors": [
+        "She mustn’t have finished it. → can’t have finished",
+        "He must be at home now 误用于否定句 → He can’t be at home"
+      ],
+      "trainItems": [
+        "10 题情态推测选择",
+        "改写 6 句为对过去的推测",
+        "完形 1 篇标注情态线索"
+      ],
+      "testItems": [
+        "10 题 ≥8 对",
+        "能区分推测与责备"
+      ],
+      "mastery": "10 题 ≥80%，能正确使用 can’t have done。",
+      "related": [
+        "GRAM-0015",
+        "CLOZE-0005"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "情态与虚拟",
+      "learning_objectives": [
+        "能识别：出现「句中出现「依据 + 判断」关系时，考虑情态推测」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：对现在推测：must/may/can’t + do。）。",
+        "能迁移：按「modal + do（现在）/ modal + have done（过去）」的判断流程独立完成同类题目。",
+        "达标线：10 题 ≥80%，能正确使用 can’t have done。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0015",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "虚拟语气",
+      "nameEn": "",
+      "level": 4,
+      "importance": "normal",
+      "prereq": [
+        "GRAM-0004",
+        "GRAM-0014"
+      ],
+      "skillIds": [
+        "B2.4.1"
+      ],
+      "unitIds": [
+        "B-002"
+      ],
+      "what": "虚拟语气表示与事实相反的假设或愿望，通过把时态「往过去推一步」实现。",
+      "why": "语法填空低频但写作加分明显（If I were you...）；也是阅读理解中作者态度的信号。",
+      "rules": [
+        "与现在相反：if + 过去时，主句 would/could + do。",
+        "与过去相反：if + had done，主句 would have done。",
+        "与将来相反：if + were to do / should do，主句 would do。",
+        "wish 后的虚拟：wish + 过去时（现在）/ had done（过去）。"
+      ],
+      "conditions": [
+        "句中含 if 且事实与假设相反 → 虚拟"
+      ],
+      "formula": "if + 过去时 → would do；if + had done → would have done",
+      "positives": [
+        "If I were you, I would accept the offer.",
+        "I wish I had studied harder."
+      ],
+      "negatives": [
+        "If I was you, I would accept the offer.",
+        "I wish I studied harder last year."
+      ],
+      "examples": [
+        {
+          "en": "If I were you, I would take the chance.",
+          "zh": "如果我是你，我会抓住这个机会。",
+          "analysis": "与现在事实相反：从句用 were（不用 was），主句用 would + do。"
+        },
+        {
+          "en": "I wish I had listened to my teacher.",
+          "zh": "我真希望当初听了老师的话。",
+          "analysis": "wish 后与过去相反用 had done。"
+        }
+      ],
+      "examHow": [
+        "写作：If I were you... 提建议句式",
+        "阅读：作者态度与假设句理解"
+      ],
+      "examTraps": [
+        "If I was you（虚拟中 were 更规范）",
+        "主句漏 would"
+      ],
+      "pitfalls": [
+        "与过去相反时未用 had done",
+        "wish 后时态未后推"
+      ],
+      "vsSimilar": [
+        {
+          "name": "条件状语从句",
+          "diff": "真实条件用一般现在时（If it rains, we will stay）；虚拟条件才把时态后推。"
+        }
+      ],
+      "typicalErrors": [
+        "If I was you, I would... → If I were you, I would...",
+        "I wish I studied harder last year. → had studied"
+      ],
+      "trainItems": [
+        "10 空虚拟语气三时态",
+        "改写 6 句为虚拟条件句",
+        "用 If I were you 写 3 条建议"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能区分真实与虚拟条件"
+      ],
+      "mastery": "10 空 ≥80%，写作中能正确使用 1 处虚拟。",
+      "related": [
+        "GRAM-0014",
+        "WRITE-0014"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "情态与虚拟",
+      "learning_objectives": [
+        "能识别：出现「句中含 if 且事实与假设相反 → 虚拟」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 4 条核心规则（首条：与现在相反：if + 过去时，主句 would/could + do。）。",
+        "能迁移：按「if + 过去时 → would do；if + had done → would have done」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，写作中能正确使用 1 处虚拟。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0101",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "非谓语动词总览",
+      "nameEn": "",
+      "level": 3,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0001",
+        "GRAM-0002"
+      ],
+      "skillIds": [
+        "B3.4.1"
+      ],
+      "unitIds": [
+        "B-003",
+        "E-002"
+      ],
+      "what": "先划分分句，再判断空处是否承担该分句的谓语。一个句子可包含多个从句或并列谓语；不能仅凭“已出现一个动词”就认定下个空必须用非谓语。",
+      "why": "非谓语是新课标 I 卷语法填空的必考点，也是读后续写句式升级的核心手段；本学生的主要薄弱点之一。",
+      "rules": [
+        "先标连接词、主语和谓语；并列谓语和新从句都可能需要另一个限定动词。",
+        "非谓语形式由句法职能、动词搭配、主动被动及时间关系共同决定。",
+        "现在分词通常表达主动关系，过去分词常表达被动；这不是“现在时间/过去时间”的直接对应。",
+        "不定式可表达目的、待发生动作，也可作主语、宾语或补足语；不能只按将来意义选择。",
+        "非谓语可有明确逻辑主语，如my opening the door、for him to leave、weather permitting。"
+      ],
+      "conditions": [
+        "确认该空不属于另一个分句谓语或并列谓语，再分析非谓语。"
+      ],
+      "formula": "划分分句 → 谓语/非谓语 → 职能/搭配 → 逻辑关系 → 形式",
+      "positives": [
+        "Seen from the hill, the town looks like a painting."
+      ],
+      "negatives": [
+        "Seeing from the hill, the town looks like a painting.（应为 Seen，town 被看）"
+      ],
+      "examples": [
+        {
+          "en": "Hearing the news, she burst into tears.",
+          "zh": "听到这个消息，她突然哭了起来。",
+          "analysis": "Hearing 的逻辑主语是 she，主动关系且同时发生 → 用现在分词。"
+        },
+        {
+          "en": "Faced with the difficulty, he refused to give up.",
+          "zh": "面对困难，他拒绝放弃。",
+          "analysis": "be faced with 为固定搭配，he 与 face 是被动关系 → 用过去分词。"
+        }
+      ],
+      "examHow": [
+        "语法填空：有提示词动词的第二个空",
+        "读后续写：分词作状语合并短句"
+      ],
+      "examTraps": [
+        "句中出现两个谓语（一句两谓语）",
+        "主动被动关系判断错误"
+      ],
+      "pitfalls": [
+        "分词悬垂（逻辑主语与主句主语不一致）",
+        "to do 与 doing 语义混用"
+      ],
+      "vsSimilar": [
+        {
+          "name": "谓语动词",
+          "diff": "谓语有时态和语态变化；非谓语没有时态变化，也不能作谓语。"
+        }
+      ],
+      "typicalErrors": [
+        "Seeing from the hill, the town looks like a painting. → Seen",
+        "He sat there, read a book. → reading a book"
+      ],
+      "trainItems": [
+        "拆解 12 个含非谓语的真题风格句",
+        "判断 15 个空填谓语还是非谓语",
+        "默写三选一判断流程"
+      ],
+      "testItems": [
+        "15 空判断全对",
+        "能口述三选一流程"
+      ],
+      "mastery": "能对任一句指出谓语在哪、非谓语用哪种形式及理由。",
+      "related": [
+        "GRAM-0112",
+        "GRAM-0113",
+        "FILL-0004"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "用法比较与常见错误",
+      "learning_objectives": [
+        "能识别：出现「句中已有谓语，括号又给出动词 → 该空填非谓语」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：先数谓语：一个句子只能有一个谓语动词。）。",
+        "能迁移：按「句中已有谓语 → 填非谓语；再判 doing / done / to do」的判断流程独立完成同类题目。",
+        "达标线：能对任一句指出谓语在哪、非谓语用哪种形式及理由。"
+      ],
+      "memory_tips": "一个句子只能有一个谓语；多出来的动词一律降级为非谓语。",
+      "question_ids": [
+        "Q-GRAM-NFIN-000001",
+        "Q-GRAM-NFIN-000002",
+        "Q-GRAM-NFIN-000003",
+        "Q-GRAM-NFIN-000004",
+        "Q-GRAM-NFIN-000005",
+        "Q-GRAM-NFIN-000006",
+        "Q-GRAM-NFIN-000007",
+        "Q-GRAM-NFIN-000008",
+        "Q-GRAM-NFIN-000025",
+        "Q-GRAM-NFIN-000028",
+        "Q-GRAM-SENT-000012"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK",
+      "content_revision": "content-20260920-v1",
+      "correction_note": "本版修正了过度概括或错误规则；原ID、单元和学习历史不变。"
+    },
+    {
+      "id": "GRAM-0102",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "不定式作主语与表语",
+      "nameEn": "",
+      "level": 3,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0101"
+      ],
+      "skillIds": [
+        "B3.1.1"
+      ],
+      "unitIds": [
+        "B-003"
+      ],
+      "what": "不定式（to do）可作主语与表语；作主语时常用 it 作形式主语，把不定式后置。",
+      "why": "语法填空与写作中高频，尤其 It is + adj. + to do 是续写与应用文的万能句。",
+      "rules": [
+        "作主语：To learn a language takes time. 更常用 It takes time to learn a language.",
+        "形式主语 it 不可换成 that/this。",
+        "作表语：My job is to teach English.（说明主语的内容）"
+      ],
+      "conditions": [
+        "句首出现动词原形且后面找不到主语 → 考虑不定式作主语"
+      ],
+      "formula": "It is + adj./n. + to do sth.",
+      "positives": [
+        "It is important to keep a balanced diet.",
+        "My goal is to enter a good university."
+      ],
+      "negatives": [
+        "It is important keeping a balanced diet.",
+        "My goal is enter a good university."
+      ],
+      "examples": [
+        {
+          "en": "It is never too late to learn.",
+          "zh": "学习永远不晚。",
+          "analysis": "it 是形式主语，真正主语是 to learn。"
+        },
+        {
+          "en": "To see is to believe.",
+          "zh": "眼见为实。",
+          "analysis": "To see 作主语，to believe 作表语，结构对称。"
+        }
+      ],
+      "examHow": [
+        "写作：It is + adj. + to do 句式",
+        "语法填空：句首空与系动词后的空"
+      ],
+      "examTraps": [
+        "形式主语 it 被误写为 that",
+        "作表语时漏 to"
+      ],
+      "pitfalls": [
+        "It is no use to do（应为 doing）",
+        "不定式作主语时谓语数不一致"
+      ],
+      "vsSimilar": [
+        {
+          "name": "动名词作主语",
+          "diff": "It is no use/good doing sth. 用动名词；It is + adj. + to do 用不定式。"
+        }
+      ],
+      "typicalErrors": [
+        "It is important keeping a balanced diet. → to keep",
+        "My goal is enter a good university. → to enter"
+      ],
+      "trainItems": [
+        "改写 8 句为 It is + adj. + to do 结构",
+        "10 空 it 形式主语专项",
+        "写作中套用该句式写 3 句"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "写作中正确使用 ≥2 处"
+      ],
+      "mastery": "10 空 ≥80%，且能在写作中自然使用该句式。",
+      "related": [
+        "GRAM-0101",
+        "GRAM-0106"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "不定式",
+      "learning_objectives": [
+        "能识别：出现「句首出现动词原形且后面找不到主语 → 考虑不定式作主语」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：作主语：To learn a language takes time. 更常用 It takes time to learn a language.）。",
+        "能迁移：按「It is + adj./n. + to do sth.」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，且能在写作中自然使用该句式。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-INF-000010",
+        "Q-GRAM-INF-000011",
+        "Q-GRAM-INF-000012",
+        "Q-GRAM-INF-000013",
+        "Q-GRAM-INF-000014",
+        "Q-GRAM-INF-000015",
+        "Q-GRAM-INF-000022"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0103",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "不定式作宾语",
+      "nameEn": "",
+      "level": 3,
+      "importance": "high",
+      "prereq": [
+        "GRAM-0101"
+      ],
+      "skillIds": [
+        "B3.1.1"
+      ],
+      "unitIds": [
+        "B-003",
+        "E-002"
+      ],
+      "what": "部分动词后只能接不定式作宾语：agree, decide, hope, expect, plan, manage, refuse, offer, promise, afford, fail, pretend 等。",
+      "why": "语法填空与写作高频；与只接动名词的动词一起构成「动词 + to do / doing」必考辨析。",
+      "rules": [
+        "只接 to do：decide/hope/plan/want/expect/manage/refuse/offer/promise/afford/fail/pretend。",
+        "疑问词 + 不定式可作宾语：I don’t know what to do.",
+        "不定式作宾语时不能加 -ing。"
+      ],
+      "conditions": [
+        "空格前是上述动词 → 填 to do"
+      ],
+      "formula": "v. + to do（只接不定式的动词表）",
+      "positives": [
+        "He decided to give up the plan.",
+        "I don’t know how to solve the problem."
+      ],
+      "negatives": [
+        "He decided giving up the plan.",
+        "I don’t know how solving the problem."
+      ],
+      "examples": [
+        {
+          "en": "She managed to finish the work on time.",
+          "zh": "她设法按时完成了工作。",
+          "analysis": "manage 只接不定式作宾语 → managed to finish。"
+        },
+        {
+          "en": "He promised never to be late again.",
+          "zh": "他答应再也不迟到。",
+          "analysis": "promise to do；否定词 never 置于 to 之前。"
+        }
+      ],
+      "examHow": [
+        "语法填空：动词后接宾语形式判断",
+        "写作：表达计划与决心"
+      ],
+      "examTraps": [
+        "decide/hope 后误接 doing",
+        "疑问词后误接 doing"
+      ],
+      "pitfalls": [
+        "不定式否定式写成 to not do",
+        "遗漏 to"
+      ],
+      "vsSimilar": [
+        {
+          "name": "动名词作宾语",
+          "diff": "enjoy/suggest/avoid/mind/finish 只接 doing；decide/hope/want 只接 to do，必须分表记忆。"
+        }
+      ],
+      "typicalErrors": [
+        "He decided giving up the plan. → to give up",
+        "I don’t know how solving it. → how to solve"
+      ],
+      "trainItems": [
+        "默写只接 to do 的 12 个动词",
+        "10 空 to do / doing 辨析",
+        "改写 6 句为疑问词 + 不定式"
+      ],
+      "testItems": [
+        "动词表默写 ≥90%",
+        "10 空 ≥8 对"
+      ],
+      "mastery": "动词搭配表默写 ≥90%，辨析题 ≥80%。",
+      "related": [
+        "GRAM-0106",
+        "GRAM-0107"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "不定式",
+      "learning_objectives": [
+        "能识别：出现「空格前是上述动词 → 填 to do」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：只接 to do：decide/hope/plan/want/expect/manage/refuse/offer/promise/afford/fail/pretend。）。",
+        "能迁移：按「v. + to do（只接不定式的动词表）」的判断流程独立完成同类题目。",
+        "达标线：动词搭配表默写 ≥90%，辨析题 ≥80%。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-INF-000016",
+        "Q-GRAM-INF-000017",
+        "Q-GRAM-INF-000018",
+        "Q-GRAM-INF-000019",
+        "Q-GRAM-INF-000020",
+        "Q-GRAM-INF-000021",
+        "Q-GRAM-INF-000023"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0104",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "不定式作宾语补足语",
+      "nameEn": "",
+      "level": 4,
+      "importance": "normal",
+      "prereq": [
+        "GRAM-0103"
+      ],
+      "skillIds": [
+        "B3.1.1"
+      ],
+      "unitIds": [
+        "B-003"
+      ],
+      "what": "部分动词后接宾语 + 不定式作宾补：ask/tell/want/expect/allow/persuade/encourage sb. to do sth.；使役与感官动词后接省略 to 的不定式。",
+      "why": "语法填空与写作高频句式；省略 to 的动词是易错点。",
+      "rules": [
+        "ask/tell/want/expect/allow/persuade/encourage/warn/remind sb. to do。",
+        "make/let/have + sb. + do（省略 to）。",
+        "感官动词 see/hear/watch/notice + sb. + do（全过程）或 doing（正在进行）。",
+        "变被动时省略的 to 要还原：He was made to work overtime."
+      ],
+      "conditions": [
+        "动词后先有宾语，再有动词 → 该动词用不定式"
+      ],
+      "formula": "v. + sb. + to do；使役/感官 + sb. + do",
+      "positives": [
+        "My teacher encouraged me to take part in the contest."
+      ],
+      "negatives": [
+        "My teacher encouraged me taking part in the contest."
+      ],
+      "examples": [
+        {
+          "en": "His parents didn’t allow him to go out at night.",
+          "zh": "他父母不允许他晚上出去。",
+          "analysis": "allow sb. to do sth. 的固定搭配 → to go out。"
+        },
+        {
+          "en": "The boy was made to clean the classroom.",
+          "zh": "那个男孩被迫打扫教室。",
+          "analysis": "make sb. do 变被动后省略的 to 必须还原 → was made to clean。"
+        }
+      ],
+      "examHow": [
+        "语法填空：宾语后接动词原形空",
+        "写作：建议与请求类表达"
+      ],
+      "examTraps": [
+        "allow/encourage 后漏 to",
+        "被动还原 to 被遗漏"
+      ],
+      "pitfalls": [
+        "see sb. do 与 see sb. doing 语义混用",
+        "使役动词后误加 to"
+      ],
+      "vsSimilar": [
+        {
+          "name": "不定式作宾语",
+          "diff": "作宾语时动词直接跟 to do；作宾补时中间还有一个宾语（sb.）。"
+        }
+      ],
+      "typicalErrors": [
+        "My teacher encouraged me taking part in it. → to take part",
+        "He was made clean the classroom. → was made to clean"
+      ],
+      "trainItems": [
+        "10 空宾补不定式",
+        "改写 6 句主动被动互换（注意 to 的还原）",
+        "改写 8 句使役句为被动"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "被动还原 to 全对"
+      ],
+      "mastery": "10 空 ≥80%，被动还原 to 无一遗漏。",
+      "related": [
+        "GRAM-0103",
+        "FILL-0004"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "不定式",
+      "learning_objectives": [
+        "能识别：出现「动词后先有宾语，再有动词 → 该动词用不定式」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 4 条核心规则（首条：ask/tell/want/expect/allow/persuade/encourage/warn/remind sb. to do。）。",
+        "能迁移：按「v. + sb. + to do；使役/感官 + sb. + do」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，被动还原 to 无一遗漏。"
+      ],
+      "memory_tips": "",
+      "question_ids": [],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    },
+    {
+      "id": "GRAM-0105",
+      "module": "B",
+      "kb": "grammar",
+      "nameCn": "不定式作目的状语与结果状语",
+      "nameEn": "",
+      "level": 3,
+      "importance": "must",
+      "prereq": [
+        "GRAM-0101"
+      ],
+      "skillIds": [
+        "B3.1.1"
+      ],
+      "unitIds": [
+        "B-003",
+        "E-002"
+      ],
+      "what": "不定式可作目的状语（为了……）与结果状语（结果……）；目的状语可用 in order to / so as to 强化。",
+      "why": "语法填空常考「句中已有谓语，空处表目的」；也是学生最常误用 doing 的地方。",
+      "rules": [
+        "表目的或将来 → to do。",
+        "in order to do 可置于句首；so as to do 不能置于句首。",
+        "only to do 表出乎意料的结果。"
+      ],
+      "conditions": [
+        "句中已有谓语，空处表「为了……」→ to do"
+      ],
+      "formula": "主句 + to do（目的）；only to do（意外结果）",
+      "positives": [
+        "He got up early to catch the first bus.",
+        "He hurried to the station, only to find the train gone."
+      ],
+      "negatives": [
+        "He got up early for catching the first bus."
+      ],
+      "examples": [
+        {
+          "en": "She worked hard to realize her dream.",
+          "zh": "她努力工作以实现梦想。",
+          "analysis": "to realize 表目的；句中谓语是 worked，故用不定式。"
+        },
+        {
+          "en": "He rushed to the airport, only to find his flight had been cancelled.",
+          "zh": "他冲到机场，结果发现航班已被取消。",
+          "analysis": "only to do 表出乎意料的结果。"
+        }
+      ],
+      "examHow": [
+        "语法填空：句尾表目的的空",
+        "读后续写：交代人物行动的目的"
+      ],
+      "examTraps": [
+        "表目的误用 doing",
+        "so as to 置于句首"
+      ],
+      "pitfalls": [
+        "only to do 与 so as to do 混用",
+        "目的状语与结果状语混判"
+      ],
+      "vsSimilar": [
+        {
+          "name": "现在分词作状语",
+          "diff": "分词作状语表伴随、时间、原因；表目的必须用不定式，不能替换。"
+        }
+      ],
+      "typicalErrors": [
+        "He got up early for catching the bus. → to catch",
+        "So as to catch the bus, he got up early. → In order to catch the bus, ..."
+      ],
+      "trainItems": [
+        "10 空目的状语专项",
+        "改写 8 句为不定式作目的状语",
+        "续写中用 2 处目的状语"
+      ],
+      "testItems": [
+        "10 空 ≥8 对",
+        "能区分目的与结果"
+      ],
+      "mastery": "10 空 ≥80%，能正确区分目的状语与意外结果。",
+      "related": [
+        "GRAM-0101",
+        "GRAM-0110"
+      ],
+      "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+      "domain": "Grammar",
+      "topic": "不定式",
+      "learning_objectives": [
+        "能识别：出现「句中已有谓语，空处表「为了……」→ to do」这类情境时，判断该考点是否适用。",
+        "能运用：准确复述并正确应用 3 条核心规则（首条：表目的或将来 → to do。）。",
+        "能迁移：按「主句 + to do（目的）；only to do（意外结果）」的判断流程独立完成同类题目。",
+        "达标线：10 空 ≥80%，能正确区分目的状语与意外结果。"
+      ],
+      "memory_tips": "",
+      "question_ids": [
+        "Q-GRAM-INF-000001",
+        "Q-GRAM-INF-000002",
+        "Q-GRAM-INF-000003",
+        "Q-GRAM-INF-000004",
+        "Q-GRAM-INF-000005",
+        "Q-GRAM-INF-000006",
+        "Q-GRAM-INF-000007",
+        "Q-GRAM-INF-000008",
+        "Q-GRAM-INF-000009",
+        "Q-GRAM-INF-000024"
+      ],
+      "source_refs": [
+        "SR-AI1"
+      ],
+      "verification_status": "STRUCTURE_OK"
+    }
+  ]
+}

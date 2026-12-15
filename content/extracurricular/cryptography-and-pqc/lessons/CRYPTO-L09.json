@@ -1,0 +1,140 @@
+{
+  "id": "CRYPTO-L09",
+  "course_id": "cryptography-and-pqc",
+  "order": 9,
+  "part_id": "part-4",
+  "part_title": "第四篇 · 风暴复盘与后量子重建：证据边界、格密码与空中换引擎",
+  "title": "后量子新地基：高维格密码、LWE 噪声魔法与 NIST 三剑客",
+  "subtitle": "从“加一点微小噪声就解不开的线性方程组”到 ML-KEM、ML-DSA 与纯哈希兜底 SLH-DSA",
+  "estimated_minutes": 16,
+  "tags": ["格密码Lattice", "LWE带误差学习", "ML-KEM", "ML-DSA", "SLH-DSA"],
+  "lead": "既然依赖整数分解与离散对数的 RSA 和椭圆曲线迟早都要从历史舞台光荣退役，全人类该用什么全新的数学难题，重新撑起密码学大厦的第三根顶梁柱？从 2016 年发起全球公开征集，历经八年长达四轮的残酷筛选与全世界最顶尖数学家轮番攻防，美国国家标准与技术研究院（NIST）在 2024 年 8 月正式敲定了人类首批三项后量子密码国家标准：FIPS 203（ML-KEM）、FIPS 204（ML-DSA）与 FIPS 205（SLH-DSA），并随后在 2025 年敲定了基于纠错码的后备方案 HQC。它们凭什么能挡住量子 Shor 算法的周期探测？为什么给高中线性方程组撒上一丁点 ±1 噪声就能筑起铜墙铁壁？这一课带你亲手触摸后量子时代的新数学灵魂。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、五百维空间的离散网格迷宫：什么叫“格（Lattice）”与好基 vs 坏基？",
+      "paragraphs": [
+        "别被“格密码”这个高冷的名字吓住——它的起点就藏在你高一数学必修课本的《平面向量》里！在二维平面上，任取两根不共线的基向量 $\\mathbf{b}_1$ 和 $\\mathbf{b}_2$，把它们各自乘上任意整数 $c_1, c_2 \\in \\mathbb{Z}$ 再加在一起，所覆盖的全部离散坐标点集合 $\\mathcal{L} = \\{ c_1 \\mathbf{b}_1 + c_2 \\mathbf{b}_2 \\}$ 就密密麻麻铺成了一张无限延展的规则点阵——这就是数学家口中的**格（Lattice）**。",
+        "在二维方格纸上，格显得一眼望穿。假如我给你画满整点的方格纸，又在纸上随机点了一颗不在格点上的金色靶点 $\\mathbf{t}$，让你指出离这颗靶点最近的那颗格点——这叫做**最近向量问题（CVP, Closest Vector Problem）**；或者让你找出整张网格里除原点外长度最短的那根非零向量——这叫做**最短向量问题（SVP, Shortest Vector Problem）**。你拿直尺一瞄，半秒钟就能精准指出来！可你有没有想过，自己为什么能一秒看穿？**那是因为你手里的基向量长得又短又正、几乎互相垂直**（比如直角坐标系里的 $(1, 0)$ 和 $(0, 1)$），密码学家亲切地称它为**“好基（Good Basis）”**！",
+        "现在，高维几何的魔术开始了：同一张坐标点一模一样的格点阵，我完全可以用一对**拉得极长、歪斜得几乎快重合在一条直线上的坏向量** $\\mathbf{b}_1', \\mathbf{b}_2'$ 来生成——这叫做**“坏基（Bad Basis）”**！不信你拿笔验一下：把 $(1,0)$ 和 $(0,1)$ 换成 $(201, 100)$ 和 $(199, 99)$，因为它们的行列式 $201\\times 99 - 100\\times 199 = 19899 - 19900 = -1$，它们照样能通过整数线性组合不重不漏地拼出平面上每一颗整点！",
+        "在二维、三维空间里，你还能用欧几里得辗转相除法或者高斯格基约简，几步就把歪斜的坏基修整回方方正正的好基。**可一旦把空间维度从 2 维一路飙升到 512 维、768 维乃至 1024 维**，整个几何世界瞬间化作一座吞噬一切直觉的宇宙迷宫！面对一套极其歪斜的七百维坏基，你想找出离某个靶点最近的那颗格点，不仅所有经典约简算法（如著名的 LLL 或 BKZ 算法）会迅速陷入指数级苦战，**就连能用量子傅里叶变换一剑秒杀 RSA 和椭圆曲线的量子 Shor 算法，面对高维离散网格迷宫也根本找不到可用的隐藏周期**！",
+        "于是，新一代抗量子的“公钥与私钥不对称”豁然诞生：**私钥就是那套又短又正交的“好基”（或极短秘密向量）**，让你在千维迷宫里一眼看穿最近格点；**公钥则是经过乱序变换打磨出的歪斜“坏基”**——外人能拿着它把秘密信息叠加一点微噪藏进某个格点附近，却根本无力把靶点还原回那颗秘密格点！"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l09-1",
+        "title": "格密码几何直觉：同一张格点阵里的“好基（私钥）”vs“坏基（公钥）”",
+        "caption": "左图展示二维网格下好基与坏基生成同一套格点，但坏基夹角极尖、难以直觉定位最近格点；右图说明当维度跃升至 512–1024 维时，经典与量子 Shor 算法均失去捷径。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='408' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='216' y='35' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>同一张网格的两种视角：好基（私钥）vs 坏基（公钥）</text><g fill='var(--ec-muted)' opacity='0.45'><circle cx='60' cy='72' r='2.8'/><circle cx='120' cy='72' r='2.8'/><circle cx='180' cy='72' r='2.8'/><circle cx='240' cy='72' r='2.8'/><circle cx='300' cy='72' r='2.8'/><circle cx='360' cy='72' r='2.8'/><circle cx='60' cy='122' r='2.8'/><circle cx='120' cy='122' r='2.8'/><circle cx='180' cy='122' r='2.8'/><circle cx='240' cy='122' r='2.8'/><circle cx='300' cy='122' r='2.8'/><circle cx='360' cy='122' r='2.8'/><circle cx='60' cy='172' r='2.8'/><circle cx='120' cy='172' r='2.8'/><circle cx='180' cy='172' r='2.8'/><circle cx='240' cy='172' r='2.8'/><circle cx='300' cy='172' r='2.8'/><circle cx='360' cy='172' r='2.8'/><circle cx='60' cy='222' r='2.8'/><circle cx='120' cy='222' r='2.8'/><circle cx='180' cy='222' r='2.8'/><circle cx='240' cy='222' r='2.8'/><circle cx='300' cy='222' r='2.8'/><circle cx='360' cy='222' r='2.8'/></g><line x1='120' y1='172' x2='180' y2='172' stroke='var(--ec-accent)' stroke-width='2.6'/><polygon points='176,167 185,172 176,177' fill='var(--ec-accent)'/><line x1='120' y1='172' x2='120' y2='122' stroke='var(--ec-accent)' stroke-width='2.6'/><polygon points='115,126 120,117 125,126' fill='var(--ec-accent)'/><text x='148' y='191' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-accent)'>好基（短且正交）</text><line x1='120' y1='172' x2='360' y2='72' stroke='var(--ec-rose)' stroke-width='1.9' stroke-dasharray='5 3'/><line x1='120' y1='172' x2='300' y2='72' stroke='var(--ec-rose)' stroke-width='1.9' stroke-dasharray='5 3'/><text x='330' y='110' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-rose)'>坏基（长且极斜）</text><circle cx='171' cy='133' r='5.2' fill='var(--ec-gold)'/><line x1='171' y1='133' x2='180' y2='122' stroke='var(--ec-gold)' stroke-width='1.4' stroke-dasharray='3 2'/><text x='232' y='137' font-size='10' font-weight='bold' fill='var(--ec-gold)'>靶点 t = 格点 + 微噪</text><text x='216' y='246' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>私钥握好基一秒去噪定位最近点；公钥给坏基，高维空间无从求解</text><rect x='434' y='12' width='314' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='591' y='35' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>LWE 噪声方程：为何高斯消元当场报废？</text><rect x='452' y='52' width='278' height='54' rx='7' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='466' y='73' font-size='10.8' font-weight='bold' fill='var(--ec-rose)'>无噪声：A·s ≡ b (mod q)</text><text x='466' y='92' font-size='9.8' fill='var(--ec-ink)'>高中高斯消元 / 矩阵求逆 → 1 毫秒裸解秘密 s</text><rect x='452' y='118' width='278' height='64' rx='7' fill='var(--ec-accent)' fill-opacity='0.11' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='466' y='139' font-size='10.8' font-weight='bold' fill='var(--ec-accent)'>加微小噪声：A·s + e ≡ b (mod q)</text><text x='466' y='158' font-size='9.8' fill='var(--ec-ink)'>逆矩阵把 ±1 误差急剧放大，彻底淹没真解！</text><text x='466' y='174' font-size='9.3' fill='var(--ec-muted)'>外人连 b 是真方程还是纯乱码都分不清</text><rect x='452' y='194' width='278' height='50' rx='7' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1.1'/><text x='466' y='214' font-size='10.5' font-weight='bold' fill='var(--ec-gold)'>模块格（MLWE）提速权衡</text><text x='466' y='232' font-size='9.5' fill='var(--ec-ink)'>引入多项式环结构与 NTT，公钥暴瘦百倍至 ~1 KB</text></svg>"
+      },
+      "callout": {
+        "type": "analogy",
+        "title": "高维格就像一座“只有建筑师握着正交蓝图的千层立体迷宫”",
+        "body": "在二维地图上，歪斜的路标难不倒你；可在一千维空间里，每增加一维，周围的“假近邻格点”数量都呈指数级暴涨。没有那套短而正交的好基（私钥），任何经典的和已知实用的量子寻路算法都会在无数似是而非的岔路口里彻底迷失。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、撒上一丁点 ±1 噪声，高中线性方程组瞬间变成铜墙铁壁（LWE 与 MLWE）",
+      "paragraphs": [
+        "高维几何网格固然直觉迷人，但真正在电脑芯片里敲成高速加密代码时，现代格密码几乎全都落脚在 2005 年由奥德·雷格夫（Oded Regev，凭此荣获哥德尔奖）提出的一个极其简洁却威力无穷的代数难题之上——**带误差学习（Learning With Errors, LWE）**。",
+        "请你回想一下初中和高中最拿手的多元一次线性方程组：假设全网公开一个 $n \\times n$ 的随机整数矩阵 $A$（所有运算都在模素数 $q$ 下进行），你的私钥是一列秘密整数向量 $\\mathbf{s}$。如果你老老实实把精确乘积 $\\mathbf{b} = A\\mathbf{s} \\pmod q$ 公布出去，那简直是把钥匙送给黑客——任何学过线性代数高斯消元法的大一新生，几毫秒就能算出逆矩阵 $A^{-1}$、把你的秘密 $\\mathbf{s}$ 解得干干净净！",
+        "可紧接着，雷格夫仅仅在方程右边撒上了一点微乎其微的**小随机噪声向量 $\\mathbf{e}$**（比如每个分量只在 $-2, -1, 0, +1, +2$ 里随机跳动），把公开公钥改写成：$$\\mathbf{b} \\equiv A\\mathbf{s} + \\mathbf{e} \\pmod q$$奇迹轰然发生！**只要加上这层几乎看不见的微小误差 $\\mathbf{e}$，高斯消元法当场全线报废！** 为什么？因为在模大整数 $q$ 的世界里，逆矩阵 $A^{-1}$ 里的元素全是均匀乱跳的大数字——攻击者一旦拿 $A^{-1}$ 乘过去，原本只有 $\\pm 1$ 的微小误差立刻被放大成铺满整个 $[0, q-1]$ 区间的滔天巨浪，把真正的秘密向量 $\\mathbf{s}$ 淹没得无影无踪！雷格夫甚至在数学上严格证明了：求解平均随机实例下的 LWE 问题，至少和求解最坏情况下的高维格最短向量问题（SVP）一样困难！",
+        "而合法的收信人（握着秘密向量 $\\mathbf{s}$）是怎么把别人发来的秘密讯息解出来的呢？原理优雅得让人拍案叫绝：发信人把 1 比特明文（$0$ 放大成 $0$，$1$ 放大成大约 $q/2$ 的半量程峰值）叠加在由公钥合成的微噪信号里寄过来；收信人只需用自己的私钥 $\\mathbf{s}$ 做一次点积相减，把庞大的主项精准抵消掉，剩下的就只有**“清晰的明文信号（$0$ 或 $q/2$）+ 几丝微不足道的残留小噪声”**！最后像信号去噪一样做一次四舍五入——靠近 $0$ 判为比特 $0$，靠近 $q/2$ 判为比特 $1$，原文毫发无损地清晰浮现！",
+        "为了解决纯随机矩阵 LWE 公钥太大（动辄几百 KB 塞不进普通网络包）的工程痛点，NIST 选中的主力算法进一步把矩阵里的每个数字升级成了多项式环上的短模块，演化出了**模块带误差学习（MLWE）**，并配合类似快速傅里叶变换的**数论变换（NTT）**加速乘法——公钥一下子从几百 KB 瘦身到仅仅 **1 KB 左右**，运算速度更是飙升到微秒级！回头照应上一课的 Anthropic 论文，你立刻就能体会其中的精妙张力：**把纯随机矩阵换成带多项式对称性的“模块格（结构化格）”，换来了百倍速度与瘦身红利，但也重新引入了一丝代数结构——这正是为何既要大胆部署 ML-KEM，又要同步配齐纯哈希签名与纠错码后备军的原因！**"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "为什么收信人能消掉噪声，而攻击者却被噪声淹没？",
+        "body": "秘密在于**相乘向量的“长短”**！收信人用极短的秘密向量 $\\mathbf{s}$ 与噪声点积，两个很小的数相乘加起来依然是个很小的微澜，绝不会越过 $q/4$ 的判决中线；而攻击者手里没有短秘密，被迫用元素动辄几千的大逆矩阵 $A^{-1}$ 去消元，小噪声乘上大数字瞬间雪崩成满屏随机白噪声！"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、历经八年全球海选：NIST 后量子“三剑客”与纠错码后备军",
+      "paragraphs": [
+        "经过从 2016 年到 2024 年长达八年的公开围攻（起初 69 个参赛方案里，甚至有进入决赛圈的 SIKE 和 Rainbow 在最后关头被经典数学家拿普通笔记本电脑一小时击穿淘汰！），NIST 最终在 2024 年 8 月正式颁布了首批三部沉甸甸的后量子国家标准——业内亲切地称之为**“NIST 后量子三剑客”**，并于 2025 年 3 月增选了第五套独立防线 **HQC** 作为后备梯队：",
+        "**第一剑客：FIPS 203 `ML-KEM`（原名 CRYSTALS-Kyber，密钥封装机制）**。它专门接替传统 TLS / SSH / VPN 里的 ECDH 与 RSA 密钥交换。它的综合素质堪称全能奇迹：主流 192 位安全档位 `ML-KEM-768` 的公钥仅 **1,184 字节**、封装密文仅 **1,088 字节**，单次建连计算耗时不到十分之一毫秒，甚至比老牌 RSA-3072 快出数倍！正因又快又苗条，它已第一时间大规模铺进 Chrome、Cloudflare、Apple iMessage、Signal、OpenSSL 3.5 与 Go 标准库，成为全球抗击“先收集、后解密”的绝对急先锋。",
+        "**第二剑客：FIPS 204 `ML-DSA`（原名 CRYSTALS-Dilithium，主力数字签名）**。它同样立足模块格（MLWE + MSIS），准备全面接棒 RSA 与 ECDSA / Ed25519 签名。它的签发与验签速度同样飞快，但工程代价一眼可见：相比传统 `Ed25519` 只有 32 字节公钥与 64 字节签名，主流档位 `ML-DSA-65` 的公钥暴涨到 **1,952 字节**，单枚签名膨胀到 **3,309 字节**——整整胖了五十倍！对于软件安装源、代码提交和内部证书完全轻松驾驭，可一旦塞进每次网页握手都要携带多张证书的公网 HTTPS，就撞上了下一课要拆解的 TCP 拥塞窗口难题。",
+        "**第三剑客：FIPS 205 `SLH-DSA`（原名 SPHINCS+，无状态纯哈希数字签名）**。它太与众不同了，必须单独向它致敬！`SLH-DSA` **不依赖大数分解、不依赖椭圆曲线、甚至连格密码都不依赖**——它从头到尾的唯一数学基石，就是我们在第三课拆开过的第二支柱 **SHA-256 或 SHAKE256 哈希函数**！借助层层嵌套的 Merkle 哈希树与一次性哈希链签名（WOTS+），只要 SHA-256 的单向雪崩特性还没被击穿，`SLH-DSA` 在数学上就稳如磐石。它唯一的妥协是块头偏大、速度偏慢：单枚签名高达 **7.8 KB 至近 50 KB**。因此工程师把它定位为**“压箱底的终极保底签名”**——用于根证书背书、长期固件签名（防 TNFL）与关键软件供应链的双签冗余：哪怕未来某天格密码真的遭遇惊天突破，纯哈希签名的底座依然岿然不动！",
+        "此外，为了确保密钥封装环节同样“不把鸡蛋全押在格密码一只篮子里”，NIST 在 2025 年正式选定了基于**随机线性纠错码解码难题（Code-based）**的 **`HQC`** 作为 `ML-KEM` 的正交后备标准（与诞生于 1978 年、历经近半个世纪攻防考验却因公钥高达数百 KB 而难以塞进网页握手的经典王者 Classic McEliece 一脉相承），而德国联邦信息安全办公室（BSI）等极端保守派机构还同步保留了完全摒弃多项式环结构、退回纯随机大矩阵的保守无结构格方案 **`FrodoKEM`** 作为战略备选。你可以把纠错码密码的直觉想象成往一串本该严丝合缝的卫星校验码里故意人为注入特定数量的“干扰错码”——握有私密解码结构（好码阵）的收信人能瞬间纠错还原明文，而只拿着打乱后随机公开码阵的窃听者，面对高维随机线性码的逆向纠错会撞上经典的 NP 难题。人类密码学第一次在**结构化格、纯哈希树、纠错码与无结构格**多座完全独立的数学高山上同时筑起了城墙！",
+        "再顺手澄清一个经常让初学者困惑的细节：为什么传统算法叫**密钥交换（Key Exchange, KEX）**，而到了 `ML-KEM` 这里名字却换成了**密钥封装机制（Key Encapsulation Mechanism, KEM）**？两者其实异曲同工，但 KEM 的工程接口更加干净利落！在 Diffie-Hellman 里，双方互相交换公开份额后各自独立拼出同一把共享密钥；而在 `ML-KEM` 里，流程拆成了三个极其标准的函数调用：`KeyGen()`（生成公钥与私钥）、`Encaps(公钥)`（发起方在内部随机掷出一把 32 字节会话密钥，并用对方公钥把它“封装”成一团 1,088 字节的带噪格密文发过去）、`Decaps(私钥, 密文)`（接收方拿私钥一解封，当场还原出那把一模一样的 32 字节会话密钥）。这种高度标准化的封装接口，让它像乐高积木一样丝滑嵌进了下一课的 TLS 1.3 混合握手之中。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l09-2",
+        "title": "后量子“多路线正交防线”全景架构：格密码 + 纯哈希树 + 纠错码",
+        "caption": "吸取传统公钥将全部安全压在单一数论家族的教训，新一代后量子体系在三条彼此独立的数学路线上同时布防，确保单一路线出现理论裂口时仍有完整兜底。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='36' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>告别“单腿跳”：后量子密码三大正交数学路线防线图</text><rect x='28' y='54' width='228' height='162' rx='9' fill='var(--ec-accent)' fill-opacity='0.10' stroke='var(--ec-accent)' stroke-width='1.4'/><text x='142' y='78' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>高山 1 · 模块格（MLWE）</text><text x='142' y='96' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>高速全能绝对主力</text><rect x='42' y='108' width='200' height='44' rx='6' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1'/><text x='142' y='126' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>FIPS 203 · ML-KEM</text><text x='142' y='142' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>密钥封装 · 公钥 1.18 KB · TLS 首选</text><rect x='42' y='160' width='200' height='44' rx='6' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1'/><text x='142' y='178' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>FIPS 204 · ML-DSA</text><text x='142' y='194' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>数字签名 · 签名 3.31 KB · 主力认证</text><rect x='268' y='54' width='224' height='162' rx='9' fill='var(--ec-gold)' fill-opacity='0.12' stroke='var(--ec-gold)' stroke-width='1.4'/><text x='380' y='78' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-gold)'>高山 2 · 纯哈希树（Hash）</text><text x='380' y='96' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>零代数假设终极保险</text><rect x='282' y='108' width='196' height='96' rx='6' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1'/><text x='380' y='128' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>FIPS 205 · SLH-DSA</text><text x='380' y='146' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>仅依赖 SHA-256 / SHAKE256</text><text x='380' y='164' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>签名 7.8–50 KB（体积大速度慢）</text><text x='380' y='182' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-gold)'>定位：根证书 / 固件 / 终极兜底</text><text x='380' y='197' text-anchor='middle' font-size='8.8' fill='var(--ec-muted)'>（另有有状态哈希标准 LMS / XMSS）</text><rect x='504' y='54' width='228' height='162' rx='9' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='618' y='78' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-ink)'>高山 3 · 纠错码与无结构格</text><text x='618' y='96' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>防结构化格失效的战略备胎</text><rect x='518' y='108' width='200' height='44' rx='6' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1'/><text x='618' y='126' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>HQC（NIST 2025 选定后备）</text><text x='618' y='142' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>基于随机纠错码解码难题，无格依赖</text><rect x='518' y='160' width='200' height='44' rx='6' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1'/><text x='618' y='178' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>FrodoKEM（保守无结构格）</text><text x='618' y='194' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>摒弃多项式环结构，免疫结构化格攻击</text><rect x='28' y='226' width='704' height='26' rx='6' fill='var(--ec-accent)' fill-opacity='0.1'/><text x='380' y='243' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-accent)'>三条数学路线完全正交：即便未来 AI 在某座高山发现捷径，其余两座防线依然巍然屹立！</text></svg>"
+      },
+      "table": {
+        "title": "传统椭圆曲线 vs NIST 后量子主力标准尺寸与角色全景对比",
+        "headers": ["算法标准", "核心职能", "底层数学难题", "公钥体积", "密文 / 签名体积", "工程战场角色"],
+        "rows": [
+          ["X25519（传统对照）", "密钥交换", "256 位椭圆曲线", "32 B", "32 B", "正与 ML-KEM-768 绑定为混合双保险"],
+          ["Ed25519（传统对照）", "数字签名", "256 位椭圆曲线", "32 B", "64 B", "正逐步向 ML-DSA 过渡"],
+          ["ML-KEM-768（FIPS 203）", "密钥封装", "模块格 MLWE", "1,184 B", "1,088 B", "TLS 1.3 / SSH 抗量子握手绝对主力"],
+          ["ML-DSA-65（FIPS 204）", "数字签名", "模块格 MLWE / MSIS", "1,952 B", "3,309 B", "软件仓库、代码、文档与内部 CA 主力签名"],
+          ["SLH-DSA（FIPS 205）", "数字签名", "纯哈希树（SHA-256）", "32–64 B", "7,856–49,856 B", "不赌格假设的终极安全备份（固件/根证书）"],
+          ["HQC-128（后备梯队）", "密钥封装", "随机线性纠错码", "2,249 B", "4,433 B", "独立于格密码的 KEM 战略后备方案"]
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、直面最后一层顾虑：万一刚换上去的新算法明天又冒出漏洞怎么办？",
+      "paragraphs": [
+        "哪怕看到 NIST 历经八年残酷淘汰才选出的三剑客，每一位老练的工程师心底还是会留着一丝职业警惕：传统 `X25519` 和 `RSA` 好歹已经在全人类眼皮底下挨打验证了二三十年；而 `ML-KEM` 和 `ML-DSA` 刚刚走上大规模生产前线，**万一我今天把全公司的传输通道彻底弃用旧曲线、单腿切换到全新的 `ML-KEM`，结果明年某位天才借 AI 在模块格里发现了一个“非银河级”的实战经典漏洞，岂不是刚出虎口又掉进狼窝？**",
+        "放心，全世界的密码工程师早就把这步棋想得滴水不漏！面对新旧时代交替的窗口期，我们**压根不做“拆旧换新二选一”的赌博**，而是用一套优雅的双锁并联工程哲学把老算法和新算法拧成同一股绳——这就是本专题压轴收官课的主角：**混合密钥交换（Hybrid KEX）、Merkle 树轻证书（MTC），以及给正在狂奔的全球互联网“空中换引擎”的系统工程艺术**！"
+      ],
+      "callout": {
+        "type": "caution",
+        "title": "SIKE 的惨痛教训：为什么八年海选与多路线冗余缺一不可",
+        "body": "在 NIST 后量子评选进入第四轮的 2022 年，一度备受瞩目、以超短密钥著称的同源曲线候选方案 **SIKE**，突然被两位比利时数学家利用古典代数几何定理，在普通单核笔记本电脑上仅用 **一小时** 彻底击穿！这场教科书级的突发崩盘，直接奠定了全行业在过渡期坚持“混合双保险”与“三条数学路线备份”的铁血共识。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、用高中 2×2 矩阵，亲手见证“±1 噪声”的铜墙铁壁魔力",
+      "paragraphs": [
+        "在进入最后一课的全球工程大迁徙之前，强烈推荐你点开下面这个数理小窗，拿草稿纸跟着算一遍模 17 下的 $2 \\times 2$ 矩阵。亲眼看着只加了一个微小的 $(+1, -1)$ 噪声，怎么把原本精准无误的矩阵求逆彻底搅成面目全非的假答案，你会对格密码的数学之美产生刻骨铭心的直觉震撼！"
+      ],
+      "math_window": {
+        "title": "数理小窗：2×2 模矩阵亲手体验“无噪声秒破”vs“加 ±1 噪声瞬间失真”",
+        "paragraphs": [
+          "1. **无噪声时，高斯消元一秒缴械**：在模素数 $q = 17$ 的整数域上，设公开随机矩阵 $A = \\begin{pmatrix} 3 & 5 \\\\ 7 & 2 \\end{pmatrix}$，你的秘密私钥向量是 $\\mathbf{s} = \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$。直接算精确乘积：$$A\\mathbf{s} = \\begin{pmatrix} 3\\times 4 + 5\\times 6 \\\\ 7\\times 4 + 2\\times 6 \\end{pmatrix} = \\begin{pmatrix} 42 \\\\ 40 \\end{pmatrix} \\equiv \\begin{pmatrix} 8 \\\\ 6 \\end{pmatrix} \\pmod{17}$$攻击者求行列式 $\\det(A) = 3\\times 2 - 5\\times 7 = -29 \\equiv 5 \\pmod{17}$；因为 $5 \\times 7 = 35 \\equiv 1 \\pmod{17}$，所以 $5^{-1} \\equiv 7$，瞬间算出逆矩阵：$$A^{-1} \\equiv 7\\begin{pmatrix} 2 & -5 \\\\ -7 & 3 \\end{pmatrix} = \\begin{pmatrix} 14 & -35 \\\\ -49 & 21 \\end{pmatrix} \\equiv \\begin{pmatrix} 14 & 16 \\\\ 2 & 4 \\end{pmatrix} \\pmod{17}$$拿逆矩阵一乘公开向量 $(8, 6)^\\top$：$$A^{-1}\\begin{pmatrix} 8 \\\\ 6 \\end{pmatrix} = \\begin{pmatrix} 14\\times 8 + 16\\times 6 \\\\ 2\\times 8 + 4\\times 6 \\end{pmatrix} = \\begin{pmatrix} 208 \\\\ 40 \\end{pmatrix} \\equiv \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix} \\pmod{17}$$秘密 $\\mathbf{s} = (4, 6)^\\top$ 毫无悬念地当场暴露！",
+          "2. **仅仅撒入一点微小误差 $\\mathbf{e} = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}$**：公开向量变为 $\\mathbf{b} = A\\mathbf{s} + \\mathbf{e} \\equiv \\begin{pmatrix} 8+1 \\\\ 6-1 \\end{pmatrix} = \\begin{pmatrix} 9 \\\\ 5 \\end{pmatrix} \\pmod{17}$。现在攻击者再套用刚才一模一样的逆矩阵 $A^{-1}$ 去解方程：$$A^{-1}\\mathbf{b} = \\begin{pmatrix} 14\\times 9 + 16\\times 5 \\\\ 2\\times 9 + 4\\times 5 \\end{pmatrix} = \\begin{pmatrix} 206 \\\\ 38 \\end{pmatrix} \\equiv \\begin{pmatrix} 2 \\\\ 4 \\end{pmatrix} \\pmod{17}$$结果彻底跑偏成了错误的 $(2, 4)^\\top$！看看误差项究竟被放大成了什么样子：$$A^{-1}\\mathbf{e} = \\begin{pmatrix} 14(1) + 16(-1) \\\\ 2(1) + 4(-1) \\end{pmatrix} = \\begin{pmatrix} -2 \\\\ -2 \\end{pmatrix} \\equiv \\begin{pmatrix} 15 \\\\ 15 \\end{pmatrix} \\pmod{17}$$仅仅 $\\pm 1$ 的微小扰动，一乘上模逆矩阵就变成了满量程乱跳的 $(15, 15)^\\top$！在 $768$ 维高维方程组里，成百上千个 $\\pm 1$ 误差经逆矩阵叠加后会把真实秘密彻底淹没进均匀随机噪声的汪洋大海之中。"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "格密码把安全建立在高维离散点阵的最近/最短向量难题与“带误差学习（LWE）”之上：给线性方程组撒入微小随机噪声，就能令高斯消元与量子 Shor 周期算法同时失效。",
+    "NIST 2024 年定案的“后量子三剑客”分工明确：ML-KEM 担当高速密钥封装主力，ML-DSA 担当主力格签名，SLH-DSA 仅靠纯哈希函数提供零格假设的终极兜底。",
+    "结合 2025 年选定的纠错码后备标准 HQC，人类密码学首次在模块格、纯哈希与纠错码三条正交数学路线上同步设防，彻底告别押注单一难题的脆弱历史。"
+  ],
+  "glossary": [
+    {
+      "term": "格（Lattice）与好基 / 坏基",
+      "brief": "高维空间中基向量整数线性组合构成的规则点阵；短而正交的好基（私钥）可瞬间求解最近格点，歪斜狭长的坏基（公钥）在高维下令求最近点指数级困难。"
+    },
+    {
+      "term": "带误差学习（LWE / MLWE）",
+      "brief": "在模线性方程 $A\\mathbf{s} + \\mathbf{e} \\equiv \\mathbf{b} \\pmod q$ 中注入微小噪声 $\\mathbf{e}$ 使求解 $\\mathbf{s}$ 不可行；引入多项式模块结构（MLWE）可将密钥瘦身至约 1 KB。"
+    },
+    {
+      "term": "FIPS 203 ML-KEM",
+      "brief": "NIST 首推的后量子密钥封装标准（原 Kyber），基于模块格 MLWE，密钥短且极快，是 TLS 1.3 抗量子握手的绝对主力。"
+    },
+    {
+      "term": "FIPS 204 ML-DSA",
+      "brief": "NIST 首推的后量子数字签名标准（原 Dilithium），基于模块格 MLWE/MSIS，签名体积约 3.3 KB，正逐步接替 RSA 与 Ed25519。"
+    },
+    {
+      "term": "FIPS 205 SLH-DSA",
+      "brief": "NIST 颁布的无状态纯哈希数字签名标准（原 SPHINCS+），仅依赖 SHA-256/SHAKE256 与 Merkle 树，体积大但完全不依赖格密码假设。"
+    },
+    {
+      "term": "HQC（纠错码后备标准）",
+      "brief": "NIST 于 2025 年选定的非格路线后量子密钥封装后备算法，安全底座建立在随机线性纠错码的解码难题之上。"
+    }
+  ]
+}

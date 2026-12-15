@@ -1,0 +1,2121 @@
+{
+  "version": "physics-potential-conductors-five-20261006-v1",
+  "knowledge_ids": [
+    "PHY-EM-0005",
+    "PHY-EM-0006",
+    "PHY-EM-0007",
+    "PHY-EM-0008",
+    "PHY-EM-0009"
+  ],
+  "guides": {
+    "PHY-EM-0005": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0005",
+      "title": "电势、电势能与零势点",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-potential-conductors-five-20261006-v1",
+      "hook": "电势是单位正电荷在某位置具有的电势能，属于电场位置属性；电势能还取决于被放入的电荷量和符号。",
+      "reading_goal": "以静电场与不扰动场源的试探电荷为范围；电势为标量，电势能属于电荷与场源相互作用的系统。",
+      "prerequisites": [
+        "PHY-EM-0003",
+        "PHY-MECH-0035"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0005/lesson.json",
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0005/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，式7.4–7.5、The Electron-Volt、Voltage and Electric Field",
+          "supports": [
+            "电势与电势能区分、带符号电荷、电子伏、场势差关系"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "superposition",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential",
+          "locator": "7.3，Electric Potential of Multiple Point Charges与式7.9",
+          "supports": [
+            "点电荷电势与多个电势的标量叠加"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "field",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential",
+          "locator": "7.4，Relationship between Voltage and Uniform Electric Field、式7.13",
+          "supports": [
+            "场强分量是相应电势空间变化率的相反数"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "一张位置地图，两种量",
+          "body": "电势$\\varphi$描述场中位置；对同一场源和同一参考点，换一个小试探电荷并不会改变该处电势。放入电荷$q$后，电势能才写作$E_p=q\\varphi$；把它简称为“粒子的电势能”时，仍指粒子与场源的相互作用能。"
+        },
+        {
+          "title": "负号不是空间方向",
+          "body": "$E_p$和$\\varphi$都是标量，可以正、负或零；负值表示低于选定参考，不表示向左或不存在相互作用。电场强度$\\vec E$与电场力$\\vec F=q\\vec E$才有空间方向。"
+        },
+        {
+          "title": "变化量总是末减初",
+          "body": "先写$\\Delta\\varphi=\\varphi_B-\\varphi_A$，再写$\\Delta E_p=q\\Delta\\varphi$。正电荷与电势同升同降，负电荷反过来。母题的电势由$10\\,\\mathrm V$降至$4\\,\\mathrm V$时，$q<0$使电势能增加。"
+        },
+        {
+          "title": "换零点是整体平移",
+          "body": "若把所有位置的电势同时加常量$C$，则$\\varphi^{\\prime}=\\varphi+C$，同一电荷的电势能增加$qC$。两点电势差、电势能差与场强都不变，所以电场力不变；不能只改一个位置而不改其他位置。"
+        },
+        {
+          "title": "点电荷电势代数相加",
+          "body": "以无穷远为零，点电荷$Q$在距离$r$处贡献$kQ/r$；这里$Q$保留正负。多个点电荷给$\\varphi=\\sum_i kQ_i/r_i$。先分别确定距离与电荷符号，再做标量代数和，不能把势当矢量分解。"
+        },
+        {
+          "title": "对称并不让所有量相消",
+          "body": "等量异号点电荷的中垂线上，任一点到两电荷等距，$kQ/r+k(-Q)/r=0$。这只说明电势相消。两场矢量的沿连线分量同向相加，所以有限位置的场强一般不为零；电势零并不代表受力零。"
+        },
+        {
+          "title": "势能增减与电场功相反",
+          "body": "静电力做功$W_{AB}=-\\Delta E_p$。母题电势能增加时，电场力做负功；只有再给出全部做功情况，才可用合外力功判断动能变化。本题未给初速度，不计算末速度。"
+        },
+        {
+          "title": "单位与可观察量",
+          "body": "$1\\,\\mathrm V=1\\,\\mathrm{J/C}$，所以库仑乘伏特得到焦耳；$1\\,\\mu\\mathrm C=10^{-6}\\,\\mathrm C$。有物理可比性的能量变化不随零点任意变动；选择方便的参考是简化，不是改变电场。"
+        }
+      ],
+      "scope": [
+        "以静电场与不扰动场源的试探电荷为范围；电势为标量，电势能属于电荷与场源相互作用的系统。",
+        "沿用原母题和原训练题；先看完整讲解再自愿练习，阅读或看答案不代表独立掌握。",
+        "统一同一零势参考；本课不由两端电势擅自判断完整轨迹、速度或运动时间。"
+      ],
+      "recap": [
+        "位置给$\\varphi$，带符号电荷给$E_p=q\\varphi$；变化用$\\Delta E_p=q(\\varphi_B-\\varphi_A)$。",
+        "统一换零点不改差值与受力；电势叠加是代数和，电场叠加是矢量和。"
+      ],
+      "pitfalls": [
+        "把负电势能读成“大小更大”时，要先说明比较代数值还是绝对值。",
+        "把电势为零当作电场不存在，或把零点平移误当作改变受力。",
+        "计算ΔEp时丢掉q的负号；把末减初与电压U_AB的起减终混用。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电势、电势能与零势点",
+          "problem": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+          "question_preview": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+          "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：沿用原题两端电势与固定电荷；忽略试探电荷对原场的扰动。\n从A=10 V到B=4 V，变化量统一取末减初；不补充初速度或仅电场力作用的假定。\n把题目求量写成$\\Delta E_p=E_{pB}-E_{pA}$；A、B只标端点，不先画未知场线。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "保留电荷负号并换单位：$q=-2\\times10^{-6}\\,\\mathrm C$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "先算位置属性的变化：$\\Delta\\varphi=4-10=-6\\,\\mathrm V$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "由$E_p=q\\varphi$在两点相减，得到$\\Delta E_p=q(\\varphi_B-\\varphi_A)$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "代入：$\\Delta E_p=(-2\\times10^{-6})(-6)=+12\\times10^{-6}\\,\\mathrm J$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "用两个端点再核一次：$E_{pA}=-20\\,\\mu\\mathrm J$，$E_{pB}=-8\\,\\mu\\mathrm J$；$-8-(-20)=+12\\,\\mu\\mathrm J$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "正变化说明势能增加；负电荷在更低电势处反而具有更高电势能。图中两根势能柱都在零线下，B柱较短但代数值更大。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "可进一步确定电场功$W_{AB}=-12\\,\\mu\\mathrm J$；未给其他力与初动能，不能据此报出末速度。\n核对：单位检查：$\\mathrm C\\cdot\\mathrm V=\\mathrm J$。\n换零点使A成为0 V、B成为−6 V，势能分别为0和12 μJ，差仍为+12 μJ。\n作者结论：$\\Delta E_p=+1.2\\times10^{-5}\\,\\mathrm J=+12\\,\\mu\\mathrm J$，电势能增加。"
+            }
+          ],
+          "transfer": "先写末减初，再乘带符号电荷。若只把$q$改为正，电势变化不变而势能变化反号；这不是场方向发生改变。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0005/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0005-mother",
+              "knowledge_id": "PHY-EM-0005",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$\\Delta E_p=+1.2\\times10^{-5}\\,\\mathrm J=+12\\,\\mu\\mathrm J$，电势能增加。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：ΔEp = (−8) − (−20) = +12 μJ",
+              "snapshot": {
+                "id": "PHY-EM-0005-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0005",
+                "type": "open",
+                "prompt": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+                "context": "",
+                "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0005-check",
+              "knowledge_id": "PHY-EM-0005",
+              "scope": "partial-answer",
+              "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEp = (−8) − (−20) = +12 μJ"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：同一零能量线 0 Ep / μJ A -20 B -8 Ep = qφ；保留负号 末−初 【stage-conclusion-1】例1 · 结论：势能增加 ΔEp = (−8) − (−20) = +12 μJ −20 μJ −8 μJ 代数值升高 电势降低，负电荷的势能反而升高",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em05-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 电势、电势能与零势点",
+          "problem": "【原创训练题】等量异号点电荷的中垂线上，以无穷远为零时电势如何？",
+          "question_preview": "【原创训练题】等量异号点电荷的中垂线上，以无穷远为零时电势如何？",
+          "answer": "【答案与解析；作答后显示】到两电荷距离相等，电势代数贡献相反，合电势为零；场强一般不为零。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：两场源固定，电荷分别为+Q、−Q；题目指定无穷远为零。\n中垂线是过连线中点并垂直连线的一条截线；结论可扩展到空间中垂面。\n选中垂线上任意有限点P，不只选连线中点O。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "由对称几何，P到两场源的距离相等，记作$r$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "正场源贡献$\\varphi_+=kQ/r$，负场源贡献$\\varphi_-=k(-Q)/r$。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "电势为标量，故$\\varphi_P=\\varphi_++\\varphi_-$，这里不作向量合成。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "代入相同距离后$\\varphi_P=kQ/r-kQ/r=0$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "检查场强：把两场矢量分别沿各自连线画出，垂直于场源连线的分量相消，沿正电荷指向负电荷的分量相加。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "所以有限中垂线点可同时有$\\varphi=0$与$\\vec E\\ne0$，这不矛盾；一个是数值，一个反映邻域电势的空间变化。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "若整体改用另一零势参考，中垂线仍等势，但共同数值可不再为零；原题的零值依赖已给参考。\n核对：在连线中点两场势大小相等异号，势相消；两场强却同向。\n零点改变不改变任何两点电势差或受力。\n作者结论：以无穷远为零时，中垂线上合电势为零；场强一般不为零。"
+            }
+          ],
+          "transfer": "辨析“等势”“零势”“零场”：等势是位置之间的关系，零势还需参考点，零场需要各方向场分量为零。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0005/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0005-practice",
+              "knowledge_id": "PHY-EM-0005",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：以无穷远为零时，中垂线上合电势为零；场强一般不为零。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φP = kQ/r − kQ/r = 0"
+            },
+            {
+              "question_id": "PHY-EM-0005-check",
+              "knowledge_id": "PHY-EM-0005",
+              "scope": "core-answer",
+              "detail": "core-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/checks/1：零点改变不改变"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：势用代数和 + − P +Q −Q r r E+ E− +kQ/r 与 −kQ/r 抵消 【stage-conclusion-2】例2 · 结论：零势不等于零场 φP = kQ/r − kQ/r = 0 + − E 合场 有限中垂线点：场强一般不为零",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em05-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-potential-conductors-five-v1",
+      "author_provenance": {
+        "head": "1c5e90fd573553362390b3194ebb534607d7b754",
+        "task": "physics-potential-conductors-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0005-practice",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：等量异号点电荷的中垂线上，任一点到两电荷等距，$kQ/r+k(-Q)/r=0$。这只说明电势相消。两场矢量的沿连线分量同向相加，所以有限位置的场强一般不为零；电势零并不代表受力零。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/pitfalls/1：把电势为零当作电场不存在，或把零点平移误当作改变受力。"
+        },
+        {
+          "question_id": "PHY-EM-0005-check",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/3/body：若把所有位置的电势同时加常量$C$，则$\\varphi^{\\prime}=\\varphi+C$，同一电荷的电势能增加$qC$。两点电势差、电势能差与场强都不变，所以电场力不变；不能只改一个位置而不改其他位置。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：统一换零点不改差值与受力；电势叠加是代数和，电场叠加是矢量和。"
+        }
+      ],
+      "concept_cross_question_exposures": [],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0005-mother",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/2/body：先写$\\Delta\\varphi=\\varphi_B-\\varphi_A$，再写$\\Delta E_p=q\\Delta\\varphi$。正电荷与电势同升同降，负电荷反过来。母题的电势由$10\\,\\mathrm V$降至$4\\,\\mathrm V$时，$q<0$使电势能增加。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：位置给$\\varphi$，带符号电荷给$E_p=q\\varphi$；变化用$\\Delta E_p=q(\\varphi_B-\\varphi_A)$。",
+          "snapshot": {
+            "id": "PHY-EM-0005-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0005",
+            "type": "open",
+            "prompt": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+            "context": "",
+            "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0006-mother",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：提供功与势能变化的符号桥梁，未代入该电子题的端点数值。\n/concepts/6/body：静电力做功",
+          "snapshot": {
+            "id": "PHY-EM-0006-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0006",
+            "type": "open",
+            "prompt": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+            "context": "",
+            "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0005-practice",
+        "PHY-EM-0005-check"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0005-check"
+        ],
+        [
+          "PHY-EM-0005-practice",
+          "PHY-EM-0005-check"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0005-check",
+            "knowledge_id": "PHY-EM-0005",
+            "scope": "partial-answer",
+            "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEp = (−8) − (−20) = +12 μJ"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0005-practice",
+            "knowledge_id": "PHY-EM-0005",
+            "scope": "core-answer",
+            "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：以无穷远为零时，中垂线上合电势为零；场强一般不为零。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φP = kQ/r − kQ/r = 0"
+          },
+          {
+            "question_id": "PHY-EM-0005-check",
+            "knowledge_id": "PHY-EM-0005",
+            "scope": "core-answer",
+            "detail": "core-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/checks/1：零点改变不改变"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0005-practice",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：等量异号点电荷的中垂线上，任一点到两电荷等距，$kQ/r+k(-Q)/r=0$。这只说明电势相消。两场矢量的沿连线分量同向相加，所以有限位置的场强一般不为零；电势零并不代表受力零。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/pitfalls/1：把电势为零当作电场不存在，或把零点平移误当作改变受力。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：以无穷远为零时，中垂线上合电势为零；场强一般不为零。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φP = kQ/r − kQ/r = 0"
+        },
+        {
+          "question_id": "PHY-EM-0005-check",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/3/body：若把所有位置的电势同时加常量$C$，则$\\varphi^{\\prime}=\\varphi+C$，同一电荷的电势能增加$qC$。两点电势差、电势能差与场强都不变，所以电场力不变；不能只改一个位置而不改其他位置。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：统一换零点不改差值与受力；电势叠加是代数和，电场叠加是矢量和。\npartial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEp = (−8) − (−20) = +12 μJ\ncore-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/checks/1：零点改变不改变"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [],
+        []
+      ],
+      "cross_question_exposures": [],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0005-mother",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/2/body：先写$\\Delta\\varphi=\\varphi_B-\\varphi_A$，再写$\\Delta E_p=q\\Delta\\varphi$。正电荷与电势同升同降，负电荷反过来。母题的电势由$10\\,\\mathrm V$降至$4\\,\\mathrm V$时，$q<0$使电势能增加。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：位置给$\\varphi$，带符号电荷给$E_p=q\\varphi$；变化用$\\Delta E_p=q(\\varphi_B-\\varphi_A)$。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$\\Delta E_p=+1.2\\times10^{-5}\\,\\mathrm J=+12\\,\\mu\\mathrm J$，电势能增加。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：ΔEp = (−8) − (−20) = +12 μJ",
+          "snapshot": {
+            "id": "PHY-EM-0005-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0005",
+            "type": "open",
+            "prompt": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+            "context": "",
+            "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0006-mother",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：提供功与势能变化的符号桥梁，未代入该电子题的端点数值。\n/concepts/6/body：静电力做功",
+          "snapshot": {
+            "id": "PHY-EM-0006-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0006",
+            "type": "open",
+            "prompt": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+            "context": "",
+            "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0005-practice",
+        "PHY-EM-0005-check"
+      ]
+    },
+    "PHY-EM-0006": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0006",
+      "title": "电势差、电场功与动能变化",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-potential-conductors-five-20261006-v1",
+      "hook": "两点电势差等于单位正电荷从起点到终点电场力所做的功。静电力功只依赖起终点，与移动路径无关。",
+      "reading_goal": "只讨论静电场，端点次序始终A→B；q保留电荷符号。",
+      "prerequisites": [
+        "PHY-EM-0005",
+        "PHY-MECH-0034"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0006/lesson.json",
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0006/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "work",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy",
+          "locator": "7.1 Electric Potential Energy，保守性、式7.1与电势能参考段落",
+          "supports": [
+            "静电力功与势能变化相反，端点决定静电功"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，式7.4–7.5、The Electron-Volt、Voltage and Electric Field",
+          "supports": [
+            "电势与电势能区分、带符号电荷、电子伏、场势差关系"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "电压下标就是起终顺序",
+          "body": "本库定义$U_{AB}=\\varphi_A-\\varphi_B$，而$\\Delta\\varphi=\\varphi_B-\\varphi_A$。因此$U_{AB}=-\\Delta\\varphi$，交换下标后$U_{BA}=-U_{AB}$。有些教材用$\\Delta V$表示末减初，不能只抄字母而不看定义。"
+        },
+        {
+          "title": "电场功带着电荷符号",
+          "body": "静电场中$W_{AB}=qU_{AB}$。正电荷顺电势降方向位移时电场功为正；电子$q=-e$向高电势移动也可得到正功。功正负是能量转移信息，不是电荷正负的别名。"
+        },
+        {
+          "title": "势能变化与场功相反",
+          "body": "$\\Delta E_p=q(\\varphi_B-\\varphi_A)=-qU_{AB}=-W_{AB}$。一份减少的电势能可转为动能或其他形式；不要把$W$和$\\Delta E_p$同时填成同号。"
+        },
+        {
+          "title": "动能定理必须把功加全",
+          "body": "$\\Delta E_k=W_{\\text{电}}+W_{\\text{其他}}$。原母题明确仅电场力做功，才可写$\\Delta E_k=W_{\\text{电}}$。只知道电场功为正不保证有其他力时动能一定增加。"
+        },
+        {
+          "title": "80 eV是增加量，不自动是末动能",
+          "body": "原母题电子从20 V到100 V，$U_{AB}=-80\\,\\mathrm V$，乘$q=-e$得到$\\Delta E_k=+80\\,\\mathrm{eV}$。题目没有说从静止出发，所以末动能应写$E_{kB}=E_{kA}+80\\,\\mathrm{eV}$。"
+        },
+        {
+          "title": "电子伏只定义一个能量刻度",
+          "body": "$1\\,\\mathrm{eV}=e\\times1\\,\\mathrm V\\approx1.60\\times10^{-19}\\,\\mathrm J$，其中$e$是正的元电荷大小。先判断功的正负，再作单位换算；不能把电子带负电当成“1 eV为负”。"
+        },
+        {
+          "title": "路径可以弯，端点功不变",
+          "body": "静电力为保守力，同一电荷沿不同路径从同一A到同一B，电场功都为$qU_{AB}$。路径长短不决定这份功；其他非保守力做功可能随路径改变。"
+        },
+        {
+          "title": "适用边界与速率判断",
+          "body": "完整静电势可描述本课场，感生电场不能全局直接套用同一端点势差公式。对质量不变的单粒子，已确认$\\Delta E_k>0$可说速率增大，但仍不能在没有初动能和质量时求出具体末速。"
+        }
+      ],
+      "scope": [
+        "只讨论静电场，端点次序始终A→B；q保留电荷符号。",
+        "区分电场功与合外力功；仅电场力做功才令ΔEk=qU_AB，原训练只问电场功。",
+        "eV是能量单位，不是电压单位；阅读示范与自主作答分开记录。"
+      ],
+      "recap": [
+        "$U_{AB}=\\varphi_A-\\varphi_B$，$W=qU_{AB}$，$\\Delta E_p=-W$。",
+        "只有题目允许忽略其他功，才有$\\Delta E_k=W$；同端点静电功与路径无关。"
+      ],
+      "pitfalls": [
+        "把U_AB写成末减初，却仍套W=qU_AB。",
+        "电子伏是能量；把80 eV直接当80 V或误写为负单位。",
+        "只知道仅电场力做功，不等于知道初动能为零。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电势差、电场功与动能变化",
+          "problem": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+          "question_preview": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+          "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：电子电荷为−e，原题明确仅电场力做功。\n没有从静止出发条件；只求动能变化，不给末动能的绝对值。\n记初点A电势20 V、末点B电势100 V，运动次序是A到B。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "按定义列$U_{AB}=\\varphi_A-\\varphi_B=20-100=-80\\,\\mathrm V$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "电子带负电，写$q=-e$；$e$本身取正值。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "电场功$W_{AB}=qU_{AB}=(-e)(-80\\,\\mathrm V)=+80\\,\\mathrm{eV}$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "由题目“仅电场力做功”，$\\Delta E_k=W_{AB}=+80\\,\\mathrm{eV}$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "以$1\\,\\mathrm{eV}\\approx1.60\\times10^{-19}\\,\\mathrm J$换算，得$80\\times1.60\\times10^{-19}=1.28\\times10^{-17}\\,\\mathrm J$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "反算势能变化：$\\Delta E_p=q(100-20)=-80\\,\\mathrm{eV}$，与动能增量相反。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "结论是动能增加80 eV；$E_{kB}=E_{kA}+80\\,\\mathrm{eV}$，不能漏掉未知初动能。\n核对：$\\Delta E_k+\\Delta E_p=0$，与仅电场力做功相符。\n电子向更高电势移动，电势能反而下降，正功与速率增大一致。\n作者结论：$\\Delta E_k=+80\\,\\mathrm{eV}\\approx+1.28\\times10^{-17}\\,\\mathrm J$。"
+            }
+          ],
+          "transfer": "若同样两个端点换成正电荷，功会反号；若额外有摩擦做功，必须把它加入ΔEk，不能改写已经由端点确定的电场功。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0006/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0006-mother",
+              "knowledge_id": "PHY-EM-0006",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$\\Delta E_k=+80\\,\\mathrm{eV}\\approx+1.28\\times10^{-17}\\,\\mathrm J$。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：ΔEk = +80 eV",
+              "snapshot": {
+                "id": "PHY-EM-0006-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0006",
+                "type": "open",
+                "prompt": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+                "context": "",
+                "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0006-check",
+              "knowledge_id": "PHY-EM-0006",
+              "scope": "partial-answer",
+              "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEk = +80 eV"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：两个负号相乘 UAB = 20 − 100 = −80 V W = (−e) × (−80 V) 正功 → 动能增加 【stage-conclusion-1】例1 · 结论：增加量为80 eV ΔEk = +80 eV ≈ +1.28×10⁻¹⁷ J ΔEp = −80 eV ΔEk = +80 eV 末动能 = 初动能 + 80 eV",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em06-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 电势差、电场功与动能变化",
+          "problem": "【原创训练题】$+3\\,\\mu\\mathrm C$电荷从$5\\,\\mathrm V$到$-2\\,\\mathrm V$，电场功多少？",
+          "question_preview": "【原创训练题】$+3\\,\\mu\\mathrm C$电荷从$5\\,\\mathrm V$到$-2\\,\\mathrm V$，电场功多少？",
+          "answer": "【答案与解析；作答后显示】$W=q(5-(-2))=21\\,\\mu\\mathrm J$，为正。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：固定正电荷+3 μC由5 V处到−2 V处。\n原题只求静电力功，未要求推断合功或末动能。\n指定A为5 V，B为−2 V；负的末电势是代数值，不代表坐标向左。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "电压$U_{AB}=5-(-2)=+7\\,\\mathrm V$，注意减去负数。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "电荷换成$q=+3\\times10^{-6}\\,\\mathrm C$，保留正号。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "列静电功关系$W_{AB}=qU_{AB}$，不必知道路径长度。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "代入$W=(3\\times10^{-6})\\times7=21\\times10^{-6}\\,\\mathrm J$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "整理成$W=+21\\,\\mu\\mathrm J$；正电荷从高电势到低电势，电场力做正功。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "相应$\\Delta E_p=-21\\,\\mu\\mathrm J$，势能减少。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "若题外另有其他力，$\\Delta E_k=21\\,\\mu\\mathrm J+W_{\\text{其他}}$；不能擅自给动能增量。\n核对：直接端点势能：EpA=+15 μJ，EpB=−6 μJ，初减末为21 μJ。\n将两点电势都加10 V，电压仍为7 V，电场功不变。\n作者结论：电场功$W_{AB}=+21\\,\\mu\\mathrm J$，为正。"
+            }
+          ],
+          "transfer": "下标给次序，负电势先带括号，q再带符号。不同路径相同电场功不代表其他力功也相同。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0006/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0006-practice",
+              "knowledge_id": "PHY-EM-0006",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：电场功$W_{AB}=+21\\,\\mu\\mathrm J$，为正。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：W = +21 μJ"
+            },
+            {
+              "question_id": "PHY-EM-0006-check",
+              "knowledge_id": "PHY-EM-0006",
+              "scope": "core-answer",
+              "detail": "core-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/transfer：不同路径相同电场功"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：起减终，带括号 0 Ep / μJ A 15 B -6 UAB = 5 − (−2) = +7 V 【stage-conclusion-2】例2 · 结论：电场做正功 W = (+3 μC) × (+7 V) W = +21 μJ ΔEp = −21 μJ；ΔEk还需其他功",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em06-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-potential-conductors-five-v1",
+      "author_provenance": {
+        "head": "1c5e90fd573553362390b3194ebb534607d7b754",
+        "task": "physics-potential-conductors-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0006-practice",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/1/body：静电场中$W_{AB}=qU_{AB}$。正电荷顺电势降方向位移时电场功为正；电子$q=-e$向高电势移动也可得到正功。功正负是能量转移信息，不是电荷正负的别名。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$U_{AB}=\\varphi_A-\\varphi_B$，$W=qU_{AB}$，$\\Delta E_p=-W$。"
+        },
+        {
+          "question_id": "PHY-EM-0006-check",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/6/body：静电力为保守力，同一电荷沿不同路径从同一A到同一B，电场功都为$qU_{AB}$。路径长短不决定这份功；其他非保守力做功可能随路径改变。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：只有题目允许忽略其他功，才有$\\Delta E_k=W$；同端点静电功与路径无关。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0013-practice",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给出单位换算方法，未直接代入100 V或把该题标为已会。\n/concepts/5/body：1\\,\\mathrm{eV}"
+        },
+        {
+          "question_id": "PHY-EM-0013-check",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：说明静电功只看端点，为非匀强场仍可用能量法提供关键依据。\n/concepts/6/body：同一电荷沿不同路径\npartial-answer：给出可用端点能量法的重要条件，未替代完整作答。\n/recap/1：同端点静电功与路径无关"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0006-mother",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念已直接给出原母题的动能变化ΔEk=+80 eV，并区分未知的末动能；不是只有方法提示。\n/concepts/4/body：原母题电子从20 V到100 V，$U_{AB}=-80\\,\\mathrm V$，乘$q=-e$得到$\\Delta E_k=+80\\,\\mathrm{eV}$。题目没有说从静止出发，所以末动能应写$E_{kB}=E_{kA}+80\\,\\mathrm{eV}$。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$U_{AB}=\\varphi_A-\\varphi_B$，$W=qU_{AB}$，$\\Delta E_p=-W$。",
+          "snapshot": {
+            "id": "PHY-EM-0006-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0006",
+            "type": "open",
+            "prompt": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+            "context": "",
+            "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0005-mother",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给势能变化与场功关系，未代入−2 μC和10/4 V。\n/concepts/2/body：\\Delta E_p",
+          "snapshot": {
+            "id": "PHY-EM-0005-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0005",
+            "type": "open",
+            "prompt": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+            "context": "",
+            "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0006-practice",
+        "PHY-EM-0006-check",
+        "PHY-EM-0013-practice",
+        "PHY-EM-0013-check"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0006-check",
+          "PHY-EM-0013-practice"
+        ],
+        [
+          "PHY-EM-0006-practice",
+          "PHY-EM-0006-check"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0006-check",
+            "knowledge_id": "PHY-EM-0006",
+            "scope": "partial-answer",
+            "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEk = +80 eV"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0006-practice",
+            "knowledge_id": "PHY-EM-0006",
+            "scope": "core-answer",
+            "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：电场功$W_{AB}=+21\\,\\mu\\mathrm J$，为正。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：W = +21 μJ"
+          },
+          {
+            "question_id": "PHY-EM-0006-check",
+            "knowledge_id": "PHY-EM-0006",
+            "scope": "core-answer",
+            "detail": "core-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/transfer：不同路径相同电场功"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0006-practice",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/1/body：静电场中$W_{AB}=qU_{AB}$。正电荷顺电势降方向位移时电场功为正；电子$q=-e$向高电势移动也可得到正功。功正负是能量转移信息，不是电荷正负的别名。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$U_{AB}=\\varphi_A-\\varphi_B$，$W=qU_{AB}$，$\\Delta E_p=-W$。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：电场功$W_{AB}=+21\\,\\mu\\mathrm J$，为正。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：W = +21 μJ"
+        },
+        {
+          "question_id": "PHY-EM-0006-check",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/6/body：静电力为保守力，同一电荷沿不同路径从同一A到同一B，电场功都为$qU_{AB}$。路径长短不决定这份功；其他非保守力做功可能随路径改变。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：只有题目允许忽略其他功，才有$\\Delta E_k=W$；同端点静电功与路径无关。\npartial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：ΔEk = +80 eV\ncore-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/1/transfer：不同路径相同电场功"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0013-practice",
+            "knowledge_id": "PHY-EM-0013",
+            "scope": "partial-answer",
+            "detail": "partial-answer：完整展示eV与J换算方法，算例电压与跨题不同。\n/examples/0/steps/5：1\\,\\mathrm{eV}\npartial-answer：图展示单电子电势差与eV增量对应，数值80 V不同于100 V题。\nsvg:text：ΔEk = +80 eV"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0013-practice",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给出单位换算方法，未直接代入100 V或把该题标为已会。\n/concepts/5/body：1\\,\\mathrm{eV}\npartial-answer：完整展示eV与J换算方法，算例电压与跨题不同。\n/examples/0/steps/5：1\\,\\mathrm{eV}\npartial-answer：图展示单电子电势差与eV增量对应，数值80 V不同于100 V题。\nsvg:text：ΔEk = +80 eV"
+        },
+        {
+          "question_id": "PHY-EM-0013-check",
+          "knowledge_id": "PHY-EM-0013",
+          "scope": "partial-answer",
+          "detail": "partial-answer：说明静电功只看端点，为非匀强场仍可用能量法提供关键依据。\n/concepts/6/body：同一电荷沿不同路径\npartial-answer：给出可用端点能量法的重要条件，未替代完整作答。\n/recap/1：同端点静电功与路径无关"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0006-mother",
+          "knowledge_id": "PHY-EM-0006",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念已直接给出原母题的动能变化ΔEk=+80 eV，并区分未知的末动能；不是只有方法提示。\n/concepts/4/body：原母题电子从20 V到100 V，$U_{AB}=-80\\,\\mathrm V$，乘$q=-e$得到$\\Delta E_k=+80\\,\\mathrm{eV}$。题目没有说从静止出发，所以末动能应写$E_{kB}=E_{kA}+80\\,\\mathrm{eV}$。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$U_{AB}=\\varphi_A-\\varphi_B$，$W=qU_{AB}$，$\\Delta E_p=-W$。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$\\Delta E_k=+80\\,\\mathrm{eV}\\approx+1.28\\times10^{-17}\\,\\mathrm J$。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：ΔEk = +80 eV",
+          "snapshot": {
+            "id": "PHY-EM-0006-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0006",
+            "type": "open",
+            "prompt": "【原创母题】电子由$20\\,\\mathrm V$处运动到$100\\,\\mathrm V$处，仅电场力做功，求动能变化并用电子伏表示。",
+            "context": "",
+            "answer": "电子$q=-e$，$U_{AB}=20-100=-80\\,\\mathrm V$。故$\\Delta E_k=(-e)(-80\\,\\mathrm V)=80\\,\\mathrm{eV}$，等于约$1.28\\times10^{-17}\\,\\mathrm J$。电子是向更高电势运动而获得动能。"
+          }
+        },
+        {
+          "question_id": "PHY-EM-0005-mother",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给势能变化与场功关系，未代入−2 μC和10/4 V。\n/concepts/2/body：\\Delta E_p",
+          "snapshot": {
+            "id": "PHY-EM-0005-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0005",
+            "type": "open",
+            "prompt": "【原创母题】电荷$q=-2\\,\\mu\\mathrm C$从电势$10\\,\\mathrm V$的位置移至$4\\,\\mathrm V$的位置，电势能变化多少？",
+            "context": "",
+            "answer": "$\\Delta E_p=q(\\varphi_2-\\varphi_1)=(-2\\times10^{-6})(4-10)=1.2\\times10^{-5}\\,\\mathrm J$，电势能增加。虽然电势降低，负电荷使变化关系反号。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0006-practice",
+        "PHY-EM-0006-check",
+        "PHY-EM-0013-practice",
+        "PHY-EM-0013-check"
+      ]
+    },
+    "PHY-EM-0007": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0007",
+      "title": "匀强电场、电势差与等势面",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-potential-conductors-five-20261006-v1",
+      "hook": "匀强电场中电势沿场方向均匀降低，两点电势差由位移在场方向上的投影决定。等势面处处与静电场方向垂直。",
+      "reading_goal": "使用静电匀强场；A到B的向量与电场夹角按题给60°取值。",
+      "prerequisites": [
+        "PHY-EM-0006",
+        "PHY-BASE-0002"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0007/lesson.json",
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0007/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，式7.4–7.5、The Electron-Volt、Voltage and Electric Field",
+          "supports": [
+            "电势与电势能区分、带符号电荷、电子伏、场势差关系"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "equipotential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-5-equipotential-surfaces-and-conductors",
+          "locator": "7.5，等势面与功、导体等势与grounding段落",
+          "supports": [
+            "等势面与非零场正交，导体等势，接地固定参考电势"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "电势差由有向投影决定",
+          "body": "匀强场中$U_{AB}=\\vec E\\cdot\\overrightarrow{AB}=E\\,AB\\cos\\theta$。$AB$是两点距离，$AB\\cos\\theta$是沿电场的有向投影；顺场为正，逆场为负，垂直场为零。"
+        },
+        {
+          "title": "几何辅助点有物理意义",
+          "body": "过B作垂直于电场的直线，与过A的场方向线交于H。$AH=AB\\cos\\theta$，B和H位于同一等势面，所以$U_{AB}=U_{AH}$。A→H和H→B是用于分析的路径，不宣称粒子实际按折线运动。"
+        },
+        {
+          "title": "等势面不是无力面",
+          "body": "同一等势面上$\\Delta\\varphi=0$，沿该面的微小位移与场强垂直，电场功为零。电场力却可以非零并垂直该面；“不做功”与“没有力”是不同判断。"
+        },
+        {
+          "title": "非零电场处沿法线",
+          "body": "静电等势面在非零场处与电场线垂直；匀强场的等势面是一族平行平面。场强为零处没有唯一场方向，不能在那里强行指定箭头。"
+        },
+        {
+          "title": "先判断高低再算数",
+          "body": "沿场方向电势降低。母题B的沿场投影在A右方，故B电势低于A，$U_{AB}$应为正；数值计算若得负，就要回查下标或夹角。"
+        },
+        {
+          "title": "平行板的d取法向间距",
+          "body": "忽略边缘效应、板间近似匀强时，场强大小$E=|U|/d$。正板到负板是电场方向。d不是任意斜线穿过两板的路程；若把斜距代入，会低估场强。"
+        },
+        {
+          "title": "用等势线疏密要保证同电压间隔",
+          "body": "相邻等势面相差相同$|\\Delta\\varphi|$时，法向间距越小，局部场越强。若一组相差10 V而另一组相差100 V，只比较画面间距会得出错误结论。"
+        },
+        {
+          "title": "比例与边界一起检查",
+          "body": "母题夹角60°使投影只有斜距一半；夹角0°时退化为$U=EAB$，90°时为0。实际有限平行板边缘有弯曲场线，不能把中央匀强关系无条件推广到板外。"
+        }
+      ],
+      "scope": [
+        "使用静电匀强场；A到B的向量与电场夹角按题给60°取值。",
+        "平行板模型仅用于板间中央区域并忽略边缘效应；d是两板法向距离。",
+        "练习为可选；几何图提供原始已知量，投影和解答分阶段显示。"
+      ],
+      "recap": [
+        "匀强场$U_{AB}=EAB\\cos\\theta$，先取有向投影再乘场强。",
+        "等势面非零场处垂直场线；平行板d取法向距离并说明忽略边缘。"
+      ],
+      "pitfalls": [
+        "把U=Ed中的d当任意两点距离，忽略cosθ。",
+        "认为等势面上的电荷不受电场力；把零功误当零力。",
+        "只凭等势线间距比较场强，却不检查相邻电势差是否相同。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 匀强电场、电势差与等势面",
+          "problem": "【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。",
+          "question_preview": "【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。",
+          "answer": "沿场投影为$0.50\\cos60^\\circ=0.25\\,\\mathrm m$，所以$U_{AB}=200\\times0.25=50\\,\\mathrm V$，即B电势比A低$50\\,\\mathrm V$。不是直接用两点距离得到$100\\,\\mathrm V$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：场强处处相同且向右；夹角为位移向量A→B与向右电场之间60°。\n示意图取B在右上方，右下方的镜像情形得到相同沿场投影；不额外限定粒子轨迹。\n把A作为起点，B作为终点；所求是$U_{AB}=\\varphi_A-\\varphi_B$。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "在图中画向右电场箭头和长0.50 m的位移箭头，夹角标在A处。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "过B向水平场方向线作垂线，交于H；AH才是沿场投影。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "用直角三角形$AH=AB\\cos60^\\circ=0.50\\times0.50=0.25\\,\\mathrm m$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "BH垂直于电场，所以B、H等势；求A到B的电势差可用A到H。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "列$U_{AB}=E\\,AH=200\\times0.25=+50\\,\\mathrm V$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "正号表示$\\varphi_A>\\varphi_B$，B比A低50 V；这与顺场电势下降相符。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "若直接用0.50 m会得到100 V，错误在把斜距当投影，不是漏算电荷；电势差不依赖放入哪种试探电荷。\n核对：投影0.25 m小于斜距0.50 m，结果应小于100 V。\n$\\mathrm{V/m}\\times\\mathrm m=\\mathrm V$；夹角若为90°，公式正确给出零电势差。\n作者结论：$U_{AB}=+50\\,\\mathrm V$，B电势比A低50 V。"
+            }
+          ],
+          "transfer": "先画电场方向，再找位移的有向投影；移动路径弯曲也仍由端点在场方向上的位移决定。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0007/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0007-mother",
+              "knowledge_id": "PHY-EM-0007",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$U_{AB}=+50\\,\\mathrm V$，B电势比A低50 V。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：UAB = 200 × 0.25 = +50 V",
+              "snapshot": {
+                "id": "PHY-EM-0007-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0007",
+                "type": "open",
+                "prompt": "【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。",
+                "context": "",
+                "answer": "沿场投影为$0.50\\cos60^\\circ=0.25\\,\\mathrm m$，所以$U_{AB}=200\\times0.25=50\\,\\mathrm V$，即B电势比A低$50\\,\\mathrm V$。不是直接用两点距离得到$100\\,\\mathrm V$。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0007-check",
+              "knowledge_id": "PHY-EM-0007",
+              "scope": "partial-answer",
+              "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/4：B、H等势\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：UAB = 200 × 0.25 = +50 V"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：投影AH，B与H等势 60° A B AB=0.50 m E=200 V/m 向右 H AH = 0.50 cos60° = 0.25 m 【stage-conclusion-1】例1 · 结论：取投影，不取斜距 UAB = 200 × 0.25 = +50 V A 高电势 B 低50 V 顺场电势降低；不是200×0.50",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em07-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 匀强电场、电势差与等势面",
+          "problem": "【原创训练题】两平行板间距$0.020\\,\\mathrm m$，电压$100\\,\\mathrm V$，忽略边缘效应，场强多少？",
+          "question_preview": "【原创训练题】两平行板间距$0.020\\,\\mathrm m$，电压$100\\,\\mathrm V$，忽略边缘效应，场强多少？",
+          "answer": "【答案与解析；作答后显示】$E=U/d=5.0\\times10^3\\,\\mathrm{V/m}$，方向由正板指向负板。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：平行板电压100 V按大小给出；忽略边缘效应，考察板间中央匀强区。\n两板间距0.020 m是法向最短距离；图将正板画左侧只是方向约定。\n读取电压大小$|U|=100\\,\\mathrm V$、法向板距$d=0.020\\,\\mathrm m$。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "确认“忽略边缘效应”允许把中央板间场看成匀强场。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "沿正板到负板作直线，与板面垂直，沿该线的长度就是d。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "对沿场方向端点，$|U|=Ed$，因此$E=|U|/d$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "代入$E=100/0.020=5000\\,\\mathrm{V/m}$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "写成科学记数$E=5.0\\times10^3\\,\\mathrm{V/m}$；也等于$5.0\\times10^3\\,\\mathrm{N/C}$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "方向由正板指向负板；若图中交换两板极性，大小不变但方向反转。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "单位和数量级复核：在0.020 m内每米降5000 V，总降100 V；不将此值推广到板边及板外。\n核对：5000×0.020=100，回代恢复原板间电压。\n电场力大小还须乘|q|；本题未给q，不报受力大小。\n作者结论：$E=5.0\\times10^3\\,\\mathrm{V/m}$，由正板指向负板。"
+            }
+          ],
+          "transfer": "给电压和板距求场强；给任意两点电势差则先判断它们是否沿法线对齐，不能混淆整板间距与斜位移。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0007/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0007-practice",
+              "knowledge_id": "PHY-EM-0007",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$E=5.0\\times10^3\\,\\mathrm{V/m}$，由正板指向负板。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：5.0×10³ V/m"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：d是法向板距 + − d=0.020 m 电压100 V E 沿板面法线 【stage-conclusion-2】例2 · 结论：场强与方向 E = 100 / 0.020 = 5.0×10³ V/m 正板 负板 只用于忽略边缘的板间匀强区",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em07-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-potential-conductors-five-v1",
+      "author_provenance": {
+        "head": "1c5e90fd573553362390b3194ebb534607d7b754",
+        "task": "physics-potential-conductors-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0007-practice",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：忽略边缘效应、板间近似匀强时，场强大小$E=|U|/d$。正板到负板是电场方向。d不是任意斜线穿过两板的路程；若把斜距代入，会低估场强。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：等势面非零场处垂直场线；平行板d取法向距离并说明忽略边缘。"
+        },
+        {
+          "question_id": "PHY-EM-0007-check",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/2/body：同一等势面上$\\Delta\\varphi=0$，沿该面的微小位移与场强垂直，电场功为零。电场力却可以非零并垂直该面；“不做功”与“没有力”是不同判断。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/pitfalls/1：认为等势面上的电荷不受电场力；把零功误当零力。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-practice",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "partial-answer",
+          "detail": "partial-answer：提供宏观板间场由U和d决定的依据，未给介质影响C与Q的结论。\n/concepts/5/body：E=|U|/d"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0007-mother",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/0/body：匀强场中$U_{AB}=\\vec E\\cdot\\overrightarrow{AB}=E\\,AB\\cos\\theta$。$AB$是两点距离，$AB\\cos\\theta$是沿电场的有向投影；顺场为正，逆场为负，垂直场为零。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：匀强场$U_{AB}=EAB\\cos\\theta$，先取有向投影再乘场强。",
+          "snapshot": {
+            "id": "PHY-EM-0007-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0007",
+            "type": "open",
+            "prompt": "【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。",
+            "context": "",
+            "answer": "沿场投影为$0.50\\cos60^\\circ=0.25\\,\\mathrm m$，所以$U_{AB}=200\\times0.25=50\\,\\mathrm V$，即B电势比A低$50\\,\\mathrm V$。不是直接用两点距离得到$100\\,\\mathrm V$。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0007-practice",
+        "PHY-EM-0007-check",
+        "PHY-EM-0011-practice"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0007-check"
+        ],
+        [
+          "PHY-EM-0007-practice",
+          "PHY-EM-0011-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0007-check",
+            "knowledge_id": "PHY-EM-0007",
+            "scope": "partial-answer",
+            "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/4：B、H等势\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：UAB = 200 × 0.25 = +50 V"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0007-practice",
+            "knowledge_id": "PHY-EM-0007",
+            "scope": "core-answer",
+            "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$E=5.0\\times10^3\\,\\mathrm{V/m}$，由正板指向负板。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：5.0×10³ V/m"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0007-practice",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：忽略边缘效应、板间近似匀强时，场强大小$E=|U|/d$。正板到负板是电场方向。d不是任意斜线穿过两板的路程；若把斜距代入，会低估场强。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：等势面非零场处垂直场线；平行板d取法向距离并说明忽略边缘。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$E=5.0\\times10^3\\,\\mathrm{V/m}$，由正板指向负板。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：5.0×10³ V/m"
+        },
+        {
+          "question_id": "PHY-EM-0007-check",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/2/body：同一等势面上$\\Delta\\varphi=0$，沿该面的微小位移与场强垂直，电场功为零。电场力却可以非零并垂直该面；“不做功”与“没有力”是不同判断。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/pitfalls/1：认为等势面上的电荷不受电场力；把零功误当零力。\npartial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/4：B、H等势\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：UAB = 200 × 0.25 = +50 V"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-EM-0011-practice",
+            "knowledge_id": "PHY-EM-0011",
+            "scope": "partial-answer",
+            "detail": "partial-answer：给U、d与场关系，未给该介质插入题的电荷三倍结果。\n/examples/1/steps/3：E=|U|/d"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0011-practice",
+          "knowledge_id": "PHY-EM-0011",
+          "scope": "partial-answer",
+          "detail": "partial-answer：提供宏观板间场由U和d决定的依据，未给介质影响C与Q的结论。\n/concepts/5/body：E=|U|/d\npartial-answer：给U、d与场关系，未给该介质插入题的电荷三倍结果。\n/examples/1/steps/3：E=|U|/d"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0007-mother",
+          "knowledge_id": "PHY-EM-0007",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/0/body：匀强场中$U_{AB}=\\vec E\\cdot\\overrightarrow{AB}=E\\,AB\\cos\\theta$。$AB$是两点距离，$AB\\cos\\theta$是沿电场的有向投影；顺场为正，逆场为负，垂直场为零。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：匀强场$U_{AB}=EAB\\cos\\theta$，先取有向投影再乘场强。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$U_{AB}=+50\\,\\mathrm V$，B电势比A低50 V。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：UAB = 200 × 0.25 = +50 V",
+          "snapshot": {
+            "id": "PHY-EM-0007-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0007",
+            "type": "open",
+            "prompt": "【原创母题】匀强场向右，大小$200\\,\\mathrm{V/m}$。A到B位移长$0.50\\,\\mathrm m$且与向右夹$60^\\circ$，求$U_{AB}$。",
+            "context": "",
+            "answer": "沿场投影为$0.50\\cos60^\\circ=0.25\\,\\mathrm m$，所以$U_{AB}=200\\times0.25=50\\,\\mathrm V$，即B电势比A低$50\\,\\mathrm V$。不是直接用两点距离得到$100\\,\\mathrm V$。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0007-practice",
+        "PHY-EM-0007-check",
+        "PHY-EM-0011-practice"
+      ]
+    },
+    "PHY-EM-0008": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0008",
+      "title": "电势—位置与场强—位置图像",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-potential-conductors-five-20261006-v1",
+      "hook": "一维静电场图像中，电势对位置的斜率的相反数给场强分量；场强—位置的有向面积给相应电势降。",
+      "reading_goal": "只按题给一维静电场求Ex；一般空间截线仅给相应方向分量。",
+      "prerequisites": [
+        "PHY-EM-0007",
+        "PHY-BASE-0004"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0008/lesson.json",
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0008/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "field",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential",
+          "locator": "7.4，Relationship between Voltage and Uniform Electric Field、式7.13",
+          "supports": [
+            "场强分量是相应电势空间变化率的相反数"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "potential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+          "locator": "7.2，式7.4–7.5、The Electron-Volt、Voltage and Electric Field",
+          "supports": [
+            "电势与电势能区分、带符号电荷、电子伏、场势差关系"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "先读轴和单位",
+          "body": "$\\varphi-x$图纵轴单位V，横轴单位m；图高给电势，斜率单位V/m才可给场强分量。$E_x-x$图纵轴单位V/m，其有向面积单位V，表示电势降。"
+        },
+        {
+          "title": "斜率前必须加负号",
+          "body": "线性段$E_x=-\\Delta\\varphi/\\Delta x$；曲线局部用切线斜率。电势随x增大而降低，斜率负，故$E_x$为正。图线平移改变高度但不改斜率，场强不变。"
+        },
+        {
+          "title": "分量符号先于总方向",
+          "body": "本题明确一维场，可把正$E_x$读成场沿正x。若只是三维场在一条x截线上的图，零斜率只说明$E_x=0$，还可能有$E_y$或$E_z$，不能断言总场为零。"
+        },
+        {
+          "title": "电子的受力再反向一次",
+          "body": "场强方向先由势图判断，再由$F_x=qE_x$求电场力。电子$q=-e$，故受力方向与场相反。不能把图线下降的视觉方向直接当成电子的运动方向。"
+        },
+        {
+          "title": "面积求的是有向电势降",
+          "body": "$\\varphi_A-\\varphi_B=\\int_A^B E_x\\,dx$。高中分段常量图可把各矩形、三角形的带符号面积相加；轴上方为正、下方为负，还要注意积分方向是A到B。"
+        },
+        {
+          "title": "末减初要再取相反数",
+          "body": "若图中0到2 m间$E_x=+6\\,\\mathrm{V/m}$，面积为+12 V，这是$\\varphi(0)-\\varphi(2)$。题求$\\varphi(2)-\\varphi(0)$，答案必须为−12 V。"
+        },
+        {
+          "title": "场零、平衡、稳定三件事",
+          "body": "零斜率在真正一维时给$E_x=0$；若只受电场力，才能说该点有平衡可能。还要看偏离后力是否指回去：正电荷在一维电势极小处有恢复趋势，在极大处相反。不能据一条截线把三维稳定性判定完。"
+        },
+        {
+          "title": "势图不负责给所有运动信息",
+          "body": "由势差可算电场功，若还知道初动能及其他做功条件才可判到达、转向和速率。图像最高处不一定场最强，图像零高度处也不一定场为零；比较场大小要看斜率绝对值。"
+        }
+      ],
+      "scope": [
+        "只按题给一维静电场求Ex；一般空间截线仅给相应方向分量。",
+        "图像纵坐标是电势或场强分量，图上折线不是粒子运动轨迹。",
+        "不把零斜率自动判为稳定平衡；独立练习仍自愿。"
+      ],
+      "recap": [
+        "$\\varphi-x$斜率的相反数给$E_x$；$E_x-x$有向面积给起点减终点电势。",
+        "先求场再乘q，电子电场力反向；稳定性需要附近恢复力与维度条件。"
+      ],
+      "pitfalls": [
+        "把电势图高度当场强大小；忽略斜率前的负号。",
+        "把Ex-x正面积直接填成末减初。",
+        "单条截线零斜率就断言总场为零或三维稳定平衡。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 电势—位置与场强—位置图像",
+          "problem": "【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。",
+          "question_preview": "【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。",
+          "answer": "斜率$(0-12)/3=-4\\,\\mathrm{V/m}$，故$E_x=+4\\,\\mathrm{V/m}$，指向正$x$。电子带负电，电场力指向负$x$。场强由斜率而非电势绝对值决定。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：原题明确一维电势在线性段0≤x≤3 m从12 V降为0 V。\n只求场强分量与电子受电场力方向；不添加电子初速度或轨迹。\n坐标点写成$(0\\,\\mathrm m,12\\,\\mathrm V)$和$(3\\,\\mathrm m,0\\,\\mathrm V)$，连线按线性下降。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "电势变化$\\Delta\\varphi=0-12=-12\\,\\mathrm V$，位置变化$\\Delta x=3-0=3\\,\\mathrm m$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "势图斜率$\\Delta\\varphi/\\Delta x=-12/3=-4\\,\\mathrm{V/m}$，不是场强本身。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "加上场势关系中的负号：$E_x=-(-4)=+4\\,\\mathrm{V/m}$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "题设一维，所以场强沿正x；线性斜率恒定说明此段为匀强场。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "电子$q=-e$，于是$F_x=-eE_x<0$，电场力沿负x。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "在x=3 m处电势虽为零，该线段斜率并未变零，所以不能把此点说成零场。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "结论拆成场强与受力两句；电子此刻速度可能向左、向右或为零，单凭受力方向不能决定速度方向。\n核对：回算此段电势降：4 V/m×3 m=12 V，与图一致。\n电子受力反于场，不把负斜率直接当负场强。\n作者结论：$E_x=+4\\,\\mathrm{V/m}$，沿正x；电子电场力沿负x。"
+            }
+          ],
+          "transfer": "读φ-x：先斜率，再负号，最后乘q判断受力；要判断具体运动还需初态和全部受力信息。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0008/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0008-mother",
+              "knowledge_id": "PHY-EM-0008",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$E_x=+4\\,\\mathrm{V/m}$，沿正x；电子电场力沿负x。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：Ex = −(−4) = +4 V/m",
+              "snapshot": {
+                "id": "PHY-EM-0008-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0008",
+                "type": "open",
+                "prompt": "【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。",
+                "context": "",
+                "answer": "斜率$(0-12)/3=-4\\,\\mathrm{V/m}$，故$E_x=+4\\,\\mathrm{V/m}$，指向正$x$。电子带负电，电场力指向负$x$。场强由斜率而非电势绝对值决定。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0008-check",
+              "knowledge_id": "PHY-EM-0008",
+              "scope": "partial-answer",
+              "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/6：斜率并未变零\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：Ex = −(−4) = +4 V/m"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：斜率是负值 x / m φ / V 0 3 12 Δx = 3 m −12 V 斜率=−4 V/m 【stage-conclusion-1】例1 · 结论：先场，再电子受力 Ex = −(−4) = +4 V/m − E：正x 电子F：负x 速度方向未给；φ=0处不等于E=0",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em08-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 电势—位置与场强—位置图像",
+          "problem": "【原创训练题】$E_x=6\\,\\mathrm{V/m}$在$0$至$2\\,\\mathrm m$恒定，求$\\varphi(2)-\\varphi(0)$。",
+          "question_preview": "【原创训练题】$E_x=6\\,\\mathrm{V/m}$在$0$至$2\\,\\mathrm m$恒定，求$\\varphi(2)-\\varphi(0)$。",
+          "answer": "【答案与解析；作答后显示】电势降为$12\\,\\mathrm V$，所以$\\varphi(2)-\\varphi(0)=-12\\,\\mathrm V$。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：0到2 m的Ex恒为+6 V/m；只求这两端电势差，不假定φ(0)=0。\n沿正x从0积分到2，按题目要求输出末减初。\n将0≤x≤2 m的场图画成高6 V/m的水平线，位于横轴上方。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "所求写清$\\Delta\\varphi=\\varphi(2)-\\varphi(0)$。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "图下方到横轴围成宽2 m、高6 V/m的矩形，其有向面积为正。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "计算面积$S=6\\times2=+12\\,\\mathrm V$；面积已经含单位，不是12 J。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "该面积对应起点减终点：$\\varphi(0)-\\varphi(2)=S$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "转成所求末减初：$\\varphi(2)-\\varphi(0)=-S=-12\\,\\mathrm V$。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "解释电势沿正x降低12 V；仅知差值不能分别报两个端点的绝对电势。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "若为绘图方便暂设$\\varphi(0)=0$，才有$\\varphi(2)=-12\\,\\mathrm V$，但这只是额外参考选择，答案不依赖它。\n核对：正Ex沿正x电势应降低，负的末减初符合方向。\n把任意共同常量加到两端，差仍为−12 V；把移动次序倒转则差变号。\n作者结论：$\\varphi(2)-\\varphi(0)=-12\\,\\mathrm V$。"
+            }
+          ],
+          "transfer": "读Ex-x：先有向面积，再核题目是起减终还是末减初；跨越正负区间时先代数相加，不能把面积一律取绝对值。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0008/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0008-practice",
+              "knowledge_id": "PHY-EM-0008",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$\\varphi(2)-\\varphi(0)=-12\\,\\mathrm V$。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ(2) − φ(0) = −12 V"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：正面积给电势降 Ex / (V/m) x / m 0 2 6 +12 V（有向面积） 【stage-conclusion-2】例2 · 结论：题求末减初 φ(0) − φ(2) = +12 V φ(2) − φ(0) = −12 V 沿正x电势降低；绝对零点未给",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em08-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-potential-conductors-five-v1",
+      "author_provenance": {
+        "head": "1c5e90fd573553362390b3194ebb534607d7b754",
+        "task": "physics-potential-conductors-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0008-practice",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：若图中0到2 m间$E_x=+6\\,\\mathrm{V/m}$，面积为+12 V，这是$\\varphi(0)-\\varphi(2)$。题求$\\varphi(2)-\\varphi(0)$，答案必须为−12 V。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$\\varphi-x$斜率的相反数给$E_x$；$E_x-x$有向面积给起点减终点电势。"
+        },
+        {
+          "question_id": "PHY-EM-0008-check",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/6/body：零斜率在真正一维时给$E_x=0$；若只受电场力，才能说该点有平衡可能。还要看偏离后力是否指回去：正电荷在一维电势极小处有恢复趋势，在极大处相反。不能据一条截线把三维稳定性判定完。\ncore-answer：范围文字已明确否定“零斜率自动判为稳定平衡”；同区回顾还给出恢复力与维度条件，不能只记部分方法接触。\n/scope/2：不把零斜率自动判为稳定平衡；独立练习仍自愿。"
+        }
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0003-practice",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给负电荷受力方向，未求其6×10⁻⁴ N数值。\n/concepts/3/body：受力方向与场相反\npartial-answer：仅给负电荷方向规则，不覆盖数值。\n/recap/1：电子电场力反向"
+        },
+        {
+          "question_id": "PHY-EM-0005-check",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：说明整体零点平移不改场，直接支持电场力不变的检测答案。\n/concepts/1/body：图线平移改变高度但不改斜率"
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0008-mother",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "partial-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/1/body：线性段$E_x=-\\Delta\\varphi/\\Delta x$；曲线局部用切线斜率。电势随x增大而降低，斜率负，故$E_x$为正。图线平移改变高度但不改斜率，场强不变。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$\\varphi-x$斜率的相反数给$E_x$；$E_x-x$有向面积给起点减终点电势。",
+          "snapshot": {
+            "id": "PHY-EM-0008-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0008",
+            "type": "open",
+            "prompt": "【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。",
+            "context": "",
+            "answer": "斜率$(0-12)/3=-4\\,\\mathrm{V/m}$，故$E_x=+4\\,\\mathrm{V/m}$，指向正$x$。电子带负电，电场力指向负$x$。场强由斜率而非电势绝对值决定。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0008-practice",
+        "PHY-EM-0008-check",
+        "PHY-EM-0003-practice",
+        "PHY-EM-0005-check"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0008-check",
+          "PHY-EM-0003-practice"
+        ],
+        [
+          "PHY-EM-0008-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0008-check",
+            "knowledge_id": "PHY-EM-0008",
+            "scope": "partial-answer",
+            "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/6：斜率并未变零\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：Ex = −(−4) = +4 V/m"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0008-practice",
+            "knowledge_id": "PHY-EM-0008",
+            "scope": "core-answer",
+            "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$\\varphi(2)-\\varphi(0)=-12\\,\\mathrm V$。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ(2) − φ(0) = −12 V"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0008-practice",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：若图中0到2 m间$E_x=+6\\,\\mathrm{V/m}$，面积为+12 V，这是$\\varphi(0)-\\varphi(2)$。题求$\\varphi(2)-\\varphi(0)$，答案必须为−12 V。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$\\varphi-x$斜率的相反数给$E_x$；$E_x-x$有向面积给起点减终点电势。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：$\\varphi(2)-\\varphi(0)=-12\\,\\mathrm V$。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ(2) − φ(0) = −12 V"
+        },
+        {
+          "question_id": "PHY-EM-0008-check",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/6/body：零斜率在真正一维时给$E_x=0$；若只受电场力，才能说该点有平衡可能。还要看偏离后力是否指回去：正电荷在一维电势极小处有恢复趋势，在极大处相反。不能据一条截线把三维稳定性判定完。\ncore-answer：范围文字已明确否定“零斜率自动判为稳定平衡”；同区回顾还给出恢复力与维度条件，不能只记部分方法接触。\n/scope/2：不把零斜率自动判为稳定平衡；独立练习仍自愿。\npartial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。\npartial-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/steps/6：斜率并未变零\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：Ex = −(−4) = +4 V/m"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0003-practice",
+            "knowledge_id": "PHY-EM-0003",
+            "scope": "partial-answer",
+            "detail": "partial-answer：负电子受力反场的解法也会提示负试探电荷方向，数值未覆盖。\n/examples/0/steps/5：电场力沿负x\npartial-answer：明确负电荷的受力反于正x场，尚无目标题力的大小。\nsvg:text：电子F：负x"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-EM-0003-practice",
+          "knowledge_id": "PHY-EM-0003",
+          "scope": "partial-answer",
+          "detail": "partial-answer：给负电荷受力方向，未求其6×10⁻⁴ N数值。\n/concepts/3/body：受力方向与场相反\npartial-answer：仅给负电荷方向规则，不覆盖数值。\n/recap/1：电子电场力反向\npartial-answer：负电子受力反场的解法也会提示负试探电荷方向，数值未覆盖。\n/examples/0/steps/5：电场力沿负x\npartial-answer：明确负电荷的受力反于正x场，尚无目标题力的大小。\nsvg:text：电子F：负x"
+        },
+        {
+          "question_id": "PHY-EM-0005-check",
+          "knowledge_id": "PHY-EM-0005",
+          "scope": "core-answer",
+          "detail": "core-answer：说明整体零点平移不改场，直接支持电场力不变的检测答案。\n/concepts/1/body：图线平移改变高度但不改斜率"
+        }
+      ],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0008-mother",
+          "knowledge_id": "PHY-EM-0008",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/1/body：线性段$E_x=-\\Delta\\varphi/\\Delta x$；曲线局部用切线斜率。电势随x增大而降低，斜率负，故$E_x$为正。图线平移改变高度但不改斜率，场强不变。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：$\\varphi-x$斜率的相反数给$E_x$；$E_x-x$有向面积给起点减终点电势。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：$E_x=+4\\,\\mathrm{V/m}$，沿正x；电子电场力沿负x。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：Ex = −(−4) = +4 V/m",
+          "snapshot": {
+            "id": "PHY-EM-0008-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0008",
+            "type": "open",
+            "prompt": "【原创母题】一维电势从$x=0$处$12\\,\\mathrm V$线性降到$x=3\\,\\mathrm m$处$0\\,\\mathrm V$。求场强分量及电子受力方向。",
+            "context": "",
+            "answer": "斜率$(0-12)/3=-4\\,\\mathrm{V/m}$，故$E_x=+4\\,\\mathrm{V/m}$，指向正$x$。电子带负电，电场力指向负$x$。场强由斜率而非电势绝对值决定。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0008-practice",
+        "PHY-EM-0008-check",
+        "PHY-EM-0003-practice",
+        "PHY-EM-0005-check"
+      ]
+    },
+    "PHY-EM-0009": {
+      "subject": "physics",
+      "knowledge_id": "PHY-EM-0009",
+      "title": "静电平衡导体、感应与屏蔽",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-potential-conductors-five-20261006-v1",
+      "hook": "导体达到静电平衡时，自由电荷不再有宏观定向迁移，导体材料内部场强为零，整个连通导体等电势，净电荷分布在表面。",
+      "reading_goal": "只讨论静电平衡与理想导体；材料内部与封闭空腔是不同区域。",
+      "prerequisites": [
+        "PHY-EM-0003",
+        "PHY-EM-0005"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0009/lesson.json",
+        "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0009/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "conductor",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium",
+          "locator": "6.4，The Electric Field inside a Conductor Vanishes、图6.44及其说明",
+          "supports": [
+            "静电平衡导体材料内零场、表面感应及含电荷空腔的区别"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "equipotential",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-5-equipotential-surfaces-and-conductors",
+          "locator": "7.5，等势面与功、导体等势与grounding段落",
+          "supports": [
+            "等势面与非零场正交，导体等势，接地固定参考电势"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        },
+        {
+          "id": "superposition",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential",
+          "locator": "7.3，Electric Potential of Multiple Point Charges与式7.9",
+          "supports": [
+            "点电荷电势与多个电势的标量叠加"
+          ],
+          "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "先圈出两种内部",
+          "body": "金属球壳的灰色环是导体材料，中心空白是空腔。静电平衡首先保证材料内$\\vec E=0$；不能把这句话未经条件检查就推广到空腔。"
+        },
+        {
+          "title": "材料零场来自平衡条件",
+          "body": "若材料内仍有非零电场，自由电荷就会受到电场力并发生宏观定向迁移，尚未达到静电平衡。表面电荷重新分布，直到材料内合场抵消；这不是说每个场源单独的场都为零。"
+        },
+        {
+          "title": "零场意味着等势，不规定数值",
+          "body": "在连通导体材料内沿任意路径电势差为零，所以整个连通导体等电势。其常量由电荷、环境和参考点共同决定，不能从$E=0$直接推出$\\varphi=0$。"
+        },
+        {
+          "title": "空腔无电荷还需封闭边界",
+          "body": "完全封闭、腔内无电荷且处于静电平衡时，腔内场为零，电势与包围它的导体相同。若腔内放入点电荷，腔内有它和感应电荷产生的场；材料内仍零场。"
+        },
+        {
+          "title": "孤立不等同接地，也要明确环境",
+          "body": "“孤立”常用于无外界影响的自场模型，也可仅指不与地或其他导体导电连接。无外部电荷影响的带正电球壳，以无穷远为零，有$\\varphi=kQ/R>0$；若外部电荷仍存在，电势可另受其影响，不能只看净电荷正负。"
+        },
+        {
+          "title": "接地固定参考，电荷允许交换",
+          "body": "连接理想大地后导体与地等电势，按接地约定为$\\varphi=0$。原训练还给出远离其他电荷且腔内无电荷，初始正电荷可经接地交换而消失；有外场时接地不保证表面处处没有电荷。"
+        },
+        {
+          "title": "材料表面与感应电荷",
+          "body": "静电平衡时导体表面的非零外侧场垂直表面，否则存在切向电场会推动电荷。感应是电荷重新分布；未接地的中性导体可以有局部正负感应电荷，但净电荷仍为零。"
+        },
+        {
+          "title": "屏蔽结论有时间与几何边界",
+          "body": "静电屏蔽结论要求封闭空腔与静电平衡。开口、内部电荷、时变电磁场需要另作分析。只用高斯面包围净电荷为零，不能在没有足够对称性或边界条件时直接推出每一点场强为零。"
+        }
+      ],
+      "scope": [
+        "只讨论静电平衡与理想导体；材料内部与封闭空腔是不同区域。",
+        "原母题和原解析完整保留。“正常量”按无外部电荷影响的孤立球壳模型解释；若“孤立”仅指电气隔离，净正电荷不足单独确定对无穷远的电势符号。",
+        "原训练已明确接地并远离其他电荷；不将静电屏蔽推广为任意开口或快速变化场的完美屏蔽。"
+      ],
+      "recap": [
+        "材料零场由静电平衡保证；空腔零场还需封闭且无内部电荷。",
+        "零场推出等势，常量由环境和参考决定；接地把导体固定到地的参考电势。"
+      ],
+      "pitfalls": [
+        "把金属材料与金属包围的空腔混作同一区域。",
+        "由E=0推出φ=0，或把选无穷远零点当成已接地。",
+        "只凭球壳净正电荷就无条件断定电势正；需说明外部环境。",
+        "把接地当成永远没有感应电荷，或将静电屏蔽推广到任何频率。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 静电平衡导体、感应与屏蔽",
+          "problem": "【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？",
+          "question_preview": "【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？",
+          "answer": "导体材料内场强为零，空腔无电荷且被封闭导体包围，腔内场强也为零。导体与空腔内电势相同且为正常量，不必为零；无穷远零点不等于球壳已接地。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：完整保留原题和原解；先分别分析导体材料与封闭无电荷空腔。\n为得到原解析“正常量”，明确采用无外部电荷影响、球壳自场的模型，外半径记为R、净电荷为Q>0。若“孤立”仅指电气隔离，这个环境条件不由字面保证，已提条件澄清建议。\n画球壳剖面，灰色环标导体材料，白色圆标封闭空腔；已知净电荷为正，腔内没有电荷，已达静电平衡。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "先用静电平衡判材料内$\\vec E=0$；若不为零，自由电荷还会发生定向迁移。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "材料零场推出导体等势，记其电势为常量$\\varphi_s$；此时尚未规定它一定为零。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "空腔完全封闭、腔内无电荷，边界是同一个等势导体，故腔内场也为零，电势同为$\\varphi_s$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "为解释原解的正号，明确无外部电荷影响的球壳自场模型；球壳外等效于中心点电荷Q，以无穷远为零时表面$\\varphi_s=kQ/R$。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "因$Q>0$、$R>0$，该模型下$\\varphi_s>0$，材料和空腔电势均为这个正常量。图上内区势曲线水平并高于零线，外区按$1/r$下降。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "球壳没有接地，所以无穷远作为零点并不把球壳也设为零；零场与非零势可同时成立。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "若把“孤立”仅理解为未连接，仍允许外部电荷，则前四步的零场/等势结论保留，但正电势符号不再由净正电荷单独保证；不悄悄替换原题来掩盖条件。\n核对：在自场球壳模型中，表面φ=kQ/R，向腔内无势差，向无穷远则逐渐降到0。\n若在腔内加入点电荷，空腔零场结论失效，材料零场不失效；不能混为一个“内部”。\n作者结论：材料内和无电荷封闭空腔内均$E=0$，电势相同且为常量；原解析采用无外部电荷影响的球壳模型时，该常量为$kQ/R>0$。仅电气隔离不足单独确定电势正负。"
+            }
+          ],
+          "transfer": "分别列“材料/空腔”“有无内部电荷”“是否封闭”“是否静电平衡”“是否接地”“外部环境”六项，逐条决定可用结论。",
+          "source_kind": "original-mother",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0009/lesson.json#/examples/0",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-EM-0009-mother",
+              "knowledge_id": "PHY-EM-0009",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：材料内和无电荷封闭空腔内均$E=0$，电势相同且为常量；原解析采用无外部电荷影响的球壳模型时，该常量为$kQ/R>0$。仅电气隔离不足单独确定电势正负。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φs = kQ/R > 0",
+              "snapshot": {
+                "id": "PHY-EM-0009-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-EM-0009",
+                "type": "open",
+                "prompt": "【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？",
+                "context": "",
+                "answer": "导体材料内场强为零，空腔无电荷且被封闭导体包围，腔内场强也为零。导体与空腔内电势相同且为正常量，不必为零；无穷远零点不等于球壳已接地。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0009-check",
+              "knowledge_id": "PHY-EM-0009",
+              "scope": "core-answer",
+              "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？\ncore-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/checks/1：空腔零场结论失效\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：φs = kQ/R > 0"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 逐步分析图",
+            "description": "【stage-analysis-1】例1 · 分析：材料与空腔分别判断 金属球壳剖面 + + + + + + 灰环：导体材料 白区：封闭无电荷空腔 两区域均E=0、等势 共同常量φs尚不由零场定值 【stage-conclusion-1】例1 · 结论：正号须说明自场模型 条件：无外部电荷影响 R r 0 φ φs = kQ/R > 0 壳外按1/r下降 若仅电气隔离，电势正负不能单看Q",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em09-e1-solution"
+            },
+            "nodes": []
+          }
+        },
+        {
+          "title": "原训练题 · 静电平衡导体、感应与屏蔽",
+          "problem": "【原创训练题】将该带电球壳接地并远离其他电荷，达到静电平衡后电势如何？",
+          "question_preview": "【原创训练题】将该带电球壳接地并远离其他电荷，达到静电平衡后电势如何？",
+          "answer": "【答案与解析；作答后显示】与地等电势，按接地零势约定为零；电荷可通过接地通道重新分配。",
+          "steps": [
+            {
+              "title": "确认原题与条件",
+              "body": "适用条件：“该球壳”继承母题的封闭空腔、腔内无电荷和原始带正电状态。\n原训练新增“接地并远离其他电荷”；最终达到静电平衡，地作为电势参考。\n先恢复指代：对象仍为上题的金属球壳，不是另一个不明腔内条件的壳。"
+            },
+            {
+              "title": "选择对象与符号",
+              "body": "画接地导线与大地符号；这条导电通道允许电荷与地交换，球壳净电荷不再单独守恒。"
+            },
+            {
+              "title": "确定物理关系",
+              "body": "达到静电平衡后导体与地等电势；否则导线中还会有电荷继续重新分布。"
+            },
+            {
+              "title": "连接已知与所求",
+              "body": "按接地零势约定$\\varphi_{\\text{地}}=0$，所以$\\varphi_{\\text{壳}}=0$。"
+            },
+            {
+              "title": "代入或建立判断",
+              "body": "连通导体材料处处等势，故材料电势都为0；材料内场仍为0。"
+            },
+            {
+              "title": "交叉核对推理",
+              "body": "继承的空腔无电荷且封闭，故腔内场为0，电势也与壳相同为0。"
+            },
+            {
+              "title": "解释结果与边界",
+              "body": "本题还排除了其他电荷影响，因此可用理想接地终态理解初始正电荷被来自地的电子中和；不是把正电荷符号画成移动的质子。"
+            },
+            {
+              "title": "回看答案与迁移",
+              "body": "主要答案是电势为0。若环境有外部电荷，接地仍固定壳电势，但可有感应电荷，不能把“接地”无条件记成“没有任何表面电荷”。\n核对：“远离其他电荷”和“无腔内电荷”是本题终态无净电荷的条件，不是任意接地导体的结论。\n把球壳单独看成系统时它可交换电荷；把球壳与地合起来，仍遵守电荷守恒。\n作者结论：最终与地等电势，按接地零势约定$\\varphi=0$；电荷可沿接地通道重新分配。"
+            }
+          ],
+          "transfer": "接地确定的是电势边界，不是任何情境下的表面电荷分布。含电荷空腔、外电场和断开接地后的过程要重新列条件。",
+          "source_kind": "original-training",
+          "source_locator": "docs/collaboration/submissions/physics-potential-conductors-five/PHY-EM-0009/lesson.json#/examples/1",
+          "reference_examples_contract": "physics-potential-conductors-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-EM-0009-practice",
+              "knowledge_id": "PHY-EM-0009",
+              "scope": "core-answer",
+              "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：最终与地等电势，按接地零势约定$\\varphi=0$；电荷可沿接地通道重新分配。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ壳 = φ地 = 0"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练题 · 逐步分析图",
+            "description": "【stage-analysis-2】例2 · 分析：地与壳可交换电荷 金属球壳剖面 灰环：导体材料 白区：封闭无电荷空腔 接地 电子从地进入原正壳 直到与地等电势 【stage-conclusion-2】例2 · 结论：接地参考φ=0 金属球壳剖面 灰环：导体材料 白区：封闭无电荷空腔 两区域均E=0、等势 接地 φ壳 = φ地 = 0",
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "em09-e2-solution"
+            },
+            "nodes": []
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-potential-conductors-five-v1",
+      "author_provenance": {
+        "head": "1c5e90fd573553362390b3194ebb534607d7b754",
+        "task": "physics-potential-conductors-five",
+        "source_preserved": true
+      },
+      "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0009-practice",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：连接理想大地后导体与地等电势，按接地约定为$\\varphi=0$。原训练还给出远离其他电荷且腔内无电荷，初始正电荷可经接地交换而消失；有外场时接地不保证表面处处没有电荷。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：零场推出等势，常量由环境和参考决定；接地把导体固定到地的参考电势。"
+        },
+        {
+          "question_id": "PHY-EM-0009-check",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/3/body：完全封闭、腔内无电荷且处于静电平衡时，腔内场为零，电势与包围它的导体相同。若腔内放入点电荷，腔内有它和感应电荷产生的场；材料内仍零场。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：材料零场由静电平衡保证；空腔零场还需封闭且无内部电荷。"
+        }
+      ],
+      "concept_cross_question_exposures": [],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-EM-0009-mother",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/4/body：“孤立”常用于无外界影响的自场模型，也可仅指不与地或其他导体导电连接。无外部电荷影响的带正电球壳，以无穷远为零，有$\\varphi=kQ/R>0$；若外部电荷仍存在，电势可另受其影响，不能只看净电荷正负。\ncore-answer：概念区合读已给出材料与空腔零场、共同电势，并在相邻概念限定正电势模型，构成母题核心答案。\n/concepts/3/body：腔内场为零，电势与包围它的导体相同\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/scope/1：原母题和原解析完整保留。“正常量”按无外部电荷影响的孤立球壳模型解释；若“孤立”仅指电气隔离，净正电荷不足单独确定对无穷远的电势符号。\ncore-answer：本条与同区recap/1、scope/1合读，已给出材料与无电荷封闭空腔的零场、等势关系和正电势条件，构成母题核心答案。\n/recap/0：材料零场由静电平衡保证；空腔零场还需封闭且无内部电荷。",
+          "snapshot": {
+            "id": "PHY-EM-0009-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0009",
+            "type": "open",
+            "prompt": "【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？",
+            "context": "",
+            "answer": "导体材料内场强为零，空腔无电荷且被封闭导体包围，腔内场强也为零。导体与空腔内电势相同且为正常量，不必为零；无穷远零点不等于球壳已接地。"
+          }
+        }
+      ],
+      "concept_review_question_ids": [
+        "PHY-EM-0009-practice",
+        "PHY-EM-0009-check"
+      ],
+      "diagram_same_question_exposures": [],
+      "diagram_cross_question_exposures": [],
+      "diagram_reference_examples": [],
+      "example_review_question_ids": [
+        [
+          "PHY-EM-0009-check"
+        ],
+        [
+          "PHY-EM-0009-practice"
+        ]
+      ],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-EM-0009-check",
+            "knowledge_id": "PHY-EM-0009",
+            "scope": "core-answer",
+            "detail": "partial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？\ncore-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/checks/1：空腔零场结论失效\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：φs = kQ/R > 0"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-EM-0009-practice",
+            "knowledge_id": "PHY-EM-0009",
+            "scope": "core-answer",
+            "detail": "core-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：最终与地等电势，按接地零势约定$\\varphi=0$；电荷可沿接地通道重新分配。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ壳 = φ地 = 0"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-EM-0009-practice",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/5/body：连接理想大地后导体与地等电势，按接地约定为$\\varphi=0$。原训练还给出远离其他电荷且腔内无电荷，初始正电荷可经接地交换而消失；有外场时接地不保证表面处处没有电荷。\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/1：零场推出等势，常量由环境和参考决定；接地把导体固定到地的参考电势。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/1/answer：最终与地等电势，按接地零势约定$\\varphi=0$；电荷可沿接地通道重新分配。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φ壳 = φ地 = 0"
+        },
+        {
+          "question_id": "PHY-EM-0009-check",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "core-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/3/body：完全封闭、腔内无电荷且处于静电平衡时，腔内场为零，电势与包围它的导体相同。若腔内放入点电荷，腔内有它和感应电荷产生的场；材料内仍零场。\ncore-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/recap/0：材料零场由静电平衡保证；空腔零场还需封闭且无内部电荷。\npartial-answer：检测题的继承context就是本母题；读到母题推导属于背景接触，不代表已给出检测题核心答案。\n/examples/0/problem：【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？\ncore-answer：该检查或迁移文字额外提供了检测题的结论或关键辨析。\n/examples/0/checks/1：空腔零场结论失效\npartial-answer：图解解出了检测继承context的母题，不能当成独立检测作答。\nsvg:text：φs = kQ/R > 0"
+        }
+      ],
+      "example_cross_question_exposures": [
+        [],
+        []
+      ],
+      "cross_question_exposures": [],
+      "reference_examples": [
+        {
+          "question_id": "PHY-EM-0009-mother",
+          "knowledge_id": "PHY-EM-0009",
+          "scope": "core-answer",
+          "detail": "partial-answer：本概念提供该题核心关系或明确条件化结论；数值未完整给出时仅为部分接触。\n/concepts/4/body：“孤立”常用于无外界影响的自场模型，也可仅指不与地或其他导体导电连接。无外部电荷影响的带正电球壳，以无穷远为零，有$\\varphi=kQ/R>0$；若外部电荷仍存在，电势可另受其影响，不能只看净电荷正负。\ncore-answer：概念区合读已给出材料与空腔零场、共同电势，并在相邻概念限定正电势模型，构成母题核心答案。\n/concepts/3/body：腔内场为零，电势与包围它的导体相同\npartial-answer：回顾、范围或易错提示已给关键规则；没有完整结果时只记部分接触。\n/scope/1：原母题和原解析完整保留。“正常量”按无外部电荷影响的孤立球壳模型解释；若“孤立”仅指电气隔离，净正电荷不足单独确定对无穷远的电势符号。\ncore-answer：本条与同区recap/1、scope/1合读，已给出材料与无电荷封闭空腔的零场、等势关系和正电势条件，构成母题核心答案。\n/recap/0：材料零场由静电平衡保证；空腔零场还需封闭且无内部电荷。\ncore-answer：该原题的完整分步推导及最终答案。\n/examples/0/answer：材料内和无电荷封闭空腔内均$E=0$，电势相同且为常量；原解析采用无外部电荷影响的球壳模型时，该常量为$kQ/R>0$。仅电气隔离不足单独确定电势正负。\ncore-answer：完整作者图的分析/结论含该例核心结论；仅题设分组可先显示，完整SVG不得提前曝光。\nsvg:text：φs = kQ/R > 0",
+          "snapshot": {
+            "id": "PHY-EM-0009-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-EM-0009",
+            "type": "open",
+            "prompt": "【原创母题】一个带正电的孤立金属球壳处于静电平衡，腔内没有电荷，以无穷远为零势点。球壳材料内和空腔内场强、电势有何关系？",
+            "context": "",
+            "answer": "导体材料内场强为零，空腔无电荷且被封闭导体包围，腔内场强也为零。导体与空腔内电势相同且为正常量，不必为零；无穷远零点不等于球壳已接地。"
+          }
+        }
+      ],
+      "review_question_ids": [
+        "PHY-EM-0009-practice",
+        "PHY-EM-0009-check"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "potential",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+      "locator": "7.2，式7.4–7.5、The Electron-Volt、Voltage and Electric Field",
+      "supports": [
+        "电势与电势能区分、带符号电荷、电子伏、场势差关系"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    },
+    {
+      "id": "superposition",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential",
+      "locator": "7.3，Electric Potential of Multiple Point Charges与式7.9",
+      "supports": [
+        "点电荷电势与多个电势的标量叠加"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    },
+    {
+      "id": "field",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential",
+      "locator": "7.4，Relationship between Voltage and Uniform Electric Field、式7.13",
+      "supports": [
+        "场强分量是相应电势空间变化率的相反数"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    },
+    {
+      "id": "work",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy",
+      "locator": "7.1 Electric Potential Energy，保守性、式7.1与电势能参考段落",
+      "supports": [
+        "静电力功与势能变化相反，端点决定静电功"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    },
+    {
+      "id": "equipotential",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-5-equipotential-surfaces-and-conductors",
+      "locator": "7.5，等势面与功、导体等势与grounding段落",
+      "supports": [
+        "等势面与非零场正交，导体等势，接地固定参考电势"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    },
+    {
+      "id": "conductor",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium",
+      "locator": "6.4，The Electric Field inside a Conductor Vanishes、图6.44及其说明",
+      "supports": [
+        "静电平衡导体材料内零场、表面感应及含电荷空腔的区别"
+      ],
+      "limits": "仅作已阅读的一般物理原理交叉参考；本课原题、数值演算、图与中文教学表述独立编写，不复制教材例题或图，不代表中国高考范围或独立审定。教材ΔV通常为末减初，本库U_AB为起减终。",
+      "read": true
+    }
+  ]
+}

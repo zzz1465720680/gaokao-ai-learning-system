@@ -1,0 +1,2379 @@
+{
+  "version": "physics-momentum-collisions-five-20261006-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0040",
+    "PHY-MECH-0041",
+    "PHY-MECH-0042",
+    "PHY-MECH-0043",
+    "PHY-MECH-0045"
+  ],
+  "guides": {
+    "PHY-MECH-0040": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0040",
+      "title": "动量有方向：从状态到变化量",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-momentum-collisions-five-20261006-v1",
+      "hook": "动量是质量与速度的乘积，是描述物体运动状态的矢量。动量变化必须用末动量减初动量，既可能来自速率改变，也可能来自方向改变。",
+      "reading_goal": "先比较速度与速率，再计算动量状态和末减初的矢量差。经典低速、质量不变，各速度相对同一惯性系。",
+      "prerequisites": [
+        "PHY-BASE-0002",
+        "PHY-MECH-0002"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/lesson.json",
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "openstax-momentum",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+          "locator": "§9.1 Eq9.1及动量矢量与动能对照",
+          "supports": [
+            "$\\vec p=m\\vec v$的矢量定义与低速定质量使用边界"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-impulse",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+          "locator": "§9.2 Eq9.2–9.6、Figure9.8",
+          "supports": [
+            "$\\vec I=\\int\\vec F\\,dt$、平均力及力—时间有向面积；本题未知波形不能确定峰值"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-system",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+          "locator": "§9.3 Eq9.10–9.17 / Requirements for Momentum Conservation / The Meaning of System",
+          "supports": [
+            "定质量完整系统、内力成对抵消及零合外力的充分条件；端点零外冲量与短时近似由动量定理另行说明"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "动量记录质量和速度方向",
+          "body": "对质量为$m$的质点，$\\vec p=m\\vec v$。质量为正，所以动量与速度同向，大小$p=mv$。先写对象和参考系，再说“向右为正”；负分量表示向左，动量大小本身仍非负。单位$\\mathrm{kg\\,m/s}$，可写成$\\mathrm{N\\,s}$。"
+        },
+        {
+          "title": "变化量是一根新的矢量",
+          "body": "$\\Delta\\vec p=\\vec p_f-\\vec p_i$是末状态减初状态。画图时把两动量起点放在同一点，从初动量箭头端指向末动量端；不能直接用两个速率相减。非共线时分别算$\\Delta p_x$、$\\Delta p_y$，再求大小和方向。"
+        },
+        {
+          "title": "动能与动量给的信息不同",
+          "body": "动能$E_k=\\tfrac12mv^2$只看速率，是非负标量；动量还带方向。由$p^2=m^2v^2$消去速度，得$E_k=p^2/(2m)$。相同动能只约束$p$的大小，质量不同大小也可不同，更不决定两动量的方向。"
+        },
+        {
+          "title": "系统总动量零不代表静止",
+          "body": "总动量是矢量和。两等质量物体分别以$+v$、$-v$运动时，$P=mv-mv=0$，但总动能$mv^2>0$。因此“总动量零”只表示矢量抵消，不表示每个物体没有运动，也不能推出总动能为零。"
+        },
+        {
+          "title": "速率不变仍可有动量变化",
+          "body": "在质量不变的匀速圆周运动中，速率和动能不变，速度方向却持续转动。动量方向同样改变，瞬时速度矢量持续改变，$d\\vec v/dt$不为零，故有指向圆心的加速度；绕完整一周时初末$\\Delta\\vec v$可为零，不能据此令瞬时加速度为零。用标量动能不变不能否认这种方向变化。"
+        },
+        {
+          "title": "参考系必须统一",
+          "body": "比较初末动量或求系统总量时，速度都要相对同一惯性系。若题给物体相对船的速度，先用$\\vec v_{\\text{地}}=\\vec v_{\\text{相对船}}+\\vec V_{\\text{船对地}}$转换；实际加速船的坐标系一般不是惯性系，不能把它当惯性系直接列全过程守恒。"
+        },
+        {
+          "title": "单球撞墙有外部作用",
+          "body": "单独选小球时，墙的接触力是外力，反弹过程中可改变小球动量。不能把两物体系统的守恒直接套给其中一个物体。这里先算动量变化；若要求冲量或平均力，还需明确全部外力和作用时间。"
+        },
+        {
+          "title": "定质量的适用边界",
+          "body": "本讲采用经典低速且同一物体质量恒定的模型，才可写$\\Delta\\vec p=m\\Delta\\vec v$。若研究对象吞入或喷出物质，必须重新定义包含这些物质的系统，不能机械套定质量形式。最后用方向、单位与极限情况检查结果。"
+        }
+      ],
+      "scope": [
+        "先比较速度与速率，再计算动量状态和末减初的矢量差。经典低速、质量不变，各速度相对同一惯性系。",
+        "先理解向量相加、动能标量及系统总量，完整原母题与训练随后逐步示范；训练按独立题设读取，冻结context保持原样。"
+      ],
+      "recap": [
+        "先对象、参考系与正方向，再算两个动量状态和矢量差。",
+        "动能给大小关系，不给方向；等动能的非零动量大小随质量平方根变化。",
+        "撞墙时墙力对单球是外力；系统守恒需另验外冲量。"
+      ],
+      "pitfalls": [
+        "反弹先给末速度负号；动量变化用末减初，不用速率差。",
+        "同一惯性系是前提；不把相对船速度直接当对地速度。",
+        "总动量为零可由两等质量反向运动抵消，总动能仍为正。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0045-check",
+        "PHY-BASE-0002-practice",
+        "PHY-MECH-0002-practice",
+        "PHY-MECH-0002-check",
+        "PHY-MECH-0034-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0042-check",
+          "PHY-BASE-0002-practice",
+          "PHY-MECH-0002-practice"
+        ],
+        [
+          "PHY-MECH-0040-practice",
+          "PHY-MECH-0040-check"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0045-check",
+        "PHY-BASE-0002-practice",
+        "PHY-MECH-0002-practice",
+        "PHY-MECH-0002-check",
+        "PHY-MECH-0034-check",
+        "PHY-MECH-0040-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/6/body：单独选小球时，墙的接触力是外力，反弹过程中可改变小球动量。不能把两物体系统的守恒直接套给其中一个物体。这里先算动量变化；若要求冲量或平均力，还需明确全部外力和作用时间。\n[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/recap/2：撞墙时墙力对单球是外力；系统守恒需另验外冲量。"
+        },
+        {
+          "question_id": "PHY-MECH-0045-check",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/concepts/5/body：比较初末动量或求系统总量时，速度都要相对同一惯性系。若题给物体相对船的速度，先用$\\vec v_{\\text{地}}=\\vec v_{\\text{相对船}}+\\vec V_{\\text{船对地}}$转换；实际加速船的坐标系一般不是惯性系，不能把它当惯性系直接列全过程守恒。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/pitfalls/1：同一惯性系是前提；不把相对船速度直接当对地速度。"
+        },
+        {
+          "question_id": "PHY-BASE-0002-practice",
+          "knowledge_id": "PHY-BASE-0002",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 本球反弹与原速度题同为+5到−3；给−8及向左时为完整核心接触，只给末减初规则时部分提示。\n/concepts/1/body：$\\Delta\\vec p=\\vec p_f-\\vec p_i$是末状态减初状态。画图时把两动量起点放在同一点，从初动量箭头端指向末动量端；不能直接用两个速率相减。非共线时分别算$\\Delta p_x$、$\\Delta p_y$，再求大小和方向。"
+        },
+        {
+          "question_id": "PHY-MECH-0002-practice",
+          "knowledge_id": "PHY-MECH-0002",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 反向速度差方法提示，数字与原向东4/向西2、3s不同，未给原平均加速度−2。\n/concepts/1/body：$\\Delta\\vec p=\\vec p_f-\\vec p_i$是末状态减初状态。画图时把两动量起点放在同一点，从初动量箭头端指向末动量端；不能直接用两个速率相减。非共线时分别算$\\Delta p_x$、$\\Delta p_y$，再求大小和方向。"
+        },
+        {
+          "question_id": "PHY-MECH-0002-check",
+          "knowledge_id": "PHY-MECH-0002",
+          "scope": "core-answer",
+          "detail": "[core-answer] 匀速圆周运动速率不变、方向变而加速度非零的完整反例，核心接触。\n/concepts/4/body：在质量不变的匀速圆周运动中，速率和动能不变，速度方向却持续转动。动量方向同样改变，瞬时速度矢量持续改变，$d\\vec v/dt$不为零，故有指向圆心的加速度；绕完整一周时初末$\\Delta\\vec v$可为零，不能据此令瞬时加速度为零。用标量动能不变不能否认这种方向变化。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 匀速圆周反例已提示动能不变而瞬时加速度非零；未直接写本检测题的W合=0与F合不为零，但已接触其关键判断线索。\n/concepts/4/body：在质量不变的匀速圆周运动中，速率和动能不变，速度方向却持续转动。动量方向同样改变，瞬时速度矢量持续改变，$d\\vec v/dt$不为零，故有指向圆心的加速度；绕完整一周时初末$\\Delta\\vec v$可为零，不能据此令瞬时加速度为零。用标量动能不变不能否认这种方向变化。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "core-answer",
+            "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/7：解释结果：变化量大小$1.60\\,\\mathrm{kg\\,m/s}$、向左；这不等于末动量大小0.60。墙对单球有外冲量，不可给单球写碰前后动量守恒。"
+          },
+          {
+            "question_id": "PHY-BASE-0002-practice",
+            "knowledge_id": "PHY-BASE-0002",
+            "scope": "core-answer",
+            "detail": "[core-answer] 本球反弹与原速度题同为+5到−3；给−8及向左时为完整核心接触，只给末减初规则时部分提示。\n/examples/0/steps/4：也可先算$\\Delta v=(-3)-(+5)=-8\\,\\mathrm{m/s}$，再乘质量得$\\Delta p=0.20\\times(-8)=-1.60\\,\\mathrm{kg\\,m/s}$；两条路线一致。"
+          },
+          {
+            "question_id": "PHY-MECH-0002-practice",
+            "knowledge_id": "PHY-MECH-0002",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 反向速度差方法提示，数字与原向东4/向西2、3s不同，未给原平均加速度−2。\n/examples/0/steps/4：也可先算$\\Delta v=(-3)-(+5)=-8\\,\\mathrm{m/s}$，再乘质量得$\\Delta p=0.20\\times(-8)=-1.60\\,\\mathrm{kg\\,m/s}$；两条路线一致。"
+          }
+        ],
+        []
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/6/body：单独选小球时，墙的接触力是外力，反弹过程中可改变小球动量。不能把两物体系统的守恒直接套给其中一个物体。这里先算动量变化；若要求冲量或平均力，还需明确全部外力和作用时间。\n[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/recap/2：撞墙时墙力对单球是外力；系统守恒需另验外冲量。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/7：解释结果：变化量大小$1.60\\,\\mathrm{kg\\,m/s}$、向左；这不等于末动量大小0.60。墙对单球有外冲量，不可给单球写碰前后动量守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0045-check",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/concepts/5/body：比较初末动量或求系统总量时，速度都要相对同一惯性系。若题给物体相对船的速度，先用$\\vec v_{\\text{地}}=\\vec v_{\\text{相对船}}+\\vec V_{\\text{船对地}}$转换；实际加速船的坐标系一般不是惯性系，不能把它当惯性系直接列全过程守恒。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/pitfalls/1：同一惯性系是前提；不把相对船速度直接当对地速度。"
+        },
+        {
+          "question_id": "PHY-BASE-0002-practice",
+          "knowledge_id": "PHY-BASE-0002",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 本球反弹与原速度题同为+5到−3；给−8及向左时为完整核心接触，只给末减初规则时部分提示。\n/concepts/1/body：$\\Delta\\vec p=\\vec p_f-\\vec p_i$是末状态减初状态。画图时把两动量起点放在同一点，从初动量箭头端指向末动量端；不能直接用两个速率相减。非共线时分别算$\\Delta p_x$、$\\Delta p_y$，再求大小和方向。\n[core-answer] 本球反弹与原速度题同为+5到−3；给−8及向左时为完整核心接触，只给末减初规则时部分提示。\n/examples/0/steps/4：也可先算$\\Delta v=(-3)-(+5)=-8\\,\\mathrm{m/s}$，再乘质量得$\\Delta p=0.20\\times(-8)=-1.60\\,\\mathrm{kg\\,m/s}$；两条路线一致。"
+        },
+        {
+          "question_id": "PHY-MECH-0002-practice",
+          "knowledge_id": "PHY-MECH-0002",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 反向速度差方法提示，数字与原向东4/向西2、3s不同，未给原平均加速度−2。\n/concepts/1/body：$\\Delta\\vec p=\\vec p_f-\\vec p_i$是末状态减初状态。画图时把两动量起点放在同一点，从初动量箭头端指向末动量端；不能直接用两个速率相减。非共线时分别算$\\Delta p_x$、$\\Delta p_y$，再求大小和方向。\n[partial-answer] 反向速度差方法提示，数字与原向东4/向西2、3s不同，未给原平均加速度−2。\n/examples/0/steps/4：也可先算$\\Delta v=(-3)-(+5)=-8\\,\\mathrm{m/s}$，再乘质量得$\\Delta p=0.20\\times(-8)=-1.60\\,\\mathrm{kg\\,m/s}$；两条路线一致。"
+        },
+        {
+          "question_id": "PHY-MECH-0002-check",
+          "knowledge_id": "PHY-MECH-0002",
+          "scope": "core-answer",
+          "detail": "[core-answer] 匀速圆周运动速率不变、方向变而加速度非零的完整反例，核心接触。\n/concepts/4/body：在质量不变的匀速圆周运动中，速率和动能不变，速度方向却持续转动。动量方向同样改变，瞬时速度矢量持续改变，$d\\vec v/dt$不为零，故有指向圆心的加速度；绕完整一周时初末$\\Delta\\vec v$可为零，不能据此令瞬时加速度为零。用标量动能不变不能否认这种方向变化。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-check",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 匀速圆周反例已提示动能不变而瞬时加速度非零；未直接写本检测题的W合=0与F合不为零，但已接触其关键判断线索。\n/concepts/4/body：在质量不变的匀速圆周运动中，速率和动能不变，速度方向却持续转动。动量方向同样改变，瞬时速度矢量持续改变，$d\\vec v/dt$不为零，故有指向圆心的加速度；绕完整一周时初末$\\Delta\\vec v$可为零，不能据此令瞬时加速度为零。用标量动能不变不能否认这种方向变化。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/3/body：总动量是矢量和。两等质量物体分别以$+v$、$-v$运动时，$P=mv-mv=0$，但总动能$mv^2>0$。因此“总动量零”只表示矢量抵消，不表示每个物体没有运动，也不能推出总动能为零。\n[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/pitfalls/2：总动量为零可由两等质量反向运动抵消，总动能仍为正。"
+        }
+      ],
+      "diagram_same_question_exposures": [],
+      "example_same_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-MECH-0040-practice",
+            "knowledge_id": "PHY-MECH-0040",
+            "scope": "core-answer",
+            "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：在非零公共动能的通常题意下，动量大小比$1:2$；方向不由此比值决定。"
+          },
+          {
+            "question_id": "PHY-MECH-0040-check",
+            "knowledge_id": "PHY-MECH-0040",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/examples/1/steps/6：若二者反向，它们动量大小不等，不能抵消；若同向，总量为大小相加。题干没有给方向，因此不报告唯一系统动量矢量。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/3/body：总动量是矢量和。两等质量物体分别以$+v$、$-v$运动时，$P=mv-mv=0$，但总动能$mv^2>0$。因此“总动量零”只表示矢量抵消，不表示每个物体没有运动，也不能推出总动能为零。\n[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/pitfalls/2：总动量为零可由两等质量反向运动抵消，总动能仍为正。\n[partial-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/examples/1/steps/6：若二者反向，它们动量大小不等，不能抵消；若同向，总量为大小相加。题干没有给方向，因此不报告唯一系统动量矢量。"
+        },
+        {
+          "question_id": "PHY-MECH-0040-practice",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：在非零公共动能的通常题意下，动量大小比$1:2$；方向不由此比值决定。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 动量、动量变化与矢量性",
+          "problem": "【原创母题】$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+          "question_preview": "【原创母题】$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+          "answer": "取右为正，初动量$1.0\\,\\mathrm{kg\\,m/s}$，末动量$-0.60\\,\\mathrm{kg\\,m/s}$，故$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，方向向左。不能只用速率差得到$0.40$。",
+          "steps": [
+            {
+              "title": "对象、参考系与正方向",
+              "body": "适用条件：按原题地面惯性系和恒定0.20kg小球模型；撞墙前后水平方向速度已给出，不额外假设小球动量守恒。\n选小球为对象，取向右为正。原题向右$5\\,\\mathrm{m/s}$是$v_i=+5$，向左$3\\,\\mathrm{m/s}$是$v_f=-3$；两个状态必须同一参考系。"
+            },
+            {
+              "title": "初动量",
+              "body": "用定义算初动量：$p_i=mv_i=0.20\\times5=+1.0\\,\\mathrm{kg\\,m/s}$。这是带正号的向右分量，不是整个变化量。"
+            },
+            {
+              "title": "末动量",
+              "body": "算末动量：$p_f=mv_f=0.20\\times(-3)=-0.60\\,\\mathrm{kg\\,m/s}$。末动量箭头应向左，长度是初箭头的0.60倍。"
+            },
+            {
+              "title": "严格末减初",
+              "body": "严格末减初：$\\Delta p=p_f-p_i=-0.60-1.0=-1.60\\,\\mathrm{kg\\,m/s}$。负号来自真实方向变化，不能删除。"
+            },
+            {
+              "title": "用速度变化核对",
+              "body": "也可先算$\\Delta v=(-3)-(+5)=-8\\,\\mathrm{m/s}$，再乘质量得$\\Delta p=0.20\\times(-8)=-1.60\\,\\mathrm{kg\\,m/s}$；两条路线一致。"
+            },
+            {
+              "title": "用矢量图核对",
+              "body": "用同起点图核对：从初动量右端指向末动量左端的箭头向左，长度为$1.0+0.60=1.60$。反弹意味着矢量变化大小为两端大小之和。"
+            },
+            {
+              "title": "与动能分开记账",
+              "body": "对照动能：初$E_{ki}=\\tfrac12\\times0.20\\times5^2=2.5\\,\\mathrm J$，末$E_{kf}=0.9\\,\\mathrm J$。动能减少1.6J是另一个标量结论，与动量变化的单位和方向不同。"
+            },
+            {
+              "title": "解释方向并检查",
+              "body": "解释结果：变化量大小$1.60\\,\\mathrm{kg\\,m/s}$、向左；这不等于末动量大小0.60。墙对单球有外冲量，不可给单球写碰前后动量守恒。\n讲解结论：$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，即大小1.60、方向向左；原分析完整保留，0.40不是正确变化量。\n检查：速度差−8与乘质量路线一致；变化量、末动量及动能变化的对象/单位不同。"
+            }
+          ],
+          "transfer": "再遇反向或转向先保留速度分量；条件和符号明确后才能讨论冲量，不从速率大小猜方向。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0040/examples/0",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0040-mother",
+              "knowledge_id": "PHY-MECH-0040",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，即大小1.60、方向向左；原分析完整保留，0.40不是正确变化量。",
+              "snapshot": {
+                "id": "PHY-MECH-0040-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0040",
+                "type": "open",
+                "prompt": "【原创母题】$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+                "context": "",
+                "answer": "取右为正，初动量$1.0\\,\\mathrm{kg\\,m/s}$，末动量$-0.60\\,\\mathrm{kg\\,m/s}$，故$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，方向向左。不能只用速率差得到$0.40$。"
+              }
+            }
+          ],
+          "same_question_exposures": [],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 动量、动量变化与矢量性（分析与核对）",
+            "description": "【stage-analysis-1】右为正，Δv=−3−5=−8m/s。初p=+1.0kg·m/s箭头向右，末p=−0.60箭头向左；同起点，变化箭头从初端指向末端，同尺长度1.0:0.60:1.60。\n【stage-conclusion-1】Δp=−1.60kg·m/s，大小1.60、向左；末动量大小0.60，动能变化−1.6J是不同物理量。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0042-check",
+              "PHY-BASE-0002-practice",
+              "PHY-MECH-0002-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m40-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 动量、动量变化与矢量性",
+          "problem": "【原创训练题】质量分别为$m$、$4m$的物体具有相同动能，动量大小比是多少？",
+          "question_preview": "【原创训练题】质量分别为$m$、$4m$的物体具有相同动能，动量大小比是多少？",
+          "answer": "【答案与解析；作答后显示】由$p=\\sqrt{2mE_k}$得$1:2$。",
+          "steps": [
+            {
+              "title": "独立读取等动能条件",
+              "body": "适用条件：m>0且两个物体在同一惯性系中具有相同动能；只求动量大小比，不假设方向相同。\n训练是另一情境：质量为$m$和$4m$，公共动能记为$K>0$；不继承母题0.20kg或撞墙的速度。"
+            },
+            {
+              "title": "第一物体的动量大小",
+              "body": "对第一物体写$K=\\tfrac12m v_1^2$和$p_1=mv_1$，消去速率得到$p_1=\\sqrt{2mK}$，取非负的大小。"
+            },
+            {
+              "title": "第二物体的动量大小",
+              "body": "第二物体质量$4m$，故$p_2=\\sqrt{2(4m)K}$。公共动能相同，比较时不能再给第二物体复制第一速率。"
+            },
+            {
+              "title": "比较大小比",
+              "body": "比值$\\dfrac{p_1}{p_2}=\\sqrt{\\dfrac{m}{4m}}=\\dfrac12$，得到动量大小比$1:2$。"
+            },
+            {
+              "title": "用速率比核对",
+              "body": "另一条检验：相同动能给$m v_1^2=4m v_2^2$，故速率比$v_1:v_2=2:1$，再乘质量得到$p_1:p_2=m(2v_2):4m v_2=1:2$。"
+            },
+            {
+              "title": "图示只比较大小",
+              "body": "图中同尺动量箭头长为1:2；为比较大小可把箭头平行摆放，但这不是题设对两物体实际方向的补充。"
+            },
+            {
+              "title": "方向信息的边界",
+              "body": "若二者反向，它们动量大小不等，不能抵消；若同向，总量为大小相加。题干没有给方向，因此不报告唯一系统动量矢量。"
+            },
+            {
+              "title": "零动能边界与检查",
+              "body": "极限与边界：非零等动能时$p\\propto\\sqrt m$；若公共动能恰为零，则两动量皆零，不能用$0:0$当作有定义的比值。原题通常采用非零运动情境。\n讲解结论：在非零公共动能的通常题意下，动量大小比$1:2$；方向不由此比值决定。\n检查：速率比2:1与质量乘速率核对；只比较大小，不把两动量写成同向矢量。"
+            }
+          ],
+          "transfer": "等动能、等动量大小、等速率三种比较条件应分别列式，不能互换。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0040/trainItems",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0040-practice",
+              "knowledge_id": "PHY-MECH-0040",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：在非零公共动能的通常题意下，动量大小比$1:2$；方向不由此比值决定。"
+            },
+            {
+              "question_id": "PHY-MECH-0040-check",
+              "knowledge_id": "PHY-MECH-0040",
+              "scope": "partial-answer",
+              "detail": "[partial-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/examples/1/steps/6：若二者反向，它们动量大小不等，不能抵消；若同向，总量为大小相加。题干没有给方向，因此不报告唯一系统动量矢量。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 动量、动量变化与矢量性（分析与核对）",
+            "description": "【stage-analysis-2】K=p²/(2m)，p₁=√(2mK)、p₂=√(8mK)。同尺箭头长度1:2，只为比较大小而平行摆放，不添加真实方向。\n【stage-conclusion-2】非零相同动能时p₁:p₂=1:2，速率比2:1与质量乘速率一致；方向未给，K=0的0:0没有比值定义。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0040-practice",
+              "PHY-MECH-0040-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m40-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-momentum-collisions-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0040-mother",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，即大小1.60、方向向左；原分析完整保留，0.40不是正确变化量。",
+          "snapshot": {
+            "id": "PHY-MECH-0040-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0040",
+            "type": "open",
+            "prompt": "【原创母题】$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+            "context": "",
+            "answer": "取右为正，初动量$1.0\\,\\mathrm{kg\\,m/s}$，末动量$-0.60\\,\\mathrm{kg\\,m/s}$，故$\\Delta p=-1.60\\,\\mathrm{kg\\,m/s}$，方向向左。不能只用速率差得到$0.40$。"
+          }
+        }
+      ],
+      "concept_reference_examples": [],
+      "diagram_reference_examples": [],
+      "author_provenance": {
+        "head": "b0f019685ad169fae82fbacdb3498651f392515b",
+        "batch": "physics-momentum-collisions-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      }
+    },
+    "PHY-MECH-0041": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0041",
+      "title": "冲量累积力的作用：先合力，再辨平均与峰值",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-momentum-collisions-five-20261006-v1",
+      "hook": "冲量描述力在一段时间内的累积作用，合外力冲量等于动量变化。它适用于恒力、变力以及短时冲击过程。",
+      "reading_goal": "在定质量经典模型中，用动量的末减初确定全部外力的有向冲量，区分接触力、合力和平均值。",
+      "prerequisites": [
+        "PHY-MECH-0040",
+        "PHY-BASE-0004"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/lesson.json",
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "openstax-momentum",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+          "locator": "§9.1 Eq9.1及动量矢量与动能对照",
+          "supports": [
+            "$\\vec p=m\\vec v$的矢量定义与低速定质量使用边界"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-impulse",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+          "locator": "§9.2 Eq9.2–9.6、Figure9.8",
+          "supports": [
+            "$\\vec I=\\int\\vec F\\,dt$、平均力及力—时间有向面积；本题未知波形不能确定峰值"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "力的累积作用",
+          "body": "恒力冲量为$\\vec I=\\vec F\\Delta t$；变力把每一小段的力乘时间后有向相加，可写$\\vec I=\\int\\vec F\\,dt$。冲量是矢量，方向不能从力的最大值猜。单位$\\mathrm{N\\,s}=\\mathrm{kg\\,m/s}$，不是功的单位J。"
+        },
+        {
+          "title": "动量定理必须用合外力",
+          "body": "对定质量物体，所有外力冲量之和等于$\\Delta\\vec p$。地面接触期间既有支持力，也有重力；支持力的冲量单独并不等于小球动量变化。先画受力图，再沿选定正轴给各力带符号。"
+        },
+        {
+          "title": "平均力是等面积替代",
+          "body": "定义$\\bar F=I/\\Delta t$，把真实曲线换成等面积矩形只为计算同段冲量。该矩形高度是平均值，不表示真实力始终恒定。平均合力与平均支持力相差重力项，不可混称。"
+        },
+        {
+          "title": "峰值不能由平均值唯一恢复",
+          "body": "在同一时间段，高度为$F_0$的矩形和峰为$2F_0$的三角形可有相同面积。已知冲量与接触时间只能确定平均力；峰值还取决于曲线形状，不能据此唯一确定。题干明确三角形时才有额外波形信息。"
+        },
+        {
+          "title": "竖直反弹的符号",
+          "body": "取向上为正，入射向下速度是负数，出射向上速度是正数。因而$\\Delta p=m(v_f-v_i)$向上。接触阶段有$(\\bar N-mg)\\Delta t=\\Delta p$，求地面平均支持力时须把$mg$加回。"
+        },
+        {
+          "title": "忽略重力要有量级理由",
+          "body": "重力冲量大小为$mg\\Delta t$，应与碰撞造成的特征动量变化或接触冲量比较。时间短只是一条线索；若该项相对结果并不小，就不能自动删去。不存在“碰撞中重力从不产生冲量”的规则。"
+        },
+        {
+          "title": "先看图轴再读面积",
+          "body": "横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。"
+        },
+        {
+          "title": "缓冲结论的边界",
+          "body": "在相同动量变化下，延长停止时间可降低平均合力的大小。峰值还随波形、接触材料和运动变化，不能说时间翻倍峰值必减半。这个平均量结论不额外确定冲击过程每个瞬间的加速度或力。"
+        }
+      ],
+      "scope": [
+        "在定质量经典模型中，用动量的末减初确定全部外力的有向冲量，区分接触力、合力和平均值。",
+        "力—时间面积是相应力的冲量；若该力不是合力，还须合并其他外力冲量。训练自身给定三角波，不替母题捏造接触波形。"
+      ],
+      "recap": [
+        "有向合冲量等于动量变化，冲量与功的单位和变量不同。",
+        "先合外力，再从方程还原题目所求的接触力。",
+        "重力冲量的忽略需量级依据；平均量不替代未知峰值。"
+      ],
+      "pitfalls": [
+        "反弹不是末速率减初速率，须给入射和出射速度符号。",
+        "平均合力30N与平均支持力35N不同；重力在接触阶段仍有冲量。",
+        "未知波形只能由冲量和时间求平均值，不能唯一求力峰值。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0041-check",
+        "PHY-MECH-0042-practice",
+        "PHY-BASE-0004-practice",
+        "PHY-BASE-0004-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0041-check",
+          "PHY-MECH-0042-practice"
+        ],
+        [
+          "PHY-MECH-0041-practice",
+          "PHY-MECH-0041-check",
+          "PHY-BASE-0004-practice",
+          "PHY-BASE-0004-check"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0041-check",
+        "PHY-MECH-0042-practice",
+        "PHY-BASE-0004-practice",
+        "PHY-BASE-0004-check",
+        "PHY-MECH-0041-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/5/body：重力冲量大小为$mg\\Delta t$，应与碰撞造成的特征动量变化或接触冲量比较。时间短只是一条线索；若该项相对结果并不小，就不能自动删去。不存在“碰撞中重力从不产生冲量”的规则。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/2：重力冲量的忽略需量级依据；平均量不替代未知峰值。"
+        },
+        {
+          "question_id": "PHY-BASE-0004-practice",
+          "knowledge_id": "PHY-BASE-0004",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 有向面积、平均矩形与轴单位的方法提示，没有给原v-t分段3与−1、2s的4m/8m答案。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。"
+        },
+        {
+          "question_id": "PHY-BASE-0004-check",
+          "knowledge_id": "PHY-BASE-0004",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 三角面积和力图轴解释方法，没有代入原弹簧100N/m与0.10m得到0.50J；单位/物理通道不同，保持部分接触。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0042-practice",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/0/steps/6：检验忽略项：$|I_g|/|\\Delta p|=0.50/3\\approx16.7\\%$，不是精确解可自动丢弃的小项。平均加速度$\\Delta v/\\Delta t=60\\,\\mathrm{m/s^2}$，乘0.50kg也给30N合力。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-BASE-0004-practice",
+            "knowledge_id": "PHY-BASE-0004",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 有向面积、平均矩形与轴单位的方法提示，没有给原v-t分段3与−1、2s的4m/8m答案。\n/examples/1/steps/4：同段平均力$\\bar F=I/\\Delta t=4/0.20=20\\,\\mathrm N$。画20N水平线所得矩形面积与原三角形相同。"
+          },
+          {
+            "question_id": "PHY-BASE-0004-check",
+            "knowledge_id": "PHY-BASE-0004",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 三角面积和力图轴解释方法，没有代入原弹簧100N/m与0.10m得到0.50J；单位/物理通道不同，保持部分接触。\n/examples/1/steps/1：定义冲量为力—时间有向面积。因为本图是单个正三角形，可用$I=\\tfrac12\\Delta t F_{\\max}$。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/5/body：重力冲量大小为$mg\\Delta t$，应与碰撞造成的特征动量变化或接触冲量比较。时间短只是一条线索；若该项相对结果并不小，就不能自动删去。不存在“碰撞中重力从不产生冲量”的规则。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/2：重力冲量的忽略需量级依据；平均量不替代未知峰值。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/0/steps/6：检验忽略项：$|I_g|/|\\Delta p|=0.50/3\\approx16.7\\%$，不是精确解可自动丢弃的小项。平均加速度$\\Delta v/\\Delta t=60\\,\\mathrm{m/s^2}$，乘0.50kg也给30N合力。"
+        },
+        {
+          "question_id": "PHY-BASE-0004-practice",
+          "knowledge_id": "PHY-BASE-0004",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 有向面积、平均矩形与轴单位的方法提示，没有给原v-t分段3与−1、2s的4m/8m答案。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。\n[partial-answer] 有向面积、平均矩形与轴单位的方法提示，没有给原v-t分段3与−1、2s的4m/8m答案。\n/examples/1/steps/4：同段平均力$\\bar F=I/\\Delta t=4/0.20=20\\,\\mathrm N$。画20N水平线所得矩形面积与原三角形相同。"
+        },
+        {
+          "question_id": "PHY-BASE-0004-check",
+          "knowledge_id": "PHY-BASE-0004",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 三角面积和力图轴解释方法，没有代入原弹簧100N/m与0.10m得到0.50J；单位/物理通道不同，保持部分接触。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。\n[partial-answer] 三角面积和力图轴解释方法，没有代入原弹簧100N/m与0.10m得到0.50J；单位/物理通道不同，保持部分接触。\n/examples/1/steps/1：定义冲量为力—时间有向面积。因为本图是单个正三角形，可用$I=\\tfrac12\\Delta t F_{\\max}$。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0041-check",
+          "knowledge_id": "PHY-MECH-0041",
+          "scope": "core-answer",
+          "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/concepts/3/body：在同一时间段，高度为$F_0$的矩形和峰为$2F_0$的三角形可有相同面积。已知冲量与接触时间只能确定平均力；峰值还取决于曲线形状，不能据此唯一确定。题干明确三角形时才有额外波形信息。\n[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/pitfalls/2：未知波形只能由冲量和时间求平均值，不能唯一求力峰值。"
+        }
+      ],
+      "diagram_same_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0041-check",
+            "knowledge_id": "PHY-MECH-0041",
+            "scope": "core-answer",
+            "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/0/steps/7：重画有向冲量账：支持力+3.50Ns、重力−0.50Ns，总计+3.00Ns。题干未给$N(t)$波形，故不计算峰值，图只画平均替代，不伪造瞬时曲线。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0041-practice",
+            "knowledge_id": "PHY-MECH-0041",
+            "scope": "core-answer",
+            "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：该力的冲量$+4\\,\\mathrm{N\\,s}$；同段平均20N，峰40N来自题给波形。"
+          },
+          {
+            "question_id": "PHY-MECH-0041-check",
+            "knowledge_id": "PHY-MECH-0041",
+            "scope": "core-answer",
+            "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/1/steps/5：本题已给三角形，所以峰值就是40N。若只知4Ns和0.20s，则20N矩形或40N三角形都可实现相同冲量，不能唯一推峰值。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0041-check",
+          "knowledge_id": "PHY-MECH-0041",
+          "scope": "core-answer",
+          "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/concepts/3/body：在同一时间段，高度为$F_0$的矩形和峰为$2F_0$的三角形可有相同面积。已知冲量与接触时间只能确定平均力；峰值还取决于曲线形状，不能据此唯一确定。题干明确三角形时才有额外波形信息。\n[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/pitfalls/2：未知波形只能由冲量和时间求平均值，不能唯一求力峰值。\n[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/0/steps/7：重画有向冲量账：支持力+3.50Ns、重力−0.50Ns，总计+3.00Ns。题干未给$N(t)$波形，故不计算峰值，图只画平均替代，不伪造瞬时曲线。\n[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/1/steps/5：本题已给三角形，所以峰值就是40N。若只知4Ns和0.20s，则20N矩形或40N三角形都可实现相同冲量，不能唯一推峰值。"
+        },
+        {
+          "question_id": "PHY-MECH-0041-practice",
+          "knowledge_id": "PHY-MECH-0041",
+          "scope": "core-answer",
+          "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：该力的冲量$+4\\,\\mathrm{N\\,s}$；同段平均20N，峰40N来自题给波形。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 冲量与动量定理",
+          "problem": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+          "question_preview": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+          "answer": "向上为正，$\\Delta p=0.50[2-(-4)]=3\\,\\mathrm{N\\,s}$。接触阶段$(\\bar N-mg)\\Delta t=3$，故$\\bar N=3/0.10+5=35\\,\\mathrm{N}$。$30\\,\\mathrm{N}$只是平均合力，不是支持力。",
+          "steps": [
+            {
+              "title": "选接触区间与正方向",
+              "body": "适用条件：按原题取g=10m/s²、质量0.50kg不变，接触时间0.10s；支持力和重力为竖直外力，不忽略重力冲量。\n选小球，从刚接触地面到刚离开地面为区间。向上为正，$v_i=-4\\,\\mathrm{m/s}$，$v_f=+2\\,\\mathrm{m/s}$；平均支持力对应这段接触时间。"
+            },
+            {
+              "title": "算合冲量",
+              "body": "$\\Delta p=0.50[2-(-4)]=+3\\,\\mathrm{N\\,s}$。这是全部外力的合冲量，不是地面支持力单独的冲量。"
+            },
+            {
+              "title": "列全部竖直外力",
+              "body": "受力图有向上的支持力$N(t)$和向下重力$mg=5\\,\\mathrm N$。重力冲量$I_g=-5\\times0.10=-0.50\\,\\mathrm{N\\,s}$。"
+            },
+            {
+              "title": "还原支持力冲量",
+              "body": "列动量定理$I_N+I_g=\\Delta p$，得$I_N=3-(-0.50)=+3.50\\,\\mathrm{N\\,s}$。支持力比合冲量多0.50Ns，用来抵消重力冲量。"
+            },
+            {
+              "title": "求平均支持力",
+              "body": "由平均力定义$\\bar N=I_N/\\Delta t=3.50/0.10=35\\,\\mathrm N$，方向向上；这是题目求的地面平均支持力。"
+            },
+            {
+              "title": "区分平均合力",
+              "body": "平均合力$\\bar F_{\\text{合}}=\\Delta p/\\Delta t=30\\,\\mathrm N$。因此$\\bar N-5=30$；不能把30N当作支持力答案。"
+            },
+            {
+              "title": "量级与加速度核对",
+              "body": "检验忽略项：$|I_g|/|\\Delta p|=0.50/3\\approx16.7\\%$，不是精确解可自动丢弃的小项。平均加速度$\\Delta v/\\Delta t=60\\,\\mathrm{m/s^2}$，乘0.50kg也给30N合力。"
+            },
+            {
+              "title": "有向冲量账与检查",
+              "body": "重画有向冲量账：支持力+3.50Ns、重力−0.50Ns，总计+3.00Ns。题干未给$N(t)$波形，故不计算峰值，图只画平均替代，不伪造瞬时曲线。\n讲解结论：地面平均支持力$35\\,\\mathrm N$、向上；平均合力30N，支持力冲量3.50Ns。\n检查：保留重力冲量−0.50Ns；35−5=30与平均加速度路线一致；未给力峰值。"
+            }
+          ],
+          "transfer": "竖直冲击先给速度符号，再把全部外力冲量列齐；求哪一个力，就从合力表达式中还原它。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0041/examples/0",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0041-mother",
+              "knowledge_id": "PHY-MECH-0041",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：地面平均支持力$35\\,\\mathrm N$、向上；平均合力30N，支持力冲量3.50Ns。",
+              "snapshot": {
+                "id": "PHY-MECH-0041-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0041",
+                "type": "open",
+                "prompt": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+                "context": "",
+                "answer": "向上为正，$\\Delta p=0.50[2-(-4)]=3\\,\\mathrm{N\\,s}$。接触阶段$(\\bar N-mg)\\Delta t=3$，故$\\bar N=3/0.10+5=35\\,\\mathrm{N}$。$30\\,\\mathrm{N}$只是平均合力，不是支持力。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0041-check",
+              "knowledge_id": "PHY-MECH-0041",
+              "scope": "core-answer",
+              "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/0/steps/7：重画有向冲量账：支持力+3.50Ns、重力−0.50Ns，总计+3.00Ns。题干未给$N(t)$波形，故不计算峰值，图只画平均替代，不伪造瞬时曲线。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 冲量与动量定理（分析与核对）",
+            "description": "【stage-analysis-1】向上为正，Δp=+3Ns。支持力冲量向上+3.50Ns、重力冲量向下−0.50Ns、合冲量向上+3.00Ns，箭头同尺7:1:6；这不是瞬时力波形。\n【stage-conclusion-1】平均支持力35N、平均合力30N、重力5N；35−5=30。重力冲量与Δp比约16.7%，不能自动忽略；未知接触波形不求峰值。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0041-check",
+              "PHY-MECH-0042-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m41-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 冲量与动量定理",
+          "problem": "【原创训练题】力—时间图像为底$0.20\\,\\mathrm{s}$、高$40\\,\\mathrm{N}$的正三角形，冲量多少？",
+          "question_preview": "【原创训练题】力—时间图像为底$0.20\\,\\mathrm{s}$、高$40\\,\\mathrm{N}$的正三角形，冲量多少？",
+          "answer": "【答案与解析；作答后显示】面积$I=\\frac12\\times0.20\\times40=4\\,\\mathrm{N\\,s}$。",
+          "steps": [
+            {
+              "title": "独立读取图轴和条件",
+              "body": "适用条件：图题给正三角形，横轴时间秒、纵轴指定力牛顿；计算该力的冲量，不未经说明把它当成合力。\n独立读训练给定图：底边时间宽$0.20\\,\\mathrm s$，峰高$40\\,\\mathrm N$，曲线全部在正半轴。此图不继承小球质量或重力数据。"
+            },
+            {
+              "title": "选择有向面积方法",
+              "body": "定义冲量为力—时间有向面积。因为本图是单个正三角形，可用$I=\\tfrac12\\Delta t F_{\\max}$。"
+            },
+            {
+              "title": "代入三角形底和高",
+              "body": "代入$I=\\tfrac12\\times0.20\\times40=+4\\,\\mathrm{N\\,s}$。正号表示沿图给定的正方向。"
+            },
+            {
+              "title": "核对物理单位",
+              "body": "单位核对：N乘s是冲量单位，不是J。这里的“面积”指带物理坐标单位的乘积，不是纸上的几何平方厘米。"
+            },
+            {
+              "title": "求同段平均力",
+              "body": "同段平均力$\\bar F=I/\\Delta t=4/0.20=20\\,\\mathrm N$。画20N水平线所得矩形面积与原三角形相同。"
+            },
+            {
+              "title": "区分平均值与峰值",
+              "body": "本题已给三角形，所以峰值就是40N。若只知4Ns和0.20s，则20N矩形或40N三角形都可实现相同冲量，不能唯一推峰值。"
+            },
+            {
+              "title": "是否等于动量变化",
+              "body": "若这是物体唯一外力或图明确为合力，则$\\Delta p=+4\\,\\mathrm{kg\\,m/s}$；若是单个接触力，还要加其他外力冲量才能求动量变化。"
+            },
+            {
+              "title": "回答所求并检查",
+              "body": "原题只求冲量，因此到4Ns结束。未给质量或初速度，不补造末速度；也不把这个正三角图移用为母题的实际支持力曲线。\n讲解结论：该力的冲量$+4\\,\\mathrm{N\\,s}$；同段平均20N，峰40N来自题给波形。\n检查：三角面积与20×0.20等面积矩形均为4Ns；平均值不等于峰值。"
+            }
+          ],
+          "transfer": "图像面积先由坐标和方程解释，再按正负和分段算；力的名称决定能否直接等于动量变化。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0041/trainItems",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0041-practice",
+              "knowledge_id": "PHY-MECH-0041",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/1/answer：该力的冲量$+4\\,\\mathrm{N\\,s}$；同段平均20N，峰40N来自题给波形。"
+            },
+            {
+              "question_id": "PHY-MECH-0041-check",
+              "knowledge_id": "PHY-MECH-0041",
+              "scope": "core-answer",
+              "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/examples/1/steps/5：本题已给三角形，所以峰值就是40N。若只知4Ns和0.20s，则20N矩形或40N三角形都可实现相同冲量，不能唯一推峰值。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 冲量与动量定理（分析与核对）",
+            "description": "【stage-analysis-2】三角形有向面积½×0.20×40=+4Ns。平均20N水平线位于40N峰的一半高度，等面积20×0.20=4Ns的矩形只是平均替代。\n【stage-conclusion-2】该力冲量+4Ns；本题给波形所以平均20N、峰40N。只给冲量和时间不能唯一确定峰值；若非合力还须合并其他冲量才能求Δp。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0041-practice",
+              "PHY-MECH-0041-check",
+              "PHY-BASE-0004-practice",
+              "PHY-BASE-0004-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m41-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-momentum-collisions-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0041-mother",
+          "knowledge_id": "PHY-MECH-0041",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 提示向上取正、带号速度相减及平均支持力须加回重力；未代入0.50kg、4/2m/s与0.10s求35N。\n/concepts/4/body：取向上为正，入射向下速度是负数，出射向上速度是正数。因而$\\Delta p=m(v_f-v_i)$向上。接触阶段有$(\\bar N-mg)\\Delta t=\\Delta p$，求地面平均支持力时须把$mg$加回。\n[core-answer] 易错提示已明确平均支持力35N，并区别于平均合力30N；本母题所求平均支持力已完整曝光，概念区仅符号推导的partial记录不因此被单独升级。\n/pitfalls/1：平均合力30N与平均支持力35N不同；重力在接触阶段仍有冲量。\n[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：地面平均支持力$35\\,\\mathrm N$、向上；平均合力30N，支持力冲量3.50Ns。",
+          "snapshot": {
+            "id": "PHY-MECH-0041-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0041",
+            "type": "open",
+            "prompt": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+            "context": "",
+            "answer": "向上为正，$\\Delta p=0.50[2-(-4)]=3\\,\\mathrm{N\\,s}$。接触阶段$(\\bar N-mg)\\Delta t=3$，故$\\bar N=3/0.10+5=35\\,\\mathrm{N}$。$30\\,\\mathrm{N}$只是平均合力，不是支持力。"
+          }
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0041-mother",
+          "knowledge_id": "PHY-MECH-0041",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 提示向上取正、带号速度相减及平均支持力须加回重力；未代入0.50kg、4/2m/s与0.10s求35N。\n/concepts/4/body：取向上为正，入射向下速度是负数，出射向上速度是正数。因而$\\Delta p=m(v_f-v_i)$向上。接触阶段有$(\\bar N-mg)\\Delta t=\\Delta p$，求地面平均支持力时须把$mg$加回。\n[core-answer] 易错提示已明确平均支持力35N，并区别于平均合力30N；本母题所求平均支持力已完整曝光，概念区仅符号推导的partial记录不因此被单独升级。\n/pitfalls/1：平均合力30N与平均支持力35N不同；重力在接触阶段仍有冲量。",
+          "snapshot": {
+            "id": "PHY-MECH-0041-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0041",
+            "type": "open",
+            "prompt": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+            "context": "",
+            "answer": "向上为正，$\\Delta p=0.50[2-(-4)]=3\\,\\mathrm{N\\,s}$。接触阶段$(\\bar N-mg)\\Delta t=3$，故$\\bar N=3/0.10+5=35\\,\\mathrm{N}$。$30\\,\\mathrm{N}$只是平均合力，不是支持力。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "author_provenance": {
+        "head": "b0f019685ad169fae82fbacdb3498651f392515b",
+        "batch": "physics-momentum-collisions-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      }
+    },
+    "PHY-MECH-0042": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0042",
+      "title": "守恒先画系统边界：方向与时间也要一起选",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-momentum-collisions-five-20261006-v1",
+      "hook": "系统总动量不变的条件是对应时间段内合外力冲量为零或可忽略；某方向外力冲量为零时，可仅在该方向使用动量守恒。",
+      "reading_goal": "固定包含全部所选物体的系统，明确同一惯性参考系、关心方向和过程起止状态，再检验对应外冲量。",
+      "prerequisites": [
+        "PHY-MECH-0041",
+        "PHY-BASE-0005"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/lesson.json",
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "openstax-impulse",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+          "locator": "§9.2 Eq9.2–9.6、Figure9.8",
+          "supports": [
+            "$\\vec I=\\int\\vec F\\,dt$、平均力及力—时间有向面积；本题未知波形不能确定峰值"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-system",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+          "locator": "§9.3 Eq9.10–9.17 / Requirements for Momentum Conservation / The Meaning of System",
+          "supports": [
+            "定质量完整系统、内力成对抵消及零合外力的充分条件；端点零外冲量与短时近似由动量定理另行说明"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-collision",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions",
+          "locator": "§9.4 Explosions / Inelastic / Elastic / 两球末速公式与Check Your Understanding9.7（网页105–116）",
+          "supports": [
+            "孤立系统的爆炸、非弹性和弹性过程及能量账；一维弹性前后两种守恒和碰后解筛选"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "边界决定内力外力",
+          "body": "同时选两个碰撞物体时，它们彼此的接触力是内力；只选被撞物体时，另一物体的接触力就是外力并产生明显冲量。后一对象的动量通常不守恒。系统定义不能在方程中途换成其中一部分。"
+        },
+        {
+          "title": "从动量定理得到端点条件",
+          "body": "完整定质量系统有$\\vec P_f-\\vec P_i=\\vec I_{\\text{外}}$。对选定区间若净外冲量为零，初末总动量相等；若只在区间内正负冲量抵消，总量中途仍可变。不要把端点相等误说为每一时刻都不变。"
+        },
+        {
+          "title": "全程守恒与短时近似",
+          "body": "若关心方向的合外力每时刻为零，则该方向总动量全程不变。短碰撞也可在外冲量相对特征动量变化很小时近似守恒，但要指出忽略什么以及量级依据；分母不能取本来近零的系统总变化量。"
+        },
+        {
+          "title": "一个方向可单独守恒",
+          "body": "无水平外力给$I_{\\text{外},x}=0$，于是$P_{x,f}=P_{x,i}$。竖直受重力并不能推出竖直合冲量也为零；须检查支持力等是否抵消。若无竖直抵消，$\\Delta P_y=-Mg\\Delta t$，通常不能用竖直动量守恒。"
+        },
+        {
+          "title": "作用反作用不是单物体平衡力",
+          "body": "相互接触的两力作用于不同物体，不能在某一个物体的受力图中相消。只有对包含双方的总方程，内部冲量才成对抵消；而外部重力、摩擦等仍要独立判断。内力很大不是无条件守恒的证明。"
+        },
+        {
+          "title": "粘连还需要运动约束",
+          "body": "一维系统守恒式$m_1u_1+m_2u_2=m_1v_1+m_2v_2$本身有两个末速度未知量。粘连给$v_1=v_2=v$，才得$v=P/(m_1+m_2)$。它不是任意碰撞的结论，也不意味着初末动能相等。"
+        },
+        {
+          "title": "零总动量与能量仍须分开",
+          "body": "等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+        },
+        {
+          "title": "从原始状态到结果的顺序",
+          "body": "先写对象和边界，再给初末时刻、参考系与正轴，然后验外冲量，最后写动量和粘连等附加信息。若过程包含碰撞后上升，要另为后续过程验能量条件，不能把两段合并为一次机械能守恒。"
+        }
+      ],
+      "scope": [
+        "固定包含全部所选物体的系统，明确同一惯性参考系、关心方向和过程起止状态，再检验对应外冲量。",
+        "零合外力是全程守恒的充分条件；仅整个区间净外冲量零只保证两端总动量相同。动量条件不替代能量条件。"
+      ],
+      "recap": [
+        "系统、方向、区间、参考系四项写清后再使用守恒。",
+        "x方向零外冲量不自动给出y方向守恒；近似需要相对量级。",
+        "内力改变各部分状态但不改完整系统总量；能量账单独核。"
+      ],
+      "pitfalls": [
+        "单独选被撞物体时，接触力是外力，通常不满足动量守恒。",
+        "动量守恒并不保证粘连过程动能守恒；先求共速再另记能量。",
+        "净外冲量仅在两端相抵，不等于过程中每时刻合外力都为零。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0042-practice",
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0044-practice",
+        "PHY-MECH-0044-check",
+        "PHY-BASE-0005-practice"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0042-check",
+          "PHY-MECH-0042-practice",
+          "PHY-MECH-0044-check",
+          "PHY-MECH-0034-practice"
+        ],
+        [
+          "PHY-MECH-0042-practice",
+          "PHY-MECH-0042-check",
+          "PHY-BASE-0005-practice"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0042-practice",
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0044-practice",
+        "PHY-MECH-0044-check",
+        "PHY-BASE-0005-practice",
+        "PHY-MECH-0034-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+        },
+        {
+          "question_id": "PHY-MECH-0044-practice",
+          "knowledge_id": "PHY-MECH-0044",
+          "scope": "core-answer",
+          "detail": "[core-answer] 关于共速的计算方法只部分提示；等质量等速反向粘连共速零的明确反例给出核心答案。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+        },
+        {
+          "question_id": "PHY-MECH-0044-check",
+          "knowledge_id": "PHY-MECH-0044",
+          "scope": "core-answer",
+          "detail": "[core-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/concepts/7/body：先写对象和边界，再给初末时刻、参考系与正轴，然后验外冲量，最后写动量和粘连等附加信息。若过程包含碰撞后上升，要另为后续过程验能量条件，不能把两段合并为一次机械能守恒。\n[partial-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/pitfalls/1：动量守恒并不保证粘连过程动能守恒；先求共速再另记能量。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-practice",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/concepts/1/body：完整定质量系统有$\\vec P_f-\\vec P_i=\\vec I_{\\text{外}}$。对选定区间若净外冲量为零，初末总动量相等；若只在区间内正负冲量抵消，总量中途仍可变。不要把端点相等误说为每一时刻都不变。\n[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/scope/0：固定包含全部所选物体的系统，明确同一惯性参考系、关心方向和过程起止状态，再检验对应外冲量。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0044-check",
+            "knowledge_id": "PHY-MECH-0044",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/examples/0/steps/6：能量另算：初动能$\\tfrac12\\times1\\times6^2=18\\,\\mathrm J$，末$\\tfrac12\\times3\\times2^2=6\\,\\mathrm J$，减少12J转入内能、形变等。不能给粘连碰撞写初末动能相等。"
+          },
+          {
+            "question_id": "PHY-MECH-0034-practice",
+            "knowledge_id": "PHY-MECH-0034",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 动能初末差的运算方法提示，未给原1kg、2到6的合力总功16J。\n/examples/0/steps/6：能量另算：初动能$\\tfrac12\\times1\\times6^2=18\\,\\mathrm J$，末$\\tfrac12\\times3\\times2^2=6\\,\\mathrm J$，减少12J转入内能、形变等。不能给粘连碰撞写初末动能相等。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-BASE-0005-practice",
+            "knowledge_id": "PHY-BASE-0005",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/examples/1/steps/3：竖直方向重力是外力。若没有其他竖直外力抵消，其冲量$-Mg\\Delta t$会改变$P_y$；不能把水平方程直接复制给y。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+        },
+        {
+          "question_id": "PHY-MECH-0044-practice",
+          "knowledge_id": "PHY-MECH-0044",
+          "scope": "core-answer",
+          "detail": "[core-answer] 关于共速的计算方法只部分提示；等质量等速反向粘连共速零的明确反例给出核心答案。\n/concepts/6/body：等质量物体以等速率反向运动后粘连，初总动量$mu-mu=0$，共速$v=0$；初总动能$mu^2>0$转为内能、形变等。动量守恒而宏观动能不守恒，并不与总能量守恒冲突。"
+        },
+        {
+          "question_id": "PHY-MECH-0044-check",
+          "knowledge_id": "PHY-MECH-0044",
+          "scope": "core-answer",
+          "detail": "[core-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/concepts/7/body：先写对象和边界，再给初末时刻、参考系与正轴，然后验外冲量，最后写动量和粘连等附加信息。若过程包含碰撞后上升，要另为后续过程验能量条件，不能把两段合并为一次机械能守恒。\n[partial-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/pitfalls/1：动量守恒并不保证粘连过程动能守恒；先求共速再另记能量。\n[partial-answer] 碰撞能量条件与后续上升分段；只有碰撞动能损失为部分提示，明确两段需分开才给完整核心方法。\n/examples/0/steps/6：能量另算：初动能$\\tfrac12\\times1\\times6^2=18\\,\\mathrm J$，末$\\tfrac12\\times3\\times2^2=6\\,\\mathrm J$，减少12J转入内能、形变等。不能给粘连碰撞写初末动能相等。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-practice",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/concepts/1/body：完整定质量系统有$\\vec P_f-\\vec P_i=\\vec I_{\\text{外}}$。对选定区间若净外冲量为零，初末总动量相等；若只在区间内正负冲量抵消，总量中途仍可变。不要把端点相等误说为每一时刻都不变。\n[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/scope/0：固定包含全部所选物体的系统，明确同一惯性参考系、关心方向和过程起止状态，再检验对应外冲量。\n[partial-answer] 用外冲量判守恒的条件方法提示，未直接展示原水平恒力自静止问题的完整判断。\n/examples/1/steps/3：竖直方向重力是外力。若没有其他竖直外力抵消，其冲量$-Mg\\Delta t$会改变$P_y$；不能把水平方程直接复制给y。"
+        },
+        {
+          "question_id": "PHY-MECH-0034-practice",
+          "knowledge_id": "PHY-MECH-0034",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 动能初末差的运算方法提示，未给原1kg、2到6的合力总功16J。\n/examples/0/steps/6：能量另算：初动能$\\tfrac12\\times1\\times6^2=18\\,\\mathrm J$，末$\\tfrac12\\times3\\times2^2=6\\,\\mathrm J$，减少12J转入内能、形变等。不能给粘连碰撞写初末动能相等。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/0/body：同时选两个碰撞物体时，它们彼此的接触力是内力；只选被撞物体时，另一物体的接触力就是外力并产生明显冲量。后一对象的动量通常不守恒。系统定义不能在方程中途换成其中一部分。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/pitfalls/0：单独选被撞物体时，接触力是外力，通常不满足动量守恒。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/3/body：无水平外力给$I_{\\text{外},x}=0$，于是$P_{x,f}=P_{x,i}$。竖直受重力并不能推出竖直合冲量也为零；须检查支持力等是否抵消。若无竖直抵消，$\\Delta P_y=-Mg\\Delta t$，通常不能用竖直动量守恒。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/1：x方向零外冲量不自动给出y方向守恒；近似需要相对量级。"
+        }
+      ],
+      "diagram_same_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "core-answer",
+            "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/7：结论需带边界：两物体系统的水平总动量守恒、共速向右2m/s；把被撞物单独拿出来会保留外部接触冲量，不可仍套总系统守恒。"
+          },
+          {
+            "question_id": "PHY-MECH-0042-practice",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/0/steps/1：水平面光滑，重力与支持力均竖直；系统没有水平外力冲量。两物体间接触力为内力，故总水平动量守恒。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0042-practice",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "core-answer",
+            "detail": "[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/answer：水平方向可以使用总动量守恒；竖直方向通常不能，除非其他外力抵消或极短过程有充分量级理由忽略其冲量。\n[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/steps/7：结果按方向回答：水平方向可以；竖直方向须补外冲量判断。本题没有数量数据，不补造竖直速度、接触时间或支持力。"
+          },
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "core-answer",
+            "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/1/steps/6：分物体与总系统区别仍在：即使水平总量不变，内部接触力可改变各物体水平动量，不把结论分发给每一个物体。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/0/body：同时选两个碰撞物体时，它们彼此的接触力是内力；只选被撞物体时，另一物体的接触力就是外力并产生明显冲量。后一对象的动量通常不守恒。系统定义不能在方程中途换成其中一部分。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/pitfalls/0：单独选被撞物体时，接触力是外力，通常不满足动量守恒。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/7：结论需带边界：两物体系统的水平总动量守恒、共速向右2m/s；把被撞物单独拿出来会保留外部接触冲量，不可仍套总系统守恒。\n[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/1/steps/6：分物体与总系统区别仍在：即使水平总量不变，内部接触力可改变各物体水平动量，不把结论分发给每一个物体。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-practice",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/3/body：无水平外力给$I_{\\text{外},x}=0$，于是$P_{x,f}=P_{x,i}$。竖直受重力并不能推出竖直合冲量也为零；须检查支持力等是否抵消。若无竖直抵消，$\\Delta P_y=-Mg\\Delta t$，通常不能用竖直动量守恒。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/1：x方向零外冲量不自动给出y方向守恒；近似需要相对量级。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/0/steps/1：水平面光滑，重力与支持力均竖直；系统没有水平外力冲量。两物体间接触力为内力，故总水平动量守恒。\n[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/answer：水平方向可以使用总动量守恒；竖直方向通常不能，除非其他外力抵消或极短过程有充分量级理由忽略其冲量。\n[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/steps/7：结果按方向回答：水平方向可以；竖直方向须补外冲量判断。本题没有数量数据，不补造竖直速度、接触时间或支持力。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 动量守恒的系统、方向与时间尺度",
+          "problem": "【原创母题】$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+          "question_preview": "【原创母题】$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+          "answer": "系统选两物体，水平外力冲量为零。取原运动方向为正，$1\\times6+2\\times0=(1+2)v$，得$v=2\\,\\mathrm{m/s}$。重力与支持力虽存在，但不贡献水平冲量；不能据此断言碰撞机械能守恒。",
+          "steps": [
+            {
+              "title": "选系统与初末状态",
+              "body": "适用条件：按光滑水平面理想模型，两物体质量恒定，碰撞后粘连；只计算碰撞区间水平方向，不假定动能守恒。\n系统选1kg和2kg两物体；初态在接触前，末态在粘连后。取1kg原运动方向为正，在地面同一惯性参考系中读速度。"
+            },
+            {
+              "title": "检验水平外冲量",
+              "body": "水平面光滑，重力与支持力均竖直；系统没有水平外力冲量。两物体间接触力为内力，故总水平动量守恒。"
+            },
+            {
+              "title": "算初总动量",
+              "body": "初动量$P_i=1\\times6+2\\times0=+6\\,\\mathrm{kg\\,m/s}$。静止靶的动量为零，但末态它的质量不能漏掉。"
+            },
+            {
+              "title": "用粘连写末总量",
+              "body": "粘连后两物体共速$v$，末动量$P_f=(1+2)v=3v$。共速条件来自“粘在一起”，不是仅凭守恒自动推出。"
+            },
+            {
+              "title": "求共同速度",
+              "body": "令$6=3v$，得$v=+2\\,\\mathrm{m/s}$，沿入射方向；这一式使用合质量3kg。"
+            },
+            {
+              "title": "分物体核对变化",
+              "body": "分物体核对：1kg动量从6变2，变化−4；2kg从0变4，变化+4。变化等大反向，系统和为零，但两物体各自动量都改变。"
+            },
+            {
+              "title": "单独核算能量",
+              "body": "能量另算：初动能$\\tfrac12\\times1\\times6^2=18\\,\\mathrm J$，末$\\tfrac12\\times3\\times2^2=6\\,\\mathrm J$，减少12J转入内能、形变等。不能给粘连碰撞写初末动能相等。"
+            },
+            {
+              "title": "带系统边界回答",
+              "body": "结论需带边界：两物体系统的水平总动量守恒、共速向右2m/s；把被撞物单独拿出来会保留外部接触冲量，不可仍套总系统守恒。\n讲解结论：共同速度$+2\\,\\mathrm{m/s}$，沿原运动方向；系统总动量6kg m/s保持，动能18→6J。\n检查：6=3×2；单体变化−4/+4相抵；动能减少12J与粘连类型一致。"
+            }
+          ],
+          "transfer": "更换系统或过程时重新列外冲量；不要从两个物体总量不变推各物体状态不变。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0042/examples/0",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0042-mother",
+              "knowledge_id": "PHY-MECH-0042",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：共同速度$+2\\,\\mathrm{m/s}$，沿原运动方向；系统总动量6kg m/s保持，动能18→6J。",
+              "snapshot": {
+                "id": "PHY-MECH-0042-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0042",
+                "type": "open",
+                "prompt": "【原创母题】$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+                "context": "",
+                "answer": "系统选两物体，水平外力冲量为零。取原运动方向为正，$1\\times6+2\\times0=(1+2)v$，得$v=2\\,\\mathrm{m/s}$。重力与支持力虽存在，但不贡献水平冲量；不能据此断言碰撞机械能守恒。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0042-check",
+              "knowledge_id": "PHY-MECH-0042",
+              "scope": "core-answer",
+              "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/7：结论需带边界：两物体系统的水平总动量守恒、共速向右2m/s；把被撞物单独拿出来会保留外部接触冲量，不可仍套总系统守恒。"
+            },
+            {
+              "question_id": "PHY-MECH-0042-practice",
+              "knowledge_id": "PHY-MECH-0042",
+              "scope": "partial-answer",
+              "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/0/steps/1：水平面光滑，重力与支持力均竖直；系统没有水平外力冲量。两物体间接触力为内力，故总水平动量守恒。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 动量守恒的系统、方向与时间尺度（分析与核对）",
+            "description": "【stage-analysis-1】两物体之间的等大反向接触力属于内力；竖直重力和支持力不贡献水平冲量。水平外冲量0，动量式6=(1+2)v；不能将内力在单物体上相消。\n【stage-conclusion-1】粘连两块共同向右2m/s，与题设6m/s速度箭头同尺3:1。合质量3kg，初末总动量均+6kg·m/s，两条同尺等长动量箭头向右；动能18→6J、12J转为内能形变等。各物体动量分别改变，系统总量保持。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0042-check",
+              "PHY-MECH-0042-practice",
+              "PHY-MECH-0044-check",
+              "PHY-MECH-0034-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m42-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 动量守恒的系统、方向与时间尺度",
+          "problem": "【原创训练题】两个物体系统竖直受重力但无水平外力，哪一方向可以使用动量守恒？",
+          "question_preview": "【原创训练题】两个物体系统竖直受重力但无水平外力，哪一方向可以使用动量守恒？",
+          "answer": "【答案与解析；作答后显示】水平方向可以；竖直方向通常不可以，除非在极短过程有充分理由忽略外力冲量。",
+          "steps": [
+            {
+              "title": "独立读取方向条件",
+              "body": "适用条件：完整两物体系统恒定质量，无水平外力；竖直重力是否被其他外力抵消需要另验，题目没有保证竖直合冲量为零。\n训练仅给“竖直受重力、无水平外力”的方向信息。不继承母题1kg、2kg或光滑水平支承，先画整个系统边界和x/y轴。"
+            },
+            {
+              "title": "检验水平外冲量",
+              "body": "水平方向外力分量为零，所以整个区间$I_{\\text{外},x}=0$。内部相互作用对总水平冲量成对抵消。"
+            },
+            {
+              "title": "写水平总量关系",
+              "body": "用分量动量定理$P_{x,f}-P_{x,i}=I_{\\text{外},x}=0$，可写水平总动量守恒；无需知道具体初速度才能判断这个条件。"
+            },
+            {
+              "title": "检查竖直外冲量",
+              "body": "竖直方向重力是外力。若没有其他竖直外力抵消，其冲量$-Mg\\Delta t$会改变$P_y$；不能把水平方程直接复制给y。"
+            },
+            {
+              "title": "条件改变时另判",
+              "body": "因此竖直方向通常不能用守恒。若题另说明支持力等恰使竖直合外力为零，也可能竖直守恒，但这不是现有题设保证。"
+            },
+            {
+              "title": "短时近似的量级",
+              "body": "极短过程的近似是另一分支：须比较竖直外冲量与相关特征动量变化，充分小才可忽略，不能只看“碰撞”字样。"
+            },
+            {
+              "title": "区分单体与系统",
+              "body": "分物体与总系统区别仍在：即使水平总量不变，内部接触力可改变各物体水平动量，不把结论分发给每一个物体。"
+            },
+            {
+              "title": "按方向回答并检查",
+              "body": "结果按方向回答：水平方向可以；竖直方向须补外冲量判断。本题没有数量数据，不补造竖直速度、接触时间或支持力。\n讲解结论：水平方向可以使用总动量守恒；竖直方向通常不能，除非其他外力抵消或极短过程有充分量级理由忽略其冲量。\n检查：按x/y分别检查外冲量；未把“受重力”等同于“合竖直力必然等于重力”。"
+            }
+          ],
+          "transfer": "遇到“某方向无外力”只写该方向总量关系；全向守恒需要每个分量都有依据。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0042/trainItems",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0042-practice",
+              "knowledge_id": "PHY-MECH-0042",
+              "scope": "core-answer",
+              "detail": "[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/answer：水平方向可以使用总动量守恒；竖直方向通常不能，除非其他外力抵消或极短过程有充分量级理由忽略其冲量。\n[core-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/examples/1/steps/7：结果按方向回答：水平方向可以；竖直方向须补外冲量判断。本题没有数量数据，不补造竖直速度、接触时间或支持力。"
+            },
+            {
+              "question_id": "PHY-MECH-0042-check",
+              "knowledge_id": "PHY-MECH-0042",
+              "scope": "core-answer",
+              "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/1/steps/6：分物体与总系统区别仍在：即使水平总量不变，内部接触力可改变各物体水平动量，不把结论分发给每一个物体。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 动量守恒的系统、方向与时间尺度（分析与核对）",
+            "description": "【stage-analysis-2】x方向I外,x=0，所以P末,x=P初,x。y方向先查其他外力是否抵消重力；若没有，ΔP_y=−MgΔt。短时近似须比较量级，不无条件推广。\n【stage-conclusion-2】水平方向可以总动量守恒；竖直方向通常不可以，外力抵消或充分短时忽略条件另判。系统总量不变不代表各物体动量不变。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0042-practice",
+              "PHY-MECH-0042-check",
+              "PHY-BASE-0005-practice"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m42-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-momentum-collisions-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0042-mother",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：共同速度$+2\\,\\mathrm{m/s}$，沿原运动方向；系统总动量6kg m/s保持，动能18→6J。",
+          "snapshot": {
+            "id": "PHY-MECH-0042-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0042",
+            "type": "open",
+            "prompt": "【原创母题】$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+            "context": "",
+            "answer": "系统选两物体，水平外力冲量为零。取原运动方向为正，$1\\times6+2\\times0=(1+2)v$，得$v=2\\,\\mathrm{m/s}$。重力与支持力虽存在，但不贡献水平冲量；不能据此断言碰撞机械能守恒。"
+          }
+        }
+      ],
+      "concept_reference_examples": [],
+      "diagram_reference_examples": [],
+      "author_provenance": {
+        "head": "b0f019685ad169fae82fbacdb3498651f392515b",
+        "batch": "physics-momentum-collisions-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      }
+    },
+    "PHY-MECH-0043": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0043",
+      "title": "弹性正碰：两种守恒与真正分离的解",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-momentum-collisions-five-20261006-v1",
+      "hook": "理想弹性碰撞在外力冲量可忽略时，同时满足系统动量守恒和碰撞前后总动能守恒。两式联立才能确定一维碰后速度。",
+      "reading_goal": "一维正碰、定质量、对应方向外冲量可忽略；完全弹性使碰前与分离后总动能相等。",
+      "prerequisites": [
+        "PHY-MECH-0042",
+        "PHY-MECH-0034"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/lesson.json",
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "openstax-system",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+          "locator": "§9.3 Eq9.10–9.17 / Requirements for Momentum Conservation / The Meaning of System",
+          "supports": [
+            "定质量完整系统、内力成对抵消及零合外力的充分条件；端点零外冲量与短时近似由动量定理另行说明"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-collision",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions",
+          "locator": "§9.4 Explosions / Inelastic / Elastic / 两球末速公式与Check Your Understanding9.7（网页105–116）",
+          "supports": [
+            "孤立系统的爆炸、非弹性和弹性过程及能量账；一维弹性前后两种守恒和碰后解筛选"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "弹性有两个独立条件",
+          "body": "动量守恒来自外冲量条件；完全弹性碰前后总动能相等来自无永久耗散。只说“发生碰撞”不足以加第二式。质量和速度带原身份标签，在同一惯性系中写两式，才能求两个未知末速度。"
+        },
+        {
+          "title": "正碰的一维标量是带号分量",
+          "body": "把初第一球在后、第二球在前且$u_1>u_2$的接近方向选为正轴。速度仍可为负；轻球反弹是允许的物理解。动能用速度平方，方向必须由动量式和运动次序保留。"
+        },
+        {
+          "title": "推出相对速度关系",
+          "body": "由动量式得$m_1(u_1-v_1)=m_2(v_2-u_2)$；把动能差分解成平方差，并除去确实发生碰撞的非零交换量，得$u_1+v_1=u_2+v_2$，即$v_2-v_1=u_1-u_2$。这是接近速率等于分离速率的条件。"
+        },
+        {
+          "title": "排除未发生碰撞的平凡解",
+          "body": "两种守恒的二次方程可能也保留$v_1=u_1,v_2=u_2$。若此前正在接近，此解仍在接近，不能作为碰撞后分离状态。实际末态须$v_2-v_1>0$，并与初相对速度反向，不能只查代数等式。"
+        },
+        {
+          "title": "等质量交换的是带号速度",
+          "body": "当$m_1=m_2$，动量给$v_1+v_2=u_1+u_2$，相对式给$v_2-v_1=u_1-u_2$，两式解得$v_1=u_2$、$v_2=u_1$。是各球的速度交换，不是把速度大小都取正；结论限一维完全弹性。"
+        },
+        {
+          "title": "最大压缩不等于分离",
+          "body": "碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。"
+        },
+        {
+          "title": "同速度不是同加速度",
+          "body": "最大压缩时虽$v_1=v_2$，非零接触弹力方向相反，分别产生不同加速度；两球随后相对速度反向。所以不能从瞬时共速推出它们一直共速或加速度相等；永久粘连是另一个模型。"
+        },
+        {
+          "title": "总量与各部分的检查",
+          "body": "完全弹性只保证系统碰前后总动能相等，各球动能一般重新分配。最后逐球标方向，再核总动量、总动能及分离条件。若质量很悬殊，轻球可反弹；负答案不是应该舍掉的数学错误。"
+        }
+      ],
+      "scope": [
+        "一维正碰、定质量、对应方向外冲量可忽略；完全弹性使碰前与分离后总动能相等。",
+        "用动量与动能两式联立，并按初接近/末分离筛选；最大压缩只是中间状态，不能把碰前动能直接等同其中瞬时动能。"
+      ],
+      "recap": [
+        "先核外冲量和完全弹性，再用两式联立。",
+        "相对接近速率等于分离速率，末状态必须真分离。",
+        "等质量交换带号速度；中间压缩态与最终分离态分开。"
+      ],
+      "pitfalls": [
+        "完全弹性是额外模型，不由“碰撞”或“等质量”自动保证。",
+        "最大压缩时动能可暂存弹性势能；瞬时共速不等于共同静止或共加速度。",
+        "原身份不变、速度可为负；保留真正分离的根，排除仍在接近的平凡解。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0043-check",
+        "PHY-MECH-0046-check",
+        "PHY-MECH-0046-practice",
+        "PHY-MECH-0043-practice",
+        "PHY-BASE-0005-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0043-check",
+          "PHY-MECH-0046-check",
+          "PHY-MECH-0046-practice",
+          "PHY-MECH-0042-check",
+          "PHY-BASE-0005-check"
+        ],
+        [
+          "PHY-MECH-0043-practice",
+          "PHY-MECH-0043-check",
+          "PHY-MECH-0046-practice",
+          "PHY-MECH-0044-practice",
+          "PHY-MECH-0046-check"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0043-check",
+        "PHY-MECH-0046-check",
+        "PHY-MECH-0046-practice",
+        "PHY-MECH-0043-practice",
+        "PHY-BASE-0005-check",
+        "PHY-MECH-0042-check",
+        "PHY-MECH-0044-practice"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0046-check",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/concepts/6/body：最大压缩时虽$v_1=v_2$，非零接触弹力方向相反，分别产生不同加速度；两球随后相对速度反向。所以不能从瞬时共速推出它们一直共速或加速度相等；永久粘连是另一个模型。\n[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/pitfalls/1：最大压缩时动能可暂存弹性势能；瞬时共速不等于共同静止或共加速度。"
+        },
+        {
+          "question_id": "PHY-MECH-0046-practice",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-check",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0046-check",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "core-answer",
+            "detail": "[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+          },
+          {
+            "question_id": "PHY-MECH-0046-practice",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+          },
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "core-answer",
+            "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/5：核总动量：$m(-2)+2m(4)=6m$；核动能的共同系数：$(-2)^2+2\\times4^2=36=6^2$，与初态相等，所有速度单位均m/s。"
+          },
+          {
+            "question_id": "PHY-BASE-0005-check",
+            "knowledge_id": "PHY-BASE-0005",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0046-practice",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+          },
+          {
+            "question_id": "PHY-MECH-0044-practice",
+            "knowledge_id": "PHY-MECH-0044",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 关于共速的计算方法只部分提示；等质量等速反向粘连共速零的明确反例给出核心答案。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+          },
+          {
+            "question_id": "PHY-MECH-0046-check",
+            "knowledge_id": "PHY-MECH-0046",
+            "scope": "core-answer",
+            "detail": "[core-answer] 本训练解答图 stage-conclusion-2 明写“相对静止不是对地静止，更不等于加速度相同。”，提供该检测题的核心反例；只有这张解答图随本例推导展示后才记此接触。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0046-check",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "core-answer",
+          "detail": "[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/concepts/6/body：最大压缩时虽$v_1=v_2$，非零接触弹力方向相反，分别产生不同加速度；两球随后相对速度反向。所以不能从瞬时共速推出它们一直共速或加速度相等；永久粘连是另一个模型。\n[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/pitfalls/1：最大压缩时动能可暂存弹性势能；瞬时共速不等于共同静止或共加速度。\n[core-answer] 瞬时共速不保证同加速度；压缩弹力方向相反时加速度不同的结论是核心接触。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。\n[core-answer] 本训练解答图 stage-conclusion-2 明写“相对静止不是对地静止，更不等于加速度相同。”，提供该检测题的核心反例；只有这张解答图随本例推导展示后才记此接触。"
+        },
+        {
+          "question_id": "PHY-MECH-0046-practice",
+          "knowledge_id": "PHY-MECH-0046",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。\n[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。\n[partial-answer] 相对速度/压缩中间态给方法提示，没有给初同速且弹簧原长无形变的完整原训练答案。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-check",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。\n[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "core-answer",
+          "detail": "[core-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/0/steps/5：核总动量：$m(-2)+2m(4)=6m$；核动能的共同系数：$(-2)^2+2\\times4^2=36=6^2$，与初态相等，所有速度单位均m/s。"
+        },
+        {
+          "question_id": "PHY-MECH-0044-practice",
+          "knowledge_id": "PHY-MECH-0044",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 关于共速的计算方法只部分提示；等质量等速反向粘连共速零的明确反例给出核心答案。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0043-check",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。\n[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/pitfalls/1：最大压缩时动能可暂存弹性势能；瞬时共速不等于共同静止或共加速度。"
+        },
+        {
+          "question_id": "PHY-MECH-0043-practice",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/concepts/4/body：当$m_1=m_2$，动量给$v_1+v_2=u_1+u_2$，相对式给$v_2-v_1=u_1-u_2$，两式解得$v_1=u_2$、$v_2=u_1$。是各球的速度交换，不是把速度大小都取正；结论限一维完全弹性。\n[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/recap/2：等质量交换带号速度；中间压缩态与最终分离态分开。"
+        }
+      ],
+      "diagram_same_question_exposures": [],
+      "example_same_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0043-check",
+            "knowledge_id": "PHY-MECH-0043",
+            "scope": "core-answer",
+            "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0043-practice",
+            "knowledge_id": "PHY-MECH-0043",
+            "scope": "core-answer",
+            "detail": "[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/examples/1/answer：原第一球$-1\\,\\mathrm{m/s}$，第二球$+3\\,\\mathrm{m/s}$，带符号速度交换。"
+          },
+          {
+            "question_id": "PHY-MECH-0043-check",
+            "knowledge_id": "PHY-MECH-0043",
+            "scope": "core-answer",
+            "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0043-check",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/concepts/5/body：碰撞中最大压缩时两物体相对速度为零，可仍一起对地运动；此时部分动能暂时转为接触弹性势能。总机械能可守恒，但总动能一般不等于碰前值；分离后弹性势能回到初值才恢复原总动能。\n[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/pitfalls/1：最大压缩时动能可暂存弹性势能；瞬时共速不等于共同静止或共加速度。\n[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。\n[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+        },
+        {
+          "question_id": "PHY-MECH-0043-practice",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/concepts/4/body：当$m_1=m_2$，动量给$v_1+v_2=u_1+u_2$，相对式给$v_2-v_1=u_1-u_2$，两式解得$v_1=u_2$、$v_2=u_1$。是各球的速度交换，不是把速度大小都取正；结论限一维完全弹性。\n[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/recap/2：等质量交换带号速度；中间压缩态与最终分离态分开。\n[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/examples/1/answer：原第一球$-1\\,\\mathrm{m/s}$，第二球$+3\\,\\mathrm{m/s}$，带符号速度交换。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 一维弹性碰撞与速度交换",
+          "problem": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+          "question_preview": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+          "answer": "取入射方向为正，动量式$6=v_1+2v_2$，弹性条件$v_2-v_1=6$。解得$v_1=-2\\,\\mathrm{m/s}$、$v_2=4\\,\\mathrm{m/s}$。轻球反弹，后方球速度小于前方球，满足碰后分离。",
+          "steps": [
+            {
+              "title": "保留身份与带号速度",
+              "body": "适用条件：两球一维正碰且完全弹性，碰撞阶段外冲量可忽略；速度相对同一地面惯性系，m>0。\n第一球质量$m$，在后以$u_1=+6\\,\\mathrm{m/s}$接近前方静止第二球$2m$，$u_2=0$。取入射方向为正，不把负末速度先排除。"
+            },
+            {
+              "title": "列系统动量守恒",
+              "body": "总动量守恒：$m\\times6+2m\\times0=mv_1+2mv_2$，约去正质量$m$得$6=v_1+2v_2$。"
+            },
+            {
+              "title": "列完全弹性条件",
+              "body": "完全弹性给$\\tfrac12m6^2=\\tfrac12mv_1^2+\\tfrac12(2m)v_2^2$。对真实碰撞可等价使用相对分离式$v_2-v_1=6-0=6$。"
+            },
+            {
+              "title": "先求第二球速度",
+              "body": "由相对式$v_1=v_2-6$，代动量式$6=(v_2-6)+2v_2$，得$3v_2=12$，故$v_2=+4\\,\\mathrm{m/s}$。"
+            },
+            {
+              "title": "回代第一球速度",
+              "body": "回代$v_1=4-6=-2\\,\\mathrm{m/s}$。轻球向左反弹，重球向右；质量比不同，因此不能套等质量速度交换。"
+            },
+            {
+              "title": "核对两种守恒",
+              "body": "核总动量：$m(-2)+2m(4)=6m$；核动能的共同系数：$(-2)^2+2\\times4^2=36=6^2$，与初态相等，所有速度单位均m/s。"
+            },
+            {
+              "title": "排除平凡解并查分离",
+              "body": "核分离：$v_2-v_1=4-(-2)=6>0$，前方球远离后方球。二次式的$v_1=6,v_2=0$虽满足两种守恒，却仍在接近，不能作为碰后解。"
+            },
+            {
+              "title": "另看压缩中间态",
+              "body": "中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。\n讲解结论：第一球$-2\\,\\mathrm{m/s}$向左，第二球$+4\\,\\mathrm{m/s}$向右；确实满足碰后分离。\n检查：动量−2+8=6；速度平方4+32=36；相对末速度+6为分离；中间压缩态不误作末态。"
+            }
+          ],
+          "transfer": "用守恒后还查真实接触次序与分离；负速度可是真实反弹，而非必须删掉的根。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0043/examples/0",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0043-mother",
+              "knowledge_id": "PHY-MECH-0043",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：第一球$-2\\,\\mathrm{m/s}$向左，第二球$+4\\,\\mathrm{m/s}$向右；确实满足碰后分离。",
+              "snapshot": {
+                "id": "PHY-MECH-0043-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0043",
+                "type": "open",
+                "prompt": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+                "context": "",
+                "answer": "取入射方向为正，动量式$6=v_1+2v_2$，弹性条件$v_2-v_1=6$。解得$v_1=-2\\,\\mathrm{m/s}$、$v_2=4\\,\\mathrm{m/s}$。轻球反弹，后方球速度小于前方球，满足碰后分离。"
+              }
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0043-check",
+              "knowledge_id": "PHY-MECH-0043",
+              "scope": "core-answer",
+              "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/0/steps/7：中间态另看：最大压缩时共速$6m/(3m)=2\\,\\mathrm{m/s}$，总动能只有初值的1/3，其余2/3暂存弹性势能。此时力非零、加速度相反；恢复分离后才得到上述−2与4。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 一维弹性碰撞与速度交换（分析与核对）",
+            "description": "【stage-analysis-1】两式6=v₁+2v₂、v₂−v₁=6。解v₁=−2m/s向左、v₂=+4m/s向右；速度箭头同尺1:2。仍接近的6、0初态解不是碰后分离解。下方接触中间态最大压缩，两球共速+2m/s，总动能E₀/3，其余2E₀/3暂存弹性势能。\n【stage-conclusion-1】两末速−2和+4，分离速率6。动量单位m·(1m/s)，初总+6与末两球−2、+8用同尺有向箭头，长度6:2:8，−2+8=+6；动能共同系数4+2×16=36。以初动能E₀为单位，末能量条严格1/9与8/9，和E₀。最大压缩是中间态，不是分离态。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0043-check",
+              "PHY-MECH-0046-check",
+              "PHY-MECH-0046-practice",
+              "PHY-MECH-0042-check",
+              "PHY-BASE-0005-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m43-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 一维弹性碰撞与速度交换",
+          "problem": "【原创训练题】等质量小球以$3\\,\\mathrm{m/s}$和$-1\\,\\mathrm{m/s}$相向弹性正碰，碰后速度是什么？",
+          "question_preview": "【原创训练题】等质量小球以$3\\,\\mathrm{m/s}$和$-1\\,\\mathrm{m/s}$相向弹性正碰，碰后速度是什么？",
+          "answer": "【答案与解析；作答后显示】交换速度，原第一球为$-1\\,\\mathrm{m/s}$，第二球为$3\\,\\mathrm{m/s}$。",
+          "steps": [
+            {
+              "title": "独立读取等质量训练",
+              "body": "适用条件：两球等质量、一维相向、完全弹性，外冲量可忽略；第一球在左第二球在右，向右为正。\n独立读训练：两球质量相同记$m$，$u_1=+3$、$u_2=-1\\,\\mathrm{m/s}$，初相对接近速率$3-(-1)=4\\,\\mathrm{m/s}$。"
+            },
+            {
+              "title": "列带号动量关系",
+              "body": "动量式约质量得$v_1+v_2=3+(-1)=2\\,\\mathrm{m/s}$；总量是带符号和，不能把−1改为+1。"
+            },
+            {
+              "title": "列相对分离关系",
+              "body": "一维完全弹性相对式$v_2-v_1=4\\,\\mathrm{m/s}$。两式分别约束总运动和相对运动，缺一条通常不够求两未知量。"
+            },
+            {
+              "title": "联立求两末速度",
+              "body": "两式相加$2v_2=6$，得$v_2=+3\\,\\mathrm{m/s}$；再代回$v_1=2-3=-1\\,\\mathrm{m/s}$。"
+            },
+            {
+              "title": "保留原身份",
+              "body": "保留身份：原第一球得到原第二球的−1速度，原第二球得到原第一球的+3速度。这才是等质量速度交换的含义。"
+            },
+            {
+              "title": "核对动量与动能",
+              "body": "核动量$-1+3=2$与初$3-1=2$；核动能共同系数$(-1)^2+3^2=10=3^2+(-1)^2$。两球总量不变而各自动能交换。"
+            },
+            {
+              "title": "检验真正分离",
+              "body": "核运动次序：第一球在左向左、第二球在右向右，相对分离速率$3-(-1)=4>0$。未碰撞的3、−1初态仍互相接近，不是末态。"
+            },
+            {
+              "title": "区分中间态并检查",
+              "body": "最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。\n讲解结论：原第一球$-1\\,\\mathrm{m/s}$，第二球$+3\\,\\mathrm{m/s}$，带符号速度交换。\n检查：动量和2、速度平方和10及分离速率4均与初态相符；共速1是中间态。"
+            }
+          ],
+          "transfer": "等质量交换先识别初末和模型；粘连、非一维或有耗散时不直接照搬。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0043/trainItems",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0043-practice",
+              "knowledge_id": "PHY-MECH-0043",
+              "scope": "core-answer",
+              "detail": "[core-answer] 等质量完全弹性一维带号速度交换已经给出核心对应关系；未改身份或把负号删除。\n/examples/1/answer：原第一球$-1\\,\\mathrm{m/s}$，第二球$+3\\,\\mathrm{m/s}$，带符号速度交换。"
+            },
+            {
+              "question_id": "PHY-MECH-0043-check",
+              "knowledge_id": "PHY-MECH-0043",
+              "scope": "core-answer",
+              "detail": "[core-answer] 最大压缩中间态的动能暂转弹性势能，不能按分离后的动能守恒直接处理。\n/examples/1/steps/7：最大压缩时共速$(3-1)/2=1\\,\\mathrm{m/s}$，并非两球对地静止。压缩态总动能仅初值的1/5，其余暂存弹性势能；不能用它代替最后交换速度。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 一维弹性碰撞与速度交换（分析与核对）",
+            "description": "【stage-analysis-2】动量和v₁+v₂=2、分离差v₂−v₁=4，得第一球向左−1m/s、第二球向右+3m/s；速度箭头同尺1:3，球身份不交换。\n【stage-conclusion-2】带号速度交换为−1、+3m/s，动量和2、平方和10，真正分离。另画接触中间态：最大压缩共速+1m/s，动能为初值1/5，其余暂存弹性势能；瞬时共速不代表对地静止或加速度相同。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0043-practice",
+              "PHY-MECH-0043-check",
+              "PHY-MECH-0046-practice",
+              "PHY-MECH-0044-practice",
+              "PHY-MECH-0046-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m43-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-momentum-collisions-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0043-mother",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 推导接近速率等于分离速率这一弹性碰撞关系；未代入m/2m与6m/s，未给−2和+4的完整数值结果。\n/concepts/2/body：由动量式得$m_1(u_1-v_1)=m_2(v_2-u_2)$；把动能差分解成平方差，并除去确实发生碰撞的非零交换量，得$u_1+v_1=u_2+v_2$，即$v_2-v_1=u_1-u_2$。这是接近速率等于分离速率的条件。\n[partial-answer] 只提示先查外冲量和完全弹性再联立两式；没有原题数值结果。\n/recap/0：先核外冲量和完全弹性，再用两式联立。\n[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：第一球$-2\\,\\mathrm{m/s}$向左，第二球$+4\\,\\mathrm{m/s}$向右；确实满足碰后分离。",
+          "snapshot": {
+            "id": "PHY-MECH-0043-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0043",
+            "type": "open",
+            "prompt": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+            "context": "",
+            "answer": "取入射方向为正，动量式$6=v_1+2v_2$，弹性条件$v_2-v_1=6$。解得$v_1=-2\\,\\mathrm{m/s}$、$v_2=4\\,\\mathrm{m/s}$。轻球反弹，后方球速度小于前方球，满足碰后分离。"
+          }
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0043-mother",
+          "knowledge_id": "PHY-MECH-0043",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 推导接近速率等于分离速率这一弹性碰撞关系；未代入m/2m与6m/s，未给−2和+4的完整数值结果。\n/concepts/2/body：由动量式得$m_1(u_1-v_1)=m_2(v_2-u_2)$；把动能差分解成平方差，并除去确实发生碰撞的非零交换量，得$u_1+v_1=u_2+v_2$，即$v_2-v_1=u_1-u_2$。这是接近速率等于分离速率的条件。\n[partial-answer] 只提示先查外冲量和完全弹性再联立两式；没有原题数值结果。\n/recap/0：先核外冲量和完全弹性，再用两式联立。",
+          "snapshot": {
+            "id": "PHY-MECH-0043-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0043",
+            "type": "open",
+            "prompt": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+            "context": "",
+            "answer": "取入射方向为正，动量式$6=v_1+2v_2$，弹性条件$v_2-v_1=6$。解得$v_1=-2\\,\\mathrm{m/s}$、$v_2=4\\,\\mathrm{m/s}$。轻球反弹，后方球速度小于前方球，满足碰后分离。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "author_provenance": {
+        "head": "b0f019685ad169fae82fbacdb3498651f392515b",
+        "batch": "physics-momentum-collisions-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      }
+    },
+    "PHY-MECH-0045": {
+      "subject": "physics",
+      "knowledge_id": "PHY-MECH-0045",
+      "title": "储能释放与反冲：动量账和能量账分开",
+      "source_examples_first": true,
+      "human_reviewed": false,
+      "source": "physics-momentum-collisions-five-20261006-v1",
+      "hook": "系统内部储能释放可增加宏观动能，但若外力冲量为零或可忽略，总动量仍守恒。反冲描述系统部分向一个方向运动时其他部分获得相反动量。",
+      "reading_goal": "经典低速、固定包含全部分离部分的系统、外冲量可忽略。静止二分时两块动量等大反向，能量按题给平动通道分配。",
+      "prerequisites": [
+        "PHY-MECH-0042",
+        "PHY-MECH-0039"
+      ],
+      "source_refs": [
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/lesson.json",
+        "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/diagram.svg"
+      ],
+      "sources": [
+        {
+          "id": "openstax-momentum",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+          "locator": "§9.1 Eq9.1及动量矢量与动能对照",
+          "supports": [
+            "$\\vec p=m\\vec v$的矢量定义与低速定质量使用边界"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-system",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+          "locator": "§9.3 Eq9.10–9.17 / Requirements for Momentum Conservation / The Meaning of System",
+          "supports": [
+            "定质量完整系统、内力成对抵消及零合外力的充分条件；端点零外冲量与短时近似由动量定理另行说明"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        },
+        {
+          "id": "openstax-collision",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions",
+          "locator": "§9.4 Explosions / Inelastic / Elastic / 两球末速公式与Check Your Understanding9.7（网页105–116）",
+          "supports": [
+            "孤立系统的爆炸、非弹性和弹性过程及能量账；一维弹性前后两种守恒和碰后解筛选"
+          ],
+          "limits": "只支持一般经典物理原理；原项目题目、数值和SVG由本题另算另画，不复制教材图或例题；不证明福建具体考试政策、真题身份、直接实验或学习效果。",
+          "read": true
+        }
+      ],
+      "concept_review": [
+        {
+          "title": "整体储能释放改变的是动能",
+          "body": "爆炸或储能释放使系统内部能量转成宏观动能，并不意味着总能量凭空增加。总动量由外冲量决定，内部力成对改变各部分动量而不改完整系统总量。不能沿用无储能释放普通碰撞的“动能不增加”限制。"
+        },
+        {
+          "title": "系统不能漏掉分离部分",
+          "body": "选所有碎块，或选人、船和抛出物一起，才能讨论其总动量。只选船或其中一个碎块，另一部分的作用成为外力；它的动量当然可以改变。离散分离的固定总质量系统与连续变质量物体不是同一个建模问题。"
+        },
+        {
+          "title": "零总动量是矢量抵消",
+          "body": "原物体静止且无外冲量时，两块满足$m_1\\vec v_1+m_2\\vec v_2=0$，动量大小相等、方向相反。速度大小则满足$m_1v_1=m_2v_2$，质量不同不会等速。这个零总量结论依赖所选参考系中的初静止。"
+        },
+        {
+          "title": "由等动量求能量分配",
+          "body": "两块动量大小同为$p$时，$K_1=p^2/(2m_1)$、$K_2=p^2/(2m_2)$，动能与质量成反比。若题给全部释放能量进入两块平动，则$K_1+K_2=E$；若另有转动、声等通道，则不能直接用同一个E作这两项之和。"
+        },
+        {
+          "title": "普通碰撞与释放过程分开",
+          "body": "普通无额外储能释放的碰撞可把动能转为内能、形变；本过程相反，把内部储能转为动能。两者都可保持总动量，也都遵守总能量记账，但不由动量守恒单独决定动能变化量。"
+        },
+        {
+          "title": "反冲方向要说明初始状态",
+          "body": "若抛出前人船物整体对地静止，抛出物获得向右动量，船人必须获得向左动量。若起初整体已向右运动，船人速度只向左改变，未必真的对地向左。不能仅由“无水平外力”把所有初态都判成左行。"
+        },
+        {
+          "title": "相对船速度先转为对地速度",
+          "body": "在某一时刻，$v_{\\text{物对地}}=u_{\\text{物相对船}}+V_{\\text{船对地}}$。把题给相对速度直接代入对地动量方程会混参考系；可先作速度合成，或全程选同一惯性系。真实加速船系一般不能作为惯性系套全过程守恒。"
+        },
+        {
+          "title": "结论依赖给定条件",
+          "body": "零总动量二分时可按质量比分配速率和动能，初总动量非零时需要初速度等额外数据。没有给质量和相对速率的方向题只定方向/条件；不把符号模型造为数值答案，也不把短时近似误当任意长时间无外作用。"
+        }
+      ],
+      "scope": [
+        "经典低速、固定包含全部分离部分的系统、外冲量可忽略。静止二分时两块动量等大反向，能量按题给平动通道分配。",
+        "原反冲训练未明写初静止，完整保留原题原解；新增解释明确通常静止模型及初有共同速度时的分支，不擅造质量数值或速度。"
+      ],
+      "recap": [
+        "外冲量决定总动量，内部储能释放决定宏观动能增加。",
+        "静止二分先用等大反向动量，再按题给平动能量求分配。",
+        "反冲方向带初态与参考系；完整系统不能漏掉抛出物。"
+      ],
+      "pitfalls": [
+        "动量等大不表示速率等大；零总动量二分时动能与质量成反比。",
+        "相对船速度先与船对地速度合成，不能直接代入对地动量式。",
+        "原训练未明写初静止；已有整体速度时反冲可使船人减速而仍对地向右。"
+      ],
+      "persist_source_concepts": true,
+      "show_recap": true,
+      "concept_review_question_ids": [
+        "PHY-MECH-0045-check",
+        "PHY-MECH-0045-practice",
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0042-check",
+        "PHY-BASE-0005-check"
+      ],
+      "example_review_question_ids": [
+        [
+          "PHY-MECH-0040-check"
+        ],
+        [
+          "PHY-MECH-0045-practice",
+          "PHY-MECH-0045-check",
+          "PHY-MECH-0042-check"
+        ]
+      ],
+      "review_question_ids": [
+        "PHY-MECH-0045-check",
+        "PHY-MECH-0045-practice",
+        "PHY-MECH-0040-check",
+        "PHY-MECH-0042-check",
+        "PHY-BASE-0005-check"
+      ],
+      "concept_cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/2/body：原物体静止且无外冲量时，两块满足$m_1\\vec v_1+m_2\\vec v_2=0$，动量大小相等、方向相反。速度大小则满足$m_1v_1=m_2v_2$，质量不同不会等速。这个零总量结论依赖所选参考系中的初静止。\n[partial-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/recap/1：静止二分先用等大反向动量，再按题给平动能量求分配。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/1/body：选所有碎块，或选人、船和抛出物一起，才能讨论其总动量。只选船或其中一个碎块，另一部分的作用成为外力；它的动量当然可以改变。离散分离的固定总质量系统与连续变质量物体不是同一个建模问题。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-check",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/concepts/0/body：爆炸或储能释放使系统内部能量转成宏观动能，并不意味着总能量凭空增加。总动量由外冲量决定，内部力成对改变各部分动量而不改完整系统总量。不能沿用无储能释放普通碰撞的“动能不增加”限制。"
+        }
+      ],
+      "diagram_cross_question_exposures": [],
+      "example_cross_question_exposures": [
+        [
+          {
+            "question_id": "PHY-MECH-0040-check",
+            "knowledge_id": "PHY-MECH-0040",
+            "scope": "core-answer",
+            "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/examples/0/steps/7：能量和$3E/4+E/4=E$，动量矢量和零，两个账同时成立。内部储能减少E而平动动能增加E；不宣称这里“机械能不变”。"
+          }
+        ],
+        [
+          {
+            "question_id": "PHY-MECH-0042-check",
+            "knowledge_id": "PHY-MECH-0042",
+            "scope": "partial-answer",
+            "detail": "[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/1/steps/1：研究从抛出前整体一起运动到物体离手后。选全部三者为系统，无水平外冲量；船人内部动作改变各部分动量，不改总水平动量。"
+          }
+        ]
+      ],
+      "cross_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0040-check",
+          "knowledge_id": "PHY-MECH-0040",
+          "scope": "core-answer",
+          "detail": "[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/concepts/2/body：原物体静止且无外冲量时，两块满足$m_1\\vec v_1+m_2\\vec v_2=0$，动量大小相等、方向相反。速度大小则满足$m_1v_1=m_2v_2$，质量不同不会等速。这个零总量结论依赖所选参考系中的初静止。\n[partial-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/recap/1：静止二分先用等大反向动量，再按题给平动能量求分配。\n[core-answer] 总动量可零而总动能非零；只有矢量差/求和方法时只部分接触，给明确反向运动或储能后零总量正动能反例时为核心接触。\n/examples/0/steps/7：能量和$3E/4+E/4=E$，动量矢量和零，两个账同时成立。内部储能减少E而平动动能增加E；不宣称这里“机械能不变”。"
+        },
+        {
+          "question_id": "PHY-MECH-0042-check",
+          "knowledge_id": "PHY-MECH-0042",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/concepts/1/body：选所有碎块，或选人、船和抛出物一起，才能讨论其总动量。只选船或其中一个碎块，另一部分的作用成为外力；它的动量当然可以改变。离散分离的固定总质量系统与连续变质量物体不是同一个建模问题。\n[partial-answer] 只选一物体时另一物体接触力为外力并改变其动量；系统总量与单体状态不可混用。\n/examples/1/steps/1：研究从抛出前整体一起运动到物体离手后。选全部三者为系统，无水平外冲量；船人内部动作改变各部分动量，不改总水平动量。"
+        },
+        {
+          "question_id": "PHY-BASE-0005-check",
+          "knowledge_id": "PHY-BASE-0005",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 完整系统/内部储能或弹性中间态的方法提示，未展示原压缩弹簧推开两车的完整两类守恒判定。\n/concepts/0/body：爆炸或储能释放使系统内部能量转成宏观动能，并不意味着总能量凭空增加。总动量由外冲量决定，内部力成对改变各部分动量而不改完整系统总量。不能沿用无储能释放普通碰撞的“动能不增加”限制。"
+        }
+      ],
+      "concept_same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0045-check",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/concepts/6/body：在某一时刻，$v_{\\text{物对地}}=u_{\\text{物相对船}}+V_{\\text{船对地}}$。把题给相对速度直接代入对地动量方程会混参考系；可先作速度合成，或全程选同一惯性系。真实加速船系一般不能作为惯性系套全过程守恒。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/pitfalls/1：相对船速度先与船对地速度合成，不能直接代入对地动量式。"
+        },
+        {
+          "question_id": "PHY-MECH-0045-practice",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/concepts/5/body：若抛出前人船物整体对地静止，抛出物获得向右动量，船人必须获得向左动量。若起初整体已向右运动，船人速度只向左改变，未必真的对地向左。不能仅由“无水平外力”把所有初态都判成左行。\n[partial-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/pitfalls/2：原训练未明写初静止；已有整体速度时反冲可使船人减速而仍对地向右。"
+        }
+      ],
+      "diagram_same_question_exposures": [],
+      "example_same_question_exposures": [
+        [],
+        [
+          {
+            "question_id": "PHY-MECH-0045-practice",
+            "knowledge_id": "PHY-MECH-0045",
+            "scope": "core-answer",
+            "detail": "[core-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/examples/1/answer：通常抛出前整体对地静止时，人船向左反冲；若原有整体速度，只保证相对原共同速度向左改变，不能唯一判定对地运动方向。"
+          },
+          {
+            "question_id": "PHY-MECH-0045-check",
+            "knowledge_id": "PHY-MECH-0045",
+            "scope": "core-answer",
+            "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/4：若右抛速度给的是相对船的$u>0$，不能直接写$MV+mu=0$。先用$v=V+u$把物体速度转换到地面参考系。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/5：代入$MV+m(V+u)=0$，得$V=-mu/(M+m)<0$。不同的分母来自相对速度与对地速度是两种不同给定量，不是两套互相矛盾的答案。"
+          }
+        ]
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-MECH-0045-check",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/concepts/6/body：在某一时刻，$v_{\\text{物对地}}=u_{\\text{物相对船}}+V_{\\text{船对地}}$。把题给相对速度直接代入对地动量方程会混参考系；可先作速度合成，或全程选同一惯性系。真实加速船系一般不能作为惯性系套全过程守恒。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/pitfalls/1：相对船速度先与船对地速度合成，不能直接代入对地动量式。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/4：若右抛速度给的是相对船的$u>0$，不能直接写$MV+mu=0$。先用$v=V+u$把物体速度转换到地面参考系。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/5：代入$MV+m(V+u)=0$，得$V=-mu/(M+m)<0$。不同的分母来自相对速度与对地速度是两种不同给定量，不是两套互相矛盾的答案。"
+        },
+        {
+          "question_id": "PHY-MECH-0045-practice",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[core-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/concepts/5/body：若抛出前人船物整体对地静止，抛出物获得向右动量，船人必须获得向左动量。若起初整体已向右运动，船人速度只向左改变，未必真的对地向左。不能仅由“无水平外力”把所有初态都判成左行。\n[partial-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/pitfalls/2：原训练未明写初静止；已有整体速度时反冲可使船人减速而仍对地向右。\n[core-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/examples/1/answer：通常抛出前整体对地静止时，人船向左反冲；若原有整体速度，只保证相对原共同速度向左改变，不能唯一判定对地运动方向。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "title": "分析前核对条件",
+        "description": "先读本题实际给出的条件，再确定研究对象和适用模型；每道题的图随题面和完整推导分别呈现。",
+        "nodes": [
+          {
+            "label": "参考系与边界",
+            "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+          },
+          {
+            "label": "原题条件与未知量",
+            "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+          },
+          {
+            "label": "推理与核对",
+            "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+          }
+        ],
+        "review_question_ids": []
+      },
+      "examples": [
+        {
+          "title": "原母题 · 爆炸、反冲与内能释放",
+          "problem": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+          "question_preview": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+          "answer": "动量守恒使两块动量大小相等为$p$，动能分别$p^2/(2m)$与$p^2/(6m)$，比为$3:1$。和为$E$，所以轻块获$3E/4$，重块获$E/4$，运动方向相反。",
+          "steps": [
+            {
+              "title": "选全部碎块与能量通道",
+              "body": "适用条件：按题给静止原物体、m>0和E>0；全部释放能量进入两碎块平动，外冲量可忽略，速度统一在原物体初静止惯性系。\n系统选全部碎块$m$与$3m$；原整体静止，所以$P_i=0$、初平动动能为零。释放能量E只按题给平动通道记账。"
+            },
+            {
+              "title": "用外冲量判断总动量",
+              "body": "内部相互作用冲量等大反向，外冲量可忽略，故$\\vec p_1+\\vec p_2=0$。两块动量大小相同记$p$，方向相反；不把两速率也设相等。"
+            },
+            {
+              "title": "比较速率大小",
+              "body": "由$p=mv_1=3mv_2$，得速率比$v_1:v_2=3:1$；轻块速率更大。图中可任选轻块向左、重块向右，只表示相反方向而不额外指定空间朝向。"
+            },
+            {
+              "title": "用动量写两块动能",
+              "body": "用动量写动能：$K_1=p^2/(2m)$，$K_2=p^2/(6m)$。两分母不同，即使动量大小相同，能量也不同。"
+            },
+            {
+              "title": "按题给通道分配能量",
+              "body": "比值$K_1:K_2=3:1$。题给$K_1+K_2=E$，把E按四等份分配，轻块占三份、重块占一份。"
+            },
+            {
+              "title": "求两块动能",
+              "body": "于是$K_1=3E/4$、$K_2=E/4$。不能用“质量大获得更多能量”的直觉，也不能把爆炸前平动能零误当爆炸后平动能仍零。"
+            },
+            {
+              "title": "回代速率与动量",
+              "body": "回代平方速率：$v_1^2=2K_1/m=3E/(2m)$，$v_2^2=2K_2/(3m)=E/(6m)$，比值9，速率比3；两动量平方同为$3mE/2$。"
+            },
+            {
+              "title": "核对两个账并回答",
+              "body": "能量和$3E/4+E/4=E$，动量矢量和零，两个账同时成立。内部储能减少E而平动动能增加E；不宣称这里“机械能不变”。\n讲解结论：轻块$m$获$3E/4$，重块$3m$获$E/4$，运动方向相反，速率大小3:1。\n检查：能量和E；两动量平方3mE/2相同；不把动能增加等同于总能量产生。"
+            }
+          ],
+          "transfer": "先用动量确定两部分关系，再用实际给定能量通道求分配；若初有总动量或有其他通道，要补数据。",
+          "source_kind": "original-mother",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0045/examples/0",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [
+            {
+              "question_id": "PHY-MECH-0045-mother",
+              "knowledge_id": "PHY-MECH-0045",
+              "scope": "core-answer",
+              "detail": "[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：轻块$m$获$3E/4$，重块$3m$获$E/4$，运动方向相反，速率大小3:1。",
+              "snapshot": {
+                "id": "PHY-MECH-0045-mother",
+                "subject": "physics",
+                "knowledge_id": "PHY-MECH-0045",
+                "type": "open",
+                "prompt": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+                "context": "",
+                "answer": "动量守恒使两块动量大小相等为$p$，动能分别$p^2/(2m)$与$p^2/(6m)$，比为$3:1$。和为$E$，所以轻块获$3E/4$，重块获$E/4$，运动方向相反。"
+              }
+            }
+          ],
+          "same_question_exposures": [],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原母题 · 爆炸、反冲与内能释放（分析与核对）",
+            "description": "【stage-analysis-1】两块动量等大反向，任选轻块向左、重块向右，动量箭头同尺等长。p₁+p₂=0、速率比3:1；K₁=p²/(2m)、K₂=p²/(6m)，动能比3:1。\n【stage-conclusion-1】轻块3E/4、重块E/4，能量条严格3:1、和E。总动量零，内部储能转为平动动能，不是能量凭空增加。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0040-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m45-e1-solution"
+            }
+          }
+        },
+        {
+          "title": "原训练 · 爆炸、反冲与内能释放",
+          "problem": "【原创训练题】人在无水平外力的小船上向右抛出物体，小船和人整体怎样反冲？",
+          "question_preview": "【原创训练题】人在无水平外力的小船上向右抛出物体，小船和人整体怎样反冲？",
+          "answer": "【答案与解析；作答后显示】对人、船、抛出物整体守恒水平动量，抛出物获得向右动量，人船获得向左动量。",
+          "steps": [
+            {
+              "title": "独立读取船与抛出物",
+              "body": "适用条件：固定系统为人、船和抛出物，无水平外力；原题未给抛出前整体速度，先明确通常初静止分支，再给初有共同速度的条件化解释。\n独立读训练的船与抛出物情境。人船合质量记$M$，抛出物质量记$m$，均为正；这些符号用于解释，不捏造原题没有的质量数值。"
+            },
+            {
+              "title": "选完整系统与区间",
+              "body": "研究从抛出前整体一起运动到物体离手后。选全部三者为系统，无水平外冲量；船人内部动作改变各部分动量，不改总水平动量。"
+            },
+            {
+              "title": "明确初静止分支",
+              "body": "先采用通常反冲模型：抛出前整体对地静止，取右为正。抛出物对地速度$v>0$，船人速度$V$；初总动量零。"
+            },
+            {
+              "title": "列对地动量关系",
+              "body": "总动量式$MV+mv=0$给$V=-(m/M)v<0$。所以在初静止分支，船人获得向左动量并对地向左运动；原答案在这一条件下成立。"
+            },
+            {
+              "title": "转换相对船速度",
+              "body": "若右抛速度给的是相对船的$u>0$，不能直接写$MV+mu=0$。先用$v=V+u$把物体速度转换到地面参考系。"
+            },
+            {
+              "title": "代入相对速度关系",
+              "body": "代入$MV+m(V+u)=0$，得$V=-mu/(M+m)<0$。不同的分母来自相对速度与对地速度是两种不同给定量，不是两套互相矛盾的答案。"
+            },
+            {
+              "title": "保留初有共速分支",
+              "body": "若抛出前整体以$V_0$对地共同运动，则$(M+m)V_0=MV+m(V+u)$，得到$V=V_0-mu/(M+m)$。船人速度向左改变，但当$V_0$足够大仍可向右行，不能无条件断言对地向左。"
+            },
+            {
+              "title": "条件性回答并检查",
+              "body": "只报告原题所需的条件性方向。原题与原解完整保留；初静止的文字澄清作为review版本化建议，不修改冻结题或旧记录。未给数值、不求具体速度。\n讲解结论：通常抛出前整体对地静止时，人船向左反冲；若原有整体速度，只保证相对原共同速度向左改变，不能唯一判定对地运动方向。\n检查：系统含抛出物；对地与相对船速度先转换；初静止/初运动分支各回代总动量。"
+            }
+          ],
+          "transfer": "“反冲”说相互作用导致的速度改变；描述对地最终方向还要知道初态，不把参照系混进一个方程。",
+          "source_kind": "original-training",
+          "source_locator": "js/data/physics.js#cards/PHY-MECH-0045/trainItems",
+          "reference_examples_contract": "physics-momentum-collisions-five-v1",
+          "reference_examples": [],
+          "same_question_exposures": [
+            {
+              "question_id": "PHY-MECH-0045-practice",
+              "knowledge_id": "PHY-MECH-0045",
+              "scope": "core-answer",
+              "detail": "[core-answer] 反冲方向以初静止为条件；初态未明的原题保留，对地最终方向不可无条件推断。\n/examples/1/answer：通常抛出前整体对地静止时，人船向左反冲；若原有整体速度，只保证相对原共同速度向左改变，不能唯一判定对地运动方向。"
+            },
+            {
+              "question_id": "PHY-MECH-0045-check",
+              "knowledge_id": "PHY-MECH-0045",
+              "scope": "core-answer",
+              "detail": "[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/4：若右抛速度给的是相对船的$u>0$，不能直接写$MV+mu=0$。先用$v=V+u$把物体速度转换到地面参考系。\n[core-answer] 相对船与对地速度混用无效，需先合成或统一惯性系；给明确转换式为核心接触。\n/examples/1/steps/5：代入$MV+m(V+u)=0$，得$V=-mu/(M+m)<0$。不同的分母来自相对速度与对地速度是两种不同给定量，不是两套互相矛盾的答案。"
+            }
+          ],
+          "diagram": {
+            "kind": "comparison",
+            "title": "原训练 · 爆炸、反冲与内能释放（分析与核对）",
+            "description": "【stage-analysis-2】若抛出前整体对地静止，MV+mv=0且v>0时V<0，船人与物体动量等大反向。若给相对船速度u，先用v=V+u转换到地面系，再列动量。\n【stage-conclusion-2】初静止且u>0时V=−mu/(M+m)，船人向左；初有共速V₀时V=V₀−mu/(M+m)，只向左改变速度，未必对地向左。M为人船质量，u是物体相对船速度；原题原解保留，初态澄清另作版本化建议。",
+            "nodes": [],
+            "review_question_ids": [
+              "PHY-MECH-0045-practice",
+              "PHY-MECH-0045-check",
+              "PHY-MECH-0042-check"
+            ],
+            "visual": {
+              "kind": "physics-kinematics",
+              "source": "fixed-physics-kinematics",
+              "key": "m45-e2-solution"
+            }
+          }
+        }
+      ],
+      "reference_examples_contract": "physics-momentum-collisions-five-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-MECH-0045-mother",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "core-answer",
+          "detail": "[partial-answer] 提供等大动量下动能反比质量及能量求和条件；未代入m和3m，未给3E/4、E/4。\n/concepts/3/body：两块动量大小同为$p$时，$K_1=p^2/(2m_1)$、$K_2=p^2/(2m_2)$，动能与质量成反比。若题给全部释放能量进入两块平动，则$K_1+K_2=E$；若另有转动、声等通道，则不能直接用同一个E作这两项之和。\n[partial-answer] 定性提示动量等大不等于速率等大、动能反比质量；未计算本题两块能量。\n/pitfalls/0：动量等大不表示速率等大；零总动量二分时动能与质量成反比。\n[core-answer] 给出本题完整计算结论；限定模型、单位和方向，不改原题原解。\n/examples/0/answer：轻块$m$获$3E/4$，重块$3m$获$E/4$，运动方向相反，速率大小3:1。",
+          "snapshot": {
+            "id": "PHY-MECH-0045-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0045",
+            "type": "open",
+            "prompt": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+            "context": "",
+            "answer": "动量守恒使两块动量大小相等为$p$，动能分别$p^2/(2m)$与$p^2/(6m)$，比为$3:1$。和为$E$，所以轻块获$3E/4$，重块获$E/4$，运动方向相反。"
+          }
+        }
+      ],
+      "concept_reference_examples": [
+        {
+          "question_id": "PHY-MECH-0045-mother",
+          "knowledge_id": "PHY-MECH-0045",
+          "scope": "partial-answer",
+          "detail": "[partial-answer] 提供等大动量下动能反比质量及能量求和条件；未代入m和3m，未给3E/4、E/4。\n/concepts/3/body：两块动量大小同为$p$时，$K_1=p^2/(2m_1)$、$K_2=p^2/(2m_2)$，动能与质量成反比。若题给全部释放能量进入两块平动，则$K_1+K_2=E$；若另有转动、声等通道，则不能直接用同一个E作这两项之和。\n[partial-answer] 定性提示动量等大不等于速率等大、动能反比质量；未计算本题两块能量。\n/pitfalls/0：动量等大不表示速率等大；零总动量二分时动能与质量成反比。",
+          "snapshot": {
+            "id": "PHY-MECH-0045-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-MECH-0045",
+            "type": "open",
+            "prompt": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+            "context": "",
+            "answer": "动量守恒使两块动量大小相等为$p$，动能分别$p^2/(2m)$与$p^2/(6m)$，比为$3:1$。和为$E$，所以轻块获$3E/4$，重块获$E/4$，运动方向相反。"
+          }
+        }
+      ],
+      "diagram_reference_examples": [],
+      "author_provenance": {
+        "head": "b0f019685ad169fae82fbacdb3498651f392515b",
+        "batch": "physics-momentum-collisions-five",
+        "status": "AUTHOR_DRAFT",
+        "schema": "content-workflow-2",
+        "mother_ids_are_packet_locators": true
+      }
+    }
+  },
+  "sources": [
+    "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+    "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+    "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+    "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions"
+  ]
+}

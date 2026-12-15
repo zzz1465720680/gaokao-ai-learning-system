@@ -1,0 +1,38 @@
+/* New controlled-DOM tests after recovery; not real browser or IndexedDB tests. */
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const {parseHTML}=require('linkedom');
+const root=path.resolve(__dirname,'../..');
+const source=fs.readFileSync(path.join(root,'js/ui/reference-panels.js'),'utf8');
+const tick=()=>new Promise(resolve=>setImmediate(resolve));
+function deferred(){let resolve,reject;const promise=new Promise((a,b)=>{resolve=a;reject=b;});return {promise,resolve,reject};}
+function runtime({record,flush,initialOpen=false,beforeShow,extraContent=false}={}){
+ const {window}=parseHTML('<html><body><main id="view"></main></body></html>'),document=window.document;
+ const c={window:null,document,Array,Promise,Error,Store:{flush:flush||(()=>Promise.resolve({ok:true,pending:false}))}};c.window=c;vm.createContext(c);vm.runInContext(source,c);
+ const panel=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('div');
+ summary.textContent='View reference';body.textContent='Reference answer';panel.append(summary,body);
+ if(extraContent){const extra=document.createElement('p');extra.textContent='Second answer';panel.append(extra,document.createTextNode('Third answer'));}
+ panel.open=initialOpen;let records=0;
+ c.ReferencePanels.bind(panel,()=>{records++;return record?record():{ok:true};},{beforeShow});
+ document.querySelector('#view').append(panel);
+ const toggle=open=>{panel.open=open;panel.dispatchEvent(new window.Event('toggle'));};
+ return {c,panel,body,summary,document,toggle,records:()=>records};
+}
+const tests=[];function test(name,run){tests.push({name,run});}
+test('Closed content is hidden before any toggle or persistence',async()=>{const r=runtime();assert.equal(r.body.hidden,true);assert.equal(r.body.style.display,'none');await tick();assert.equal(r.records(),0);});
+test('Successful evidence and durable flush precede showing the answer',async()=>{const d=deferred();let flushes=0;const r=runtime({flush:()=>{flushes++;return d.promise;}});r.toggle(true);await tick();assert.equal(r.records(),1);assert.equal(flushes,1);assert.equal(r.body.hidden,true);d.resolve({ok:true,pending:false});await tick();assert.equal(r.body.hidden,false);assert.equal(r.body.style.display,'');assert.equal(r.body.hasAttribute('aria-hidden'),false);});
+test('Recorder failure closes without flushing; retry can succeed',async()=>{let allow=false,flushes=0;const r=runtime({record:()=>allow?{ok:true}:{ok:false,reason:'Disk full'},flush:()=>{flushes++;return Promise.resolve({ok:true});}});r.toggle(true);await tick();assert.equal(r.panel.open,false);assert.equal(r.body.hidden,true);assert.equal(flushes,0);assert.match(r.summary.textContent,/Disk full/);allow=true;r.toggle(true);await tick();assert.equal(r.body.hidden,false);assert.equal(flushes,1);assert.equal(r.records(),2);});
+test('Async save rejection never reveals reference content',async()=>{const r=runtime({flush:()=>Promise.reject(new Error('Transaction aborted'))});r.toggle(true);await tick();assert.equal(r.panel.open,false);assert.equal(r.body.hidden,true);assert.match(r.summary.textContent,/Transaction aborted/);});
+test('Closing during flush prevents delayed reopening and later retry flushes again',async()=>{const first=deferred(),second=deferred();let calls=0;const r=runtime({flush:()=>++calls===1?first.promise:second.promise});r.toggle(true);await tick();r.toggle(false);r.toggle(true);await tick();first.resolve({ok:true});await tick();assert.equal(r.body.hidden,true);assert.equal(calls,2);second.resolve({ok:true});await tick();assert.equal(r.body.hidden,false);});
+test('Navigation detaches the old panel and blocks its delayed reveal',async()=>{const d=deferred();const r=runtime({flush:()=>d.promise});r.toggle(true);await tick();r.panel.remove();d.resolve({ok:true});await tick();assert.equal(r.body.hidden,true);assert.equal(r.panel.isConnected,false);});
+test('Repeated opening while pending does not duplicate operations',async()=>{const d=deferred();let calls=0;const r=runtime({flush:()=>{calls++;return d.promise;}});r.toggle(true);r.toggle(true);r.toggle(true);await tick();assert.equal(r.records(),1);assert.equal(calls,1);d.resolve({ok:true});await tick();assert.equal(r.body.hidden,false);});
+test('Every reopen flushes even if the exposure was already recorded',async()=>{let calls=0;const r=runtime({flush:()=>{calls++;return Promise.resolve({ok:true});}});r.toggle(true);await tick();r.toggle(false);assert.equal(r.body.hidden,true);r.toggle(true);await tick();assert.equal(calls,2);assert.equal(r.records(),2);});
+test('Changed content identity before display cancels reveal',async()=>{const r=runtime({beforeShow:()=>false});r.toggle(true);await tick();assert.equal(r.body.hidden,true);assert.equal(r.panel.open,false);});
+test('A missing flush implementation cannot be treated as saved',async()=>{const r=runtime();delete r.c.Store.flush;r.toggle(true);await tick();assert.equal(r.body.hidden,true);assert.equal(r.panel.open,false);});
+test('An initially open saved-round panel still waits for persistence',async()=>{const d=deferred();const r=runtime({initialOpen:true,flush:()=>d.promise});assert.equal(r.body.hidden,true);await tick();assert.equal(r.records(),1);assert.equal(r.body.hidden,true);d.resolve({ok:true});await tick();assert.equal(r.body.hidden,false);});
+test('A still-pending save is not treated as durable success',async()=>{const r=runtime({flush:()=>Promise.resolve({ok:true,pending:true})});r.toggle(true);await tick();assert.equal(r.body.hidden,true);assert.equal(r.panel.open,false);});
+test('Multiple body siblings and raw answer text share one hidden wrapper',async()=>{const d=deferred();const r=runtime({extraContent:true,flush:()=>d.promise});const wrapper=r.panel.lastElementChild;assert.notEqual(wrapper,r.body);assert.equal(wrapper.hidden,true);assert.equal(wrapper.style.display,'none');assert.equal(r.panel.children.length,2);assert.match(wrapper.textContent,/Reference answer.*Second answer.*Third answer/);r.toggle(true);await tick();assert.equal(wrapper.hidden,true);d.resolve({ok:true});await tick();assert.equal(wrapper.hidden,false);});
+test('Detached completion resets the same node for a fresh save after reinsertion',async()=>{const d=deferred();let count=0;const r=runtime({flush:()=>++count===1?d.promise:Promise.resolve({ok:true})});r.toggle(true);await tick();r.panel.remove();d.resolve({ok:true});await tick();assert.equal(r.panel.open,false);assert.equal(r.body.hidden,true);r.document.querySelector('#view').append(r.panel);r.toggle(true);await tick();assert.equal(count,2);assert.equal(r.records(),2);assert.equal(r.body.hidden,false);});
+test('An explicit wrapper cannot leave sibling answers outside the guard',async()=>{const r=runtime();const unsafe=r.document.createElement('details');unsafe.innerHTML='<summary>Reference</summary><div>One answer</div><p>Uncovered answer</p>';assert.throws(()=>r.c.ReferencePanels.bind(unsafe,()=>({ok:true}),{body:unsafe.querySelector('div')}),/all panel content/);});
+(async()=>{const results=[];for(const {name,run} of tests){try{await run();results.push({name,passed:true});console.log('PASS '+name);}catch(error){results.push({name,passed:false,error:String(error.stack||error)});console.error('FAIL '+name+'\n'+error.stack);}}
+ const report={scope:'New guard in isolated controlled DOM; not integrated app, browser, Windows or actual IndexedDB',passed:results.filter(x=>x.passed).length,total:results.length,results};fs.writeFileSync(path.join(root,'docs/recovery/reference-panels-tests.json'),JSON.stringify(report,null,2)+'\n');if(report.passed!==report.total)process.exitCode=1;
+})();

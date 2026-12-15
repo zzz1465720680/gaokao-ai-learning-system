@@ -1,0 +1,938 @@
+{
+  "author_head": "02777e0c34414fb029484cd8c65b0d08f40cf447",
+  "mapping_policy": "Exact displayed concept+other_text, each indexed example, and complete diagram SVG+fallback. No inference from topic overlap; full SVG is guarded explanation only.",
+  "lessons": {
+    "CHEM-BASE-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0001-APPLY-1",
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "已知O₂和O₃同时存在",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "判纯净物",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "NaCl溶解时",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "原晶格中的Na⁺、Cl⁻分散",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            },
+            {
+              "excerpt": "纯净/混合看物质种类",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "通常归物理变化",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "NaCl晶格到水合离子",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0001-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "氧气与臭氧共存为混合物；仅有无杂质冰和水时为纯净物。依据分别是两种物质与同一种H₂O，而非状态数。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "完整参考答案及推理已展示。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不必然。NaCl水溶解通常按物理变化分类；晶格作用破坏与水合不单独构成生成新物质的充分证据。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "完整参考答案及推理已展示。"
+            },
+            {
+              "excerpt": "相对固定的位置",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0001-APPLY-1",
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0003-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "两种物质 → 混合物",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "NaCl溶解通常归物理变化",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "水中的离子（溶剂简画）",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            },
+            {
+              "excerpt": "O₂/O₃样品为混合物",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0001-APPLY-1",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "通常归物理变化",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "给出该题的核心判断/答案；区域展开后已形成接触。"
+            },
+            {
+              "excerpt": "交替晶格变为分散并水合的离子",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "部分接触：晶格约束/离子分散提供导电题的微粒依据，尚未给熔融物或完整导电分类。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0002": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0002-APPLY-1",
+            "CHEM-BASE-0002-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "才可渗析",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "用适当稀硝酸酸化后加入AgNO₃",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "不能单凭外观承诺饮用安全",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0002-APPLY-2",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "独立取外液样品，用适当稀硝酸酸化后加入AgNO₃",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            },
+            {
+              "excerpt": "适当稀硝酸/AgNO₃及空白",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "澄清与灭活微生物需要不同证据",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0002-APPLY-2",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "适当稀硝酸/AgNO₃及空白",
+              "locator": "/recap/1",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0002-APPLY-1",
+            "CHEM-EXPT-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "选渗析。独立取外液小样，用适当稀硝酸/AgNO₃检验；排除干扰并有可检出量时出现白色AgCl。试剂空白、取样与检出条件都需说明，不能将阴性解释为膜内Cl⁻严格为零。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "完整方法与结论已展示；读过后不算陌生题。"
+            },
+            {
+              "excerpt": "独立取样、控制试剂引入和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0002-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能。澄清不能替代微生物灭活证据；吸附/絮凝与杀菌机制不同。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0002-APPLY-2",
+              "reason": "完整方法与结论已展示；读过后不算陌生题。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0002-APPLY-1",
+            "CHEM-BASE-0002-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "选渗析；Ag⁺ + Cl⁻ → AgCl↓",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "澄清不能证明微生物已杀灭",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0002-APPLY-2",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "稀HNO₃ → AgNO₃",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            },
+            {
+              "excerpt": "选择渗析",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0002-APPLY-1",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "澄清不能证明已杀灭",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0002-APPLY-2",
+              "reason": "核心方法或证据边界已给出；相应区域展开即形成答案接触。"
+            },
+            {
+              "excerpt": "一次外液阴性不等于膜内Cl⁻为零",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "部分/核心方法接触：独立样品的氯离子检验及未检出边界与洗液题相似；本区不是末次洗液情境的完整答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0003-APPLY-1",
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-PRIN-0021-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0001",
+              "scope": "partial-answer",
+              "detail": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "core-answer",
+              "detail": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "通常因离子位置受晶格约束",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不能推翻强酸近似完全电离",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "水中水合离子也可迁移",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "excerpt": "已溶部分近似完全电离",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "excerpt": "醋酸分析浓度不能直接当作H⁺实际浓度",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "excerpt": "没给浓度时比较两杯酸的H⁺浓度或pH",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            },
+            {
+              "excerpt": "NaCl类别保持",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "导电还看实际离子浓度与迁移能力",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "NaCl晶格约束离子",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "excerpt": "已溶部分的电离程度",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "excerpt": "醋酸的分析浓度与H⁺实际浓度不能直接等同",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "excerpt": "不看浓度无法比较两溶液pH",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0003-APPLY-1",
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0001",
+              "scope": "partial-answer",
+              "detail": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固态NaCl通常不导电；熔融NaCl及NaCl水溶液可导电。NaCl化合物始终属电解质，分类不随这三个物态而改变。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "完整参考答案与推导已展示。"
+            },
+            {
+              "excerpt": "水中Na⁺、Cl⁻被水合并分散",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "excerpt": "水中Na⁺、Cl⁻被水合并分散",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-PRIN-0021-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "core-answer",
+              "detail": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能推翻。电离比例与实际离子浓度不同；导电还受迁移能力等影响，浓稀不同的导电比较不能单独判强弱。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "完整参考答案与推导已展示。"
+            },
+            {
+              "excerpt": "醋酸是弱电解质",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "excerpt": "条件不足就不报数值顺序",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0003-APPLY-1",
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-BASE-0001-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1",
+            "CHEM-BASE-0009-APPLY-2",
+            "CHEM-PRIN-0021-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0001",
+              "scope": "partial-answer",
+              "detail": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "core-answer",
+              "detail": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0021",
+              "scope": "partial-answer",
+              "detail": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "固态通常不导电；后两者可导电",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "该事实不能推翻强酸近似完全电离",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "水合离子可迁移",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "excerpt": "强：近似完全电离",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "excerpt": "弱：部分电离",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "excerpt": "还取决于浓稀",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            },
+            {
+              "excerpt": "NaCl化合物仍是电解质",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0003-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不能单凭导电判断强弱",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "固态图中正负离子排在晶格位置",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0001-APPLY-2",
+              "reason": "部分接触：给出NaCl晶格/水中离子模型；本区未直接作物理/化学变化分类。"
+            },
+            {
+              "excerpt": "强电解质的已溶部分近似全电离",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分条件接触：溶解盐的离子模型/已溶部分电离条件有助离子浓度题；没有Na₂SO₄的2倍系数、体积或0.80 mol/L答案。"
+            },
+            {
+              "excerpt": "弱电解质仅部分电离",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-2",
+              "reason": "核心理由接触：醋酸部分电离而非全部成H⁺；本区未展示0.10 mol/L数值。"
+            },
+            {
+              "excerpt": "单位体积实际离子浓度还取决于浓稀",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0021-APPLY-1",
+              "reason": "部分关键判断接触：实际H⁺/酸碱度依赖浓度，未比较两个Ka值或给出哪种酸较强。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0004-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Fe²⁺是还原剂",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "每个Fe²⁺失1个电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不是氧化还原",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "每个Fe²⁺失1个电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            },
+            {
+              "excerpt": "Fe²⁺升到Fe³⁺每粒失1e⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "价态均不变，非氧化还原",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "Fe²⁺升到Fe³⁺每粒失1e⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Fe²⁺为还原剂，Cl₂为氧化剂；Fe³⁺是氧化产物，Cl⁻是还原产物。按方程式一个形式反应单位转移2个电子；按1 mol Cl₂反应转移2 mol电子。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "完整参考答案与推导已展示。"
+            },
+            {
+              "excerpt": "Fe²⁺→Fe³⁺每粒失1e⁻",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0004-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "不属于氧化还原。Ca、C、O前后价态分别均为+2、+4、−2；物种改变并不一定伴价态改变。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "完整参考答案与推导已展示。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0004-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "一次：2e⁻；1 mol Cl₂：2 mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "化学变化；非氧化还原",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "失1e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            },
+            {
+              "excerpt": "Fe²⁺是还原剂、Cl₂是氧化剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "有化学变化，却非氧化还原",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "两条Fe²⁺失1e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "部分关键推理接触：提供Fe²⁺到Fe³⁺每粒失1e⁻；未给高锰酸根的价差或0.100 mol最终量。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0005": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0005-APPLY-1",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "氢原子的物质的量为NH₃分子物质的量的3倍",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0005-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不由独立Na₂SO₄分子构成",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "Na⁺与SO₄²⁻的组成比例2:1",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            },
+            {
+              "excerpt": "0.60 mol H原子",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0005-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不数独立Na₂SO₄分子",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "Na⁺计数是化学式单位的2倍",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0005-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "氢原子为0.60 mol；总原子数N=(0.80 mol)N_A，按高中计数简写为0.80N_A个（约4.8×10²³个）。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0005-APPLY-1",
+              "reason": "完整参考答案与推导已展示。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不能称硫酸钠分子。可说0.10 mol化学式单位，对应(0.20 mol)N_A个Na⁺和(0.10 mol)N_A个SO₄²⁻；传统数值简记分别0.20N_A、0.10N_A个。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "完整参考答案与推导已展示。"
+            },
+            {
+              "excerpt": "Na⁺的2倍系数",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0005-APPLY-1",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-BASE-0009-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0009",
+              "scope": "partial-answer",
+              "detail": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "N(总原子)=(0.80 mol)N_A ≈ 4.8×10²³",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0005-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "化学式单位：0.10 mol；不数Na₂SO₄分子",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "Na⁺:SO₄²⁻=2:1",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            },
+            {
+              "excerpt": "n(H)=0.60 mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0005-APPLY-1",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "不能称Na₂SO₄分子",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "本区给出该题核心判断/推理；非陌生题检测。"
+            },
+            {
+              "excerpt": "2:1组成比",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0009-APPLY-1",
+              "reason": "部分关键系数接触：给Na₂SO₄所对应Na⁺的2倍关系；未展示500 mL或0.80 mol/L完整浓度答案。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

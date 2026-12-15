@@ -1,0 +1,87 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "EM",
+  "module_name": "电磁学",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-PHY-EM-ORIG01",
+      "knowledge_id": "PHY-EM-0027",
+      "chapter": "电磁学",
+      "section": "磁场",
+      "subject": "physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（福建舰电磁弹射器直流电磁推进模型）",
+      "source_year": 2024,
+      "region": "福建",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "福建舰",
+        "电磁弹射",
+        "安培力",
+        "一题多解"
+      ],
+      "stem": "我国第三艘航空母舰“福建舰”成功配置了先进的电磁弹射系统。现将其简化为直流直线电磁轨道推进模型：两条平行的光滑金属强轨间距为 $L = 1.0\\text{ m}$，轨道间存在垂直于轨道平面的恒定强磁场 $B = 2.0\\text{ T}$。质量为 $m = 2000\\text{ kg}$ 的弹射滑块导体（连同舰载机）横跨在两轨之间。弹射启动阶段，超导储能装置为轨道提供大小恒为 $I = 50000\\text{ A}$（50 kA）的强直流电。若弹射行程长度为 $s = 100\\text{ m}$，阻力忽略不计，则滑块离开弹射轨道时的末速度大小为（　　）",
+      "options": [
+        "$50\\text{ m/s}$",
+        "$100\\text{ m/s}$",
+        "$70\\text{ m/s}$",
+        "$120\\text{ m/s}$"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "thinking": {
+        "breakthrough": "电流恒定、磁场恒定，则安培力 $F = BIL$ 为恒力。做功等于动能增量 $W = Fs = \\frac{1}{2}mv^2$，利用动能定理或牛顿第二定律均可极速求解。",
+        "pitfall": "数据中的大电流容易造成心理畏缩，只需将其作为恒力整体代入动能定理。"
+      },
+      "analysis": [
+        "第一步（计算恒定安培力）：弹射滑块受到的安培力为 $F = B I L = 2.0 \\times 50000 \\times 1.0 = 1.0 \\times 10^5\\text{ N}$。",
+        "第二步（应用动能定理）：滑块从静止起在恒力作用下移动 $s = 100\\text{ m}$，由动能定理：$F s = \\frac{1}{2} m v^2$。代入数据：$1.0 \\times 10^5 \\times 100 = \\frac{1}{2} \\times 2000 \\times v^2 \\implies 1.0 \\times 10^7 = 1000 v^2 \\implies v^2 = 10000 \\implies v = 100\\text{ m/s}$。选项 B 正确。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：动能定理法（多思少算推荐）",
+          "steps": [
+            "计算恒力 $F = BIL = 10^5\\text{ N}$；",
+            "列动能定理 $Fs = \\frac{1}{2}mv^2 \\implies 10^7 = 1000 v^2$；",
+            "开平方得 $v = 100\\text{ m/s}$。"
+          ],
+          "advantage": "两行代数计算，避免计算中间加速度与时间。"
+        },
+        {
+          "name": "解法二：牛顿第二定律结合运动学公式（标准通法）",
+          "steps": [
+            "计算加速度 $a = \\frac{F}{m} = \\frac{10^5}{2000} = 50\\text{ m/s}^2$；",
+            "由运动学公式 $v^2 = 2as$；",
+            "代入得 $v^2 = 2 \\times 50 \\times 100 = 10000 \\implies v = 100\\text{ m/s}$。"
+          ],
+          "advantage": "物理量递进清晰，同时可得弹射时间 $t = v/a = 2\\text{ s}$。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "secondary_ids": [
+        "PHY-EM-0036",
+        "PHY-MECH-0040"
+      ]
+    }
+  ]
+}

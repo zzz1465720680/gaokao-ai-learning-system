@@ -1,0 +1,326 @@
+{
+  "baseline_commit": "34b99cbc6570a14609144de7f924a802635a045d",
+  "integration_input": "Verified published satellite + first ten chemistry packets; 346 guides, physics45/chemistry129",
+  "author_head": "6c3da8fc0e6bb5619840abd0829adeea83e1c74f",
+  "fixed_packet_commit": "0450809afd5523ca0ec16bf618cff6d1ad8d2d9f",
+  "chemistry_sha256": "ed1cc071b21f59d128929a11303b11979b15b43dd96ea221045a40850b957682",
+  "previous_chemistry_guides": {
+    "CHEM-BASE-0012": "7871936f853ff18b35b39f43efabf6665522610c069e5f965998495afbca33ca",
+    "CHEM-BASE-0013": "25b46b9af694973e2fe2c9e45742911d49fe438d63276ae6fc0fca688ba7d7ef",
+    "CHEM-PRIN-0017": "c1ec2d02ae3318a95884d8ffd10617d967f616268c01f39c2cd9c12ccd2f7862",
+    "CHEM-PRIN-0024": "cbd9491e841702175edd9186006790e29b5bb81d182cd4943a926537c5f4158a",
+    "CHEM-PRIN-0031": "485faa2274a6bee475bf0dae2c40d0045be1e5d8f879cdb6f854ea9f78c79efc",
+    "CHEM-PRIN-0037": "e0f807ac099d29419f744b33ca44706a75e43225d23336d88e08c4f746cc5558",
+    "CHEM-PRIN-0016": "9fbcb7115aa34d2079f732db7e8b26c97c0021e7b2d810dea683d8ff21967f1d",
+    "CHEM-STRC-0012": "51acc3101e7cf6846c62513fbe03bb53ecf30fa0b133cd2ab00025f4f44572b6",
+    "CHEM-STRC-0026": "0cabeab1bd8e30cf2921c190ca4b7a0ab1b3f0bada26dd320c904fb0d1f6447d",
+    "CHEM-ORGC-0033": "084308333c9c2213c862cc0315de10dfea04060f56241ae9272ae77ac35dda21",
+    "CHEM-EXPT-0008": "a1a898d835774dcb39bf5eeeaa063d35b632db9b968c568eee692235388728c7",
+    "CHEM-ORGC-0022": "948ec6984f5b99687abc8e73fd2db2f454b2c14711e517526589c38ba0116503",
+    "CHEM-ORGC-0001": "b23c821469679c875c5a3ba27e5009683087a253aee99080880d45b052a8e177",
+    "CHEM-ORGC-0003": "967f5552168e86f611b1ab228f331ee94be569b81383b360c8f4906d16f2ff79",
+    "CHEM-ORGC-0004": "8dd751a5d4d3d549f5c905edf953250d851727203e6c617f15c478b96562cf44",
+    "CHEM-ORGC-0005": "5d78685a772a3facbf9d402632db73da9bbe55bd7044fd0ea7465f3e95af4580",
+    "CHEM-ORGC-0029": "a739d2078167580a4cc3e4ad35ec4ed1a1a8608a7ce3b3b7f7ad7d641b007997",
+    "CHEM-ORGC-0030": "fbf43bc3c837e2c9f774339af183ef6587ba0cc08b4f9db98012231bcfbf6221",
+    "CHEM-ORGC-0013": "f9a01afa00a323f51cc8c6beede21fbce4faa8f55401495a7e8f3edadd341a88",
+    "CHEM-ORGC-0014": "8c8873085eb3cc7e54418e2f95461a3924bb11363379e28782781cbbce473e50",
+    "CHEM-ORGC-0015": "c3f295c0a13c554123d7ed963d8a37daded7b54fc04808f65b471744503928dd",
+    "CHEM-ORGC-0016": "55820bb826f920b1ffd774cf8c22573760f811ac4852d59f2a59fb49668f2acc",
+    "CHEM-ORGC-0017": "70c116c8642d06dfcf9334d200f7b498a0f12f35e1c3f41464839c66716b43a8",
+    "CHEM-ORGC-0018": "cdbbcd9aa589bff67f4e66c388aadce2b1b2bf508824941ba7a372adb1b71103",
+    "CHEM-ORGC-0019": "a3a0900c3b640373bbde169112ad0aa47c1e8dce52d50b360ea36fbdba5b9c34",
+    "CHEM-ORGC-0020": "84859f4e651990b7517d6e7c197f5ef1f1f7c98525bdc53456c3ae890d05fd96",
+    "CHEM-ORGC-0002": "bc7efab24fa9123e04ec610195c54ea025aa7fbf5af4995740dda0bd0171db3f",
+    "CHEM-ORGC-0006": "a4a40ceb8674f727c55b665f39e45efba5d8fc7c08c2b747b63c40860f0798eb",
+    "CHEM-ORGC-0007": "4155d40ce2b361ba3a6c96462d3a023e00041b3e5e92bfbb9d3591c1cbdeae67",
+    "CHEM-ORGC-0008": "e094fe889c95bcbad37134b6935e851249ee2fdcdc02f0796df572f067c696d9",
+    "CHEM-ORGC-0009": "4119187d1472cb977a3aaefb99da3ca7e528c331a357dcbe714f151cf1e6b7ce",
+    "CHEM-ORGC-0010": "164031da264d02a8ae4fb7833814d9e17029f67e9941ea94f1578fb18e2fedf9",
+    "CHEM-ORGC-0011": "0e029863e45fde9d12abcd867bff72c4930c96fe9aa114f6da39980366754aa8",
+    "CHEM-ORGC-0012": "cd78a8d2b814f18b1a337f8987fc48cb16d091e51662e6edb26b392ed41fa794",
+    "CHEM-ORGC-0023": "ce0bb7394ca409937846d55452b39e0941ff6cbee22f5d14daaa6fad0c76a608",
+    "CHEM-ORGC-0024": "99207198a964eeae742b55812b8a3aec56d66dbb535b62d7a495bf1ba9a12185",
+    "CHEM-ORGC-0025": "9751544f8d92a46afeee2589de74dab9bbcde3eabfca79168da80241bf2c3701",
+    "CHEM-ORGC-0026": "e02289fe1191152eb5355c5fafd646e5e1c0d3e496fe50a16a12173e548ffbfe",
+    "CHEM-ORGC-0021": "88a68ac241c477ef2894220ba9e31ed737d3e2d7fbfd943953fcde8a7f56485d",
+    "CHEM-ORGC-0027": "b4961b1c134535530c1226de544dbb868c2dc35cb511eaa415d57a48b7c75046",
+    "CHEM-ORGC-0028": "50387ce50b82e7391fd8625ba1222e0febb9a24a962055b3f06bf2d1a01a42dd",
+    "CHEM-ORGC-0031": "fd08f4433b9a87eb6aaabc94193eba475aeee39262dfb6786edb0910652b3dd1",
+    "CHEM-ORGC-0032": "4e7fcc1535bfc038b05f6957ee2b402f2404c59ead3b228c7e1e602a799260bd",
+    "CHEM-EXPT-0017": "113750f9b80f3b7f8c924e95044544f6cd0725218500858d734aff8dafbe74b2",
+    "CHEM-EXPT-0018": "b4955ddef0e8ed4761f7f1d1b9b84a07e26262b492d6cfe68fe7f728011b4449",
+    "CHEM-EXPT-0019": "fdd00ed754efd2ec814e850e6bd64b56fad972f2e09056785adda2e68e69d0c6",
+    "CHEM-EXPT-0009": "2e107039eb171b5e46dea077dba79cbb6290193243aeb543d7f8f01cac3d1a94",
+    "CHEM-EXPT-0010": "283d77ed4221e3ca5534d0b5ef726bb38180fe9da1f79a219038741cb8fb3b7c",
+    "CHEM-EXPT-0011": "f0c26df3559ab0433a5c1de4f713be943aa09b5f6c976a18675c6f4b0abf8566",
+    "CHEM-EXPT-0012": "bc443de4827b62bafaae2acbe0490a05ef67ecfe393598d34521644d583f1090",
+    "CHEM-EXPT-0013": "c98625739d6b827cacd1e74174561afc85564c8c9f76202768de70499ec1dcd7",
+    "CHEM-EXPT-0014": "b3c27cb306db6eb74edcbb66318d95e78857509cbbb8481ef80feeeb22654e89",
+    "CHEM-EXPT-0020": "cfc48171d99d38de150b83bc8c90c2a7fd742c63fb044bfca94ff688f54a836f",
+    "CHEM-EXPT-0021": "8e951d5ce37b26a6f9efa4b3bc6a6938ad3afc501b3e031d372a51d620d608de",
+    "CHEM-EXPT-0022": "9b30be97b7d63386f06e57003fcfabaf80525681450ea45b4812fe66c4c17e33",
+    "CHEM-EXPT-0023": "75545515943ff1aa402d9c56364d24dfb467570b60e453bc6708bf1cc9b542e9",
+    "CHEM-EXPT-0024": "29358e13cd662e0e795855ad0141c618d6673b251a69a2d22d24d73e1fb81ff7",
+    "CHEM-EXPT-0003": "a82ce98d3a81bca83d19b95531a355d5dd79e566a158bc2fc2db6a40f65be978",
+    "CHEM-EXPT-0004": "f53ace87d8961724a48da3dca641801a7eb8613d8bd82ed132e17694a5549311",
+    "CHEM-EXPT-0005": "e7cae976a84145592cb1a5acf7b84ef7ee9ff2a4669e6829d3e2ba8b5ba47f30",
+    "CHEM-EXPT-0006": "d3eb2a011f485fe6ccb231cedf250319924c7c5fcae6b693551c28f32980599d",
+    "CHEM-EXPT-0007": "edf03b06a944c00c53a44027e93f450014ccba6a37ee0d0736137f44f5ede13e",
+    "CHEM-EXPT-0001": "7dbabcf388530403bcd40732d5df7ba63252ac05995f51c76a46d415f2ef8fea",
+    "CHEM-EXPT-0002": "0fce3396fd69b3f5c44649c5dc7a9ec0701bfeee911b9efcfd28d6e2830afdc4",
+    "CHEM-EXPT-0015": "434b5891be7df9533816f764b6db42d839906a9abbc3df307bfc2912fd5c39e6",
+    "CHEM-EXPT-0016": "ce4429630d14e63330effb4ed46d5dfa2a97d70fcf66a1bcbd92b184268be1eb",
+    "CHEM-FLOW-0005": "ee3306bd87d25c743ffc77385a8aaba183d60389c374d63de2580ffa563011de",
+    "CHEM-FLOW-0001": "4c4b1f8f1c9b28d90cea3a24f17d4ed188cf626acf43a6eb7b385c5823768cc2",
+    "CHEM-FLOW-0002": "3f7b0c0a9f58808b3395ef61faf5e91edf24cb8e12de5d074e5ac7490de8799d",
+    "CHEM-FLOW-0003": "1baa6c261434961a3b8c36b3745b4d5073954b57cc2d5dcb7cd619e6b2cf173d",
+    "CHEM-FLOW-0004": "7daa924f35159f403c235e39fcaa3c5a60f5e57b553c9193350fb629debbc9e4",
+    "CHEM-FLOW-0007": "7c468d146877af88a09e85bef99a3019cc55d069a770207afb4c476c908851bb",
+    "CHEM-FLOW-0006": "f8b6a56b64c81994211736b896c003fe77cb7f3a9a6a949ae802dfa280196e35",
+    "CHEM-FLOW-0008": "86ba13584488a0534f291f2c19623c5b5c07b1f16dff6d2a2360334cbeecc839",
+    "CHEM-FLOW-0009": "09cacc4f08168088fbe144703c0f0dd5cbebca2dd66803df6c8db87235dfb09a",
+    "CHEM-FLOW-0010": "2c502babf858a5fe0d090985ed1422406acba1fb4b942c356e12030c57a9b1d8",
+    "CHEM-FLOW-0011": "e4b8ee67e3130721491f3d7ebb56b74d769e279d0751ec9c8f21c692beab76dd",
+    "CHEM-FLOW-0012": "795f995337ff5a4678bea99041799e71a8d7cd72134a9189b8f2f09bcf305d79",
+    "CHEM-PRIN-0036": "ee50e0a251ebeaf0f5775650ca9eadf15465b6779f2067b719425abbdb749d6e",
+    "CHEM-PRIN-0040": "b4d66f9cc4160bc0ad370ce562b09356dfe3b6b12261e223459cfec89fa0b49c",
+    "CHEM-BASE-0001": "e97a47e88825673d35e82997fa0b3d786e3abfa19c53f41d255daba626667e45",
+    "CHEM-BASE-0002": "fbf7a8c96f7cde4dfbfb8999a7522cf5421b04413751eb6953aee8cc0d1e7044",
+    "CHEM-BASE-0003": "3e453edfbb5e036b087548af98ba45ac8070a968d1aba2282fcfe9e404420821",
+    "CHEM-BASE-0004": "cc9580d8135eb592c3cb7079318d4c39375db7576f0a556bd780baa18c150d72",
+    "CHEM-BASE-0005": "634122a9d4c269fe62299c1d65c6e52a1831aef9382249be3158a7faf96a6c17",
+    "CHEM-BASE-0006": "54a72b5092c012c0c1c1516157a5d7b50a084b9c6204fbd5e3329abf52f0f04b",
+    "CHEM-BASE-0007": "13614a07a890c2a6bfa9bdbcb13e477549d3382c6a80e59628134bd0be252384",
+    "CHEM-BASE-0008": "601f3eda040721a770b8d0ee445cfef71b4f84752547cc670688c09788cadf1f",
+    "CHEM-BASE-0009": "9fce41dd22d65911b4fe0448b0988ac468903e43f7f61897f13b9d62fccd2672",
+    "CHEM-BASE-0010": "36fcf499ca7f025711c08b9b494c80e02389edb0e7efc3d236a4d33bcf22bd1c",
+    "CHEM-BASE-0011": "ff61be973dd33d300e359aa071cbae299aec82161661eac0eb5ecbe534901567",
+    "CHEM-BASE-0014": "0b869e117ad6d02d285668955c04433dce18836ad9a6ca8bcaaf6b741c28239f",
+    "CHEM-BASE-0015": "48125c16c08327e1817733cf202edec26124aff97facdf66b33aafe1f39d28a1",
+    "CHEM-BASE-0016": "697c69d872b0ae05bdc8ed746cb976fc63ba5cb9f61f3d6595c7f4f11cb76d48",
+    "CHEM-BASE-0017": "16f43aa3a05acbaf44754d033fb45c2e09efe548849010416a6e769ca68cfd13",
+    "CHEM-BASE-0018": "551828246d4540d423507ccb5253fbb935b006045ee41150403a662446f2ff49",
+    "CHEM-BASE-0019": "321ab43d2aaa85a0de81cc021fcbd9c1ce38811ef8a717c44c28d0e76cceb981",
+    "CHEM-BASE-0020": "95f9a83dcba1ea89397bf3bd0bc56691351b49833f5c43633e46a53786c4f46c",
+    "CHEM-BASE-0021": "d86de2995432d2f009a6dbd84466dbb5aa5fb0e514c57f0b623ef6537d303fe2",
+    "CHEM-BASE-0022": "2718e047d9c4e49b8f47fea0f4a8e9a5e6f26d220defe3cf1e681a2ce5b9e43a",
+    "CHEM-BASE-0023": "35c499f7d283d284c53ab8e76d9347968d39ca89bcde528f034349936dfb80ca",
+    "CHEM-BASE-0024": "3cffeceae81f4afe4b8963209e266aa3423ba19211e2fdb72ef7aec69aef8eeb",
+    "CHEM-ELEM-0001": "1a16a7559495de0571b494c93fe1584b76a9b58d0aa7c4cc8c4b5109d8fb3d53",
+    "CHEM-ELEM-0002": "31ea29772e1a79bd5a0c44a2a8d46235a367fa8bcefcbde8a6c534679d070d02",
+    "CHEM-ELEM-0003": "5a1e4fbe823fb8f95bb15cf27abb945a2e9a8fe8118741f8a750265203a8169b",
+    "CHEM-ELEM-0004": "50d6d724468252f60f2b29903d9de7ef24b611b5347a20a342e544aa27f43773",
+    "CHEM-ELEM-0005": "07a2f581a702d910dece2b7861d2bc2c9b6b4e32351e2f1b745ca14971c4aa06",
+    "CHEM-ELEM-0006": "5364ffb8bc13051a16f88cbf878d5cbfa04eb3ae41ff6a8c3dc8f2173798ca48",
+    "CHEM-ELEM-0007": "d111c421b4a13b2eb8c0a4c4e7a2ce069f7389fdbc34525eeda958e73dd80fb8",
+    "CHEM-ELEM-0008": "a7f5c83d6cca767c70211cc1a82a5be2006a059e32d85ab77a8581c71e0b8b0b",
+    "CHEM-ELEM-0009": "c90c18de1f7d31d4c721585f9fa6d3b52af5ac35c0bac0531bd6acf35bec1b71",
+    "CHEM-ELEM-0010": "5b7ddb0ceeb254c810988c493666b745fbb1a10ed16bb2000e2790fddb501834",
+    "CHEM-ELEM-0011": "3bbb9c1337dbc77d6d26d8513a9072c3f806f50a81feba800df30cb41146aa59",
+    "CHEM-ELEM-0012": "603188cbdf5e065e5fd2b9ebd9d38444647c58f4f573832db6cf9d60f105779e",
+    "CHEM-ELEM-0013": "c206532f87285f1f652c231a785791447a44e2d77e302e5faf79530879b5b221",
+    "CHEM-ELEM-0014": "fe275c17387c0e318681e74b1480abe26a1baa791153bb22aa1b66cfb83ae565",
+    "CHEM-ELEM-0015": "da0e372b693c67ba5a1ee0aa09718f71022457d3bad625fd163a738732615dea",
+    "CHEM-ELEM-0016": "d135a1a861af0cb3b6adcd4c80828c350c2eb7414cb99f1ee7f8d436bbb7cc2f",
+    "CHEM-ELEM-0017": "90e3bc0a548d2c3e3c64f26956c0bddfd864e89d81308f5fcfb26f044b1303d2",
+    "CHEM-ELEM-0018": "1da53cc583e7ed6f815b545eb10d077cabcb81a7e0abb17a05e57da32d939051",
+    "CHEM-ELEM-0019": "cbd8261523c42a36f0aaa5361563aebbe29c62817b1f4d0f5011409d15902824",
+    "CHEM-ELEM-0020": "223d139957f928bac22a3629a287e13aade96806f457e166357d479085916f65",
+    "CHEM-ELEM-0021": "a52287b487da95647e7880d73b98d3fe25a88c8fd2722b15460b7ac3cdae45a1",
+    "CHEM-ELEM-0022": "614639311c6e8438c55ef608e5058a6ac45eea19b87cf29a8dbee842ffa3272d",
+    "CHEM-ELEM-0023": "f2126dddd5c553cff68059688da46a5db2f811e44d0e2acb9c5f9eb96cf56dcb",
+    "CHEM-ELEM-0024": "76db2d646a1c745fd80d102a1bac28a6e0c45f1e8ef768eb352288fab1e10e8e",
+    "CHEM-ELEM-0025": "b47878ef095d8f92d9f2e00f9912f12d47346d6c35f144b60aaa8df90961b3b2",
+    "CHEM-ELEM-0026": "42783f26f7ed868b6bc6ec8a489234abb3d8fb18aaf61dbfeb3023f16a5efb34",
+    "CHEM-ELEM-0027": "a87966ea281b8008483e27d05d2a9e0b10b11755a68b5ffea9703375f2b5bc86"
+  },
+  "submissions": {
+    "CHEM-ELEM-0028": {
+      "batch": "silica-carbon-metallurgy-five",
+      "lesson_sha256": "394a9c1d79ae05c1f0465c9dce8a27e138ac5fd54042c217697093e1f071f44a",
+      "svg_sha256": "d88889785bdc725aa9bc6966b4b87d45218a4abea18e90fc7087c2254b304061",
+      "asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0028.svg"
+    },
+    "CHEM-ELEM-0029": {
+      "batch": "silica-carbon-metallurgy-five",
+      "lesson_sha256": "b0e45d2d750e6444fc3bd9b3f09a53b7cb0b908d72f4da1f2ed1d147de19edd3",
+      "svg_sha256": "bbfa4f83e17e1620b0d6271dcb8aad208dcb092fac2b578296979cb03b63c95e",
+      "asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0029.svg"
+    },
+    "CHEM-ELEM-0030": {
+      "batch": "silica-carbon-metallurgy-five",
+      "lesson_sha256": "7efac3067ce48a65fdb7f8c6c424f75bccab4101cc15aaf36bb5916feac408ba",
+      "svg_sha256": "d009023f04e1ea99a20aedc9cff23a22e493bed092b6c4a8aaef58fba89be578",
+      "asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0030.svg"
+    },
+    "CHEM-ELEM-0031": {
+      "batch": "silica-carbon-metallurgy-five",
+      "lesson_sha256": "42f655fc3cc215d283c88c210cba8e8ccfbb15d103f6b2498db4ea03016b34fd",
+      "svg_sha256": "6b14e2797e24ecee6ca0f13cea4289b4b5dcc526d8806ba7e18845d9674703a2",
+      "asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0031.svg"
+    },
+    "CHEM-ELEM-0032": {
+      "batch": "silica-carbon-metallurgy-five",
+      "lesson_sha256": "a9e5afde0048513436048d62c3857f1caf79d3f73920eb2a229c1d1840f07d8a",
+      "svg_sha256": "c90c1254f92be53c9690ba54b56d159b2264d734f093f66fdcf3e7b8ba650c21",
+      "asset": "assets/diagrams/silica-carbon-metallurgy-five-CHEM-ELEM-0032.svg"
+    }
+  },
+  "accepted_files": [
+    {
+      "path": "docs/collaboration/configs/silica-carbon-metallurgy-five.json",
+      "sha": "947ac9809267272e77a783e6ae4edc99187bb704"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/PROMPT.txt",
+      "sha": "e275f487a0e93af61603d4c8cedc7a0dfc1330e9"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/TASK.md",
+      "sha": "9069b94eb47f20d252e878febe388fdbafc0453a"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/config.json",
+      "sha": "947ac9809267272e77a783e6ae4edc99187bb704"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/frozen/docs/collaboration/sources/silica-carbon-metallurgy-five/source-map.md",
+      "sha": "b2793773043d9a82f9528b281d5cedf92ec7a6ba"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/frozen/docs/collaboration/sources/silica-carbon-metallurgy-five/source-provenance.json",
+      "sha": "21c8c12db6f0f1968a8e01d0c6783b16942c5ea9"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/frozen/docs/collaboration/sources/silica-carbon-metallurgy-five/source-snapshot.json",
+      "sha": "e5ee8787addd252e1e6b3bbb2781ee97af66dd19"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/manifest.json",
+      "sha": "5fe3205b406e4b50fe0317776c7f453c2d9a67ea"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0028/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0028/lesson.json",
+      "sha": "d559f7bd6fa3268d48644c5bf0ef1e23ad3d2b5e"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0029/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0029/lesson.json",
+      "sha": "17d90631f527b47556baf92e6eacc6d6d6aeeed2"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0030/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0030/lesson.json",
+      "sha": "65c00b2f2084815c11a9945b2fb8cad7af67dbdd"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0031/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0031/lesson.json",
+      "sha": "044d3ad5fe57e66026e65057c101b482e1bb9f2f"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0032/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/CHEM-ELEM-0032/lesson.json",
+      "sha": "3fbe64cdb3d2301dc1dc41b10b1a4bf69220e63e"
+    },
+    {
+      "path": "docs/collaboration/packets/silica-carbon-metallurgy-five/templates/review.json",
+      "sha": "2052f2581641a7ded78b0d2d9f610b5ef8b2ef70"
+    },
+    {
+      "path": "docs/collaboration/sources/silica-carbon-metallurgy-five/source-map.md",
+      "sha": "b2793773043d9a82f9528b281d5cedf92ec7a6ba"
+    },
+    {
+      "path": "docs/collaboration/sources/silica-carbon-metallurgy-five/source-provenance.json",
+      "sha": "21c8c12db6f0f1968a8e01d0c6783b16942c5ea9"
+    },
+    {
+      "path": "docs/collaboration/sources/silica-carbon-metallurgy-five/source-snapshot.json",
+      "sha": "e5ee8787addd252e1e6b3bbb2781ee97af66dd19"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0028/diagram.svg",
+      "sha": "9de4bbf14455117f2eb08b2164a7386409df9bd2"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0028/lesson.json",
+      "sha": "4ffe65db2baf24a5075bbc3a0674448d0650484f"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0029/diagram.svg",
+      "sha": "e048864de73d2befbdf51c43d78678564074b527"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0029/lesson.json",
+      "sha": "32660a0ac4205dbcc23cf20d21ed7862c09f3c9c"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0030/diagram.svg",
+      "sha": "4a5fd18b9ab75b272f5dae19cd5f3b2cab5d84e2"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0030/lesson.json",
+      "sha": "59804e482158bbb7287e78f642a35770323c363a"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0031/diagram.svg",
+      "sha": "9cbe7333355a15df0479059d6184d1a55d284e05"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0031/lesson.json",
+      "sha": "1e40ab0781fce1dd131a4ad2fb125f8795890ab4"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0032/diagram.svg",
+      "sha": "7e896a6d4e8279f7cd9f9af2e835342a0bb3e8b2"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/CHEM-ELEM-0032/lesson.json",
+      "sha": "d2aed2b5da9a7143b503f8f2b4b035e37b9af14d"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/evidence/check.json",
+      "sha": "bee56c8bb365415004e3d94b8b745903d550dde2"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/evidence/handoff.md",
+      "sha": "b4a2d3513f1855f51b0568376f21695ca0a395ff"
+    },
+    {
+      "path": "docs/collaboration/submissions/silica-carbon-metallurgy-five/review.json",
+      "sha": "779f723aa4726fa0b58bf996241721a12663efd1"
+    }
+  ],
+  "author_delivery_count": 13,
+  "fixed_contract_count": 22,
+  "protected_blobs": {
+    "js/data/chemistry.js": "e4c35a82659fd2283182d969361e1a5f63d7c23e",
+    "js/ui/pages-physics.js": "df856b94cc57a7fa4fd3f83ce35dd6158e9c6670",
+    "js/ui/pages-teaching.js": "293949acb71d7d9ce209a002e7030c5b8c4338ea",
+    "js/core/learning_checks.js": "45bac8c7bbbaa5fd3e240cd04eedde473d916f3a",
+    "js/core/ai.js": "f74f57a774655f499a511ee3fd7713c55f4c6963",
+    "js/core/math_plot.js": "4c63628e4985383536b1a8884dbf05e0bc166c43",
+    "js/ui/study-assist.js": "516b7a440afcf83ac20d5bab0f425fd19b42a901",
+    "js/ui/desktop-window.js": "b0e6335ba8b40793f7431ec4a874fea6e75a5918",
+    "js/ui/reference-panels.js": "3468e584ce8cc97be46017c8153d0e75f54ab842"
+  },
+  "published_board_sha": "92c7fec774e4e5118f1e3dee66c16efb08fb2a55"
+}

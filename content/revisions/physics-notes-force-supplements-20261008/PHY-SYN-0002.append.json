@@ -1,0 +1,26 @@
+{
+  "knowledge_id": "PHY-SYN-0002",
+  "baseline_commit": "e9bc25fd0ca4e313c92c2b1953543c86dee5752d",
+  "operation": "append-concept-review",
+  "concept_review_append": [
+    {
+      "title": "同速检查写成不等式：斜带是否能一直带着走",
+      "body": "把原水平模型迁移到倾角θ的恒速直传送带，且沿带方向没有其他外力、物块持续贴带。设想物块与带保持同速，则沿带加速度必须为零，所需静摩擦向上、大小mg sinθ，法向力N=mg cosθ。因此只有μs≥tanθ时这一随带匀速状态才可行。μs表示最大静摩擦系数，不能用只给出的μk代替；题目没有说明两者关系时，同速后的分支可能缺条件。等号是理想临界可行状态，不能仅由同速判成滑动或判摩擦为零。"
+    },
+    {
+      "title": "一个明确不能保持同速的分支：摩擦转向但加速度不反向",
+      "body": "原创迁移示例：传送带沿37°斜面向下以10 m/s匀速运行，长16 m，物块从上端静止放上；取g=10 m/s²、sin37°=0.60、cos37°=0.80，并明确取μs=μk=0.50。物块比带慢时，相对带向上滑，滑动摩擦向下，a1=g(sinθ+μk cosθ)=10 m/s²；1 s后达到带速，沿带位移5 m。同速时所需向上静摩擦为0.60mg，超过0.40mg的上限，故不能保持共速。物块随后比带快、相对带向下滑，摩擦转向上，但a2=g(sinθ−μk cosθ)=2 m/s²仍向下，物块继续加速。"
+    },
+    {
+      "title": "分段速度图必须接上同一初态，并在出口停止计算",
+      "body": "前述16 m斜带示例在t=1 s处速度连续为10 m/s，加速度由10变为2 m/s²；没有水平带的匀速段。剩余11 m满足11=10τ+τ²，正根τ=1 s，所以总用时2 s，离带速率12 m/s。v-t图上斜率变小但仍为正，折点速度没有跳变。若带长不足5 m，就在第一段先离带；若提高μs至能满足静摩擦上限，又可能进入恒速分支。本例的数值和系数是单独声明的迁移条件，不替换原水平母题或训练题。"
+    }
+  ],
+  "source_append": {
+    "id": "physics-handwritten-notes-2015-selective-forces",
+    "title": "高考学霸笔记·物理手写版（2015年1月版）",
+    "url": "https://drive.google.com/file/d/1HXTiHZY4LJb_nQhVPct_EWREP2Ui0Fbj/view",
+    "scope": "PDF第150页／书页142：斜传送带相对滑动与摩擦转向；迁移示例明确补足μs=μk条件，数值独立复算。"
+  },
+  "preserve": "All existing keys, lesson/question/example identity and order, original problems and content, and learner records. No new guide or question."
+}

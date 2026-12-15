@@ -1,0 +1,1920 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "biology",
+  "module": "GAOKAO2022",
+  "module_name": "2022 福建高考生物",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-BIO-2022-01",
+      "knowledge_id": "BIO-CELL-0021",
+      "chapter": "分子与细胞",
+      "section": "细胞呼吸与光合作用的场所",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第1题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "下列关于黑藻生命活动的叙述，错误的是（　）",
+      "options": [
+        "叶片细胞吸水时，细胞液的渗透压降低",
+        "光合作用时，在类囊体薄膜上合成 ATP",
+        "有氧呼吸时，在细胞质基质中产生 CO2",
+        "细胞分裂时，会发生核膜的消失和重建"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "thinking": {
+        "breakthrough": "四个选项各说一件事，不能凭语感猜“哪项说得太绝对”，而要逐项核对“过程—场所—产物”三者的对应：吸水看细胞液浓度怎么变，光反应看 ATP 在哪里生成，有氧呼吸看 CO2 在哪一步、哪个部位产生，分裂看核膜何时解体与重建。",
+        "pitfall": "把“有氧呼吸第一阶段在细胞质基质”直接推广成“细胞质基质里有氧呼吸产生 CO2”，忽略 CO2 来自第二阶段（线粒体基质中丙酮酸与水的反应）；也有人把 CO2 的产生误记在线粒体内膜。"
+      },
+      "analysis": [
+        "第一步（明确判断口径）：本题选“错误”的叙述，四个选项分别涉及水分代谢、光合作用、有氧呼吸和细胞分裂，需要逐项核对场所与结果是否对应，而不能只看某一句是否“像课本原话”。",
+        "第二步（核对 A、B）：叶片细胞吸水时，细胞液被稀释、浓度下降，渗透压随之降低，A 正确；光反应在叶绿体类囊体薄膜上进行，通过光合磷酸化把光能转为 ATP 中活跃的化学能并生成 NADPH，B 正确。",
+        "第三步（核对 C、D 并锁定答案）：真核细胞有氧呼吸第一阶段（糖酵解）在细胞质基质中进行，只把葡萄糖分解为丙酮酸，不产生 CO2；CO2 产生于第二阶段，即丙酮酸和水在线粒体基质中反应，故 C 把场所写错；有丝分裂前期核膜解体、末期重新形成核膜，D 正确。故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": false
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "光合作用",
+        "有氧呼吸",
+        "渗透压"
+      ],
+      "secondary_ids": [
+        "BIO-CELL-0025",
+        "BIO-CELL-0017",
+        "BIO-CELL-0032"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-02",
+      "knowledge_id": "BIO-GENE-0024",
+      "chapter": "遗传与进化",
+      "section": "基因组信息与基因表达调控",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第2题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "科研人员在 2003 年完成了大部分的人类基因组测序工作，2022 年宣布测完剩余的 8%序列。这些序列富含高度重复序列，且多位于端粒区和着丝点区。下列叙述错误的是（　）",
+      "options": [
+        "通过人类基因组可以确定基因的位置和表达量",
+        "人类基因组中一定含有可转录但不翻译的基因",
+        "着丝点区的突变可能影响姐妹染色单体的正常分离",
+        "人类基因组测序全部完成有助于细胞衰老分子机制的研究"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "thinking": {
+        "breakthrough": "先想清楚“测序测到了什么”：测序得到的是碱基排列顺序，据此能确定基因以及重复序列在染色体上的位置；但一个基因在什么细胞、什么时候表达、表达多少，取决于调控序列、表观修饰和环境信号，序列本身给不出“表达量”，A 项的破绽就在这里。",
+        "pitfall": "把“基因组测序完成”等同于“把基因的功能和表达都弄清楚了”，于是放过 A；也有人认为重复序列“没用”，从而怀疑测序对衰老研究的价值，误选 D。"
+      },
+      "analysis": [
+        "第一步（界定测序能提供的信息）：人类基因组计划测定的是染色体 DNA 的碱基序列，结果能确定基因及大量重复序列的位置与排列关系，属于“结构与位置”层面的信息。",
+        "第二步（判断 A、B）：基因是否表达、表达量高低由启动子等调控序列、表观遗传修饰和细胞内外信号共同决定，仅凭序列不能确定表达量，A 错误；基因组中确有转录却不翻译的基因（如 rRNA 基因、tRNA 基因等非编码 RNA 基因），B 正确。",
+        "第三步（核对 C、D 并锁定答案）：着丝点（着丝粒）区是姐妹染色单体相连并与纺锤丝（动粒）连接的部位，该区域序列或结构改变可能干扰姐妹染色单体的正常分离，C 正确；端粒与着丝点区高度重复序列的测定，为研究端粒缩短与细胞衰老的分子机制提供了序列基础，D 正确。故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "人类基因组",
+        "基因表达",
+        "端粒与衰老"
+      ],
+      "secondary_ids": [
+        "BIO-GENE-0023",
+        "BIO-CELL-0035"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-03",
+      "knowledge_id": "BIO-CELL-0033",
+      "chapter": "分子与细胞",
+      "section": "细胞分化与细胞周期",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第3题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "我国科研人员在航天器微重力环境下对多能干细胞的分化进行了研究，发现与正常重力相比，多能干细胞在微重力环境下加速分化为功能健全的心肌细胞。下列叙述错误的是（　）",
+      "options": [
+        "微重力环境下多能干细胞和心肌细胞具有相同的细胞周期",
+        "微重力环境下进行人体细胞的体外培养需定期更换培养液",
+        "多能干细胞在分化过程中蛋白质种类和数量发生了改变",
+        "该研究有助于了解微重力对细胞生命活动的影响"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "A",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "thinking": {
+        "breakthrough": "先把“心肌细胞”定性：它是高度分化的细胞，已退出细胞周期、通常不再分裂；多能干细胞则能持续增殖。细胞周期的前提是“连续分裂”，一旦其中一个细胞不再分裂，“具有相同的细胞周期”这句就不成立。",
+        "pitfall": "题干反复强调“加速分化为功能健全的心肌细胞”，容易让人顺着“细胞在变多、在生长”的语感，默认心肌细胞也在同步分裂，把“分化”与“继续增殖”混为一谈。"
+      },
+      "analysis": [
+        "第一步（明确判断口径）：本题选“错误”的叙述。A 涉及细胞周期，B 涉及动物细胞培养的条件，C 涉及分化的分子基础，D 涉及研究的科学意义，需要先判断心肌细胞是否还有细胞周期。",
+        "第二步（判断 A）：细胞周期指连续分裂的细胞从一次分裂完成到下一次分裂完成所经历的全过程。心肌细胞是高度分化的细胞，通常不再分裂，没有细胞周期；多能干细胞可持续增殖，两者细胞周期并不相同，A 错误。",
+        "第三步（核对 B、C、D 并锁定答案）：体外培养人体细胞时，营养物质被消耗、代谢废物积累、pH 改变都会影响细胞状态，需定期更换培养液，B 正确；分化是基因选择性表达的结果，细胞中蛋白质的种类和数量会发生改变，C 正确；微重力下多能干细胞加速分化为心肌细胞，说明重力环境会影响细胞的生命活动，该研究有助于认识这种影响，D 正确。故选 A。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": false
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "细胞分化",
+        "干细胞",
+        "细胞周期"
+      ],
+      "secondary_ids": [
+        "BIO-CELL-0034",
+        "BIO-CELL-0031"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-04",
+      "knowledge_id": "BIO-HOME-0019",
+      "chapter": "稳态与调节",
+      "section": "疫苗、抗体与抗原特异性",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第4题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "新冠病毒通过 S 蛋白与细胞膜上的 ACE2 蛋白结合后侵染人体细胞。病毒的 S 基因易发生突变，而 ORF1a/b 和 N 基因相对保守。奥密克戎变异株 S 基因多个位点发生突变，传染性增强，加强免疫接种可以降低重症发生率。下列叙述错误的是（　）",
+      "options": [
+        "用 ORF1a/b 和 N 基因同时作为核酸检测靶标，比仅用 S 基因作靶标检测的准确率更高",
+        "灭活疫苗可诱导产生的抗体种类，比根据 S 蛋白设计的 mRNA 疫苗产生的抗体种类多",
+        "变异株突变若发生在抗体特异性结合位点，可导致相应抗体药物对变异株效力的下降",
+        "变异株 S 基因的突变减弱了 S 蛋白与 ACE2 蛋白的结合能力，有利于病毒感染细胞"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "4",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "thinking": {
+        "breakthrough": "把四个选项拆成四条独立机制链：核酸检测靠碱基互补配对锁定保守区，疫苗靠抗原种类决定抗体种类，抗体药物靠表位特异性起作用，病毒侵染靠 S 蛋白与 ACE2 结合。D 项的破绽是自相矛盾——结合是侵染的第一步，结合能力减弱应使侵染变难，而不是“有利于感染”。",
+        "pitfall": "题干先说“传染性增强”，学生容易顺势把 D 读成“变异株更易感染”，忽略 D 把原因写成“减弱了与 ACE2 的结合能力”，而传染性增强实际上来自免疫逃逸等因素，与结合能力减弱不是一回事。"
+      },
+      "analysis": [
+        "第一步（明确判断口径）：本题选“错误”的叙述，四个选项分别考查核酸检测靶标的选择、不同疫苗诱导抗体种类的多少、抗体药物的效力变化、病毒侵染能力的变化，需逐条还原机制。",
+        "第二步（核对 A、B）：核酸检测依赖引物与模板的碱基互补配对，S 基因易突变，而 ORF1a/b 与 N 基因相对保守，用保守区作靶标可减少因突变造成的漏检，准确率更高，A 正确；灭活疫苗保留了病毒多种蛋白抗原，可诱导针对多种抗原的抗体，而 mRNA 疫苗只表达 S 蛋白，诱导的抗体种类相对较少，B 正确。",
+        "第三步（核对 C、D 并锁定答案）：抗体与抗原的结合具有特异性，若突变发生在抗体识别的表位，抗体药物对变异株的效力会下降，C 正确；S 蛋白与细胞膜上 ACE2 的结合是病毒侵入细胞的关键一步，结合能力减弱会使侵染效率下降，不可能“有利于病毒感染细胞”，D 错误。故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "新冠病毒",
+        "疫苗",
+        "抗原抗体特异性"
+      ],
+      "secondary_ids": [
+        "BIO-HOME-0017",
+        "BIO-GENE-0026"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-05",
+      "knowledge_id": "BIO-GENE-0034",
+      "chapter": "遗传与进化",
+      "section": "自然选择与耐药性的形成",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第8题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "青蒿素是治疗疟疾的主要药物。疟原虫在红细胞内生长发育过程中吞食分解血红蛋白，吸收利用氨基酸，血红蛋白分解的其他产物会激活青蒿素，激活的青蒿素能杀死疟原虫。研究表明，疟原虫 Kelch13 蛋白因基因突变而活性降低时，疟原虫吞食血红蛋白减少，生长变缓。同时血红蛋白的分解产物减少，青蒿素无法被充分激活，疟原虫对青蒿素产生耐药性。下列叙述错误的是（　）",
+      "options": [
+        "添加氨基酸可以帮助体外培养的耐药性疟原虫恢复正常生长",
+        "疟原虫体内的 Kelch13 基因发生突变是青蒿素选择作用的结果",
+        "在青蒿素存在情况下，Kelch13 蛋白活性降低对疟原虫是一个有利变异",
+        "在耐药性疟原虫体内补充表达 Kelch13 蛋白可以恢复疟原虫对青蒿素的敏感性"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "8",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "thinking": {
+        "breakthrough": "先把题干的因果链画出来：吞食血红蛋白→得到氨基酸（供生长）+ 产生激活青蒿素的产物（被杀）→Kelch13 活性降低则两头都少→长得慢但耐药。再用“突变不定向、选择只挑选”判断 B：耐药突变在使用青蒿素之前就已存在，青蒿素只是把耐药个体筛出来，不能说突变是选择“造成”的结果。",
+        "pitfall": "把“用青蒿素之后出现耐药”读成“青蒿素诱导了耐药突变”，混淆“选择”与“定向诱变”；另一处易错是把 C 判成错误，忘了“有利”要相对于特定环境而言。"
+      },
+      "analysis": [
+        "第一步（梳理题干因果链）：疟原虫吞食并分解血红蛋白，产物一方面提供氨基酸用于生长，另一方面激活青蒿素杀死虫体；Kelch13 蛋白活性降低使吞食减少，于是氨基酸供应不足、生长变缓，同时激活的青蒿素减少、虫体得以存活，表现为耐药。",
+        "第二步（核对 A、D）：耐药虫生长变缓的直接原因是血红蛋白分解提供的氨基酸减少，体外培养时外源添加氨基酸可补上这一环，使其恢复正常生长，A 正确；耐药源于 Kelch13 活性降低，补充表达 Kelch13 蛋白可恢复血红蛋白分解，使青蒿素被充分激活，从而恢复敏感性，D 正确。",
+        "第三步（判断 B、C 并锁定答案）：基因突变是不定向的，耐药突变在接触青蒿素之前就已产生，青蒿素只起选择作用，保留耐药个体、淘汰敏感个体，因此“突变是青蒿素选择作用的结果”颠倒了因果，B 错误；在青蒿素存在的环境中，Kelch13 活性降低的个体能存活并繁殖，相对于该环境属于有利变异，C 正确。故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "自然选择",
+        "耐药性",
+        "基因突变"
+      ],
+      "secondary_ids": [
+        "BIO-GENE-0026",
+        "BIO-GENE-0037"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-06",
+      "knowledge_id": "BIO-HOME-0025",
+      "chapter": "稳态与调节",
+      "section": "植物激素的相互作用与突变体分析",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第5题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "高浓度 NH4NO3 会毒害野生型拟南芥幼苗，诱导幼苗根毛畸形分叉。为研究高浓度 NH4NO3 下乙烯和生长素（IAA）在调节拟南芥幼苗根毛发育中的相互作用机制，科研人员进行了相关实验，部分结果如下图。注：甲是蛋白 M 缺失的 IAA 不敏感型突变体，乙是蛋白 N 缺失的 IAA 不敏感型突变体；ACC 是乙烯合成的前体；分叉根毛比率=分叉根毛数/总根毛数×100%。下列叙述正确的是（　）",
+      "options": [
+        "实验自变量是不同类型的拟南芥突变体、乙烯或 IAA",
+        "实验结果表明，IAA 对根毛分叉的调节作用具有两重性",
+        "高浓度 NH4NO3 下，外源 IAA 对甲的根系保护效果比乙的好",
+        "高浓度 NH4NO3 下，蛋白 M 在乙烯和 IAA 抑制根毛分叉中发挥作用"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-06-fig1.png",
+          "title": "原卷第5题配图",
+          "caption": "分叉根毛比率柱形图：纵轴为分叉根毛比率（%），横轴为野生型、甲（蛋白 M 缺失）、乙（蛋白 N 缺失）三组；图例为 NH4NO3、NH4NO3+ACC、NH4NO3+IAA 三种处理。野生型与乙加 ACC 或 IAA 后分叉率明显下降（乙加 IAA 降幅较小），甲三种处理的分叉率均接近 30%。",
+          "source": "2022年福建省普通高考生物第5题；content/raw_papers/biology/2022-fujian-gaokao-biology/page-02.jpg 上部"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "按“组别×处理”读柱形图：野生型只加高浓度 NH4NO3 时分叉率约 30%，再加 ACC 或 IAA 都降到约 3%，说明乙烯和 IAA 都能抑制根毛分叉；甲（缺蛋白 M）三种处理都维持在 30% 左右，说明 M 缺失后两者同时失效；乙（缺蛋白 N）加 ACC 降到约 3%、加 IAA 只降到约 24%，说明 N 只影响 IAA 这一路。把“谁失效、谁仍有效”对上号，就能判断 M、N 各自管哪条通路。",
+        "pitfall": "只盯甲、乙加 IAA 的柱高就下结论，漏看甲加 ACC 同样无效，从而错过“M 同时介导乙烯与 IAA 两条通路”；或看到加 IAA 后分叉率下降就说“两重性”，忘记两重性必须同时拿出低浓度促进、高浓度抑制的双向证据。"
+      },
+      "analysis": [
+        "第一步（读图与变量）：实验自变量是植株类型（野生型、甲、乙）和添加的试剂类型（NH4NO3、NH4NO3+ACC、NH4NO3+IAA），因变量是分叉根毛比率。A 把野生型也笼统说成“突变体”，又把加入的 ACC 直接说成乙烯，表述不准确，A 错误。",
+        "第二步（两重性）：与只加 NH4NO3 相比，野生型和乙加 IAA 后分叉率下降、甲基本不变，三种情况都没有出现低浓度促进的证据，不能说明 IAA 的作用具有两重性，B 错误。",
+        "第三步（比较甲、乙）：乙加 IAA 后分叉率明显低于甲，说明外源 IAA 对乙的根系保护效果更好，C 把两者说反了，错误。",
+        "第四步（锁定答案）：甲缺失蛋白 M 后，加 ACC 或加 IAA 都不能降低分叉率，说明 M 是乙烯和 IAA 抑制根毛分叉共同需要的作用环节，D 正确。故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "植物激素",
+        "乙烯",
+        "生长素",
+        "突变体分析"
+      ],
+      "secondary_ids": [
+        "BIO-HOME-0023",
+        "BIO-HOME-0024",
+        "BIO-EXPT-0004"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-07",
+      "knowledge_id": "BIO-GENE-0001",
+      "chapter": "遗传与进化",
+      "section": "减数分裂与配子多样性",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第6题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "某哺乳动物的一个初级精母细胞的染色体示意图如下，图中 A/a、B/b 表示染色体上的两对等位基因。下列叙述错误的是（　）",
+      "options": [
+        "该细胞发生的染色体行为是精子多样性形成的原因之一",
+        "图中非姐妹染色单体发生交换，基因 A 和基因 B 发生了重组",
+        "等位基因的分离可发生在减数第一次分裂和减数第二次分裂",
+        "该细胞减数分裂完成后产生 AB、aB、Ab、ab 四种基因型的精细胞"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "6",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-07-fig1.png",
+          "title": "原卷第6题配图",
+          "caption": "初级精母细胞染色体示意图：一对同源染色体上标有 a、A，另一对同源染色体上标有 b、B，两条非姐妹染色单体之间发生交叉互换。",
+          "source": "2022年福建省普通高考生物第6题；content/raw_papers/biology/2022-fujian-gaokao-biology/page-02.jpg 中部"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先看交叉互换发生在哪两条染色单体之间：一对同源染色体的非姐妹染色单体交换了带 A/a、B/b 位点的片段。原来连锁的是 A—B、a—b，交换后变成 A—b、a—B；再按“互换只改变基因组合、不改变等位基因总数”推出四种精细胞。",
+        "pitfall": "误以为互换使 A 与 B 重组（实际是 A 与 b、a 与 B 重组）；或认为等位基因分离只发生在减数第一次分裂，忽略互换后姐妹染色单体上也带等位基因，减数第二次分裂同样发生分离。"
+      },
+      "analysis": [
+        "第一步（识别行为）：图示同源染色体联会，非姐妹染色单体正在交叉互换，发生在减数第一次分裂前期。交叉互换是基因重组的来源之一，可增加配子种类，A 正确。",
+        "第二步（判断重组对象）：交换后 A 与 b、a 与 B 组合到同一条染色单体上，即基因 A 和基因 b、基因 a 和基因 B 发生重组，而不是 A 与 B 重组，B 错误。",
+        "第三步（分离时期）：减数第一次分裂同源染色体分离使等位基因分开；交叉互换后姐妹染色单体上可带有 A/a，减数第二次分裂姐妹染色单体分开时也会发生等位基因分离，C 正确。",
+        "第四步（配子类型）：不发生互换时只能产生 AB、ab 两种精细胞；图示互换后产生 AB、Ab、aB、ab 四种，且比例均等，D 正确。故选 B。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "减数分裂",
+        "交叉互换",
+        "基因重组"
+      ],
+      "secondary_ids": [
+        "BIO-GENE-0003",
+        "BIO-GENE-0011",
+        "BIO-GENE-0027"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-08",
+      "knowledge_id": "BIO-CELL-0029",
+      "chapter": "分子与细胞",
+      "section": "数学模型与曲线判读",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第7题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "曲线图是生物学研究中数学模型建构的一种表现形式。下图中的曲线可以表示相应生命活动变化关系的是（　）",
+      "options": [
+        "曲线 a 可表示自然状态下，某植物 CO2 吸收速率随环境 CO2 浓度变化的关系",
+        "曲线 a 可表示葡萄糖进入红细胞时，物质运输速率随膜两侧物质浓度差变化的关系",
+        "曲线 b 可表示自然状态下，某池塘草鱼种群增长速率随时间变化的关系",
+        "曲线 b 可表示在晴朗的白天，某作物净光合速率随光照强度变化的关系"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "7",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-08-fig1.png",
+          "title": "原卷第7题配图",
+          "caption": "未标注量纲的坐标图：曲线 a 从原点附近上升后趋于平缓（末端略降），曲线 b 先上升后下降并与横轴相交。",
+          "source": "2022年福建省普通高考生物第7题；content/raw_papers/biology/2022-fujian-gaokao-biology/page-02.jpg 下部"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先给两条曲线定性：a 升后趋于平台（末端略降），b 先升后降、最后回到零。再逐项问该过程会不会“回落到零”：CO2 吸收速率随 CO2 浓度只会升到饱和；葡萄糖协助扩散受载体数量限制升到平台；池塘草鱼种群呈 S 形增长，增长速率先升后降至零；晴天净光合速率随光照增强先升后饱和，不会回落到零。",
+        "pitfall": "把“净光合速率随光照强度”画成先升后降到零的 b 曲线，忽略强光下是趋于饱和；或把 CO2 吸收速率随 CO2 浓度误当成高浓度会抑制的下降曲线。"
+      },
+      "analysis": [
+        "第一步（读曲线）：曲线 a 从原点附近上升后趋于平缓、末端略降；曲线 b 先上升后下降，最终与横轴相交（降为零）。关键是判断哪个过程真的会“先升后降到零”。",
+        "第二步（排除 A、B）：自然状态下环境 CO2 浓度升高只会使光合速率增大到饱和，不会因浓度过高而下降，a 不符，A 错误；葡萄糖以协助扩散方式进入红细胞，运输速率随膜两侧浓度差增大而增大，但受膜上载体数量限制最终达到平台，不会下降，a 不符，B 错误。",
+        "第三步（确认 C）：自然状态下池塘草鱼种群数量呈 S 形增长，增长速率先增大后减小，种群数量达到环境容纳量时增长速率为零，b 曲线与之相符，C 正确。",
+        "第四步（排除 D）：晴朗白天净光合速率随光照强度增大先增大后趋于饱和；清晨或傍晚光照弱时净光合速率可小于零，但强光下不会回落到零，b 不符，D 错误。故选 C。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "数学模型",
+        "曲线判读",
+        "种群增长",
+        "光合作用"
+      ],
+      "secondary_ids": [
+        "BIO-EXPT-0008",
+        "BIO-CELL-0015",
+        "BIO-ECO-0005"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-09",
+      "knowledge_id": "BIO-GENE-0022",
+      "chapter": "遗传与进化",
+      "section": "翻译过程与终止密码子",
+      "subject": "biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "concept_essential",
+      "origin": "sourced",
+      "source": "2022年福建省普通高考生物第9题",
+      "source_year": 2022,
+      "region": "福建",
+      "stem": "无义突变是指基因中单个碱基替换导致出现终止密码子，肽链合成提前终止。科研人员成功合成了一种 tRNA（sup—tRNA），能帮助 A 基因第 401 位碱基发生无义突变的成纤维细胞表达出完整的 A 蛋白。该 sup—tRNA 对其他蛋白的表达影响不大。过程如下图。下列叙述正确的是（　）",
+      "options": [
+        "基因模板链上色氨酸对应的位点由 UGG 突变为 UAG",
+        "该 sup—tRNA 修复了突变的基因 A，从而逆转因无义突变造成的影响",
+        "该 sup—tRNA 能用于逆转因单个碱基发生插入而引起的蛋白合成异常",
+        "若 A 基因无义突变导致出现 UGA，则此 sup—tRNA 无法帮助恢复读取"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "9",
+      "source_kind": "gaokao",
+      "verbatim": true,
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-09-fig1.png",
+          "title": "原卷第9题配图",
+          "caption": "翻译过程示意图：正常读取时 tRNA 反密码子 ACC 与 mRNA 上的 UGG 配对并携带色氨酸；无义突变使 mRNA 出现终止密码子 UAG，翻译终止；sup—tRNA 的反密码子为 AUC，可识别 UAG，使翻译恢复读取。",
+          "source": "2022年福建省普通高考生物第9题；content/raw_papers/biology/2022-fujian-gaokao-biology/page-03.jpg 上部"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "把“基因突变”与“翻译补救”分成两层：无义突变改变的是 DNA 上的碱基对，模板链上对应的是 T 而不是 U；sup—tRNA 不改变基因，只是在翻译时用反密码子 AUC 识别 UAG，把终止密码子读成色氨酸，让肽链继续延伸。",
+        "pitfall": "把 mRNA 上的 UGG→UAG 直接说成“基因模板链上 UGG 变 UAG”（DNA 中无 U）；或认为 sup—tRNA“修复了基因 A”，把翻译水平的补救误当成基因修复；还容易忽略反密码子与密码子配对的专一性，以为一个 sup—tRNA 能识别所有终止密码子。"
+      },
+      "analysis": [
+        "第一步（明确突变层次）：无义突变是基因中碱基对的替换，转录出的 mRNA 上 UGG 变为 UAG；基因（DNA）中不含碱基 U，模板链对应位点应是含 T 的脱氧核苷酸序列，A 说“模板链上 UGG 变 UAG”混淆了 DNA 与 mRNA，错误。",
+        "第二步（判断作用层次）：图示 sup—tRNA 没有改变突变基因 A 的序列，而是在翻译时识别 UAG、使翻译继续进行，属于翻译水平的补救，B 错误。",
+        "第三步（适用范围）：题干与图示的 sup—tRNA 针对的是单个碱基替换产生的 UAG 终止密码子；单个碱基插入会造成移码突变、改变其后全部密码子，该 sup—tRNA 无法逆转，C 错误。",
+        "第四步（密码子专一性）：sup—tRNA 的反密码子为 AUC，按碱基互补配对只能识别 UAG；若无义突变产生的是 UGA，则不能配对，无法帮助恢复读取，D 正确。故选 D。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "逐字入库",
+        "翻译",
+        "终止密码子",
+        "无义突变",
+        "tRNA"
+      ],
+      "secondary_ids": [
+        "BIO-GENE-0021",
+        "BIO-GENE-0023",
+        "BIO-GENE-0026"
+      ]
+    },
+    {
+      "id": "GAOKAO-BIO-2022-10",
+      "subject": "biology",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "source": "2022年福建省普通高考生物第10题",
+      "source_year": 2022,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "取自 content/raw_papers/biology/2022-fujian-gaokao-biology/paper.pdf 第 15-16 页（高考直通车逐题详解）及 answers.txt；unofficial，未与考试院官方答案交叉核对。",
+      "verbatim": true,
+      "stem": "栅藻是一种真核微藻，具有生长繁殖快、光合效率高、可产油脂等特点。为提高栅藻的培养效率和油脂含量，科研人员在最适温度下研究了液体悬浮培养和含水量不同的吸附式膜培养（如图 1）对栅藻生长和产油量的影响，结果如图 2。\n回答下列问题：\n（1）实验中，悬浮培养和膜培养装置应给予相同的 ______（答出 2 点即可）。\n（2）为测定两种培养模式的栅藻光合速率，有人提出可以向装置中通入 $\\text{C}^{18}\\text{O}_2$，培养一段时间后检测 $^{18}\\text{O}_2$ 释放量。你认为该方法 ______（填“可行”或“不可行”），理由是 ______。\n（3）由图 2 的结果可知，膜培养的栅藻虽然叶绿素含量较低，但膜培养仍具有一定的优势，体现在 ______ ① ______。结合图 1，从影响光合效率因素的角度分析，膜培养具有这种优势的原因是 ______ ② ______。\n（4）根据图 2 的结果，对利用栅藻生产油脂的建议是 ______。",
+      "options": [],
+      "answer": "(1) 光照强度、通气量、接种量（答出 2 点即可）；(2) 不可行；C18O2 中的 18O 在暗反应中随 C18O2 转移到糖类等有机物中（C18O2→C3→CH218O），光反应释放的 O2 来自 H2O，排出的气体中检测不到 18O2；(3) ① 生物量（产率）和油脂产率较高；② 膜培养时栅藻更充分利用光照和 CO2（对光照和 CO2 的利用率更高）；(4) 使用 2% 琼脂浓度培养基对应含水量的膜培养方式",
+      "rubric": [
+        {
+          "point": "(1) 答出“光照强度、通气量、接种量（或培养时间等）”中的任意 2 点",
+          "score": 2
+        },
+        {
+          "point": "(2) 答出“不可行”",
+          "score": 1
+        },
+        {
+          "point": "(2) 阐明 C18O2 中的 18O 在暗反应中转移到糖类等有机物中，而光反应释放的 O2 来自 H2O，检测不到 18O2",
+          "score": 3
+        },
+        {
+          "point": "(3) ① 答出“生物量（产率）和油脂产率较高”",
+          "score": 2
+        },
+        {
+          "point": "(3) ② 阐明膜培养时栅藻能更充分利用光照和 CO2",
+          "score": 2
+        },
+        {
+          "point": "(4) 答出“使用 2% 琼脂浓度培养基对应含水量的膜培养方式”",
+          "score": 2
+        }
+      ],
+      "knowledge_id": "BIO-CELL-0030",
+      "secondary_ids": [
+        "BIO-CELL-0025",
+        "BIO-CELL-0026",
+        "BIO-CELL-0029",
+        "BIO-TECH-0004",
+        "BIO-EXPT-0004",
+        "BIO-EXPT-0009"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "区分同位素示踪中氧原子的两条独立去向（H2O→O2，CO2→糖类和水中的 O），并结合图 1 装置结构差异（膜培养将栅藻细胞集中铺展于透光玻璃盖下方的微孔滤膜表面，减少液体遮光与 CO2 扩散阻力）解释图 2 中“叶绿素含量较低但生物量与油脂产率反而更高”的现象。",
+        "pitfall": "第(2)问容易仅回答“氧气来自水”而漏掉“C18O2 中的 18O 转移到了糖类等有机物中”，或错误认为暗反应产生的水会立即大量光解释放 18O2 从而误判“可行”（实测短时间内无法靠 C18O2 释放量直接测定光合速率）；第(4)问只答“采用膜培养”而未指明柱形图中油脂产率最高的“2% 琼脂浓度”条件。"
+      },
+      "analysis": [
+        "第一步（分析第(1)问无关变量控制）：本实验在最适温度下比较培养模式和膜含水量对栅藻生长与产油的影响，自变量为培养模式与琼脂浓度（控制透过膜的水量）。光照强度、通气量（或 $\\text{CO}_2$ 供应）、接种量、培养时间等均为无关变量，在悬浮培养与膜培养装置中应保持相同且适宜。",
+        "第二步（分析第(2)问氧同位素示踪去向）：向装置中通入 $\\text{C}^{18}\\text{O}_2$ 后，暗反应阶段 $\\text{C}^{18}\\text{O}_2$ 与 $\\text{C}_5$ 结合生成 $\\text{C}_3$，随后被还原为含 $^{18}\\text{O}$ 的糖类等有机物（即 $\\text{C}^{18}\\text{O}_2\\rightarrow\\text{C}_3\\rightarrow\\text{CH}_2^{18}\\text{O}$）；而光合作用光反应阶段释放的 $\\text{O}_2$ 中的氧原子来自水的光解（$\\text{H}_2\\text{O}$），短时间内排出的气体中检测不到 $^{18}\\text{O}_2$，因此该方法不可行。",
+        "第三步（分析第(3)(4)问图 1 与图 2 关联及生产建议）：对照图 2 可知，与悬浮培养（生物量产率约 $48\\text{ g}\\cdot\\text{m}^{-2}\\cdot\\text{d}^{-1}$、油脂产率约 $7\\text{ g}\\cdot\\text{m}^{-2}\\cdot\\text{d}^{-1}$）相比，各琼脂浓度膜培养组的叶绿素含量（$\\text{mg}\\cdot\\text{g}^{-1}$）虽低于悬浮培养组，但生物量产率和油脂产率均显著更高。结合图 1 装置，悬浮培养中液体培养基会造成一定遮光且气体需溶解扩散进入液相，而膜培养使栅藻直接贴附在透光玻璃板盖下的微孔滤膜表层与空气接触，能够更充分地利用光照和 $\\text{CO}_2$，从而提高光合效率。在 $0.2\\%$、$0.9\\%$、$2\\%$ 和 $3\\%$ 四组琼脂浓度中，琼脂浓度为 $2\\%$ 时生物量产率和油脂产率均达到最高（油脂产率超过 $20\\text{ g}\\cdot\\text{m}^{-2}\\cdot\\text{d}^{-1}$），因此建议采用 $2\\%$ 琼脂浓度培养基对应含水量的膜培养方式生产油脂。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "光合作用",
+        "同位素标记",
+        "培养基",
+        "实验设计"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-10-fig1.png",
+          "title": "原卷第10题图1",
+          "caption": "栅藻液体悬浮培养（A）与吸附式膜培养（B）实验装置及琼脂浓度控水原理示意图。",
+          "source": "GAOKAO-BIO-2022-10；content/raw_papers/biology/2022-fujian-gaokao-biology/page-04.jpg"
+        },
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-10-fig2.png",
+          "title": "原卷第10题图2",
+          "caption": "悬浮培养与不同琼脂浓度（0.2%、0.9%、2%、3%）膜培养下栅藻的生物量产率、油脂产率（左轴，g·m⁻²·d⁻¹）及叶绿素含量（右轴，mg·g⁻¹）柱形图。",
+          "source": "GAOKAO-BIO-2022-10；content/raw_papers/biology/2022-fujian-gaokao-biology/page-04.jpg"
+        }
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "分子与细胞",
+      "section": "代谢示踪、明暗装置与证据限度"
+    },
+    {
+      "id": "GAOKAO-BIO-2022-11",
+      "subject": "biology",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "11",
+      "source_kind": "gaokao",
+      "source": "2022年福建省普通高考生物第11题",
+      "source_year": 2022,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "取自 content/raw_papers/biology/2022-fujian-gaokao-biology/paper.pdf 第 16-18 页（高考直通车逐题详解）及 answers.txt；unofficial，未与考试院官方答案交叉核对。",
+      "verbatim": true,
+      "stem": "下丘脑通过整合来自循环系统的激素和消化系统的信号调节食欲，是食欲调节控制中心。下丘脑的食欲调节中枢能调节 A 神经元直接促进食欲。A 神经元还能分泌神经递质 GABA，调节 B 神经元。GABA 的作用机制如图。回答下列问题：\n（1）下丘脑既是食欲调节中枢，也是 ______ 调节中枢（答出 1 点即可）。\n（2）据图分析，GABA 与突触后膜的受体结合后，将引发突触后膜 ______（填“兴奋”或“抑制”），理由是 ______。\n（3）科研人员把小鼠的 A 神经元剔除，将 GABA 受体激动剂（可代替 GABA 直接激活相应受体）注射至小鼠的 B 神经元区域，能促进摄食。据此可判断 B 神经元在食欲调节中的功能是 ______。\n（4）科研人员用不同剂量的 GABA 对小鼠灌胃，发现 $30\\text{ mg}\\cdot\\text{kg}^{-1}$ GABA 能有效促进小鼠的食欲，表明外源的 GABA 被肠道吸收后也能调节食欲。有人推测外源 GABA 信号是通过肠道的迷走神经上传到下丘脑继而调节小鼠的食欲。请在上述实验的基础上另设 4 个组别，验证推测。\n①完善实验思路：将生理状态相同的小鼠随机均分成 4 组。\nA 组：灌胃生理盐水；\nB 组：假手术 ＋ 灌胃生理盐水；\nC 组：假手术 ＋ ______；\nD 组：______ ＋ ______；\n（说明：假手术是指暴露小鼠腹腔后再缝合。手术后的小鼠均需恢复后再与其他组同时处理。）\n连续处理一段时间，测定并比较各组小鼠的摄食量。\n②预期结果与结论：若 ______，则推测成立。",
+      "options": [],
+      "answer": "(1) 体温（或血糖、水平衡）；(2) 抑制；GABA 与突触后膜上的受体结合后引起 Cl- 内流，静息电位的绝对值增大；(3) 抑制食欲（抑制摄食量）；(4) ① C 组：灌胃 30 mg·kg-1 GABA；D 组：切断迷走神经；灌胃 30 mg·kg-1 GABA；② A 组小鼠摄食量与 B 组差异不明显，C 组摄食量比 B 组高，D 组摄食量比 C 组低",
+      "rubric": [
+        {
+          "point": "(1) 答出“体温”“水平衡”或“血糖”等下丘脑调节中枢中的任意 1 点",
+          "score": 2
+        },
+        {
+          "point": "(2) 答出“抑制”",
+          "score": 1
+        },
+        {
+          "point": "(2) 阐明 GABA 与突触后膜受体结合后引起 Cl- 内流，导致静息电位绝对值增大",
+          "score": 2
+        },
+        {
+          "point": "(3) 答出“抑制食欲”（或“抑制摄食量”）",
+          "score": 2
+        },
+        {
+          "point": "(4) ① C 组填写“灌胃 30 mg·kg-1 GABA”",
+          "score": 1
+        },
+        {
+          "point": "(4) ① D 组填写“切断迷走神经”和“灌胃 30 mg·kg-1 GABA”",
+          "score": 3
+        },
+        {
+          "point": "(4) ② 完整写出三项对照预期：A 组与 B 组差异不明显，C 组比 B 组高，D 组比 C 组低",
+          "score": 3
+        }
+      ],
+      "knowledge_id": "BIO-HOME-0007",
+      "secondary_ids": [
+        "BIO-HOME-0005",
+        "BIO-HOME-0004",
+        "BIO-HOME-0014",
+        "BIO-HOME-0013",
+        "BIO-EXPT-0005",
+        "BIO-EXPT-0007"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "先读突触图抓住离子流向（Cl⁻ 通道开放内流→膜内外负电位差加大→突触后膜受抑制），再按“抑制的抑制等于促进”推知 B 神经元原本的功能是抑制食欲；最后在实验设计中用 A/B 排除假手术本身对摄食的干扰，用 B/C 验证 30 mg·kg⁻¹ GABA 的促食效应，用 C/D 验证迷走神经的传导必要性。",
+        "pitfall": "第(3)问见到“能促进摄食”就错答 B 神经元功能是“促进食欲”，忘记注射的是能抑制 B 神经元的 GABA 受体激动剂；第(4)问预期结果时漏掉比较 A 组与 B 组（说明手术创伤本身不影响实验结果），或未写明 GABA 剂量 30 mg·kg⁻¹。"
+      },
+      "analysis": [
+        "第一步（分析第(1)问下丘脑中枢功能）：下丘脑作为内分泌和神经调节的重要枢纽，除食欲调节中枢外，还是体温调节中枢、水盐平衡（渗透压）调节中枢和血糖平衡调节中枢等。",
+        "第二步（分析第(2)(3)问突触机制与 B 神经元功能）：观察突触结构图可见，突触前膜释放的 GABA 与突触后膜上的受体结合后，促使受体偶联的 $\\text{Cl}^-$ 通道开放，$\\text{Cl}^-$ 内流，使突触后膜内负外正的静息电位绝对值增大（发生超极化），更难产生动作电位，因此引发突触后膜抑制。在剔除 A 神经元后，向 B 神经元区域注射 GABA 受体激动剂相当于抑制 B 神经元的兴奋，结果促进了小鼠摄食，说明 B 神经元原本在食欲调节中发挥抑制食欲（抑制摄食量）的作用。",
+        "第三步（设计第(4)问验证实验与预期结果）：为验证“外源 GABA 信号经肠道迷走神经上传到下丘脑”，自变量分别为“是否进行假手术/切断迷走神经”以及“是否灌胃 $30\\text{ mg}\\cdot\\text{kg}^{-1}$ GABA”。在 A 组（灌胃生理盐水）和 B 组（假手术＋灌胃生理盐水）基础上，C 组作为有完整迷走神经的实验组，处理为假手术＋灌胃 $30\\text{ mg}\\cdot\\text{kg}^{-1}$ GABA；D 组阻断迷走神经通路，处理为切断迷走神经＋灌胃 $30\\text{ mg}\\cdot\\text{kg}^{-1}$ GABA。若推测成立，假手术本身不改变摄食（A 组小鼠的摄食量与 B 组差异不明显），完整的迷走神经通路可传递 GABA 促食信号（C 组小鼠的摄食量比 B 组高），而切断迷走神经后外源 GABA 的促食效应减弱或消失（D 组小鼠的摄食量比 C 组低）。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "下丘脑",
+        "突触传递",
+        "抑制性递质",
+        "假手术对照"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-11-fig1.png",
+          "title": "原卷第11题配图",
+          "caption": "神经递质 GABA 释放并与突触后膜受体结合引起 Cl⁻ 内流的作用机制示意图。",
+          "source": "GAOKAO-BIO-2022-11；content/raw_papers/biology/2022-fujian-gaokao-biology/page-05.jpg"
+        }
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "稳态与调节",
+      "section": "化学突触、递质与突触后效应"
+    },
+    {
+      "id": "GAOKAO-BIO-2022-12",
+      "subject": "biology",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "12",
+      "source_kind": "gaokao",
+      "source": "2022年福建省普通高考生物第12题",
+      "source_year": 2022,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "取自 content/raw_papers/biology/2022-fujian-gaokao-biology/paper.pdf 第 18-21 页（高考直通车逐题详解，并核对第 20-21 页 F1 泳道实际条带为 Lox-3、Lox-2、Lox-1 三条且无 7S 条带）。",
+      "verbatim": true,
+      "stem": "7S 球蛋白是大豆最主要的过敏原蛋白，三种大豆脂氧酶 Lox-1，2，3 是大豆产生腥臭味的原因。大豆食品深加工过程中需要去除 7S 球蛋白和三种脂氧酶。科研人员为获得 7S 球蛋白与三种脂氧酶同时缺失的大豆新品种，将 7S 球蛋白缺失的大豆植株与脂氧酶完全缺失的植株杂交，获得 $\\text{F}_1$ 种子。$\\text{F}_1$ 植株自交得到 $\\text{F}_2$ 种子。对 $\\text{F}_1$ 种子和 $\\text{F}_2$ 种子的 7S 球蛋白和脂氧酶进行蛋白质电泳检测，不同表现型的电泳条带示意如下图。\n注：图中黑色条带为抗原—抗体杂交带，表示相应蛋白质的存在。M 泳道条带为相应标准蛋白所在位置，$\\text{F}_1$ 种子泳道的条带待填写。\n根据电泳检测的结果，对 $\\text{F}_2$ 种子表现型进行分类统计如下表。\n| $\\text{F}_2$ 种子表现型 | | 粒数 |\n|---|---|---|\n| 7S 球蛋白 | 野生型 | 124 |\n| 7S 球蛋白 | 7S 球蛋白缺失型 | 377 |\n| 脂氧酶 Lox-1，2，3 | 野生型 | 282 |\n| 脂氧酶 Lox-1，2，3 | ① | 94 |\n| 脂氧酶 Lox-1，2，3 | ② | 94 |\n| 脂氧酶 Lox-1，2，3 | Lox-1，2，3 全缺失型 | 31 |\n回答下列问题：\n（1）7S 球蛋白缺失型属于 ______（填“显性”或“隐性”）性状。\n（2）表中①②的表现型分别是 ______、______。脂氧酶 Lox—1，2，3 分别由三对等位基因控制，在脂氧酶是否缺失的性状上，$\\text{F}_2$ 种子表现型只有四种，原因是 ______。\n（3）在答题卡对应的图中画出 F1 种子表现型的电泳条带 ______。\n（4）已知 Lox 基因和 7S 球蛋白基因独立遗传。图中第 ______ 泳道的种子表现型为 7S 球蛋白与三种脂氧酶同时缺失型，这些种子在 $\\text{F}_2$ 中的比例是 ______。利用这些种子选择并获得稳定遗传种子的方法是 ______。\n（5）为提高大豆品质，利用基因工程方法提出一个消除野生型大豆 7S 球蛋白过敏原的设想。______",
+      "options": [],
+      "answer": "(1) 显性；(2) ① Lox-1，2 缺失型；② Lox-3 缺失型（①与②可互换）；控制 Lox-1、2 的基因位于同一对同源染色体上并且不发生互换，控制 Lox-3 的基因位于另一对同源染色体上；(3) F1 种子泳道应出现 Lox-3、Lox-2、Lox-1 三条条带，不出现 7S 条带；(4) 4；3/64；将这些种子长成的植株自交，对单株所得的所有种子进行蛋白质电泳检测，若某植株所有种子均不出现 7S 球蛋白条带，则该植株的种子能稳定遗传；(5) 敲除 7S 球蛋白基因或导入 7S 球蛋白基因的反义基因，使 7S 球蛋白不能合成",
+      "rubric": [
+        {
+          "point": "(1) 答出“显性”",
+          "score": 2
+        },
+        {
+          "point": "(2) 答出①②分别为“Lox-1，2 缺失型”和“Lox-3 缺失型”（顺序可互换）",
+          "score": 4
+        },
+        {
+          "point": "(2) 阐明控制 Lox-1、2 的基因位于同一对同源染色体上且不发生互换，控制 Lox-3 的基因位于另一对同源染色体上",
+          "score": 2
+        },
+        {
+          "point": "(3) 画出或说明 F1 种子泳道有 Lox-3、Lox-2、Lox-1 三条条带且无 7S 条带",
+          "score": 2
+        },
+        {
+          "point": "(4) 答出第 4 泳道",
+          "score": 1
+        },
+        {
+          "point": "(4) 算出比例 3/64",
+          "score": 2
+        },
+        {
+          "point": "(4) 写出自交留种与单株全部种子电泳检测全无 7S 条带的筛选方法",
+          "score": 3
+        },
+        {
+          "point": "(5) 提出合理的基因工程设想（如敲除 7S 球蛋白基因或导入反义基因）",
+          "score": 2
+        }
+      ],
+      "knowledge_id": "BIO-GENE-0008",
+      "secondary_ids": [
+        "BIO-GENE-0005",
+        "BIO-GENE-0011",
+        "BIO-GENE-0030",
+        "BIO-EXPT-0014",
+        "BIO-TECH-0025"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "先按单性状拆分法统计 F2 分离比：7S 野生型 124∶缺失型 377 ≈ 1∶3，判定 7S 缺失型为显性；脂氧酶四种表型 282∶94∶94∶31 ≈ 9∶3∶3∶1，结合电泳图 1–8 泳道中 Lox-1 与 Lox-2 总是同存或同缺，确定控制 Lox-1 与 Lox-2 的两对基因完全连锁，整体与 Lox-3 基因遵循自由组合定律。",
+        "pitfall": "第(3)问受“野生型有条带”直觉误导，误以为 F1 泳道应该出现全部 4 条条带（包括 7S）；但 7S 缺失型是显性性状，双亲杂交得到的 F1 杂合子表现为 7S 缺失型，因此电泳图中 F1 泳道只有 Lox-3、Lox-2、Lox-1 三条条带而没有 7S 条带。第(4)问容易漏掉 7S 缺失型中杂合子占 2/4、纯合子占 1/4，误把全缺失比例算成 1/64 而非 3/64。"
+      },
+      "analysis": [
+        "第一步（分析第(1)问显隐性判断）：在 $\\text{F}_2$ 种子的 7S 球蛋白性状统计中，野生型有 $124$ 粒，7S 球蛋白缺失型有 $377$ 粒，两者比例约为 $1:3$（$377/124\\approx 3.04$），符合杂合子自交后代隐性与显性 $1:3$ 的分离比，说明 7S 球蛋白缺失型属于显性性状（野生型为隐性性状）。",
+        "第二步（分析第(2)问电泳泳道与连锁推理）：在 $\\text{F}_2$ 脂氧酶性状统计中，野生型 $282$ 粒、① $94$ 粒、② $94$ 粒、全缺失型 $31$ 粒，比例约为 $9:3:3:1$，相当于两对独立遗传等位基因自交的典型比例。对照 $\\text{F}_2$ 电泳示意图 1–8 号泳道：3 和 6 号泳道同时存在 Lox-1、2、3 三条带（野生型），4 和 5 号泳道三条带全无（全缺失型），1 和 8 号泳道只有 Lox-3 条带而同时缺少 Lox-1、2（即 Lox-1，2 缺失型），2 和 7 号泳道同时存在 Lox-1、2 而缺少 Lox-3（即 Lox-3 缺失型）。全图从未出现 Lox-1 与 Lox-2 分离的泳道，说明控制 Lox-1、2 的两对基因位于同一对同源染色体上且不发生互换，而控制 Lox-3 的基因位于另一对同源染色体上；因此①②的表现型分别为 Lox-1，2 缺失型和 Lox-3 缺失型（二者次序可互换）。",
+        "第三步（确定第(3)问 $\\text{F}_1$ 电泳条带）：7S 球蛋白缺失型亲本含野生型 Lox-1、2、3，脂氧酶全缺失型亲本含野生型 7S。二者杂交所得 $\\text{F}_1$ 在四对基因上均为杂合：由于 7S 缺失型为显性，Lox-1、2、3 存在（野生型）为显性，故 $\\text{F}_1$ 种子表现为 7S 球蛋白缺失且三种脂氧酶均正常存在，电泳检测时 $\\text{F}_1$ 种子泳道应出现 Lox-3、Lox-2、Lox-1 三条条带，不出现 7S 条带。",
+        "第四步（计算第(4)问双缺失比例与纯合筛选及第(5)问基因工程方案）：图中第 4 泳道既无 Lox-3、Lox-2、Lox-1 条带，也无 7S 条带，对应 7S 球蛋白与三种脂氧酶同时缺失型。Lox 基因和 7S 基因独立遗传，用拆分法计算其在 $\\text{F}_2$ 中的比例：7S 球蛋白缺失型（显性）占 $3/4$，Lox-1，2，3 全缺失型（双隐性纯合）占 $1/16$，因此同时缺失型比例为 $\\frac{3}{4}\\times\\frac{1}{16}=\\frac{3}{64}$。由于第 4 泳道种子在 Lox 上已为纯合隐性，在 7S 缺失性状上可能为显性纯合子或杂合子，可将这些种子种植长成植株并分别自交，对单株所结的全部种子进行蛋白质电泳检测；若某单株所有种子均不出现 7S 球蛋白条带（无性状分离），则该单株所结种子为纯合子，能稳定遗传。第(5)问要从根本上消除野生型大豆 7S 球蛋白过敏原，可通过基因敲除技术敲除 7S 球蛋白基因，或导入 7S 球蛋白基因的反义基因抑制其表达，使 7S 球蛋白不能合成。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "自由组合定律",
+        "基因连锁",
+        "杂交育种",
+        "蛋白电泳"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-12-fig1.png",
+          "title": "原卷第12题配图",
+          "caption": "F1 和 F2 大豆种子 7S 球蛋白及脂氧酶 Lox-1、2、3 的蛋白质电泳条带示意图（M 为标准蛋白泳道，1–8 为不同表型 F2 种子泳道）。",
+          "source": "GAOKAO-BIO-2022-12；content/raw_papers/biology/2022-fujian-gaokao-biology/page-06.jpg"
+        }
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "遗传与进化",
+      "section": "自由组合定律与拆分法"
+    },
+    {
+      "id": "GAOKAO-BIO-2022-13",
+      "subject": "biology",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2022-fujian-gaokao-biology",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2022年福建省普通高考生物第13题",
+      "source_year": 2022,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "answer_source_detail": "取自 content/raw_papers/biology/2022-fujian-gaokao-biology/paper.pdf 第 21-23 页（高考直通车逐题详解）及 answers.txt；unofficial，未与考试院官方答案交叉核对。",
+      "verbatim": true,
+      "stem": "美西螈具有很强的再生能力。研究表明，美西螈的巨噬细胞在断肢再生的早期起重要作用。为研究巨噬细胞的作用机制，科研人员制备了抗巨噬细胞表面标志蛋白 CD14 的单克隆抗体，具体方法如下。回答下列问题：\n（一）基因工程抗原的制备\n（1）根据美西螈 CD14 基因的核苷酸序列，合成引物，利用 PCR 扩增 CD14 片段。已知 DNA 聚合酶催化引物的 $3'-\\text{OH}$ 与加入的脱氧核苷酸的 $5'-\\text{P}$ 形成磷酸二酯键，则新合成链的延伸方向是 ______（填“$5'\\rightarrow 3'$”或“$3'\\rightarrow 5'$”）。\n（2）载体和 CD14 片段的酶切位点及相应的酶切序列如图 1 所示。用 XhoⅠ 和 SalⅠ 分别酶切 CD14 和载体后连接，CD14 接入载体时会形成正向连接和反向连接的两种重组 DNA。可进一步用这两种限制酶对 CD14 的连接方向进行鉴定，理由是 ______。\n培养能表达 CD14 蛋白的大肠杆菌，分离纯化目的蛋白。\n（二）抗 CD14 单克隆抗体的制备流程如图 2 所示：\n（3）步骤①和步骤⑤分别向小鼠注射 ______ 和 ______。\n（4）步骤②所用的 SP2/0 细胞的生长特点是 ______。\n（5）吸取③中的上清液到④的培养孔中，根据抗原—抗体杂交原理，需加入 ______ ① ______ 进行专一抗体检测，检测过程发现有些杂交瘤细胞不能分泌抗 CD14 抗体，原因是 ______ ② ______。\n（6）步骤⑥从 ______ 中提取到大量的抗 CD14 抗体，用于检测巨噬细胞。",
+      "options": [],
+      "answer": "(1) 5'→3'；(2) 正向连接的重组 DNA 有这两种酶切位点（限制酶的识别序列）；而反向连接的重组 DNA 会形成新的序列，没有这两种酶的酶切位点（没有限制酶的识别序列）；(3) CD14 蛋白（CD14 抗原）；分泌抗 CD14 抗体的杂交瘤细胞；(4) 能在体外无限增殖；(5) ① CD14 蛋白；② 参与形成杂交瘤细胞的 B 淋巴细胞种类多，有的不能分泌抗 CD14 抗体；(6) 小鼠腹水",
+      "rubric": [
+        {
+          "point": "(1) 答出“5'→3'”",
+          "score": 2
+        },
+        {
+          "point": "(2) 阐明正向连接保留 XhoI 和 SalI 酶切位点，反向连接形成新序列、无这两种酶切位点",
+          "score": 3
+        },
+        {
+          "point": "(3) 步骤①答出“CD14 蛋白（或 CD14 抗原）”",
+          "score": 2
+        },
+        {
+          "point": "(3) 步骤⑤答出“分泌抗 CD14 抗体的杂交瘤细胞”",
+          "score": 2
+        },
+        {
+          "point": "(4) 答出“能在体外无限增殖”",
+          "score": 2
+        },
+        {
+          "point": "(5) ① 答出“CD14 蛋白”",
+          "score": 1
+        },
+        {
+          "point": "(5) ② 阐明参与融合的 B 淋巴细胞种类多，有的不能分泌抗 CD14 抗体",
+          "score": 2
+        },
+        {
+          "point": "(6) 答出“小鼠腹水”",
+          "score": 2
+        }
+      ],
+      "knowledge_id": "BIO-TECH-0014",
+      "secondary_ids": [
+        "BIO-TECH-0017",
+        "BIO-TECH-0018",
+        "BIO-TECH-0020",
+        "BIO-TECH-0022",
+        "BIO-TECH-0012",
+        "BIO-TECH-0004",
+        "BIO-GENE-0019"
+      ],
+      "tag_version": "v2",
+      "thinking": {
+        "breakthrough": "第(2)问比对图 1 中 XhoⅠ（5'-C↓TCGAG-3'）和 SalⅠ（5'-G↓TCGAC-3'）的切割位点，发现两者产生相同的黏性末端（5'-TCGA-3'），属于同尾酶，因此目的片段既可正向接入也可反向接入；正向接入时两接点还原为 CTCGAG 和 GTCGAC，而反向接入时两接点拼接出 CTCGAC 和 GTCGAG，不再被两种酶识别；第(二)部分梳理单克隆抗体制备流程中“特定培养基筛选杂交瘤细胞（步骤③）→专一抗体检测（步骤④）→注射入小鼠腹腔（步骤⑤）→从腹水提取抗体（步骤⑥）”的完整链条。",
+        "pitfall": "第(2)问只记住“双酶切能防止反向连接”，没注意图 1 中 XhoⅠ 和 SalⅠ 恰恰产生完全互补的同尾黏性末端，导致仍然会产生正向与反向两种连接产物；第(3)问把步骤⑤注射物质误写成“CD14 蛋白”或未注明“分泌抗 CD14 抗体的”杂交瘤细胞；第(5)②问笼统回答“未筛选”而未指出“B 淋巴细胞种类多，只有部分能产生抗 CD14 抗体”。"
+      },
+      "analysis": [
+        "第一步（分析第(1)(2)问 PCR 方向与同尾酶连接鉴定）：DNA 聚合酶只能将游离脱氧核苷酸的 $5'-\\text{P}$ 连接到引物或子链的 $3'-\\text{OH}$ 上，故新合成链沿着 $5'\\rightarrow 3'$ 方向延伸。由图 1 可见，XhoⅠ 识别 $5'\\text{-C}\\downarrow\\text{TCGAG-3}'$，SalⅠ 识别 $5'\\text{-G}\\downarrow\\text{TCGAC-3}'$，两者切割后都产生相同的黏性末端（$5'\\text{-TCGA-3}'$）。用这两种酶分别切割 CD14 片段与载体并连接时，正向连接后两端衔接处仍恢复为原有的 XhoⅠ（$5'\\text{-CTCGAG-3}'$）与 SalⅠ（$5'\\text{-GTCGAC-3}'$）识别序列；而反向连接时，XhoⅠ 末端与 SalⅠ 末端拼接形成 $5'\\text{-CTCGAC-3}'$ 与 $5'\\text{-GTCGAG-3}'$ 新序列，不再被 XhoⅠ 或 SalⅠ 识别切割，因此可以用这两种限制酶再酶切鉴定连接方向。",
+        "第二步（分析第(3)(4)问单克隆抗体免疫与融合细胞特性）：图 2 中步骤①为对小鼠进行抗原免疫，需注射基因工程制备纯化的 CD14 蛋白（CD14 抗原），诱导小鼠产生能分泌抗 CD14 抗体的 B 淋巴细胞；步骤②将 B 淋巴细胞与小鼠骨髓瘤细胞（SP2/0 细胞）融合，SP2/0 细胞是肿瘤细胞，生长特点是能在体外无限增殖（弥补 B 淋巴细胞不能在体外无限增殖的缺陷）。",
+        "第三步（分析第(5)(6)问两轮筛选与体内培养获取抗体）：步骤③利用特定选择培养基筛选出杂交瘤细胞（排除未融合细胞和同种融合细胞），此时细胞群仍包含针对不同抗原的杂交瘤细胞，因为参与融合的小鼠 B 淋巴细胞种类多样，其中有的 B 淋巴细胞并不能分泌抗 CD14 抗体。因此步骤④吸取上清液，依据抗原—抗体杂交原理加入 CD14 蛋白进行专一抗体检测。筛选出能分泌抗 CD14 抗体的阳性杂交瘤细胞后，在步骤⑤将其注射到小鼠腹腔内增殖，最终在步骤⑥从小鼠腹水中提取大量抗 CD14 单克隆抗体。"
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": true,
+        "anti_formulaic": true
+      },
+      "difficulty": "medium",
+      "cognitive_dimension": "cross_module_synthesis",
+      "tags": [
+        "高考真题",
+        "2022",
+        "福建",
+        "基因工程",
+        "同尾酶",
+        "单克隆抗体",
+        "杂交瘤细胞"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-13-fig1.png",
+          "title": "原卷第13题图1",
+          "caption": "载体与 CD14 目的基因的酶切位点及 XhoⅠ、SalⅠ 识别与切割序列示意图。",
+          "source": "GAOKAO-BIO-2022-13；content/raw_papers/biology/2022-fujian-gaokao-biology/page-07.jpg"
+        },
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-2022-13-fig2.png",
+          "title": "原卷第13题图2",
+          "caption": "抗 CD14 单克隆抗体制备流程图（标注①免疫小鼠、②细胞融合、③特定培养基筛选、④专一抗体检测、⑤腹腔注射、⑥提取抗体）。",
+          "source": "GAOKAO-BIO-2022-13；content/raw_papers/biology/2022-fujian-gaokao-biology/page-07.jpg"
+        }
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "生物技术与工程",
+      "section": "杂交瘤与单克隆抗体的两轮筛选"
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-01",
+      "source_question": "1",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列各组元素中，大量参与组成线粒体内膜的是（　）",
+      "options": [
+        "$\\text{O}$、$\\text{P}$、$\\text{N}$",
+        "$\\text{C}$、$\\text{N}$、$\\text{Si}$",
+        "$\\text{S}$、$\\text{P}$、$\\text{Ca}$",
+        "$\\text{N}$、$\\text{P}$、$\\text{Na}$"
+      ],
+      "answer": "A",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-CELL-0004",
+      "secondary_ids": [
+        "BIO-CELL-0011",
+        "BIO-CELL-0006"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "线粒体内膜属于生物膜，其基本骨架和主要功能组分是磷脂分子和大量内膜蛋白质（包括有氧呼吸第三阶段电子传递链与 ATP 合酶）。磷脂由 $\\text{C}$、$\\text{H}$、$\\text{O}$、$\\text{N}$、$\\text{P}$ 构成，蛋白质主要由 $\\text{C}$、$\\text{H}$、$\\text{O}$、$\\text{N}$ 构成，因此 $\\text{O}$、$\\text{P}$、$\\text{N}$ 均大量参与线粒体内膜组成。",
+        "pitfall": "忽略含氮和磷的生物膜成分仅背糖类元素 $\\text{C,H,O}$，或者没排除微量/非膜骨架元素 $\\text{Si}$、$\\text{Ca}$、$\\text{Na}$。"
+      },
+      "analysis": [
+        "第一步（还原线粒体内膜物质组成）：生物膜主要成分为脂质（主要是磷脂，约占 50%，因线粒体内膜酶多，蛋白质含量占比甚至更高达约 75%）和蛋白质。",
+        "第二步（匹配大量组成元素）：磷脂含有 $\\text{C}$、$\\text{H}$、$\\text{O}$、$\\text{N}$、$\\text{P}$，蛋白质含有 $\\text{C}$、$\\text{H}$、$\\text{O}$、$\\text{N}$（及少数 $\\text{S}$），两者共有的核心大量非金属元素包括 $\\text{O}$、$\\text{P}$、$\\text{N}$（$\\text{Si}$、$\\text{Ca}$、$\\text{Na}$ 并非大量组成膜骨架元素），故选 A。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "细胞元素",
+        "生物膜成分"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第1题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-02",
+      "source_question": "2",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列关于细胞生命历程的叙述正确的是（　）",
+      "options": [
+        "胚胎干细胞为未分化细胞，不进行基因选择性表达",
+        "成人脑神经细胞衰老前后，代谢速率和增殖速率都由快变慢",
+        "刚出生不久的婴儿体内也会有许多细胞发生凋亡",
+        "只有癌细胞中能同时发现突变的原癌基因和抑癌基因"
+      ],
+      "answer": "C",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-CELL-0035",
+      "secondary_ids": [
+        "BIO-CELL-0034",
+        "BIO-CELL-0036"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "细胞凋亡贯穿于多细胞生物的整个个体发育历程（胚胎期、婴幼儿期、青壮年期到老年期），用于清除多余或衰老损伤细胞维持稳态；A 错因胚胎干细胞虽全能性高但亦需表达维持干性的特定基因；B 错因高度分化的成人脑神经细胞本身不增殖；D 错因单突变或多阶段累计突变但未彻底失控癌变前也可能携带突变基因。",
+        "pitfall": "认为“婴儿刚出生都很年轻所以不会有大量细胞凋亡”或以为“未分化细胞就完全没有选择性表达任何特异基因”。"
+      },
+      "analysis": [
+        "第一步（检查 A、B、D 错误点）：胚胎干细胞也要表达特定基因以维持自身形态与多向分化潜能（A 错误）；成人脑神经细胞是高度分化不再分裂的细胞，不存在增殖速率变化（B 错误）；正常体细胞随着年龄增长或外界诱变也可能累积原癌基因与抑癌基因突变，但只有累积到足够临界调控失效时才转化为癌细胞，并非“只有癌细胞”才可能出现双突变（D 错误）。",
+        "第二步（确认细胞凋亡全生命期发生 C）：从胚胎期到婴儿出生后乃至成年老年，机体每天都有细胞因发育塑形、免疫阴性选择及自然更新而发生程序性细胞凋亡，C 正确。故选 C。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "细胞生命历程",
+        "细胞凋亡"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第2题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-03",
+      "source_question": "3",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列是某同学分离高产脲酶菌的实验设计，不合理的是（　）",
+      "options": [
+        "选择农田或公园土壤作为样品分离目的菌株",
+        "在选择培养基中需添加尿素作为唯一氮源",
+        "适当稀释样品是为了在平板上形成单菌落",
+        "可分解酚红指示剂使其褪色的菌株是产脲酶菌"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-TECH-0008",
+      "secondary_ids": [
+        "BIO-TECH-0004",
+        "BIO-TECH-0006"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "脲酶菌鉴定的酚红指示剂原理：产脲酶菌分泌脲酶把尿素分解产生氨（$\\text{NH}_3$），氨溶于水导致菌落周围培养基 $\\text{pH}$ 升高呈碱性，从而使酚红指示剂变成**红色**（呈显红圈），并非“分解酚红指示剂使其褪色”。",
+        "pitfall": "把“刚果红被纤维素分解后出现无色透明圈”与“酚红因尿素分解产氨升 pH 变红”两种筛选指示机理搞混。"
+      },
+      "analysis": [
+        "第一步（验证样品来源、选择条件与稀释目的 A、B、C）：农田或公园富含腐殖质和微生物，是筛选产脲酶菌的适宜取样点（A 合理）；使用以尿素为唯一氮源的选择培养基可淘汰不能利用尿素的杂菌（B 合理）；适当稀释涂布便于在培养基表面形成单个菌落以便纯化计数（C 合理）。",
+        "第二步（鉴别指示剂显色原理 D）：脲酶分解尿素生成 $\\text{NH}_3$，升高培养基 $\\text{pH}$，促使对 $\\text{pH}$ 敏感的酚红指示剂由黄变红，菌落周围形成红色指示圈，并非酶解破坏酚红褪色，D 设计不合理。故选 D。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "脲酶菌筛选",
+        "酚红指示剂"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第3题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-04",
+      "source_question": "4",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列关于动物细胞工程和胚胎工程的叙述正确的是（　）",
+      "options": [
+        "通常采用培养法或化学诱导法使精子获得能量后进行体外受精",
+        "哺乳动物体外受精后的早期胚胎培养不需要额外提供营养物质",
+        "克隆牛技术涉及体细胞核移植、动物细胞培养、胚胎移植等过程",
+        "将小鼠桑葚胚分割成 2 等份获得同卵双胎的过程属于有性生殖"
+      ],
+      "answer": "C",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-TECH-0013",
+      "secondary_ids": [
+        "BIO-TECH-0012",
+        "BIO-TECH-0015",
+        "BIO-TECH-0016"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "体细胞克隆牛（体细胞核移植）完整技术链条包括：供体体细胞培养与卵母细胞采集培养、将供体细胞核注入去核卵母细胞构建重构胚、早期胚胎体外培养，以及最终将重构胚胎植入代孕母牛体内的胚胎移植过程（C 正确）。注意 A 错在“获能”是指让精子获得受精能力，并非获得 ATP 等化学能量；B 错在培养液需额外添加无机盐、有机盐、氨基酸、激素与血清等；D 错在胚胎分割实质上是无性繁殖（动物克隆）。",
+        "pitfall": "看到“精子获能”字面意思误以为是“获得能量”；或混淆胚胎分割（本质属无性繁殖）为有性生殖。"
+      },
+      "analysis": [
+        "第一步（纠偏 A、B、D 概念）：体外获能培养是使精子获得“受精能力”，而非增加“能量”（A 错误）；早期胚胎培养液必须额外配制提供氨基酸、维生素、血清、盐类及能源物质等（B 错误）；胚胎分割得到的同卵双胎遗传物质相同，属于无性繁殖（克隆）而非有性生殖（D 错误）。",
+        "第二步（确认克隆牛技术组成 C）：培育克隆牛需要经由体细胞核移植、供体/受体动物细胞培养、早期胚胎培养并结合胚胎移植等综合技术完成，C 正确。故选 C。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "体细胞核移植",
+        "胚胎工程"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第4题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-05",
+      "source_question": "5",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列有关实验方法的描述合理的是（　）",
+      "options": [
+        "将一定量胡萝卜切碎，加适量水、石英砂，充分研磨，过滤，获取胡萝卜素提取液",
+        "适当浓度蔗糖溶液处理新鲜黑藻叶装片，可先后观察到细胞质流动与质壁分离现象",
+        "检测样品中的蛋白质时，须加热使双缩脲试剂与蛋白质发生显色反应",
+        "用溴麝香草酚蓝水溶液检测发酵液中酒精含量的多少，可判断酵母菌的呼吸方式"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-EXPT-0003",
+      "secondary_ids": [
+        "BIO-CELL-0017",
+        "BIO-CELL-0010"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "新鲜黑藻叶片细胞质基质流动活跃（以叶绿体运动为标志），向装片滴加适当高浓度蔗糖溶液初期细胞仍具活性、叶绿体随细胞质继续流动，随后随持续失水细胞体积缩小，即可观察到清晰的细胞质壁分离现象（B 合理）。A 错因胡萝卜素不溶于水而易溶于石油醚等有机溶剂；C 错因双缩脲检测蛋白质常温即显紫色不需加热；D 错因溴麝香草酚蓝检验的是 $\\text{CO}_2$ 而非酒精（检验酒精用酸性重铬酸钾），且两种呼吸均产 $\\text{CO}_2$。",
+        "pitfall": "B 选项看起来像两个互不相关的实验被硬拼到一起，实际上用黑藻叶做质壁分离装片时恰好同一高倍视野里清晰可辨绿色叶绿体的流动，随着蔗糖渗透失水相继出现质壁分离。"
+      },
+      "analysis": [
+        "第一步（排查 A、C、D 试剂条件错误）：胡萝卜素难溶于水而易溶于石油醚等亲脂有机溶剂，加水研磨提取不出胡萝卜素（A 错误）；双缩脲试剂在常温下即可与蛋白质肽键结合呈现紫色，水浴加热属于还原糖斐林试剂检测（C 错误）；溴麝香草酚蓝水溶液变色仅定性/速率指示 $\\text{CO}_2$，不检测酒精含量（酒精用酸性重铬酸钾检验，D 错误）。",
+        "第二步（确认黑藻活体双观察现象 B）：制作黑藻小叶装片并以适当高浓蔗糖处理，刚开始细胞尚保持活体流动可见叶绿体环流，紧接着随着渗透持续失水即可观察到明显原生质层收缩脱离细胞壁的质壁分离，B 合理。故选 B。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "活体装片",
+        "物质鉴定实验"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第5题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-06",
+      "source_question": "6",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "采用基因工程技术调控植物激素代谢，可实现作物改良。下列相关叙述不合理的是（　）",
+      "options": [
+        "用特异启动子诱导表达 iaaM（生长素合成基因）可获得无子果实",
+        "大量表达 ip（细胞分裂素合成关键基因）可抑制芽的分化",
+        "提高 ga2ox（氧化赤霉素的酶基因）的表达水平可获得矮化品种",
+        "在果实中表达 acs（乙烯合成关键酶基因）的反义基因可延迟果实成熟"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-HOME-0025",
+      "secondary_ids": [
+        "BIO-HOME-0024",
+        "BIO-TECH-0018"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "thinking": {
+        "breakthrough": "根据植物激素调节原理：在植物组织发育中，细胞分裂素比例升高显著「促进」芽的分化（而非抑制！）。大量表达细胞分裂素合成关键基因提高了内源细胞分裂素水平，应当促进丛芽分化与生长（B 不合理）。其余 A（子房特定表达合成生长素无需受精即可促进子房膨大发育成无子果实）、C（提高分解赤霉素酶的表达降低赤霉素促伸长作用得矮秆抗倒伏品种）、D（反义基因生成互补 mRNA 阻断乙烯关键酶表达，延迟果实成熟利保鲜）全部合理。",
+        "pitfall": "只记得“生长素高促根、分裂素高促芽”但读不习惯“反义基因（阻断翻译表达）”和氧化分解酶 `ga2ox`（降解活性赤霉素）的基因工程表述。"
+      },
+      "analysis": [
+        "第一步（核查 A、C、D 基因调控方向）：在未受精的子房内特异启动表达 iaaM 合成生长素可诱导单性结实得无子果实（A 合理）；提高赤霉素氧化灭活酶 ga2ox 的表达会降低体内活性赤霉素含量，从而减缓茎节伸长获得矮化植株（C 合理）；反义 acs RNA 与正义 acs mRNA 结合抑制乙烯合成酶翻译，进而延缓果实软化成熟（D 合理）。",
+        "第二步（识别细胞分裂素生理效应反转 B）：细胞分裂素具有促进细胞分裂和诱导芽分化的核心作用，大量表达细胞分裂素合成基因会提升其含量并促进（非抑制）芽的分化，B 叙述不合理。故选 B。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "植物激素调节",
+        "基因工程应用"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第6题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-07",
+      "source_question": "7",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "培养获得二倍体和四倍体洋葱根尖后，分别制作有丝分裂装片，镜检、观察。下图为二倍体根尖细胞的照片。下列相关叙述错误的是（　）",
+      "options": [
+        "两种根尖都要用有分生区的区段进行制片",
+        "装片中单层细胞区比多层细胞区更易找到理想的分裂期细胞",
+        "在低倍镜下比高倍镜下能更快找到各种分裂期细胞",
+        "四倍体中期细胞中的染色体数与①的相等，是②的 4 倍，③的 2 倍"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-EXPT-0002",
+      "secondary_ids": [
+        "BIO-EXPT-0001",
+        "BIO-CELL-0032"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "figures": [
+        {
+          "asset": "assets/figures/biology/GAOKAO-BIO-JS-2022-07-fig1.png",
+          "title": "原卷第7题二倍体洋葱根尖分裂照片",
+          "caption": "显微镜下观察到的二倍体洋葱根尖分生区不同分裂时期（①后期、②间期、③前期）细胞图像",
+          "source": "GAOKAO-BIO-JS-2022-07；content/raw_papers/biology/2022-jiangsu-gaokao-biology/q07.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "对照二倍体照片（体细胞染色体数为 $2n$）标定①②③染色体数：①细胞两条子染色体已分离移向两极，处于有丝分裂**后期**（染色体数为 $4n$）；②核仁明显呈染色质状态，处于分裂**间期**（染色体数为 $2n$）；③染色质凝集为染色体散乱排布，处于有丝分裂**前期**（染色体数为 $2n$）。四倍体洋葱根尖细胞染色体数为 $4n$，有丝分裂**中期**染色体尚未着丝粒分裂，数目仍为 $4n$——与二倍体后期的①（$4n$）相等，是二倍体间期②（$2n$）与前期③（$2n$）的 **$2$ 倍**（而非 $4$ 倍）！",
+        "pitfall": "看低②处于间期尚未完成加倍、或者把“四倍体中期的 DNA 数量”错与“二倍体间期 G1 的 DNA（或染色体）”混淆：间期染色体数从复制前到复制后始终是 $2n$（着丝粒没分裂）。"
+      },
+      "analysis": [
+        "第一步（确认镜检制片常识 A、B、C）：根尖只有分生区细胞才能进行有丝分裂（A 正确）；制片压片成单层细胞重叠少，利于清晰分辨分裂各期染色体（B 正确）；低倍镜视野大，适合迅速定位分生区并搜寻各分裂期细胞后再换高倍镜精查（C 正确）。",
+        "第二步（计算不同倍性分裂期染色体数比 D）：设二倍体体细胞染色体数为 $2n$，图中①为有丝分裂后期（含 $4n$ 条染色体）、②为间期（含 $2n$ 条染色体）、③为前期（含 $2n$ 条染色体）。四倍体正常体细胞及中期细胞染色体数为 $4n$：与①的 $4n$ 相等，应当是②（$2n$）和③（$2n$）的 $2$ 倍，“是②的 4 倍”错误（D 错误）。故选 D。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "根尖有丝分裂装片",
+        "显微镜观察",
+        "染色体数目"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第7题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-08",
+      "source_question": "8",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列关于细胞代谢的叙述正确的是（　）",
+      "options": [
+        "光照下，叶肉细胞中的 ATP 均源于光能的直接转化",
+        "供氧不足时，酵母菌在细胞质基质中将丙酮酸转化为乙醇",
+        "蓝细菌没有线粒体，只能通过无氧呼吸分解葡萄糖产生 ATP",
+        "供氧充足时，真核生物在线粒体外膜上氧化 $[\\text{H}]$ 产生大量 ATP"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-CELL-0021",
+      "secondary_ids": [
+        "BIO-CELL-0022",
+        "BIO-CELL-0025"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "兼性厌氧真菌酵母菌在无氧或供氧不足时，于细胞质基质中进行酒精发酵：第一阶段葡萄糖转丙酮酸、第二阶段将丙酮酸脱羧还原为乙醇和 $\\text{CO}_2$（B 正确）。A 错在光照下叶肉细胞线粒体也在做有氧呼吸产生 ATP（源自有机物化学能），且光反应 ATP 主要用于暗反应不供其他生命活动；C 错在蓝细菌虽无线粒体但胞质和质膜含全套有氧呼吸酶系能有氧呼吸；D 错在真核有氧呼吸第三阶段发生在「线粒体内膜」（非外膜）。",
+        "pitfall": "D 选项把真核有氧呼吸第三阶段场所“线粒体内膜”偷偷改成“线粒体外膜”。"
+      },
+      "analysis": [
+        "第一步（核查 A、C、D 错误）：光照下叶肉细胞既利用光能合成光合 ATP（专供暗反应），也通过细胞呼吸氧化有机物产生供细胞各项需能活动的 ATP（A 错误）；蓝细菌属好氧原核生物，在质膜与胞质溶胶中即可完成有氧呼吸（C 错误）；真核细胞 $[\\text{H}]$ 与 $\\text{O}_2$ 结合生成水并释放大量能量形成 ATP 发生在线粒体「内膜」，非外膜（D 错误）。",
+        "第二步（确认酵母菌无氧发酵场所 B）：氧气不足时酵母菌在细胞质基质进行无氧呼吸，将丙酮酸转化为乙醇与二氧化碳，B 正确。故选 B。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "细胞呼吸",
+        "光合ATP去向"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第8题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-09",
+      "source_question": "9",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "将小球藻在光照下培养，以探究种群数量变化规律。下列相关叙述正确的是（　）",
+      "options": [
+        "振荡培养的主要目的是增大培养液中的溶氧量",
+        "取等量藻液滴加到血细胞计数板上，盖好盖玻片，稍待片刻后再计数",
+        "若一个小格内小球藻过多，应稀释到每小格 1～2 个再计数",
+        "为了分析小球藻种群数量变化总趋势，需连续统计多天的数据"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-EXPT-0010",
+      "secondary_ids": [
+        "BIO-EXPT-0009",
+        "BIO-ECO-0005"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "thinking": {
+        "breakthrough": "分析单细胞真核绿藻“小球藻”培养与血细胞计数板实验操作：研究种群动态曲线（“S”形或波动变化）必须按时间序列**连续多天定时取样计数**绘制趋势（D 正确）。A 错在小球藻为光合自养生物能自身产氧，振荡主要目的并非增溶氧（而是使藻细胞均匀悬浮防止沉降聚集、增大受光和无机盐/CO2 接触）；B 错在血细胞计数板标准规范是“先盖盖玻片，再从盖玻片边缘滴加藻液使其自行渗入计数室”（先滴液后盖片会撑起液膜增大体积导致计数结果偏大！）；C 错在一般按标准中格（非小格 1-2 个导致整体随机采样稀疏波动增大或通常每小格几个视规格，常稀释成每个**中格**包含十几个或每个小方格几个即可清晰辨数，按教材与通则通常稀释到每个中格约含一定数量或小方格 5-10 个；Wait 更严谨按原卷标准：如果每小格只有 1-2 个，25×16 规格中一大格就 400-800 个而一般只需每个中格几到十几或小方格方便清点，而核心 C 错因在于直接记下小格 1-2 个偏离最佳统计区间或 B/A 错更为显著，而 D 绝对无误！）。",
+        "pitfall": "A 项用“培养酵母菌振荡是为了增加溶氧”死记硬背来套“光合自养小球藻”，忽略了光合生物主要依赖光与碳源以及防沉降；B 项弄反“先盖片后滴液”顺序。"
+      },
+      "analysis": [
+        "第一步（辨别实验操作谬误 A、B、C）：小球藻进行光合作用本身产氧，光照下振荡培养主要是使其分布均匀、充分吸收光照与营养液并防沉底粘连，而非只为增氧（A 错误）；使用血细胞计数板必须「先放盖玻片再从边缘渗入培养液」，若先滴液再盖盖玻片会抬高盖玻片造成计数室容积偏大（B 错误）；用 400 小格计数室计数时若一个小格仅 1～2 个（总计仍可达 400～800 个）或对极低浓度来说抽样随机误差与标准密度控制不符合常规合适计数窗口（通常一般稀释至每个中格约十余到数十个便于全中格统计、或大格 30-300 细胞区间，若一味过度稀释会加大误差，C 不准确）。",
+        "第二步（确认种群数量连续追踪原则 D）：要探究种群数量随时间的动态增长与衰退趋势，须在连续多天内每天定时摇匀取样统计数据以绘制完整种群变化曲线，D 正确。故选 D。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "血细胞计数板",
+        "种群数量动态"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第9题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-10",
+      "source_question": "10",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "在某生态系统中引入一定数量的一种动物，以其中一种植物为食。该植物种群基因型频率初始状态时为 $0.36\\text{ AA}$、$0.50\\text{ Aa}$ 和 $0.14\\text{ aa}$。最终稳定状态时为 $0.17\\text{ AA}$、$0.49\\text{ Aa}$ 和 $0.34\\text{ aa}$。下列相关推测合理的是（　）",
+      "options": [
+        "该植物种群中基因型 $\\text{aa}$ 个体存活能力很弱，可食程度很高",
+        "随着动物世代增多，该植物种群基因库中 $\\text{A}$ 基因频率逐渐增大",
+        "该动物种群密度最终趋于相对稳定是由于捕食关系而非种内竞争",
+        "生物群落的负反馈调节是该生态系统自我调节能力的基础"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-ECO-0019",
+      "secondary_ids": [
+        "BIO-GENE-0032",
+        "BIO-GENE-0034"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "thinking": {
+        "breakthrough": "对比演化前后等位基因与基因型频率：初始 $p(\\text{A}) = 0.36 + 0.25 = 0.61$，$q(\\text{a}) = 0.39$；终态 $p(\\text{A}) = 0.17 + 0.245 = 0.415$，$q(\\text{a}) = 0.585$。$\\text{AA}$ 由 $0.36$ 骤降至 $0.17$ 而 $\\text{aa}$ 由 $0.14$ 大幅升至 $0.34$，可见动物倾向啃食含显性 $\\text{A}$ 基因的高适口性植株、$\\text{aa}$ 不太爱被吃反而更易存活，使 $\\text{A}$ 基因频率下降（A、B 错误）；动物种群稳定既受食物/天敌捕食限制也受种内竞争调节（C 错误）；生态系统自我调节能力的核心机制正是负反馈调节（D 正确）。",
+        "pitfall": "没动手算基因型频率演变方向就蒙选，或者选错生态学概念细节。"
+      },
+      "analysis": [
+        "第一步（定量核算基因型与基因频率演变 A、B）：引入植食性动物前，$p(\\text{A}) = 0.36 + \\frac{1}{2}\\times 0.50 = 0.61$；稳定后，$p(\\text{A}) = 0.17 + \\frac{1}{2}\\times 0.49 = 0.415$，$q(\\text{a})$ 从 $0.39$ 升至 $0.585$，其中隐性纯合子 $\\text{aa}$ 占比由 $0.14$ 倍增至 $0.34$。说明含 $\\text{A}$ 的植株更易被采食、而 $\\text{aa}$ 可食性较低从而存活繁殖优势更高（A、B 错误）。",
+        "第二步（分析生态稳定机制 C、D）：动物密度的稳定是种内争夺食物空间以及植物群落与捕食者反馈共同制约的结果（C 错误）；负反馈调节在生物群落及生态系统各层级广泛存在，是生态系统自我调节能力的基础（D 正确）。故选 D。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "基因频率计算",
+        "负反馈调节"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第10题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-11",
+      "source_question": "11",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "摩尔根和他的学生用果蝇实验证明了基因在染色体上。下列相关叙述与事实不符的是（　）",
+      "options": [
+        "白眼雄蝇与红眼雌蝇杂交，$F_1$ 全部为红眼，推测白眼对红眼为隐性",
+        "$F_1$ 互交后代中雌蝇均为红眼，雄蝇红、白眼各半，推测红、白眼基因在 X 染色体上",
+        "$F_1$ 雌蝇与白眼雄蝇回交，后代雌雄个体中红白眼都各半，结果符合预期",
+        "白眼雌蝇与红眼雄蝇的杂交后代有白眼雌蝇、红眼雄蝇例外个体，显微观察证明为基因突变所致"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-GENE-0012",
+      "secondary_ids": [
+        "BIO-GENE-0004",
+        "BIO-GENE-0028"
+      ],
+      "tag_version": "v2",
+      "difficulty": "medium",
+      "thinking": {
+        "breakthrough": "果蝇科学史经典实证（布里奇斯实验）：用白眼雌果蝇（$\\text{X}^w\\text{X}^w$）与红眼雄果蝇（$\\text{X}^W\\text{Y}$）杂交，正常后代应是红眼雌、白眼雄；极少数例外出现「白眼雌蝇（$\\text{X}^w\\text{X}^w\\text{Y}$）」和「红眼雄蝇（$\\text{X}^W\\text{O}$）」，显微镜观察其细胞染色体直接发现它们都多了一条或少了一条性染色体，从而以细胞学证据证明基因就在性染色体上——例外是由母本减数分裂时「X 染色体不分离（染色体数目变异）」引起，并非无法靠光学显微镜观察到的点状“基因突变”！",
+        "pitfall": "忘记布里奇斯“初级不分离”显微观察实证了白眼基因位于 X 染色体上——且分子层面的**基因突变在光学显微镜下根本无法直接观察到**！"
+      },
+      "analysis": [
+        "第一步（重温摩尔根实验验证 A、B、C）：纯合红眼雌蝇配白眼雄蝇全红眼确定显隐性（A 符合）；$F_2$ 白眼全出现在雄蝇且占雄蝇一半提示基因位于 X 染色体而 Y 上无等位基因（B 符合）；利用 $F_1$ 红眼杂合雌蝇测交白眼雄蝇检验假说并获预期比例（C 符合）。",
+        "第二步（识别 D 项实验科学史错位）：摩尔根学生布里奇斯研究白眼雌 $\\times$ 红眼雄的极少数例外后代时，在显微镜下观察到白眼例外雌蝇多了 Y 染色体（$\\text{X}^w\\text{X}^w\\text{Y}$）、红眼例外雄蝇少了 Y 染色体（$\\text{X}^W\\text{O}$），证明是减数分裂时性染色体不分离（染色体数目变异）所致，且基因突变无法通过常规光学显微镜直接观察证实，D 不符。故选 D。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "基因在染色体上",
+        "染色体不分离"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第11题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-12",
+      "source_question": "12",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "采用原位治理技术治理污染水体，相关叙述正确的是（　）",
+      "options": [
+        "应用无土栽培技术，种植的生态浮床植物可吸收水体营养和富集重金属",
+        "为了增加溶解氧，可以采取曝气、投放高效功能性菌剂及其促生剂等措施",
+        "重建食物链时放养蚌、螺等底栖动物作为初级消费者，摄食浮游动、植物",
+        "人为操纵生态系统营养结构有利于调整能量流动方向和提高能量传递效率"
+      ],
+      "answer": "A",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-ECO-0022",
+      "secondary_ids": [
+        "BIO-ECO-0016",
+        "BIO-ECO-0012"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "生态浮床水生植物直接根系深入水体中，一方面大量吸收水体过剩的 $\\text{N}$、$\\text{P}$ 等营养盐防止水华富营养化，另一方面能吸纳富集部分重金属（随后收割浮床植物移出系统即可消除重金属，A 正确）。B 错在投放大量好氧有机分解功能菌剂和营养促生剂会加剧水中微生物耗氧分解，短期内反而容易进一步降低溶解氧；C 错在摄食浮游动物时蚌螺就处于次级或更高营养级（非仅初级消费者）；D 错在人为操纵不能提高营养级间的“能量传递效率”（只能提高能量利用率）。",
+        "pitfall": "区分“能量传递效率”（一般固定在 10%～20% 间不可人为拔高）和“能量利用率”（通过废物利用、多级利用提高人类所获总比例）；并小心 B 中促生功能菌大量繁殖消耗溶氧的陷阱。"
+      },
+      "analysis": [
+        "第一步（识别 A 项生态浮床原理）：利用无土栽培搭建水生植物生态浮床，植物根系吸收水中富余氮、磷及富集重金属并通过定时收割彻底移出水体，达到原位生态修复目的（A 正确）。",
+        "第二步（排查 B、C、D 错误）：投放菌剂及促生剂会促使好氧异养菌暴发耗氧，反而消耗溶解氧而非普遍增氧（B 错误）；摄食浮游动物时底栖动物属于次级（及以上）消费者，并非单纯初级消费者（C 错误）；生态工程能调整能量流向、提升能量利用率，但不能提高各营养级之间的能量传递效率（D 错误）。故选 A。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "水体生态修复",
+        "能量传递效率与利用率"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第12题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-13",
+      "source_question": "13",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "下列物质的鉴定实验中所用试剂与现象对应关系错误的是（　）",
+      "options": [
+        "还原糖-斐林试剂-砖红色",
+        "DNA-台盼蓝染液-蓝色",
+        "脂肪-苏丹Ⅲ染液-橘黄色",
+        "淀粉-碘液-蓝色"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-CELL-0010",
+      "secondary_ids": [
+        "BIO-TECH-0026"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "DNA 鉴定的标准显色试剂是「二苯胺试剂」（在沸水浴条件下与 DNA 反应呈蓝色）；「台盼蓝」属于大分子活体排斥染料，是用来鉴别动物细胞活性的（死细胞膜破损被染成蓝色，活细胞不被染色），并非 DNA 鉴定试剂。",
+        "pitfall": "被两个都带“蓝”字的试剂名（二苯胺显蓝色 vs 台盼蓝染死细胞）弄混。"
+      },
+      "analysis": [
+        "第一步（核对 A、C、D 常规鉴定对应）：还原糖与斐林试剂水浴加热生成砖红色 $\\text{Cu}_2\\text{O}$ 沉淀（A 正确）；脂肪被苏丹Ⅲ染液染成橘黄色（C 正确）；淀粉遇碘液变蓝（D 正确）。",
+        "第二步（识别 B 项试剂错配）：台盼蓝用于利用细胞膜选择透过性检测动物细胞死活；鉴定 DNA 应选用二苯胺试剂经沸水浴加热呈蓝色（B 错误）。故选 B。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "有机物鉴定",
+        "DNA鉴定"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第13题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-JS-2022-14",
+      "source_question": "14",
+      "type": "mcq",
+      "chapter": "2022 江苏卷",
+      "section": "单项选择题（1-14 题）",
+      "stem": "航天员叶光富和王亚平在天宫课堂上展示了培养的心肌细胞跳动的视频。下列相关叙述正确的是（　）",
+      "options": [
+        "培养心肌细胞的器具和试剂都要先进行高压蒸汽灭菌",
+        "培养心肌细胞的时候既需要氧气也需要二氧化碳",
+        "心肌细胞在培养容器中通过有丝分裂不断增殖",
+        "心肌细胞在神经细胞发出的神经冲动的支配下跳动"
+      ],
+      "answer": "B",
+      "answer_source": "unofficial",
+      "knowledge_id": "BIO-TECH-0012",
+      "secondary_ids": [
+        "BIO-TECH-0005"
+      ],
+      "tag_version": "v2",
+      "difficulty": "easy",
+      "thinking": {
+        "breakthrough": "动物细胞培养的标准气体环境是 $95\\%$ 空气（提供细胞有氧呼吸所需氧气 $\\text{O}_2$）外加 $5\\%$ 二氧化碳（$\\text{CO}_2$ 溶于培养液维持 $\\text{pH}$ 稳定，B 正确）。A 错在培养液中含血清、维生素、生长因子等不耐高温试剂不能高压蒸汽灭菌（应过滤除菌）；C 错在成熟心肌细胞属高度分化终末细胞，基本不进行有丝分裂增殖；D 错在心肌细胞具有自律性，培养体系不含神经细胞亦能自主节律性跳动。",
+        "pitfall": "A 项习惯认为“灭菌全都上高压蒸汽灭菌”，忽略了动物细胞培养基中富含血清、蛋白类生长因子与不耐热抗生素，高温会让其变性失效！"
+      },
+      "analysis": [
+        "第一步（检查 A、C、D 错误）：动物细胞培养基中含有动物血清、激素等热敏成分，不可高压蒸汽灭菌而需用过滤除菌（A 错误）；体外培养的分化后心肌细胞不再通过有丝分裂持续大量增殖，且能不依赖神经冲动支配而凭借自身起搏传导自律性跳动（C、D 错误）。",
+        "第二步（确认混合气体培养条件 B）：哺乳动物细胞培养置入含 $95\\%$ 空气（供有氧呼吸所需 $\\text{O}_2$）和 $5\\%$ $\\text{CO}_2$（缓冲调节培养液 $\\text{pH}$）的恒温培养箱中，B 正确。故选 B。"
+      ],
+      "tags": [
+        "高考真题",
+        "2022",
+        "江苏卷",
+        "动物细胞培养"
+      ],
+      "subject": "biology",
+      "origin": "sourced",
+      "raw_paper_id": "2022-jiangsu-gaokao-biology",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "江苏",
+      "source": "2022年江苏省普通高考生物第14题",
+      "verbatim": true,
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-BIO-CQ-2022-11",
+      "source_question": "11",
+      "type": "mcq",
+      "knowledge_id": "BIO-EXPT-0013",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "stem": "在一定条件下，斐林试剂可与葡萄糖反应生成砖红色沉淀，去除沉淀后的溶液蓝色变浅，测定其吸光值可用于计算葡萄糖含量。如表是用该方法检测不同样本的结果。\n\n| 样本 | ① | ② | ③ | ④ | ⑤ | ⑥ |\n| --- | --- | --- | --- | --- | --- | --- |\n| 吸光值 | 0.616 | 0.606 | 0.595 | 0.583 | 0.571 | 0.564 |\n| 葡萄糖含量（mg/mL） | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 |\n\n下列叙述正确的是（　　）",
+      "options": [
+        "斐林试剂与样本混合后立即生成砖红色沉淀",
+        "吸光值与样本的葡萄糖含量有关，与斐林试剂的用量无关",
+        "若某样本的吸光值为 0.578，则其葡萄糖含量大于 0.4 mg/mL",
+        "在一定范围内葡萄糖含量越高，反应液去除沉淀后蓝色越浅"
+      ],
+      "answer": "D",
+      "answer_source": "unofficial",
+      "thinking": {
+        "breakthrough": "表格中样本①（0 mg/mL）为空白对照，随葡萄糖浓度从 0 升至 0.5 mg/mL，剩余蓝色斐林试剂的吸光值从 0.616 单调降至 0.564（呈负相关）；据此插值可得 0.578 落在 0.583（0.3 mg/mL）与 0.571（0.4 mg/mL）之间。",
+        "pitfall": "忽略单调递减关系把 0.578 错判为大于 0.4 mg/mL，或忘记斐林试剂鉴定还原糖必须 50~65 ℃ 水浴加热、且斐林试剂总用量作为无关变量必须保持等量。"
+      },
+      "analysis": [
+        "步骤1（核对反应条件与无关变量控制）：斐林试剂与葡萄糖等还原糖反应需在 50~65 ℃ 水浴加热条件下才能生成砖红色沉淀，混合后不会立即沉淀，A 错误；该比色法测定的是反应后剩余 Cu²⁺ 溶液的蓝色深浅（吸光值），斐林试剂的初始用量直接影响剩余蓝色浓度，必须作为无关变量严格等量控制，B 错误。",
+        "步骤2（依据标准数据表插值与单调性判定）：表中葡萄糖含量为 0.3 mg/mL 时吸光值为 0.583，0.4 mg/mL 时为 0.571；因吸光值随葡萄糖含量升高而单调减小，故吸光值 0.578 对应的葡萄糖含量应介于 0.3~0.4 mg/mL 之间（小于 0.4 mg/mL），C 错误；在 0~0.5 mg/mL 范围内，葡萄糖含量越高，消耗的 Cu²⁺ 越多，去除砖红色沉淀后剩余溶液蓝色越浅、吸光值越低，D 正确。故选 D。"
+      ],
+      "raw_paper_id": "2022-chongqing-gaokao-biology",
+      "subject": "biology",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2022,
+      "region": "重庆",
+      "source": "2022年重庆市普通高考生物第11题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与探究",
+      "section": "标准曲线、空白校正与检测范围"
+    }
+  ]
+}

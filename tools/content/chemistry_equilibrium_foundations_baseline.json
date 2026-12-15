@@ -1,0 +1,350 @@
+{
+  "baseline_commit": "d87efe7e58fbe08ae4262290f3339c442971377b",
+  "integration_input": "Verified published satellite + first thirteen chemistry packets + energy/orbits and momentum physics; 371 guides, physics55/chemistry144",
+  "author_head": "c97c6122a5115fea57ff511627f3fb91eaa9d33a",
+  "fixed_packet_commit": "4c476f7eeb684b2c342403ca5e0ca3ee1e45742b",
+  "chemistry_sha256": "ed1cc071b21f59d128929a11303b11979b15b43dd96ea221045a40850b957682",
+  "previous_chemistry_guides": {
+    "CHEM-BASE-0012": "7871936f853ff18b35b39f43efabf6665522610c069e5f965998495afbca33ca",
+    "CHEM-BASE-0013": "25b46b9af694973e2fe2c9e45742911d49fe438d63276ae6fc0fca688ba7d7ef",
+    "CHEM-PRIN-0017": "c1ec2d02ae3318a95884d8ffd10617d967f616268c01f39c2cd9c12ccd2f7862",
+    "CHEM-PRIN-0024": "cbd9491e841702175edd9186006790e29b5bb81d182cd4943a926537c5f4158a",
+    "CHEM-PRIN-0031": "485faa2274a6bee475bf0dae2c40d0045be1e5d8f879cdb6f854ea9f78c79efc",
+    "CHEM-PRIN-0037": "e0f807ac099d29419f744b33ca44706a75e43225d23336d88e08c4f746cc5558",
+    "CHEM-PRIN-0016": "9fbcb7115aa34d2079f732db7e8b26c97c0021e7b2d810dea683d8ff21967f1d",
+    "CHEM-STRC-0012": "51acc3101e7cf6846c62513fbe03bb53ecf30fa0b133cd2ab00025f4f44572b6",
+    "CHEM-STRC-0026": "0cabeab1bd8e30cf2921c190ca4b7a0ab1b3f0bada26dd320c904fb0d1f6447d",
+    "CHEM-ORGC-0033": "084308333c9c2213c862cc0315de10dfea04060f56241ae9272ae77ac35dda21",
+    "CHEM-EXPT-0008": "a1a898d835774dcb39bf5eeeaa063d35b632db9b968c568eee692235388728c7",
+    "CHEM-ORGC-0022": "948ec6984f5b99687abc8e73fd2db2f454b2c14711e517526589c38ba0116503",
+    "CHEM-ORGC-0001": "b23c821469679c875c5a3ba27e5009683087a253aee99080880d45b052a8e177",
+    "CHEM-ORGC-0003": "967f5552168e86f611b1ab228f331ee94be569b81383b360c8f4906d16f2ff79",
+    "CHEM-ORGC-0004": "8dd751a5d4d3d549f5c905edf953250d851727203e6c617f15c478b96562cf44",
+    "CHEM-ORGC-0005": "5d78685a772a3facbf9d402632db73da9bbe55bd7044fd0ea7465f3e95af4580",
+    "CHEM-ORGC-0029": "a739d2078167580a4cc3e4ad35ec4ed1a1a8608a7ce3b3b7f7ad7d641b007997",
+    "CHEM-ORGC-0030": "fbf43bc3c837e2c9f774339af183ef6587ba0cc08b4f9db98012231bcfbf6221",
+    "CHEM-ORGC-0013": "f9a01afa00a323f51cc8c6beede21fbce4faa8f55401495a7e8f3edadd341a88",
+    "CHEM-ORGC-0014": "8c8873085eb3cc7e54418e2f95461a3924bb11363379e28782781cbbce473e50",
+    "CHEM-ORGC-0015": "c3f295c0a13c554123d7ed963d8a37daded7b54fc04808f65b471744503928dd",
+    "CHEM-ORGC-0016": "55820bb826f920b1ffd774cf8c22573760f811ac4852d59f2a59fb49668f2acc",
+    "CHEM-ORGC-0017": "70c116c8642d06dfcf9334d200f7b498a0f12f35e1c3f41464839c66716b43a8",
+    "CHEM-ORGC-0018": "cdbbcd9aa589bff67f4e66c388aadce2b1b2bf508824941ba7a372adb1b71103",
+    "CHEM-ORGC-0019": "a3a0900c3b640373bbde169112ad0aa47c1e8dce52d50b360ea36fbdba5b9c34",
+    "CHEM-ORGC-0020": "84859f4e651990b7517d6e7c197f5ef1f1f7c98525bdc53456c3ae890d05fd96",
+    "CHEM-ORGC-0002": "bc7efab24fa9123e04ec610195c54ea025aa7fbf5af4995740dda0bd0171db3f",
+    "CHEM-ORGC-0006": "a4a40ceb8674f727c55b665f39e45efba5d8fc7c08c2b747b63c40860f0798eb",
+    "CHEM-ORGC-0007": "4155d40ce2b361ba3a6c96462d3a023e00041b3e5e92bfbb9d3591c1cbdeae67",
+    "CHEM-ORGC-0008": "e094fe889c95bcbad37134b6935e851249ee2fdcdc02f0796df572f067c696d9",
+    "CHEM-ORGC-0009": "4119187d1472cb977a3aaefb99da3ca7e528c331a357dcbe714f151cf1e6b7ce",
+    "CHEM-ORGC-0010": "164031da264d02a8ae4fb7833814d9e17029f67e9941ea94f1578fb18e2fedf9",
+    "CHEM-ORGC-0011": "0e029863e45fde9d12abcd867bff72c4930c96fe9aa114f6da39980366754aa8",
+    "CHEM-ORGC-0012": "cd78a8d2b814f18b1a337f8987fc48cb16d091e51662e6edb26b392ed41fa794",
+    "CHEM-ORGC-0023": "ce0bb7394ca409937846d55452b39e0941ff6cbee22f5d14daaa6fad0c76a608",
+    "CHEM-ORGC-0024": "99207198a964eeae742b55812b8a3aec56d66dbb535b62d7a495bf1ba9a12185",
+    "CHEM-ORGC-0025": "9751544f8d92a46afeee2589de74dab9bbcde3eabfca79168da80241bf2c3701",
+    "CHEM-ORGC-0026": "e02289fe1191152eb5355c5fafd646e5e1c0d3e496fe50a16a12173e548ffbfe",
+    "CHEM-ORGC-0021": "88a68ac241c477ef2894220ba9e31ed737d3e2d7fbfd943953fcde8a7f56485d",
+    "CHEM-ORGC-0027": "b4961b1c134535530c1226de544dbb868c2dc35cb511eaa415d57a48b7c75046",
+    "CHEM-ORGC-0028": "50387ce50b82e7391fd8625ba1222e0febb9a24a962055b3f06bf2d1a01a42dd",
+    "CHEM-ORGC-0031": "fd08f4433b9a87eb6aaabc94193eba475aeee39262dfb6786edb0910652b3dd1",
+    "CHEM-ORGC-0032": "4e7fcc1535bfc038b05f6957ee2b402f2404c59ead3b228c7e1e602a799260bd",
+    "CHEM-EXPT-0017": "113750f9b80f3b7f8c924e95044544f6cd0725218500858d734aff8dafbe74b2",
+    "CHEM-EXPT-0018": "b4955ddef0e8ed4761f7f1d1b9b84a07e26262b492d6cfe68fe7f728011b4449",
+    "CHEM-EXPT-0019": "fdd00ed754efd2ec814e850e6bd64b56fad972f2e09056785adda2e68e69d0c6",
+    "CHEM-EXPT-0009": "2e107039eb171b5e46dea077dba79cbb6290193243aeb543d7f8f01cac3d1a94",
+    "CHEM-EXPT-0010": "283d77ed4221e3ca5534d0b5ef726bb38180fe9da1f79a219038741cb8fb3b7c",
+    "CHEM-EXPT-0011": "f0c26df3559ab0433a5c1de4f713be943aa09b5f6c976a18675c6f4b0abf8566",
+    "CHEM-EXPT-0012": "bc443de4827b62bafaae2acbe0490a05ef67ecfe393598d34521644d583f1090",
+    "CHEM-EXPT-0013": "c98625739d6b827cacd1e74174561afc85564c8c9f76202768de70499ec1dcd7",
+    "CHEM-EXPT-0014": "b3c27cb306db6eb74edcbb66318d95e78857509cbbb8481ef80feeeb22654e89",
+    "CHEM-EXPT-0020": "cfc48171d99d38de150b83bc8c90c2a7fd742c63fb044bfca94ff688f54a836f",
+    "CHEM-EXPT-0021": "8e951d5ce37b26a6f9efa4b3bc6a6938ad3afc501b3e031d372a51d620d608de",
+    "CHEM-EXPT-0022": "9b30be97b7d63386f06e57003fcfabaf80525681450ea45b4812fe66c4c17e33",
+    "CHEM-EXPT-0023": "75545515943ff1aa402d9c56364d24dfb467570b60e453bc6708bf1cc9b542e9",
+    "CHEM-EXPT-0024": "29358e13cd662e0e795855ad0141c618d6673b251a69a2d22d24d73e1fb81ff7",
+    "CHEM-EXPT-0003": "a82ce98d3a81bca83d19b95531a355d5dd79e566a158bc2fc2db6a40f65be978",
+    "CHEM-EXPT-0004": "f53ace87d8961724a48da3dca641801a7eb8613d8bd82ed132e17694a5549311",
+    "CHEM-EXPT-0005": "e7cae976a84145592cb1a5acf7b84ef7ee9ff2a4669e6829d3e2ba8b5ba47f30",
+    "CHEM-EXPT-0006": "d3eb2a011f485fe6ccb231cedf250319924c7c5fcae6b693551c28f32980599d",
+    "CHEM-EXPT-0007": "edf03b06a944c00c53a44027e93f450014ccba6a37ee0d0736137f44f5ede13e",
+    "CHEM-EXPT-0001": "7dbabcf388530403bcd40732d5df7ba63252ac05995f51c76a46d415f2ef8fea",
+    "CHEM-EXPT-0002": "0fce3396fd69b3f5c44649c5dc7a9ec0701bfeee911b9efcfd28d6e2830afdc4",
+    "CHEM-EXPT-0015": "434b5891be7df9533816f764b6db42d839906a9abbc3df307bfc2912fd5c39e6",
+    "CHEM-EXPT-0016": "ce4429630d14e63330effb4ed46d5dfa2a97d70fcf66a1bcbd92b184268be1eb",
+    "CHEM-FLOW-0005": "ee3306bd87d25c743ffc77385a8aaba183d60389c374d63de2580ffa563011de",
+    "CHEM-FLOW-0001": "4c4b1f8f1c9b28d90cea3a24f17d4ed188cf626acf43a6eb7b385c5823768cc2",
+    "CHEM-FLOW-0002": "3f7b0c0a9f58808b3395ef61faf5e91edf24cb8e12de5d074e5ac7490de8799d",
+    "CHEM-FLOW-0003": "1baa6c261434961a3b8c36b3745b4d5073954b57cc2d5dcb7cd619e6b2cf173d",
+    "CHEM-FLOW-0004": "7daa924f35159f403c235e39fcaa3c5a60f5e57b553c9193350fb629debbc9e4",
+    "CHEM-FLOW-0007": "7c468d146877af88a09e85bef99a3019cc55d069a770207afb4c476c908851bb",
+    "CHEM-FLOW-0006": "f8b6a56b64c81994211736b896c003fe77cb7f3a9a6a949ae802dfa280196e35",
+    "CHEM-FLOW-0008": "86ba13584488a0534f291f2c19623c5b5c07b1f16dff6d2a2360334cbeecc839",
+    "CHEM-FLOW-0009": "09cacc4f08168088fbe144703c0f0dd5cbebca2dd66803df6c8db87235dfb09a",
+    "CHEM-FLOW-0010": "2c502babf858a5fe0d090985ed1422406acba1fb4b942c356e12030c57a9b1d8",
+    "CHEM-FLOW-0011": "e4b8ee67e3130721491f3d7ebb56b74d769e279d0751ec9c8f21c692beab76dd",
+    "CHEM-FLOW-0012": "795f995337ff5a4678bea99041799e71a8d7cd72134a9189b8f2f09bcf305d79",
+    "CHEM-PRIN-0036": "ee50e0a251ebeaf0f5775650ca9eadf15465b6779f2067b719425abbdb749d6e",
+    "CHEM-PRIN-0040": "b4d66f9cc4160bc0ad370ce562b09356dfe3b6b12261e223459cfec89fa0b49c",
+    "CHEM-BASE-0001": "e97a47e88825673d35e82997fa0b3d786e3abfa19c53f41d255daba626667e45",
+    "CHEM-BASE-0002": "fbf7a8c96f7cde4dfbfb8999a7522cf5421b04413751eb6953aee8cc0d1e7044",
+    "CHEM-BASE-0003": "3e453edfbb5e036b087548af98ba45ac8070a968d1aba2282fcfe9e404420821",
+    "CHEM-BASE-0004": "cc9580d8135eb592c3cb7079318d4c39375db7576f0a556bd780baa18c150d72",
+    "CHEM-BASE-0005": "634122a9d4c269fe62299c1d65c6e52a1831aef9382249be3158a7faf96a6c17",
+    "CHEM-BASE-0006": "54a72b5092c012c0c1c1516157a5d7b50a084b9c6204fbd5e3329abf52f0f04b",
+    "CHEM-BASE-0007": "13614a07a890c2a6bfa9bdbcb13e477549d3382c6a80e59628134bd0be252384",
+    "CHEM-BASE-0008": "601f3eda040721a770b8d0ee445cfef71b4f84752547cc670688c09788cadf1f",
+    "CHEM-BASE-0009": "9fce41dd22d65911b4fe0448b0988ac468903e43f7f61897f13b9d62fccd2672",
+    "CHEM-BASE-0010": "36fcf499ca7f025711c08b9b494c80e02389edb0e7efc3d236a4d33bcf22bd1c",
+    "CHEM-BASE-0011": "ff61be973dd33d300e359aa071cbae299aec82161661eac0eb5ecbe534901567",
+    "CHEM-BASE-0014": "0b869e117ad6d02d285668955c04433dce18836ad9a6ca8bcaaf6b741c28239f",
+    "CHEM-BASE-0015": "48125c16c08327e1817733cf202edec26124aff97facdf66b33aafe1f39d28a1",
+    "CHEM-BASE-0016": "697c69d872b0ae05bdc8ed746cb976fc63ba5cb9f61f3d6595c7f4f11cb76d48",
+    "CHEM-BASE-0017": "16f43aa3a05acbaf44754d033fb45c2e09efe548849010416a6e769ca68cfd13",
+    "CHEM-BASE-0018": "551828246d4540d423507ccb5253fbb935b006045ee41150403a662446f2ff49",
+    "CHEM-BASE-0019": "321ab43d2aaa85a0de81cc021fcbd9c1ce38811ef8a717c44c28d0e76cceb981",
+    "CHEM-BASE-0020": "95f9a83dcba1ea89397bf3bd0bc56691351b49833f5c43633e46a53786c4f46c",
+    "CHEM-BASE-0021": "d86de2995432d2f009a6dbd84466dbb5aa5fb0e514c57f0b623ef6537d303fe2",
+    "CHEM-BASE-0022": "2718e047d9c4e49b8f47fea0f4a8e9a5e6f26d220defe3cf1e681a2ce5b9e43a",
+    "CHEM-BASE-0023": "35c499f7d283d284c53ab8e76d9347968d39ca89bcde528f034349936dfb80ca",
+    "CHEM-BASE-0024": "3cffeceae81f4afe4b8963209e266aa3423ba19211e2fdb72ef7aec69aef8eeb",
+    "CHEM-ELEM-0001": "1a16a7559495de0571b494c93fe1584b76a9b58d0aa7c4cc8c4b5109d8fb3d53",
+    "CHEM-ELEM-0002": "31ea29772e1a79bd5a0c44a2a8d46235a367fa8bcefcbde8a6c534679d070d02",
+    "CHEM-ELEM-0003": "5a1e4fbe823fb8f95bb15cf27abb945a2e9a8fe8118741f8a750265203a8169b",
+    "CHEM-ELEM-0004": "50d6d724468252f60f2b29903d9de7ef24b611b5347a20a342e544aa27f43773",
+    "CHEM-ELEM-0005": "07a2f581a702d910dece2b7861d2bc2c9b6b4e32351e2f1b745ca14971c4aa06",
+    "CHEM-ELEM-0006": "5364ffb8bc13051a16f88cbf878d5cbfa04eb3ae41ff6a8c3dc8f2173798ca48",
+    "CHEM-ELEM-0007": "d111c421b4a13b2eb8c0a4c4e7a2ce069f7389fdbc34525eeda958e73dd80fb8",
+    "CHEM-ELEM-0008": "a7f5c83d6cca767c70211cc1a82a5be2006a059e32d85ab77a8581c71e0b8b0b",
+    "CHEM-ELEM-0009": "c90c18de1f7d31d4c721585f9fa6d3b52af5ac35c0bac0531bd6acf35bec1b71",
+    "CHEM-ELEM-0010": "5b7ddb0ceeb254c810988c493666b745fbb1a10ed16bb2000e2790fddb501834",
+    "CHEM-ELEM-0011": "3bbb9c1337dbc77d6d26d8513a9072c3f806f50a81feba800df30cb41146aa59",
+    "CHEM-ELEM-0012": "603188cbdf5e065e5fd2b9ebd9d38444647c58f4f573832db6cf9d60f105779e",
+    "CHEM-ELEM-0013": "c206532f87285f1f652c231a785791447a44e2d77e302e5faf79530879b5b221",
+    "CHEM-ELEM-0014": "fe275c17387c0e318681e74b1480abe26a1baa791153bb22aa1b66cfb83ae565",
+    "CHEM-ELEM-0015": "da0e372b693c67ba5a1ee0aa09718f71022457d3bad625fd163a738732615dea",
+    "CHEM-ELEM-0016": "d135a1a861af0cb3b6adcd4c80828c350c2eb7414cb99f1ee7f8d436bbb7cc2f",
+    "CHEM-ELEM-0017": "90e3bc0a548d2c3e3c64f26956c0bddfd864e89d81308f5fcfb26f044b1303d2",
+    "CHEM-ELEM-0018": "1da53cc583e7ed6f815b545eb10d077cabcb81a7e0abb17a05e57da32d939051",
+    "CHEM-ELEM-0019": "cbd8261523c42a36f0aaa5361563aebbe29c62817b1f4d0f5011409d15902824",
+    "CHEM-ELEM-0020": "223d139957f928bac22a3629a287e13aade96806f457e166357d479085916f65",
+    "CHEM-ELEM-0021": "a52287b487da95647e7880d73b98d3fe25a88c8fd2722b15460b7ac3cdae45a1",
+    "CHEM-ELEM-0022": "614639311c6e8438c55ef608e5058a6ac45eea19b87cf29a8dbee842ffa3272d",
+    "CHEM-ELEM-0023": "f2126dddd5c553cff68059688da46a5db2f811e44d0e2acb9c5f9eb96cf56dcb",
+    "CHEM-ELEM-0024": "76db2d646a1c745fd80d102a1bac28a6e0c45f1e8ef768eb352288fab1e10e8e",
+    "CHEM-ELEM-0025": "b47878ef095d8f92d9f2e00f9912f12d47346d6c35f144b60aaa8df90961b3b2",
+    "CHEM-ELEM-0026": "42783f26f7ed868b6bc6ec8a489234abb3d8fb18aaf61dbfeb3023f16a5efb34",
+    "CHEM-ELEM-0027": "a87966ea281b8008483e27d05d2a9e0b10b11755a68b5ffea9703375f2b5bc86",
+    "CHEM-ELEM-0028": "b05a5bf5290e5439d54e1f529bda2374d7526ab2ce53203ef736d4e60050cbff",
+    "CHEM-ELEM-0029": "ca243c6801294e099b5969bb95e898caf68e1fe268cbe7d7a047f87e0f41eb5f",
+    "CHEM-ELEM-0030": "b67b90d29138cf6dfa8bc94dd68fa4201a089a17f726b92c7162d815fcdd9825",
+    "CHEM-ELEM-0031": "33323b6f0dfaa11313f7821fdb19e67a55592110ec9bb55304c45255a0005a67",
+    "CHEM-ELEM-0032": "2ad03f77418d03e79d6994836c81153ca7e3793372367942c188a18ee01c74ef",
+    "CHEM-PRIN-0001": "9d0a8f7d5c14f2b0834052a436f93aaac29e5592de0ae3adc0c3efc5bc6d8942",
+    "CHEM-PRIN-0002": "8fa1e3bf679523613301191a023a70d3a5d0297f5d20f7ab806a89f88c95e01d",
+    "CHEM-PRIN-0003": "2b53b564c98c068eb815e64b701e555d7fb574d5c1f82fc4e1a87d2d6ac57d36",
+    "CHEM-PRIN-0004": "32c97d16f32073c93bc97a4a9500c9fe5c487061b6d8dde9ac49bc442e5b1fc2",
+    "CHEM-PRIN-0005": "7a451c818ce4aaf439d69fdfb21171b2ccc580b14bde610a7aebc07df6cf85e8",
+    "CHEM-PRIN-0006": "6f5c9b837604e13626a0ef2e077f1fe7ee7b5df25b5e1c6c8bd648ebe500908b",
+    "CHEM-PRIN-0007": "1438fe8ce09d793d41868edc873d5fa8607fdd4c81bdea8dc8d3c01b0f7dd048",
+    "CHEM-PRIN-0008": "795178f757600e6322ecce7c2520a42b7db6d26c33d2a30954d848708e8017a6",
+    "CHEM-PRIN-0009": "151bbb38ed7aaadaa6e9c6ac4278bde0dac9adc6dc835206add7d5a3e4b191b3",
+    "CHEM-PRIN-0010": "a11492372c871cd4f279138c84fc3e8ece4ff9712ab1fdd1797d85db07329891"
+  },
+  "submissions": {
+    "CHEM-PRIN-0011": {
+      "batch": "equilibrium-foundations-five",
+      "lesson_sha256": "739fb77c880289eabf950f35ba9fca8081a28f4e30e52799b723abb585575d25",
+      "svg_sha256": "6c911a88d771629c921126f56ef0ba2076b240a9ff66db4b016766c69e442186",
+      "asset": "assets/diagrams/equilibrium-foundations-five-CHEM-PRIN-0011.svg"
+    },
+    "CHEM-PRIN-0012": {
+      "batch": "equilibrium-foundations-five",
+      "lesson_sha256": "42e8e9a61ddc3b92787edff6214a63cd3973fea84cb09948e5214800c9d6ecef",
+      "svg_sha256": "0f2b960c9b6280d3defb7bbac711d6e9f1ee31bbf83749654104f8c52bd3cef8",
+      "asset": "assets/diagrams/equilibrium-foundations-five-CHEM-PRIN-0012.svg"
+    },
+    "CHEM-PRIN-0013": {
+      "batch": "equilibrium-foundations-five",
+      "lesson_sha256": "49e005bd8011b0ef20f39f6dad101ce7edbcfbbbba42128e9ec36c47b0a6e59d",
+      "svg_sha256": "03e64a6254440fcc6172ce3c544008c9efcde6de87e84c2a6f2c8fdffd3c9b7a",
+      "asset": "assets/diagrams/equilibrium-foundations-five-CHEM-PRIN-0013.svg"
+    },
+    "CHEM-PRIN-0014": {
+      "batch": "equilibrium-foundations-five",
+      "lesson_sha256": "471448b8d9905c346ac193effe0d2f65ffd4c311401db6037b11ebd18b29c69d",
+      "svg_sha256": "a87c626a479d7c8bdd4b7744ac274fae72652400671c7a836af5e87a043ff896",
+      "asset": "assets/diagrams/equilibrium-foundations-five-CHEM-PRIN-0014.svg"
+    },
+    "CHEM-PRIN-0015": {
+      "batch": "equilibrium-foundations-five",
+      "lesson_sha256": "9bf1e1df4602333cf38e3c60767226ca7402adbaa01aa43408b2c65d6572d1a2",
+      "svg_sha256": "3dcd7f413b2bfb41666dfa6438d26432e9742ca31312a92c2e9b4e0246d4c7b9",
+      "asset": "assets/diagrams/equilibrium-foundations-five-CHEM-PRIN-0015.svg"
+    }
+  },
+  "accepted_files": [
+    {
+      "path": "docs/collaboration/configs/equilibrium-foundations-five.json",
+      "sha": "793548c992ea381f300e006f0928b6be88a2ebee"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/PROMPT.txt",
+      "sha": "e275f487a0e93af61603d4c8cedc7a0dfc1330e9"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/TASK.md",
+      "sha": "f3692708a355b172dfa93c4d5a4cc91d69ca1c00"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/config.json",
+      "sha": "793548c992ea381f300e006f0928b6be88a2ebee"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/frozen/docs/collaboration/sources/equilibrium-foundations-five/source-map.md",
+      "sha": "9c3cc6ea6a11eab6b3214a2932b05114fcfb3708"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/frozen/docs/collaboration/sources/equilibrium-foundations-five/source-provenance.json",
+      "sha": "c6cf828b713dbba8ee0369ef93a5a7dcb32be9a6"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/frozen/docs/collaboration/sources/equilibrium-foundations-five/source-snapshot.json",
+      "sha": "46b14af3389c4fa85a46205f628e97abec289896"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/manifest.json",
+      "sha": "f32d7f00ccada5b20138a1e34c6e9a855b3acd3c"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0011/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0011/lesson.json",
+      "sha": "d448a59ffd435c708dbc7b1142af1e091ffdbb49"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0012/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0012/lesson.json",
+      "sha": "5248d7f849dfc2696985b864881a3b02cf597c3f"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0013/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0013/lesson.json",
+      "sha": "b7059a3be714a662baf8869b4e2aa12ff9c8edc0"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0014/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0014/lesson.json",
+      "sha": "58b71cd97cd9e63045abdd78b2d03b8cb03d7ab3"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0015/diagram.svg",
+      "sha": "354bd38f7a8c77700d19ce9fc73bbe84da274a52"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/CHEM-PRIN-0015/lesson.json",
+      "sha": "ba53ec5165c40230a5037af9efebbca1e45d332f"
+    },
+    {
+      "path": "docs/collaboration/packets/equilibrium-foundations-five/templates/review.json",
+      "sha": "3333305a586de440ea8d3d96a308fd346035ec05"
+    },
+    {
+      "path": "docs/collaboration/sources/equilibrium-foundations-five/source-map.md",
+      "sha": "9c3cc6ea6a11eab6b3214a2932b05114fcfb3708"
+    },
+    {
+      "path": "docs/collaboration/sources/equilibrium-foundations-five/source-provenance.json",
+      "sha": "c6cf828b713dbba8ee0369ef93a5a7dcb32be9a6"
+    },
+    {
+      "path": "docs/collaboration/sources/equilibrium-foundations-five/source-snapshot.json",
+      "sha": "46b14af3389c4fa85a46205f628e97abec289896"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0011/diagram.svg",
+      "sha": "c249118d9175955e36b9126f357ca048cfe44470"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0011/lesson.json",
+      "sha": "ea20794e6953445276426c0e716f387be20329b3"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0012/diagram.svg",
+      "sha": "6d337d2a2ab81686e514a1ada66659c50c08ba18"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0012/lesson.json",
+      "sha": "970747afc1210eca7103833dabc365c2cd1dcfa8"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0013/diagram.svg",
+      "sha": "7c5ff318b055078c9710b2a1d448a27fef5483fb"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0013/lesson.json",
+      "sha": "aa0fbee039714dfcb7266bb75e00ea9eae5ba9a9"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0014/diagram.svg",
+      "sha": "9f00fa343a3fca9e54891b982e6a8bf8f9f0eb95"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0014/lesson.json",
+      "sha": "e5c91d92ea1b3b150c9abb95a4f2c81e2d7ee853"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0015/diagram.svg",
+      "sha": "f219cd815f1caf33664ef0506fc26c5aefb921db"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/CHEM-PRIN-0015/lesson.json",
+      "sha": "a83c65fe2f24f5978911fc1c94ff3d432f1192d5"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/evidence/check.json",
+      "sha": "043123b3a68a9a3bb99ed41c4a2682fed0b4f8b1"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/evidence/handoff.md",
+      "sha": "3544535a5ea9b776618c62f93ed455e004883b47"
+    },
+    {
+      "path": "docs/collaboration/submissions/equilibrium-foundations-five/review.json",
+      "sha": "dcbd0efd2890e67db1e9f0dcb5506dc54345859e"
+    }
+  ],
+  "author_delivery_count": 13,
+  "fixed_contract_count": 22,
+  "protected_blobs": {
+    "js/data/chemistry.js": "e4c35a82659fd2283182d969361e1a5f63d7c23e",
+    "js/ui/pages-physics.js": "d46ed00bbbf96ad7d46384469f2ca21af6af7e07",
+    "js/ui/pages-teaching.js": "293949acb71d7d9ce209a002e7030c5b8c4338ea",
+    "js/core/learning_checks.js": "8698f655297bbc797b2800ae6cbe57b6af04880c",
+    "js/core/ai.js": "f74f57a774655f499a511ee3fd7713c55f4c6963",
+    "js/core/math_plot.js": "4c63628e4985383536b1a8884dbf05e0bc166c43",
+    "js/ui/study-assist.js": "516b7a440afcf83ac20d5bab0f425fd19b42a901",
+    "js/ui/desktop-window.js": "b0e6335ba8b40793f7431ec4a874fea6e75a5918",
+    "js/ui/reference-panels.js": "3468e584ce8cc97be46017c8153d0e75f54ab842",
+    "js/data/physics.js": "80f4debabfbf3a68895f8551a7c98e9343893db6",
+    "js/data/physicsKinematicsFigures.js": "1b29486a3d85759b95ed058e050cf2cdd8f8360e",
+    "tools/content/physics_energy_orbits.py": "5b730011fd9f81add9e48261466199a1747957a4",
+    "tools/content/physics_satellite_energy.py": "eb8101802bd24eb446796daed79fe7ef86ce6c35",
+    "tools/content/physics_momentum_collisions.py": "25d151560f3bd70385e3d10685d129b6c4c3decb",
+    "js/core/store.js": "e9c71af37e1e620c409af04c6dbc53953f3ccc66",
+    "js/core/storage_db.js": "a70ff355ff54c11277e1d9ef7df6c29ea971a3db",
+    "js/ui/pages-study-flow.js": "527e757a7517d175c0dbe51e965cef0153118fae",
+    "js/ui/pages-papers.js": "b0c36a640afc541cc0d45fa7eadf096e93e813b1"
+  },
+  "published_board_sha": "d5378f93d5a99221c5d484215e3748eae397db05"
+}

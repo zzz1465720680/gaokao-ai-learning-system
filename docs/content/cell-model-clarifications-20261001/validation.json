@@ -1,0 +1,71 @@
+{
+  "as_of_utc_date": "2026-10-01",
+  "baseline_commit": "00659f3ddb20a2b82134bb8d5be4b46a2df1e708",
+  "candidate_biology_js_sha256": "85c70f49b8c1be291282b226d82556003316489da4878033029eb786b578b2d9",
+  "total_passed": 76,
+  "total_tests": 76,
+  "all_selected_suites_passed": true,
+  "tests": [
+    {
+      "command": "python tools/tests/biology-cell-model-clarifications.py",
+      "passed": 15,
+      "total": 15,
+      "exit_code": 0
+    },
+    {
+      "command": "NODE_PATH=/tmp/gaokao-test-deps/node_modules node tools/tests/biology-cell-model-runtime.cjs",
+      "passed": 4,
+      "total": 4,
+      "exit_code": 0
+    },
+    {
+      "command": "python tools/tests/recovery-source-clarifications.py",
+      "passed": 19,
+      "total": 19,
+      "exit_code": 0
+    },
+    {
+      "command": "node tools/tests/five-subjects.cjs",
+      "passed": 13,
+      "total": 13,
+      "exit_code": 0
+    },
+    {
+      "command": "NODE_PATH=/tmp/gaokao-test-deps/node_modules node tools/tests/science-reading-recovery.cjs",
+      "passed": 25,
+      "total": 25,
+      "exit_code": 0
+    }
+  ],
+  "build_result": "Rebuilt with python -X utf8 tools/build_sciences.py; biology output only changed; repeated build byte-identical.",
+  "scope": "Selected relevant source and controlled DOM/history suites. No full aggregate claim. No native browser/IndexedDB/Windows claim.",
+  "initial_test_harness_issue": "The new Node harness initially exceeded the default 1 MiB child-process buffer while reading baseline biology.js; the bound was increased to 10 MiB and all four tests passed. No product failure was hidden.",
+  "isolated_unrelated_generated_file_checks": [
+    {
+      "path": "js/data/math.js",
+      "sha256": "13e7425b7223492df5bd79004dba89ad544efaca1c47467e0f5069d7ac3b97f2",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "js/data/chemistry.js",
+      "sha256": "3f831e9fd4006232cf2191c82b57ec4fc37623d9e8234cddda16b083e1d9adba",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "js/data/physics.js",
+      "sha256": "3dfb51e8b23aaa738026def85e187a29146bd2add50e9a79a8c70fa65a690c5b",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "js/data/subjectConnections.js",
+      "sha256": "4be2a951d91fddd5ceaf405f60952ed4bb6288b84356b99fabc70d91a3b2a6dc",
+      "equals_baseline_bytes": true
+    },
+    {
+      "path": "docs/subjects/five-subject-build.json",
+      "sha256": "6abf6543428d32c62db733efb050d6a34e2ad0964a418642b74588acec9635da",
+      "equals_baseline_bytes": true
+    }
+  ],
+  "integration_note": "Main has separately reviewed mathematics/optics/AgCl and native-diagram work. Use the source-only patch; union shared test expectations (15 + 5 = 20 revised examples), preserve existing helpers, then rebuild and rerun on main."
+}

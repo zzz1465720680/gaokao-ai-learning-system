@@ -1,0 +1,1340 @@
+/* ==========================================================================
+   extracurricular.css — 课外拓展微课书架与 Field Essay 深度阅读器
+   视觉语言：山岚宣纸 · 博物志杂志导读 × 暗夜书桌（对齐全站统一 Design Token）
+   设计原则：去嵌套卡片牢笼、充裕顶部与段落呼吸感、优雅衬线大标题、发丝分隔线、
+            克制非交互标签、零 transition: all、完整双主题与动效降级支持。
+   ========================================================================== */
+
+:root {
+  --ec-ink: var(--text, #122621);
+  --ec-muted: var(--text-2, #445752);
+  --ec-subtle: var(--text-3, #667771);
+  --ec-accent: var(--accent, #1a5e52);
+  --ec-accent-soft: var(--accent-soft, #e4f0eb);
+  --ec-accent-strong: var(--accent-hover, #144d43);
+  --ec-on-accent: #faf8f2;
+  --ec-gold: var(--gold, #b88124);
+  --ec-gold-soft: var(--gold-soft, #faf1dc);
+  --ec-rose: var(--bad, #b52b20);
+  --ec-rose-soft: var(--bad-soft, #fcece9);
+  --ec-surface: var(--surface, #fffefb);
+  --ec-paper: var(--surface-2, #f7f6f0);
+  --ec-mist: var(--surface-mist, #eef2ef);
+  --ec-chip: var(--surface-mist, #eef2ef);
+  --ec-border: var(--border, #e1e4dc);
+  --ec-border-strong: var(--border-strong, #c2ccc4);
+  --ec-shadow: var(--shadow, 0 1px 2px rgba(18, 38, 33, .04), 0 4px 14px rgba(18, 38, 33, .035));
+  --ec-shadow-hover: var(--shadow-lg, 0 12px 36px rgba(18, 38, 33, .10), 0 2px 6px rgba(18, 38, 33, .04));
+  --ec-font-display: var(--font-display, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif);
+  --ec-font-ui: var(--font-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif);
+  --ec-ease: var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+  --ec-dur-fast: var(--dur-fast, 150ms);
+  --ec-dur-med: var(--dur-med, 220ms);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]),
+[data-theme="dark"]:not([data-dark-paper="lamp"]) {
+  --ec-ink: var(--text, #eaf0ec);
+  --ec-muted: var(--text-2, #b1c0ba);
+  --ec-subtle: var(--text-3, #849690);
+  --ec-accent: var(--accent, #8ad0b8);
+  --ec-accent-soft: var(--accent-soft, #1d352e);
+  --ec-accent-strong: var(--accent-hover, #a1dcc7);
+  --ec-on-accent: #12201b;
+  --ec-gold: var(--gold, #e8be6c);
+  --ec-gold-soft: var(--gold-soft, #312716);
+  --ec-rose: var(--bad, #ef8a80);
+  --ec-rose-soft: var(--bad-soft, #38201e);
+  --ec-surface: var(--surface, #1d1f1e);
+  --ec-paper: var(--surface-2, #252826);
+  --ec-mist: var(--surface-mist, #212523);
+  --ec-chip: var(--surface-mist, #212523);
+  --ec-border: var(--border, #2a3739);
+  --ec-border-strong: var(--border-strong, #435759);
+  --ec-shadow: var(--shadow, 0 2px 10px rgba(0, 0, 0, .24), 0 1px 2px rgba(0, 0, 0, .18));
+  --ec-shadow-hover: var(--shadow-lg, 0 14px 40px rgba(0, 0, 0, .46));
+}
+
+.ec-container [hidden] {
+  display: none !important;
+}
+
+/* 左侧边栏「课外拓展」入口：与全站 .nav-item 气韵统一 */
+.nav-extra-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm, 8px);
+  color: var(--text-2);
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease), color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.nav-extra-item:hover {
+  background: var(--surface-2, #f7f6f0);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-extra-item.active {
+  background: var(--ec-accent-soft);
+  color: var(--ec-accent);
+  font-weight: 600;
+}
+
+.nav-extra-badge {
+  font-size: 10.5px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ec-accent-soft) 78%, transparent);
+  color: var(--ec-accent);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* 阅读顶部极细实时进度发丝线 */
+.ec-read-progress-track {
+  position: sticky;
+  top: 0;
+  z-index: 35;
+  height: 2.5px;
+  width: 100%;
+  background: transparent;
+  pointer-events: none;
+  margin-bottom: -2.5px;
+}
+
+.ec-read-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--ec-accent) 0%, var(--ec-gold) 100%);
+  transition: width 140ms var(--ec-ease);
+  border-radius: 0 2px 2px 0;
+}
+
+/* 容器主布局：充裕留白与阅读器居中尺度 */
+.ec-container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: clamp(16px, 2.6vh, 30px) 8px 72px;
+  color: var(--ec-ink);
+  font-family: var(--ec-font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.ec-container button:focus-visible,
+.ec-container [tabindex]:focus-visible,
+.ec-container select:focus-visible,
+.ec-container summary:focus-visible {
+  outline: 2px solid var(--ec-accent);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   视图 1：书架导读（开阔杂志卷首 + 去牢笼篇章目录）
+   ========================================================================== */
+
+/* 书架卷首 Hero：开阔纸面、极柔天光晨岚顶晕、无沉重围框 */
+.ec-hero-card {
+  position: relative;
+  background:
+    radial-gradient(ellipse 78% 68% at 14% 0%, color-mix(in srgb, var(--ec-mist) 82%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 52% 48% at 88% 4%, color-mix(in srgb, var(--ec-gold-soft) 52%, transparent) 0%, transparent 66%),
+    var(--ec-surface);
+  border: 1px solid var(--ec-border);
+  border-radius: 16px;
+  padding: clamp(26px, 3.6vw, 40px) clamp(24px, 4vw, 42px) clamp(22px, 3vw, 32px);
+  box-shadow: var(--ec-shadow), inset 0 1px 0 rgba(255, 255, 255, .65);
+  margin-bottom: 36px;
+  overflow: hidden;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-hero-card,
+[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-hero-card {
+  background:
+    radial-gradient(ellipse 75% 65% at 14% 0%, rgba(122, 184, 163, .09) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 44% at 88% 4%, rgba(232, 190, 108, .08) 0%, transparent 66%),
+    var(--ec-surface);
+  box-shadow: var(--ec-shadow), inset 0 1px 0 rgba(255, 255, 255, .04);
+}
+
+.ec-hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ec-hero-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+/* 克制非交互眉标：低饱和宣纸微润，告别刺眼重胶囊 */
+.ec-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  background: color-mix(in srgb, var(--ec-accent-soft) 72%, var(--ec-surface));
+  color: var(--ec-accent);
+}
+
+.ec-pill.is-gold {
+  background: color-mix(in srgb, var(--ec-gold-soft) 78%, var(--ec-surface));
+  color: var(--ec-gold);
+}
+
+.ec-pill.is-neutral {
+  background: transparent;
+  padding-left: 4px;
+  padding-right: 4px;
+  color: var(--ec-subtle);
+  font-weight: 400;
+}
+
+.ec-hero-title {
+  font-family: var(--ec-font-display);
+  font-size: clamp(26px, 3vw, 35px);
+  font-weight: 700;
+  line-height: 1.26;
+  margin: 0 0 10px;
+  color: var(--ec-ink);
+  letter-spacing: 0.02em;
+}
+
+.ec-hero-sub {
+  font-size: 15.5px;
+  color: var(--ec-muted);
+  margin: 0 0 16px;
+  line-height: 1.68;
+  max-width: 44em;
+}
+
+.ec-hero-desc {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--ec-muted);
+  margin: 0 0 22px;
+  max-width: 52em;
+}
+
+.ec-hero-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 18px;
+  border-top: 1px solid var(--ec-border);
+}
+
+.ec-hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--ec-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.ec-hero-stats b {
+  color: var(--ec-ink);
+  font-weight: 600;
+}
+
+.ec-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 书架多专题切换条 */
+.ec-shelf-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.ec-shelf-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  flex-wrap: wrap;
+}
+
+.ec-shelf-tab {
+  padding: 6px 15px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ec-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease),
+              border-color var(--ec-dur-fast) var(--ec-ease),
+              color var(--ec-dur-fast) var(--ec-ease),
+              box-shadow var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-shelf-tab:hover:not(.is-active) {
+  color: var(--ec-ink);
+}
+
+.ec-shelf-tab.is-active {
+  background: var(--ec-surface);
+  color: var(--ec-accent);
+  border-color: var(--ec-border);
+  font-weight: 600;
+  box-shadow: var(--ec-shadow);
+}
+
+/* 篇章分组：拆掉外层大盒牢笼，回归杂志章节目录的通透呼吸感 */
+.ec-part-block {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 40px;
+  box-shadow: none;
+}
+
+.ec-part-block:last-child {
+  margin-bottom: 8px;
+}
+
+.ec-part-header {
+  margin-bottom: 16px;
+  padding: 0 4px 12px;
+  border-bottom: 1px solid var(--ec-border);
+}
+
+.ec-part-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ec-part-title {
+  font-family: var(--ec-font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ec-ink);
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+.ec-part-summary {
+  font-size: 13.5px;
+  color: var(--ec-muted);
+  margin: 6px 0 0;
+  line-height: 1.7;
+  max-width: 54em;
+}
+
+.ec-lesson-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.ec-lesson-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: var(--ec-surface);
+  border: 1px solid var(--ec-border);
+  cursor: pointer;
+  transition: transform var(--ec-dur-fast) var(--ec-ease),
+              border-color var(--ec-dur-fast) var(--ec-ease),
+              background-color var(--ec-dur-fast) var(--ec-ease),
+              box-shadow var(--ec-dur-med) var(--ec-ease);
+}
+
+.ec-lesson-card:hover {
+  border-color: color-mix(in srgb, var(--ec-accent) 44%, var(--ec-border));
+  transform: translateY(-1px);
+  box-shadow: var(--ec-shadow);
+}
+
+.ec-lesson-card.is-read {
+  border-left: 3px solid var(--ec-accent);
+  padding-left: 20px;
+}
+
+.ec-lesson-num {
+  flex: 0 0 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--ec-paper);
+  color: var(--ec-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ec-font-display);
+  font-weight: 700;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease), color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-lesson-card:hover .ec-lesson-num {
+  background: var(--ec-accent-soft);
+}
+
+.ec-lesson-card.is-read .ec-lesson-num {
+  background: var(--ec-accent);
+  color: var(--ec-on-accent);
+}
+
+.ec-lesson-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ec-lesson-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.ec-lesson-title {
+  font-family: var(--ec-font-display);
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ec-ink);
+  margin: 0;
+  transition: color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-lesson-card:hover .ec-lesson-title {
+  color: var(--ec-accent);
+}
+
+.ec-lesson-sub {
+  font-size: 13.5px;
+  color: var(--ec-muted);
+  margin: 0 0 10px;
+  line-height: 1.62;
+}
+
+.ec-lesson-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px 10px;
+  flex-wrap: wrap;
+}
+
+.ec-tag {
+  font-size: 11.5px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--ec-paper);
+  color: var(--ec-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.ec-lesson-right {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+}
+
+.ec-read-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--ec-accent-soft);
+  color: var(--ec-accent);
+  white-space: nowrap;
+}
+
+.ec-read-badge.is-unread {
+  background: transparent;
+  color: var(--ec-subtle);
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   视图 2：Field Essay 深度电子书阅读器
+   ========================================================================== */
+
+/* 顶部轻盈导航条：低存在感宣纸磨砂，不夺正文主角 */
+.ec-reader-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 4px 16px;
+  margin-bottom: 14px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ec-border);
+  border-radius: 0;
+}
+
+.ec-reader-nav-left,
+.ec-reader-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ec-select {
+  width: auto;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--ec-border);
+  background: var(--ec-surface);
+  color: var(--ec-ink);
+  font-size: 13px;
+  max-width: 340px;
+  transition: border-color var(--ec-dur-fast) var(--ec-ease), background-color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-select:hover {
+  border-color: var(--ec-border-strong);
+}
+
+.ec-select:focus {
+  border-color: var(--ec-accent);
+}
+
+/* 书页主体：清透宣纸长文杂志版心 */
+.ec-book-sheet {
+  position: relative;
+  background:
+    radial-gradient(ellipse 72% 28% at 50% 0%, color-mix(in srgb, var(--ec-mist) 58%, transparent) 0%, transparent 72%),
+    var(--ec-surface);
+  border: 1px solid var(--ec-border);
+  border-radius: 16px;
+  padding: clamp(32px, 5vw, 58px) clamp(24px, 6vw, 76px) 54px;
+  box-shadow: var(--ec-shadow), inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+
+html[data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet .ec-outline-bar,
+html[data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet .ec-diagram-card,
+html[data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet .ec-takeaways-card,
+html[data-scene-art="true"] body[data-scene-mode="full"] .ec-book-sheet .ec-glossary-card {
+  background: color-mix(in srgb, var(--ec-paper) 84%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-book-sheet,
+[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-book-sheet {
+  background:
+    radial-gradient(ellipse 72% 24% at 50% 0%, rgba(122, 184, 163, .06) 0%, transparent 72%),
+    var(--ec-surface);
+  box-shadow: var(--ec-shadow), inset 0 1px 0 rgba(255, 255, 255, .04);
+}
+
+/* 卷首标题与题记区 */
+.ec-book-header {
+  padding-bottom: 26px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--ec-border);
+}
+
+.ec-book-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ec-book-title {
+  font-family: var(--ec-font-display);
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: 0.02em;
+  color: var(--ec-ink);
+  margin: 0 0 12px;
+}
+
+.ec-book-subtitle {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ec-muted);
+  margin: 0 0 18px;
+  max-width: 46em;
+}
+
+.ec-book-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--ec-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 章节内小节快速跳转条：静谧无重框，发丝底衬 */
+.ec-outline-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px 8px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  margin-bottom: 28px;
+  background: var(--ec-paper);
+  border: 0;
+  border-radius: 10px;
+}
+
+.ec-outline-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ec-subtle);
+  margin-right: 4px;
+  letter-spacing: 0.03em;
+}
+
+.ec-outline-chip {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ec-muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease),
+              border-color var(--ec-dur-fast) var(--ec-ease),
+              color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-outline-chip:hover {
+  background: var(--ec-surface);
+  border-color: var(--ec-border);
+  color: var(--ec-accent);
+}
+
+/* 卷首导读：人文期刊题记式排印 */
+.ec-lead-box {
+  padding: 18px 24px;
+  margin-bottom: 36px;
+  background: color-mix(in srgb, var(--ec-accent-soft) 40%, var(--ec-paper));
+  border: 0;
+  border-left: 3px solid var(--ec-accent);
+  border-radius: 0 10px 10px 0;
+  font-size: 15.8px;
+  line-height: 1.92;
+  color: var(--ec-ink);
+}
+
+/* 正文小节：舒朗阅读节奏 */
+.ec-section {
+  margin-bottom: 44px;
+  scroll-margin-top: 76px;
+}
+
+.ec-section-title {
+  position: relative;
+  font-family: var(--ec-font-display);
+  font-size: clamp(19.5px, 2vw, 22.5px);
+  font-weight: 700;
+  color: var(--ec-ink);
+  margin: 0 0 18px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--ec-border);
+  line-height: 1.38;
+  letter-spacing: 0.015em;
+}
+
+.ec-section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 44px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ec-accent);
+}
+
+.ec-paragraph {
+  font-size: 16px;
+  line-height: 1.94;
+  color: var(--ec-ink);
+  margin: 0 0 18px;
+  letter-spacing: 0.01em;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.ec-paragraph strong {
+  color: var(--ec-ink);
+  font-weight: 650;
+}
+
+.ec-paragraph code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.88em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--ec-paper);
+  border: 1px solid color-mix(in srgb, var(--ec-border) 80%, transparent);
+  color: var(--ec-accent-strong);
+}
+
+/* 点睛提示卡 Callout：去除四边硬框，改以柔和纸色与左韵线 */
+.ec-callout {
+  margin: 26px 0;
+  padding: 16px 22px;
+  border-radius: 0 12px 12px 0;
+  background: color-mix(in srgb, var(--ec-accent-soft) 52%, var(--ec-paper));
+  border: 0;
+  border-left: 3px solid var(--ec-accent);
+}
+
+.ec-callout.is-analogy {
+  background: color-mix(in srgb, var(--ec-gold-soft) 64%, var(--ec-paper));
+  border-left-color: var(--ec-gold);
+}
+
+.ec-callout.is-caution {
+  background: color-mix(in srgb, var(--ec-rose-soft) 62%, var(--ec-paper));
+  border-left-color: var(--ec-rose);
+}
+
+.ec-callout-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 7px;
+  color: var(--ec-accent);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: 0.02em;
+}
+
+.ec-callout.is-analogy .ec-callout-title {
+  color: var(--ec-gold);
+}
+
+.ec-callout.is-caution .ec-callout-title {
+  color: var(--ec-rose);
+}
+
+.ec-callout-body {
+  font-size: 14.8px;
+  line-height: 1.84;
+  color: var(--ec-ink);
+  margin: 0;
+}
+
+/* SVG 原理图解：博物图版质感，消除「框中套框」 */
+.ec-diagram-card {
+  margin: 30px 0;
+  padding: 20px 22px 18px;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  border-radius: 14px;
+}
+
+.ec-diagram-title {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--ec-muted);
+  margin: 0 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: 0.02em;
+}
+
+.ec-diagram-canvas {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--ec-surface);
+  border-radius: 10px;
+  padding: 14px 12px;
+  border: 0;
+}
+
+.ec-diagram-canvas svg {
+  display: block;
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.ec-diagram-caption {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ec-subtle);
+  margin: 12px auto 0;
+  max-width: 48em;
+  text-align: center;
+}
+
+/* 实证配图卡片与宣纸衬框（支持点击放大灯箱） */
+.ec-figure-card {
+  margin: 28px 0;
+  padding: 18px 20px 16px;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  border-radius: 14px;
+}
+
+.ec-figure-title {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--ec-muted);
+  margin: 0 0 12px;
+  letter-spacing: 0.02em;
+}
+
+.ec-figure-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 0;
+  border: 1px solid color-mix(in srgb, var(--ec-border) 88%, transparent);
+  border-radius: 10px;
+  background: #0d1110;
+  cursor: zoom-in;
+  overflow: hidden;
+  transition: border-color var(--ec-dur-fast) var(--ec-ease),
+              box-shadow var(--ec-dur-fast) var(--ec-ease);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-figure-trigger,
+[data-theme="dark"]:not([data-dark-paper="lamp"]) .ec-figure-trigger {
+  border-color: color-mix(in srgb, var(--ec-border-strong) 72%, transparent);
+  background: #090c0b;
+}
+
+.ec-figure-trigger:hover {
+  border-color: var(--ec-accent);
+  box-shadow: var(--ec-shadow-hover);
+}
+
+.ec-figure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 580px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.ec-figure-zoom-hint {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  background: rgba(14, 24, 21, 0.82);
+  color: #e8f1ed;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  opacity: 0.78;
+  pointer-events: none;
+  transition: opacity var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-figure-trigger:hover .ec-figure-zoom-hint,
+.ec-figure-trigger:focus-visible .ec-figure-zoom-hint {
+  opacity: 1;
+}
+
+.ec-figure-caption {
+  font-size: 13px;
+  line-height: 1.72;
+  color: var(--ec-subtle);
+  margin: 12px auto 0;
+  max-width: 50em;
+  text-align: center;
+}
+
+/* 思维链 / 实验实录引用块 */
+.ec-quote-block {
+  margin: 24px 0;
+  padding: 15px 20px;
+  border-radius: 0 10px 10px 0;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  border-left: 3px solid var(--ec-border-strong);
+}
+
+.ec-quote-label {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--ec-subtle);
+  letter-spacing: 0.03em;
+  margin: 0 0 8px;
+}
+
+.ec-quote-body {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "PingFang SC", "Microsoft YaHei", monospace;
+  font-size: 13.8px;
+  line-height: 1.8;
+  color: var(--ec-ink);
+}
+
+.ec-quote-line {
+  margin: 0 0 4px;
+}
+
+.ec-quote-line:last-child {
+  margin-bottom: 0;
+}
+
+/* 资料溯源小卡 */
+.ec-source-credit {
+  margin: 28px 0 6px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ec-source-label {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--ec-accent);
+  white-space: nowrap;
+  letter-spacing: 0.03em;
+}
+
+.ec-source-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.72;
+  color: var(--ec-muted);
+  flex: 1 1 260px;
+}
+
+/* 插图放大灯箱 */
+.ec-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: rgba(10, 16, 15, 0.86);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(14px, 3vw, 32px);
+  backdrop-filter: blur(6px);
+}
+
+.ec-lightbox-dialog {
+  width: min(1160px, 100%);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #141918;
+  color: #eaf0ec;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 14px 18px 16px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+.ec-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ec-lightbox-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #eaf0ec;
+  letter-spacing: 0.02em;
+}
+
+.ec-lightbox-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #eaf0ec;
+  font-size: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease),
+              border-color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.ec-lightbox-stage {
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #080a09;
+  padding: 10px;
+}
+
+.ec-lightbox-img {
+  display: block;
+  max-width: 100%;
+  max-height: 74vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.ec-lightbox-caption {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #b8c6c0;
+  text-align: center;
+}
+
+/* 对比表格：学术刊物发丝横线风 */
+.ec-table-wrap {
+  margin: 26px 0;
+  overflow-x: auto;
+  border-top: 1.5px solid var(--ec-border-strong);
+  border-bottom: 1.5px solid var(--ec-border-strong);
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.ec-table-caption {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--ec-muted);
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--ec-border);
+  background: transparent;
+  letter-spacing: 0.02em;
+}
+
+.ec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.72;
+}
+
+.ec-table th,
+.ec-table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--ec-border);
+}
+
+.ec-table th {
+  background: var(--ec-paper);
+  color: var(--ec-ink);
+  font-size: 12.5px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.ec-table tbody tr:hover {
+  background: color-mix(in srgb, var(--ec-paper) 64%, transparent);
+}
+
+.ec-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* 可折叠「数理小窗」：克制暖金细边与纸面展开 */
+.ec-math-window {
+  margin: 26px 0;
+  border: 1px solid color-mix(in srgb, var(--ec-gold) 30%, var(--ec-border));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ec-gold-soft) 56%, var(--ec-surface));
+  overflow: hidden;
+  transition: border-color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-math-window[open] {
+  border-color: color-mix(in srgb, var(--ec-gold) 44%, var(--ec-border));
+}
+
+.ec-math-summary {
+  padding: 13px 18px;
+  font-size: 14.5px;
+  font-weight: 650;
+  color: var(--ec-gold);
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: background-color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-math-summary::-webkit-details-marker {
+  display: none;
+}
+
+.ec-math-summary:hover {
+  background: color-mix(in srgb, var(--ec-gold-soft) 72%, transparent);
+}
+
+.ec-math-summary::after {
+  content: '展开数理推导 ▾';
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.ec-math-window[open] .ec-math-summary::after {
+  content: '收起小窗 ▴';
+}
+
+.ec-math-body {
+  padding: 16px 20px 18px;
+  background: var(--ec-surface);
+  border-top: 1px solid color-mix(in srgb, var(--ec-gold) 22%, var(--ec-border));
+}
+
+.ec-math-body p {
+  font-size: 15px;
+  line-height: 1.88;
+  color: var(--ec-ink);
+  margin: 0 0 13px;
+}
+
+.ec-math-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* 课末：本课带走 3 句话（雅致结语纸笺，去重绿围框） */
+.ec-takeaways-card {
+  margin: 42px 0 32px;
+  padding: 26px 28px;
+  border-radius: 14px;
+  background: var(--ec-paper);
+  border: 1px solid var(--ec-border);
+  border-top: 3px solid var(--ec-accent);
+}
+
+.ec-takeaways-title {
+  font-family: var(--ec-font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ec-ink);
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: 0.02em;
+}
+
+.ec-takeaways-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.ec-takeaway-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  font-size: 15.2px;
+  line-height: 1.82;
+  color: var(--ec-ink);
+}
+
+.ec-takeaway-num {
+  flex: 0 0 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--ec-accent);
+  color: var(--ec-on-accent);
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3px;
+}
+
+/* 课末：术语速查卡（双栏田野笔记式清爽排布） */
+.ec-glossary-block {
+  margin: 34px 0 36px;
+}
+
+.ec-glossary-heading {
+  font-family: var(--ec-font-display);
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--ec-ink);
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ec-border);
+  letter-spacing: 0.02em;
+}
+
+.ec-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.ec-glossary-card {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--ec-paper);
+  border: 1px solid color-mix(in srgb, var(--ec-border) 82%, transparent);
+  transition: border-color var(--ec-dur-fast) var(--ec-ease), background-color var(--ec-dur-fast) var(--ec-ease);
+}
+
+.ec-glossary-card:hover {
+  border-color: color-mix(in srgb, var(--ec-accent) 34%, var(--ec-border));
+}
+
+.ec-glossary-term {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ec-accent);
+  margin: 0 0 6px;
+}
+
+.ec-glossary-brief {
+  font-size: 13.4px;
+  line-height: 1.7;
+  color: var(--ec-muted);
+  margin: 0;
+}
+
+/* 课末底部结课与翻页栏 */
+.ec-lesson-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 26px;
+  margin-top: 34px;
+  border-top: 1px solid var(--ec-border);
+}
+
+.ec-footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- 响应式适配 ---------- */
+@media (max-width: 720px) {
+  .ec-container {
+    padding: 12px 2px 52px;
+  }
+
+  .ec-hero-card {
+    padding: 22px 20px 20px;
+    border-radius: 14px;
+  }
+
+  .ec-lesson-card {
+    padding: 15px 16px;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .ec-book-sheet {
+    padding: 26px 20px 36px;
+    border-radius: 14px;
+  }
+
+  .ec-lead-box,
+  .ec-callout {
+    padding: 14px 16px;
+  }
+
+  .ec-takeaways-card {
+    padding: 20px 18px;
+  }
+}
+
+/* ---------- 减弱动态效果降级 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .nav-extra-item,
+  .ec-read-progress-bar,
+  .ec-shelf-tab,
+  .ec-lesson-card,
+  .ec-lesson-num,
+  .ec-lesson-title,
+  .ec-select,
+  .ec-outline-chip,
+  .ec-math-window,
+  .ec-math-summary,
+  .ec-glossary-card,
+  .ec-figure-trigger,
+  .ec-figure-zoom-hint,
+  .ec-lightbox-close {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .ec-lesson-card:hover {
+    transform: none;
+  }
+}

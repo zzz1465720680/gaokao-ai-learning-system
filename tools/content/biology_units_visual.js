@@ -1,0 +1,26 @@
+  // Fixed fictional biology data: treatment units and within-unit observations.
+  function biologyExperimentalUnits(v){
+    var leafSets=[[8,10,12],[9,11,13],[10,12,14],[9,10,11],[11,12,13]],counts=[[8,9,7],[5,7,6]];
+    if(v.source!=='fixed-fictional-teaching-data'||v.germination_rule!=='第5天胚根至少2 mm'||!Array.isArray(v.plants)||v.plants.length!==5||!Array.isArray(v.dish_groups)||v.dish_groups.length!==2)return null;
+    if(!v.plants.every(function(p,i){return p&&p.id==='P'+(i+1)&&JSON.stringify(p.leaf_areas_cm2)===JSON.stringify(leafSets[i]);})||!v.dish_groups.every(function(g,i){return g&&g.key===(i===0?'control':'salt')&&g.label===(i===0?'0%对照':'0.5% NaCl')&&Array.isArray(g.dishes)&&g.dishes.length===3&&g.dishes.every(function(d,j){return d&&d.id===(i===0?'C':'T')+(j+1)&&d.total===10&&d.germinated===counts[i][j];});}))return null;
+    var current='plants',buttons=[],plot=h('div.conic-scroll',{role:'region',tabindex:'0','aria-label':'实验单位层级图，窄屏可左右查看'}),summary=h('p',{'aria-live':'polite','aria-atomic':'true'});
+    function txt(svg,x,y,value,size,anchor,color){svg.appendChild(node('text',{x:x,y:y,'font-size':size||18,'text-anchor':anchor||'start',fill:color||'var(--text)'},value));}
+    function box(svg,x,y,w,ht,attrs){svg.appendChild(node('rect',Object.assign({x:x,y:y,width:w,height:ht,rx:12,fill:'var(--surface)',stroke:'var(--accent)','stroke-width':2},attrs||{})));}
+    function base(height,title,description){var svg=node('svg',{viewBox:'0 0 900 '+height,width:900,height:height,role:'img','aria-label':title+'。'+description,'data-biology-unit-view':current,style:'display:block;width:100%;max-width:900px;min-width:820px;height:auto;background:var(--surface)'});svg.appendChild(node('title',{},title));svg.appendChild(node('desc',{},description));txt(svg,24,34,title,22);txt(svg,24,64,'虚构教学数据 · 分组整理图，不代表实际随机摆放位置',17,'start','var(--text-2)');return svg;}
+    function plants(){var svg=base(570,'一组5株植物：处理单位与叶片子样本分开数','每株独立接受处理，各测3片叶；每株均值10、11、12、10、12平方厘米，株间等权均值11平方厘米。');
+      txt(svg,24,99,'题设：每株单独盆栽、不串流；按同一规则取叶、同一时间测量',17);
+      v.plants.forEach(function(p,i){var x=25+i*174,g=node('g',{'data-treatment-unit':'plant','data-unit-id':p.id});box(g,x,125,154,235);txt(g,x+77,156,p.id+' · 1株',20,'middle');p.leaf_areas_cm2.forEach(function(a,j){var y=194+j*45;g.appendChild(node('ellipse',{cx:x+28,cy:y-5,rx:15,ry:9,fill:'var(--accent-soft)',stroke:'var(--accent)','stroke-width':1.5,'data-leaf-subsample':j+1,'data-area-cm2':a}));txt(g,x+52,y,a+' cm²',18);});var mean=p.leaf_areas_cm2.reduce(function(a,b){return a+b;},0)/3;txt(g,x+77,337,'株均值 '+mean,19,'middle');g.setAttribute('data-plant-mean',mean);svg.appendChild(g);});
+      txt(svg,450,398,'5株处理单位  ×  每株3片叶  =  15片叶的读数',22,'middle');txt(svg,450,435,'按株等权平均：(10 + 11 + 12 + 10 + 12) ÷ 5 = 11 cm²',20,'middle');
+      txt(svg,450,477,'11 cm²描述所取叶片的平均面积，不是整株总叶面积',18,'middle');txt(svg,450,513,'15个读数没有变成15个处理重复；5株也不是通用充分样本量',17,'middle','var(--text-2)');txt(svg,450,547,'这里只展示一组，不能据此比较处理效果或判断统计显著',17,'middle','var(--text-2)');return svg;
+    }
+    function dishes(){var svg=base(650,'两种处理各3皿：保留逐皿数据再汇总','每皿10粒种子。对照三皿达标8、9、7粒，盐组三皿5、7、6粒；皿均值80%和60%，相差20个百分点。');
+      txt(svg,24,99,'统一标准：第5天胚根至少2 mm；实心=达标，空心=尚未达标（不等于死亡）',17);
+      v.dish_groups.forEach(function(g,gi){var y=128+gi*203;txt(svg,28,y+33,g.label,20);txt(svg,28,y+61,'3个处理皿',17);txt(svg,28,y+89,'每皿10粒',17);var mean=g.dishes.reduce(function(n,d){return n+d.germinated/d.total;},0)/3*100;
+        g.dishes.forEach(function(d,j){var x=194+j*175,group=node('g',{'data-treatment-unit':'dish','data-unit-id':d.id,'data-total':d.total,'data-germinated':d.germinated});box(group,x,y,153,167);txt(group,x+76,y+29,d.id,20,'middle');for(var k=0;k<10;k++){var yes=k<d.germinated;group.appendChild(node('circle',{cx:x+22+(k%5)*27,cy:y+62+Math.floor(k/5)*31,r:9,fill:yes?'var(--accent)':'var(--surface)',stroke:'var(--accent)','stroke-width':2,'data-seed-status':yes?'criterion-met':'not-yet-met'}));}txt(group,x+76,y+131,d.germinated+'/10 = '+(d.germinated*10)+'%',19,'middle');txt(group,x+76,y+154,'1皿处理单位',15,'middle','var(--text-2)');svg.appendChild(group);});txt(svg,808,y+68,'皿均值',18,'middle');txt(svg,808,y+107,Math.round(mean)+'%',26,'middle');
+      });txt(svg,450,555,'虚构数据差异：80% − 60% = 20个百分点',21,'middle');txt(svg,450,592,'每组3皿，不是30个独立处理单位；均值差不自动等于统计显著',17,'middle');txt(svg,450,627,'随机分配须在真实设计中实施；本图只整理给定结果，不执行随机化',17,'middle','var(--text-2)');return svg;
+    }
+    function draw(){UI.clear(plot);plot.appendChild(current==='plants'?plants():dishes());summary.textContent=current==='plants'?'植物层：5个处理单位、15片株内叶样本。株均值10、11、12、10、12 cm²，按株等权汇总11 cm²。':'培养皿层：每组3皿、每皿10粒。虚构皿均值80%与60%，相差20个百分点；未达标准不等于死亡。';buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-unit-view-button')===current));});}
+    var controls=h('div.teaching-actions',{role:'group','aria-label':'选择实验单位案例'},[['plants','植物与叶片'],['dishes','培养皿与种子']].map(function(r){var b=h('button.btn',{type:'button',text:r[1],'data-unit-view-button':r[0],onclick:function(){current=r[0];draw();}});buttons.push(b);return b;}));draw();
+    return h('div.biology-experimental-units',[h('p',{text:'虚构数据用于讲解层级。按钮只切换示意，不记录作答、掌握或真实实验完成。'}),controls,plot,summary,h('p.hint',{text:'边框表示接受处理的单位，框内叶片或种子是子样本；图按组整理，不代表实际随机布局。示例3皿/5株不构成通用样本量建议。'})]);
+  }
+  // End fictional experimental-units teaching visual.

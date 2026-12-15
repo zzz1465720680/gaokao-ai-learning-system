@@ -1,0 +1,174 @@
+{
+  "schema_version": "routed-v2",
+  "subject": "physics",
+  "description": "从前排基础课静态迁出的跨考点/后置综合题，保留原题目 ID 与完整多考点标签，按最晚解锁课自动编排。",
+  "questions": [
+    {
+      "id": "PHY-BASE-0002-P04",
+      "stem": "质量为 $m$ 的物体置于倾角为 $\\theta$ 的固定光滑斜面上，受到一个水平向右的推力 $F$ 作用而处于静止状态。试画出受力示意图并利用正交分解法求斜面对物体的支持力 $N$ 及推力 $F$ 的大小。",
+      "answer": "推力大小为 $F = mg\\tan\\theta$；斜面对物体的支持力大小为 $N = \\frac{mg}{\\cos\\theta}$（或 $N = \\sqrt{(mg)^2 + F^2}$）。",
+      "analysis": [
+        "第一步（受力分析与坐标系选取）：物体受重力 $mg$（竖直向下）、斜面支持力 $N$（垂直斜面向上）和推力 $F$（水平向右）。选取沿斜面向上为 $x$ 轴，垂直斜面向上为 $y$ 轴建立平面直角坐标系；",
+        "第二步（正交分解与平衡方程）：沿斜面方向分解力，重力分量为 $mg\\sin\\theta$，水平推力分量为 $F\\cos\\theta$。由平衡条件：$F\\cos\\theta = mg\\sin\\theta$，解得 $F = mg\\tan\\theta$；",
+        "第三步（垂直斜面方向列式求支持力）：垂直斜面方向重力分量为 $mg\\cos\\theta$，水平推力分量为 $F\\sin\\theta$。由垂直方向平衡：$N = mg\\cos\\theta + F\\sin\\theta = mg\\cos\\theta + mg\\frac{\\sin^2\\theta}{\\cos\\theta} = \\frac{mg(\\cos^2\\theta+\\sin^2\\theta)}{\\cos\\theta} = \\frac{mg}{\\cos\\theta}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "type": "open",
+      "rubric": [
+        "正确分析物体所受重力、支持力与水平推力，并沿平行斜面与垂直斜面建立正交坐标系（2分）",
+        "沿斜面方向列出平衡方程 $F\\cos\\theta = mg\\sin\\theta$ 并正确求得 $F = mg\\tan\\theta$（2分）",
+        "垂直斜面方向列出平衡方程 $N = mg\\cos\\theta + F\\sin\\theta$ 并正确化简得到 $N = \\frac{mg}{\\cos\\theta}$（2分）"
+      ],
+      "max_score": 6,
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0002",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "PHY-BASE-0002",
+        "PHY-MECH-0007",
+        "PHY-MECH-0010"
+      ],
+      "route_reason": "考查光滑斜面受力分析画图与共点力平衡求解，涉及 PHY-MECH-0007 与 PHY-MECH-0010。"
+    },
+    {
+      "id": "PHY-BASE-0003-P03",
+      "stem": "磁感应强度的单位是特斯拉（$\\mathrm{T}$）。根据物理规律，用国际单位制基本单位表示特斯拉（$\\mathrm{T}$），正确的是（　　）",
+      "options": [
+        "$\\mathrm{kg\\cdot A^{-1}\\cdot s^{-2}}$",
+        "$\\mathrm{kg\\cdot m\\cdot A^{-1}\\cdot s^{-2}}$",
+        "$\\mathrm{N\\cdot A^{-1}\\cdot m^{-1}}$",
+        "$\\mathrm{kg\\cdot A\\cdot s^{-1}}$"
+      ],
+      "answer": "A",
+      "analysis": [
+        "第一步（联立基础物理公式）：由安培力公式 $F = BIL$，可得磁感应强度单位 $\\mathrm{T} = \\frac{\\mathrm{N}}{\\mathrm{A\\cdot m}}$；",
+        "第二步（将导出单位展开为基本单位）：由牛顿第二定律 $F = ma$，牛顿的单位展开为 $\\mathrm{N} = \\mathrm{kg\\cdot m\\cdot s^{-2}}$。代入磁感应强度表达式：$\\mathrm{T} = \\frac{\\mathrm{kg\\cdot m\\cdot s^{-2}}}{\\mathrm{A\\cdot m}} = \\mathrm{kg\\cdot A^{-1}\\cdot s^{-2}}$。故选项 A 正确。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "type": "mcq",
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0003",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "PHY-BASE-0003",
+        "PHY-EM-0028"
+      ],
+      "route_reason": "未提供安培力公式 F=BIL 而直接考查特斯拉基本单位拆解，待 PHY-EM-0028 学完后解锁。"
+    },
+    {
+      "id": "PHY-BASE-0004-P02",
+      "stem": "质量为 $m = 2\\,\\mathrm{kg}$ 的物体自静止开始沿直线运动，其加速度随位置变化的 $a-x$ 图像中，图线与位移轴围成的矩形面积为 $18\\,\\mathrm{m^2/s^2}$。则物体运动到该位置时的动能为（　　）",
+      "options": [
+        "$9\\,\\mathrm{J}$",
+        "$36\\,\\mathrm{J}$",
+        "$18\\,\\mathrm{J}$",
+        "$72\\,\\mathrm{J}$"
+      ],
+      "answer": "B",
+      "analysis": [
+        "第一步（理解 $a-x$ 图像面积的物理内涵）：由动能定理 $W = \\int F\\,\\mathrm{d}x = m\\int a\\,\\mathrm{d}x$，即合外力做功等于质量乘以 $a-x$ 图线与位移轴围成的面积；",
+        "第二步（代入数据计算）：面积 $S = \\int a\\,\\mathrm{d}x = 18\\,\\mathrm{m^2/s^2}$，故合力做功 $W = m S = 2\\,\\mathrm{kg} \\times 18\\,\\mathrm{m^2/s^2} = 36\\,\\mathrm{J}$。由于初动能为零，末动能 $E_k = W = 36\\,\\mathrm{J}$。选项 B 正确。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "type": "mcq",
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0004",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "PHY-BASE-0004",
+        "PHY-MECH-0003",
+        "PHY-MECH-0034"
+      ],
+      "route_reason": "由 a-x 图像面积推算物体动能，需联用匀变速公式与动能公式，涉及 PHY-MECH-0003 与 PHY-MECH-0034。"
+    },
+    {
+      "id": "PHY-BASE-0004-P05",
+      "type": "fill",
+      "stem": "一质点沿直线做匀变速直线运动，测量其位移 $x$ 与对应时间 $t$ 后，以 $\\frac{x}{t}$ 为纵坐标、$t$ 为横坐标绘制图像，得到一条倾斜直线。该直线的纵截距为 $4.0\\,\\mathrm{m/s}$，斜率为 $1.5\\,\\mathrm{m/s^2}$。则该质点的初速度大小 $v_0$ 为 ______ $\\mathrm{m/s}$，加速度大小 $a$ 为 ______ $\\mathrm{m/s^2}$。",
+      "answer": "4.0；3.0",
+      "accepted": [
+        "4；3",
+        "4.0，3.0",
+        "4，3",
+        "4.0 m/s；3.0 m/s²",
+        "$4.0\\,\\mathrm{m/s}$；$3.0\\,\\mathrm{m/s^2}$"
+      ],
+      "rubric": [
+        "将位移公式 $x = v_0 t + \\frac{1}{2}a t^2$ 变形为 $\\frac{x}{t} = v_0 + \\frac{1}{2}at$，由纵截距确定初速度 $v_0 = 4.0\\,\\mathrm{m/s}$",
+        "由直线斜率 $k = \\frac{1}{2}a = 1.5\\,\\mathrm{m/s^2}$ 算得加速度 $a = 3.0\\,\\mathrm{m/s^2}$"
+      ],
+      "analysis": [
+        "第一步（把物理方程化为一次函数形式）：根据匀变速直线运动位移公式 $x = v_0 t + \\frac{1}{2}a t^2$，等式两边同除以时间 $t$，整理得到 $\\frac{x}{t} = v_0 + \\frac{1}{2}a t$；",
+        "第二步（对照纵截距和斜率求解物理量）：在 $\\frac{x}{t}-t$ 图像中，纵截距对应 $t = 0$ 时的初速度，故 $v_0 = 4.0\\,\\mathrm{m/s}$；图线斜率 $k = \\frac{1}{2}a = 1.5\\,\\mathrm{m/s^2}$，解得加速度大小 $a = 2 \\times 1.5 = 3.0\\,\\mathrm{m/s^2}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0004",
+      "origin_role": "required",
+      "knowledge_ids": [
+        "PHY-BASE-0004",
+        "PHY-MECH-0003",
+        "PHY-MECH-0004"
+      ],
+      "route_reason": "考查 x/t-t 线性化图像截距与斜率反推匀变速运动初速度与加速度，涉及 PHY-MECH-0003/0004。"
+    },
+    {
+      "id": "PHY-BASE-0004-P04",
+      "stem": "质量为 $m = 1\\,\\mathrm{kg}$ 的物体在水平恒力与阻力共同作用下沿水平面做直线运动，其所受合力 $F$ 随位移 $x$ 变化的图像是一条斜线下滑线：$x = 0$ 时 $F = 6\\,\\mathrm{N}$，$x = 6\\,\\mathrm{m}$ 时 $F = 0\\,\\mathrm{N}$。若物体从静止出发，求运动 $6\\,\\mathrm{m}$ 过程中合力做的功及物体在 $x = 6\\,\\mathrm{m}$ 处的速度大小。",
+      "answer": "合力做的功为 $18\\,\\mathrm{J}$；物体在 $x = 6\\,\\mathrm{m}$ 处的速度大小为 $6\\,\\mathrm{m/s}$。",
+      "analysis": [
+        "第一步（根据 $F-x$ 图像面积求功）：$F-x$ 图像与位移轴围成的三角形面积表示合力所做的总功：$W = \\frac{1}{2} F_0 x_{\\max} = \\frac{1}{2} \\times 6\\,\\mathrm{N} \\times 6\\,\\mathrm{m} = 18\\,\\mathrm{J}$；",
+        "第二步（应用动能定理求速度）：物体自静止出发，初动能为零。由动能定理 $W = \\frac{1}{2}mv^2 - 0$，代入 $m = 1\\,\\mathrm{kg}$ 得 $18 = \\frac{1}{2}\\times 1 \\times v^2$，解得 $v^2 = 36$，即速度大小 $v = 6\\,\\mathrm{m/s}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "type": "open",
+      "rubric": [
+        "识别 $F-x$ 图像与位移轴围成的三角形面积代表合力做功，并算出 $W = 18\\,\\mathrm{J}$（3分）",
+        "正确列出动能定理 $W = \\frac{1}{2}mv^2 - 0$ 并求解得到速度大小 $v = 6\\,\\mathrm{m/s}$（3分）"
+      ],
+      "max_score": 6,
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0004",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "PHY-BASE-0004",
+        "PHY-MECH-0031",
+        "PHY-MECH-0034"
+      ],
+      "route_reason": "后半问由变力做功反求末速度大小，需应用动能定理 PHY-MECH-0034，待学完后解锁。"
+    },
+    {
+      "id": "PHY-BASE-0005-P04",
+      "stem": "质量为 $M$ 的光滑半圆凹槽静止在光滑水平面上，质量为 $m$ 的小物块从凹槽左侧最高点由静止释放。设半圆凹槽半径为 $R$，重力加速度为 $g$。试分析释放后小物块沿凹槽滑到最低点过程中，系统满足哪些守恒定律，并求物块到达最低点时凹槽的速度大小。",
+      "answer": "系统在水平方向动量守恒，且系统整体机械能守恒；物块滑到最低点时凹槽速度大小为 $v_M = m \\sqrt{\\frac{2gR}{M(M+m)}}$。",
+      "analysis": [
+        "第一步（判定系统守恒状态）：系统在水平方向不受外力，水平方向动量守恒；半圆凹槽与水平面均光滑，全过程只有重力做功，系统机械能守恒；",
+        "第二步（列出守恒方程组）：设物块滑到最低点时物块速度为 $v_m$（水平向右），凹槽速度为 $v_M$（水平向左）。由水平动量守恒：$m v_m - M v_M = 0$，即 $v_m = \\frac{M}{m} v_M$；由机械能守恒：$m g R = \\frac{1}{2} m v_m^2 + \\frac{1}{2} M v_M^2$；",
+        "第三步（联立求解凹槽速度）：将 $v_m$ 代入机械能守恒方程：$mgR = \\frac{1}{2} m \\left(\\frac{M}{m} v_M\\right)^2 + \\frac{1}{2} M v_M^2 = \\frac{1}{2} M v_M^2 \\left(1 + \\frac{M}{m}\\right) = \\frac{M(M+m)}{2m} v_M^2$。解得 $v_M = \\sqrt{\\frac{2m^2 gR}{M(M+m)}} = m \\sqrt{\\frac{2gR}{M(M+m)}}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创",
+      "type": "open",
+      "rubric": [
+        "准确判定系统满足水平方向动量守恒与整体机械能守恒，并说明竖直方向总动量不守恒（2分）",
+        "正确列出水平动量守恒方程 $m v_m - M v_M = 0$ 与机械能守恒方程 $m g R = \\frac{1}{2} m v_m^2 + \\frac{1}{2} M v_M^2$（2分）",
+        "联立消去 $v_m$ 正确解得凹槽速度大小 $v_M = m\\sqrt{\\frac{2gR}{M(M+m)}}$（2分）"
+      ],
+      "max_score": 6,
+      "subject": "physics",
+      "origin_lesson_id": "PHY-BASE-0005",
+      "origin_role": "retest",
+      "knowledge_ids": [
+        "PHY-BASE-0005",
+        "PHY-MECH-0037",
+        "PHY-MECH-0042"
+      ],
+      "route_reason": "需联立机械能守恒公式与水平动量守恒公式求解凹槽末速度表达式，涉及 PHY-MECH-0037 与 PHY-MECH-0042。"
+    }
+  ]
+}

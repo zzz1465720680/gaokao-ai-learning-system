@@ -1,0 +1,273 @@
+{
+  "id": "CHEM-PRIN-0018",
+  "subject": "chemistry",
+  "chapter": "化学反应原理",
+  "section": "化学平衡与定量计算",
+  "title": "气相解离、分压与平衡常数",
+  "prerequisites": [
+    "CHEM-PRIN-0017",
+    "CHEM-BASE-0008"
+  ],
+  "estimated_minutes": 45,
+  "intro": "往一个密闭容器里充入 $1.00\\,\\mathrm{mol}$ 无色的四氧化二氮（$\\mathrm{N_2O_4}$）气体，随着可逆反应 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$ 的进行，气体颜色逐渐变成红棕色。如果达到平衡时恰有 $50\\%$ 的 $\\mathrm{N_2O_4}$ 发生了分解，很多同学脱口而出：“还剩一半 $\\mathrm{N_2O_4}$，所以它占总气体的 $50\\%$”。这个直觉为什么是错的？因为每分解 $1$ 个 $\\mathrm{N_2O_4}$ 分子，就会冒出 $2$ 个 $\\mathrm{NO_2}$ 分子，容器里的分子总数变多了，分母早已不再是原来的 $1.00\\,\\mathrm{mol}$。",
+  "positioning": "本课位于《化学反应原理》“化学平衡”专题的核心定量计算节点，承接“化学平衡状态与移动（`CHEM-PRIN-0017`）”和“阿伏加德罗定律与气体摩尔关系（`CHEM-BASE-0008`）”；直接对应高考化学原理大题中高频考查的“三段式、转化率/解离度、分压与平衡常数 $K_p$”综合计算。本课重点解决两个核心问题：第一，在气体分子数改变的解离反应中，如何由解离度 $\\alpha$ 推导平衡总物质的量与各组分摩尔分数；第二，如何由平衡总压求各气体分压，并用分压（或除以标准压强 $p^\\circ$ 的无量纲分压活度）准确计算平衡常数。",
+  "sections": [
+    {
+      "title": "气相解离与“三段式”推导：为什么摩尔分数的分母不是初始量",
+      "body": "在气相可逆反应中，把一种分子分解成两个或多个较小分子的反应称为气相解离反应，最经典的模型就是四氧化二氮解离生成二氧化氮：\n$$\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$$\n\n为了描述反应进行的程度，常用解离度（记作 $\\alpha$，其计算方式与单一反应物的平衡转化率完全相同）：它表示达到平衡时，已经发生解离的 $\\mathrm{N_2O_4}$ 的物质的量占初始投入 $\\mathrm{N_2O_4}$ 物质的量的比值，即：\n$$\\alpha = \\frac{n_{\\text{转化}}(\\mathrm{N_2O_4})}{n_0(\\mathrm{N_2O_4})}$$\n\n现在我们来完整推导：如果一开始容器里只有纯 $\\mathrm{N_2O_4}$，达到平衡时解离度为 $\\alpha$，平衡体系里两种气体各占多少比例（即摩尔分数，也叫物质的量分数，记作 $y$）？\n\n因为摩尔分数是“某组分平衡物质的量除以平衡总物质的量”的比值，无论一开始投入 $1\\,\\mathrm{mol}$、$5\\,\\mathrm{mol}$ 还是 $n_0\\,\\mathrm{mol}$，最后分子分母里的 $n_0$ 都会完全约掉。因此，当题目没有给具体初始物质的量时，设初始投入 $n_0(\\mathrm{N_2O_4}) = 1.00\\,\\mathrm{mol}$ 作为计算基准是最简便的做法。我们列出标准“三段式”（起始、转化、平衡）：\n\n1. 起始物质的量（$\\mathrm{mol}$）：$n_0(\\mathrm{N_2O_4}) = 1$，$n_0(\\mathrm{NO_2}) = 0$。\n\n2. 转化物质的量（$\\mathrm{mol}$）：由解离度为 $\\alpha$，消耗了 $\\alpha\\,\\mathrm{mol}$ 的 $\\mathrm{N_2O_4}$；根据化学方程式系数 $1:2$，每消耗 $1$ 份 $\\mathrm{N_2O_4}$ 必生成 $2$ 份 $\\mathrm{NO_2}$，故生成了 $2\\alpha\\,\\mathrm{mol}$ 的 $\\mathrm{NO_2}$。\n\n3. 平衡物质的量（$\\mathrm{mol}$）：剩余 $n(\\mathrm{N_2O_4}) = 1 - \\alpha$，生成 $n(\\mathrm{NO_2}) = 2\\alpha$。\n\n关键一步来了：把平衡时所有气体的物质的量加起来，求平衡总物质的量 $n_{\\text{总}}$：\n$$n_{\\text{总}} = n(\\mathrm{N_2O_4}) + n(\\mathrm{NO_2}) = (1 - \\alpha) + 2\\alpha = 1 + \\alpha$$\n\n可以看到，因为正反应是气体分子数增大的反应，平衡总物质的量从初始的 $1\\,\\mathrm{mol}$ 变成了 $(1+\\alpha)\\,\\mathrm{mol}$。用各自的平衡物质的量除以平衡总量 $n_{\\text{总}}$，就得到两种气体的摩尔分数通式：\n$$y(\\mathrm{N_2O_4}) = \\frac{1 - \\alpha}{1 + \\alpha}, \\qquad y(\\mathrm{NO_2}) = \\frac{2\\alpha}{1 + \\alpha}$$\n\n例如当 $\\alpha = 0.50$ 时，$n(\\mathrm{N_2O_4}) = 0.50\\,\\mathrm{mol}$，$n(\\mathrm{NO_2}) = 1.00\\,\\mathrm{mol}$，平衡总量 $n_{\\text{总}} = 1.50\\,\\mathrm{mol}$，所以 $y(\\mathrm{N_2O_4}) = \\frac{0.50}{1.50} = \\frac{1}{3}$，$y(\\mathrm{NO_2}) = \\frac{1.00}{1.50} = \\frac{2}{3}$，两者的摩尔分数之和恰好等于 $\\frac{1}{3} + \\frac{2}{3} = 1$。",
+      "extension": "顺着 $n_{\\text{总}} = n_0(1+\\alpha)$ 还能立刻看透混合气体“平均摩尔质量 $\\overline{M}$”的变化规律：因为反应在密闭容器中进行，全是气体，由质量守恒定律知气体总质量 $m_{\\text{总}}$ 始终不变；而随着解离进行，$\\alpha$ 增大，平衡总物质的量 $n_{\\text{总}}$ 增大，所以混合气体的平均摩尔质量 $\\overline{M} = \\frac{m_{\\text{总}}}{n_{\\text{总}}} = \\frac{M(\\mathrm{N_2O_4})}{1+\\alpha}$ 会随解离度增大而减小。当 $\\overline{M}$ 不再随时间变化时，就说明 $\\alpha$ 不再变化，反应达到了平衡状态。",
+      "figures": [
+        {
+          "asset": "assets/figures/chemistry/CHEM-PRIN-0018-no2-n2o4.jpg",
+          "title": "图 1：不同平衡状态下无色四氧化二氮与红棕色二氧化氮混合气体实验对比",
+          "caption": "密封安瓿瓶中装有 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$（$\\Delta H > 0$）平衡体系：左起随着温度升高，解离度 $\\alpha$ 增大，无色的 $\\mathrm{N_2O_4}$ 更多地解离为红棕色的 $\\mathrm{NO_2}$，气体总物质的量 $(1+\\alpha)n_0$ 与 $\\mathrm{NO_2}$ 摩尔分数同步增大，颜色显著加深。",
+          "source": "Wikimedia Commons: File:Nitrogen_dioxide_at_different_temperatures.jpg (CC BY-SA 3.0)"
+        }
+      ],
+      "comparison": [
+        {
+          "case": "$\\mathrm{N_2O_4(g)\\rightleftharpoons 2NO_2(g)}$，初始 $1\\,\\mathrm{mol}$ $\\mathrm{N_2O_4}$，解离度 $\\alpha=0.50$",
+          "judgment": "平衡总量 $n_{\\text{总}} = 1 + 0.50 = 1.50\\,\\mathrm{mol}$，$y(\\mathrm{N_2O_4}) = 1/3$，$y(\\mathrm{NO_2}) = 2/3$（分母不能用初始的 $1\\,\\mathrm{mol}$）。"
+        },
+        {
+          "case": "$\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons 2HI(g)}$，反应前后气体计量数之和相等（$1+1=2$）",
+          "judgment": "无论反应进行到什么程度，气体总物质的量 $n_{\\text{总}}$ 恒等于初始总物质的量 $n_0$，唯有此类等体积反应分母才不变。"
+        }
+      ]
+    },
+    {
+      "title": "道尔顿分压定律：从摩尔分数到各组分分压",
+      "body": "在高考原理大题中，题目往往不直接给浓度，而是给出平衡时容器的总压强 $p_{\\text{总}}$，要求我们用各气体的分压来算平衡常数。那么什么是分压？分压和刚才算出来的摩尔分数有什么关系？\n\n在相同温度 $T$ 和相同容器体积 $V$ 下，混合气体中某一种气体 $i$ 单独存在时所产生的压强，就叫做该气体的分压，记作 $p_i$。根据理想气体状态方程 $pV = nRT$，在恒温恒容下，气体的压强与它的物质的量成正比：对组分 $i$ 有 $p_i V = n_i RT$，对混合气体整体有 $p_{\\text{总}} V = n_{\\text{总}} RT$。\n\n将两式直接相除，体积 $V$ 和 $RT$ 全部约掉，得到 $\\frac{p_i}{p_{\\text{总}}} = \\frac{n_i}{n_{\\text{总}}} = y_i$。把 $p_{\\text{总}}$ 乘过去，就推导出化学平衡计算中最核心的分压公式：\n$$p_i = y_i \\cdot p_{\\text{总}} = \\frac{n_i}{n_{\\text{总}}} \\cdot p_{\\text{总}}$$\n\n这一定律说明：混合气体中某组分的分压，等于该组分在平衡混合气体中的摩尔分数乘以平衡总压；而且所有组分的分压之和一定等于平衡总压（$\\sum p_i = p_{\\text{总}}$）。\n\n回到刚才 $\\mathrm{N_2O_4(g)\\rightleftharpoons 2NO_2(g)}$ 且 $\\alpha = 0.50$ 的例子：我们已经算出平衡时 $y(\\mathrm{N_2O_4}) = \\frac{1}{3}$，$y(\\mathrm{NO_2}) = \\frac{2}{3}$。如果题目告诉我们平衡总压为 $p_{\\text{总}} = 3p^\\circ$，那么根本不需要知道容器体积，直接用摩尔分数乘总压即可求出各自的平衡分压：$\\mathrm{N_2O_4}$ 的平衡分压为 $p(\\mathrm{N_2O_4}) = \\frac{1}{3} \\times 3p^\\circ = p^\\circ$，$\\mathrm{NO_2}$ 的平衡分压为 $p(\\mathrm{NO_2}) = \\frac{2}{3} \\times 3p^\\circ = 2p^\\circ$。检验一下：$p^\\circ + 2p^\\circ = 3p^\\circ$，恰好等于平衡总压。",
+      "comparison": [
+        {
+          "case": "已知平衡时 $n(\\mathrm{A})=1\\,\\mathrm{mol}$，$n(\\mathrm{B})=3\\,\\mathrm{mol}$，平衡总压 $p_{\\text{总}}=100\\,\\mathrm{kPa}$",
+          "judgment": "$n_{\\text{总}}=4\\,\\mathrm{mol}$，$y(\\mathrm{A})=1/4$，$y(\\mathrm{B})=3/4$，故 $p(\\mathrm{A})=25\\,\\mathrm{kPa}$，$p(\\mathrm{B})=75\\,\\mathrm{kPa}$。"
+        },
+        {
+          "case": "恒温恒容下，起始总压为 $p_0$，平衡总压为 $p_{\\text{总}}$",
+          "judgment": "由 $pV=nRT$，压强之比等于物质的量之比：$\\frac{p_{\\text{总}}}{p_0} = \\frac{n_{\\text{总}}}{n_0} = 1 + \\alpha$，可直接由压强变化反推解离度 $\\alpha$。"
+        }
+      ]
+    },
+    {
+      "title": "分压平衡常数 $K_p$ 与无量纲标准平衡常数 $K^\\ominus$（分压活度）",
+      "body": "拿到各组分的平衡分压之后，最后一步就是代入平衡常数表达式。对于一般的气相可逆反应 $a\\mathrm{A(g)} + b\\mathrm{B(g)} \\rightleftharpoons c\\mathrm{C(g)} + d\\mathrm{D(g)}$，在高考中有两种常见的压强平衡常数写法，必须看清题干要求对号入座：\n\n第一种写法：带压强单位的简化分压平衡常数 $K_p$。当题目明确说“用平衡分压代替平衡浓度计算 $K_p$”时，直接把各气体的平衡分压代入，生成物分压的系数次方相乘作分子，反应物分压的系数次方相乘作分母：\n$$K_p = \\frac{[p(\\mathrm{C})]^c \\cdot [p(\\mathrm{D})]^d}{[p(\\mathrm{A})]^a \\cdot [p(\\mathrm{B})]^b}$$\n\n对 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$，把 $p(\\mathrm{N_2O_4}) = \\frac{1-\\alpha}{1+\\alpha}p_{\\text{总}}$ 和 $p(\\mathrm{NO_2}) = \\frac{2\\alpha}{1+\\alpha}p_{\\text{总}}$ 代入，可得：\n$$K_p = \\frac{[p(\\mathrm{NO_2})]^2}{p(\\mathrm{N_2O_4})} = \\frac{\\left(\\frac{2\\alpha}{1+\\alpha}p_{\\text{总}}\\right)^2}{\\frac{1-\\alpha}{1+\\alpha}p_{\\text{总}}} = \\frac{4\\alpha^2}{1 - \\alpha^2} p_{\\text{总}}$$\n\n注意这种写法里，分子是压强的平方，分母是压强的一次方，约分后还剩一个压强的单位（如 $\\mathrm{kPa}$ 或 $\\mathrm{MPa}$），所以计算时必须保持所有压强单位一致。\n\n第二种写法：无量纲的标准平衡常数 $K$（用相对分压 / 分压活度表示）。为什么有的题目会给一个符号 $p^\\circ$（标准压强，通常指 $100\\,\\mathrm{kPa}$），并要求“用无量纲分压活度 $(p_i / p^\\circ)$ 计算平衡常数 $K$”？这可以结合我们在物理量纲课中学到的知识来理解：在严格的热力学公式（如等温方程 $\\Delta G^\\ominus = -RT\\ln K^\\ominus$）中，平衡常数要放进对数函数 $\\ln K$ 里面，而对数括号里的数必须是不带单位的无量纲纯数。为了消掉压强的单位，化学家规定把每种理想气体的实际分压 $p_i$ 先除以标准压强 $p^\\circ$，得到无量纲的相对分压 $\\frac{p_i}{p^\\circ}$（在理想气体假设下，这个相对分压就叫做该气体的无量纲分压活度）。\n\n用无量纲分压活度表示的平衡常数公式为：\n$$K = \\frac{\\left(p(\\mathrm{NO_2}) / p^\\circ\\right)^2}{\\left(p(\\mathrm{N_2O_4}) / p^\\circ\\right)}$$\n\n例如当 $p(\\mathrm{N_2O_4}) = p^\\circ$、$p(\\mathrm{NO_2}) = 2p^\\circ$ 时，先各自除以 $p^\\circ$ 化为纯数字 $1$ 和 $2$，再代入得 $K = \\frac{2^2}{1} = 4$。这样算出来的 $K$ 是一个干净的无量纲纯数，彻底消除了用 $\\mathrm{Pa}$、$\\mathrm{kPa}$ 还是 $\\mathrm{MPa}$ 带来的单位歧义。",
+      "extension": "“活度（Activity）”原本是物理化学中用来描述真实体系偏离理想状态程度的“有效浓度”或“有效分压”；对于高中阶段默认处理的理想气体，气体的无量纲分压活度就精确等于它的分压与标准压强之比 $a_i = \\frac{p_i}{p^\\circ}$。所以考场上看到“分压活度”或“相对分压 $p/p^\\circ$”，一点都不用慌，它的操作极其简单：就是先把每个气体的分压除以 $p^\\circ$ 消掉单位，再按系数次方代进平衡常数分子分母算数字即可。"
+    }
+  ],
+  "examples": [
+    {
+      "question_id": "CHEM-PRIN-0018-APPLY-1",
+      "problem": "初始纯四氧化二氮解离度为$0.50$，求两种气体摩尔分数。",
+      "think": "题目研究 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$ 的解离平衡。已知初始只有纯 $\\mathrm{N_2O_4}$，解离度 $\\alpha = 0.50$，要求平衡时两种气体的摩尔分数。因为摩尔分数是比例，与初始总量无关，我们可以设初始有 $1.00\\,\\mathrm{mol}$ $\\mathrm{N_2O_4}$，列出三段式，先算出平衡时两种气体各自的物质的量，相加得到平衡总物质的量 $n_{\\text{总}}$，最后分别除以 $n_{\\text{总}}$。",
+      "steps": [
+        {
+          "title": "设定 $1.00\\,\\mathrm{mol}$ 初始基准并计算转化量",
+          "body": "设初始投入纯四氧化二氮的物质的量为 $n_0(\\mathrm{N_2O_4}) = 1.00\\,\\mathrm{mol}$，初始二氧化氮为 $n_0(\\mathrm{NO_2}) = 0\\,\\mathrm{mol}$。已知解离度 $\\alpha = 0.50$，则反应消耗的 $\\mathrm{N_2O_4}$ 为 $1.00\\,\\mathrm{mol} \\times 0.50 = 0.50\\,\\mathrm{mol}$。"
+        },
+        {
+          "title": "按化学计量数求出平衡时各组分物质的量与平衡总量",
+          "body": "由反应方程式 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$，消耗 $0.50\\,\\mathrm{mol}$ $\\mathrm{N_2O_4}$ 的同时会生成 $2 \\times 0.50\\,\\mathrm{mol} = 1.00\\,\\mathrm{mol}$ $\\mathrm{NO_2}$。因此平衡时：$n(\\mathrm{N_2O_4}) = 1.00 - 0.50 = 0.50\\,\\mathrm{mol}$，$n(\\mathrm{NO_2}) = 1.00\\,\\mathrm{mol}$，平衡混合气体总物质的量 $n_{\\text{总}} = 0.50 + 1.00 = 1.50\\,\\mathrm{mol}$。"
+        },
+        {
+          "title": "用各组分平衡物质的量除以平衡总量求摩尔分数",
+          "body": "四氧化二氮的摩尔分数为 $y(\\mathrm{N_2O_4}) = \\frac{n(\\mathrm{N_2O_4})}{n_{\\text{总}}} = \\frac{0.50\\,\\mathrm{mol}}{1.50\\,\\mathrm{mol}} = \\frac{1}{3}$；二氧化氮的摩尔分数为 $y(\\mathrm{NO_2}) = \\frac{n(\\mathrm{NO_2})}{n_{\\text{总}}} = \\frac{1.00\\,\\mathrm{mol}}{1.50\\,\\mathrm{mol}} = \\frac{2}{3}$。"
+        }
+      ],
+      "answer": "平衡时四氧化二氮（$\\mathrm{N_2O_4}$）的摩尔分数为 $1/3$，二氧化氮（$\\mathrm{NO_2}$）的摩尔分数为 $2/3$。",
+      "takeaway": "求气体摩尔分数（或体积分数）时，分母永远是“平衡时的气体总物质的量 $n_{\\text{总}}$”，绝不能顺手除以初始的 $1.00\\,\\mathrm{mol}$。算完后养成一个 $2$ 秒验算习惯：把所有气体的摩尔分数加起来，看和是不是等于 $1$（如 $1/3 + 2/3 = 1$）。"
+    },
+    {
+      "question_id": "CHEM-PRIN-0018-APPLY-2",
+      "problem": "若上题平衡总压为$3p^\\circ$，用无量纲分压活度计算$K$。",
+      "think": "本题紧接上一题的情境：已知平衡时 $y(\\mathrm{N_2O_4}) = 1/3$，$y(\\mathrm{NO_2}) = 2/3$，且给出了平衡总压 $p_{\\text{总}} = 3p^\\circ$。我们需要先用“分压 $=$ 摩尔分数 $\\times$ 平衡总压”算出两种气体的分压，再除以标准压强 $p^\\circ$ 得到无量纲分压活度，最后代入 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$ 的平衡常数表达式求值。",
+      "steps": [
+        {
+          "title": "由摩尔分数与平衡总压计算各组分平衡分压",
+          "body": "根据道尔顿分压定律 $p_i = y_i \\cdot p_{\\text{总}}$，代入上一题求得的摩尔分数与 $p_{\\text{总}} = 3p^\\circ$：四氧化二氮的分压 $p(\\mathrm{N_2O_4}) = \\frac{1}{3} \\times 3p^\\circ = p^\\circ$；二氧化氮的分压 $p(\\mathrm{NO_2}) = \\frac{2}{3} \\times 3p^\\circ = 2p^\\circ$。"
+        },
+        {
+          "title": "除以标准压强 $p^\\circ$ 转化为无量纲分压活度",
+          "body": "将各气体分压除以标准压强 $p^\\circ$ 消去压强量纲：$\\mathrm{N_2O_4}$ 的无量纲分压活度为 $\\frac{p(\\mathrm{N_2O_4})}{p^\\circ} = \\frac{p^\\circ}{p^\\circ} = 1$；$\\mathrm{NO_2}$ 的无量纲分压活度为 $\\frac{p(\\mathrm{NO_2})}{p^\\circ} = \\frac{2p^\\circ}{p^\\circ} = 2$。"
+        },
+        {
+          "title": "按化学计量数次方代入平衡常数表达式求得 $K$",
+          "body": "对于反应 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$，生成物 $\\mathrm{NO_2}$ 的化学计量数为 $2$（取平方），反应物 $\\mathrm{N_2O_4}$ 的化学计量数为 $1$（取一次方）。代入得 $K = \\frac{(p(\\mathrm{NO_2})/p^\\circ)^2}{p(\\mathrm{N_2O_4})/p^\\circ} = \\frac{2^2}{1} = 4$。"
+        }
+      ],
+      "answer": "两种气体的平衡分压分别为 $p(\\mathrm{N_2O_4}) = p^\\circ$ 和 $p(\\mathrm{NO_2}) = 2p^\\circ$，代入无量纲分压活度表达式得 $K = \\frac{(2)^2}{1} = 4$。",
+      "takeaway": "整套“气相平衡常数 $K_p / K$”计算遵循四步链条：第一步，列三段式求平衡物质的量 $n_i$；第二步，求平衡总量 $n_{\\text{总}}$ 与摩尔分数 $y_i = \\frac{n_i}{n_{\\text{总}}}$；第三步，乘平衡总压得各组分分压 $p_i = y_i p_{\\text{总}}$；第四步，按化学计量数次方代入 $K_p$（或除以 $p^\\circ$ 代入无量纲 $K$）。"
+    }
+  ],
+  "pitfalls": [
+    "求摩尔分数时把分母错用成初始总物质的量：在 $\\mathrm{N_2O_4 \\rightleftharpoons 2NO_2}$ 中，反应后气体总物质的量变为 $n_0(1+\\alpha)$，如果直接拿剩余的 $0.50\\,\\mathrm{mol}$ 除以初始的 $1.00\\,\\mathrm{mol}$ 算成 $50\\%$，就漏掉了生成物带来的总摩尔数增加。",
+    "把总压当成分压或用初始总压乘平衡摩尔分数：算平衡分压 $p_i = y_i p_{\\text{总}}$ 时，所乘的 $p_{\\text{总}}$ 必须是平衡状态下的总压，不能用反应开始时的初始压强。",
+    "写平衡常数表达式时漏写化学计量数次方，或把纯固体、纯液体写进分压表达式：只有气态（$\\mathrm{g}$）物质才计入分压平衡常数，且生成物 $\\mathrm{NO_2}$ 的系数 $2$ 必须变成右上角的平方 $(p_{\\mathrm{NO_2}})^2$。"
+  ],
+  "summary": [
+    "对于初始 $1\\,\\mathrm{mol}$ 纯 $\\mathrm{N_2O_4}$ 的解离平衡 $\\mathrm{N_2O_4(g)\\rightleftharpoons 2NO_2(g)}$，设解离度为 $\\alpha$，则平衡时 $n(\\mathrm{N_2O_4})=1-\\alpha$，$n(\\mathrm{NO_2})=2\\alpha$，平衡总物质的量 $n_{\\text{总}}=1+\\alpha$。",
+    "平衡摩尔分数分母必须用平衡总量：$y(\\mathrm{N_2O_4}) = \\frac{1-\\alpha}{1+\\alpha}$，$y(\\mathrm{NO_2}) = \\frac{2\\alpha}{1+\\alpha}$。",
+    "道尔顿分压定律：各气体平衡分压等于其平衡摩尔分数乘以平衡总压，即 $p_i = y_i \\cdot p_{\\text{总}}$。",
+    "用无量纲分压活度计算平衡常数时，先将各组分分压除以标准压强 $p^\\circ$ 消去单位，再按化学计量数次方代入 $K = \\frac{(p_{\\mathrm{NO_2}}/p^\\circ)^2}{p_{\\mathrm{N_2O_4}}/p^\\circ}$。"
+  ],
+  "tips": [
+    {
+      "title": "分压计算两步式：$p_i = x_i \\cdot p_{\\text{总}}$",
+      "body": "计算气相平衡常数 $K_p$ 先用三段式求出平衡时各气体物质的量及气体总物质的量 $n_{\\text{总}}$，再按物质的量分数乘以总压得各组分分压 $p_i = \\frac{n_i}{n_{\\text{总}}} p_{\\text{总}}$；列 $K_p$ 时固体和纯液体不计入表达式且不计入 $n_{\\text{总}}$。"
+    },
+    {
+      "title": "恒温恒容与恒温恒压下总压换算速判",
+      "body": "恒温恒容容器中气体总压与气体总物质的量成正比（$p_{\\text{平}}/p_0 = n_{\\text{平}}/n_0$），可直接由三段式推平衡总压；恒温恒压容器中 $p_{\\text{总}}$ 保持不变，代入 $K_p$ 时直接用 $p_0$ 乘以平衡物质的量分数即可，注意先看清容器条件再代式。"
+    }
+  ],
+  "practice": [],
+  "practice_guides": [],
+  "questions": [
+    {
+      "id": "CHEM-PRIN-0018-P01",
+      "type": "mcq",
+      "stem": "研究气相平衡反应 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}\\quad \\Delta H > 0$。在恒温恒容密闭容器中充入一定量 $\\mathrm{N_2O_4}$ 发生上述反应，下列说法中正确的是（　　）",
+      "options": [
+        "升高体系温度，平衡逆向移动，混合气体颜色变浅",
+        "该反应的平衡分压常数表达式为 $K_p = \\frac{p^2(\\mathrm{NO_2})}{p(\\mathrm{N_2O_4})}$",
+        "向平衡体系中充入氦气（$\\mathrm{He}$），由于体系总压强增大，平衡向逆反应方向移动",
+        "当容器内气体的平均摩尔质量保持恒定时，反应尚未达到平衡状态"
+      ],
+      "answer": "B",
+      "analysis": [
+        "第一步（核对分压平衡常数表达式）：分压平衡常数 $K_p$ 以各气态组分的平衡分压代替平衡浓度，生成物分压化学计量数次方作分子、反应物分压化学计量数次方作分母，故 $K_p = \\frac{p^2(\\mathrm{NO_2})}{p(\\mathrm{N_2O_4})}$，选项 B 正确；",
+        "第二步（分析温度、惰性气体与平衡判据）：正反应吸热，升温平衡正向移动、颜色加深，选项 A 错误；恒容充入不反应的氦气，各反应组分分压不变，平衡不移动，选项 C 错误；反应前后气体总质量不变但总物质的量改变，平均摩尔质量是变量，当其恒定不变时说明已达平衡状态，选项 D 错误。综上选 B。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-PRIN-0018-P02",
+      "type": "mcq",
+      "stem": "在一定温度下，向某恒压密闭容器中通入纯净的气态物质 $\\mathrm{A}$，发生反应：$2\\mathrm{A(g) \\rightleftharpoons B(g) + C(g)}$。若在达到平衡后保持温度和总压强不变，向容器中再充入惰性气体氩气（$\\mathrm{Ar}$），则下列判断正确的是（　　）",
+      "options": [
+        "容器体积增大，各组分分压均按相同比例减小，平衡不发生移动",
+        "平衡向正反应方向移动，$\\mathrm{A}$ 的转化率增大",
+        "平衡向逆反应方向移动，$\\mathrm{A}$ 的转化率减小",
+        "反应的平衡常数 $K_p$ 减小"
+      ],
+      "answer": "A",
+      "analysis": [
+        "第一步（分析等气体分子数反应与恒压充惰性气体的影响）：反应 $2\\mathrm{A(g) \\rightleftharpoons B(g) + C(g)}$ 反应前后气体分子数之和相等（$2 = 1 + 1$）；恒温恒压下充入 $\\mathrm{Ar}$ 使容器体积膨胀，各组分分压按同一倍数 $k$ 缩小；",
+        "第二步（用分压商判断移动方向）：代入压强商 $Q_p = \\frac{(k p_{\\mathrm{B}})(k p_{\\mathrm{C}})}{(k p_{\\mathrm{A}})^2} = \\frac{p_{\\mathrm{B}} p_{\\mathrm{C}}}{p_{\\mathrm{A}}^2} = K_p$，浓度商仍等于平衡常数，平衡不移动，选项 A 正确，B、C 错误；温度不变则 $K_p$ 不变，选项 D 错误。综上选 A。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-PRIN-0018-P03",
+      "type": "fill",
+      "stem": "在恒温恒容密闭容器中充入纯净的 $\\mathrm{PCl_5(g)}$，起始压强为 $p_0$，发生热解反应：$\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$。若平衡时 $\\mathrm{PCl_5}$ 的解离度为 $\\alpha$，则平衡时容器内的总压强 $p_{\\text{总}}$ 为 ______（用含 $p_0$、$\\alpha$ 的代数式表示），该温度下的分压平衡常数 $K_p$ 为 ______（用含 $p_0$、$\\alpha$ 的代数式表示）。",
+      "answer": "$p_0(1+\\alpha)$；$\\frac{\\alpha^2 p_0}{1-\\alpha}$",
+      "accepted": [
+        "$p_0(1+\\alpha)$；$\\frac{\\alpha^2 p_0}{1-\\alpha}$",
+        "$p_0(1+\\alpha)$；$\\frac{\\alpha^2}{1-\\alpha}p_0$",
+        "p0(1+α)；α²p0/(1-α)"
+      ],
+      "rubric": [
+        "用分压三段式求得平衡分压并相加得到总压强 p0(1+α)",
+        "将平衡分压代入 Kp 定义式约简得到 α²p0/(1-α)（注意若改用总压 p总 表示才出现分母 1-α²）"
+      ],
+      "analysis": [
+        "第一步（列恒温恒容分压三段式）：恒温恒容下压强与物质的量成正比；设初始 $p(\\mathrm{PCl_5}) = p_0$，解离度为 $\\alpha$，则变化量 $\\Delta p = \\alpha p_0$，平衡分压分别为 $p(\\mathrm{PCl_5}) = p_0(1-\\alpha)$、$p(\\mathrm{PCl_3}) = \\alpha p_0$、$p(\\mathrm{Cl_2}) = \\alpha p_0$；",
+        "第二步（求总压与分压平衡常数）：平衡总压 $p_{\\text{总}} = p_0(1-\\alpha) + \\alpha p_0 + \\alpha p_0 = p_0(1+\\alpha)$；代入定义式得 $K_p = \\frac{p(\\mathrm{PCl_3})\\cdot p(\\mathrm{Cl_2})}{p(\\mathrm{PCl_5})} = \\frac{(\\alpha p_0)^2}{p_0(1-\\alpha)} = \\frac{\\alpha^2 p_0}{1-\\alpha}$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-PRIN-0018-P04",
+      "type": "open",
+      "stem": "在某恒温刚性密闭容器中充入纯净的 $\\mathrm{N_2O_4}$ 气体，起始压强为 $p_0 = 100\\,\\mathrm{kPa}$，发生反应 $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$。当反应达到平衡时，测得容器内混合气体的总压强变为 $p_{\\text{总}} = 120\\,\\mathrm{kPa}$。试计算：\n(1) $\\mathrm{N_2O_4}$ 的平衡解离度 $\\alpha$；\n(2) 平衡时 $\\mathrm{N_2O_4}$ 和 $\\mathrm{NO_2}$ 各自的摩尔分数及平衡分压；\n(3) 若标准压强 $p^\\circ = 100\\,\\mathrm{kPa}$，用无量纲分压活度（$p_i / p^\\circ$）计算该温度下的标准平衡常数 $K$。",
+      "answer": "(1) $20\\%$（或 $0.20$）；(2) $y(\\mathrm{N_2O_4}) = \\frac{2}{3}$、$y(\\mathrm{NO_2}) = \\frac{1}{3}$，$p(\\mathrm{N_2O_4}) = 80\\,\\mathrm{kPa}$、$p(\\mathrm{NO_2}) = 40\\,\\mathrm{kPa}$；(3) $K = 0.20$。",
+      "rubric": [
+        "利用恒温恒容总压增量求出消耗四氧化二氮分压 20 kPa 及解离度 20%（3分）",
+        "正确算得四氧化二氮和二氧化氮摩尔分数（2/3 和 1/3）及平衡分压（80 kPa 和 40 kPa）（4分）",
+        "将平衡分压除以标准压强 100 kPa 转化为无量纲活度并代入算得 K = 0.20（3分）"
+      ],
+      "max_score": 10,
+      "analysis": [
+        "第一步（列分压三段式求解离度）：设消耗的 $\\mathrm{N_2O_4}$ 分压为 $x\\,\\mathrm{kPa}$，平衡时 $p(\\mathrm{N_2O_4}) = 100 - x$、$p(\\mathrm{NO_2}) = 2x$；由总压 $p_{\\text{总}} = (100 - x) + 2x = 100 + x = 120\\,\\mathrm{kPa}$ 解得 $x = 20\\,\\mathrm{kPa}$，故 $\\alpha = \\frac{20}{100} = 20\\%$；",
+        "第二步（计算平衡分压与摩尔分数）：$p(\\mathrm{N_2O_4}) = 80\\,\\mathrm{kPa}$，$p(\\mathrm{NO_2}) = 40\\,\\mathrm{kPa}$；因分压与总压之比等于摩尔分数，故 $y(\\mathrm{N_2O_4}) = \\frac{80}{120} = \\frac{2}{3}$，$y(\\mathrm{NO_2}) = \\frac{40}{120} = \\frac{1}{3}$；",
+        "第三步（计算无量纲标准平衡常数）：除以 $p^\\circ = 100\\,\\mathrm{kPa}$ 得无量纲分压活度分别为 $0.80$ 与 $0.40$，代入表达式得 $K = \\frac{0.40^2}{0.80} = 0.20$。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-PRIN-0018-P05",
+      "type": "open",
+      "stem": "苯乙烯是福建石化产业链的重要基础原料，工业上常通过乙苯催化脱氢制备：$\\mathrm{C_8H_{10}(g) \\rightleftharpoons C_8H_8(g) + H_2(g)}$。某研究小组在恒温条件下向容积可变的恒压密闭容器（总压恒定为 $p_{\\text{总}} = 160\\,\\mathrm{kPa}$）中充入 $1.00\\,\\mathrm{mol}$ 乙苯蒸气（$\\mathrm{C_8H_{10}}$）和 $2.50\\,\\mathrm{mol}$ 不参与反应的水蒸气（$\\mathrm{H_2O(g)}$）。反应达到平衡时，测得乙苯的平衡转化率为 $50\\%$。试回答下列问题：\n(1) 计算平衡时容器内混合气体的总物质的量；\n(2) 分别计算平衡时乙苯、苯乙烯和氢气的分压；\n(3) 计算该温度下该脱氢反应的分压平衡常数 $K_p$（保留单位）；\n(4) 从气体分压角度简述恒压下通入水蒸气能够提高乙苯平衡转化率的原因。",
+      "answer": "(1) $4.00\\,\\mathrm{mol}$；(2) $p(\\mathrm{C_8H_{10}}) = 20\\,\\mathrm{kPa}$，$p(\\mathrm{C_8H_8}) = 20\\,\\mathrm{kPa}$，$p(\\mathrm{H_2}) = 20\\,\\mathrm{kPa}$；(3) $K_p = 20\\,\\mathrm{kPa}$；(4) 恒压下通入惰性水蒸气使容器体积增大，各反应气体组分分压同比例减小，相当于减压，平衡向气体分子数增大的正反应方向移动，从而提高乙苯转化率。",
+      "rubric": [
+        "列三段式计算反应组分平衡量，并计入惰性水蒸气 2.50 mol 求得总物质的量 4.00 mol（3分）",
+        "用摩尔分数乘以总压 160 kPa 准确算得乙苯、苯乙烯和氢气分压均为 20 kPa（4分）",
+        "正确写出 Kp 表达式并算得数值 20 及单位 kPa（3分）",
+        "从恒压充惰性气体引起体积膨胀、各组分分压下降及气体分子数增大方向移动角度给出合理解释（2分）"
+      ],
+      "max_score": 12,
+      "analysis": [
+        "第一步（列三段式并汇总含惰性气体的平衡总量）：乙苯转化 $0.50\\,\\mathrm{mol}$，平衡时 $n(\\mathrm{C_8H_{10}}) = 0.50\\,\\mathrm{mol}$、$n(\\mathrm{C_8H_8}) = 0.50\\,\\mathrm{mol}$、$n(\\mathrm{H_2}) = 0.50\\,\\mathrm{mol}$，加上不参与反应的 $2.50\\,\\mathrm{mol}\\,\\mathrm{H_2O(g)}$，总物质的量 $n_{\\text{总}} = 0.50 + 0.50 + 0.50 + 2.50 = 4.00\\,\\mathrm{mol}$；",
+        "第二步（由道尔顿分压定律求各组分分压）：三种反应气体在平衡总量中的摩尔分数均为 $\\frac{0.50}{4.00} = \\frac{1}{8}$，乘以平衡总压 $160\\,\\mathrm{kPa}$ 得 $p(\\mathrm{C_8H_{10}}) = p(\\mathrm{C_8H_8}) = p(\\mathrm{H_2}) = \\frac{1}{8}\\times 160 = 20\\,\\mathrm{kPa}$；",
+        "第三步（计算分压平衡常数与分析水蒸气作用）：$K_p = \\frac{p(\\mathrm{C_8H_8})\\cdot p(\\mathrm{H_2})}{p(\\mathrm{C_8H_{10}})} = \\frac{20\\,\\mathrm{kPa}\\times 20\\,\\mathrm{kPa}}{20\\,\\mathrm{kPa}} = 20\\,\\mathrm{kPa}$；恒压充入惰性水蒸气扩大了容器体积、降低了各反应组分的分压，此时分压商 $Q_p$ 小于 $K_p$，平衡向气体分子数增多的正反应方向移动。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    }
+  ],
+  "retest": [
+    {
+      "id": "CHEM-PRIN-0018-P06",
+      "type": "mcq",
+      "stem": "恒温恒容条件下，向密闭容器中充入 $2.0\\,\\mathrm{mol}\\,\\mathrm{NO_2}$ 发生二聚平衡反应：$2\\mathrm{NO_2(g) \\rightleftharpoons N_2O_4(g)}$。达到平衡时，测得容器内的总压强为起始压强的 $0.75$ 倍。则平衡时 $\\mathrm{NO_2}$ 的转化率以及 $\\mathrm{N_2O_4}$ 的摩尔分数分别为（　　）",
+      "options": [
+        "$50\\%$，$\\frac{1}{3}$",
+        "$50\\%$，$\\frac{2}{3}$",
+        "$25\\%$，$\\frac{1}{3}$",
+        "$75\\%$，$\\frac{1}{2}$"
+      ],
+      "answer": "A",
+      "analysis": [
+        "第一步（由恒温恒容压强比求平衡总物质的量）：平衡总物质的量 $n_{\\text{总}} = 0.75\\times 2.0 = 1.50\\,\\mathrm{mol}$，气体物质的量减少 $\\Delta n = 2.0 - 1.50 = 0.50\\,\\mathrm{mol}$；",
+        "第二步（用差量法求转化率与摩尔分数）：按方程式 $2\\mathrm{NO_2} \\to \\mathrm{N_2O_4}$ 每生成 $1\\,\\mathrm{mol}\\,\\mathrm{N_2O_4}$ 总物质的量减少 $1\\,\\mathrm{mol}$，故平衡生成 $n(\\mathrm{N_2O_4}) = 0.50\\,\\mathrm{mol}$，消耗 $\\mathrm{NO_2}$ 为 $1.00\\,\\mathrm{mol}$；因此 $\\mathrm{NO_2}$ 转化率为 $\\frac{1.00}{2.0} = 50\\%$，$\\mathrm{N_2O_4}$ 的摩尔分数为 $\\frac{0.50}{1.50} = \\frac{1}{3}$。综上选 A。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    },
+    {
+      "id": "CHEM-PRIN-0018-P07",
+      "type": "fill",
+      "stem": "在恒温密闭容器中只充入纯净气体 $\\mathrm{A}$，发生气相解离反应：$\\mathrm{A(g) \\rightleftharpoons 2B(g)}$。当反应达到平衡时，测得容器内混合气体的平均摩尔质量是起始纯气体 $\\mathrm{A}$ 摩尔质量的 $\\frac{4}{5}$。则平衡时气体 $\\mathrm{A}$ 的解离度 $\\alpha$ 为 ______，平衡体系中气体 $\\mathrm{B}$ 的摩尔分数为 ______。",
+      "answer": "$25\\%$（或 $0.25$）；$40\\%$（或 $0.40$）",
+      "accepted": [
+        "25%；40%",
+        "0.25；0.40",
+        "0.25；0.4",
+        "25%；2/5"
+      ],
+      "rubric": [
+        "由气相总质量守恒写出平均摩尔质量关系式 M(A)/(1+α) = 4/5 M(A)，解得解离度 0.25（25%）",
+        "代入摩尔分数公式 2α/(1+α) 求得生成物 B 的摩尔分数为 0.40（40%）"
+      ],
+      "analysis": [
+        "第一步（由平均摩尔质量比值求解离度）：密闭体系全为气体，总质量守恒；设起始投入 $1.00\\,\\mathrm{mol}\\,\\mathrm{A}$，解离度为 $\\alpha$，则平衡总物质的量 $n_{\\text{总}} = 1+\\alpha$，平均摩尔质量 $\\overline{M} = \\frac{M(\\mathrm{A})}{1+\\alpha}$；由 $\\frac{M(\\mathrm{A})}{1+\\alpha} = \\frac{4}{5} M(\\mathrm{A})$ 解得 $1+\\alpha = 1.25$，即 $\\alpha = 0.25$（$25\\%$）；",
+        "第二步（计算 B 的平衡摩尔分数）：平衡时 $n(\\mathrm{B}) = 2\\alpha = 0.50\\,\\mathrm{mol}$，$n_{\\text{总}} = 1.25\\,\\mathrm{mol}$，故 $y(\\mathrm{B}) = \\frac{0.50}{1.25} = 0.40$（$40\\%$）。"
+      ],
+      "origin": "original",
+      "source": "AI 原创"
+    }
+  ],
+  "meta": {
+    "source": [
+      "js/data/chemistry.js#CHEM-PRIN-0018"
+    ],
+    "human_reviewed": false,
+    "open_questions": [],
+    "issues": []
+  }
+}

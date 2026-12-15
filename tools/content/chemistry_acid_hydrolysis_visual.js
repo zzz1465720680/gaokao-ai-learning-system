@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryAcidHydrolysis(v){
+    var registry={"CHEM-PRIN-0023": {"asset": "assets/diagrams/acid-hydrolysis-titration-five-CHEM-PRIN-0023.svg", "width": 900, "height": 2460, "alt": "酸碱、水解与滴定完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0025": {"asset": "assets/diagrams/acid-hydrolysis-titration-five-CHEM-PRIN-0025.svg", "width": 900, "height": 2520, "alt": "酸碱、水解与滴定完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0026": {"asset": "assets/diagrams/acid-hydrolysis-titration-five-CHEM-PRIN-0026.svg", "width": 900, "height": 2580, "alt": "酸碱、水解与滴定完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0027": {"asset": "assets/diagrams/acid-hydrolysis-titration-five-CHEM-PRIN-0027.svg", "width": 900, "height": 2480, "alt": "酸碱、水解与滴定完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-PRIN-0028": {"asset": "assets/diagrams/acid-hydrolysis-titration-five-CHEM-PRIN-0028.svg", "width": 900, "height": 2870, "alt": "酸碱、水解与滴定完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-acid-hydrolysis' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-acid-hydrolysis',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'酸碱、水解与滴定完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

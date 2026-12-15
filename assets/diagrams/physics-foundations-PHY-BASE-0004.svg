@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1120" viewBox="0 0 600 1120" role="img" aria-label="读图要先认轴：电源斜率与运动面积">
+<title>读图要先认轴：电源斜率与运动面积</title>
+<desc>上图U-I直线经过电流0安电压3.0伏及电流1.0安电压2.5伏；纵截距3.0伏，斜率负0.5伏每安，内阻为斜率的相反数0.5欧。下图速度前2秒为正3米每秒，后2秒为负1米每秒，t=2秒处速度阶跃，不斜连。带符号面积分别为正6米、负2米；位移4米，路程8米。</desc>
+<defs>
+<marker id="arrow-ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#173047"/></marker>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#1268b3"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087f80"/></marker>
+<marker id="arrow-orange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#bd5d15"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#b04437"/></marker>
+<marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#b5c4cc"/></marker>
+</defs>
+<rect width="600" height="1120" fill="#f7fafc"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#173047">
+<text x="28" y="32" font-size="14" fill="#087f80" font-weight="bold" text-anchor="start">基础与建模 · 04</text>
+<text x="28" y="70" font-size="26" fill="#173047" font-weight="bold" text-anchor="start">先认坐标轴，再解释斜率和面积</text>
+<text x="28" y="99" font-size="17" fill="#536779" font-weight="normal" text-anchor="start">数值相同的图形，在不同坐标轴下含义可以不同</text>
+<rect x="24" y="121" width="552" height="440" rx="12" fill="#ffffff" stroke="#dce7ed"/>
+<text x="42" y="155" font-size="20" fill="#173047" font-weight="bold" text-anchor="start">① U–I：截距是电动势，斜率取反是内阻</text>
+<line x1="100" y1="410" x2="519" y2="410" stroke="#173047" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<line x1="100" y1="410" x2="100" y2="181" stroke="#173047" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<text x="64" y="187" font-size="18" fill="#173047" font-weight="normal" text-anchor="start">U / V</text>
+<text x="514" y="443" font-size="18" fill="#173047" font-weight="normal" text-anchor="start">I / A</text>
+<line x1="96" y1="340" x2="104" y2="340" stroke="#173047" stroke-width="1.5"/>
+<text x="84" y="346" font-size="16" fill="#536779" font-weight="normal" text-anchor="end">1.0</text>
+<line x1="106" y1="340" x2="495" y2="340" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="96" y1="270" x2="104" y2="270" stroke="#173047" stroke-width="1.5"/>
+<text x="84" y="276" font-size="16" fill="#536779" font-weight="normal" text-anchor="end">2.0</text>
+<line x1="106" y1="270" x2="495" y2="270" stroke="#e1e9ed" stroke-width="1"/>
+<line x1="96" y1="200" x2="104" y2="200" stroke="#173047" stroke-width="1.5"/>
+<text x="84" y="206" font-size="16" fill="#536779" font-weight="normal" text-anchor="end">3.0</text>
+<line x1="106" y1="200" x2="495" y2="200" stroke="#e1e9ed" stroke-width="1"/>
+<text x="86" y="429" font-size="17" fill="#536779" font-weight="normal" text-anchor="start">0</text>
+<line x1="400" y1="405" x2="400" y2="415" stroke="#173047" stroke-width="1.5"/>
+<text x="400" y="439" font-size="17" fill="#536779" font-weight="normal" text-anchor="middle">1.0</text>
+<line x1="100" y1="200" x2="490" y2="245.5" stroke="#1268b3" stroke-width="3.5"/>
+<line x1="400" y1="235" x2="400" y2="410" stroke="#b5c4cc" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="100" y1="235" x2="400" y2="235" stroke="#b5c4cc" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="84" y="241" font-size="16" fill="#536779" font-weight="normal" text-anchor="end">2.5</text>
+<circle cx="100" cy="200" r="5" fill="#1268b3" stroke="#1268b3" stroke-width="2"/>
+<circle cx="400" cy="235" r="5" fill="#1268b3" stroke="#1268b3" stroke-width="2"/>
+<text x="122" y="190" font-size="17" fill="#1268b3" font-weight="bold" text-anchor="start">(0，3.0 V)</text>
+<text x="318" y="271" font-size="17" fill="#1268b3" font-weight="bold" text-anchor="start">(1.0 A，2.5 V)</text>
+<text x="124" y="337" font-size="19" fill="#536779" font-weight="normal" text-anchor="start">ΔU = −0.5 V，ΔI = 1.0 A</text>
+<text x="124" y="367" font-size="20" fill="#1268b3" font-weight="bold" text-anchor="start">斜率 k = ΔU / ΔI = −0.5 Ω</text>
+<text x="42" y="480" font-size="23" fill="#1268b3" font-weight="bold" text-anchor="start">U = 3.0 V − (0.5 Ω) I</text>
+<text x="42" y="513" font-size="19" fill="#173047" font-weight="normal" text-anchor="start">对照 U = ℰ − Ir：ℰ = 3.0 V，r = 0.5 Ω</text>
+<text x="42" y="542" font-size="18" fill="#536779" font-weight="normal" text-anchor="start">斜率含负号；内阻 r 本身不为负。</text>
+<rect x="24" y="579" width="552" height="515" rx="12" fill="#ffffff" stroke="#dce7ed"/>
+<text x="42" y="613" font-size="21" fill="#173047" font-weight="bold" text-anchor="start">② v–t：带符号面积是位移</text>
+<text x="42" y="644" font-size="17" fill="#536779" font-weight="normal" text-anchor="start">沿选定直线取正方向；v 的正负表示运动方向</text>
+<rect x="110" y="718" width="180" height="132" rx="0" fill="#d8efed"/>
+<rect x="290" y="850" width="180" height="44" rx="0" fill="#fae3da"/>
+<line x1="110" y1="850" x2="515" y2="850" stroke="#173047" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<line x1="110" y1="913" x2="110" y2="680" stroke="#173047" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<text x="59" y="684" font-size="17" fill="#173047" font-weight="normal" text-anchor="start">v / (m/s)</text>
+<text x="521" y="856" font-size="17" fill="#173047" font-weight="normal" text-anchor="start">t / s</text>
+<line x1="105" y1="894" x2="115" y2="894" stroke="#173047" stroke-width="1.5"/>
+<text x="96" y="900" font-size="17" fill="#536779" font-weight="normal" text-anchor="end">-1</text>
+<line x1="105" y1="850" x2="115" y2="850" stroke="#173047" stroke-width="1.5"/>
+<text x="96" y="856" font-size="17" fill="#536779" font-weight="normal" text-anchor="end">0</text>
+<line x1="105" y1="718" x2="115" y2="718" stroke="#173047" stroke-width="1.5"/>
+<text x="96" y="724" font-size="17" fill="#536779" font-weight="normal" text-anchor="end">3</text>
+<line x1="290" y1="845" x2="290" y2="856" stroke="#173047" stroke-width="1.5"/>
+<text x="290" y="881" font-size="17" fill="#536779" font-weight="normal" text-anchor="middle">2</text>
+<line x1="470" y1="845" x2="470" y2="856" stroke="#173047" stroke-width="1.5"/>
+<text x="470" y="875" font-size="17" fill="#536779" font-weight="normal" text-anchor="middle">4</text>
+<line x1="110" y1="718" x2="290" y2="718" stroke="#087f80" stroke-width="4"/>
+<circle cx="290" cy="718" r="4" fill="#ffffff" stroke="#087f80" stroke-width="2"/>
+<line x1="290" y1="894" x2="470" y2="894" stroke="#bd5d15" stroke-width="4"/>
+<circle cx="290" cy="894" r="4" fill="#bd5d15" stroke="#bd5d15" stroke-width="2"/>
+<line x1="290" y1="728" x2="290" y2="839" stroke="#b5c4cc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="200" y="775" font-size="26" fill="#087f80" font-weight="bold" text-anchor="middle">+6 m</text>
+<text x="200" y="810" font-size="17" fill="#087f80" font-weight="normal" text-anchor="middle">3 m/s × 2 s</text>
+<text x="383" y="878" font-size="21" fill="#b04437" font-weight="bold" text-anchor="middle">−2 m</text>
+<text x="378" y="922" font-size="17" fill="#bd5d15" font-weight="normal" text-anchor="middle">(−1 m/s) × 2 s</text>
+<text x="341" y="704" font-size="16" fill="#536779" font-weight="normal" text-anchor="start">t = 2 s 处理想阶跃</text>
+<text x="341" y="731" font-size="16" fill="#536779" font-weight="normal" text-anchor="start">两段不作斜线连接</text>
+<text x="42" y="963" font-size="21" fill="#1268b3" font-weight="bold" text-anchor="start">位移 Δx = (+6 m) + (−2 m) = 4 m</text>
+<text x="42" y="1001" font-size="21" fill="#173047" font-weight="bold" text-anchor="start">路程 s = |+6 m| + |−2 m| = 8 m</text>
+<text x="42" y="1038" font-size="18" fill="#536779" font-weight="normal" text-anchor="start">轴上方计正面积，轴下方计负面积。</text>
+<text x="42" y="1070" font-size="17" fill="#536779" font-weight="normal" text-anchor="start">路程加各段面积的绝对值；不可把负面积漏掉。</text>
+</g>
+</svg>

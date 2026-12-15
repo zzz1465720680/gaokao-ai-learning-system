@@ -1,0 +1,349 @@
+{
+  "baseline_commit": "9acdd096bc04bf94689ea6fed88d18693ed4adb6",
+  "baseline_tree": "344fee6d0bee9f22a29144a59e81bb270d342244",
+  "scope": "Exact inverse of reviewed English plan changes. Earlier immutable hashes are not replaced. No normalization of data/questions/storage/science.",
+  "files": {
+    "js/core/engine.js": {
+      "before_git_blob": "07861d5076c1d9a0886b048b26854502d755c36f",
+      "before_sha256": "37d20f88a8e5c342576cab9147c640b72a8a3ef5a1f963f0b56375430839ab74",
+      "after_sha256": "072b45a6d3dd56d8d14e7b0a97d464269d1848de612a43760d9d8da8164d5504",
+      "hunks": [
+        {
+          "after_start": 57,
+          "after_end": 61,
+          "before": [],
+          "after": [
+            "  function dailyKnowledgeEnabled(id) {\n",
+            "    var settings = Store.get().settings;\n",
+            "    return (!/^VOC-/.test(id) || settings.dailyVocabulary === true) && (!/^LISTEN-/.test(id) || settings.dailyListening === true);\n",
+            "  }\n"
+          ]
+        },
+        {
+          "after_start": 63,
+          "after_end": 69,
+          "before": [],
+          "after": [
+            "    // Source bindings may mix vocabulary with an active lesson. Fresh builds filter\n",
+            "    // them; saved snapshots remain intact and are available through history.\n",
+            "    var binding = global.COURSE_CONTENT && COURSE_CONTENT.day_bindings[id];\n",
+            "    var kids = t.knowledge_ids || (binding && binding.knowledge_ids) || [];\n",
+            "    if (t.task_id && kids.some(function(k){return !dailyKnowledgeEnabled(k);})) return false;\n",
+            "    if (!t.task_id && kids.length && kids.every(function(k){return !dailyKnowledgeEnabled(k);})) return false;\n"
+          ]
+        },
+        {
+          "after_start": 105,
+          "after_end": 107,
+          "before": [
+            "        if (!dailyTaskEnabled(t)) return;\n"
+          ],
+          "after": [
+            "        var saved=Store.get().lessons[String(dNum)],actual=saved && (saved.tasks || []).find(function(x){return x.source_task_id===t.id;});\n",
+            "        if (!dailyTaskEnabled(actual || t)) return;\n"
+          ]
+        },
+        {
+          "after_start": 1069,
+          "after_end": 1070,
+          "before": [
+            "    dailyTaskEnabled: dailyTaskEnabled,\n"
+          ],
+          "after": [
+            "    dailyKnowledgeEnabled: dailyKnowledgeEnabled, dailyTaskEnabled: dailyTaskEnabled,\n"
+          ]
+        }
+      ]
+    },
+    "js/core/course_content.js": {
+      "before_git_blob": "b53b656249a2f8a4ab955ca11a11d9e0612f9682",
+      "before_sha256": "0880c737cc42462a5e8b247759d1ea1973a5bd31f088a8a3e65382db53366b0e",
+      "after_sha256": "25c23ba358ec1f393ca41fe86372be49425c49edbe75685e08eae82774ebf023",
+      "hunks": [
+        {
+          "after_start": 108,
+          "after_end": 109,
+          "before": [
+            "    var excludedSet=new Set(excluded || []),familySet=new Set(families || []),kids=binding.knowledge_ids || [],mats=[],questions=[],cnt=binding.count;\n"
+          ],
+          "after": [
+            "    var excludedSet=new Set(excluded || []),familySet=new Set(families || []),kids=(binding.knowledge_ids || []).filter(Engine.dailyKnowledgeEnabled),mats=[],questions=[],cnt=binding.count;\n"
+          ]
+        },
+        {
+          "after_start": 110,
+          "after_end": 114,
+          "before": [],
+          "after": [
+            "    if(kids.length !== (binding.knowledge_ids || []).length){\n",
+            "      t.title=kids.map(function(k){return byLesson[k]?byLesson[k].title:k;}).join(' · ')+'（保留原任务ID，词汇/听力部分暂停）';\n",
+            "      t.daily_scope_note='仅安排未暂停的知识点；原计划与历史快照不改写。';\n",
+            "    }\n"
+          ]
+        },
+        {
+          "after_start": 151,
+          "after_end": 154,
+          "before": [],
+          "after": [
+            "  function needsDailyPolicyRefresh(n){\n",
+            "    var l=Lesson.getLesson(n);return !!(l && l.tasks.some(function(t){var kids=t.knowledge_ids || [];return !locked(t) && kids.some(Engine.dailyKnowledgeEnabled) && kids.some(function(k){return !Engine.dailyKnowledgeEnabled(k);});}));\n",
+            "  }\n"
+          ]
+        },
+        {
+          "after_start": 156,
+          "after_end": 157,
+          "before": [
+            "    if(old.content_revision===D.meta.version)return {ok:true,lesson:old,reused:true,changed:0};\n"
+          ],
+          "after": [
+            "    if(old.content_revision===D.meta.version && old.daily_policy_revision==='english-plan-20261003' && !needsDailyPolicyRefresh(n))return {ok:true,lesson:old,reused:true,changed:0};\n"
+          ]
+        },
+        {
+          "after_start": 165,
+          "after_end": 166,
+          "before": [
+            "    fresh.content_revision=D.meta.version;fresh.integrity=test;fresh.total_estimated_minutes=fresh.tasks.filter(Engine.dailyTaskEnabled).reduce(function(a,t){return a+(t.core_minutes || 0);},0);\n"
+          ],
+          "after": [
+            "    fresh.daily_policy_revision='english-plan-20261003';fresh.content_revision=D.meta.version;fresh.integrity=test;fresh.total_estimated_minutes=fresh.tasks.filter(Engine.dailyTaskEnabled).reduce(function(a,t){return a+(t.core_minutes || 0);},0);\n"
+          ]
+        },
+        {
+          "after_start": 169,
+          "after_end": 179,
+          "before": [
+            "  global.CourseContent={data:D,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ],
+          "after": [
+            "  function planKnowledgeIds(id) {\n",
+            "    var b=D.day_bindings[id],c=(global.TASK_CONTRACTS || {})[id] || {},m=(global.TASK_MATERIALS || {})[id];\n",
+            "    if(b) return b.kind==='materials'?uniq((b.material_ids || []).reduce(function(a,mid){var mat=D.materials[mid];return mat?a.concat(mat.knowledge_ids || [],(mat.question_ids || []).map(function(qid){return D.questions[qid] && D.questions[qid].knowledge_id;})):a;},[]).filter(Boolean)):(b.knowledge_ids || []).slice();\n",
+            "    return (m && !['explicit_word_rows','due_word_review','vocab_probe'].includes(c.generation_method)?m.knowledge_ids:c.knowledge_ids) || [];\n",
+            "  }\n",
+            "  function unplannedLessons() {\n",
+            "    var bound=new Set();Engine.allDays().forEach(function(d){d.blocks.forEach(function(b){b.tasks.forEach(function(t){planKnowledgeIds(t.id).forEach(function(k){bound.add(k);});});});});\n",
+            "    return D.lessons.filter(function(l){return Engine.dailyKnowledgeEnabled(l.id) && !bound.has(l.id);});\n",
+            "  }\n",
+            "  global.CourseContent={data:D,needsDailyPolicyRefresh:needsDailyPolicyRefresh,planKnowledgeIds:planKnowledgeIds,unplannedLessons:unplannedLessons,lesson:function(id){return byLesson[id];},context:context,questions:contextQuestions,materials:contextMaterials,submit:submit,revisionInfo:revisionInfo,finish:finish,retry:retry,hint:hint,exposeMaterial:exposeMaterial,exposeQuestion:exposeQuestion,exposed:exposed,audioEvent:audioEvent,audioState:function(id,mid){return state().audio[id+'|'+mid] || {};},answerLabel:answerLabel,refreshDay:refreshDay,lessonContent:lessonContent,materialContent:materialContent,normalize:normalize};\n"
+          ]
+        }
+      ]
+    },
+    "js/core/study_flow.js": {
+      "before_git_blob": "6b193cc953f49fad8285915ea44565694e3bb79e",
+      "before_sha256": "701498199070c85276e39d83f34c27538542264e826fdb1991f2c29963bc5197",
+      "after_sha256": "032015da6e3b28dde649071b83710b78e117b83dfc21b26a2742764dfd6e7aed",
+      "hunks": [
+        {
+          "after_start": 9,
+          "after_end": 28,
+          "before": [],
+          "after": [
+            "  function englishContext(item) { return ((Store.get().contentLearning || {}).contexts || {})['K:'+item.kid]; }\n",
+            "  function englishRound(item) { var c=englishContext(item);return c && [c].concat(c.history || []).find(function(r){return (r.round || 1)===item.round;}); }\n",
+            "  function learnedEnglish(kid, readingCounts) {\n",
+            "    var c=englishContext({kid:kid});\n",
+            "    if(c && [c].concat(c.history || []).some(function(r){return readingCounts && r.readDone || r.completedAt || r.teaching && r.teaching.selfCheckedAt;}))return true;\n",
+            "    if(Object.values(Store.get().lessons).some(function(l){return (l.tasks || []).some(function(t){return t.status==='COMPLETED' && (t.knowledge_ids || []).includes(kid);});}))return true;\n",
+            "    return Object.keys(Store.get().taskState).some(function(key){var match=/^d\\d+-(.+)$/.exec(key);return match && Store.get().taskState[key].done && CourseContent.planKnowledgeIds(match[1]).includes(kid);});\n",
+            "  }\n",
+            "  function englishSupplement() {\n",
+            "    var pending=CourseContent.unplannedLessons().filter(function(l){return !learnedEnglish(l.id);});\n",
+            "    function prerequisites(l){return (l.prerequisites || []).filter(function(k){return Engine.dailyKnowledgeEnabled(k) && CourseContent.lesson(k) && !learnedEnglish(k,true);});}\n",
+            "    var next=pending.find(function(l){return !prerequisites(l).length;}) || pending[0];\n",
+            "    return next?{lesson:next,prerequisites:prerequisites(next),remaining:pending.length}:null;\n",
+            "  }\n",
+            "  function pausedEnglishHistory() {\n",
+            "    var out=[];Object.keys(Store.get().lessons).forEach(function(day){(Store.get().lessons[day].tasks || []).forEach(function(t){\n",
+            "      if(!Engine.dailyTaskEnabled(t) && (t.status==='COMPLETED' || t.status==='IN_PROGRESS' || (t.steps || []).some(function(s){return s.status==='COMPLETED' || s.teachingReady || s.teachingViewedAt || Object.keys(s.exposures || {}).length || Object.keys(s.response || {}).length || Object.values(s.drafts || {}).some(Boolean);})))out.push({day:Number(day),task:t});\n",
+            "    });});return out;\n",
+            "  }\n"
+          ]
+        },
+        {
+          "after_start": 35,
+          "after_end": 36,
+          "before": [
+            "  function enabled(item) { return item.kind !== 'english' || !!(task(item) && Engine.dailyTaskEnabled(task(item))); }\n"
+          ],
+          "after": [
+            "  function enabled(item) { if(item.kind==='english-course')return !!CourseContent.lesson(item.kid) && Engine.dailyKnowledgeEnabled(item.kid);return item.kind !== 'english' || !!(task(item) && Engine.dailyTaskEnabled(task(item))); }\n"
+          ]
+        },
+        {
+          "after_start": 39,
+          "after_end": 41,
+          "before": [],
+          "after": [
+            "    if(item.kind==='english-course'){var c=englishRound(item);return c && (c.completedAt || c.teaching && c.teaching.selfCheckedAt) || '';}\n",
+            "\n"
+          ]
+        },
+        {
+          "after_start": 59,
+          "after_end": 61,
+          "before": [],
+          "after": [
+            "    if(item.kind==='english-course'){var c=englishRound(item);return !!(c && (c.readDone || Object.keys(c.responses || {}).length || Object.keys(c.exposures || {}).length || Object.values(c.drafts || {}).some(Boolean) || c.teaching && c.teaching.updatedAt));}\n",
+            "\n"
+          ]
+        },
+        {
+          "after_start": 74,
+          "after_end": 76,
+          "before": [],
+          "after": [
+            "    if(item.kind==='english-course')return enabled(item) && !learnedEnglish(item.kid);\n",
+            "\n"
+          ]
+        },
+        {
+          "after_start": 105,
+          "after_end": 112,
+          "before": [],
+          "after": [
+            "    // One supplemental lesson, never a replacement for saved day tasks or an assessment.\n",
+            "    var supplement=englishSupplement();\n",
+            "    if(supplement && !supplement.prerequisites.length){\n",
+            "      var lesson=supplement.lesson,c=englishContext({kid:lesson.id});\n",
+            "      out.push({id:'english-course:'+lesson.id+':'+(c?c.round || 1:1),kind:'english-course',subject:'english',kid:lesson.id,round:c?c.round || 1:1,\n",
+            "        title:lesson.title,objective:'先学讲解与示范，再记录理解或疑惑；练习自愿，不计独立掌握。',minutes:15,priority:3,reason:'原固定日计划未覆盖的补充讲解'});\n",
+            "    }\n"
+          ]
+        },
+        {
+          "after_start": 137,
+          "after_end": 140,
+          "before": [],
+          "after": [
+            "    if(subjects.includes('english') && CourseContent.needsDailyPolicyRefresh(Engine.todayNum())){\n",
+            "      var refreshed=CourseContent.refreshDay(Engine.todayNum());if(!refreshed.ok)return refreshed;\n",
+            "    }\n"
+          ]
+        },
+        {
+          "after_start": 159,
+          "after_end": 164,
+          "before": [
+            "      state().days[date] = { date: date, budget: cap, minutes: minutes, mode: mode, subjects: subjects, items: items, revisions: revisions, curriculumVersion: 5, updatedAt: new Date().toISOString() };\n"
+          ],
+          "after": [
+            "      // Archive the bounded version migration before the existing revision window rolls.\n",
+            "      var migrations=previous?E.clone(previous.migrationHistory || []):[];\n",
+            "      if(previous && previous.curriculumVersion!==6)migrations.push({at:new Date().toISOString(),fromVersion:previous.curriculumVersion || null,toVersion:6,\n",
+            "        budget:previous.budget,items:E.clone(previous.items),revisions:E.clone(previous.revisions || [])});\n",
+            "      state().days[date] = { date: date, budget: cap, minutes: minutes, mode: mode, subjects: subjects, items: items, revisions: revisions, migrationHistory:migrations, curriculumVersion: 6, updatedAt: new Date().toISOString() };\n"
+          ]
+        },
+        {
+          "after_start": 217,
+          "after_end": 218,
+          "before": [
+            "  global.StudyFlow = { state: state, today: today, task: task, completion: completion, done: done, started: started,\n"
+          ],
+          "after": [
+            "  global.StudyFlow = { englishSupplement:englishSupplement, pausedEnglishHistory:pausedEnglishHistory, state: state, today: today, task: task, completion: completion, done: done, started: started,\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-study-flow.js": {
+      "before_git_blob": "c2dce08e2073a2fdf00684c69c8d36c44cd6c335",
+      "before_sha256": "5fb2056d20092ed965f60ef02fede1f714a63b53aa83ec6a915d8ec40ba9735c",
+      "after_sha256": "6210d16ec4ed062791cfe41fcd9fce46b4d710e4026b29d625994cba9622ef3d",
+      "hunks": [
+        {
+          "after_start": 20,
+          "after_end": 21,
+          "before": [],
+          "after": [
+            "    if(item.kind==='english-course'){CourseUI.open('K:'+item.kid);return;}\n"
+          ]
+        },
+        {
+          "after_start": 46,
+          "after_end": 47,
+          "before": [
+            "    if (!plan || plan.curriculumVersion !== 5) { var r = StudyFlow.generate(plan ? plan.minutes : Store.get().settings.dailyMinutes || 60, prefs.subjects, prefs.mode); if (r.ok) plan = r.plan; else error = r.reason; }\n"
+          ],
+          "after": [
+            "    if (!plan || plan.curriculumVersion !== 6) { var r = StudyFlow.generate(plan ? plan.minutes : Store.get().settings.dailyMinutes || 60, prefs.subjects, prefs.mode); if (r.ok) plan = r.plan; else error = r.reason; }\n"
+          ]
+        },
+        {
+          "after_start": 55,
+          "after_end": 56,
+          "before": [],
+          "after": [
+            "    var supplement=StudyFlow.englishSupplement(),paused=StudyFlow.pausedEnglishHistory();\n"
+          ]
+        },
+        {
+          "after_start": 81,
+          "after_end": 89,
+          "before": [],
+          "after": [
+            "      supplement ? UI.card('英语补充讲解', '原固定日计划之外的 '+supplement.remaining+' 课；每次只推荐一课。', [\n",
+            "        h('strong',{text:supplement.lesson.title}),p('先学讲解与示范，练习自愿。记录理解或疑惑只表示本次学习，不代表独立掌握。','hint'),\n",
+            "        supplement.prerequisites.length?p('建议先回看前置课，再将本课加入每日安排：','hint'):null,\n",
+            "        supplement.prerequisites.map(function(k){return btn(CourseContent.lesson(k).title,function(){CourseUI.open('K:'+k);});}),\n",
+            "        btn('打开补充讲解',function(){CourseUI.open('K:'+supplement.lesson.id);})]) : null,\n",
+            "      paused.length ? detail('暂停任务的原记录（'+paused.length+' 项）', [p('这些旧任务包含已暂停的词汇或听力，不占今日时长与完成率。原答案、草稿与学习位置保留，可回看原记录；混合任务的其他课程可单独继续学习。','hint')].concat(paused.map(function(row){return h('div.agenda-row',[\n",
+            "        p('Day '+row.day+' · '+row.task.title),btn('回看原答案与草稿',function(){Store.get().ui.scheduledEnglishTask='';Store.get().ui.lessonDay=row.day;global.__lessonDay=row.day;global.__reviewTask=row.task.task_id;App.go('lesson');}),\n",
+            "        (row.task.knowledge_ids || []).filter(Engine.dailyKnowledgeEnabled).filter(function(k){return CourseContent.lesson(k);}).map(function(k){return btn('继续讲解：'+CourseContent.lesson(k).title,function(){CourseUI.open('K:'+k);});})]);}))) : null,\n"
+          ]
+        },
+        {
+          "after_start": 92,
+          "after_end": 93,
+          "before": [
+            "        var goal = api ? (nextLesson ? nextLesson.objectives[0] : '按到期复习巩固，再用专题卷检查薄弱点。') : '按原计划推进语法、阅读、听力与写作。';\n"
+          ],
+          "after": [
+            "        var goal = api ? (nextLesson ? nextLesson.objectives[0] : '按到期复习巩固，再用专题卷检查薄弱点。') : '按原计划和补充讲解推进英语；暂停的独立词汇与听力不占每日安排。';\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-learning.js": {
+      "before_git_blob": "801ea04b121a69268bb1b897cdd7101e4c247e5e",
+      "before_sha256": "d06c81d8b49d50f0dfa7f60204428c4a4526a34e66d898979f1f86412773d2ae",
+      "after_sha256": "a3b24ade698083c1fa9812de3f10e6a98b08495b7bcd221c7fc27bb8d3b728b2",
+      "hunks": [
+        {
+          "after_start": 35,
+          "after_end": 36,
+          "before": [
+            "    var rows=d.blocks.reduce(function(a,b){return a.concat(b.tasks.filter(Engine.dailyTaskEnabled).map(function(t){\n"
+          ],
+          "after": [
+            "    var rows=d.blocks.reduce(function(a,b){return a.concat(b.tasks.filter(function(t){var actual=l && l.tasks.find(function(x){return x.source_task_id===t.id;});return Engine.dailyTaskEnabled(actual || t);}).map(function(t){\n"
+          ]
+        },
+        {
+          "after_start": 37,
+          "after_end": 38,
+          "before": [
+            "      return h('div.task-outline',[h('strong',{text:t.text}),h('p.hint',{text:actual && actual.status==='COMPLETED'?'已完成':actual?actual.gap_reason:c?c.gap_reason:'待绑定材料'})]);\n"
+          ],
+          "after": [
+            "      return h('div.task-outline',[h('strong',{text:actual?actual.title:t.text}),h('p.hint',{text:actual && actual.status==='COMPLETED'?'已完成':actual?actual.gap_reason:c?c.gap_reason:'待绑定材料'})]);\n"
+          ]
+        },
+        {
+          "after_start": 158,
+          "after_end": 159,
+          "before": [
+            "    if(review)return h('div',[button('返回当前学习',function(){global.__reviewTask=null;App.rerender();}),h('h2',{text:review.title}),h('p',{text:'已提交；历史答案保留。'}),currentTeachingLink(review),h('div',review.steps.map(function(st){return details(st.title,(st.content || []).map(function(c){return showContent(c,true,{taskId:review.task_id,stepId:st.step_id});}).concat((st.questions || []).map(function(q){var response=(st.response || {})[q.id];return h('div',[h('p',{text:q.prompt+'\\n你的答案：'+(response?response.value:'尚无作答')}),global.CourseUI?CourseUI.revisionNote(q,response):null]);})));})),list]);\n"
+          ],
+          "after": [
+            "    if(review)return h('div',[button('返回当前学习',function(){global.__reviewTask=null;App.rerender();}),h('h2',{text:review.title}),h('p',{text:review.status==='COMPLETED'?'已提交；历史答案保留。':'原任务已暂停；答案、草稿与学习位置保留，此处仅回看。'}),currentTeachingLink(review),h('div',review.steps.map(function(st){return details(st.title,(st.content || []).map(function(c){return showContent(c,true,{taskId:review.task_id,stepId:st.step_id});}).concat(Object.keys(st.response || {}).filter(function(k){return !(st.questions || []).some(function(q){return q.id===k;});}).map(function(k){return h('p',{text:'原笔记：'+((st.response[k] || {}).value || '')});}),Object.keys(st.drafts || {}).filter(function(k){return !(st.questions || []).some(function(q){return q.id===k;});}).map(function(k){return h('p',{text:'原草稿：'+st.drafts[k]});})).concat((st.questions || []).map(function(q){var response=(st.response || {})[q.id];return h('div',[h('p',{text:q.prompt+'\\n你的答案：'+(response?response.value:'尚无作答')+'\\n原草稿：'+((st.drafts || {})[q.id] || '无')}),global.CourseUI?CourseUI.revisionNote(q,response):null]);})));})),list]);\n"
+          ]
+        }
+      ]
+    }
+  }
+}

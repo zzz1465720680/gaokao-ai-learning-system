@@ -1,0 +1,634 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "physics",
+  "module": "GAOKAO2020",
+  "module_name": "GAOKAO2020",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-PHY-TJ-2020-01",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-tianjin-gaokao-physics",
+      "source_question": "1",
+      "source_kind": "gaokao",
+      "source": "2020年天津高考物理第1题",
+      "source_year": 2020,
+      "region": "天津",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "在物理学发展的进程中，人们通过对某些重要物理实验的深入观察和研究，获得正确的理论认识。下列图示的实验中导致发现原子具有核式结构的是（　）",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-MOD-0006",
+      "secondary_ids": [],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-TJ-2020-01-fig1.png",
+          "title": "四个物理学史重要实验装置图A-D",
+          "caption": "A为单缝双缝干涉实验、B为锌板光电效应实验、C为赫兹电磁波实验、D为α粒子散射实验",
+          "source": "2020年天津高考物理第1题原卷图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "快速识别各图实验目的：A（杨氏双缝干涉证实光具有波动性）、B（紫外线照锌板光电效应证实光的粒子性）、C（赫兹实验验证电磁波存在）、D（卢瑟福 $\\alpha$ 粒子轰击金箔大角度散射实验导致提出原子核式结构模型）。",
+        "pitfall": "只看到真空密封壳/粒子装置而混淆各实验对应的科学发现。"
+      },
+      "analysis": [
+        "图 A 是单缝加双缝的杨氏双缝干涉实验装置，说明光具有波动性；图 B 是紫外线照射锌板使验电器指针张开的光电效应实验，揭示了光的量子粒子性；图 C 是赫兹利用莱顿瓶与检波环验证电磁波存在的实验。",
+        "图 D 是 $\\alpha$ 粒子源轰击极薄金箔、绕金箔旋转显微镜与荧光屏计数不同偏转角下 $\\alpha$ 粒子的实验装置。卢瑟福依据少数粒子发生大角度偏转（甚至反弹）的事实提出了原子的核式结构模型。故选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "原子核式结构",
+        "α粒子散射实验",
+        "物理学史实验"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "近代物理",
+      "section": "原子核式结构与散射证据"
+    },
+    {
+      "id": "GAOKAO-PHY-TJ-2020-02",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-tianjin-gaokao-physics",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "source": "2020年天津高考物理第2题",
+      "source_year": 2020,
+      "region": "天津",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "北斗问天，国之夙愿。我国北斗三号系统的收官之星是地球静止轨道卫星，其轨道半径约为地球半径的$7$倍。与近地轨道卫星相比，地球静止轨道卫星（　）",
+      "options": [
+        "周期大",
+        "线速度大",
+        "角速度大",
+        "加速度大"
+      ],
+      "answer": "A",
+      "knowledge_id": "PHY-MECH-0028",
+      "secondary_ids": [
+        "PHY-MECH-0026"
+      ],
+      "thinking": {
+        "breakthrough": "列出万有引力提供圆周向心力的关系，确定不同轨道半径 $r$ 下 $v\\propto r^{-1/2}$、$\\omega\\propto r^{-3/2}$、$a\\propto r^{-2}$、$T\\propto r^{3/2}$，即“高轨低速长周期”。",
+        "pitfall": "误认为轨道越高所需速度越大而混淆发射速度与运行速度。"
+      },
+      "analysis": [
+        "卫星绕地球做匀速圆周运动，万有引力提供向心力：$G\\frac{Mm}{r^2} = m\\frac{v^2}{r} = m\\omega^2 r = m\\left(\\frac{2\\pi}{T}\\right)^2 r = ma$。",
+        "地球静止轨道卫星轨道半径 $r \\approx 7R$，远大于近地卫星的 $r \\approx R$。因此静止轨道卫星的周期 $T = 2\\pi\\sqrt{\\frac{r^3}{GM}}$ 更大（A 正确），而线速度 $v = \\sqrt{\\frac{GM}{r}}$、角速度 $\\omega = \\sqrt{\\frac{GM}{r^3}}$ 与向心加速度 $a = \\frac{GM}{r^2}$ 均更小（B、C、D 错误）。故选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "easy",
+      "tags": [
+        "地球静止卫星",
+        "卫星轨道参数比较",
+        "万有引力定律"
+      ],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "chapter": "力学",
+      "section": "同步卫星与地表随转物体"
+    },
+    {
+      "id": "GAOKAO-PHY-JS-2020-13",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2020-jiangsu-gaokao-physics",
+      "source_question": "13",
+      "source_kind": "gaokao",
+      "source": "2020年江苏省普通高考物理第13题",
+      "source_year": 2020,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "【选修3-3】\n（1）玻璃的出现和使用在人类生活里已有四千多年的历史，它是一种非晶体。下列关于玻璃的说法正确的有________。\nA．没有固定的熔点    B．天然具有规则的几何形状    C．沿不同方向的导热性能相同    D．分子在空间上周期性排列\n（2）一瓶酒精用了一些后，把瓶盖拧紧，不久瓶内液面上方形成了酒精的饱和汽，此时________（选填“有”或“没有”）酒精分子从液面飞出。当温度升高时，瓶中酒精饱和汽的密度________（选填“增大”“减小”或“不变”）。\n（3）一定质量的理想气体从状态 $A$ 经状态 $B$ 变化到状态 $C$，其 $p-\\frac{1}{V}$ 图象如图所示，求该过程中气体吸收的热量 $Q$。",
+      "options": [],
+      "answer": "（1）AC\n（2）有；增大\n（3）$2\\times 10^5\\,\\mathrm{J}$",
+      "knowledge_id": "PHY-THERM-0018",
+      "secondary_ids": [
+        "PHY-THERM-0010"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-JS-2020-13-fig1.png",
+          "title": "理想气体状态变化的 p-1/V 图像",
+          "caption": "纵轴 p (10^5 Pa)，横轴 1/V (m^-3)。状态 A(1.0, 2) 等压水平向左至 B(0.5, 2)，再等容竖直向下至 C(0.5, 1)，过原点的虚线同时经过 A 与 C。",
+          "source": "GAOKAO-PHY-JS-2020-13；content/raw_papers/physics/2020-jiangsu-gaokao-physics/q13-2.png"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "（1）玻璃是非晶体：无固定熔点、各向同性、分子无规则排列。（2）饱和汽处于蒸发与凝结的动态平衡中，并非蒸发停止，而是“从液面飞出”与“返回液面”速率相等；温度升高后更多分子能克服液面引力逸出，饱和汽压与饱和汽密度均增大。（3）$p\\propto \\frac{1}{V}$ 的过原点直线 AC 表明 $p_A V_A = p_C V_C$（$T_A = T_C$，故 $\\Delta U=0$），再由等压过程 A→B 外界做功与热力学第一定律求 Q。",
+        "pitfall": "把“饱和汽达到平衡”误解为液面不再有分子飞出而错填“没有”；或在读取 $p$-$1/V$ 图时未倒数转换体积而搞反 A→B 是压缩还是膨胀（$1/V$ 从 1.0 减到 0.5 意味体积从 1 m³ 增大到 2 m³，是气体对外做功而非外界对气体做功，故总体吸热 $Q = 2\\times 10^5\\,\\mathrm{J}$）。"
+      },
+      "analysis": [
+        "（1）玻璃属于非晶体，没有固定熔点和天然规则几何外形，物理性质表现为各向同性，分子呈无规则排布，故 A、C 正确，B、D 错误。",
+        "（2）密闭液面上方的饱和汽处于动态平衡，仍有酒精分子不断从液面飞出（同时等速率分子回到液面）；温度升高时液体分子平均动能增大，逸出能力增强，平衡右移，饱和汽的密度增大。",
+        "（3）由图可知 $V_A = \\frac{1}{1.0}\\,\\mathrm{m^3} = 1\\,\\mathrm{m^3}$，$V_B = V_C = \\frac{1}{0.5}\\,\\mathrm{m^3} = 2\\,\\mathrm{m^3}$。因 $A$、$C$ 在过原点直线上，有 $p_A V_A = p_C V_C = 2\\times 10^5\\,\\mathrm{Pa\\cdot m^3}$，故 $T_A = T_C$，全过程理想气体内能变化 $\\Delta U = 0$。过程 $A\\to B$ 压强恒定为 $2\\times 10^5\\,\\mathrm{Pa}$，气体膨胀对外做功 $W_{\\text{对}} = p_A(V_B - V_A) = 2\\times 10^5 \\times (2 - 1)\\,\\mathrm{J} = 2\\times 10^5\\,\\mathrm{J}$（外界对气体做功 $W = -2\\times 10^5\\,\\mathrm{J}$）；过程 $B\\to C$ 为等容降压，$W_{BC} = 0$。由热力学第一定律 $\\Delta U = W + Q$ 得 $Q = -W = 2\\times 10^5\\,\\mathrm{J}$。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": true,
+        "essential_concept": true,
+        "think_more_calc_less": true
+      },
+      "difficulty": "medium",
+      "tags": [
+        "饱和汽与动态平衡",
+        "非晶体性质",
+        "等压变化与热力学第一定律"
+      ],
+      "chapter": "热学",
+      "section": "饱和汽、动态平衡与热力学第一定律",
+      "meta": {
+        "human_reviewed": false
+      }
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2020-16",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2020-zhejiang-gaokao-physics",
+      "source_question": "16",
+      "source_kind": "gaokao",
+      "source": "2020年浙江省普通高考物理第16题",
+      "source_year": 2020,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，系留无人机是利用地面直流电源通过电缆供电的无人机，旋翼由电动机带动。现有质量为 $20\\text{ kg}$、额定功率为 $5\\text{ kW}$ 的系留无人机从地面起飞沿竖直方向上升，经过 $200\\text{ s}$ 到达 $100\\text{ m}$ 高处后悬停并进行工作。已知直流电源供电电压为 $400\\text{ V}$，若不计电缆的质量和电阻，忽略电缆对无人机的拉力，则（　）",
+      "options": [
+        "空气对无人机的作用力始终大于或等于 $200\\text{ N}$",
+        "直流电源对无人机供电的额定电流为 $12.5\\text{ A}$",
+        "无人机上升过程中消耗的平均功率为 $100\\text{ W}$",
+        "无人机上升及悬停时均有部分功率用于对空气做功"
+      ],
+      "answer": "BD",
+      "knowledge_id": "PHY-EM-0021",
+      "secondary_ids": [
+        "PHY-MECH-0033"
+      ],
+      "thinking": {
+        "breakthrough": "旋翼电动机属于非纯电阻用电器，电源输出功率 $P = UI$ 分别用于增加无人机重力势能（上升阶段）、向周围空气做功（产生向下气流以获得升力，悬停时也需持续向空气做功）及电动机内阻焦耳热。",
+        "pitfall": "切勿误用重力势能变化率 $\\frac{mgh}{t} = 100\\text{ W}$ 当作无人机消耗的电功率（忽略了对空气做功及发热）；起飞上升末端无人机需减速停在 $100\\text{ m}$ 高处，减速阶段升力小于重力 $200\\text{ N}$。"
+      },
+      "analysis": [
+        "无人机质量 $m = 20\\text{ kg}$，重力 $mg = 200\\text{ N}$；到达 $100\\text{ m}$ 高处悬停前必先减速，减速阶段空气向上的作用力小于重力 $200\\text{ N}$，A 错误。",
+        "已知额定功率 $P = 5\\text{ kW} = 5000\\text{ W}$、供电电压 $U = 400\\text{ V}$，由 $P = UI$ 得额定电流 $I = \\frac{5000}{400} = 12.5\\text{ A}$，B 正确。",
+        "上升过程仅增加的重力势能平均功率为 $\\frac{mgh}{t} = \\frac{200\\times 100}{200} = 100\\text{ W}$，但非纯电阻电动机同时对空气做功并产生焦耳热，消耗的总电功率远大于 $100\\text{ W}$，C 错误；上升和悬停均靠旋翼推动空气获得向上的反作用力，故均有部分功率对空气做功，D 正确。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-ZJ-2020-16-fig1.png",
+          "title": "系留无人机供电示意图",
+          "caption": "地面直流供电车通过电缆连接空中旋翼无人机。",
+          "source": "GAOKAO-PHY-ZJ-2020-16；content/raw_papers/physics/2020-zhejiang-gaokao-physics/q16.png"
+        }
+      ]
+    },
+    {
+      "id": "GAOKAO-PHY-ZJ-2020-05",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-zhejiang-gaokao-physics",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2020年浙江省普通高考物理第5题",
+      "source_year": 2020,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "下列说法正确的是（　）",
+      "options": [
+        "质子的德布罗意波长与其动能成正比",
+        "天然放射的三种射线，穿透能力最强的是 $\\alpha$ 射线",
+        "光电效应实验中的截止频率与入射光的频率有关",
+        "电子束穿过铝箔后的衍射图样说明电子具有波动性"
+      ],
+      "answer": "D",
+      "knowledge_id": "PHY-MOD-0005",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "德布罗意波公式 $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mE_k}}$ 说明物质波波长与动能平方根成反比；衍射是波特有的现象，电子束衍射直接证实实物粒子具有波动性。",
+        "pitfall": "切勿误记穿透力顺序（$\\gamma$ 射线穿透能力最强，$\\alpha$ 射线电离能力最强、穿透力最弱）或误以为截止频率随入射光改变（截止频率仅由金属逸出功决定）。"
+      },
+      "analysis": [
+        "由德布罗意波长 $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mE_k}}$ 可知，质子波长与动能平方根成反比，而非与动能成正比，A 错误。",
+        "三种天然放射线中，$\\gamma$ 射线穿透能力最强，$\\alpha$ 射线穿透能力最弱，B 错误。",
+        "光电效应中的截止频率 $\\nu_0 = \\frac{W_0}{h}$ 只与金属材料本身的逸出功有关，与入射光频率无关，C 错误。",
+        "衍射是波动性特有的标志，电子束穿过铝箔产生衍射图样直接证实电子具有波动性，D 正确。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2020-11",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "multi_mcq",
+      "raw_paper_id": "2020-shandong-gaokao-physics",
+      "source_question": "11",
+      "source_kind": "gaokao",
+      "source": "2020年山东省普通高考物理第11题",
+      "source_year": 2020,
+      "region": "山东",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "如图所示，质量为 $M$ 的物块 $A$ 放置在光滑水平桌面上，右侧连接一固定于墙面的水平轻绳，左侧通过一倾斜轻绳跨过光滑定滑轮与一竖直轻弹簧相连。现将质量为 $m$ 的钩码 $B$ 挂于弹簧下端，当弹簧处于原长时，将 $B$ 由静止释放，当 $B$ 下降到最低点时（未着地），$A$ 对水平桌面的压力刚好为零。轻绳不可伸长，弹簧始终在弹性限度内，物块 $A$ 始终处于静止状态。以下判断正确的是（　）",
+      "options": [
+        "$M < 2m$",
+        "$2m < M < 3m$",
+        "在 $B$ 从释放位置运动到最低点的过程中，所受合力对 $B$ 先做正功后做负功",
+        "在 $B$ 从释放位置运动到速度最大的过程中，$B$ 克服弹簧弹力做的功等于 $B$ 机械能的减少量"
+      ],
+      "answer": "ACD",
+      "knowledge_id": "PHY-SYN-0003",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "钩码 $B$ 从弹簧原长静止释放做竖直简谐运动，在最低点加速度对称等于 $g$（向上），弹力最大为 $2mg$；由 $A$ 竖直方向平衡得 $T\\sin\\theta = Mg$。",
+        "pitfall": "混淆“平衡位置（$kx = mg$，速度最大）”与“最低点（$kx = 2mg$，速度为零）”，以及忽略除重力外只有弹簧弹力对 $B$ 做功时机械能的转化口径。"
+      },
+      "analysis": [
+        "A 正确、B 错误：钩码 $B$ 从原长释放后在重力和弹簧弹力作用下做简谐运动，对称性知最低点弹力最大为 $F_{\\max} = 2mg$。此时 $A$ 对桌面压力为零，设倾斜轻绳与水平面夹角为 $\\theta$（$0<\\theta<90^\\circ$），对 $A$ 竖直平衡有 $T\\sin\\theta = Mg$，即 $M = 2m\\sin\\theta < 2m$。",
+        "C 正确：$B$ 从原长下落至平衡位置前重力大于弹力，合力向下做正功、速度增大；越过平衡位置至最低点过程中弹力大于重力，合力向上做负功、速度减为零。",
+        "D 正确：对钩码 $B$ 而言，除重力外只有弹簧弹力对其做功（负功），由功能关系可知 $B$ 克服弹簧弹力做的功严格等于 $B$ 机械能的减少量。故选 ACD。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "hard",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2020-11-fig1.png",
+          "title": "滑轮与竖直弹簧钩码系统示意图",
+          "caption": "物块A经倾斜轻绳与滑轮连接竖直弹簧及钩码B",
+          "source": "2020年山东卷物理 第11题"
+        }
+      ]
+    },
+    {
+      "id": "GAOKAO-PHY-2020-33",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "fill",
+      "raw_paper_id": "2020-national-gaokao-physics",
+      "source_question": "33",
+      "source_kind": "gaokao",
+      "source": "2020年全国新高考I卷物理第33题",
+      "source_year": 2020,
+      "region": "全国",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "（1）（5分）下列关于能量转换过程的叙述，违背热力学第一定律的有____，不违背热力学第一定律、但违背热力学第二定律的有____。（填正确答案标号）\nA. 汽车通过燃烧汽油获得动力并向空气中散热\nB. 冷水倒入保温杯后，冷水和杯子的温度都变得更低\nC. 某新型热机工作时将从高温热源吸收的热量全部转化为功，而不产生其他影响\nD. 冰箱的制冷机工作时从箱内低温环境中提取热量散发到温度较高的室内",
+      "options": [],
+      "answer": "B；C",
+      "knowledge_id": "PHY-THERM-0015",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "区分热力学第一定律（能量守恒，不可能凭空产生或消失）与热力学第二定律（宏观过程方向性：不可能从单一热源吸热全部做功而不产生其他影响）。",
+        "pitfall": "误把冰箱制冷（消耗电能做功）当作违背热力学第二定律，或漏看“保温杯中冷水和杯子同时降温”意味着总内能凭空减少、直接违背能量守恒。"
+      },
+      "analysis": [
+        "步骤1（判断违背热力学第一定律的过程）：冷水倒入保温杯构成近似绝热系统，若冷水和杯子温度都变得更低，系统总内能减少而未对外做功或传热，违背能量守恒即热力学第一定律，故选 B。",
+        "步骤2（判断仅违背热力学第二定律的过程）：选项 A 为正常内燃机耗油做功并放热过程；选项 D 冰箱消耗外界电能把热量从低温传向高温，均符合热力学两定律。选项 C 设想热机从单一高温热源吸热全部转化为功且不产生其他影响，满足能量守恒但违背热力学第二定律的开尔文表述，故选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "easy",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "cognitive_dimension": "concept_essential",
+      "chapter": "热学",
+      "section": "热力学第二定律、热机与能源品质"
+    },
+    {
+      "id": "GAOKAO-PHY-TIAN-2020-11",
+      "subject": "physics",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2020-tianjin-gaokao-physics",
+      "source_question": "11",
+      "source_kind": "gaokao",
+      "source": "2020年天津省普通高考物理第11题",
+      "source_year": 2020,
+      "region": "天津",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "长为l的轻绳上端固定，下端系着质量为m1的小球A，处于静止状态。A受到一个水平瞬时冲量后在竖直平面内做圆周运动，恰好能通过圆周轨迹的最高点。当A回到最低点时，质量为m2的小球B与之迎面正碰，碰后A、B粘在一起，仍做圆周运动，并能通过圆周轨迹的最高点。不计空气阻力，重力加速度为g，求\n（1）A受到的水平瞬时冲量I的大小；\n（2）碰撞前瞬间B的动能E_k至少多大？",
+      "options": [],
+      "answer": "（1）I = m1√(5gl)；（2）E_k = 5gl(2m1 + m2)² / (2m2)。",
+      "knowledge_id": "PHY-SYN-0004",
+      "secondary_ids": [
+        "PHY-MECH-0012",
+        "PHY-MECH-0023"
+      ],
+      "thinking": {
+        "breakthrough": "分三段处理：轻绳最高点临界速度 v = √(gl) 与机械能守恒给出最低点临界速率 √(5gl)；两球粘连后要再次过最高点，最低点共同速率同样至少为 √(5gl)；由于迎面碰撞，若合速度方向与 A 相反（即跟 B 同向），所需 B 的动量与动能更小还是更大？列动量守恒检查两方向符号即明。",
+        "pitfall": "错认为轻绳最高点临界速度为 0；或讨论迎面碰撞后共同速度方向时遗漏矢量符号导致把 m2*v_B - m1*v_A = -(m1+m2)v' 错当最小动能解（实际上会推出 m2*v_B < 0 违背迎面条件）。"
+      },
+      "analysis": [
+        "步骤1（求冲量 I）：A 恰好能通过圆周最高点时轻绳拉力为零，由牛顿第二定律 m1·g = m1·v²/l 得最高点速度 v = √(gl)。从最低点到最高点机械能守恒：(1/2)m1·v_A² = (1/2)m1·v² + m1·g·(2l)，解得最低点速率 v_A = √(5gl)。由动量定理得水平瞬时冲量 I = m1·v_A = m1√(5gl)。",
+        "步骤2（确定碰后最小共同速率与方向）：A、B 粘在一起后仍为轻绳模型，能通过圆周最高点的最小共同速率 v' 同样满足 v' = v_A = √(5gl)。因 A、B 迎面正碰，取 B 碰前速度方向为正方向，若碰后共同速度与 A 反向即与 B 同向（v' > 0），由动量守恒 m2·v_B - m1·v_A = (m1 + m2)v'，得 v_B = (2m1 + m2)√(5gl) / m2；若碰后共同速度与 A 同向（-v'），则 m2·v_B = m1·v_A - (m1+m2)v' = -m2·v_A < 0，无法迎面实现。",
+        "步骤3（求 B 碰撞前最小动能）：因此最小速率为 v_B = (2m1 + m2)√(5gl) / m2，代入动能公式得 E_k = (1/2)m2·v_B² = 5gl(2m1 + m2)² / (2m2)。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "hard",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "rubric": [
+        {
+          "point": "",
+          "score": 0
+        }
+      ],
+      "cognitive_dimension": "cross_module_synthesis",
+      "chapter": "综合建模",
+      "section": "碰撞接竖直圆周：分段守恒与最小入射速度"
+    },
+    {
+      "id": "GAOKAO-PHY-XBII-2020-01",
+      "source_question": "1",
+      "type": "mcq",
+      "knowledge_id": "PHY-MOD-0006",
+      "difficulty": "easy",
+      "cognitive_dimension": "concept_essential",
+      "stem": "100 年前，卢瑟福猜想在原子核内除质子外还存在着另一种粒子 X，后来科学家用 α 粒子轰击铍核证实了这一猜想，该核反应方程为：⁴₂He + ⁹₄Be → ¹²₆C + ᵐₙX，则（　　）",
+      "options": [
+        "m = 1，n = 0，X 是中子",
+        "m = 1，n = 0，X 是电子",
+        "m = 0，n = 1，X 是中子",
+        "m = 0，n = 1，X 是电子"
+      ],
+      "answer": "A",
+      "answer_source": "unofficial",
+      "thinking": {
+        "breakthrough": "核反应方程遵守质量数守恒与电荷数守恒：左上角质量数 4 + 9 = 12 + m，左下角电荷数 2 + 4 = 6 + n，解出 m = 1、n = 0，对应质量数为 1、不带电的中子 ¹₀n。",
+        "pitfall": "把质量数（左上角）与电荷数（左下角）的位置记反，导致误选 C。"
+      },
+      "analysis": [
+        "步骤1（应用质量数与电荷数守恒）：在核反应 ⁴₂He + ⁹₄Be → ¹²₆C + ᵐₙX 中，反应前后质量数守恒得 4 + 9 = 12 + m，解得 m = 1；电荷数守恒得 2 + 4 = 6 + n，解得 n = 0。",
+        "步骤2（识别粒子 X）：质量数为 1、电荷数为 0 的粒子为中子（¹₀n），查德威克正是通过该实验证实了卢瑟福关于原子核内存在中子的预言，故选 A。"
+      ],
+      "raw_paper_id": "2020-national_xkb2-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2020,
+      "region": "全国新高考II卷",
+      "source": "2020年全国新高考II卷省普通高考物理第1题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "近代物理",
+      "section": "原子核式结构与散射证据"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2020-15",
+      "source_question": "15",
+      "type": "open",
+      "knowledge_id": "PHY-EXP-0019",
+      "difficulty": "medium",
+      "cognitive_dimension": "experimental_inquiry",
+      "stem": "中医拔罐的物理原理是利用玻璃罐内外的气压差使罐吸附在人体穴位上，进而治疗某些疾病。常见拔罐有两种，如图所示，左侧为火罐，下端开口；右侧为抽气拔罐，下端开口，上端留有抽气阀门。使用火罐时，先加热罐中气体，然后迅速按到皮肤上，自然降温后火罐内部气压低于外部大气压，使火罐紧紧吸附在皮肤上。抽气拔罐是先把罐体按在皮肤上，再通过抽气降低罐内气体压强。某次使用火罐时，罐内气体初始压强与外部大气压相同，温度为 450 K，最终降到 300 K，因皮肤凸起，内部气体体积变为罐容积的 20/21。若换用抽气拔罐，抽气后罐内剩余气体体积变为抽气拔罐容积的 20/21，罐内气压与火罐降温后的内部气压相同。罐内气体均可视为理想气体，忽略抽气过程中气体温度的变化。求应抽出气体的质量与抽气前罐内气体质量的比值。",
+      "answer": "1/3",
+      "answer_source": "unofficial",
+      "rubric": [
+        {
+          "point": "对火罐内封闭气体列理想气体状态方程 p₀V₀/T₁ = p₂(20/21·V₀)/T₂，解得降温后压强 p₂ = 0.7p₀",
+          "score": 3
+        },
+        {
+          "point": "对抽气拔罐以抽气后剩余气体为研究对象列等温玻意耳定律 p₀V₃' = p₂(20/21·V₀')，求出剩余气体折合初态体积占比 2/3",
+          "score": 2
+        },
+        {
+          "point": "求出抽出气体质量与抽气前总质量之比 Δm/m = 1 - 2/3 = 1/3",
+          "score": 2
+        }
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2020-15-fig1.png",
+          "title": "火罐与抽气拔罐结构对比示意图",
+          "caption": "2020年山东卷物理第15题左侧火罐与右侧带抽气阀门的抽气拔罐示意图",
+          "source": "2020年山东高考物理第15题原卷配图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "先对火罐封闭气体用理想气体状态方程算出目标负压 p₂ = 0.7p₀（注意计入皮肤凸起导致的 20/21 容积修正），再对抽气拔罐选定“剩余气体”为研究对象用等温玻意耳定律将其折算回初态压强 p₀ 下的体积占比，1 减去剩余占比即得抽出质量占比。",
+        "pitfall": "在抽气拔罐中忘记把皮肤凸起后的实际体积 (20/21)V₀' 代入玻意耳定律，误算出 1 - 0.7 = 0.3。"
+      },
+      "analysis": [
+        "步骤1（求火罐降温后的内部气压 p₂）：设外部大气压为 p₀，火罐容积为 V₀。火罐内气体初态 p₁ = p₀、V₁ = V₀、T₁ = 450 K，末态 V₂ = (20/21)V₀、T₂ = 300 K。由理想气体状态方程 p₁V₁/T₁ = p₂V₂/T₂，得 p₂ = p₀·(T₂/T₁)·(V₁/V₂) = p₀·(300/450)·(21/20) = 0.7p₀。",
+        "步骤2（抽气过程等温变质量换算）：设抽气拔罐容积为 V₀'，抽气过程温度不变，剩余气体末态压强 p₄ = p₂ = 0.7p₀、体积 V₄ = (20/21)V₀'。将这部分剩余气体折算至抽气前压强 p₃ = p₀ 下的等温等效体积 V₃'，由玻意耳定律 p₃V₃' = p₄V₄ 得 V₃' = (0.7p₀/p₀)·(20/21)V₀' = (2/3)V₀'。",
+        "步骤3（求抽出气体质量占比）：同温同压下气体质量与体积成正比，故剩余气体占抽气前总质量的 2/3，抽出气体质量与抽气前罐内气体质量之比为 Δm/m = (V₀' - V₃')/V₀' = 1 - 2/3 = 1/3。"
+      ],
+      "raw_paper_id": "2020-shandong-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2020,
+      "region": "山东",
+      "source": "2020年山东省普通高考物理第15题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "实验与数据",
+      "section": "探究气体等温变化与死体积修正"
+    },
+    {
+      "id": "GAOKAO-PHY-SD-2020-18",
+      "source_question": "18",
+      "type": "open",
+      "knowledge_id": "PHY-SYN-0008",
+      "difficulty": "hard",
+      "cognitive_dimension": "cross_module_synthesis",
+      "stem": "如图所示，一倾角为 θ 的固定斜面的底端安装一弹性挡板，P、Q 两物块的质量分别为 m 和 4m，Q 静止于斜面上 A 处。某时刻，P 以沿斜面向上的速度 v₀ 与 Q 发生弹性碰撞。Q 与斜面间的动摩擦因数等于 tanθ，设最大静摩擦力等于滑动摩擦力。P 与斜面间无摩擦，与挡板之间的碰撞无动能损失。两物块均可以看作质点，斜面足够长，Q 的速度减为零之前 P 不会与之发生碰撞。重力加速度大小为 g。\n（1）求 P 与 Q 第一次碰撞后瞬间各自的速度大小 v_P1、v_Q1；\n（2）求第 n 次碰撞使物块 Q 上升的高度 h_n；\n（3）求物块 Q 从 A 点上升的总高度 H；\n（4）为保证在 Q 的速度减为零之前 P 不会与之发生碰撞，求 A 点与挡板之间的最小距离 s₀。",
+      "answer": "（1）v_P1 = (3/5)v₀，v_Q1 = (2/5)v₀；\n（2）h_n = (7/25)^(n-1) · v₀²/(25g)；\n（3）H = v₀²/(18g)；\n（4）s₀ = (8√7 - 13)v₀² / (200g sinθ)",
+      "answer_source": "ai_solved",
+      "rubric": [
+        {
+          "point": "第（1）问由动量守恒与机械能守恒求得第一次弹性碰撞后速度大小 v_P1 = (3/5)v₀、v_Q1 = (2/5)v₀",
+          "score": 4
+        },
+        {
+          "point": "第（2）问抓住 μ = tanθ 时 Q 减速至零后受最大静摩擦力平衡而静止，推得每次碰前速度平方公比 7/25 及 h_n = (7/25)^(n-1)·v₀²/(25g)",
+          "score": 4
+        },
+        {
+          "point": "第（3）问对无穷等比级数求和（或由总能量守恒 9mgH = (1/2)mv₀²）求得 H = v₀²/(18g)",
+          "score": 4
+        },
+        {
+          "point": "第（4）问确定第一次碰撞后时间约束最严，由 P 往返挡板并上滑至 Q 停止处总时间 ≥ t_Q1 解得 s₀ = (8√7 - 13)v₀² / (200g sinθ)",
+          "score": 4
+        }
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/physics/GAOKAO-PHY-SD-2020-18-fig1.png",
+          "title": "斜面弹性挡板与物块 P、Q 碰撞示意图",
+          "caption": "2020年山东卷物理第18题倾角为 θ 的斜面上物块 P、Q 与底端弹性挡板位置示意图",
+          "source": "2020年山东高考物理第18题原卷配图"
+        }
+      ],
+      "thinking": {
+        "breakthrough": "条件 μ = tanθ 使 Q 所受最大静摩擦力 f_max = 4mg cosθ·tanθ = 4mg sinθ 恰好等于其重力沿斜面向下的分力，故 Q 每次上滑减至零后立刻静止不动（不会下滑），且上滑加速度恒为 a_Q = 2g sinθ；结合 P 在光滑斜面与弹性挡板间机械能守恒，可导出相邻两次碰前速度平方的等比公比 7/25，并直接用总能量守恒验算 H。",
+        "pitfall": "忽略最大静摩擦自锁条件 μ = tanθ 而误以为 Q 停下后会沿斜面下滑，或在第（4）问中遗漏 P 回到 A 点后继续上滑距离 x₁ 追上 Q 所需的时间 t₃。"
+      },
+      "analysis": [
+        "步骤1（第一次弹性碰撞求速度大小）：取沿斜面向上为正方向，P、Q 弹性碰撞瞬间动量守恒、动能守恒：mv₀ = mv_P1' + 4mv_Q1，(1/2)mv₀² = (1/2)mv_P1'² + (1/2)(4m)v_Q1²。联立解得 v_P1' = -(3/5)v₀（方向沿斜面向下，速度大小 v_P1 = (3/5)v₀），v_Q1 = (2/5)v₀（方向沿斜面向上）。",
+        "步骤2（利用静摩擦临界自锁建立递推求 h_n）：Q 沿斜面上滑时，所受合外力沿斜面向下，大小为 4mg sinθ + μ·4mg cosθ = 8mg sinθ，故减速加速度大小 a_Q = 2g sinθ。Q 速度减为零后，重力沿斜面向下分力 4mg sinθ 恰好等于最大静摩擦力 f_max = μ·4mg cosθ = 4mg sinθ，因此 Q 静止不动。第一次上滑位移 x₁ = v_Q1² / (2a_Q) = v₀² / (25g sinθ)，上升高度 h₁ = x₁ sinθ = v₀² / (25g)。P 在光滑斜面运动且与挡板弹性碰撞，返回 A 点时向上速率仍为 (3/5)v₀，继续上滑高度 h₁ 到达 Q 静止处时，由机械能守恒得第二次碰前 P 的速度平方 v₁² = (3/5·v₀)² - 2gh₁ = (9/25 - 2/25)v₀² = (7/25)v₀²。同理每次碰前速度平方均按公比 7/25 递减，故第 n 次碰撞使 Q 上升的高度 h_n = (7/25)^(n-1) · v₀² / (25g)。",
+        "步骤3（求总高度 H）：由无穷等比数列求和公式得 H = h₁ / (1 - 7/25) = [v₀² / (25g)] / (18/25) = v₀² / (18g)（亦可由全程能量守恒验证：Q 克服摩擦生热 4mgH、Q 与 P 重力势能共增 5mgH，总计 9mgH = (1/2)mv₀² 得 H = v₀²/(18g)）。",
+        "步骤4（求最小距离 s₀）：因每次碰后速度逐次减小且碰撞点距挡板越来越远，第一次碰撞后不提前相碰的条件最严格。第一次碰后 Q 减速至零用时 t_Q1 = v_Q1 / (2g sinθ) = v₀ / (5g sinθ)。P 以 (3/5)v₀ 沿光滑斜面向下匀加速（加速度 g sinθ）到达挡板时速率 v_B = √[(3/5·v₀)² + 2g s₀ sinθ]，从 A 到挡板再反弹回 A 共用时 2t₁ = 2(v_B - 3v₀/5) / (g sinθ)，再由 A 上滑至 Q 停止处（速度由 3v₀/5 减为 √7·v₀/5）用时 t₃ = (3 - √7)v₀ / (5g sinθ)。因 P 上滑加速度 g sinθ 小于 Q 的 2g sinθ，保证不提前相碰的充要条件为 2t₁ + t₃ ≥ t_Q1，即 [2v_B - (3 + √7)v₀/5] / (g sinθ) ≥ v₀ / (5g sinθ)，化简得 v_B ≥ (4 + √7)v₀ / 10。两边平方代入 v_B² = 9v₀²/25 + 2g s₀ sinθ，得 2g s₀ sinθ ≥ [(23 + 8√7) - 36]v₀² / 100 = (8√7 - 13)v₀² / 100，故最小距离 s₀ = (8√7 - 13)v₀² / (200g sinθ)。"
+      ],
+      "raw_paper_id": "2020-shandong-gaokao-physics",
+      "subject": "physics",
+      "origin": "sourced",
+      "source_kind": "gaokao",
+      "source_year": 2020,
+      "region": "山东",
+      "source": "2020年山东省普通高考物理第18题",
+      "verbatim": true,
+      "secondary_ids": [],
+      "tags": [],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "meta": {
+        "human_reviewed": false
+      },
+      "chapter": "综合建模",
+      "section": "斜面静摩擦可行域与双向临界"
+    }
+  ]
+}

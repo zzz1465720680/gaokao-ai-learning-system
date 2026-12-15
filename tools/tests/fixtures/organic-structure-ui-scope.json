@@ -1,0 +1,384 @@
+{
+  "scope": "Exact organic-structure integration runtime delta; original chemistry data and storage schema unchanged.",
+  "files": {
+    "js/core/subjects.js": {
+      "before_sha256": "d911b79b0b2c91f461d3a1c4421f854f5d55ccbc47c639e8ce2981085280eb59",
+      "after_sha256": "4ea85240ffe607f8f3410a543f348d3046178301c55e5c1f94858e8ef8b945f6",
+      "hunks": [
+        {
+          "after_start": 47,
+          "after_end": 48,
+          "before": [
+            "      if (!c) return 'new';\n"
+          ],
+          "after": [
+            "      if (!c || c.referenceOnly === true) return 'new';\n"
+          ]
+        },
+        {
+          "after_start": 103,
+          "after_end": 104,
+          "before": [
+            "      return questionIds(id).indexOf(qid) >= 0 && q && q.id === qid && q.knowledge_id === id ? q : null;\n"
+          ],
+          "after": [
+            "      return questionIds(id).indexOf(qid) >= 0 && q && q.id === qid && q.knowledge_id === id && (sid !== 'chemistry' || q.subject === sid) ? q : null;\n"
+          ]
+        },
+        {
+          "after_start": 113,
+          "after_end": 114,
+          "before": [],
+          "after": [
+            "      if (c.referenceOnly === true) delete c.referenceOnly;\n"
+          ]
+        },
+        {
+          "after_start": 223,
+          "after_end": 245,
+          "before": [
+            "    function guideQuestions(id) { var g = guide(id); return g && Array.isArray(g.review_question_ids) ? g.review_question_ids.filter(function (qid) { return !!question(id, qid); }) : []; }\n"
+          ],
+          "after": [
+            "    // Cross-lesson references are explicit chemistry-only declarations, never inferred\n",
+            "    // from a shared concept or accepted from arbitrary question IDs.\n",
+            "    function crossDeclarations(id) {\n",
+            "      var g = guide(id), rows = g && g.cross_question_exposures;\n",
+            "      if (rows == null) return [];\n",
+            "      if (sid !== 'chemistry' || !Array.isArray(rows)) return null;\n",
+            "      var seen = {};\n",
+            "      if (rows.some(function (r) {\n",
+            "        if (!r || typeof r.question_id !== 'string' || typeof r.knowledge_id !== 'string' || r.knowledge_id === id ||\n",
+            "            ['core-answer', 'partial-answer'].indexOf(r.scope) < 0 || typeof r.detail !== 'string' || !r.detail.trim() ||\n",
+            "            seen[r.question_id] || !question(r.knowledge_id, r.question_id)) return true;\n",
+            "        seen[r.question_id] = true; return false;\n",
+            "      })) return null;\n",
+            "      return rows;\n",
+            "    }\n",
+            "    function referenceQuestion(id, qid) {\n",
+            "      var own = question(id, qid); if (own) return own;\n",
+            "      var rows = crossDeclarations(id);\n",
+            "      var row = rows && rows.find(function (r) { return r.question_id === qid; });\n",
+            "      return row ? question(row.knowledge_id, qid) : null;\n",
+            "    }\n",
+            "    function guideQuestions(id) { var g = guide(id); return g && Array.isArray(g.review_question_ids) ? g.review_question_ids.slice() : []; }\n"
+          ]
+        },
+        {
+          "after_start": 247,
+          "after_end": 255,
+          "before": [
+            "      if (g.review_question_ids && (!Array.isArray(g.review_question_ids) || !g.review_question_ids.every(function (qid) { return !!question(id, qid); }))) return false;\n",
+            "      if (!Object.prototype.hasOwnProperty.call(g, 'example_review_question_ids')) return true;\n",
+            "      return Array.isArray(g.examples) && Array.isArray(g.example_review_question_ids) && g.example_review_question_ids.length === g.examples.length && g.example_review_question_ids.every(function (row) { return Array.isArray(row) && row.every(function (qid) { return !!question(id, qid); }); });\n"
+          ],
+          "after": [
+            "      var cross = crossDeclarations(id); if (!cross) return false;\n",
+            "      function rowValid(row) { return Array.isArray(row) && row.every(function (qid) { return typeof qid === 'string' && !!referenceQuestion(id, qid); }); }\n",
+            "      if (Object.prototype.hasOwnProperty.call(g, 'review_question_ids') && !rowValid(g.review_question_ids)) return false;\n",
+            "      if (g.diagram && Object.prototype.hasOwnProperty.call(g.diagram, 'review_question_ids') && (!rowValid(g.diagram.review_question_ids) || g.diagram.review_question_ids.some(function (qid) { return guideQuestions(id).indexOf(qid) < 0; }))) return false;\n",
+            "      if (cross.some(function (r) { return guideQuestions(id).indexOf(r.question_id) < 0; })) return false;\n",
+            "      if (!Object.prototype.hasOwnProperty.call(g, 'example_review_question_ids')) return !cross.length;\n",
+            "      if (cross.some(function (r) { return !Array.isArray(g.example_review_question_ids) || !g.example_review_question_ids.some(function (row) { return Array.isArray(row) && row.indexOf(r.question_id) >= 0; }); })) return false;\n",
+            "      return Array.isArray(g.examples) && Array.isArray(g.example_review_question_ids) && g.example_review_question_ids.length === g.examples.length && g.example_review_question_ids.every(function (row) { return rowValid(row) && row.every(function (qid) { return guideQuestions(id).indexOf(qid) >= 0; }); });\n"
+          ]
+        },
+        {
+          "after_start": 259,
+          "after_end": 260,
+          "before": [
+            "      return Array.isArray(row) ? row.filter(function (qid) { return !!question(id, qid); }) : [];\n"
+          ],
+          "after": [
+            "      return Array.isArray(row) ? row.slice() : [];\n"
+          ]
+        },
+        {
+          "after_start": 273,
+          "after_end": 276,
+          "before": [
+            "    function recordReference(id, qids, source, round, material) {\n"
+          ],
+          "after": [
+            "    function recordReference(id, qids, source, round, material, allowCross) {\n",
+            "      // Validate the whole set before creating or updating any target context.\n",
+            "      if (!Array.isArray(qids) || !qids.length && !material || (allowCross && !validGuideReferences(id)) || qids.some(function (qid) { return !(allowCross ? referenceQuestion(id, qid) : question(id, qid)); })) return { ok: false, reason: '参考题目的课程归属或跨课声明无效。' };\n"
+          ]
+        },
+        {
+          "after_start": 277,
+          "after_end": 277,
+          "before": [
+            "      if (!Array.isArray(qids) || !qids.length && !material || qids.some(function (qid) { return !question(id, qid); })) return { ok: false, reason: '参考题目不属于当前课程。' };\n"
+          ],
+          "after": []
+        },
+        {
+          "after_start": 278,
+          "after_end": 280,
+          "before": [
+            "        var c = context(id), now = remember(c), snapshots = {};\n"
+          ],
+          "after": [
+            "        var c = context(id), now = remember(c), snapshots = {}, contacts = [];\n",
+            "        var cross = allowCross ? crossDeclarations(id) : [];\n"
+          ]
+        },
+        {
+          "after_start": 281,
+          "after_end": 282,
+          "before": [
+            "          var q = question(id, qid), snapshot = global.LearningEvidence ? LearningEvidence.exposureSnapshot(q) : clone(q);\n"
+          ],
+          "after": [
+            "          var q = allowCross ? referenceQuestion(id, qid) : question(id, qid), snapshot = global.LearningEvidence ? LearningEvidence.exposureSnapshot(q) : clone(q);\n"
+          ]
+        },
+        {
+          "after_start": 285,
+          "after_end": 302,
+          "before": [],
+          "after": [
+            "          var declaration = cross.find(function (r) { return r.question_id === qid; });\n",
+            "          if (declaration) {\n",
+            "            var contact = Object.assign(clone(declaration), { sourceLesson: id, sourceRound: c.round, source: source });\n",
+            "            contacts.push(contact);\n",
+            "            var target = state().contexts[declaration.knowledge_id];\n",
+            "            if (!target) { target = fresh(declaration.knowledge_id); target.referenceOnly = true; state().contexts[declaration.knowledge_id] = target; }\n",
+            "            target.exposures = target.exposures || {}; target.exposureQuestions = target.exposureQuestions || {}; target.referenceViews = target.referenceViews || [];\n",
+            "            // Reference contact never starts, completes or resets the target course.\n",
+            "            target.exposures[qid] = target.exposures[qid] || now;\n",
+            "            target.exposureQuestions[qid] = target.exposureQuestions[qid] || snapshot;\n",
+            "            var targetView = { source: 'cross-lesson:' + id + ':' + source, sourceLesson: id, sourceRound: c.round,\n",
+            "              questionIds: [qid], scope: declaration.scope, detail: declaration.detail, snapshots: {}, materialSnapshot: clone(material) };\n",
+            "            targetView.snapshots[qid] = snapshot;\n",
+            "            if (!target.referenceViews.some(function (v) { var previous = clone(v); delete previous.at; return JSON.stringify(previous) === JSON.stringify(targetView); })) {\n",
+            "              targetView.at = now; target.referenceViews.push(targetView);\n",
+            "            }\n",
+            "          }\n"
+          ]
+        },
+        {
+          "after_start": 304,
+          "after_end": 306,
+          "before": [
+            "        var viewSource = source || 'reference', savedMaterial = material ? clone(material) : null, identity = JSON.stringify([snapshots, savedMaterial]);\n",
+            "        if (!c.referenceViews.some(function (v) { return v.source === viewSource && JSON.stringify([v.snapshots, v.materialSnapshot || null]) === identity; })) {\n"
+          ],
+          "after": [
+            "        var viewSource = source || 'reference', savedMaterial = material ? clone(material) : null, identity = JSON.stringify([snapshots, savedMaterial, contacts]);\n",
+            "        if (!c.referenceViews.some(function (v) { return v.source === viewSource && JSON.stringify([v.snapshots, v.materialSnapshot || null, v.crossQuestionExposures || []]) === identity; })) {\n"
+          ]
+        },
+        {
+          "after_start": 308,
+          "after_end": 309,
+          "before": [],
+          "after": [
+            "          if (contacts.length) view.crossQuestionExposures = contacts;\n"
+          ]
+        },
+        {
+          "after_start": 318,
+          "after_end": 319,
+          "before": [
+            "      return recordReference(id, entry.questionIds, 'example:' + key, round, entry);\n"
+          ],
+          "after": [
+            "      return recordReference(id, entry.questionIds, 'example:' + key, round, entry, entry.kind === 'guide');\n"
+          ]
+        },
+        {
+          "after_start": 323,
+          "after_end": 324,
+          "before": [
+            "      return recordReference(id, guideQuestions(id), 'guide-support:' + id, round, g);\n"
+          ],
+          "after": [
+            "      return recordReference(id, guideQuestions(id), 'guide-support:' + id, round, g, true);\n"
+          ]
+        },
+        {
+          "after_start": 335,
+          "after_end": 336,
+          "before": [
+            "    return { subject: sid, data: data, state: state, context: context, lesson: lesson, question: question, questionIds: questionIds, prerequisites: prerequisites, next: next,\n"
+          ],
+          "after": [
+            "    return { subject: sid, data: data, state: state, context: context, lesson: lesson, question: question, referenceQuestion: referenceQuestion, questionIds: questionIds, prerequisites: prerequisites, next: next,\n"
+          ]
+        },
+        {
+          "after_start": 337,
+          "after_end": 338,
+          "before": [
+            "      setDraft: setDraft, setReflection: setReflection, examples: examples, exampleQuestions: exampleQuestions, guideQuestions: guideQuestions, expose: expose, exposeExample: exposeExample, exposeGuide: exposeGuide,\n"
+          ],
+          "after": [
+            "      setDraft: setDraft, setReflection: setReflection, examples: examples, exampleQuestions: exampleQuestions, guideQuestions: guideQuestions, guideNeedsReference: function (id) { return !!guide(id) && (!validGuideReferences(id) || guideQuestions(id).length > 0); }, expose: expose, exposeExample: exposeExample, exposeGuide: exposeGuide,\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/pages-physics.js": {
+      "before_sha256": "e836251a7611657d59c66c94807b702d23ecb9d7fb65a4d2f114bc86bcae520c",
+      "after_sha256": "f69749fa7cf2e35ad20f346284834b28a5ba40135ed00f2a677d8564bd139098",
+      "hunks": [
+        {
+          "after_start": 46,
+          "after_end": 47,
+          "before": [
+            "    var signature = JSON.stringify(qids.map(function (qid) { return api.question(id, qid); }));\n"
+          ],
+          "after": [
+            "    var signature = JSON.stringify(qids.map(function (qid) { return api.referenceQuestion(id, qid); }));\n"
+          ]
+        },
+        {
+          "after_start": 49,
+          "after_end": 50,
+          "before": [
+            "      if (signature !== JSON.stringify(qids.map(function (qid) { return api.question(id, qid); }))) return { ok: false, reason: '题目内容已更新，请重新打开课程。' };\n"
+          ],
+          "after": [
+            "      if (signature !== JSON.stringify(qids.map(function (qid) { return api.referenceQuestion(id, qid); }))) return { ok: false, reason: '题目内容已更新，请重新打开课程。' };\n"
+          ]
+        },
+        {
+          "after_start": 51,
+          "after_end": 52,
+          "before": [
+            "    }, function () { return current() && api.context(id).round === round && signature === JSON.stringify(qids.map(function (qid) { return api.question(id, qid); })); });\n"
+          ],
+          "after": [
+            "    }, function () { return current() && api.context(id).round === round && signature === JSON.stringify(qids.map(function (qid) { return api.referenceQuestion(id, qid); })); });\n"
+          ]
+        },
+        {
+          "after_start": 59,
+          "after_end": 72,
+          "before": [],
+          "after": [
+            "  }\n",
+            "  function crossReferenceNotes(c) {\n",
+            "    return (c.referenceViews || []).filter(function (v) { return v.sourceLesson; }).map(function (v) {\n",
+            "      return p('跨课来源 ' + v.sourceLesson + ' · ' + v.questionIds.join('、') + ' · ' + (v.scope === 'partial-answer' ? '部分答案接触' : '核心答案依据接触') + '；不表示本课已学完、答对或掌握。', 'hint');\n",
+            "    });\n",
+            "  }\n",
+            "  function referenceLabel(c, qid) {\n",
+            "    var rounds = [c].concat(c.history || []), views = [];\n",
+            "    rounds.forEach(function (r) { views = views.concat((r.referenceViews || []).filter(function (v) { return (v.questionIds || []).indexOf(qid) >= 0; })); });\n",
+            "    if (views.some(function (v) { return !v.sourceLesson; })) return '已看过参考，可再巩固';\n",
+            "    if (views.some(function (v) { return v.sourceLesson && v.scope === 'core-answer'; })) return '跨课接触过核心答案依据';\n",
+            "    if (views.some(function (v) { return v.sourceLesson && v.scope === 'partial-answer'; })) return '跨课接触过部分答案依据';\n",
+            "    return (c.exposures || {})[qid] ? '已看过参考，可再巩固' : '原课程练习';\n"
+          ]
+        },
+        {
+          "after_start": 83,
+          "after_end": 85,
+          "before": [
+            "      h('h3', { text: '自愿练习 ' + index + ' · ' + ((c.exposures || {})[q.id] ? '已看过参考，可再巩固' : '原课程练习') }),\n"
+          ],
+          "after": [
+            "      h('h3', { text: '自愿练习 ' + index + ' · ' + referenceLabel(c, q.id) }),\n",
+            "      crossReferenceNotes({referenceViews:(c.referenceViews || []).filter(function (v) { return (v.questionIds || []).indexOf(q.id) >= 0; })}),\n"
+          ]
+        },
+        {
+          "after_start": 114,
+          "after_end": 116,
+          "before": [
+            "        exampleBody = h('div.science-reused-example', [p(item.example.problem, 'worked-problem'),\n",
+            "          p(item.reviewDeclared ? '这组深讲已讲到本课原题的答案依据。展开后，相关原题按已讲复述或巩固练习记录。' : item.questionIds.length ? '这则示范也用作本课原题。展开完整解析后，相关题会记为已接触。' : '这则原例题有修订记录，展开后可一起核对完整解析与旧版本。', 'hint'),\n"
+          ],
+          "after": [
+            "        exampleBody = h('div.science-reused-example', [p(item.kind === 'guide' ? (item.example.question_preview || '展开后查看原题、前提与完整推导。') : item.example.problem, 'worked-problem'),\n",
+            "          p(item.reviewDeclared ? (item.questionIds.some(function (qid) { return !api.question(id, qid); }) ? '这组深讲涉及相关原题的答案依据。展开后记录答案接触；跨课反例可能只涉及部分答案，不代表目标课已完成或掌握。' : '这组深讲已讲到本课原题的答案依据。展开后，相关原题按已讲复述或巩固练习记录。') : item.questionIds.length ? '这则示范也用作本课原题。展开完整解析后，相关题会记为已接触。' : '这则原例题有修订记录，展开后可一起核对完整解析与旧版本。', 'hint'),\n"
+          ]
+        },
+        {
+          "after_start": 117,
+          "after_end": 118,
+          "before": [
+            "            item.questionIds.map(function (qid) { var q = api.question(id, qid); return q.answer !== item.example.answer || q.answer_revision && !item.example.answer_revision ? h('section.science-revision', [h('h4', { text: '这道原题的当前参考' }), answerContent(q, c.responses[qid])]) : null; })], function () { var saved = api.context(id).teaching.example || 0; return current() && Math.min(Math.max(0, saved), Math.max(0, examples.length - 1)) === index && JSON.stringify(api.examples(id)[index]) === exampleSignature && (!guideExampleSignature || JSON.stringify((global.SCIENCE_GUIDES.guides || {})[id]) === guideExampleSignature); }, function () { return api.exposeExample(id, item.key, round); })]);\n"
+          ],
+          "after": [
+            "            item.questionIds.map(function (qid) { var q = api.question(id, qid); return q && (q.answer !== item.example.answer || q.answer_revision && !item.example.answer_revision) ? h('section.science-revision', [h('h4', { text: '这道原题的当前参考' }), answerContent(q, c.responses[qid])]) : null; })], function () { var saved = api.context(id).teaching.example || 0; return current() && Math.min(Math.max(0, saved), Math.max(0, examples.length - 1)) === index && JSON.stringify(api.examples(id)[index]) === exampleSignature && (!guideExampleSignature || JSON.stringify((global.SCIENCE_GUIDES.guides || {})[id]) === guideExampleSignature); }, function () { return api.exposeExample(id, item.key, round); })]);\n"
+          ]
+        },
+        {
+          "after_start": 121,
+          "after_end": 122,
+          "before": [
+            "      return h('option', { value: String(i), selected: i === index, text: (e.kind === 'guide' ? '分步深讲' : '原课程例题') + ' ' + (i + 1) + ' · ' + e.example.title });\n"
+          ],
+          "after": [
+            "      return h('option', { value: String(i), selected: i === index, text: (e.kind === 'guide' ? '分步深讲' : '原课程例题') + ' ' + (i + 1) + (e.kind === 'guide' ? ' · 原题分步讲解' : ' · ' + e.example.title) });\n"
+          ]
+        },
+        {
+          "after_start": 123,
+          "after_end": 124,
+          "before": [
+            "    var declaredReview = !!(g && g.review_question_ids && g.review_question_ids.length), support = g ? h('div.science-deep-support', [\n"
+          ],
+          "after": [
+            "    var declaredReview = api.guideNeedsReference(id), support = g ? h('div.science-deep-support', [\n"
+          ]
+        },
+        {
+          "after_start": 205,
+          "after_end": 206,
+          "before": [
+            "      detail('历史轮次与内容来源', [c.history.length ? c.history.map(function (r) { return detail('第' + r.round + '轮 · ' + (r.completedAt || '').slice(0, 10), [\n"
+          ],
+          "after": [
+            "      detail('历史轮次与内容来源', [crossReferenceNotes(c), c.history.length ? c.history.map(function (r) { return detail('第' + r.round + '轮 · ' + (r.completedAt || '').slice(0, 10), [\n"
+          ]
+        },
+        {
+          "after_start": 209,
+          "after_end": 210,
+          "before": [],
+          "after": [
+            "        crossReferenceNotes(r),\n"
+          ]
+        }
+      ]
+    },
+    "js/ui/teaching-diagrams.js": {
+      "before_sha256": "af3124bb9d2a67a52cce9c2613076347486b5c59969557e4dff9a23e68601d50",
+      "after_sha256": "beb91a15013cb94dca081aa0f8c453dc656103c0581ab8ab1f7f0b8da473532a",
+      "hunks": [
+        {
+          "after_start": 585,
+          "after_end": 603,
+          "before": [
+            "  global.TeachingDiagrams={render:function(v){if(!v)return null;if(v.kind==='ester-hydrolysis-structure')return esterHydrolysisStructure(v);if(v.kind==='sequence-discrete-representations')return sequenceDiscreteRepresentations(v);if(v.kind==='spring-force-length')return springForceLength(v);if(v.kind==='weighted-geometric-cancellation')return weightedGeometricCancellation(v);if(v.kind==='finite-geometric-cancellation')return finiteGeometricCancellation(v);if(v.kind==='solution-preparation-ledger')return solutionPreparationLedger(v);if(v.kind==='biology-experimental-units')return biologyExperimentalUnits(v);if(v.kind==='sensor-divider-control')return sensorDividerControl(v);if(v.kind==='relative-future-timeline')return relativeFutureTimeline(v);if(v.kind==='bisection-workflow')return bisectionWorkflow(v);if(v.kind==='set-venn-regions')return setVennRegions(v);if(v.kind==='nucleic-chemical-connections')return nucleicChemicalConnections(v);if(v.kind==='conic-line-intersections')return conicIntersections(v);if(v.kind==='linkage-phase-products')return linkagePhaseProducts(v);return null;}};\n"
+          ],
+          "after": [
+            "  // Begin fixed reviewed organic-structure SVG registry; never render caller URLs or markup.\n",
+            "  function organicStructureEvidence(v){\n",
+            "    var registry={\n",
+            "      'CHEM-ORGC-0001':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0001.svg',height:1066,alt:'有机结构表达与官能团：乙醇和二甲醚逐原子补氢、键线式与羧基连接；完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0003':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0003.svg',height:1037,alt:'不饱和度：氢当量参照、两种同式结构与含氯分子的逐原子核对；完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0004':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0004.svg',height:1009,alt:'构造异构：醇与醚分类、三种连接及反向编号去重；完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0005':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0005.svg',height:1120,alt:'等效氢与取代计数：正丁烷反转、新戊烷固定第一处氯后的两类氢和两种二氯连接；完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0029':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0029.svg',height:990,alt:'质谱、红外与核磁证据职责：乙醇与二甲醚的简化氢环境和基峰、分子离子峰区别；不是实测谱，完整文字说明见正文。'},\n",
+            "      'CHEM-ORGC-0030':{asset:'assets/diagrams/organic-structure-evidence-CHEM-ORGC-0030.svg',height:1235,alt:'燃烧守恒：碳氢氧计算、外加氧气的原子账、产物回代与同式不同连接反例；完整文字说明见正文。'}\n",
+            "    };\n",
+            "    if(v.source!=='fixed-collaborator-organic-structure-evidence' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;\n",
+            "    var item=registry[v.knowledge_id];\n",
+            "    if(v.asset!==item.asset)return null;\n",
+            "    var img=h('img',{src:item.asset,alt:item.alt,width:400,height:item.height,style:{width:'400px',minWidth:'400px',maxWidth:'none',height:'auto',display:'block'}});\n",
+            "    return h('div.organic-structure-evidence',[h('p.hint',{text:'结构图保持400像素宽；窄屏可在图内左右滑动。图片无法加载时，完整条件、原子账、计算与证据边界仍可从正文阅读。'}),h('div',{role:'region',tabindex:0,'aria-label':'有机结构与证据链图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);\n",
+            "  }\n",
+            "  // End fixed reviewed organic-structure SVG registry.\n",
+            "  global.TeachingDiagrams={render:function(v){if(!v)return null;if(v.kind==='organic-structure-evidence')return organicStructureEvidence(v);if(v.kind==='ester-hydrolysis-structure')return esterHydrolysisStructure(v);if(v.kind==='sequence-discrete-representations')return sequenceDiscreteRepresentations(v);if(v.kind==='spring-force-length')return springForceLength(v);if(v.kind==='weighted-geometric-cancellation')return weightedGeometricCancellation(v);if(v.kind==='finite-geometric-cancellation')return finiteGeometricCancellation(v);if(v.kind==='solution-preparation-ledger')return solutionPreparationLedger(v);if(v.kind==='biology-experimental-units')return biologyExperimentalUnits(v);if(v.kind==='sensor-divider-control')return sensorDividerControl(v);if(v.kind==='relative-future-timeline')return relativeFutureTimeline(v);if(v.kind==='bisection-workflow')return bisectionWorkflow(v);if(v.kind==='set-venn-regions')return setVennRegions(v);if(v.kind==='nucleic-chemical-connections')return nucleicChemicalConnections(v);if(v.kind==='conic-line-intersections')return conicIntersections(v);if(v.kind==='linkage-phase-products')return linkagePhaseProducts(v);return null;}};\n"
+          ]
+        }
+      ]
+    }
+  }
+}

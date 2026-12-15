@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" role="img" aria-label="有限集合 A₁→A₂→A₃ 子集翻倍决策树示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .sub-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 11px; fill: #52605b; text-anchor: middle; }
+      .node { fill: #ffffff; stroke: #9bb8ae; stroke-width: 1.4; }
+      .node-root { fill: #f3f7f5; stroke: #245f52; stroke-width: 1.6; }
+      .node-ext { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.7; }
+      .node-txt { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: 600; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .node-ext-txt { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .edge-no { fill: none; stroke: #8aa39a; stroke-width: 1.4; stroke-dasharray: 4 3; }
+      .edge-yes { fill: none; stroke: #245f52; stroke-width: 1.7; }
+      .edge-lbl-no { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 10.5px; fill: #63716a; text-anchor: middle; }
+      .edge-lbl-yes { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 10.5px; font-weight: 600; fill: #245f52; text-anchor: middle; }
+      .ext-tag { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #936119; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 11.5px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="356" rx="10"/>
+
+  <!-- 列标题带 -->
+  <rect class="hdr-pill" x="26" y="14" width="96" height="28" rx="14"/>
+  <text class="hdr-txt" x="74" y="32">空大括号起步</text>
+
+  <rect class="hdr-pill" x="172" y="14" width="120" height="28" rx="14"/>
+  <text class="hdr-txt" x="232" y="32">考察 1 → 2¹ = 2 个</text>
+
+  <rect class="hdr-pill" x="342" y="14" width="128" height="28" rx="14"/>
+  <text class="hdr-txt" x="406" y="32">考察 2 → 2² = 4 个</text>
+
+  <rect class="hdr-pill" x="520" y="14" width="132" height="28" rx="14"/>
+  <text class="hdr-txt" x="586" y="32">考察 3 → 2³ = 8 个</text>
+
+  <!-- 第 1 层连线：起点(106,180) → Col1(198,116 / 244) -->
+  <path class="edge-no"  d="M 106 180 C 148 180, 156 116, 198 116"/>
+  <path class="edge-yes" d="M 106 180 C 148 180, 156 244, 198 244"/>
+  <text class="edge-lbl-no"  x="148" y="136">不放 1</text>
+  <text class="edge-lbl-yes" x="148" y="232">放进 1</text>
+
+  <!-- 第 2 层连线：Col1(266,116 / 244) → Col2(368, 84 / 148 / 212 / 276) -->
+  <path class="edge-no"  d="M 266 116 C 314 116, 322 84,  368 84"/>
+  <path class="edge-yes" d="M 266 116 C 314 116, 322 148, 368 148"/>
+  <path class="edge-no"  d="M 266 244 C 314 244, 322 212, 368 212"/>
+  <path class="edge-yes" d="M 266 244 C 314 244, 322 276, 368 276"/>
+  <text class="edge-lbl-no"  x="318" y="92">不放 2</text>
+  <text class="edge-lbl-yes" x="318" y="147">放进 2</text>
+  <text class="edge-lbl-no"  x="318" y="218">不放 2</text>
+  <text class="edge-lbl-yes" x="318" y="274">放进 2</text>
+
+  <!-- 第 3 层连线：Col2(446, 84/148/212/276) → Col3(540, 68..292) -->
+  <path class="edge-no"  d="M 446 84  C 492 84,  498 68,  540 68"/>
+  <path class="edge-yes" d="M 446 84  C 492 84,  498 100, 540 100"/>
+  <path class="edge-no"  d="M 446 148 C 492 148, 498 132, 540 132"/>
+  <path class="edge-yes" d="M 446 148 C 492 148, 498 164, 540 164"/>
+  <path class="edge-no"  d="M 446 212 C 492 212, 498 196, 540 196"/>
+  <path class="edge-yes" d="M 446 212 C 492 212, 498 228, 540 228"/>
+  <path class="edge-no"  d="M 446 276 C 492 276, 498 260, 540 260"/>
+  <path class="edge-yes" d="M 446 276 C 492 276, 498 292, 540 292"/>
+  <text class="edge-lbl-no"  x="494" y="64">不放 3</text>
+  <text class="edge-lbl-yes" x="494" y="109">放进 3</text>
+
+  <!-- Col 0 起点 -->
+  <rect class="node-root" x="42" y="165" width="64" height="30" rx="8"/>
+  <text class="node-txt" x="74" y="180">{ }</text>
+
+  <!-- Col 1 (n=1) -->
+  <rect class="node" x="198" y="102" width="68" height="28" rx="8"/>
+  <text class="node-txt" x="232" y="116">∅</text>
+  <rect class="node" x="198" y="230" width="68" height="28" rx="8"/>
+  <text class="node-txt" x="232" y="244">{1}</text>
+
+  <!-- Col 2 (n=2) -->
+  <rect class="node" x="368" y="71" width="78" height="26" rx="7"/>
+  <text class="node-txt" x="407" y="84">∅</text>
+  <rect class="node" x="368" y="135" width="78" height="26" rx="7"/>
+  <text class="node-txt" x="407" y="148">{2}</text>
+  <rect class="node" x="368" y="199" width="78" height="26" rx="7"/>
+  <text class="node-txt" x="407" y="212">{1}</text>
+  <rect class="node" x="368" y="263" width="78" height="26" rx="7"/>
+  <text class="node-txt" x="407" y="276">{1, 2}</text>
+
+  <!-- Col 3 (n=3) -->
+  <rect class="node-ext" x="540" y="56" width="92" height="24" rx="7"/>
+  <text class="node-ext-txt" x="586" y="68">∅</text>
+  <text class="ext-tag" x="642" y="68">← 全不选（空集）</text>
+
+  <rect class="node" x="540" y="88" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="100">{3}</text>
+
+  <rect class="node" x="540" y="120" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="132">{2}</text>
+
+  <rect class="node" x="540" y="152" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="164">{2, 3}</text>
+
+  <rect class="node" x="540" y="184" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="196">{1}</text>
+
+  <rect class="node" x="540" y="216" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="228">{1, 3}</text>
+
+  <rect class="node" x="540" y="248" width="92" height="24" rx="7"/>
+  <text class="node-txt" x="586" y="260">{1, 2}</text>
+
+  <rect class="node-ext" x="540" y="280" width="92" height="24" rx="7"/>
+  <text class="node-ext-txt" x="586" y="292">{1, 2, 3}</text>
+  <text class="ext-tag" x="642" y="292">← 全选入（自身）</text>
+
+  <!-- 底部图例与规律带 -->
+  <rect class="foot-bar" x="26" y="316" width="708" height="28" rx="8"/>
+  <line class="edge-no" x1="42" y1="330" x2="66" y2="330"/>
+  <text class="foot-txt" x="72" y="330">不放新元素</text>
+  <line class="edge-yes" x1="150" y1="330" x2="174" y2="330"/>
+  <text class="foot-txt" x="180" y="330">放进新元素</text>
+  <rect class="node-ext" x="258" y="323" width="14" height="14" rx="3"/>
+  <text class="foot-txt" x="278" y="330">极端分支</text>
+  <text class="foot-txt" x="364" y="330">规律：每多 1 个元素，子集数<tspan class="foot-em">翻倍（×2）</tspan>，n 个元素共 <tspan class="foot-em">2ⁿ</tspan> 个</text>
+</svg>

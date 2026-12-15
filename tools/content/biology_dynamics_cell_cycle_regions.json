@@ -1,0 +1,791 @@
+{
+  "knowledge_ids": [
+    "BIO-CELL-0027",
+    "BIO-CELL-0029",
+    "BIO-CELL-0030",
+    "BIO-CELL-0031",
+    "BIO-CELL-0032"
+  ],
+  "lessons": {
+    "BIO-CELL-0027": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0025-APPLY",
+            "BIO-CELL-0026-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：固定减弱；本题核心机制或边界已讲解。；/pitfalls/1：CO2降低时C5上升不直接证明光反应增强。；易错/回顾含本题关键结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：固定增强可使C3增加；本题核心机制或边界已讲解。；/pitfalls/2：C3增加不唯一指向CO2提高，短时方向不无限外推。；易错/回顾含本题关键结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：ATP/NADPH供应下降；ATP/还原联系为碳同化供能链提供局部，不给质子梯度全链。；/concepts/4/body：还原受抑；ATP/还原联系为碳同化供能链提供局部，不给质子梯度全链。"
+            },
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：受体再生受限；受体再生受限或耗竭提供循环难维持的关键局部。；/concepts/5/body：受体或底物耗竭；受体再生受限或耗竭提供循环难维持的关键局部。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：C3积累；形成与还原消耗失衡提供三碳物积累的局部机制。；/concepts/4/body：还原受抑；形成与还原消耗失衡提供三碳物积累的局部机制。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：ATP/NADPH供应下降；ATP不足影响还原合成过程的局部。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：不是只靠看一个含量；区分物质库量和通量是本题的关键局部，不提供50/10计算。；/concepts/4/body：一个库量上升不是；区分物质库量和通量是本题的关键局部，不提供50/10计算。；/pitfalls/0：含量不是某一反应速率；区分物质库量和通量是本题的关键局部，不提供50/10计算。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。固定减弱可使C5消耗减少而升高、C3形成减少而降低，不需要光反应增强；判断光反应需直接证据。；原题及完整逐步答案已展示。；e1-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：形成环节变化可改变C3含量的局部，未唯一判CO2增加。；e1-conclusion/exposures：形成环节变化可改变C3含量的局部，未唯一判CO2增加。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0025-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能。C3增加既可来自固定增强，也可来自还原消耗受抑等，需结合能量、CO2、光照、C5和时间证据区分。；原题及完整逐步答案已展示。；e2-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：遮光C3升的消耗减弱候选。；e2-conclusion/exposures：context局部：遮光C3升的消耗减弱候选。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：还原消耗受抑；ATP/还原联系为碳同化供能链提供局部，不给质子梯度全链。；/examples/1/steps/2：还原受抑；ATP/还原联系为碳同化供能链提供局部，不给质子梯度全链。；e2-analysis/exposures：ATP/还原联系为碳同化供能链提供局部，不给质子梯度全链。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：还原消耗受抑；形成与还原消耗失衡提供三碳物积累的局部机制。；/examples/1/steps/2：还原受抑；形成与还原消耗失衡提供三碳物积累的局部机制。；e2-analysis/exposures：形成与还原消耗失衡提供三碳物积累的局部机制。；e2-conclusion/exposures：形成与还原消耗失衡提供三碳物积累的局部机制。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "e2-conclusion/exposures：区分物质库量和通量是本题的关键局部，不提供50/10计算。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01",
+            "Q-BIO-CELL-0026-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "core-answer",
+              "detail": "保留源例已给出本题反例/阶段范围：遮光抑制还原也使三碳物积累，或4C可处于G2及部分M期。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "旧源例减少还原通量导致三碳物短时积累，提供本题局部物质流依据。"
+            }
+          ]
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0027-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0029": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0029-APPLY",
+            "Q-BIO-CELL-0029-T01",
+            "BIO-CELL-0028-APPLY",
+            "Q-BIO-CELL-0028-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0029-APPLY",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不能排除共同限制；本题核心机制或边界已讲解。；/pitfalls/2：加CO2有效不证明CO2是唯一限制。；易错/回顾含本题关键结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0029-T01",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：补偿点升高；本题核心机制或边界已讲解。；/pitfalls/1：暗呼吸不能无条件代替光下呼吸。；易错/回顾含本题关键结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0028-APPLY",
+              "knowledge_id": "BIO-CELL-0028",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：N=P−R；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。；/concepts/2/body：暗呼吸近似用于相应光下呼吸；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。；/concepts/3/body：P=R；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。；/recap/0：P−R；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0028-T01",
+              "knowledge_id": "BIO-CELL-0028",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：N=P−R；净值已扣相应呼吸的局部方法，不给全天计量。；/recap/0：P−R；净值已扣相应呼吸的局部方法，不给全天计量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0029-APPLY",
+            "Q-BIO-CELL-0029-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0029-APPLY",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：支持当时碳供应相关限制，但不证明CO2是唯一限制；其他因素可共同影响，之后也可能出现新的平台。；原题及完整逐步答案已展示。；e1-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0029-T01",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0029-T01",
+            "BIO-CELL-0028-APPLY",
+            "BIO-CELL-0029-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0029-T01",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：采用题给光暗呼吸变化近似时，光下R升高而P曲线不变，补偿点升高；不采用该近似则缺光下呼吸信息，不能确定。；原题及完整逐步答案已展示。；e2-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0029-APPLY",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：补偿点需要比较P/R交点，未直接比较两叶片斜率。；e2-conclusion/exposures：context局部：补偿点需要比较P/R交点，未直接比较两叶片斜率。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0028-APPLY",
+              "knowledge_id": "BIO-CELL-0028",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：光暗呼吸变化近似；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。；/examples/1/checks/1：P=R；context局部：总/净光合与呼吸关系及光暗近似条件；不提供日夜数值。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0029-APPLY",
+            "Q-BIO-CELL-0029-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0029-APPLY",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0029-T01",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0029-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0029-APPLY",
+              "knowledge_id": "BIO-CELL-0029",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0030": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0030-APPLY",
+            "Q-BIO-CELL-0030-T01",
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01",
+            "BIO-CELL-0014-APPLY",
+            "Q-BIO-CELL-0012-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不需要假定核糖体；本题核心机制或边界已讲解。；/pitfalls/0：碳标记终点不能证明核糖体直接产生CO2。；易错/回顾含本题关键结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：乳酸等不直接产气；本题核心机制或边界已讲解。；/pitfalls/2：净体积零不能排除呼吸，也不能排除不产气代谢。；易错/回顾含本题关键结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：乳酸等不直接产气；气体相等不能排除乳酸途径的关键解答。；/pitfalls/2：不能排除不产气代谢；气体差不显示乳酸等支路，提供不能排除/无法唯一求总底物的局部边界。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：乳酸等不直接产气；不显气体支路使总底物难唯一确定的局部边界。；/pitfalls/2：不能排除不产气代谢；气体差不显示乳酸等支路，提供不能排除/无法唯一求总底物的局部边界。"
+            },
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：核糖体主要承担多肽合成；蛋白质合成实际场所提供关键局部，未解核仁机制。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：核糖体主要承担多肽合成；核糖体负责多肽合成的局部，不解加工分泌路线。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0030-APPLY",
+            "BIO-CELL-0014-APPLY",
+            "Q-BIO-CELL-0012-T01",
+            "Q-BIO-CELL-0030-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。标记碳可经氨基酸分解和呼吸中间过程进入CO2，终点示踪不能唯一定位核糖体或直接反应，需时间序列与中间物证据。；原题及完整逐步答案已展示。；e1-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：核糖体合成多肽；蛋白质合成实际场所提供关键局部，未解核仁机制。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：核糖体合成多肽；核糖体负责多肽合成的局部，不解加工分泌路线。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0030-T01",
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01",
+            "BIO-CELL-0030-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：在平行可比、物理条件已校正的假设下，耗氧5、放CO2也5单位；仍不能排除乳酸等不直接产气的途径。；原题及完整逐步答案已展示。；e2-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：context局部：同类有/无吸收装置，分析与结论进一步给收支算法。；e2-analysis/exposures：context局部：同类有/无吸收装置，分析与结论进一步给收支算法。；e2-conclusion/exposures：context局部：同类有/无吸收装置，分析与结论进一步给收支算法。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：乳酸等不直接产气；气体相等不能排除乳酸途径的关键解答。；/examples/1/steps/3：乳酸等不产气；气体相等不能排除乳酸途径的关键解答。；e2-conclusion/exposures：气体相等不能排除乳酸途径的关键解答。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：乳酸等不直接产气；不显气体支路使总底物难唯一确定的局部边界。；/examples/1/steps/3：乳酸等不产气；不显气体支路使总底物难唯一确定的局部边界。；e2-conclusion/exposures：不显气体支路使总底物难唯一确定的局部边界。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0030-APPLY",
+            "Q-BIO-CELL-0030-T01",
+            "Q-BIO-CELL-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "旧源例先区分净气体变化与耗氧放碳，局部提供气体账本方法，未解葡萄糖量。"
+            }
+          ]
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0030-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0031": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0031-APPLY",
+            "Q-BIO-CELL-0031-T01",
+            "BIO-CELL-0032-APPLY",
+            "Q-BIO-CELL-0032-T01",
+            "BIO-GENE-0002-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0031-APPLY",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：G2或M进程受阻；本题核心机制或边界已讲解。；/pitfalls/2：积累位置、细胞比例和复制速率不能互相替代。；易错/回顾含本题关键结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0031-T01",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：4C可包含G2；本题核心机制或边界已讲解。；/pitfalls/1：4C不是中期专属，也不能简单等同四倍体。；易错/回顾含本题关键结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：着丝粒尚未分离时染色体条数不因此加倍；context局部：复制与条数区分为中后期计数提供基础，不给全部数值。；/pitfalls/0：S期复制DNA但染色体条数不直接加倍；context局部：复制与条数区分为中后期计数提供基础，不给全部数值。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0032-T01",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：着丝粒尚未分离时染色体条数不因此加倍；复制与染色体计数分开的关键局部，不给每极10。；/pitfalls/0：S期复制DNA但染色体条数不直接加倍；复制与染色体计数分开的关键局部，不给每极10。"
+            },
+            {
+              "question_id": "BIO-GENE-0002-APPLY",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：G1核DNA为2C；2C可属于G1的反例，足以否定唯一减二，但未详述减数过程。；/concepts/2/body：2C峰可对应G1；2C可属于G1的反例，足以否定唯一减二，但未详述减数过程。；/recap/0：G1 2C；2C可属于G1的反例，足以否定唯一减二，但未详述减数过程。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0031-APPLY",
+            "Q-BIO-CELL-0031-T01",
+            "BIO-GENE-0002-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0031-APPLY",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。4C比例升高可来自G2/M进程受阻等，也受群体和测量因素影响；复制受抑需S期动态和标记等证据。；原题及完整逐步答案已展示。；e1-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0031-T01",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：同课DNA量与形态分期的关键局部；不等同某一唯一阶段。；e1-conclusion/exposures：同课DNA量与形态分期的关键局部；不等同某一唯一阶段。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0002-APPLY",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：2C可属于G1的反例，足以否定唯一减二，但未详述减数过程。；e1-conclusion/exposures：2C可属于G1的反例，足以否定唯一减二，但未详述减数过程。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0031-T01",
+            "BIO-CELL-0031-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0031-T01",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不一定，G2与有丝分裂前期、中期等均可为4C；需结合核膜和染色体形态位置进一步判定。；原题及完整逐步答案已展示。；e2-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0031-APPLY",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：同课DNA量与形态分期的关键局部；不等同某一唯一阶段。；e2-conclusion/exposures：同课DNA量与形态分期的关键局部；不等同某一唯一阶段。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0031-APPLY",
+            "Q-BIO-CELL-0031-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0031-APPLY",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0031-T01",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "core-answer",
+              "detail": "保留源例已给出本题反例/阶段范围：遮光抑制还原也使三碳物积累，或4C可处于G2及部分M期。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0031-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0031-APPLY",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0032": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0032-APPLY",
+            "Q-BIO-CELL-0032-T01",
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01",
+            "BIO-GENE-0002-APPLY",
+            "Q-BIO-GENE-0002-T01",
+            "Q-BIO-CELL-0031-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：两类都可能看到两组；本题核心机制或边界已讲解。；/pitfalls/0：两极各一组不唯一指向减数第一次分裂。；易错/回顾含本题关键结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0032-T01",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：每极获得10条；本题核心机制或边界已讲解。；/recap/1：G1十条→中期十条/二十DNA→后期每极十条、全细胞二十DNA。；易错/回顾含本题关键结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：减数第一次分裂通常分离同源染色体；同源而非姐妹分离是减一判别的关键局部。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：姐妹尚共同移动；减一同源分离、姐妹仍共同移动的局部，未给四分体数。"
+            },
+            {
+              "question_id": "BIO-GENE-0002-APPLY",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：G1有6条染色体和6个核DNA；context局部：染色体和DNA计量不同，未给减二具体数。；/concepts/5/body：C是一套未复制DNA量；context局部：染色体和DNA计量不同，未给减二具体数。；/pitfalls/1：DNA不因此再加倍；context局部：染色体和DNA计量不同，未给减二具体数。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0002-T01",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：两条姐妹染色单体和两个DNA分子；每条复制染色体与两DNA/单体的对应局部，未给减二4/8/8。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0031-T01",
+              "knowledge_id": "BIO-CELL-0031",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：前期凝缩；DNA量之外用形态排列分期的关键局部。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0032-APPLY",
+            "BIO-GENE-0001-APPLY",
+            "Q-BIO-GENE-0001-T01",
+            "Q-BIO-CELL-0032-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。有丝后期也有两组移向两极，需分清姐妹染色单体分离还是同源染色体分离，并结合配对与着丝粒证据。；原题及完整逐步答案已展示。；e1-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0032-T01",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：子染色体与DNA对应的局部计数机制，未给每极10。；e1-conclusion/exposures：子染色体与DNA对应的局部计数机制，未给每极10。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0001-APPLY",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：减一通常是同源染色体分开；同源而非姐妹分离是减一判别的关键局部。；e1-analysis/exposures：同源而非姐妹分离是减一判别的关键局部。；e1-conclusion/exposures：同源而非姐妹分离是减一判别的关键局部。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0001-T01",
+              "knowledge_id": "BIO-GENE-0001",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：姐妹染色单体仍共同移动；减一同源分离、姐妹仍共同移动的局部，未给四分体数。；e1-analysis/exposures：减一同源分离、姐妹仍共同移动的局部，未给四分体数。；e1-conclusion/exposures：减一同源分离、姐妹仍共同移动的局部，未给四分体数。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0032-T01",
+            "BIO-GENE-0002-APPLY",
+            "BIO-CELL-0032-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0032-T01",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：后期每极10条子染色体；整个细胞20个核DNA分子和20条子染色体。胞质分裂完成后每个子细胞为10条、10个核DNA分子。；原题及完整逐步答案已展示。；e2-question/exposures：原题摘要及图示；完整题目仍以正文为准。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：全细胞/每极和DNA口径的同类计数，数值不同。；e2-conclusion/exposures：context局部：全细胞/每极和DNA口径的同类计数，数值不同。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0002-APPLY",
+              "knowledge_id": "BIO-GENE-0002",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：DNA仍20个，没有新增复制；context局部：姐妹分离改变染色体计数但不新增DNA，为减二中后期同类计数提供机制，未直接给原题数值。；e2-analysis/exposures：context局部：姐妹分离改变染色体计数但不新增DNA，为减二中后期同类计数提供机制，未直接给原题数值。；e2-conclusion/exposures：context局部：姐妹分离改变染色体计数但不新增DNA，为减二中后期同类计数提供机制，未直接给原题数值。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0032-APPLY",
+            "Q-BIO-CELL-0032-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0032-T01",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0032-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0032-APPLY",
+              "knowledge_id": "BIO-CELL-0032",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

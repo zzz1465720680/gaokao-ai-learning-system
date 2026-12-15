@@ -1,0 +1,103 @@
+<!doctype html><meta charset="utf-8"><title>隔离浏览器存储验收</title>
+<h1>隔离浏览器存储验收</h1><p>仅使用随机测试命名空间，不访问正式学习记录。</p>
+<button id="run">运行存储验收</button><pre id="result">尚未运行</pre>
+<script>window.GK_STORAGE_NAMESPACE='gkEn-isolated-test-'+crypto.randomUUID();</script>
+<script src="../../js/data/course.js?v=20260916-4"></script><script src="../../js/data/dailyPlans.js?v=20260916-4"></script>
+<script src="../../js/data/knowledgeBase.js?v=20260916-4"></script><script src="../../js/data/questionBank.js?v=20260916-4"></script>
+<script src="../../js/core/storage_db.js?v=20260916-4"></script><script src="../../js/core/store.js?v=20260916-4"></script>
+<script src="../../js/core/engine.js?v=20260916-4"></script><script src="../../js/core/question_engine.js?v=20260916-4"></script>
+<script src="../../js/data/wordList.js?v=20260916-4"></script>
+<script src="../../js/data/taskContracts.js?v=20260916-4"></script><script src="../../js/data/learningMaterials.js?v=20260916-4"></script>
+<script src="../../js/core/curriculum_runtime.js?v=20260916-4"></script><script src="../../js/core/lesson.js?v=20260916-4"></script>
+<script>
+document.getElementById('run').onclick=async function(){
+ this.disabled=true;var results=[];
+ function check(name,value){results.push({name,passed:!!value});document.getElementById('result').textContent=JSON.stringify(results,null,2);if(!value)throw Error(name);}
+ function read(key){return new Promise((resolve,reject)=>{var req=indexedDB.open(GK_STORAGE_NAMESPACE+'.records.v2',1);req.onsuccess=()=>{var db=req.result,r=db.transaction('state','readonly').objectStore('state').get(key);r.onsuccess=()=>{resolve(r.result);db.close();};r.onerror=()=>reject(r.error);};req.onerror=()=>reject(req.error);});}
+ try{
+  var legacy=Store.defaultState();legacy.settings.studentName='isolated fixture';legacy.kbMastery.X={score:77};legacy.lessons['old']={tasks:[],lesson_version:'old'};
+  var raw=JSON.stringify(legacy);localStorage.setItem(Store.KEY,raw);
+  await Store.initialize();
+  check('AT23 migration backup equals exact legacy snapshot',await read('legacy-backup')===raw);
+  check('AT23 legacy value not deleted',localStorage.getItem(Store.KEY)===raw);
+  check('AT23 verified pointer and old records preserved',localStorage.getItem(GK_STORAGE_NAMESPACE+'.storage.v2')==='verified' && Store.get().kbMastery.X.score===77 && !!Store.get().lessons.old);
+  Store.get().settings.studentName='saved to IndexedDB';await Store.flush();
+  check('IndexedDB real write commits',JSON.parse(await read('current')).settings.studentName==='saved to IndexedDB');
+  var previous=await read('current'),native=IDBDatabase.prototype.transaction;
+  IDBDatabase.prototype.transaction=function(){var tx=native.apply(this,arguments);if(arguments[1]==='readwrite')queueMicrotask(()=>tx.abort());return tx;};
+  Store.get().settings.studentName='pending after abort';var failed=await Store.flush();
+  IDBDatabase.prototype.transaction=native;
+  check('AT05 aborted transaction reports pending failure',failed.ok===false && Store.saveStatus().pending);
+  check('AT05 aborted write retains previous durable data',await read('current')===previous);
+  check('AT05 pending state exportable',Store.recoveryJSON().includes('pending after abort'));
+  await Store.flush();check('Retry commits whole state',JSON.parse(await read('current')).settings.studentName==='pending after abort');
+  // Import boundary checks run against real IDB in this page's random namespace.
+  async function rejectsWithoutWrites(name,fixtures){
+   var before=JSON.stringify(Store.get()),durable=await read('current'),status=JSON.stringify(Store.saveStatus()),rejected=true;
+   fixtures.forEach(function(fixture){['replace','merge'].forEach(function(mode){
+    var text=JSON.stringify(fixture),previewRejected=false,importRejected=false;
+    try{Store.previewImport(text,mode);}catch(e){previewRejected=/备份字段|更新版本/.test(e.message);}
+    try{Store.importJSON(text,mode,'keep-local');}catch(e){importRejected=/备份字段|更新版本/.test(e.message);}
+    rejected=rejected&&previewRejected&&importRejected;
+   });});
+   check(name,rejected);
+   check(name+' leaves memory, durable state and save status unchanged',JSON.stringify(Store.get())===before && await read('current')===durable && JSON.stringify(Store.saveStatus())===status);
+  }
+  await rejectsWithoutWrites('Replace and merge reject malformed collection types',[
+   {settings:{},wrongQuestions:{}}, {settings:{},wrongQuestions:[null]}, {settings:{},tests:['broken']},
+   {settings:{},kbMastery:{X:null}}, {settings:{},lessons:{9:[]}}, {settings:{},masteryEvidence:{X:[null]}},
+   {settings:{},tests:'broken'}, {settings:[],lessons:{}},
+   {settings:{},lessons:[]}, {settings:{},contentLearning:{contexts:'broken'}},
+   {settings:{},paperLibrary:{attempts:[]}}, {settings:{},studyFlow:{days:[]}},
+   {settings:{},studyFlow:{preferences:{subjects:{}}}}, {settings:{},subjectLearning:{physics:{contexts:[]}}}
+  ]);
+  var invalidSchemas=[0,-1,1.5,'3',null,Store.SCHEMA+1],schemaFixtures=[];
+  invalidSchemas.forEach(function(version){schemaFixtures.push({settings:{},schema:version},{_schema:version,payload:{settings:{}}});});
+  await rejectsWithoutWrites('Envelope and payload schema versions must be supported integers',schemaFixtures);
+  var oldBackups=[undefined,1,2],legacyCompatible=true;
+  oldBackups.forEach(function(version){
+   var fixture={settings:{studentName:'legacy import'},wrongQuestions:null,lessons:{kept:{tasks:[]}},futureExtension:{opaque:['unchanged']}};
+   if(version!==undefined)fixture.schema=version;
+   var migrated=Store.previewImport(JSON.stringify(fixture),'replace').next;
+   legacyCompatible=legacyCompatible&&migrated.schema===Store.SCHEMA&&Array.isArray(migrated.wrongQuestions)&&!!migrated.lessons.kept&&migrated.futureExtension.opaque[0]==='unchanged';
+   if(version===1||version===2)legacyCompatible=legacyCompatible&&migrated.speechOutput.version===1;
+  });
+  check('Unversioned and schema 1/2 backups keep existing migration compatibility',legacyCompatible);
+  var nullable={settings:{},contentLearning:{contexts:null,audio:null},studyFlow:{preferences:null}},nullableCompatible=true;
+  ['replace','merge'].forEach(function(mode){var candidate=Store.previewImport(JSON.stringify(nullable),mode).next;nullableCompatible=nullableCompatible&&Array.isArray(candidate.studyFlow.preferences.subjects)&&(mode==='merge'||candidate.contentLearning.contexts===null&&candidate.contentLearning.audio===null);});
+  check('Known legacy null namespaces retain lazy initialization compatibility',nullableCompatible);
+  var idless=Store.previewImport(JSON.stringify({schema:1,settings:{},wrongQuestions:[{module:'A',note:'legacy record without new identifiers'}],kbMastery:{X:{score:77,legacyExtension:'kept'}}}),'replace').next;
+  check('Historical records need no newly invented IDs or fields',idless.wrongQuestions[0].note==='legacy record without new identifiers' && idless.kbMastery.X.score===77 && idless.kbMastery.X.legacyExtension==='kept');
+  Store.get().futureExtension={opaque:['root extension']};
+  Store.get().contentLearning.futureExtension={opaque:'nested extension'};
+  Store.get().subjectLearning.futureMetadata=['unknown subject metadata'];
+  await Store.flush();
+  var validBackup=Store.exportJSON(),roundTrip=Store.previewImport(validBackup,'replace');
+  check('Valid checksummed export previews without changing records',roundTrip.next.kbMastery.X.score===77 && !!roundTrip.next.lessons.old);
+  Store.importJSON(validBackup,'replace');await Store.flush();
+  var restored=JSON.parse(await read('current'));
+  check('Replace round-trip preserves known records and unknown extensions',restored.kbMastery.X.score===77 && !!restored.lessons.old && restored.futureExtension.opaque[0]==='root extension' && restored.contentLearning.futureExtension.opaque==='nested extension' && restored.subjectLearning.futureMetadata[0]==='unknown subject metadata');
+  Store.importJSON(JSON.stringify({settings:{},futureExtension:{added:'merged extension'},tests:[{id:'imported-test'}]}),'merge');await Store.flush();
+  restored=JSON.parse(await read('current'));
+  check('Valid merge keeps local records and adds new records or extension fields',restored.tests.some(function(t){return t.id==='imported-test';}) && restored.futureExtension.added==='merged extension' && restored.futureExtension.opaque[0]==='root extension' && !!restored.lessons.old);
+  var tampered=JSON.parse(validBackup);tampered.payload.settings.studentName='tampered';
+  var beforeTamper=await read('current'),checksumRejected=false;
+  try{Store.importJSON(JSON.stringify(tampered),'replace');}catch(e){checksumRejected=/校验和/.test(e.message);}
+  check('Checksum protection remains intact',checksumRejected && await read('current')===beforeTamper);
+  var external=JSON.parse(await read('current'));external.settings.studentName='other tab';
+  await new Promise((resolve,reject)=>{var request=indexedDB.open(GK_STORAGE_NAMESPACE+'.records.v2');request.onsuccess=()=>{var db=request.result,tx=db.transaction('state','readwrite');tx.objectStore('state').put(JSON.stringify(external),'current');tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>reject(tx.error);};});
+  Store.get().settings.studentName='stale tab';var conflict=await Store.flush();
+  check('Stale browser tab cannot overwrite newer state',conflict.ok===false);
+  check('Other tab durable state preserved',JSON.parse(await read('current')).settings.studentName==='other tab');
+  // A missing pointer alone no longer triggers migration: current IDB is authoritative.
+  // Remove only the isolated test current value to exercise a real legacy migration.
+  localStorage.removeItem(GK_STORAGE_NAMESPACE+'.storage.v2');
+  await new Promise((resolve,reject)=>{var request=indexedDB.open(GK_STORAGE_NAMESPACE+'.records.v2');request.onsuccess=()=>{var db=request.result,tx=db.transaction('state','readwrite');tx.objectStore('state').delete('current');tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>reject(tx.error);};});
+  IDBDatabase.prototype.transaction=function(){var tx=native.apply(this,arguments);if(arguments[1]==='readwrite')queueMicrotask(()=>tx.abort());return tx;};
+  var migration=await StorageDB.initialize(Store.KEY);IDBDatabase.prototype.transaction=native;
+  check('AT23 failed migration does not switch pointer',migration.active===false && localStorage.getItem(GK_STORAGE_NAMESPACE+'.storage.v2')===null);
+  check('AT23 failed migration retains old usable data',localStorage.getItem(Store.KEY)===raw);
+  document.getElementById('result').textContent=JSON.stringify({passed:true,tests:results},null,2);
+ }catch(e){document.getElementById('result').textContent=JSON.stringify({passed:false,error:e.stack,tests:results},null,2);}
+};
+</script>

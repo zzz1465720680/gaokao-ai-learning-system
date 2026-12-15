@@ -1,0 +1,340 @@
+{
+  "version": "model-condition-clarifications-20261001-v1",
+  "date": "2026-10-01",
+  "review_level": "author_ai",
+  "human_reviewed": false,
+  "independent_review_status": "pending",
+  "corrections": [
+    {
+      "id": "LOGIC-CONDITION-001",
+      "subject": "math",
+      "card_id": "MATH-LOGIC-0008",
+      "classification": "model_condition_correction",
+      "reason": "显式限定 n∈Z，整数论中非奇即偶的逆否证明才适用；√3 的平方为奇整数说明原题仅限定 n² 不充分。同步卡片正例中的同一命题；原证明和所有数值不变。",
+      "references": [],
+      "fields": [
+        {
+          "path": [
+            "examples",
+            0,
+            "zh"
+          ],
+          "before": "【原创母题】证明：若整数$n^2$为奇数，则$n$为奇数。",
+          "after": "【原创母题】设$n\\in\\mathbb Z$。证明：若$n^2$为奇数，则$n$为奇数。"
+        },
+        {
+          "path": [
+            "positives",
+            0
+          ],
+          "before": "若整数$n^2$为奇数，则$n$为奇数；可用“$n$偶则$n^2$偶”证明。",
+          "after": "设$n\\in\\mathbb Z$。若$n^2$为奇数，则$n$为奇数；可用“$n$偶则$n^2$偶”证明。"
+        }
+      ],
+      "anchors": [
+        {
+          "path": [
+            "examples",
+            0,
+            "analysis"
+          ],
+          "value": "证逆否命题。若$n$为偶数，则$n=2k$，$k\\in\\mathbb Z$，故$n^2=4k^2=2(2k^2)$为偶数。逆否命题成立，原命题成立。"
+        }
+      ],
+      "questions": [],
+      "audit_source": {
+        "file": "/workspace/shared/gaokao-math-logic-new-audit/corrections_proposed.json",
+        "sha256": "492ad8a71a1110eb5cbf0b5cfdb0f73c169b2573462718d94da55288112bebb7",
+        "issue": "LOGIC-CONDITION-001"
+      }
+    },
+    {
+      "id": "OPT-MUST-01",
+      "subject": "physics",
+      "card_id": "PHY-OPT-0003",
+      "classification": "model_condition_correction",
+      "reason": "侧壁法线垂直轴线不足以保证入射角与轴向夹角互余；漏写子午光线限制。 cos i=sin α |cos β|，仅给α不足；α=30°,β=0°给i=60°，α=40°,β=60°给i≈71.25°。",
+      "references": [
+        "https://ufdcimages.uflib.ufl.edu/AA/00/03/88/54/00001/newapproachtoult00leeb.pdf",
+        "https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection"
+      ],
+      "fields": [
+        {
+          "path": [
+            "testItems",
+            0
+          ],
+          "before": "【闭卷检测题】光纤中光线与轴线夹角增大时，在平行于轴线的侧壁上更容易还是更难满足全反射？",
+          "after": "【闭卷检测题】在一根笔直、纤芯为圆柱形的光纤中，只考虑始终位于包含轴线的同一平面内的子午光线；纤芯折射率大于包层折射率，且两者不变。在这个平面内，光线与轴线的锐夹角增大时，在侧壁上更容易还是更难满足全反射？"
+        },
+        {
+          "path": [
+            "testItems",
+            1
+          ],
+          "before": "【答案与解析；作答后显示】侧壁法线与轴线垂直，入射角相应减小，因而更难满足全反射；不能把与轴线夹角直接当入射角。",
+          "after": "【答案与解析；作答后显示】更难。题设光线、轴线和侧壁法线共面；设光线与轴线夹角为$\\alpha$，侧壁入射角为$i$，则$i=90^\\circ-\\alpha$。$\\alpha$增大使$i$减小，而临界角不变，因此更难满足$i>C$。此互余关系不能直接推广到任意斜光线。"
+        }
+      ],
+      "anchors": [
+        {
+          "path": [
+            "examples",
+            0
+          ],
+          "value": {
+            "en": "",
+            "zh": "【原创母题】折射率$\\sqrt2$的透明材料外为空气，内部光线以$50^\\circ$入射到平界面。判断是否全反射；若改为$40^\\circ$呢？",
+            "analysis": "临界角$C=\\arcsin(1/\\sqrt2)=45^\\circ$。$50^\\circ>C$，发生全反射；$40^\\circ<C$，仍有折射光，且通常同时有部分反射光。恰为$45^\\circ$属于临界折射状态。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "PHY-OPT-0003-check",
+          "expected_before": {
+            "prompt": "光纤中光线与轴线夹角增大时，在平行于轴线的侧壁上更容易还是更难满足全反射？",
+            "answer": "侧壁法线与轴线垂直，入射角相应减小，因而更难满足全反射；不能把与轴线夹角直接当入射角。",
+            "context": "折射率$\\sqrt2$的透明材料外为空气，内部光线以$50^\\circ$入射到平界面。判断是否全反射；若改为$40^\\circ$呢？"
+          },
+          "expected_after": {
+            "prompt": "在一根笔直、纤芯为圆柱形的光纤中，只考虑始终位于包含轴线的同一平面内的子午光线；纤芯折射率大于包层折射率，且两者不变。在这个平面内，光线与轴线的锐夹角增大时，在侧壁上更容易还是更难满足全反射？",
+            "answer": "更难。题设光线、轴线和侧壁法线共面；设光线与轴线夹角为$\\alpha$，侧壁入射角为$i$，则$i=90^\\circ-\\alpha$。$\\alpha$增大使$i$减小，而临界角不变，因此更难满足$i>C$。此互余关系不能直接推广到任意斜光线。",
+            "context": "折射率$\\sqrt2$的透明材料外为空气，内部光线以$50^\\circ$入射到平界面。判断是否全反射；若改为$40^\\circ$呢？"
+          }
+        }
+      ],
+      "audit_source": {
+        "file": "/workspace/shared/gaokao-physics-optics-new-audit/corrections.json",
+        "sha256": "d3026ad0d5cbc652bcba0edb85fb07eedd2af57b44c2c8b5b1741952ae4b40b8",
+        "issue": "OPT-MUST-01"
+      },
+      "proposal_refinement": "明确圆柱形纤芯与纤芯折射率较大，保证子午平面含侧壁法线且存在临界角；未改变更难全反射的结论。"
+    },
+    {
+      "id": "OPT-MUST-02",
+      "subject": "physics",
+      "card_id": "PHY-OPT-0006",
+      "classification": "model_condition_correction",
+      "reason": "未规定原来两束等强，也未排除把一束降至零；“暗处变亮、对比度降低”并非一般结论。 V=2√(I1 I2)/(I1+I2)。9:1减为4:1，V由0.6增为0.8，Imin由4减为1。",
+      "references": [
+        "https://wp.optics.arizona.edu/jcwyant/wp-content/uploads/sites/13/2016/08/2Basic-Interference.pdf"
+      ],
+      "fields": [
+        {
+          "path": [
+            "testItems",
+            0
+          ],
+          "before": "【闭卷检测题】两缝其中一束光强减小，但几何和相位不变，暗纹位置与对比度怎样变化？",
+          "after": "【闭卷检测题】采用两束光强在观察区内近似均匀的理想双缝模型，两束光同频、同偏振且完全相干，原来强度相等。现在只把其中一束光强减小到原来的非零比例，另一束不变，几何和相位也不变。原暗纹的相消相位位置与条纹对比度怎样变化？"
+        },
+        {
+          "path": [
+            "testItems",
+            1
+          ],
+          "before": "【答案与解析；作答后显示】相消相位位置不变，但因振幅不等无法完全相消，暗处变亮，对比度降低。",
+          "after": "【答案与解析；作答后显示】相消相位位置不变，仍满足两束相位差为$(2k+1)\\pi$。两束现在仍非零但振幅不等，极小强度$I_{\\min}=(\\sqrt{I_1}-\\sqrt{I_2})^2>0$，所以原暗处变亮；可见度$V=2\\sqrt{I_1I_2}/(I_1+I_2)$由原来的$1$降低。若原来不等强，仅说一束减弱就不能唯一判断对比度的变化。"
+        }
+      ],
+      "anchors": [
+        {
+          "path": [
+            "examples",
+            0
+          ],
+          "value": {
+            "en": "",
+            "zh": "【原创母题】双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。",
+            "analysis": "五个间距共$15\\,\\mathrm{mm}$，故$\\Delta x=3.0\\,\\mathrm{mm}$。由$\\lambda=d\\Delta x/L$得$\\lambda=6.0\\times10^{-7}\\,\\mathrm m=600\\,\\mathrm{nm}$。若误除以6，会把波长系统性算小。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "PHY-OPT-0006-check",
+          "expected_before": {
+            "prompt": "两缝其中一束光强减小，但几何和相位不变，暗纹位置与对比度怎样变化？",
+            "answer": "相消相位位置不变，但因振幅不等无法完全相消，暗处变亮，对比度降低。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          },
+          "expected_after": {
+            "prompt": "采用两束光强在观察区内近似均匀的理想双缝模型，两束光同频、同偏振且完全相干，原来强度相等。现在只把其中一束光强减小到原来的非零比例，另一束不变，几何和相位也不变。原暗纹的相消相位位置与条纹对比度怎样变化？",
+            "answer": "相消相位位置不变，仍满足两束相位差为$(2k+1)\\pi$。两束现在仍非零但振幅不等，极小强度$I_{\\min}=(\\sqrt{I_1}-\\sqrt{I_2})^2>0$，所以原暗处变亮；可见度$V=2\\sqrt{I_1I_2}/(I_1+I_2)$由原来的$1$降低。若原来不等强，仅说一束减弱就不能唯一判断对比度的变化。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          }
+        }
+      ],
+      "audit_source": {
+        "file": "/workspace/shared/gaokao-physics-optics-new-audit/corrections.json",
+        "sha256": "d3026ad0d5cbc652bcba0edb85fb07eedd2af57b44c2c8b5b1741952ae4b40b8",
+        "issue": "OPT-MUST-02"
+      }
+    },
+    {
+      "id": "OPT-MUST-03",
+      "subject": "physics",
+      "card_id": "PHY-OPT-0006",
+      "classification": "optical_path_wavelength_convention_correction",
+      "reason": "卡片rules把光程差与波长配对，同时conditions规定使用介质内波长；未区分几何路程差与光程差，n≠1时会错一个n因子。 相位差=2πn(s2−s1)/λ0=2π(s2−s1)/λ；光程差n(s2−s1)应与λ0比较。",
+      "references": [
+        "https://www.met.reading.ac.uk/pplato2/h-flap/phys6_1.html"
+      ],
+      "fields": [
+        {
+          "path": [
+            "rules",
+            0
+          ],
+          "before": "两缝同相时，光程差为波长整数倍处加强，半整数倍处减弱。",
+          "after": "两缝同相时，同一均匀介质中的几何路程差为介质内波长的整数倍处加强、半整数倍处减弱；若使用光程差，则应与真空波长比较。"
+        },
+        {
+          "path": [
+            "conditions",
+            1
+          ],
+          "before": "均匀介质中使用该介质波长；常用近似要求$d\\ll L$且观察角小。",
+          "after": "均匀介质中令$\\lambda=\\lambda_0/n$，其中$\\lambda_0$是真空波长。几何路程差与介质内波长配对，光程差与真空波长配对；常用条纹间距近似要求$d\\ll L$且观察角小。"
+        },
+        {
+          "path": [
+            "formula"
+          ],
+          "before": "$\\Delta x=L\\lambda/d$；同相光源亮纹$\\delta=k\\lambda$，暗纹$\\delta=(k+1/2)\\lambda$，$k\\in\\mathbb Z$。",
+          "after": "近轴条纹间距$\\Delta x=L\\lambda/d$，其中$\\lambda=\\lambda_0/n$。令$\\delta=s_2-s_1$为同一均匀介质中的几何路程差；同相光源亮纹$\\delta=k\\lambda$，相消相位位置$\\delta=(k+1/2)\\lambda$。若用光程差$\\Delta=n\\delta$，则分别为$\\Delta=k\\lambda_0$和$\\Delta=(k+1/2)\\lambda_0$，$k\\in\\mathbb Z$。"
+        }
+      ],
+      "anchors": [
+        {
+          "path": [
+            "examples",
+            0
+          ],
+          "value": {
+            "en": "",
+            "zh": "【原创母题】双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。",
+            "analysis": "五个间距共$15\\,\\mathrm{mm}$，故$\\Delta x=3.0\\,\\mathrm{mm}$。由$\\lambda=d\\Delta x/L$得$\\lambda=6.0\\times10^{-7}\\,\\mathrm m=600\\,\\mathrm{nm}$。若误除以6，会把波长系统性算小。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "PHY-OPT-0006-practice",
+          "expected_before": {
+            "prompt": "装置几何不变，全部浸入折射率$1.5$的均匀介质，光源频率不变，间距怎样变化？",
+            "answer": "介质内波长变为原来的$1/1.5$，间距也变为原来的$2/3$；需要是整个传播区域均匀改变。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          },
+          "expected_after": {
+            "prompt": "装置几何不变，全部浸入折射率$1.5$的均匀介质，光源频率不变，间距怎样变化？",
+            "answer": "介质内波长变为原来的$1/1.5$，间距也变为原来的$2/3$；需要是整个传播区域均匀改变。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          }
+        },
+        {
+          "question_id": "PHY-OPT-0006-check",
+          "expected_before": {
+            "prompt": "两缝其中一束光强减小，但几何和相位不变，暗纹位置与对比度怎样变化？",
+            "answer": "相消相位位置不变，但因振幅不等无法完全相消，暗处变亮，对比度降低。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          },
+          "expected_after": {
+            "prompt": "采用两束光强在观察区内近似均匀的理想双缝模型，两束光同频、同偏振且完全相干，原来强度相等。现在只把其中一束光强减小到原来的非零比例，另一束不变，几何和相位也不变。原暗纹的相消相位位置与条纹对比度怎样变化？",
+            "answer": "相消相位位置不变，仍满足两束相位差为$(2k+1)\\pi$。两束现在仍非零但振幅不等，极小强度$I_{\\min}=(\\sqrt{I_1}-\\sqrt{I_2})^2>0$，所以原暗处变亮；可见度$V=2\\sqrt{I_1I_2}/(I_1+I_2)$由原来的$1$降低。若原来不等强，仅说一束减弱就不能唯一判断对比度的变化。",
+            "context": "双缝间距$0.30\\,\\mathrm{mm}$，屏距$1.5\\,\\mathrm m$，从第1条到第6条亮纹中心相距$15\\,\\mathrm{mm}$，求光的波长。"
+          }
+        }
+      ],
+      "audit_source": {
+        "file": "/workspace/shared/gaokao-physics-optics-new-audit/corrections.json",
+        "sha256": "d3026ad0d5cbc652bcba0edb85fb07eedd2af57b44c2c8b5b1741952ae4b40b8",
+        "issue": "OPT-MUST-03"
+      }
+    },
+    {
+      "id": "PRIN-FIX-001",
+      "subject": "chemistry",
+      "card_id": "CHEM-PRIN-0032",
+      "classification": "model_condition_correction",
+      "reason": "Ksp等于离子积的关系要求饱和平衡。题目原条件允许无银离子的NaCl溶液或其他不饱和Ag⁺浓度，故无法唯一确定数值。 Cl⁻=0.010 mol L⁻¹时，Ag⁺=0或1.0×10⁻⁹ mol L⁻¹均可满足原给定条件且Q<Ksp；1.8×10⁻⁸仅是饱和平衡浓度。",
+      "references": [
+        "https://goldbook.iupac.org/terms/view/S05742"
+      ],
+      "fields": [
+        {
+          "path": [
+            "examples",
+            0,
+            "zh"
+          ],
+          "before": "【原创母题】题给氯化银$K_{sp}=1.8\\times10^{-10}$，在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且无络合的介质中，游离银离子浓度多少？",
+          "after": "【原创母题】题给氯化银$K_{sp}=1.8\\times10^{-10}$。在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且可忽略络合与活度修正的介质中，加入足量$\\mathrm{AgCl(s)}$，达到溶解平衡时仍有固体存在，求游离银离子浓度。"
+        },
+        {
+          "path": [
+            "examples",
+            0,
+            "analysis"
+          ],
+          "before": "$[Ag^+]=K_{sp}/[Cl^-]=1.8\\times10^{-8}\\,\\mathrm{mol\\,L^{-1}}$。仅在氯离子外加量远大于溶解贡献且可忽略络合时采用。",
+          "after": "有$\\mathrm{AgCl(s)}$存在且达到饱和溶解平衡，故$[Ag^+][Cl^-]=K_{sp}$。代入得$[Ag^+]=1.8\\times10^{-10}/0.010=1.8\\times10^{-8}\\,\\mathrm{mol\\,L^{-1}}$。氯离子浓度按题设近似固定，并忽略络合与活度修正；若题目未保证饱和平衡，不能只凭$K_{sp}$确定实际银离子浓度。"
+        }
+      ],
+      "anchors": [
+        {
+          "path": [
+            "examples",
+            1
+          ],
+          "value": {
+            "en": "",
+            "zh": "【原创变式】已知两种银盐溶度积比为$100$，对所列转化当前$[Cl^-]/[Br^-]=1000$，净方向如何？",
+            "analysis": "总反应$K=100$，当前$Q=1000>K$，净逆向。即使溴化银的溶度积更小，极高氯离子相对浓度也可改变方向。"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "CHEM-PRIN-0032-APPLY-1",
+          "expected_before": {
+            "prompt": "题给氯化银$K_{sp}=1.8\\times10^{-10}$，在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且无络合的介质中，游离银离子浓度多少？",
+            "answer": "$[Ag^+]=K_{sp}/[Cl^-]=1.8\\times10^{-8}\\,\\mathrm{mol\\,L^{-1}}$。仅在氯离子外加量远大于溶解贡献且可忽略络合时采用。",
+            "context": ""
+          },
+          "expected_after": {
+            "prompt": "题给氯化银$K_{sp}=1.8\\times10^{-10}$。在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且可忽略络合与活度修正的介质中，加入足量$\\mathrm{AgCl(s)}$，达到溶解平衡时仍有固体存在，求游离银离子浓度。",
+            "answer": "有$\\mathrm{AgCl(s)}$存在且达到饱和溶解平衡，故$[Ag^+][Cl^-]=K_{sp}$。代入得$[Ag^+]=1.8\\times10^{-10}/0.010=1.8\\times10^{-8}\\,\\mathrm{mol\\,L^{-1}}$。氯离子浓度按题设近似固定，并忽略络合与活度修正；若题目未保证饱和平衡，不能只凭$K_{sp}$确定实际银离子浓度。",
+            "context": ""
+          }
+        },
+        {
+          "question_id": "CHEM-PRIN-0032-APPLY-2",
+          "expected_before": {
+            "prompt": "已知两种银盐溶度积比为$100$，对所列转化当前$[Cl^-]/[Br^-]=1000$，净方向如何？",
+            "answer": "总反应$K=100$，当前$Q=1000>K$，净逆向。即使溴化银的溶度积更小，极高氯离子相对浓度也可改变方向。",
+            "context": "同课基础情境：题给氯化银$K_{sp}=1.8\\times10^{-10}$，在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且无络合的介质中，游离银离子浓度多少？"
+          },
+          "expected_after": {
+            "prompt": "已知两种银盐溶度积比为$100$，对所列转化当前$[Cl^-]/[Br^-]=1000$，净方向如何？",
+            "answer": "总反应$K=100$，当前$Q=1000>K$，净逆向。即使溴化银的溶度积更小，极高氯离子相对浓度也可改变方向。",
+            "context": "同课基础情境：题给氯化银$K_{sp}=1.8\\times10^{-10}$。在氯离子浓度近似固定为$0.010\\,\\mathrm{mol\\,L^{-1}}$且可忽略络合与活度修正的介质中，加入足量$\\mathrm{AgCl(s)}$，达到溶解平衡时仍有固体存在，求游离银离子浓度。"
+          }
+        }
+      ],
+      "audit_source": {
+        "file": "/workspace/shared/gaokao-chemistry-principles-new-audit/correction-proposals.json",
+        "sha256": "8bd04042b7711422cef8cfb5daa56a00860a64f4bb50e21af65ef95b7bd908a3",
+        "issue": "PRIN-FIX-001"
+      },
+      "proposal_refinement": "保留原数值 1.8×10⁻⁸；末句说明未保证饱和平衡时不能确定，避免误说没有固相的恰好饱和溶液必然不满足溶度积等式。"
+    }
+  ],
+  "independent_review": {
+    "status": "content_reviewed_by_independent_ai",
+    "date": "2026-10-01",
+    "scope": "Five named model conditions/conventions only; no teacher certification or whole-corpus approval",
+    "reviewed_author_manifest_sha256": "0a90af3796ac07ef5cd7c008afc0313eb4744df3700578c90dd08b4a1549e8ab"
+  }
+}

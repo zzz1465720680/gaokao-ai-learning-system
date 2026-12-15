@@ -1,0 +1,147 @@
+{
+  "id": "LLM-L08",
+  "course_id": "llm-from-scratch",
+  "order": 8,
+  "part_id": "part-3",
+  "part_title": "第三篇 · 对齐与提纯：从博学怪人到轻盈高手",
+  "title": "模型蒸馏：老师傅到底把什么功力传给了小徒弟",
+  "subtitle": "揭开 Hinton 的“暗知识”软标签与大模型时代的思维链（CoT）轨迹蒸馏",
+  "estimated_minutes": 16,
+  "tags": ["模型蒸馏", "暗知识", "软标签", "思维链蒸馏", "云边协同", "Temperature"],
+  "lead": "经过预训练的洗礼、SFT 与 LoRA 的精雕细琢，以及 RLHF、RLVR 熔炉的千锤百炼，我们终于拥有了一座站在时代顶峰的超级大模型——几千亿甚至上万亿参数，博学、严谨、还会自我纠错。可紧接着，一个冰冷的工程现实迎面扑来：它实在太重、太贵了。每次问它一个普通问题，后台都要唤醒一排数百万美元的顶级服务器集群，耗电惊人且响应迟缓。能不能像酿酒提纯一样，把绝世宗师的毕生功力浓缩进一个只有几十亿参数的轻巧躯壳里，让它跑在普通电脑甚至手机上？这一课，我们就来彻底剥开知识蒸馏（Knowledge Distillation）的两层核心内核。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、巨无霸的烦恼与“酿酒提纯”：为什么要知识蒸馏？",
+      "paragraphs": [
+        "在人工智能的现实版图里，“性能最强”和“最好用”之间往往横着一道巨大的成本鸿沟。拥有几千亿乃至上万亿参数的旗舰大模型固然惊艳，但把它直接推向千家万户的日常场景，几乎是不可能完成的任务：显存占满一整排昂贵的计算卡，单次问答吞吐慢、电费高昂，普通人的手机和笔记本电脑更是连它的权重文件都装不下。",
+        "于是工程师们把目光投向了一项形象又精妙的技术——知识蒸馏（Knowledge Distillation）。听到“蒸馏”二字，你脑海里浮现出的画面大概率正是它的本来面目：在传统酿酒作坊里，一大缸发酵好的粮食酒醅，体积笨重，里面绝大部分其实是水和杂质，真正的酒精精华只占很小一部分。酿酒师通过加热蒸发、再经由冷凝管滴滴收集，就把那一大缸笨重的原料，提纯浓缩成一小瓶晶莹剔透、度数极高的烈酒。",
+        "在大模型的世界里，知识蒸馏干的正是“去粗取精、以大带小”的提纯活儿。那个庞大、昂贵、早已把人类知识吃透的超级旗舰，我们敬称它为 Teacher（教师模型）；而那个体格轻盈、部署便宜、反应飞快的小模型，则叫做 Student（学生模型）。",
+        "读到这里，很多同学都会自然地生出一个疑问：既然这个小模型最后也是要经过训练的，那我们为什么不干脆拿原始的互联网语料，直接从头训练一个小模型呢？何必非得先烧钱训出一个巨大的教师模型，再转一道手去教小徒弟？",
+        "这背后的道理，其实和人类社会里的科研与教育一模一样。试想一下，如果让一个资质普通的学生自己躲进深山洞穴里，面前只堆着几百年来的原始天文与实验记录，要求他独自重新推导出牛顿力学和相对论，这几乎是不可能完成的任务——不是因为原始资料里没有真理，而是他有限的“脑容量”和试错精力根本支撑不起这种从零摸索，走不到一半就会钻进死胡同。但是，如果有一位已经把所有弯路踩完、把规律彻底吃透的宗师站在他身边，把最核心的物理直觉、破题思路和避坑指南直接传授给他，这个学生哪怕脑容量只有老师的十分之一，也能在极短的时间里掌握老师八九成的实战功力！"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "教师模型到底替小徒弟省下了什么？",
+        "body": "在有限的参数空间里，小模型最怕把宝贵的记忆力浪费在海量噪音、矛盾文本和无效试错上。教师模型相当于替它完成了“全网矿石的粗炼”：过滤掉糟粕，把分散在不同角落的隐含规律整理成高密度的直觉与范式，让小模型每一步梯度更新都踩在最有效的节拍上。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、第一层内核：Hinton 的“软标签”与浪漫的“暗知识”",
+      "paragraphs": [
+        "那么，老师傅究竟是把什么“功力”传给了小徒弟呢？在人工智能发展史的不同时期，大家口中的“蒸馏”其实包含着两层截然不同、却又同样精妙的技术内核。我们先来剥开第一层——经典意义上的“软标签（Soft Labels）”蒸馏，业内也常称为 Logits 蒸馏或“暗知识（Dark Knowledge）”蒸馏。",
+        "这套优雅的思想最早由深度学习教父杰弗里·辛顿（Geoffrey Hinton）在 2015 年正式提出。回想一下我们平时用标准答案去教小模型做题的方式：无论是一张猫咪的照片，还是那句没写完的句子“我养了一只毛茸茸的____”，标准答案里给的永远是冷冰冰、非黑即白的“硬标签（Hard Labels）”。硬标签只告诉学生一件事：标准答案是“小猫”（概率 $100\\%$），而词表里其他几万个词全都是错的（概率一律为 $0\\%$）。",
+        "辛顿敏锐地指出：这种粗暴的硬标签，其实把海量极其珍贵的隐藏信息全都扔掉了！现在，我们把同一道填空题交给博学多才的教师大模型去做。老师读完“我养了一只毛茸茸的____”之后，在它神经网络最后一层算出来的，绝不是一个干巴巴的“小猫”，而是一张极其细腻的、覆盖词表里所有候选词的概率分布表：它认为最像“小猫”的概率是 $55\\%$，紧接着“小狗”的概率是 $32\\%$，“仓鼠”是 $8\\%$，“兔子”是 $4\\%$，至于“挖掘机”和“微积分”，概率几乎只有 $0.000001\\%$。",
+        "请你静下心来品一品这张概率分布表里藏着多少门道！老师不仅告诉了学生最可能的答案是“小猫”，还通过那些非零的次要概率，悄悄向学生揭示了整个世界的语义几何结构：在这个语境下，“小狗”、“仓鼠”、“兔子”和“小猫”属于同一类可爱的毛茸茸宠物，它们彼此很像，填进去都合情合理；而“挖掘机”则与这个语境风马牛不相及。辛顿给这些藏在非正确答案里、微弱却无比精准的概率关系，起了一个极其浪漫的名字，叫做 Dark Knowledge（暗知识）。",
+        "在做经典白盒蒸馏时，我们不再要求学生只去死记硬背那个 $100\\%$ 的唯一标准答案，而是用 KL 散度作为标尺，强迫小学生的输出概率分布表去紧紧贴合老教师一整张概率表的形状。同时，为了让那些 $1\\%$、$0.5\\%$ 的微弱相似性不被最大项的光芒淹没，工程师还会拧动一个叫 Temperature（蒸馏温度 $T$）的旋钮，把老师原本尖锐的概率分布“烫”得柔和舒展一些，让暗知识的细节清晰地凸显出来。事实证明，吸收了这种细腻语义边界的小模型，学起来比死啃硬标签快得多，泛化能力更是把同尺寸从头硬训的小模型远远甩在身后。"
+      ],
+      "diagram": {
+        "id": "diag-l08-1",
+        "title": "硬标签（Hard Label）vs 软标签暗知识（Soft Labels）对比图",
+        "caption": "面对“我养了一只毛茸茸的____”，硬标签丢弃了所有候选词之间的语义关联；经蒸馏温度 T 软化后的教师分布，则将“小狗/仓鼠/兔子”与“挖掘机”的层级差异完整传给学生。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"14\" width=\"352\" height=\"232\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.5\"/><text x=\"190\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-ink)\">传统硬标签 (Hard Label)</text><text x=\"190\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-muted)\">只记唯一标准答案 · 丢弃全部语义相似结构</text><text x=\"82\" y=\"88\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">小猫</text><rect x=\"92\" y=\"74\" width=\"220\" height=\"20\" rx=\"4\" fill=\"var(--ec-rose)\"/><text x=\"320\" y=\"88\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-rose)\">100%</text><text x=\"82\" y=\"120\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--ec-muted)\">小狗</text><rect x=\"92\" y=\"106\" width=\"220\" height=\"20\" rx=\"4\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"320\" y=\"120\" font-size=\"11\" fill=\"var(--ec-muted)\">0%</text><text x=\"82\" y=\"152\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--ec-muted)\">仓鼠</text><rect x=\"92\" y=\"138\" width=\"220\" height=\"20\" rx=\"4\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"320\" y=\"152\" font-size=\"11\" fill=\"var(--ec-muted)\">0%</text><text x=\"82\" y=\"184\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--ec-muted)\">挖掘机</text><rect x=\"92\" y=\"170\" width=\"220\" height=\"20\" rx=\"4\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"320\" y=\"184\" font-size=\"11\" fill=\"var(--ec-muted)\">0%</text><rect x=\"30\" y=\"202\" width=\"320\" height=\"32\" rx=\"6\" fill=\"var(--ec-rose)\" fill-opacity=\"0.08\" stroke=\"var(--ec-rose)\" stroke-opacity=\"0.4\"/><text x=\"190\" y=\"222\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-rose)\">痛点：在硬标签眼里，“小狗”和“挖掘机”错得一样彻底</text><rect x=\"394\" y=\"14\" width=\"352\" height=\"232\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\"/><text x=\"570\" y=\"38\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-accent)\">教师软标签 (Soft Labels · 温度 T 软化)</text><text x=\"570\" y=\"56\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-muted)\">KL 散度对齐整张分布 · 传递“暗知识”</text><text x=\"462\" y=\"88\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">小猫</text><rect x=\"472\" y=\"74\" width=\"121\" height=\"20\" rx=\"4\" fill=\"var(--ec-accent)\"/><text x=\"602\" y=\"88\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">55%</text><text x=\"462\" y=\"120\" text-anchor=\"end\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-ink)\">小狗</text><rect x=\"472\" y=\"106\" width=\"72\" height=\"20\" rx=\"4\" fill=\"var(--ec-gold)\"/><text x=\"553\" y=\"120\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">32% (同类近邻)</text><text x=\"462\" y=\"152\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--ec-ink)\">仓鼠/兔</text><rect x=\"472\" y=\"138\" width=\"28\" height=\"20\" rx=\"4\" fill=\"var(--ec-gold)\" fill-opacity=\"0.7\"/><text x=\"508\" y=\"152\" font-size=\"11\" fill=\"var(--ec-ink)\">12% (毛茸宠物)</text><text x=\"462\" y=\"184\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--ec-muted)\">挖掘机</text><rect x=\"472\" y=\"170\" width=\"3\" height=\"20\" rx=\"1\" fill=\"var(--ec-muted)\"/><text x=\"484\" y=\"184\" font-size=\"10.5\" fill=\"var(--ec-muted)\">0.000001% (语义无关)</text><rect x=\"410\" y=\"202\" width=\"320\" height=\"32\" rx=\"6\" fill=\"var(--ec-accent)\" fill-opacity=\"0.12\" stroke=\"var(--ec-accent)\" stroke-opacity=\"0.5\"/><text x=\"570\" y=\"222\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">收获：学生一次看清“猫/狗/仓鼠是一族，挖掘机是异类”</text></svg>"
+      },
+      "math_window": {
+        "title": "数理小窗：带温度 $T$ 的 Softmax 与“暗知识放大器”",
+        "paragraphs": [
+          "神经网络最后一层在变成概率之前，输出的是未归一化的原始分数，称为 Logits（记作 $z_i$）。经典的带温度参数 $T$ 的 Softmax 函数把这些原始分数转化为软标签概率分布：$$p_i = \\frac{\\exp(z_i / T)}{\\sum_j \\exp(z_j / T)}$$ 当 $T=1$ 时，这就是我们在前面课程见过的标准 Softmax；而当我们在蒸馏时把 $T$ 调大（如 $T > 1$），相当于把所有原始分数的差距等比例缩小，整条概率曲线就被“烫”平了。",
+          "我们用一组极简的数字来亲眼见证这个魔法：假设某道题只看三个候选词，老师模型算出的原始 Logits 为 $z = [4, 2, 0]$。在标准温度 $T=1$ 下，指数权重为 $[e^4, e^2, e^0] \\approx [54.60, 7.39, 1.00]$，归一化后概率分别是 $[86.7\\%, 11.7\\%, 1.6\\%]$——你看，第三名只剩可怜的 $1.6\\%$，几乎快被淹没成零了。",
+          "现在我们把蒸馏温度旋钮拧到 $T=2$：分数先除以 $2$ 变成 $[2, 1, 0]$，指数权重变为 $[e^2, e^1, e^0] \\approx [7.39, 2.72, 1.00]$，归一化后的概率一下子变成 $[66.5\\%, 24.5\\%, 9.0\\%]$！原本微弱的第二名和第三名瞬间从 $11.7\\%$、$1.6\\%$ 清晰地浮现到了 $24.5\\%$ 与 $9.0\\%$，藏在长尾里的语义亲疏关系变得一目了然。"
+        ]
+      },
+      "callout": {
+        "type": "warning",
+        "title": "千万别把两个“温度”混为一谈",
+        "body": "初学者极易混淆两个同名概念：① 本课讲的“蒸馏软化温度 $T$”只存在于训练阶段——为了把暗知识放大，同时把老师和学生的输出除以 $T$ 来计算 KL 散度损失（并乘上 $T^2$ 维持梯度量级），一旦训练完毕，学生模型部署推理时必须把温度设回 $T=1$；② 下一课要讲的“推理采样温度”，则是聊天生成文字时用来调节随机性与创造力的抽样旋钮。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、第二层内核：闭源时代的思维链（CoT）与行为轨迹蒸馏",
+      "paragraphs": [
+        "辛顿的软标签蒸馏固然精美，但在大语言模型风起云涌的今天，工程师在现实中常常会碰上一堵墙：很多时候，我们根本拿不到超大教师模型内部那张完整的词表概率分布表！比如，老师模型可能是一个只提供 API 接口的闭源旗舰，外面根本看不到它的 Logits；又或者老师模型和学生模型来自完全不同的家族，连分词器（Tokenizer）和词表大小都不一样——老师的词表里有“小猫”这个整体 Token，学生的词表里却拆成了“小”和“猫”，两张概率表根本对不上号。",
+        "既然拿不到内部概率表，大模型时代的工程师便开辟了第二层蒸馏内核——今天业内最普及、威力也大得惊人的“行为与推理轨迹蒸馏”（Response / CoT Distillation）。做法直白却极具穿透力：干脆把超大教师模型请来，当成一位超级高产的“金牌出题与解题大师”。",
+        "具体怎么做呢？工程师精心搜罗几十万甚至几百万道涵盖各个领域的高难度问题——数学证明、复杂编程、长文总结、逻辑谜题、多轮对话——全部扔给超大教师模型去作答。最核心的诀窍在于：我们绝不只是把老师最后吐出来的那个干巴巴的“最终答案”拿来用，而是把老师在草稿纸上写下的完整思考过程（Chain of Thought，简称 CoT 思维链）一字不落地收集下来，甚至专门通过验证程序筛掉老师偶尔算错的草稿，只保留推导严密、答案完全正确的黄金样本。",
+        "接着，把这些“难题 + 老师的详细思考草稿 + 最终答案”，打包编成一套极其精炼的高质量教材，直接拿去对轻量级的学生小模型做有监督微调（SFT）。这一次，即便没有碰过老师哪怕一个内部 Logits，我们依然实实在在地把老师的三大核心功力蒸馏进了小徒弟的骨子里：",
+        "第一，蒸馏的是化繁为简的思维路径。超大模型在面对一道绕弯子的难题时，知道先拆哪一步、怎么设未知数、怎么画辅助线，以及在哪个容易掉坑的地方停下来自我复核。小模型受限于体量，原本自己几乎不可能摸索出这套高阶心法，但通过反复研读老师留下的几十万份“金牌解题草稿”，小模型硬生生把这套拆解问题、自我反思的思考习惯给学进了习惯里。",
+        "第二，蒸馏的是高密度的指令遵循与审美风格。大老师往往经历过极其昂贵复杂的 RLHF 与安全对齐，已经学会了怎么说话既有条理又不啰嗦、怎么拒绝危险请求而不显得居高临下、怎么把晦涩概念讲得通俗易懂。学生模型直接模仿老师的言行举止，相当于跳过了无数自己踩坑试错的漫长环节，直接继承了名门宗师的教养与语感。",
+        "第三，蒸馏的是高度提纯的领域知识。原始互联网上的文本就像含金量很低的贫矿石，小模型脑容量有限，吭哧吭哧啃半天原始矿石也提炼不出几克金子；而大老师已经把全世界的矿石熔炼了一遍，它针对各种问题生成的详细解释、代码示例和逻辑梳理，全都是高纯度的“精炼金条”。小模型吃下这些精炼教材，有限的参数空间全都被精准地用在了刀刃上。"
+      ],
+      "table": {
+        "title": "两代模型蒸馏技术核心特征对比",
+        "headers": ["对比维度", "第一层：白盒 Logits 软标签蒸馏", "第二层：黑盒思维链（CoT）轨迹蒸馏"],
+        "rows": [
+          ["对教师模型的要求", "须开源或同家自研，能读取底层概率分布", "黑盒即可，只需拿到高质量文本输出与推理草稿"],
+          ["词表兼容性要求", "极高，师生通常需共享同一套分词词表", "零限制，师生可完全异构、跨越不同模型家族"],
+          ["核心传递的信息", "词表级别的语义亲疏关系（暗知识）", "拆解步骤、自我纠错轨迹、审美风格与提纯知识"],
+          ["数学优化方式", "用温度 T 软化后最小化师生分布的 KL 散度", "筛选正确 CoT 教材，对学生直接进行 SFT 微调"],
+          ["典型应用场景", "同架构大中小系列裁剪（如 70B → 7B/1.5B）", "用顶尖闭源或千亿推理旗舰快速孵化轻量化推理小模型"]
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、小徒弟能不能反超老师傅？“蒸馏冷启动 + RLVR”的二次进化",
+      "paragraphs": [
+        "聊完两代蒸馏，一个极具戏剧性的问题自然会浮现出来：如果小徒弟一直跟着老师傅学，它有没有可能有一天青出于蓝而胜于蓝，反过来超越老师傅？",
+        "答案要分成两半来看。如果小模型只靠“纯模仿”——无论是模仿老师的软标签，还是照抄老师的 CoT 思维链教材做 SFT——那么它的综合上限几乎很难真正超越老师。原因很简单：就像一个只靠临摹大师字帖练字的学生，临摹得再出神入化，天花板往往也就止步于字帖本身，甚至还会一不小心把老师偶尔犯的小毛病也学走。",
+        "但是，当我们把上一课刚刚学过的 RLVR（基于可验证奖励的强化学习）和这一课的知识蒸馏接在一起时，奇妙的化学反应发生了！现代顶尖轻量化推理模型的标准锻造路线，往往不再止步于单纯的蒸馏，而是采用“先蒸馏冷启动，再强化学习独立突围”的两段式接力。",
+        "在第一阶段，科学家先让教师模型生成一批精良的思考草稿，用思维链蒸馏替小模型完成“高起点冷启动（Cold-start SFT）”。这一步就像名师手把手带徒弟入门，免去了小模型在黑夜里瞎摸索的苦功，短短几天就让它学会了规范的草稿格式、拆步习惯和基本的反思口吻。",
+        "到了第二阶段，师傅功成身退，把拐杖抽走——科学家把小徒弟直接送进第 7 课的 RLVR（GRPO）试错考场里！这时不再有任何老师告诉它该怎么写，只有冰冷的数学标准答案和代码单元测试在等着它。凭借第一阶段攒下的扎实基本功，小模型开始自己做成千上万次多路试错，自己去摸索更契合自身参数结构的巧妙解法。在这种“名师引路 + 独立刷题悟道”的接力下，新一代轻巧模型在特定的数学竞赛和编程基准上，不仅不会沦为老师的低配缩水版，甚至常常能跑出超越上一代大教师模型的惊艳成绩。"
+      ],
+      "diagram": {
+        "id": "diag-l08-2",
+        "title": "两代蒸馏路径与“冷启动 + RLVR”二次进化全景图",
+        "caption": "路径 A 在白盒条件下直接对齐概率分布；路径 B 通过 CoT 思维轨迹完成低成本 SFT 冷启动，再衔接 RLVR 自我试错，让轻量化小模型有机会突破老师的静态天花板。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow-l08-2-ink\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--ec-ink)\"/></marker><marker id=\"arrow-l08-2-accent\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--ec-accent)\"/></marker><marker id=\"arrow-l08-2-gold\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--ec-gold)\"/></marker></defs><rect x=\"14\" y=\"16\" width=\"732\" height=\"96\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.5\"/><text x=\"32\" y=\"38\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">路径 A · 白盒 Logits 蒸馏（同架构 / 可见内部概率）</text><rect x=\"32\" y=\"52\" width=\"140\" height=\"44\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"102\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">大教师模型 Teacher</text><text x=\"102\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">输出全词表 Logits</text><line x1=\"172\" y1=\"74\" x2=\"214\" y2=\"74\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\" marker-end=\"url(#arrow-l08-2-gold)\"/><rect x=\"218\" y=\"52\" width=\"170\" height=\"44\" rx=\"7\" fill=\"var(--ec-gold)\" fill-opacity=\"0.14\" stroke=\"var(--ec-gold)\"/><text x=\"303\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">温度 T 软化分布</text><text x=\"303\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">放大暗知识相似性</text><line x1=\"388\" y1=\"74\" x2=\"430\" y2=\"74\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\" marker-end=\"url(#arrow-l08-2-ink)\"/><rect x=\"434\" y=\"52\" width=\"146\" height=\"44\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"507\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">KL 散度分布对齐</text><text x=\"507\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">逐词逼近教师分布形状</text><line x1=\"580\" y1=\"74\" x2=\"612\" y2=\"74\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\" marker-end=\"url(#arrow-l08-2-accent)\"/><rect x=\"616\" y=\"52\" width=\"114\" height=\"44\" rx=\"7\" fill=\"var(--ec-accent)\" fill-opacity=\"0.14\" stroke=\"var(--ec-accent)\"/><text x=\"673\" y=\"71\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">轻量学生模型</text><text x=\"673\" y=\"87\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">端侧极速部署</text><rect x=\"14\" y=\"128\" width=\"732\" height=\"118\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.6\"/><text x=\"32\" y=\"150\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-accent)\">路径 B · 黑盒思维链（CoT）轨迹蒸馏 + RLVR 二次进化</text><rect x=\"32\" y=\"166\" width=\"130\" height=\"58\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"97\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">强推理旗舰 Teacher</text><text x=\"97\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">海量难题生成完整</text><text x=\"97\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">CoT 思维草稿 + 答案</text><line x1=\"162\" y1=\"195\" x2=\"194\" y2=\"195\" stroke=\"var(--ec-ink)\" stroke-width=\"1.6\" marker-end=\"url(#arrow-l08-2-ink)\"/><rect x=\"198\" y=\"166\" width=\"144\" height=\"58\" rx=\"7\" fill=\"var(--ec-gold)\" fill-opacity=\"0.14\" stroke=\"var(--ec-gold)\"/><text x=\"270\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">过滤验证精炼教材</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">只留逻辑严密与答对稿</text><text x=\"270\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">把低质矿石炼成金条</text><line x1=\"342\" y1=\"195\" x2=\"374\" y2=\"195\" stroke=\"var(--ec-accent)\" stroke-width=\"1.6\" marker-end=\"url(#arrow-l08-2-accent)\"/><rect x=\"378\" y=\"166\" width=\"148\" height=\"58\" rx=\"7\" fill=\"var(--ec-accent)\" fill-opacity=\"0.12\" stroke=\"var(--ec-accent)\"/><text x=\"452\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">SFT 高起点冷启动</text><text x=\"452\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-ink)\">习得拆步/审美/反思习惯</text><text x=\"452\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">跳过零基础盲目摸索</text><line x1=\"526\" y1=\"195\" x2=\"558\" y2=\"195\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\" marker-end=\"url(#arrow-l08-2-accent)\"/><rect x=\"562\" y=\"166\" width=\"168\" height=\"58\" rx=\"7\" fill=\"var(--ec-accent)\" fill-opacity=\"0.2\" stroke=\"var(--ec-accent)\" stroke-width=\"1.8\"/><text x=\"646\" y=\"186\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-accent)\">接力 RLVR 独立刷题</text><text x=\"646\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-ink)\">客观验证自主试错进阶</text><text x=\"646\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">特定专项有望反超旧老师</text></svg>"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、物理天花板与云边黄金分工：把智慧放进口袋",
+      "paragraphs": [
+        "当然，我们必须清醒地认识到，知识蒸馏并不是毫无代价的万能魔法。即使配合了思维链精炼和后续的强化学习，一个小模型依然无法逃脱一条铁打的物理天花板——那就是它自身参数规模所决定的“记忆容量上限”。",
+        "想象一位把老教授的解题心法学得炉火纯青的天才少年：在考场上解高难度的逻辑推理题、写常规的工程代码，他可能已经和老教授不相上下，甚至因为脑袋转得轻巧，手速比老教授还要快上十倍！可是，如果你突然偏偏问他一个极其冷门的十九世纪冷门历史人物的生平细节，或者某个僻静小国的冷门地方法规，他肚子里实在装不下那么庞大的档案库，还是得老老实实地停下来，去翻书架上的百科全书或者联网搜索。",
+        "大模型也是完全一样的道理。小模型通过蒸馏完美继承了老师的“推理算法”和“语言教养”，但它丢失掉的，往往是那些长尾、冷门、高密度堆砌在几千亿参数里的冷僻世界知识。也正因为如此，当我们想让轻量级小模型在现实中真正不掉链子时，就需要把“外挂实时书库（RAG）”与“联网调用工具（Agent）”请上舞台——这正是我们在第十课要揭晓的终极拼图。",
+        "退一步俯瞰整个产业生态，你会发现这种天然的能力差异，反而促成了今天人工智能世界最合理、最迷人的云边黄金分工：那些庞大无比、耗资巨万的旗舰大模型，安安静静地留在云端充当“老师”和“科学家”，不断向人类未知的认知边界与前沿推理难题拓荒；而经过知识蒸馏提纯出来的中小模型，则带着宗师的思维精华，轻巧地跑在千千万万台笔记本电脑、智能手机、智能汽车和边缘设备里，以极低的功耗和几乎零延迟的速度，随时随地陪伴着每一个普通人。"
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "为什么好用的 AI 正在从“云端独大”走向“端云协同”",
+        "body": "在云端用万卡集群把大模型的智能上限推高 1%，再通过知识蒸馏把这份新认知浓缩成 7B、3B 甚至 1B 级别的端侧模型，相当于把昂贵的实验室科研成果瞬间复制成平价的随身工具。这也是为什么今天你在断网的飞机上，依然能在自己的电脑里运行相当聪明的本地助手。"
+      }
+    }
+  ],
+  "takeaways": [
+    "知识蒸馏就像“酿酒提纯”，让脑容量只有十分之一的学生模型站在宗师肩膀上，跳过漫长的原始资料盲目试错，直接承袭高密度的核心规律与避坑直觉。",
+    "蒸馏包含两层内核：经典的白盒软标签用温度 T 软化教师概率分布，通过 KL 散度传递藏在非正确答案里的“暗知识”；现代黑盒蒸馏则采集教师完整的思维链（CoT）草稿做 SFT，打包传授拆解思路、审美风格与提纯知识。",
+    "单纯模仿蒸馏难超老师上限且受限于冷门知识记忆容量，但“CoT 蒸馏冷启动 + RLVR 自主试错”能让轻巧模型突破旧师局限，最终促成云端旗舰拓荒、端侧小模型贴身陪伴的黄金分工。"
+  ],
+  "glossary": [
+    {
+      "term": "Teacher / Student（教师与学生模型）",
+      "brief": "知识蒸馏中的两个角色：前者是参数庞大、能力顶尖的大模型，负责产出示范；后者是体格轻盈的小模型，负责吸收提纯后的精华。"
+    },
+    {
+      "term": "Soft Labels（软标签）",
+      "brief": "相对于非黑即白（100%/0%）的硬标签，由教师模型算出的覆盖全部候选词的概率分布向量，保留了各选项之间的强弱层级。"
+    },
+    {
+      "term": "Dark Knowledge（暗知识）",
+      "brief": "Hinton 提出的概念，指隐藏在非标准答案的微小概率值中、体现不同事物语义相似性与逻辑边界的宝贵信息。"
+    },
+    {
+      "term": "蒸馏温度（Temperature）",
+      "brief": "训练时用来拉平或尖锐化 Softmax 输出概率曲线的超参数 $T$；调高 $T$ 可放大暗知识细节，推理部署时需恢复为 $1$。"
+    },
+    {
+      "term": "CoT 轨迹蒸馏（思维链蒸馏）",
+      "brief": "将教师模型解答难题时写下的完整思考草稿与答案一起作为高质量教材，对学生模型进行 SFT 的现代黑盒蒸馏法。"
+    },
+    {
+      "term": "冷启动（Cold-start SFT）",
+      "brief": "在启动 RLVR 强化学习之前，先用少量高质量思维链数据微调模型，使其掌握基本解题格式与反思口吻的预备阶段。"
+    }
+  ]
+}

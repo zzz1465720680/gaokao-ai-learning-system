@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-label="英语并列句三步锁词与防逗号拼接决策图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-amber { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.2; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.8px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .hdr-amber-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.8px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-hi { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .box-red { fill: #fdf0ee; stroke: #d17c72; stroke-width: 1.3; }
+      .title-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .title-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #a63429; text-anchor: middle; dominant-baseline: central; }
+      .ex-txt { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 12.6px; font-weight: 600; fill: #25302e; text-anchor: middle; dominant-baseline: central; }
+      .ex-em { fill: #245f52; font-weight: 700; }
+      .ex-amber { fill: #9c6514; font-weight: 700; }
+      .ex-red { fill: #a63429; font-weight: 700; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.6px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="448" rx="10"/>
+
+  <!-- 区块一：先扫成对绑死信号词 -->
+  <rect class="panel" x="18" y="14" width="724" height="132" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="404" height="26" rx="13"/>
+  <text class="hdr-txt" x="234" y="37">第一步：先扫“成对信号词”，别被汉语顺承语感带偏</text>
+
+  <rect class="box-hi" x="32" y="60" width="224" height="74" rx="8"/>
+  <text class="title-amber" x="144" y="79">二选一：必配 or</text>
+  <text class="ex-txt" x="144" y="100"><tspan class="ex-amber">whether</tspan> A <tspan class="ex-amber">or</tspan> B / <tspan class="ex-amber">either</tspan> A <tspan class="ex-amber">or</tspan> B</text>
+  <text class="sub-mid" x="144" y="119">见到 whether 立刻锁死 or，绝不填 and</text>
+
+  <rect class="box-w" x="268" y="60" width="224" height="74" rx="8"/>
+  <text class="title-c" x="380" y="79">双否定 / 递进：固定搭档</text>
+  <text class="ex-txt" x="380" y="100"><tspan class="ex-em">neither</tspan> A <tspan class="ex-em">nor</tspan> B</text>
+  <text class="ex-txt" x="380" y="119"><tspan class="ex-em">not only</tspan> ... <tspan class="ex-em">but (also)</tspan> ...</text>
+
+  <rect class="box-w" x="504" y="60" width="224" height="74" rx="8"/>
+  <text class="title-c" x="616" y="79">单逗号连接两分句：选逻辑词</text>
+  <text class="ex-txt" x="616" y="100">, <tspan class="ex-em">for</tspan> 补原因 · , <tspan class="ex-em">but/yet</tspan> 转折</text>
+  <text class="sub-mid" x="616" y="119">, or 否则/二选一 · , and 顺承 · , so 结果</text>
+
+  <!-- 区块二：主谓一致与时间锚双保险 -->
+  <rect class="panel" x="18" y="158" width="724" height="122" rx="10"/>
+  <rect class="hdr-amber" x="32" y="168" width="430" height="26" rx="13"/>
+  <text class="hdr-amber-txt" x="247" y="181">第二步：主谓填空必查双保险（① 就近/就远定数  ② 时间锚定时态）</text>
+
+  <rect class="box-hi" x="32" y="204" width="340" height="64" rx="8"/>
+  <text class="title-amber" x="202" y="222">就近家族（看离动词最近的主语 B）</text>
+  <text class="ex-txt" x="202" y="242">Neither A <tspan class="ex-amber">nor</tspan> B / Either A <tspan class="ex-amber">or</tspan> B / Not only A <tspan class="ex-amber">but also</tspan> B</text>
+  <text class="sub-mid" x="202" y="258">Neither leaders nor <tspan class="ex-amber">their coach was</tspan> absent yesterday.</text>
+
+  <rect class="box-w" x="388" y="204" width="340" height="64" rx="8"/>
+  <text class="title-c" x="558" y="222">就远家族（介词附加语括起，只看最前面主语 A）</text>
+  <text class="ex-txt" x="558" y="242">A, <tspan class="ex-em">with / along with / together with / as well as</tspan> B</text>
+  <text class="sub-mid" x="558" y="258">The coach, together with two leaders, <tspan class="ex-em">was</tspan> present.</text>
+
+  <!-- 区块三：逗号拼接禁令与 Not only 倒装 -->
+  <rect class="panel" x="18" y="292" width="724" height="104" rx="10"/>
+  <rect class="hdr-pill" x="32" y="302" width="410" height="26" rx="13"/>
+  <text class="hdr-txt" x="237" y="315">第三步：铁律“禁逗号拼接”——两套完整主谓之间必须有连词</text>
+
+  <rect class="box-red" x="32" y="338" width="340" height="46" rx="8"/>
+  <text class="title-red" x="202" y="354">× 漏写 but：两个分句只靠逗号硬拼（违法）</text>
+  <text class="ex-txt" x="202" y="372">Not only did they clean it<tspan class="ex-red">, they</tspan> also recorded data.</text>
+
+  <rect class="box-w" x="388" y="338" width="340" height="46" rx="8"/>
+  <text class="title-c" x="558" y="354">✓ 补齐 , but：前倒装 + 逗号 + but 衔接后分句</text>
+  <text class="ex-txt" x="558" y="372">Not only did they clean it<tspan class="ex-em">, but they</tspan> also recorded data.</text>
+
+  <rect class="foot-bar" x="18" y="408" width="724" height="28" rx="7"/>
+  <text class="foot-txt" x="34" y="422"><tspan class="foot-em">高阶分水岭：</tspan>逗号后有 and/or → 句首用<tspan class="foot-em">祈使句动词原形</tspan>（Do..., and you will...）；逗号后无连词 → 句首用<tspan class="foot-em">非谓语</tspan>（Doing..., you will...）。</text>
+</svg>

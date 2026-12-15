@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict');
+const {runtime,clone,body,tick,deferred,open}=require('./content-plugin-runtime-harness.cjs');
+const target='PHY-THERM-0012-check';
+const cases=[{id:'PHY-THERM-0010',scope:'partial-answer',field:'crossQuestionExposures',phrase:'若有弹簧/挡板须重判恒压'},{id:'PHY-THERM-0012',scope:'core-answer',field:'sameQuestionExposures',phrase:'活塞碰挡板后另判等容约束'}];
+function start(id,index){const c=runtime(),a=c.SubjectLearning.get('physics'),ctx=a.context(id);ctx.teaching.stage='examples';const e=a.courseExamples(id)[index];ctx.teaching.exampleKey=e.identity;ctx.teaching.example=e.legacyIndex;return {c,a};}
+function panel(c){return [...c.document.querySelectorAll('#view details')].find(n=>n.firstElementChild.textContent.startsWith('加载完整推导'));}
+function edge(a,row,index){const v=a.context(row.id).referenceViews.find(v=>v.source==='example:guide:'+index);assert.ok(v);return (v[row.field]||[]).find(e=>e.question_id===target);}
+(async()=>{
+ for(const row of cases)for(const index of [0,1]){
+  const {id}=row,{c,a}=start(id,index),hold=deferred();c.Store.flush=()=>hold.promise;c.LearningUI.openCourse('physics',id);await tick();const p=panel(c);assert.equal(body(p).hidden,true);assert.equal(body(p).textContent,'');assert.equal(c.document.querySelector('[data-physics-stage="solution"]'),null);assert.equal(c.document.querySelector('#view').textContent.includes(row.phrase),false);
+  const actual=edge(a,row,index);if(index===1){assert.ok(actual);assert.equal(actual.scope,row.scope);assert.ok(actual.detail.includes('#stage-conclusion-2'));}else if(id==='PHY-THERM-0010')assert.equal(actual,undefined);else{assert.ok(actual);assert.equal(actual.scope,'partial-answer');assert.equal(actual.detail.includes('#stage-conclusion-2'),false);}
+  hold.resolve({ok:true});await tick();assert.equal(body(p).hidden,false);assert.equal(c.SCIENCE_GUIDES.guides[id].examples[index].diagram.description.includes(row.phrase),index===1);assert.equal(c.document.querySelectorAll('.worked-steps > li').length,8);
+  const saved=clone(a.state());c.App.rerender();await tick();assert.deepEqual(clone(a.state()),saved);const reload=runtime({mem:c.mem});assert.deepEqual(clone(reload.SubjectLearning.get('physics').state()),saved);assert.equal(c.Store.get().question_attempts.length,0);assert.deepEqual(Object.keys(c.Store.get().masteryEvidence),[]);
+  if(index===1)for(const mode of ['transaction','failed','pending','rejected']){const {c,a}=start(id,index);if(mode==='transaction')c.failWrites(true);else c.Store.flush=async()=>{if(mode==='rejected')throw Error('controlled');return mode==='pending'?{ok:true,pending:true}:{ok:false};};c.LearningUI.openCourse('physics',id);await tick();assert.equal(body(panel(c)).hidden,true);assert.equal(c.document.querySelector('[data-physics-stage="solution"]'),null);assert.equal(c.document.querySelector('#view').textContent.includes(row.phrase),false);if(mode==='transaction')assert.equal(a.context(id).referenceViews.length,0);c.failWrites(false);c.Store.flush=async()=>({ok:true});open(c,panel(c));await tick();assert.equal(body(panel(c)).hidden,false);assert.equal(edge(a,row,1).scope,row.scope);}
+ }
+ console.log('PASS THERM10 second-conclusion partial to THERM12 check, THERM12 second-conclusion core, first-example scopes unchanged; four save failures/retry, durable reload and zero attempts/mastery.');
+})().catch(e=>{console.error(e);process.exit(1);});

@@ -1,0 +1,634 @@
+/* ==========================================================================
+   reading-room.css — 精讲阅读室与学术纸墨排印基础样式
+   全站颜色与字体 Token 由 css/style.css 统一提供（「山岚宣纸 · 暗夜书桌」），
+   本文件不再重复覆写 :root / html[data-theme="dark"]:not([data-dark-paper="lamp"]) 基底变量。
+   ========================================================================== */
+
+body {
+  font-size: 15.5px;
+  line-height: 1.78;
+}
+
+html[data-paper="true"] body {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Ccircle cx='3' cy='3' r='0.5' fill='rgba(18,38,33,0.048)'/%3E%3C/svg%3E");
+  background-size: 6px 6px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"])[data-paper="true"] body {
+  background-image: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-size: inherit;
+}
+
+button,
+.btn {
+  min-height: 40px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .btn.primary {
+  color: #12201b;
+}
+
+/* ---------- 课程页眉与阶段导航 ---------- */
+.teaching-header {
+  margin: 1.25rem 0 1.35rem;
+  max-width: 78ch;
+}
+
+.teaching-header h2 {
+  font-family: var(--font-display, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif);
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.38;
+  letter-spacing: 0.015em;
+  color: var(--text);
+}
+
+.teaching-kicker {
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  color: var(--text-3);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.teaching-subtitle {
+  color: var(--text-2);
+  font-size: 15px;
+  line-height: 1.82;
+  max-width: 64ch;
+  margin-top: 8px;
+}
+
+.teaching-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.teaching-stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 1.25rem 0 1.4rem;
+}
+
+.teaching-stages .btn {
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 13.5px;
+  transition:
+    background-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1)),
+    color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.teaching-stages .btn[aria-current="step"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 650;
+}
+
+/* ---------- 精讲纸笺主体与侧栏 ---------- */
+.teaching-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 280px);
+  gap: 1.6rem;
+  align-items: start;
+}
+
+.teaching-sheet {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 3.2vw, 2.65rem);
+  box-shadow: var(--shadow);
+}
+
+.teaching-sheet > *,
+.physics-prose .card-body > * {
+  max-width: 78ch;
+}
+
+.teaching-lead {
+  font-size: 15.5px;
+  line-height: 1.94;
+  color: var(--text);
+}
+
+.teaching-sheet p,
+.worked-example p,
+.physics-prose p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.concept-block {
+  margin: 1.85rem 0;
+}
+
+.concept-block h3 {
+  font-size: 1.14rem;
+  font-weight: 650;
+  line-height: 1.52;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.concept-block p {
+  margin: 0.6rem 0;
+  font-size: 15.5px;
+  line-height: 1.94;
+}
+
+.teaching-list {
+  padding-left: 1.35rem;
+  line-height: 1.88;
+  font-size: 15px;
+}
+
+.teaching-list li + li {
+  margin-top: 0.55rem;
+}
+
+.teaching-actions,
+.self-check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 1.35rem 0;
+}
+
+.teaching-sidebar {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.teaching-sidebar .card {
+  margin: 0;
+}
+
+.teaching-sidebar .btn {
+  white-space: normal;
+  text-align: left;
+}
+
+/* ---------- 学术批注与例题排印 ---------- */
+.teaching-callout {
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface));
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.2rem;
+  margin: 1.3rem 0;
+}
+
+.teaching-callout.answer {
+  border-color: var(--ok);
+  background: color-mix(in srgb, var(--ok-soft) 52%, var(--surface));
+}
+
+.teaching-callout.caution {
+  border-color: var(--warn);
+  background: color-mix(in srgb, var(--warn-soft) 55%, var(--surface));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .teaching-callout {
+  background: color-mix(in srgb, var(--accent-soft) 24%, var(--surface-2));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .teaching-callout.answer {
+  background: color-mix(in srgb, var(--ok-soft) 24%, var(--surface-2));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .teaching-callout.caution {
+  background: color-mix(in srgb, var(--warn-soft) 24%, var(--surface-2));
+}
+
+.keypoint-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 72%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-radius: 6px;
+  padding: 1px 8px;
+}
+
+.teaching-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.worked-example {
+  margin: 1.2rem 0 1.65rem;
+}
+
+.worked-example h3 {
+  font-size: 1.18rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.worked-problem {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.15rem 1.3rem;
+  font-size: 15px;
+  line-height: 1.92;
+}
+
+.worked-steps {
+  padding-left: 1.45rem;
+  margin: 1.5rem 0;
+}
+
+.worked-steps > li {
+  padding-left: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.worked-steps > li::marker {
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.worked-steps strong {
+  font-size: 15px;
+}
+
+.worked-steps p {
+  margin: 0.45rem 0 0;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.worked-word-help,
+.worked-sentence-maps {
+  margin: 1.45rem 0;
+}
+
+.worked-word-help h4,
+.worked-sentence-maps h4 {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.worked-sentence-map {
+  margin: 1rem 0;
+  padding: 1.05rem 1.2rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.worked-sentence-map figcaption {
+  font-size: 12.5px;
+  color: var(--text-3);
+  margin-bottom: 6px;
+}
+
+.course-english,
+.sentence-map-source {
+  font-family: var(--font-display, Georgia, "Noto Serif SC", "Songti SC", serif);
+  font-size: 1.08rem;
+  line-height: 1.88;
+  color: var(--text);
+}
+
+.sentence-map-meaning {
+  color: var(--text-2);
+  font-size: 14.5px;
+}
+
+.anatomy-parts {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.anatomy-part {
+  flex: 1 1 150px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.72rem 0.85rem;
+  background: var(--surface);
+  min-width: 0;
+}
+
+.anatomy-part strong,
+.anatomy-part small,
+.anatomy-role {
+  display: block;
+}
+
+.anatomy-role {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.anatomy-part small {
+  font-size: 12.5px;
+  line-height: 1.62;
+  color: var(--text-2);
+  margin-top: 4px;
+}
+
+.contrast-card {
+  margin: 1.5rem 0;
+}
+
+.contrast-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.contrast-pair p {
+  padding: 1rem 1.15rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.contrast-rule {
+  font-weight: 600;
+  line-height: 1.82;
+}
+
+.study-details {
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  transition: border-color var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(.22, 1, .36, 1));
+}
+
+.study-details:hover {
+  border-color: var(--border-strong);
+}
+
+.study-details > summary {
+  padding: 0.85rem 1.05rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.study-details > div {
+  padding: 0 1.05rem 1.05rem;
+}
+
+.reference-save-state {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--text-3);
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.reference-save-state[role="alert"] {
+  color: var(--bad);
+}
+
+.self-check-status {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.practice-hints {
+  margin: 1rem 0;
+}
+
+/* ---------- 教学图解与公式容器 ---------- */
+.teaching-diagram {
+  margin: 1.35rem 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.teaching-diagram figcaption {
+  font-weight: 650;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.teaching-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+}
+
+.diagram-nodes {
+  padding-left: 1.3rem;
+}
+
+.diagram-nodes li {
+  margin: 0.85rem 0;
+}
+
+.diagram-grid { stroke: var(--border); stroke-width: 1; }
+.diagram-axis { stroke: var(--text-2); stroke-width: 1.5; }
+.diagram-curve { stroke: var(--accent); stroke-width: 3; fill: none; stroke-linejoin: round; }
+.diagram-level { stroke: var(--text-2); stroke-width: 2; stroke-dasharray: 8 5; }
+.diagram-point { fill: var(--accent); }
+.diagram-tick { fill: var(--text); font-size: 14.5px; font-family: inherit; }
+
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+}
+
+@media (max-width: 1050px) {
+  .teaching-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .teaching-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  body { font-size: 15.5px; }
+  .teaching-sidebar,
+  .contrast-pair { grid-template-columns: minmax(0, 1fr); }
+  .teaching-sheet { padding: 1.2rem; border-radius: 12px; }
+  .teaching-stages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .teaching-stages .btn { font-size: 13.5px; min-height: 44px; white-space: normal; }
+  .anatomy-part { flex-basis: 130px; }
+  .teaching-actions .btn,
+  .self-check-actions .btn { min-height: 44px; }
+}
+
+/* Equal-unit conic models: distinguish finite intersections from tangency. */
+.conic-diagram { min-width: 0; }
+.conic-scroll { max-width: 100%; overflow-x:auto; overscroll-behavior-x:contain; }
+.conic-scroll:focus-visible,
+.conic-controls .btn:focus-visible,
+.conic-model summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.conic-controls .btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 650; }
+.teaching-diagram .conic-visual { min-width:850px; max-width:950px; overflow:hidden; }
+.conic-diagram .diagram-tick { font-size: 14px; }
+.conic-diagram .diagram-axis { fill: none; }
+.conic-diagram .conic-window { fill: none; stroke: var(--border-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+.conic-diagram .conic-curve { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.conic-diagram .conic-current { fill: none; stroke: var(--warn); stroke-width: 2.7; stroke-dasharray:9 5; stroke-linecap: round; stroke-linejoin: round; }
+.conic-diagram .conic-tangent { fill: none; stroke: var(--text); stroke-width: 2; stroke-dasharray:2 5; stroke-linecap: round; stroke-linejoin: round; }
+.conic-diagram .conic-point { fill:var(--surface); stroke: var(--text); stroke-width: 2.5; }
+.conic-diagram .conic-ledger { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+.conic-diagram .conic-limitation { padding: 14px 18px; border-left: 3px solid var(--warn); border-radius: 0 8px 8px 0; background: var(--warn-soft); color: var(--text); }
+.conic-diagram .conic-model { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 18px; }
+.conic-diagram .conic-model summary { cursor: pointer; color: var(--text-2); }
+
+/* Recreated linkage styles around the recovered native renderer. */
+.linkage-scroll{overflow-x:auto;overscroll-behavior-x:contain;border-radius:10px}
+.linkage-scroll:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px}
+.teaching-diagram .linkage-visual{min-width:850px;max-width:950px;overflow:hidden}
+.linkage-phase-panel,.linkage-count-panel{margin:1.4rem 0}
+.linkage-count-panel{border-top:1px solid var(--border-strong);padding-top:1rem}
+.linkage-controls .btn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:650}
+.linkage-status,.linkage-separation{font-size:14px;color:var(--text-2)}
+.linkage-diagram .linkage-card{fill:var(--surface);stroke:var(--border);stroke-width:1}
+.linkage-diagram .linkage-origin-a{stroke:var(--accent);stroke-width:4;fill:none;stroke-linejoin:round}
+.linkage-diagram .linkage-origin-b{stroke:var(--warn);stroke-width:4;fill:none;stroke-dasharray:8 5;stroke-linejoin:round}
+.linkage-diagram .linkage-allele{fill:var(--surface);stroke:var(--text-2);stroke-width:1}
+.linkage-diagram .linkage-flow,.linkage-diagram .linkage-sister-pair{fill:none;stroke:var(--text-2);stroke-width:1.5}
+.linkage-diagram .linkage-scale{stroke:var(--border-strong);stroke-width:1}
+.linkage-diagram .linkage-parent-bar{fill:var(--accent)}
+.linkage-diagram .linkage-recombinant-bar{fill:var(--warn)}
+.linkage-diagram .linkage-crossing{fill:var(--text)}
+
+/* ---------- 课程内文本选中质感（「山岚宣纸 · 暗夜书桌」竹青柔光下划线） ---------- */
+::selection {
+  background-color: rgba(26, 94, 82, 0.16);
+  background-color: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: inherit;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) ::selection {
+  background-color: rgba(122, 184, 163, 0.22);
+  background-color: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: inherit;
+}
+
+.course-study::selection,
+.course-study ::selection,
+.teaching-sheet::selection,
+.teaching-sheet ::selection,
+.science-reading::selection,
+.science-reading ::selection,
+.unified-lesson-player::selection,
+.unified-lesson-player ::selection,
+.physics-study::selection,
+.physics-study ::selection,
+.physics-prose::selection,
+.physics-prose ::selection,
+.learning-focus::selection,
+.learning-focus ::selection,
+.paper-study::selection,
+.paper-study ::selection,
+.study-assist-panel::selection,
+.study-assist-panel ::selection {
+  background-color: rgba(26, 94, 82, 0.09);
+  background-color: color-mix(in srgb, var(--accent) 9%, transparent);
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-color: rgba(26, 94, 82, 0.78);
+  text-decoration-color: color-mix(in srgb, var(--accent) 80%, transparent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .course-study::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .course-study ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .teaching-sheet::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .teaching-sheet ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .science-reading::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .science-reading ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .unified-lesson-player::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .unified-lesson-player ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .physics-study::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .physics-study ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .physics-prose::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .physics-prose ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .learning-focus::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .learning-focus ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .paper-study::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .paper-study ::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .study-assist-panel::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .study-assist-panel ::selection {
+  background-color: rgba(122, 184, 163, 0.14);
+  background-color: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: inherit;
+  text-decoration-color: rgba(122, 184, 163, 0.85);
+  text-decoration-color: color-mix(in srgb, var(--accent) 85%, transparent);
+}
+
+#view input::selection,
+#view textarea::selection,
+.study-assist-panel input::selection,
+.study-assist-panel textarea::selection,
+.focus-pause-overlay input::selection,
+.focus-pause-overlay textarea::selection {
+  background-color: rgba(26, 94, 82, 0.2);
+  background-color: color-mix(in srgb, var(--accent) 20%, transparent);
+  color: inherit;
+  text-decoration-line: none;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) #view input::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) #view textarea::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .study-assist-panel input::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .study-assist-panel textarea::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .focus-pause-overlay input::selection,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .focus-pause-overlay textarea::selection {
+  background-color: rgba(122, 184, 163, 0.26);
+  background-color: color-mix(in srgb, var(--accent) 26%, transparent);
+  color: inherit;
+  text-decoration-line: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

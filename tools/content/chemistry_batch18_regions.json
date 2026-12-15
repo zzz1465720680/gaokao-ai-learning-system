@@ -1,0 +1,2791 @@
+{
+  "author_head": "3a32bf034e17528b114e39d37837e4a6aeab28d4",
+  "mapping_policy": "Exact accepted author reason locators grouped by actual displayed panel. Same-question core only where original conclusion is shown; cross-question partial unless individually overridden. Full SVG plus fallback share one gated panel.",
+  "integration_decisions": {
+    "review_boundary": "Integration self-check; historical independent author scientific review reused, not a new independent review.",
+    "added_contacts": [
+      {
+        "knowledge_id": "CHEM-PRIN-0035",
+        "region": "example1",
+        "question_id": "CHEM-PRIN-0035-APPLY-1",
+        "scope": "partial-answer",
+        "detail": "本例明确甲醇碳负二到正四的六电子计量，是题1氧气量计算的局部前提；没有0.10mol甲醇、0.60mol总电子或0.15mol氧气结论。"
+      },
+      {
+        "knowledge_id": "CHEM-PRIN-0039",
+        "region": "example1",
+        "question_id": "CHEM-PRIN-0039-APPLY-1",
+        "scope": "partial-answer",
+        "detail": "本例明确供电子使Fe作阴极并抑制失电子溶解，接触题1保护铁的局部机制；本面板是外加电源，不含Zn牺牲阳极或Zn→Fe具体电子流结论。"
+      }
+    ]
+  },
+  "lessons": {
+    "CHEM-PRIN-0035": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "电子外路及氧化/还原界面为该题局部先修接触；不提供Host充电反式或Zn/Fe实际保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。 SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "电子外路及氧化/还原界面为该题局部先修接触；不提供Host充电反式或Zn/Fe实际保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。 SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "n(O₂)=0.60/4=0.15mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "CH₃OH+8OH⁻→CO₃²⁻+6H₂O+6e⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "价态升高量乘该元素原子数给电子当量",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "价态升高量乘该元素原子数给电子当量",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "价态升高量乘该元素原子数给电子当量",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "价态升高量乘该元素原子数给电子当量",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "价态升高量乘该元素原子数给电子当量",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边各加6OH⁻并约水",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子走外导线与负载",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "电子外路及氧化/还原界面为该题局部先修接触；不提供Host充电反式或Zn/Fe实际保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子走外导线与负载",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "电子外路及氧化/还原界面为该题局部先修接触；不提供Host充电反式或Zn/Fe实际保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子在电解质中参与电荷补偿",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子在电解质中参与电荷补偿",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "匹配0.15mol O₂",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "CH₃OH+8OH⁻→CO₃²⁻+6H₂O+6e⁻",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电荷两边−8",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "0.10mol完全氧化给0.60mol e",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "外电路电子、内部离子",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "外电路电子、内部离子",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "外电路电子、内部离子",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "外电路电子、内部离子",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "需0.15mol O₂，燃料提供0.60mol e⁻；在所给CO₂终态总式为2CH₃OH+3O₂→2CO₂+4H₂O。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同过程电子守恒",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同过程电子守恒",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同过程电子守恒",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同过程电子守恒",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同过程电子守恒",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=0.10mol×6=0.60mol",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=0.10mol×6=0.60mol",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本例明确甲醇碳负二到正四的六电子计量，是题1氧气量计算的局部前提；没有0.10mol甲醇、0.60mol总电子或0.15mol氧气结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "CH₃OH+8OH⁻→CO₃²⁻+6H₂O+6e⁻。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边各加6OH⁻并约水",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "需O₂ 0.15 mol（两有效数字）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "CH₃OH+8OH⁻ → CO₃²⁻+6H₂O+6e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "另补O₂+2H₂O+4e⁻ → 4OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边加6OH⁻并约水",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "n(e)=6×0.10=0.60 mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "燃料侧氧化（−/阳极）；氧气侧还原（+/阴极）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "燃料侧氧化（−/阳极）；氧气侧还原（+/阴极）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子补偿（路径示意）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子补偿（路径示意）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "题1结论：0.15mol O₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "CH₃OH+8OH⁻→CO₃²⁻+6H₂O+6e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "本区展示价态/物质量换算转移e及等e计量的局部方法，支持该相关题的方法接触；未给Mn的5e、Cu的2e、NO的3e、银1e或该题完整数值/产物，不记完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "另补碱性氧半式",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两边加6OH并约水",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-1",
+              "reason": "本区展示酸式转碱式需保水/OH/电荷的局部守恒方法（回顾只给电荷检查）；实际甲醇6e而非H₂2e，未给该题H₂+2OH终式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "6×0.10=0.60mol e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "当前区确有燃料mol乘已定6e得到电子物质量的局部量换算，只支持相同计量方法；没有37的It/F/效率/Cu或38的M/3.6与比容量数值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子沿外导线由燃料侧经负载到氧气侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子沿外导线由燃料侧经负载到氧气侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "SVG有燃料/氧气反应角色与电子外线；备用/回顾只给实际外电子和内离子通路的局部先修，不从图借角色。没有Host充电逆式、Zn/Fe对象或保护方向 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子补偿",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子补偿",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际本区有内离子/外电子及局部电荷补偿这一关键前提；other只通路，不借其他区域反应。没有Na选择膜、二价权重、水还原或目标迁移量；示例没有这句不标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0038": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "268.055…mAh/g",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "LiₓHost→Host+xLi⁺+xe⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q=n(e)F；恒流时Q=It",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负端供e",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺通过电解质",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺通过电解质",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "每mol可逆转移z mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阳极始终氧化、阴极始终还原",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "LiₓHost→Host+xLi⁺+xe⁻",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "约268mAh/g",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "充电反向脱锂放e，是阳极",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mAh=3.6C",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺走电解质",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺走电解质",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "充电该电极阳极/氧化",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "充电反向脱锂放e，是阳极",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "理论比容量约268mAh/g，分母是题给活性材料质量。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Q=1×96500=96500C",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆n(e)=1mol",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "充电主反应为脱锂并放出电子，发生氧化，是充电阳极；物理电极不更换。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "负端供另一阴极",
+              "locator": "/examples/1/steps/3",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子从主体到电解质",
+              "locator": "/examples/1/steps/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子从主体到电解质",
+              "locator": "/examples/1/steps/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "消耗e是还原",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子在产物侧，发生氧化",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0038-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0037-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-1",
+            "CHEM-PRIN-0037-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0037",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Csp=1×96500/(3.6×100)≈268 mAh/g",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "理想充电：脱锂、放e、氧化 → 阳极",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "另一阴极由源负端供e闭合",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺与e⁻从不同通路",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺与e⁻从不同通路",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1 mol材料 → 1 mol e → 96500 C",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "放电时该电极还原 → 阴极/正极",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "充电：LiₓHost → Host+xLi⁺+xe⁻（氧化）",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "题1结论：约268mAh/g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "充电脱锂放e、氧化阳极",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-1",
+              "reason": "本区给电荷量与F/单位换算（回顾只给mAh转C），已接触电量方法；只有概念还明确Q=It，不把其他区补来，未给Cu2e、80%效率及.0400mol答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "另一阴极由负端供e闭合",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区明确电源负端供阴极e，可用于外加保护铁的关键供e推理；未直接指定目标Fe或工程保护条件 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺到电解质",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Li⁺到电解质",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "实际Li⁺与外路e的电荷补偿和不同通路是膜题的局部方法接触，未给Na专一/二价迁移选择性、OH生成或.20/.15mol结果 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0036-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0037-APPLY-2",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "1mol材料→1mol e→96500C",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "概念给每mol材料转移z mol e的电子量口径，示例/图/备用只给本题1:1物质量对应这一计量步骤。未给Mn5e、Cu2e、NO3e、Cl2e、Ag1e或甲醇6e，以及目标产量/效率；不由F/通式补具体答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "放电还原阴极/正极",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区给e消费/阴极还原或阳极氧化对应这一角色判断前提；other只是充电阳极氧化，正负方向不可照套。未指定Zn/Fe身份、供e方向或牺牲保护完整判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "可逆充电反向LiₓHost→Host+xLi⁺+xe",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "本区实际展示氧化失电子写在产物侧这一半反应局部方法，接触甲醇阳极题的方法；未教甲醇6e、8OH、水6、碳酸根或介质转换，不当该题配平答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-PRIN-0039": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-STRC-0023-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-STRC-0023-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0023",
+              "scope": "partial-answer",
+              "detail": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "实际金属Fe氧化为FeII供2e，是该反应题的局部关键半式；不含FeIII得1e、2:1配比、3FeII或残酸产氢，不记完整反应/终态 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0023",
+              "scope": "partial-answer",
+              "detail": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Zn为阳极被消耗",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "铁接负端",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "辅助阳极产物由电極材料/电解液决定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "“更硬”不足以保证耐蚀、韧性和熔点都更高",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "reason": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Fe→Fe²⁺+2e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "实际金属Fe氧化为FeII供2e，是该反应题的局部关键半式；不含FeIII得1e、2:1配比、3FeII或残酸产氢，不记完整反应/终态 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "辅助阳极失e进入外电路",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子通路需闭合",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子通路需闭合",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电解质电流由离子承担",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "reason": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn阳极消耗，e沿金属Zn→Fe",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "铁接直流源负端得e阴极化",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e→4OH",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn阳极消耗",
+              "locator": "/recap/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不能固定水氧化",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "更硬不自动推出耐蚀、韧性、熔点全增",
+              "locator": "/pitfalls/3",
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "reason": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e→4OH",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "辅助阳极接正端",
+              "locator": "/recap/1",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同液体离子通路与金属电子通路闭合",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同液体离子通路与金属电子通路闭合",
+              "locator": "/recap/2",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "同液体离子通路与金属电子通路闭合",
+              "locator": "/recap/2",
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "reason": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-STRC-0023-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0023",
+              "scope": "partial-answer",
+              "detail": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Zn阳极被消耗，Fe阴极被保护；电子沿金属连接Zn→Fe。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e⁻",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻→4OH⁻",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子运动与外部金属电子运动共同闭合",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子运动与外部金属电子运动共同闭合",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "内部离子运动与外部金属电子运动共同闭合",
+              "locator": "/examples/0/steps/3",
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "reason": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e⁻",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-ELEM-0008-APPLY-2",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0039-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0008",
+              "scope": "partial-answer",
+              "detail": "实际金属Fe氧化为FeII供2e，是该反应题的局部关键半式；不含FeIII得1e、2:1配比、3FeII或残酸产氢，不记完整反应/终态 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "partial-answer",
+              "detail": "本例明确供电子使Fe作阴极并抑制失电子溶解，接触题1保护铁的局部机制；本面板是外加电源，不含Zn牺牲阳极或Zn→Fe具体电子流结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "铁构件应接直流电源负极，得e成为阴极；另一辅助电极接正端承担阳极过程。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不擅固定水氧化",
+              "locator": "/examples/1/assumptions/1",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Fe→Fe²⁺+2e⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0008-APPLY-2",
+              "reason": "实际金属Fe氧化为FeII供2e，是该反应题的局部关键半式；不含FeIII得1e、2:1配比、3FeII或残酸产氢，不记完整反应/终态 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "辅助阳极接正端失e",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-PRIN-0039-APPLY-1",
+            "CHEM-PRIN-0039-APPLY-2",
+            "CHEM-PRIN-0034-APPLY-2",
+            "CHEM-PRIN-0033-APPLY-1",
+            "CHEM-PRIN-0036-APPLY-2",
+            "CHEM-STRC-0023-APPLY-2",
+            "CHEM-PRIN-0035-APPLY-1",
+            "CHEM-PRIN-0038-APPLY-2",
+            "CHEM-PRIN-0040-APPLY-1",
+            "CHEM-PRIN-0040-APPLY-2",
+            "CHEM-STRC-0023-APPLY-1",
+            "CHEM-PRIN-0035-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0034",
+              "scope": "partial-answer",
+              "detail": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0033",
+              "scope": "partial-answer",
+              "detail": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0036",
+              "scope": "partial-answer",
+              "detail": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0023",
+              "scope": "partial-answer",
+              "detail": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0038",
+              "scope": "partial-answer",
+              "detail": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0040",
+              "scope": "partial-answer",
+              "detail": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0023",
+              "scope": "partial-answer",
+              "detail": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0035",
+              "scope": "partial-answer",
+              "detail": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "knowledge_id": "CHEM-PRIN-0039",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Zn阳极消耗；Fe阴极受保护",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "铁接负端，得e/还原 → 阴极",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻ → 4OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn → Zn²⁺+2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "辅助阳极不固定水氧化",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "更硬不能推出耐蚀、韧性、熔点全更高",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "reason": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e⁻ → 4OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阴极得e：源负端 → Fe；辅助阳极连正端",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "液内离子闭合",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "液内离子闭合",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "金属e：Zn → Fe",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "reason": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn → Zn²⁺+2e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn阳极消耗、Fe阴极被保护",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Fe接负端、阴极受保护",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0039-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e→4OH",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0034-APPLY-2",
+              "reason": "本区给或明确指向共同的碱性氧还原半式，已接触该合并题氧半反应；仍未给H₂氧化半式及2H₂+O₂总式 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0033-APPLY-1",
+              "reason": "本区实际给Zn氧化/外路电子；除回顾只给方向外其余区域还明确每Zn2e，故触及原电池题Zn侧关键部分，未给.10mol及Cu²⁺半式，不借他区补完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "反应不固定水氧化",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0036-APPLY-2",
+              "reason": "本区明确阳极主反应取决材料/溶液且不能固定水氧化，接触换铜阳极题的关键条件警示；未展开Cu→Cu²⁺+2e或实际产物 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "更硬不保证耐蚀、韧性、熔点全更高",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0023-APPLY-2",
+              "reason": "当前区直接给合金单一硬度不足推出其余三性质，属关键判断接触；未提供具体合金测量或关系，示例区没有该推论未映射 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "O₂+2H₂O+4e→4OH",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-1",
+              "reason": "本区给O₂每分子接受4e的具体关键半式前提，支持氧需求计量；没有甲醇6e、.10/.15mol或CO₂终态总式，不当完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "正端抽辅助阳极e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0038-APPLY-2",
+              "reason": "当前区给外源阳极氧化/失e并接正端的局部角色前提；没有Host逆式、脱Li或原放电状态，不能当该题完整角色解释 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "液内离子闭合",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-1",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "液内离子闭合",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0040-APPLY-2",
+              "reason": "本区实际讲液内离子/金属电子两通路闭合，属于膜题载流补偿的局部关键前提；未给Na专一性、二价每mol两电荷、阴极水还原或.20/.15mol结果，不从主题推完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子沿金属Zn→Fe",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0023-APPLY-1",
+              "reason": "当前区明确实际金属e与液内离子两类载流通路区别，触及金属电子导电前提；并未说明铜固态离域电子、熔化并非首次产生载流子或离子晶体固态迁移受限，不以此局部通路当全部原题论证 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Zn→Zn²⁺+2e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-PRIN-0035-APPLY-2",
+              "reason": "当前区实际氧化半反应把失去的e写产物侧，这是甲醇氧化半式的一项局部方法前提；对象是Zn/2e，不给甲醇6e、8OH、水6、碳酸根或酸转碱配平，不称完整配平答案；回顾无实际式不借本区标 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0001-APPLY-1",
+            "CHEM-STRC-0001-APPLY-2",
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0008-APPLY-1",
+            "CHEM-BASE-0005-APPLY-2",
+            "CHEM-STRC-0005-APPLY-2",
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "本区给氯离子多1e的直接计数与半径还需电子云/同定义限制，接触该题解释的一部分；未给半径大小结论 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。 当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "本区明确等电子与元素身份分开、总e不能直接定半径的局部限制，未给Na⁺/Mg²⁺具体Z、10e或核电荷大小，不写大小答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。 当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0005",
+              "scope": "partial-answer",
+              "detail": "本区明确离子晶体计数不能统称分子，直接接触Na₂SO₄题的对象选择，未给.10NA化学式单位的具体值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "partial-answer",
+              "detail": "本区实际例把核Z与中性原子总e相等相连，是由中性总e反认Z的一项直接计数前提；实际C6或Fe26并非目标17，未给轨道上标求和、最高n3、价7/Cl及周期族位置 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "p26，n56−26=30，e26−3=23",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "互为同位素核素",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e26−3=23",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "reason": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "氯离子相对中性氯多一个电子",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "reason": "本区给氯离子多1e的直接计数与半径还需电子云/同定义限制，接触该题解释的一部分；未给半径大小结论 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "等电子体也不必同元素",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "reason": "本区明确等电子与元素身份分开、总e不能直接定半径的局部限制，未给Na⁺/Mg²⁺具体Z、10e或核电荷大小，不写大小答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "不能把离子晶体统称分子",
+              "locator": "/concepts/4/body",
+              "question_id": "CHEM-BASE-0005-APPLY-2",
+              "reason": "本区明确离子晶体计数不能统称分子，直接接触Na₂SO₄题的对象选择，未给.10NA化学式单位的具体值 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e=Z−q",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "reason": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "若各为中性原子则各6电子",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "reason": "本区实际例把核Z与中性原子总e相等相连，是由中性总e反认Z的一项直接计数前提；实际C6或Fe26并非目标17，未给轨道上标求和、最高n3、价7/Cl及周期族位置 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "p26/n30/e23",
+              "locator": "/recap/0",
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "金刚石/石墨为同素异形体",
+              "locator": "/recap/1",
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e23",
+              "locator": "/recap/0",
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "reason": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "q+电子做减法，q−做加法",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "q+电子做减法，q−做加法",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "q+电子做减法，q−做加法",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "reason": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0001-APPLY-1",
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0008-APPLY-1",
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0005-APPLY-2",
+            "CHEM-STRC-0007-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0007",
+              "scope": "partial-answer",
+              "detail": "本区实际例把核Z与中性原子总e相等相连，是由中性总e反认Z的一项直接计数前提；实际C6或Fe26并非目标17，未给轨道上标求和、最高n3、价7/Cl及周期族位置 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "质子26，中子30，电子23；该核素的A56/Z26不因失3e而改变。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子23",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "reason": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阴离子改e=Z+|q|",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "阴离子改e=Z+|q|",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "右上3+表示少3e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "reason": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "中性Fe应有26e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-STRC-0007-APPLY-1",
+              "reason": "本区实际例把核Z与中性原子总e相等相连，是由中性总e反认Z的一项直接计数前提；实际C6或Fe26并非目标17，未给轨道上标求和、最高n3、价7/Cl及周期族位置 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0001-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "¹²C与¹⁴C互为同位素核素；金刚石与石墨互为同素异形体。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0001-APPLY-1",
+            "CHEM-STRC-0001-APPLY-2",
+            "CHEM-STRC-0005-APPLY-1",
+            "CHEM-STRC-0008-APPLY-1",
+            "CHEM-STRC-0008-APPLY-2",
+            "CHEM-STRC-0005-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0008",
+              "scope": "partial-answer",
+              "detail": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0005",
+              "scope": "partial-answer",
+              "detail": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0001",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "质子26 / 中子30 / 电子23",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "金刚石/石墨：同素异形体（碳单质结构异）",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "电子23",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "reason": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子电子数还需电荷",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "离子电子数还需电荷",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e=Z−3=23",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "reason": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "p26/n30/e23",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0001-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "前者同位素核素，后者同素异形体",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0001-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e23",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0005-APPLY-1",
+              "reason": "实际同Fe³⁺23电子直接触及排布题的总电子核账；未给[Ar]3d⁵或移除4s规则，不当完整排布答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e=26−3=23",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0008-APPLY-1",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e=26−3=23",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0008-APPLY-2",
+              "reason": "当前区给离子电荷与电子数增减的实际计数前提，支持相关题先查是否等电子/氯得e的局部方法；图只说需电荷、备用只给Fe减3、示例迁移给阴离子加法，各按各区强度。未给Na⁺/Mg²⁺10e或Cl具体1e、更未给半径大小/可比定义或吸引论证，不借概念区Cl专例与半径警示 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "e=26−3=23",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0005-APPLY-2",
+              "reason": "当前区展示普通阳离子失q电子的电荷/总电子计数，支持Cu⁺/Cu²⁺形成后的总电子核账这一局部方法；具体模型为Fe，不给Cu总e28/27、4s先去、d¹⁰/d⁹或铜配位性质，不算d排布完整答案 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-STRC-0002": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-STRC-0002-APPLY-1",
+            "CHEM-STRC-0002-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Ar=35×.75+37×.25=35.5",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "x=.20",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两个正权重的平均值在两端点之间",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "两个正权重的平均值在两端点之间",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "Ar=35.5",
+              "locator": "/recap/0",
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "轻数目x=.20",
+              "locator": "/recap/1",
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "正权重归一、端点核查",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "正权重归一、端点核查",
+              "locator": "/recap/2",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-STRC-0002-APPLY-1"
+          ],
+          "cross_question_exposures": [],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "平均相对原子质量35.5（无量纲）。",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-STRC-0002-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "较轻同位素原子数分数0.20（20%）；若另求质量分数，约18.5%。",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "10x+11(1−x)=10.8",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "10x+11(1−x)=10.8",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-STRC-0002-APPLY-1",
+            "CHEM-STRC-0002-APPLY-2",
+            "CHEM-BASE-0022-APPLY-1",
+            "CHEM-BASE-0022-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0022",
+              "scope": "partial-answer",
+              "detail": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "knowledge_id": "CHEM-STRC-0002",
+              "scope": "core-answer",
+              "detail": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Ar=35.5，无量纲",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "轻数目x=.20",
+              "locator": "svg:text",
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "正权重平均须在10和11之间",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "正权重平均须在10和11之间",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "题1结论Ar35.5无量纲",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0002-APPLY-1",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "轻数目20%",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-STRC-0002-APPLY-2",
+              "reason": "本区已有本题关键方法或答案，具体强弱以摘录为准；讲解后已接触，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "平均正权重须在端点间",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0022-APPLY-1",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            },
+            {
+              "excerpt": "平均正权重须在端点间",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0022-APPLY-2",
+              "reason": "当前区给两类按数目加权/端点范围的方法；对象是同位素无量纲而相关题为气体组分摩尔质量，仅方法接触，未给He/O₂ .50或N₂/CO₂ 26<28的完整数值判断 只按当前区域实际内容，不从其他区借结论，不作陌生独立能力证据。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

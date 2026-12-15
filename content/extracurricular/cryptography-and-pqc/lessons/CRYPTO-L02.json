@@ -1,0 +1,154 @@
+{
+  "id": "CRYPTO-L02",
+  "course_id": "cryptography-and-pqc",
+  "order": 2,
+  "part_id": "part-1",
+  "part_title": "第一篇 · 序幕与地基：风暴悬念、信息论与对称哈希",
+  "title": "从凯撒到图灵与香农：古典密码的覆灭与信息论奠基",
+  "subtitle": "为什么 26! 种替换挡不住一支羽毛笔，恩尼格玛败给了哪道裂缝，以及香农如何定义完美保密",
+  "estimated_minutes": 16,
+  "tags": ["词频分析", "恩尼格玛", "柯克霍夫原则", "一次性密码本", "香农信息论"],
+  "lead": "在芯片与互联网出现之前，人类和密信已经缠斗了整整两千多年。从古罗马凯撒大帝把字母往后错开三位，到中世纪拥有 4 亿亿亿种钥匙却被一支羽毛笔轻松掀翻的单表替换，再到二战期间拥有超过一亿亿种齿轮组合、却在布莱切利园的轰鸣声中轰然倒塌的德军恩尼格玛密码机，古典密码学反复上演着同一种宿命：设计者总以为“组合够多、机器够复杂”就万无一失，破译者却总能在语言的统计指纹与机械结构的细微破绽里撕开缺口。直到 1949 年，克劳德·香农发表了一篇薄薄的论文，首次用严谨的数学概率把“什么是真正的保密”钉在了科学基石之上——也正是从那一刻起，密码学告别了工匠的猜谜游戏，正式迈入了信息论与现代数学的殿堂。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、从凯撒移位到单表替换：为什么 26! 种钥匙还是败给了一支羽毛笔？",
+      "paragraphs": [
+        "两千多年前，当尤利乌斯·凯撒在高卢战场上给远方副将传递军令时，他用了一种今天小学生五分钟就能学会的加密法：把字母表里的每一个字母统一往后挪三位——A 变成 D，B 变成 E，C 变成 F，到了末尾再绕回开头。这种**凯撒密码（Caesar Cipher）**在识字率极低的古罗马时代勉强够用，但从现代视角看它脆弱得像一层窗户纸：英文字母表只有 26 个字母，除去原地不动的 0 位，总共也就 25 种可能的钥匙。敌人哪怕只靠肉眼，把密文挨个往回移 1 位、2 位、3 位……最多试二十五下，明文就会像水落石出一样浮现出来。",
+        "为了堵住“钥匙太少”的漏洞，后世的密信匠人们很快想出了一个看似无敌的升级版——**单表替换密码（Monoalphabetic Substitution）**。既然统一移位太死板，那干脆把 26 个字母彻底打乱洗牌，给每个字母随机指定一个独一无二的替身：比如 A 换成 Q，B 换成 M，C 换成 Z……请用高中排列组合算一下，这下钥匙总数变成了多少？整整 $26! \\approx 4.03 \\times 10^{26}$ 种！别说中世纪的手抄员，就算把今天全世界的个人电脑连成一片挨个穷举，也要算上几百万年。欧洲宫廷的贵族与间谍曾深信不疑：这把锁人类永远也打不开。",
+        "可谁也没想到，早在公元 9 世纪的巴格达“智慧宫”，一位博学的阿拉伯学者**肯迪（Al-Kindi）**就已经用一支羽毛笔和几张羊皮纸，给单表替换密码判了死刑。肯迪在研究古籍文本时敏锐地发现了一个被所有密码匠忽略的真相：**人类语言绝不是均匀随机的字母汤，而是带着鲜明统计指纹的冗余系统**。在英语文章里，字母 E 的出场率常年高居 12.7% 左右，紧随其后的是 T（9.1%）、A（8.2%）、O（7.5%）、I（7.0%）、N（6.7%），而 Z、Q、X 这几个冷门字母加起来还不到 0.5%；不仅单个字母有脾气，两个字母连在一起的频率（如 TH、HE、IN）以及常见三字母短词（THE、AND）也像生物的 DNA 一样稳定。",
+        "单表替换密码致命的硬伤在于：它只给字母换了件“马甲”，却原封不动地保留了每个字母的出场次数和左右邻居关系！只要截获一段几百字的密文，破译者根本不需要去碰那 $4 \\times 10^{26}$ 把钥匙——只需要拿鹅毛笔统计一下密文里哪个怪符号出现得最勤，多半就是 E；再顺着高频双字母组合和单字母词（A 或 I）像玩填字游戏一样顺藤摸瓜，往往一盏茶的工夫，整张替换表就会在纸上原形毕露。1587 年，苏格兰玛丽女王正是因为寄出的刺杀密信被英国密码专家用词频分析法逐字还原，最终走上了断头台。",
+        "为了掩盖字母的统计指纹，十六世纪的学者又发明了号称“不可破译之密码”的**维吉尼亚密码（Vigenère Cipher）**：不再只用一张替换表，而是选一个秘密关键词（比如 `LEMON`），让明文的第 1 个字母按 L 移位、第 2 个按 E 移位、第 5 个按 N 移位，第 6 个再循环回到 L。这样同一个字母 E 在密文里一会儿变成 P，一会儿变成 I，表面上看词频曲线一下子被熨平了许多。它整整威风了三百年，直到十九世纪普鲁士军官卡西斯基（Kasiski）和英国数学家巴贝奇指出它的软肋：**关键词是周期性循环的**！只要在长密文里找到反复出现的相同片段、求它们间距的最大公约数（或者用弗里德曼后来发明的“重合指数法”），就能精准锁定关键词长度 $L$；一旦知道了 $L$，把密文每隔 $L$ 个字母挑出来单独排成一列，每一列就瞬间退化回一把最普通的凯撒密码，词频分析照样手到擒来。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l02-1",
+        "title": "词频分析如何绕过 26! 暴力墙，一举攻破单表替换密码",
+        "caption": "单表替换虽然把密钥空间撑大到 4 × 10²⁶，却完整保留了自然语言的频率分布峰值；破译者只需对齐密文与英语统计柱状图，即可在几分钟内复原映射表。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='354' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='189' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>标准英语明文字母频率指纹（Top 8）</text><line x1='42' y1='206' x2='342' y2='206' stroke='var(--ec-muted)' stroke-width='1.3'/><rect x='54' y='74' width='24' height='132' rx='3' fill='var(--ec-accent)' fill-opacity='0.82'/><text x='66' y='68' text-anchor='middle' font-size='9.5' fill='var(--ec-accent)'>12.7%</text><text x='66' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>E</text><rect x='90' y='112' width='24' height='94' rx='3' fill='var(--ec-accent)' fill-opacity='0.68'/><text x='102' y='106' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>9.1%</text><text x='102' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>T</text><rect x='126' y='121' width='24' height='85' rx='3' fill='var(--ec-accent)' fill-opacity='0.62'/><text x='138' y='115' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>8.2%</text><text x='138' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>A</text><rect x='162' y='128' width='24' height='78' rx='3' fill='var(--ec-accent)' fill-opacity='0.55'/><text x='174' y='122' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>7.5%</text><text x='174' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>O</text><rect x='198' y='134' width='24' height='72' rx='3' fill='var(--ec-accent)' fill-opacity='0.50'/><text x='210' y='128' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>7.0%</text><text x='210' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>I</text><rect x='234' y='137' width='24' height='69' rx='3' fill='var(--ec-accent)' fill-opacity='0.46'/><text x='246' y='131' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>6.7%</text><text x='246' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>N</text><rect x='270' y='141' width='24' height='65' rx='3' fill='var(--ec-accent)' fill-opacity='0.42'/><text x='282' y='135' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>6.3%</text><text x='282' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>S</text><rect x='306' y='143' width='24' height='63' rx='3' fill='var(--ec-accent)' fill-opacity='0.38'/><text x='318' y='137' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>6.1%</text><text x='318' y='222' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>H</text><text x='189' y='244' text-anchor='middle' font-size='10' fill='var(--ec-muted)'>自然语言高度不均匀 → 携带鲜明统计特征</text><line x1='368' y1='135' x2='388' y2='135' stroke='var(--ec-rose)' stroke-width='2.2'/><polygon points='386,130 395,135 386,140' fill='var(--ec-rose)'/><rect x='397' y='12' width='351' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='572' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>截获密文统计 → 直接对齐还原映射</text><rect x='416' y='54' width='314' height='46' rx='7' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='428' y='73' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>单表替换：只改字母“马甲”，不改出现次数</text><text x='428' y='90' font-size='9.8' fill='var(--ec-muted)'>密文中 X 出现 12.6% → 锁定 X = E；三字高频 QPX → THE</text><rect x='416' y='112' width='314' height='62' rx='7' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='428' y='132' font-size='10.5' font-weight='bold' fill='var(--ec-gold)'>维吉尼亚多表替换：周期暴露命门</text><text x='428' y='149' font-size='9.8' fill='var(--ec-ink)'>1. 用重复片段间距 / 重合指数猜出密钥周期 L</text><text x='428' y='165' font-size='9.8' fill='var(--ec-muted)'>2. 按步长 L 分成 L 组 → 每组退化回凯撒密码逐个击破</text><rect x='416' y='186' width='314' height='56' rx='7' fill='var(--ec-rose)' fill-opacity='0.12' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='428' y='206' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>古典密码的根本教训</text><text x='428' y='224' font-size='9.8' fill='var(--ec-ink)'>“钥匙总数大” ≠ 安全！只要密文还残留语言统计或周期</text><text x='428' y='237' font-size='9.8' fill='var(--ec-muted)'>规律，攻击者就能绕开穷举墙，直接顺藤摸瓜。</text></svg>"
+      },
+      "callout": {
+        "type": "insight",
+        "title": "钥匙数量大，不等于密文安全",
+        "body": "$26! \\approx 4 \\times 10^{26}$ 的钥匙总数比地球上所有沙粒还要多，却连一支羽毛笔都拦不住。这是密码学史上第一堂刻骨铭心的课：**只有当攻击者找不到任何比暴力穷举更快的统计或代数捷径时，钥匙空间的大小才真正作数**——这和两千年后传统公钥面临的挑战，本质上如出一辙。"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、钢铁谜题的崩塌：恩尼格玛（Enigma）与布莱切利园的智慧交锋",
+      "paragraphs": [
+        "二十世纪的硝烟，把密码战从鹅毛笔与羊皮纸瞬间推进了机电齿轮的时代。二战期间，德国军队引以为傲的**恩尼格玛密码机（Enigma）**长得像一台笨重的复古打字机，内部装有三个（海军后期增至四个）可自由调换顺序的加密转子、一块插满双头跳线的面板（插线板）以及一面精巧的“反射器”。每按下一个键盘字母，电流就会穿过插线板、依次钻过三枚转子、撞在反射器上折返，再倒着穿回三枚转子和插线板，点亮灯泡面板上的密文字母；紧接着，第一枚转子咔哒转动一格，就像汽车里程表一样带动下一枚转子，让下一个字母的替换表彻底换样。",
+        "让我们算一算这台钢铁机器每天早晨更换密码本时的初始状态总数：从 5 枚备选转子中挑出 3 枚排序（$5 \\times 4 \\times 3 = 60$ 种）、每枚转子的初始朝向（$26^3 = 17,576$ 种），再加上插线板上用 10 根导线两两配对 20 个字母的惊人组合数（逾 $1.5 \\times 10^{14}$ 种），全部相乘高达 **$1.59 \\times 10^{20}$ 种可能**！在没有电子计算机的 1940 年，哪怕调动全盟军的破译人员不眠不休地手摇排查，到太阳熄灭也试不完这些组合。德军最高统帅部因此盲目相信，恩尼格玛是人类工业史上不可逾越的铜墙铁壁。",
+        "然而，先是波兰年轻数学家马里安·雷耶夫斯基（Marian Rejewski）借着置换群论和德军“开头把三位密钥连发两遍”的操作漏洞撕开了第一道口子，随后英国布莱切利园（Bletchley Park）里以艾伦·图灵（Alan Turing）与戈登·韦尔奇曼（Gordon Welchman）为核心的团队，用一场堪称教科书级别的降维打击彻底摧毁了恩尼格玛神话。",
+        "他们精准抓住了恩尼格玛机器设计里一个看似优雅、实则致命的**物理结构缺陷**——反射器。为了让加密和解密共用完全相同的操作（发报员按 A 亮 G，收报员在同样位置按 G 必然亮 A），电流必须经反射器沿着不同线路折返，这在数学上硬性规定了一个死规律：**恩尼格玛绝对不可能把任何一个字母加密成它自己！**（A 永远不会变成 A，E 永远不会变成 E）。",
+        "单独看这条小瑕疵似乎无伤大雅，可一旦遇上战场上每天清晨六点准时发出的德军固定气象电报——比如几乎必然包含德语 `WETTER`（天气）或 `OBERKOMMANDODERWEHRMACHT` 等可预测明文片段（业内称作 **Crib / 诱饵明文**）——奇迹发生了！破译员把 `WETTER` 像滑尺一样沿着密文逐位滑动，只要某个位置哪怕有一个字母上下撞车（比如 E 对上了密文里的 E），这个位置立刻被一票否决；挑出极少数不撞车的候选位置后，再根据字母之间的环状对应关系，交给图灵设计的机电排错机**炸弹机（Bombe）**高速旋转模拟。炸弹机不是去硬猜 $10^{20}$ 个状态，而是像逻辑反证法一样，一旦假设的转子位置推导出“某个插线板端口同时连向两个不同字母”的逻辑矛盾，就在千分之一秒内成片剪掉数以万亿计的错误分支！恩尼格玛就这样败给了“微小代数约束 + 人类操作习惯 + 机械自动推演”的联合绞杀。"
+      ],
+      "callout": {
+        "type": "analogy",
+        "title": "反射器的“贴心设计”，成了压垮骆驼的稻草",
+        "body": "在工程上，让加解密完全对称少拨一个开关，看似非常人性化；但在密码学里，**哪怕仅仅排除了 1/26 的输出可能性（字母不能等于自己），就打破了“密文与随机噪声不可区分”的金科玉律**。今天你在学现代加密标准时会反复见到同一条铁律：任何微小的统计偏差，在足够多的样本与自动化算力面前，都会被撬成决堤的豁口。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、柯克霍夫原则：千万别把安全押在“把锁的图纸藏起来”",
+      "paragraphs": [
+        "回望凯撒、玛丽女王与恩尼格玛的败局，你会发现古典密码时代还普遍弥漫着一种危险的幻觉——**通过隐匿实现安全（Security through Obscurity）**。许多发明者天真地以为，只要把加密机器锁进绝密保险柜、把算法流程当作国家最高机密藏起来不让外人知道，敌人就拿自己没办法。",
+        "早在 1883 年，荷兰语言学家与密码学家奥古斯特·柯克霍夫（Auguste Kerckhoffs）就在论文里一针见血地戳穿了这种幻觉，写下了后来被奉为现代密码学第一铁律的**柯克霍夫原则（Kerckhoffs's Principle）**：**一个密码系统即使除密钥之外的一切设计细节全部落入敌手，也应当依然坚不可摧。** 六十多年后，香农把这句话浓缩成了更冷酷、更有力量的六字箴言——**“敌人知道系统（The enemy knows the system）”**。",
+        "为什么这条原则在今天比一百年前更加神圣不可侵犯？想一想现实世界的残酷逻辑：如果你把一款加密算法写进了十亿部手机和几千万台服务器里，代码迟早会被逆向反编译，设备迟早会被缴获拆解，离职员工也可能泄密。**如果一套系统的安全性依赖于算法本身保密，一旦算法曝光，你必须召回并重建全世界所有设备与软件——这是彻底的工程灾难**；反过来，如果你从设计第一天起就把整个算法图纸大大方方公之于众，让全地球最挑剔的数学家、黑客与情报机构免费帮你用显微镜挑刺几年，最终还能屹立不倒，而且哪怕某把钥匙不小心泄露了，你只需要一毫秒生成一串新的 256 位随机密钥换上即可！",
+        "这也是为什么今天撑起全人类互联网的 **AES-256**、**SHA-256**、**RSA**、**X25519** 乃至 2024 年 NIST 刚刚敲定的后量子标准 **ML-KEM / ML-DSA / SLH-DSA**，它们的每一行数学公式、每一个常数表、每一套参考源代码全部都是全球公开的。真正高明的锁匠从不怕你看清锁芯里的每一颗弹子——他只把那把独一无二的随机钥匙握在自己掌心。"
+      ],
+      "quote_block": {
+        "label": "现代密码学的第一戒律",
+        "after_paragraph": 1,
+        "lines": [
+          "密码系统不应要求保密，即使落入敌手也不应造成任何麻烦。—— 奥古斯特·柯克霍夫（Auguste Kerckhoffs, 1883）",
+          "敌人知道系统。（The enemy knows the system.）—— 克劳德·香农（Claude Shannon, 1949）"
+        ]
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、唯一“绝对解不开”的密码：一次性密码本与香农的完美保密",
+      "paragraphs": [
+        "读完前三节，你也许会产生一种深深的无力感：凯撒破了，单表替换破了，维吉尼亚破了，连拥有 $10^{20}$ 种组合的恩尼格玛都破了——这世上到底存不存在一种**连拥有无限算力、甚至造出十万台量子计算机和超级 AI 的外星文明也绝对破译不了**的密码？",
+        "答案出乎许多人的意料：**真的存在！而且它的加密规则简单到连小学一年级学生都能在一分钟内学会**——这就是 **一次性密码本（One-Time Pad, OTP）**。",
+        "它的做法简单得近乎荒诞：假设你要发送一条长度为 100 比特的绝密指令 $M$。你提前用掷硬币或放射性衰变这类真正的物理随机源，生成一串**同样长达 100 比特的纯随机密钥** $K$，安全交到收信人手里。加密时，只需要把明文和密钥按位做一次**异或运算（XOR，符号 $\\oplus$，相同出 0，不同出 1）**：$C = M \\oplus K$。收信人拿到密文 $C$ 后，拿同一串密钥再异或一次，由于 $K \\oplus K = 0$，明文立刻毫发无损地还原：$C \\oplus K = M \\oplus K \\oplus K = M$。",
+        "1949 年，信息论之父克劳德·香农在划时代的论文《*保密系统的通信理论*》中，用几行如水晶般澄澈的概率公式，证明了一个令全人类震撼的定理：只要一次性密码本严格守住三条戒律——**① 密钥真正均匀随机；② 密钥长度至少等于明文长度；③ 每段密钥绝对只用一次、用完立刻烧毁**——它就达到了密码学的终极圣杯：**完美保密（Perfect Secrecy）**！",
+        "完美保密是什么意思？假设敌手截获了一段长度为五个英文字母的 OTP 密文，哪怕他动用全宇宙的算力把所有可能的密钥都试了一遍，他确实会算出一份写着 `ATTACK` 的候选明文……可同时，他也必然会在另一个同样等概率的密钥下算出 `RETREAT`、`HELLO`、`APPLE` 以及任意其他六个字母的组合！**密文没有向敌手泄露哪怕半个比特的额外信息**——敌手看完密文后对明文可能性的判断，与他压根没截获密文之前一模一样。",
+        "那为什么互联网不直接全员换上这种连上帝都解不开的完美密码呢？香农在同一篇论文里紧接着证明了完美保密的残酷代价：**密钥的熵（随机比特数）必须大于等于明文的熵**。你要看一部 2 GB 的高清加密电影，就得先提前线下秘密递送一块装满 2 GB 真随机数的 U 盘！一旦为了图省事把同一页密钥本偷偷**重复用了两次**（所谓“二次性密码本”），铜墙铁壁瞬间土崩瓦解：敌人只需要把截获的两份密文直接按位异或，$C_1 \\oplus C_2 = (M_1 \\oplus K) \\oplus (M_2 \\oplus K) = M_1 \\oplus M_2$，密钥 $K$ 凭空相互抵消蒸发，剩下的就是两段明文赤裸裸的叠加，靠词频和常见词立刻就能剥出两份完整明文！冷战时期美英情报部门历时多年破译数千份苏联绝密电报的**维诺纳计划（Project Venona）**，突破口正是战时苏联印刷厂在极端紧缺之下不慎重复印制并分发了部分一次性密码本页面。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l02-2",
+        "title": "一次性密码本（OTP）完美保密 vs 密钥复用瞬间溃败（两密文异或消钥）",
+        "caption": "严守“真随机 + 等长 + 仅用一次”三铁律时，密文对任意明文等概率兼容；一旦复用同一段密钥 K，两条密文直接异或即可彻底消去 K，令两段明文赤裸碰撞。",
+        "svg": "<svg viewBox='0 0 760 270' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='354' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='189' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-accent)'>正例：一次性密码本（完美保密）</text><rect x='30' y='52' width='318' height='40' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='42' y='76' font-size='10.8' font-family='monospace' fill='var(--ec-ink)'>明文 M = 01001000  ⊕  真随机 K = 10110110</text><line x1='189' y1='92' x2='189' y2='112' stroke='var(--ec-accent)' stroke-width='1.8'/><polygon points='184,110 189,118 194,110' fill='var(--ec-accent)'/><rect x='66' y='120' width='246' height='32' rx='6' fill='var(--ec-accent)' fill-opacity='0.14' stroke='var(--ec-accent)' stroke-width='1.2'/><text x='189' y='140' text-anchor='middle' font-size='11' font-family='monospace' font-weight='bold' fill='var(--ec-accent)'>截获密文 C = 11111110</text><line x1='130' y1='152' x2='96' y2='176' stroke='var(--ec-muted)' stroke-width='1.3' stroke-dasharray='4 3'/><line x1='248' y1='152' x2='282' y2='176' stroke='var(--ec-muted)' stroke-width='1.3' stroke-dasharray='4 3'/><rect x='26' y='178' width='146' height='46' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='99' y='198' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-ink)'>若猜 K₁ → “进攻”</text><text x='99' y='215' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>概率严格相等</text><rect x='204' y='178' width='146' height='46' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='277' y='198' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-ink)'>若猜 K₂ → “撤退”</text><text x='277' y='215' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>概率也严格相等！</text><text x='189' y='244' text-anchor='middle' font-size='9.8' fill='var(--ec-accent)'>P(M | C) = P(M)：无限算力也无法多猜中半比特</text><rect x='382' y='12' width='366' height='246' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='565' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-rose)'>反例：偷懒复用同一密钥 K（瞬间雪崩）</text><rect x='400' y='54' width='330' height='36' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='565' y='76' text-anchor='middle' font-size='10.8' font-family='monospace' fill='var(--ec-ink)'>电报 1：C₁ = M₁ ⊕ K</text><rect x='400' y='98' width='330' height='36' rx='6' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='565' y='120' text-anchor='middle' font-size='10.8' font-family='monospace' fill='var(--ec-ink)'>电报 2：C₂ = M₂ ⊕ K（复用同把 K！）</text><line x1='565' y1='134' x2='565' y2='154' stroke='var(--ec-rose)' stroke-width='1.8'/><polygon points='560,152 565,160 570,152' fill='var(--ec-rose)'/><rect x='400' y='162' width='330' height='46' rx='6' fill='var(--ec-rose)' fill-opacity='0.14' stroke='var(--ec-rose)' stroke-width='1.3'/><text x='565' y='182' text-anchor='middle' font-size='11' font-family='monospace' font-weight='bold' fill='var(--ec-rose)'>敌手计算：C₁ ⊕ C₂ = (M₁ ⊕ K) ⊕ (M₂ ⊕ K)</text><text x='565' y='199' text-anchor='middle' font-size='11' font-family='monospace' font-weight='bold' fill='var(--ec-rose)'>= M₁ ⊕ M₂（密钥 K 彻底蒸发！）</text><text x='565' y='228' text-anchor='middle' font-size='10' fill='var(--ec-ink)'>靠常见英文短词“拖曳”测试，即可同时剥出 M₁ 与 M₂</text><text x='565' y='244' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>（冷战“维诺纳计划”破译苏联电报的真实历史教训）</text></svg>"
+      },
+      "table": {
+        "title": "古典密码与信息论里程碑演进对照表",
+        "headers": ["密码体制", "典型时代", "密钥空间 / 机制", "致命突破口 / 历史局限"],
+        "rows": [
+          ["凯撒移位密码", "古罗马", "固定字母移位（仅 25 把钥匙）", "密钥空间极小，肉眼 25 次即可暴力穷举"],
+          ["单表替换密码", "中世纪", "26 字母任意全排列（$26! \\approx 4\\times 10^{26}$）", "完整保留自然语言字母频率指纹，被词频分析秒破"],
+          ["维吉尼亚密码", "16–19 世纪", "关键词周期切换多张移位表", "重复片段间距与重合指数暴露密钥周期 $L$，分组退化为凯撒"],
+          ["恩尼格玛机", "二战德军", "转子 + 插线板 + 反射器（$1.59\\times 10^{20}$）", "反射器禁止字母映射自身 + 固定电文诱饵 + 图灵炸弹机剪枝"],
+          ["一次性密码本（OTP）", "1917 / 1949 香农证明", "真随机、等长、永不复用按位异或", "唯一信息论完美保密；但密钥须与明文等长配送，且复用即溃败"]
+        ]
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、现代对称密码的创世蓝图：混淆（Confusion）与扩散（Diffusion）",
+      "paragraphs": [
+        "既然“钥匙和明文一样长”的完美保密在日常通信里根本搬不动，那人类能不能退一步，打造一种**只需一把短短 256 位的袖珍钥匙，就能加密几十亿字节数据、同时让现实世界所有计算机在计算复杂度上都无从下手的实用密码**呢？",
+        "答案还是藏在香农 1949 年那篇神作的后半部分。香农告诉全世界的密码设计师：虽然短密钥无法在无限算力面前做到信息论完美保密，但只要你能把两种基本变换像揉面团一样交替反复执行十几轮，就能彻底扼杀词频分析、周期探测与任何线性方程攻击。这两种核心操作，就是至今仍刻在每一本现代密码学教材扉页上的双子星——**混淆（Confusion）**与**扩散（Diffusion）**。",
+        "**混淆**的目标，是让**密钥与密文之间的数学关系变得极其扭曲、高度非线性**。哪怕敌手知道整张算法图纸，想把密文写成密钥的代数方程，也会撞上一连串错综复杂的非线性查表与布尔门，根本没法像解二元一次方程那样移项消元。",
+        "**扩散**的目标，则是把**明文里哪怕一个孤立字符的统计规律，瞬间打散稀释到整段密文的每一个角落**。如果你把明文里的某一个比特从 0 轻轻拨成 1，经过充分扩散后，输出的整块密文里应当有大约一半的比特像多米诺骨牌一样随机翻转——这就是后来密码学最看重的“雪崩效应”。这样一来，英语里那个总爱冒头的字母 E，连半点频率影子都别想逃出加密机！",
+        "香农还把“一轮非线性代换（负责混淆）+ 一轮全局置换混合（负责扩散），如此循环多轮”的结构称作**乘积密码（Product Cipher）**。二十多年后，IBM 与美国国家标准局据此造出了统治半个世纪的 DES；半个世纪后的 2001 年，两位比利时密码学家 Joan Daemen 与 Vincent Rijmen 沿着同一张创世蓝图，铸就了今天依然在 2026 年风暴中岿然不动的黄金防线——**AES（高级加密标准）**。下一课，我们就掀开引擎盖，亲眼看看这台每天替全人类守护万亿字节数据的“十四轮混沌和面机”，以及和它并肩而立的数字指纹机 SHA-256，究竟是如何运转的。"
+      ],
+      "callout": {
+        "type": "caution",
+        "title": "从“信息论安全”切换到“计算安全”",
+        "body": "理解这一步跨越极其关键：一次性密码本属于**信息论安全**（就算你有无限算力也猜不透）；而从下一课开始，我们日常使用的 AES-256、SHA-256、RSA 乃至后量子格密码，全部属于**计算安全（Computational Security）**——默认敌手算力有限，只要破解所需时间远超宇宙寿命就算安全。这也是为什么现代密码学永远是一场与算力和新数学定理赛跑的动态科学。"
+      },
+      "math_window": {
+        "title": "数理小窗：用高中条件概率与贝叶斯公式，亲手证一遍 OTP 的“完美保密”",
+        "paragraphs": [
+          "1. **什么叫信息熵（香农对“不确定性”的度量）**：设离散随机变量 $X$ 取各值的概率为 $p_1, p_2, \\dots, p_n$，香农定义它的信息熵为：$$H(X) = -\\sum_{i=1}^{n} p_i \\log_2 p_i \\;\\text{（单位：比特）}$$若 26 个英文字母完全均匀随机出现，每个字母携带的信息量应为 $\\log_2 26 \\approx 4.70$ 比特；但因真实英语里 E/T/A 频率偏高且存在固定拼写搭配（如 Q 后面几乎必跟 U），香农测算出真实英语平均每个字母的实际熵仅约 $1.0\\text{–}1.5$ 比特——高达 70% 以上的**语言冗余度**，正是肯迪词频分析得以成功的数学温床。",
+          "2. **三行概率证明一次性密码本（OTP）完美保密**：考虑 1 比特明文 $M \\in \\{0, 1\\}$（假设先验概率 $P(M=0)=p$，$P(M=1)=1-p$，哪怕 $p=0.99$ 极度不均匀！），与完全独立且均匀的 1 比特密钥 $K$（$P(K=0)=P(K=1)=\\frac{1}{2}$）按位异或得到密文 $C = M \\oplus K$。\n第一步，由全概率公式算密文为 $1$ 的概率：$$P(C=1) = P(M=0)P(K=1) + P(M=1)P(K=0) = p\\cdot\\frac{1}{2} + (1-p)\\cdot\\frac{1}{2} = \\frac{1}{2}$$（同理 $P(C=0) = \\frac{1}{2}$，密文永远完全均匀！）\n第二步，套用高中数学的**贝叶斯公式**求敌手看见密文 $C=1$ 后，明文原本是 $0$ 的后验概率：$$P(M=0 \\mid C=1) = \\frac{P(C=1 \\mid M=0)P(M=0)}{P(C=1)} = \\frac{P(K=1) \\cdot p}{1/2} = \\frac{\\frac{1}{2} p}{1/2} = p = P(M=0)$$",
+          "3. **震撼的结论**：$P(M=m \\mid C=c) = P(M=m)$！无论明文本身多么偏斜、带有什么句式特征，看见密文 $C$ 前后，敌手对明文的概率分布纹丝不动。但请注意：一旦同一把 $K$ 加密两比特 $M_1, M_2$，观察 $C_1 \\oplus C_2 = M_1 \\oplus M_2$ 立刻泄露了“两位明文是否相同”，独立性被破坏，完美保密瞬间归零！"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "单表替换（26! 种钥匙）败给词频分析，恩尼格玛（1.59×10²⁰ 种状态）败给反射器“永不映向自身”的缺陷与固定电文诱饵——密钥多不等于安全，任何统计或结构瑕疵都能绕过穷举墙。",
+    "柯克霍夫原则是现代密码学的铁律：加密算法必须经得起全球公开审视，系统安全应 100% 寄托在可随时更换的随机密钥上，而非藏起算法图纸。",
+    "香农证明了严格“真随机 + 等长 + 仅用一次”的一次性密码本具备绝对完美保密，并为现代短密钥实用密码指明了“多轮混淆 + 扩散”的创世蓝图。"
+  ],
+  "glossary": [
+    {
+      "term": "词频分析（Frequency Analysis）",
+      "brief": "公元 9 世纪由阿拉伯学者肯迪系统总结的破译术，利用自然语言中字母与词组出现频率的固有统计指纹攻破古典替换密码。"
+    },
+    {
+      "term": "恩尼格玛（Enigma）与炸弹机",
+      "brief": "二战德军转子机电密码机，因反射器结构导致字母永不加密为自身，结合气象电文诱饵（Crib）被图灵团队设计的炸弹机高速剪枝破译。"
+    },
+    {
+      "term": "柯克霍夫原则（Kerckhoffs's Principle）",
+      "brief": "现代密码学第一铁律：即使加密系统的全部算法与设计细节被敌手掌握，只要密钥保密，系统仍应保持安全。"
+    },
+    {
+      "term": "一次性密码本（One-Time Pad, OTP）",
+      "brief": "用与明文等长、真正随机且绝不重复使用的密钥进行按位异或加密的体制，是唯一经香农证明具备信息论完美保密的密码。"
+    },
+    {
+      "term": "混淆与扩散（Confusion & Diffusion）",
+      "brief": "香农提出的现代分组密码两大核心原则：混淆割裂密钥与密文的代数关系，扩散将单比特明文改动迅速雪崩式散播到整块密文。"
+    },
+    {
+      "term": "信息熵（Shannon Entropy）",
+      "brief": "衡量随机事件不确定性与信息量的核心指标 $H(X) = -\\sum p_i \\log_2 p_i$；语言的高冗余度（低熵）是古典密码泄密的根源。"
+    }
+  ]
+}

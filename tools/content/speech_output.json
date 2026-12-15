@@ -1,0 +1,706 @@
+{
+  "version": "speech-independent-output-20261009-v2",
+  "knowledge_id": "WRITE-0036",
+  "title": "先自己写：四种发言情境",
+  "scope_note": "保留原两个情境与既有记录，新增图书角建议和科学开放日来访介绍；提示、反馈和修订照实记录，不自动评分。",
+  "source": {
+    "kind": "AI_ORIGINAL",
+    "authored_date": "2026-10-03",
+    "official_exam": false,
+    "human_reviewed": false,
+    "review_status": "INDEPENDENT_AI_CONTENT_REVIEWED"
+  },
+  "assessment_policy": {
+    "grading": "PENDING_REVIEW",
+    "automatic_grading": false,
+    "formal_mastery_update": false,
+    "notice": "这是可自评或请教师反馈的开放输出练习。提交、修改、看帮助与对照参考都不自动等于正确、得分或掌握。",
+    "rubric_use": "逐条找自己稿中的证据，标出已做到、待修改或暂不能判断；允许合理答案，不以参考逐词比对。"
+  },
+  "word_count_policy": {
+    "method": "ASCII_WORD_TOKEN_V1",
+    "pattern": "[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*",
+    "description": "英文词或数字按连续片段计；词内连字符与撇号视为同一词。含自行写出的开场和收束，不含题目标签。计数只是篇幅提示，不作自动评分。"
+  },
+  "exposure_contract": {
+    "family_scope": "scenario",
+    "same_family_stages": [
+      "micro",
+      "full"
+    ],
+    "reference_level": 3,
+    "rule": "同一情境的micro或full任一参考一旦展示，两个阶段后续均须保留已见该情境参考记录，不再标记为未见参考的独立输出。未看参考也须单独记录一级/二级帮助，不能把带提示练习冒称完全无提示。",
+    "transfer_rule": "两个新情境各自使用不同family_id。看情境1参考不等于已见情境2答案；情境2的独立状态仅由情境2自身历史及其帮助记录决定。",
+    "prior_attempt_rule": "同题重试、从micro扩到full或清空编辑框不能清除该family的既有参考接触；重试不是全新未见题。即使始终未见参考，同题重写也不是首次作答，应保留既有作答记录。",
+    "legacy_answer_aliases": [],
+    "legacy_question_ids": [
+      "CX-WRITE-0036-01",
+      "CW-07-Q01",
+      "CX-WRITE-0028-01",
+      "CN-01-Q01",
+      "CN-02-Q01",
+      "CX-WRITE-0038-01",
+      "CW-09-Q01"
+    ],
+    "legacy_rule": "新两情境与原七题均无语义答案别名；不得为保持独立标签而清除旧题接触史，也不得因通用开场问候相似而将它们合并。",
+    "reference_reveal_default": false
+  },
+  "scenarios": [
+    {
+      "id": "SO-0036-01",
+      "family_id": "SPEECH-PARTICIPATION-20261003",
+      "title": "让小组展示有更多声音",
+      "sequence": 1,
+      "role": "practice",
+      "default_stage": "micro",
+      "flow_note": "先独立写三句；之后自愿扩成同题完整稿，不强制扩写。两阶段属于同一情境，帮助和参考接触不能重置。",
+      "task": {
+        "speaker": "普通班级成员",
+        "audience": "同班同学",
+        "purpose": "提出改善下一次小组展示参与机会的建议，并说明理由",
+        "context": "一次班级英语分享；情境事实均为本练习原创设定。",
+        "prompt": "在班级英语分享中，以“让小组展示有更多声音”为主题向同学发言。上次你的四人小组展示时，一人承担大部分发言，另两名较安静的成员有想法却没有机会说出来。说明这一具体问题，提出两条不同、可实行的参与安排，并分别解释作用。所有安排都只是你的建议；不要编造老师决定、调查或成绩保证。先写50—70词的三句要点；可选扩写为100—120词完整发言。",
+        "facts": [
+          "你是普通班级成员，正面向同班同学分享怎样让下一次小组展示有更多成员参与。",
+          "上次你所在的四人小组展示中，一名成员承担了大部分发言；另两名较安静的成员有想法，却没有机会说出来。",
+          "题目没有给出老师的新规定、额外展示时间、调查数据或成绩变化。你提出的是供同学尝试的建议，不是已经通过的规定。"
+        ],
+        "requirements": [
+          "准确交代上次四人小组展示的具体问题，不批评或猜测任何成员的性格、动机。",
+          "提出两条不同且可实行的参与安排，每条说明怎样回应发言机会不足的问题。",
+          "以普通同学身份向全班发言；可以建议大家尝试，不宣称老师已批准，也不保证成绩或参与效果。",
+          "完整稿100—120词，含自行拟定的开场与收束，不另写标题、邮件称呼或落款。"
+        ],
+        "word_range": [
+          100,
+          120
+        ]
+      },
+      "stages": {
+        "micro": {
+          "id": "SO-0036-01-MICRO",
+          "title": "先写三句",
+          "support_only": false,
+          "instruction": "用英文写恰好三句、约50—70词的发言要点：一句说明给定问题，另外两句分别提出不同安排并带出作用。此步不另写问候或感谢，避免挤占三句。",
+          "requirements": [
+            "保留四人小组、一人承担大部分发言、另两人有想法未能分享的具体问题。",
+            "两条安排不同、可操作，各自与更多人参与有关。",
+            "三句是本步的小任务要求，不是所有发言必须三句；用自己会写的英语即可。"
+          ],
+          "word_range": [
+            50,
+            70
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先找这次展示中“参与机会”出了什么问题，再想两种同学自己能尝试的做法。每条建议都问一句：它怎样让更多成员有机会贡献？现在不用凑开头结尾。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "第1句：[上次四人组的具体情况与未被表达的想法]。\n第2句：[一种参与安排]＋[它怎样回应这个问题]。\n第3句：[另一种不同安排]＋[它的作用]。\n槽位不规定某个英文句型，也不要求复杂句。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "In our last four-person group presentation, one member did most of the talking, while two quieter members had ideas they could not share. Before the next presentation, we could give everyone a turn to suggest an idea so that quieter voices are heard. We could also divide the speaking parts together, giving each member a clear chance to contribute."
+            }
+          ],
+          "reference": {
+            "text": "In our last four-person group presentation, one member did most of the talking, while two quieter members had ideas they could not share. Before the next presentation, we could give everyone a turn to suggest an idea so that quieter voices are heard. We could also divide the speaking parts together, giving each member a clear chance to contribute.",
+            "word_count": 59,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "id": "A-M-FACT",
+              "criterion": "具体问题准确",
+              "evidence": "能定位一处关于四人小组、一个人承担大部分发言、另两人想法未得到表达的句子；不必照抄题干措辞。",
+              "revision_prompt": "是否误写成所有组员都拒绝参与，或补了未经给定的原因？"
+            },
+            {
+              "id": "A-M-ACTION",
+              "criterion": "两条安排有区别且可实施",
+              "evidence": "能分别指出两条安排，并解释每条如何给成员参与机会；不把同一建议换词算两条。",
+              "revision_prompt": "把“要合作”改成成员实际可以怎样做，并给出与参与机会的联系。"
+            },
+            {
+              "id": "A-M-BOUNDARY",
+              "criterion": "建议与既成事实分开",
+              "evidence": "未来做法写成建议、可能的作用或尝试；没有老师已批准、成绩必然提高等断言。",
+              "revision_prompt": "哪一句把尚未发生的建议写成了学校决定或保证？"
+            },
+            {
+              "id": "A-M-LANGUAGE",
+              "criterion": "三句之间连贯、主干完整",
+              "evidence": "共三句；过去的情境与未来建议能区分，代词有所指；约50—70词。词数只作提示。",
+              "revision_prompt": "朗读三句：哪句缺谓语，哪处“这/他们”指代不清？"
+            }
+          ]
+        },
+        "full": {
+          "id": "SO-0036-01-FULL",
+          "title": "可选：扩成完整发言",
+          "support_only": false,
+          "instruction": "沿用这次小组展示情境，将自己的三句要点扩成100—120词完整发言。保留事实和两条建议，为每条建议说明作用；补上适合全班听众的开场、必要衔接和简短收束。不必使用参考中的顺序或措辞。",
+          "requirements": [
+            "准确交代上次四人小组展示的具体问题，不批评或猜测任何成员的性格、动机。",
+            "提出两条不同且可实行的参与安排，每条说明怎样回应发言机会不足的问题。",
+            "以普通同学身份向全班发言；可以建议大家尝试，不宣称老师已批准，也不保证成绩或参与效果。",
+            "完整稿100—120词，含自行拟定的开场与收束，不另写标题、邮件称呼或落款。"
+          ],
+          "word_range": [
+            100,
+            120
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "检查你三句中的两条建议是否真的不同。扩写时优先补“为什么有用”和听众需要的关系，再补开场收束；不靠增加新故事、新规定或成绩保证凑词数。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "[对同学点明这次发言的目的]\n[上次展示的具体问题]\n[建议一及作用]→[建议二及作用]\n[邀请尝试或总结参与目标，简短结束]\n这是可选组织路径，段数和连接词不固定。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Good afternoon, everyone.\nHow can we make our next group presentation a chance for everyone to contribute? Last time, one member of our four-person group did most of the talking, while two quieter members had ideas they could not share.\nBefore we choose our main points, we could give each person a turn to suggest an idea. This would help us hear more voices. We could also divide the speaking parts together, so everyone has a clear role in the presentation. These are two ways we could try to make participation fairer.\nI hope we can give every member a chance to be heard. Thank you."
+            }
+          ],
+          "reference": {
+            "text": "Good afternoon, everyone.\nHow can we make our next group presentation a chance for everyone to contribute? Last time, one member of our four-person group did most of the talking, while two quieter members had ideas they could not share.\nBefore we choose our main points, we could give each person a turn to suggest an idea. This would help us hear more voices. We could also divide the speaking parts together, so everyone has a clear role in the presentation. These are two ways we could try to make participation fairer.\nI hope we can give every member a chance to be heard. Thank you.",
+            "word_count": 106,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "id": "A-F-TASK",
+              "criterion": "对听众说明参与问题",
+              "evidence": "全班同学能听出目的，并听到四人组一人主讲、另两人没有机会分享想法的具体事实。",
+              "revision_prompt": "是否只喊“团队合作很重要”，却没有说明这次为什么要改变？"
+            },
+            {
+              "id": "A-F-ACTIONS",
+              "criterion": "两条建议各有作用说明",
+              "evidence": "两条不同的安排都落到成员能做的事；分别连到收集想法或分配表达机会等合理目的。",
+              "revision_prompt": "为每条建议补出“怎样帮助更多成员参与”，但不宣称保证有效。"
+            },
+            {
+              "id": "A-F-FACTS",
+              "criterion": "不越权、不补无据结论",
+              "evidence": "没有擅称老师批准、统一规定、额外时间、调查结论或分数保证；不臆测安静成员的心理。",
+              "revision_prompt": "把无据决定改成面向同学的建议，删除与题干不符的事实。"
+            },
+            {
+              "id": "A-F-ORGANIZATION",
+              "criterion": "由事实自然接到建议",
+              "evidence": "能指出问题与建议的对应关系；开场、主体、收束服务同一目的，不要求固定段数或连接词。",
+              "revision_prompt": "是否有一句只起口号作用，或“所以”前后没有实际联系？"
+            },
+            {
+              "id": "A-F-LANGUAGE",
+              "criterion": "表达适合现场听众",
+              "evidence": "句子完整、过去事实与建议时态清楚，语言礼貌、容易听懂；不靠长句或生僻词加分。",
+              "revision_prompt": "读出声，拆开难以一口气听懂的长句，并核对主谓和指代。"
+            },
+            {
+              "id": "A-F-LENGTH",
+              "criterion": "在本题篇幅内完成内容",
+              "evidence": "完整稿100—120词，含开场和收束；没有邮件落款。词数不是得分或掌握判定。",
+              "revision_prompt": "若过长，先删重复口号；若过短，补建议与参与机会的关系。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SO-0036-02",
+      "family_id": "SPEECH-ART-VISIT-20261003",
+      "title": "欢迎来宾，也说清参观边界",
+      "sequence": 2,
+      "role": "transfer",
+      "default_stage": "full",
+      "flow_note": "换听众、换交际目的并加入既定规则与资源边界。默认直接写80—100词完整稿；micro只是自己需要时的降阶支持，不自动加一道必经步骤。",
+      "task": {
+        "speaker": "学生美术作品展的学生志愿者",
+        "audience": "刚到访的外校交流生",
+        "purpose": "欢迎来宾，准确说明参观规则，并提供允许的替代行动",
+        "context": "下午3点在Room 2向刚到达的交流生作口头说明；情境事实均为原创设定。",
+        "prompt": "你是学生美术作品展的志愿者。下午3点，一组外校交流生来到Room 2，请写80—100词欢迎发言。展品由本校学生创作，展览今天下午4点结束。为防止损坏，参观者不得触摸作品，但可以用自带的纸和铅笔画草图记录喜欢的细节；现场不提供纸笔。请欢迎来宾，交代展览信息，说清规则、原因及允许的替代做法，并简短结束。不要写个人往事，不要承诺题目未给的服务、用品或延长开放。",
+        "facts": [
+          "你是本校学生美术作品展的学生志愿者；下午3点，一组外校交流生刚到Room 2，你要向他们作简短欢迎发言。",
+          "展品由本校学生创作；展览在Room 2，今天下午4点结束。",
+          "为防止作品受损，参观者不得触摸作品。",
+          "允许参观者用自己的纸和铅笔画草图记录喜欢的细节；现场不提供纸或铅笔。"
+        ],
+        "requirements": [
+          "欢迎外校交流生，说明这里展出的是本校学生作品，并交代Room 2及下午4点结束。",
+          "礼貌而明确地说明不得触摸作品及保护作品的原因，不能弱化成可自行选择是否遵守。",
+          "提供画草图这一允许的替代做法，同时说清使用自带纸笔、现场不提供。",
+          "不写个人往事，不提出改变展览规则；不得虚构赠品、纸笔供应、延长开放或专人讲解等保证。",
+          "完整稿80—100词，含自拟开场与简短收束；写成现场口头欢迎发言，不写邮件或故事续写。"
+        ],
+        "word_range": [
+          80,
+          100
+        ]
+      },
+      "stages": {
+        "micro": {
+          "id": "SO-0036-02-MICRO",
+          "title": "可选降阶：先写三句要点",
+          "support_only": true,
+          "instruction": "只有需要把任务拆小时才选此支持：写三句、约40—60词的要点，分别写欢迎及地点/结束时间，禁止触摸及原因，画草图及自带纸笔/现场不提供的条件。三句版不要求补写展品作者和完整收束；回到完整稿时必须补齐这两项。",
+          "requirements": [
+            "三句分别覆盖欢迎及Room 2/下午4点结束、禁止触摸及原因、画草图及自带用品/现场不提供。",
+            "不为写得短而把禁止改成可选，也不把用品条件省略。",
+            "这是可选支持，不另算一个新的情境或独立检测；完整任务仍按完整稿要求。"
+          ],
+          "word_range": [
+            40,
+            60
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "把信息分成“在哪里、到几点”“不能做什么及为何”“还能做什么及条件”。规则已确定，不需要提出改变规则的建议；不要沿用上题的个人小组经历。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "第1句：[欢迎来宾]＋[Room 2]＋[下午4点结束]。\n第2句：[不得触摸]＋[防止作品受损]。\n第3句：[允许画草图]＋[使用自带纸笔]＋[现场不提供]。\n这只是三句压缩支持，完整稿还要说明作品由本校学生创作并作收束。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Welcome to our student art display in Room 2, which is open until four this afternoon. Please do not touch the artwork, as we need to protect it from damage. You may sketch an interesting detail using your own paper and pencils, since these are not provided here."
+            }
+          ],
+          "reference": {
+            "text": "Welcome to our student art display in Room 2, which is open until four this afternoon. Please do not touch the artwork, as we need to protect it from damage. You may sketch an interesting detail using your own paper and pencils, since these are not provided here.",
+            "word_count": 48,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "id": "B-M-PLACE-TIME",
+              "criterion": "欢迎、地点与结束时间清楚",
+              "evidence": "欢迎到访者；Room 2和今天下午4点结束均准确，不写成4点开始。",
+              "revision_prompt": "核对开场能否让来宾听清在哪里、何时结束。"
+            },
+            {
+              "id": "B-M-RULE",
+              "criterion": "规则与原因不走样",
+              "evidence": "明确不得触摸作品，并写明保护作品、防止损坏的原因。",
+              "revision_prompt": "是否误写成可以轻触，或只说“最好别碰”而弱化禁止要求？"
+            },
+            {
+              "id": "B-M-ALTERNATIVE",
+              "criterion": "替代行动及条件齐全",
+              "evidence": "允许画草图，使用自己的纸笔，现场不提供；不能暗示志愿者会免费供应。",
+              "revision_prompt": "在画草图的建议旁补上“自带”和“现场不提供”的条件。"
+            },
+            {
+              "id": "B-M-LANGUAGE",
+              "criterion": "三句能作为发言要点",
+              "evidence": "三句约40—60词，语气友好、规则明确、指代清楚；无个人往事和额外资源保证。",
+              "revision_prompt": "删去与来宾当前行动无关的经历；分清may允许与must not禁止。"
+            }
+          ]
+        },
+        "full": {
+          "id": "SO-0036-02-FULL",
+          "title": "直接写完整迁移稿",
+          "support_only": false,
+          "instruction": "不沿用上一情境的个人经历或建议模板，直接写80—100词完整欢迎发言。让初次到访者听一次就明白展览信息、不得触摸的规则、原因以及画草图所需的用品条件。",
+          "requirements": [
+            "欢迎外校交流生，说明这里展出的是本校学生作品，并交代Room 2及下午4点结束。",
+            "礼貌而明确地说明不得触摸作品及保护作品的原因，不能弱化成可自行选择是否遵守。",
+            "提供画草图这一允许的替代做法，同时说清使用自带纸笔、现场不提供。",
+            "不写个人往事，不提出改变展览规则；不得虚构赠品、纸笔供应、延长开放或专人讲解等保证。",
+            "完整稿80—100词，含自拟开场与简短收束；写成现场口头欢迎发言，不写邮件或故事续写。"
+          ],
+          "word_range": [
+            80,
+            100
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先看这次是谁在听：来宾需要参观说明，不需要你的个人往事。把不可改变的时间和规则写准确，再将允许的行动与用品条件放在一起；礼貌表达不能改变“不得触摸”的力度。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "[欢迎来宾＋本校学生作品]\n[Room 2＋下午4点结束]\n[不得触摸＋保护作品的原因]\n[可以画草图＋自带纸笔＋现场不提供]\n[简短感谢或祝参观愉快]\n可按内容合并句子，不规定段数、First/Second或号召句。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Good afternoon, everyone, and welcome to our student art display in Room 2. All the artwork here was created by students at our school, and the display is open until four this afternoon.\nTo protect the artwork from damage, please do not touch it. If you would like to record a detail that interests you, you may make a sketch. Please use your own paper and pencils, as we do not provide them here.\nThank you for helping us care for the artwork. I hope you enjoy your visit."
+            }
+          ],
+          "reference": {
+            "text": "Good afternoon, everyone, and welcome to our student art display in Room 2. All the artwork here was created by students at our school, and the display is open until four this afternoon.\nTo protect the artwork from damage, please do not touch it. If you would like to record a detail that interests you, you may make a sketch. Please use your own paper and pencils, as we do not provide them here.\nThank you for helping us care for the artwork. I hope you enjoy your visit.",
+            "word_count": 89,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "id": "B-F-AUDIENCE",
+              "criterion": "按新听众写欢迎发言",
+              "evidence": "直接欢迎外校交流生，说明展品来自本校学生；不沿用情境1的同组经历或讨论提议。",
+              "revision_prompt": "如果把听众误写成自己的组员，应改成对来宾的欢迎和参观说明。"
+            },
+            {
+              "id": "B-F-DETAILS",
+              "criterion": "活动信息准确完整",
+              "evidence": "Room 2、今天下午4点结束都明确；无延长开放的承诺。",
+              "revision_prompt": "检查four是结束时间而不是开始时间，地点编号不要改动。"
+            },
+            {
+              "id": "B-F-RULE",
+              "criterion": "不得触摸及理由明确",
+              "evidence": "能定位禁止触摸和防止损坏的表达；语气礼貌不等于允许例外。",
+              "revision_prompt": "删去“if you like”等会改变规则力度的修饰。"
+            },
+            {
+              "id": "B-F-ALTERNATIVE",
+              "criterion": "可做的事与资源边界同时表达",
+              "evidence": "允许用自带纸笔画草图；现场不提供两种用品。相关代词应明确指纸与铅笔。",
+              "revision_prompt": "不能只写“可以画草图”却漏掉用品条件，也不能补写“我们会给你”。"
+            },
+            {
+              "id": "B-F-ORGANIZATION",
+              "criterion": "短而清楚，适合现场说明",
+              "evidence": "欢迎及关键信息、规则及理由、替代做法、收束能听懂；不写个人故事、不要求号召口号。",
+              "revision_prompt": "把与参观无关的经历删去；将限制与替代行动放在彼此容易找到的位置。"
+            },
+            {
+              "id": "B-F-LANGUAGE",
+              "criterion": "语言准确且篇幅合题",
+              "evidence": "完整稿80—100词，含开场与结束；句子完整、指代清楚，禁止与允许的表达不混淆。词数仅提示。",
+              "revision_prompt": "核对do not与may分别指什么行为；朗读并修正拗口处。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SO-0036-03",
+      "family_id": "SPEECH-BOOK-CORNER-20261009",
+      "title": "让图书角的借阅更清楚",
+      "sequence": 3,
+      "role": "practice",
+      "default_stage": "micro",
+      "flow_note": "先写微写，再自愿扩写；同一情境只保留一个首次作答。",
+      "task": {
+        "speaker": "普通班级成员",
+        "audience": "同班同学",
+        "purpose": "提出图书角借阅记录与提醒的可行建议，并说明作用",
+        "context": "班级英语分享，以下事实均为本练习原创设定。",
+        "prompt": "以“让图书角的借阅更清楚”为主题向同学发言。图书角有时找不到借出的书，因为借阅人的姓名和归还日期没有记录。提出两条不同、可实行的安排，说明各自如何帮助借还且不打断上课。所有安排都只是你的建议，不编造已经通过的班规。先用50–70词写三句，再自愿扩成100–120词完整发言。",
+        "facts": [
+          "部分借出的书暂时找不到。",
+          "借阅人的姓名和归还日期没有记录。",
+          "提出的安排需方便同学使用，不打断上课；没有既定的新班规。"
+        ],
+        "requirements": [
+          "说明具体借阅问题。",
+          "提出两条不同、可实行的安排，并分别解释作用。",
+          "把建议与已经决定的规则区分清楚。",
+          "面向同学自然表达，并有清楚收束。"
+        ],
+        "word_range": [
+          100,
+          120
+        ]
+      },
+      "stages": {
+        "micro": {
+          "id": "SO-0036-01-MICRO",
+          "title": "先写三句",
+          "support_only": false,
+          "instruction": "先用50–70词的三句话说明任务中的核心信息；三句是本次降阶练习要求，不是通用高考格式。",
+          "requirements": [
+            "用三句话组织本次任务的关键信息。",
+            "人物、安排、时间与题设一致，不编造事实。",
+            "每句有明确功能，允许自然等价表达。"
+          ],
+          "word_range": [
+            50,
+            70
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先核对这次的说话人、听众、目的与题设事实，再找原稿里是否有对应信息。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "可按“引出目的—交代具体安排及作用—说明下一步或礼貌收束”组织。先把每部分写清楚，不必套华丽句型。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Our class book corner sometimes has missing books because borrowers forget to record their names and return dates. I suggest keeping a simple borrowing card inside each book and checking the list during Friday's short break. These steps would make responsibility clear and help classmates find overdue books without interrupting lessons."
+            }
+          ],
+          "reference": {
+            "text": "Our class book corner sometimes has missing books because borrowers forget to record their names and return dates. I suggest keeping a simple borrowing card inside each book and checking the list during Friday's short break. These steps would make responsibility clear and help classmates find overdue books without interrupting lessons.",
+            "word_count": 51,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "criterion": "问题具体",
+              "evidence": "原稿说明书暂时找不到以及记录缺失。",
+              "revision_prompt": "补上是哪类记录缺失，不只写things are bad。"
+            },
+            {
+              "criterion": "安排与作用对应",
+              "evidence": "两条不同安排各有作用，且不打断上课。",
+              "revision_prompt": "逐条说明怎样帮助借还，避免同一建议改词重复。"
+            },
+            {
+              "criterion": "事实与语气",
+              "evidence": "建议没有冒称既定班规，语气适合同学。",
+              "revision_prompt": "用建议表达核对权力边界，保留自然等价句子。"
+            }
+          ]
+        },
+        "full": {
+          "id": "SO-0036-01-FULL",
+          "title": "可选：扩成完整发言",
+          "support_only": false,
+          "instruction": "以“让图书角的借阅更清楚”为主题向同学发言。图书角有时找不到借出的书，因为借阅人的姓名和归还日期没有记录。提出两条不同、可实行的安排，说明各自如何帮助借还且不打断上课。所有安排都只是你的建议，不编造已经通过的班规。先用50–70词写三句，再自愿扩成100–120词完整发言。",
+          "requirements": [
+            "说明具体借阅问题。",
+            "提出两条不同、可实行的安排，并分别解释作用。",
+            "把建议与已经决定的规则区分清楚。",
+            "面向同学自然表达，并有清楚收束。"
+          ],
+          "word_range": [
+            100,
+            120
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先核对这次的说话人、听众、目的与题设事实，再找原稿里是否有对应信息。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "可按“引出目的—交代具体安排及作用—说明下一步或礼貌收束”组织。先把每部分写清楚，不必套华丽句型。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Hello, everyone. I would like to suggest a clearer way to use our class book corner. Recently, some borrowed books have been hard to find because names and return dates were not recorded. We could put a borrowing card inside each book and ask readers to write their names before taking it. During Friday's short break, two volunteers could check the cards and privately remind anyone whose book is overdue. This would help books return to the shelf while avoiding interruptions to lessons. These are suggestions for us to discuss, rather than rules already decided by our teacher. Thank you for listening."
+            }
+          ],
+          "reference": {
+            "text": "Hello, everyone. I would like to suggest a clearer way to use our class book corner. Recently, some borrowed books have been hard to find because names and return dates were not recorded. We could put a borrowing card inside each book and ask readers to write their names before taking it. During Friday's short break, two volunteers could check the cards and privately remind anyone whose book is overdue. This would help books return to the shelf while avoiding interruptions to lessons. These are suggestions for us to discuss, rather than rules already decided by our teacher. Thank you for listening.",
+            "word_count": 102,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "criterion": "问题具体",
+              "evidence": "原稿说明书暂时找不到以及记录缺失。",
+              "revision_prompt": "补上是哪类记录缺失，不只写things are bad。"
+            },
+            {
+              "criterion": "安排与作用对应",
+              "evidence": "两条不同安排各有作用，且不打断上课。",
+              "revision_prompt": "逐条说明怎样帮助借还，避免同一建议改词重复。"
+            },
+            {
+              "criterion": "事实与语气",
+              "evidence": "建议没有冒称既定班规，语气适合同学。",
+              "revision_prompt": "用建议表达核对权力边界，保留自然等价句子。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "SO-0036-04",
+      "family_id": "SPEECH-SCIENCE-VISITORS-20261009",
+      "title": "向来访家庭介绍科学开放日",
+      "sequence": 4,
+      "role": "transfer",
+      "default_stage": "full",
+      "flow_note": "直接写完整迁移稿；需要时可自愿拆成微写，帮助接触照实保留。",
+      "task": {
+        "speaker": "学校学生志愿者",
+        "audience": "来访的英语交流家庭",
+        "purpose": "欢迎来访者并清楚说明演示安排、入场与提问方式",
+        "context": "学校科学开放日，以下安排均为本练习原创设定。",
+        "prompt": "你是学生志愿者，向来访的英语交流家庭作100–120词简短欢迎发言。科学社团将在一楼实验室于10:00至10:30演示简单实验。入口可能拥挤，来访者需按标识等候志愿者分组引导入场；每次演示后可以提问。清楚介绍这些安排及分组等候的作用，说明找不到实验室时可询问附近学生志愿者，并礼貌收束。不要改动时间地点或虚构免费赠品、活动效果。",
+        "facts": [
+          "你是学生志愿者，听众是来访的英语交流家庭。",
+          "科学社团在一楼实验室于10:00至10:30演示简单实验。",
+          "入口可能拥挤，需按标识等候志愿者分组引导。",
+          "每次演示后可以提问；找不到实验室可询问附近学生志愿者。"
+        ],
+        "requirements": [
+          "欢迎来访家庭，说明自己的志愿者身份。",
+          "准确交代时间、地点和实验演示。",
+          "说明分组等候及作用、提问时机和求助方式。",
+          "语气清楚友好，礼貌收束，不虚构安排。"
+        ],
+        "word_range": [
+          100,
+          120
+        ]
+      },
+      "stages": {
+        "micro": {
+          "id": "SO-0036-02-MICRO",
+          "title": "可选降阶：先写三句要点",
+          "support_only": true,
+          "instruction": "先用50–70词的三句话说明任务中的核心信息；三句是本次降阶练习要求，不是通用高考格式。",
+          "requirements": [
+            "用三句话组织本次任务的关键信息。",
+            "人物、安排、时间与题设一致，不编造事实。",
+            "每句有明确功能，允许自然等价表达。"
+          ],
+          "word_range": [
+            50,
+            70
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先核对这次的说话人、听众、目的与题设事实，再找原稿里是否有对应信息。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "可按“引出目的—交代具体安排及作用—说明下一步或礼貌收束”组织。先把每部分写清楚，不必套华丽句型。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Welcome to our school science open day, where the science club will demonstrate simple experiments in the first-floor laboratory from ten to half past ten. If the entrance becomes crowded, please follow the signs and wait for a volunteer to guide your group. You can ask questions after each demonstration, so everyone can hear both the experiment and the explanation."
+            }
+          ],
+          "reference": {
+            "text": "Welcome to our school science open day, where the science club will demonstrate simple experiments in the first-floor laboratory from ten to half past ten. If the entrance becomes crowded, please follow the signs and wait for a volunteer to guide your group. You can ask questions after each demonstration, so everyone can hear both the experiment and the explanation.",
+            "word_count": 60,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "criterion": "对象与目的",
+              "evidence": "向来访家庭欢迎并交代参观方式。",
+              "revision_prompt": "核对身份与听众，避免写成向同学提议班规。"
+            },
+            {
+              "criterion": "事实准确",
+              "evidence": "时间、楼层、地点和提问时机与题设一致。",
+              "revision_prompt": "分别核对10:00、10:30和一楼实验室，不混用活动长度与入场时间。"
+            },
+            {
+              "criterion": "安排与作用",
+              "evidence": "分组等候有具体作用，求助对象明确。",
+              "revision_prompt": "补上怎样避免入口拥挤，以及找不到位置时问谁。"
+            }
+          ]
+        },
+        "full": {
+          "id": "SO-0036-02-FULL",
+          "title": "直接写完整迁移稿",
+          "support_only": false,
+          "instruction": "你是学生志愿者，向来访的英语交流家庭作100–120词简短欢迎发言。科学社团将在一楼实验室于10:00至10:30演示简单实验。入口可能拥挤，来访者需按标识等候志愿者分组引导入场；每次演示后可以提问。清楚介绍这些安排及分组等候的作用，说明找不到实验室时可询问附近学生志愿者，并礼貌收束。不要改动时间地点或虚构免费赠品、活动效果。",
+          "requirements": [
+            "欢迎来访家庭，说明自己的志愿者身份。",
+            "准确交代时间、地点和实验演示。",
+            "说明分组等候及作用、提问时机和求助方式。",
+            "语气清楚友好，礼貌收束，不虚构安排。"
+          ],
+          "word_range": [
+            100,
+            120
+          ],
+          "help": [
+            {
+              "level": 1,
+              "kind": "direction",
+              "title": "一级帮助：想清内容方向",
+              "text": "先核对这次的说话人、听众、目的与题设事实，再找原稿里是否有对应信息。"
+            },
+            {
+              "level": 2,
+              "kind": "structure",
+              "title": "二级帮助：填自己的结构槽位",
+              "text": "可按“引出目的—交代具体安排及作用—说明下一步或礼貌收束”组织。先把每部分写清楚，不必套华丽句型。"
+            },
+            {
+              "level": 3,
+              "kind": "reference",
+              "title": "三级帮助：查看一种参考",
+              "text": "Good morning, and welcome to our school science open day. I am one of the student volunteers. Our science club will demonstrate simple experiments in the first-floor laboratory from ten to half past ten. The entrance can become crowded, so please follow the signs and wait for a volunteer to guide your group inside. This helps everyone see the demonstration without blocking the corridor. Questions are welcome after each demonstration, when the speaker can give a clear answer to the whole group. If you cannot find the laboratory, please ask a student volunteer nearby. We hope you enjoy exploring how the experiments work. Thank you for joining us."
+            }
+          ],
+          "reference": {
+            "text": "Good morning, and welcome to our school science open day. I am one of the student volunteers. Our science club will demonstrate simple experiments in the first-floor laboratory from ten to half past ten. The entrance can become crowded, so please follow the signs and wait for a volunteer to guide your group inside. This helps everyone see the demonstration without blocking the corridor. Questions are welcome after each demonstration, when the speaker can give a clear answer to the whole group. If you cannot find the laboratory, please ask a student volunteer nearby. We hope you enjoy exploring how the experiments work. Thank you for joining us.",
+            "word_count": 108,
+            "note": "合理参考，非唯一答案。可采用其他准确、得体且完成任务的表达；不要逐词比对或按关键词自动判分。"
+          },
+          "rubric": [
+            {
+              "criterion": "对象与目的",
+              "evidence": "向来访家庭欢迎并交代参观方式。",
+              "revision_prompt": "核对身份与听众，避免写成向同学提议班规。"
+            },
+            {
+              "criterion": "事实准确",
+              "evidence": "时间、楼层、地点和提问时机与题设一致。",
+              "revision_prompt": "分别核对10:00、10:30和一楼实验室，不混用活动长度与入场时间。"
+            },
+            {
+              "criterion": "安排与作用",
+              "evidence": "分组等候有具体作用，求助对象明确。",
+              "revision_prompt": "补上怎样避免入口拥挤，以及找不到位置时问谁。"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

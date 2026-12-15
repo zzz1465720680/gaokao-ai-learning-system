@@ -1,0 +1,648 @@
+/* ==========================================================================
+   tablet-mode.css — 数位板声明式手势规则、轻提示微胶囊与 H950P 设置自检卡
+   --------------------------------------------------------------------------
+   1. 接入 css/ink-layers.css 单调 --z-ink-* 层级 Token，消除 11400+ 量级撕裂；
+   2. 声明式 touch-action（含 [data-ink-scrollable] / .hw-dual-stem / .hw-dual-col-scroll
+      / .study-assist-scroll / .modal-body），纯触屏端由 @media (pointer: coarse)
+      and (hover: none) 声明式接管，彻底废除 pointerdown 切换 body.tablet-touch-native；
+   3. 严格遵守 A9 守卫：显式 [hidden] { display: none !important; } 与
+      @media (prefers-reduced-motion: reduce)，零 .main * 通配符，零实时模糊。
+   ========================================================================== */
+
+/* 启用笔滑屏且未按住 K5(F9) 划词时，声明式屏蔽 Windows Ink 合成器抢占（绝不影响鼠标滚轮与鼠标拖选） */
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .sidebar,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) [data-ink-scrollable="1"],
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) [data-ink-scrollable="xy"],
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .ink-scroll-surface,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .ink-scroll-surface-xy,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .hw-dual-stem,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .hw-dual-col-scroll,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .study-assist-scroll,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .study-assist-body,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .modal-body,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .doubt-capture-popover,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .doubt-detail-popover,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-section-list,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-ch-list,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #todayTasks,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #reviewQueueList,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #remedyQueueList,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-doubts-wall,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-read-scroll,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-pane-scroll,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-rail-scroll,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-sheet-subpage,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-sheet-columns,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .chinese-dual-left-body,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .chinese-dual-right-body,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .question-stem-pane,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .question-stem-dock-body,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-outline-menu,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-comparison-table,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-distinction-table-wrap,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-formula-block,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .katex-display,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .table-wrap {
+  touch-action: none;
+}
+
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main input,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main textarea,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main [contenteditable="true"] {
+  touch-action: auto;
+}
+
+/* 纯触控设备（无精细指针/悬停）声明式保留原生触控滚屏，避免 JS pointerdown 切类滞后一拍 */
+@media (pointer: coarse) and (hover: none) {
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .sidebar,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) [data-ink-scrollable="1"],
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .ink-scroll-surface,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .hw-dual-stem,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .hw-dual-col-scroll,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .study-assist-scroll,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .modal-body,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-section-list,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-ch-list,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #todayTasks,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #reviewQueueList,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) #remedyQueueList,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .nav-doubts-wall,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-read-scroll,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-pane-scroll,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-rail-scroll,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-sheet-subpage,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .cwb-sheet-columns,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .chinese-dual-left-body,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .chinese-dual-right-body,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .question-stem-pane,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .question-stem-dock-body,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-outline-menu {
+    touch-action: pan-y;
+  }
+
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) [data-ink-scrollable="xy"],
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .ink-scroll-surface-xy,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-comparison-table,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-distinction-table-wrap,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .lesson-formula-block,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .katex-display,
+  body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .table-wrap {
+    touch-action: pan-x pan-y;
+  }
+}
+
+/* 启用笔滑屏时常驻禁止图片与链接触发浏览器原生 Drag-and-Drop */
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main img,
+body.tablet-pen-scroll-ready:not(.tablet-lookup-hold) .main a {
+  -webkit-user-drag: none;
+}
+
+/* 按住 K5(F9) 查词/划词超级态：屏蔽 Windows Ink 劫持滚屏，放开文字选区并令批注画布穿透 */
+body.tablet-lookup-hold .main,
+body.tablet-lookup-hold #view,
+body.tablet-lookup-hold .hw-dual-stem,
+body.tablet-lookup-hold [data-ink-scrollable="1"],
+body.tablet-lookup-hold .cwb-read-scroll,
+body.tablet-lookup-hold .cwb-pane-scroll,
+body.tablet-lookup-hold .cwb-rail-scroll {
+  touch-action: none !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  cursor: text;
+}
+
+body.tablet-lookup-hold .main input,
+body.tablet-lookup-hold .main textarea,
+body.tablet-lookup-hold .main [contenteditable="true"] {
+  touch-action: auto !important;
+}
+
+body.tablet-lookup-hold #scratchpadAnnotCanvas {
+  pointer-events: none !important;
+}
+
+/* 批注由画布和 selectstart 拦截新选区。保留已选文字，避免松开 K5 后浏览器把选区读成空串。 */
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main {
+  touch-action: none !important;
+  cursor: crosshair;
+}
+
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .hw-dual-stem,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) [data-ink-scrollable="1"],
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main .cwb-read-scroll,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main .cwb-pane-scroll,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main .cwb-rail-scroll {
+  touch-action: none !important;
+}
+
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main img,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main a {
+  -webkit-user-drag: none;
+}
+
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main input,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main textarea,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main [contenteditable="true"] {
+  touch-action: auto !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main button,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main a[href],
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main label,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main summary,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main .answer-option,
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main [role="button"],
+body.tablet-quick-annot-toggle:not(.tablet-lookup-hold) .main select {
+  cursor: pointer;
+}
+
+body.tablet-quick-annot-toggle .main input[type="text"],
+body.tablet-quick-annot-toggle .main input:not([type]),
+body.tablet-quick-annot-toggle .main textarea {
+  cursor: text;
+}
+
+/* 滑屏拖动期全视口透明护盾：隔绝底层 DOM hover 闪烁，绝不抢 pointer capture */
+.tablet-scroll-shield {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-ink-scroll-shield, 235);
+  background: transparent;
+  cursor: default !important;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  contain: strict;
+}
+
+/* A9 显式 [hidden] 覆写守卫 */
+[hidden],
+.tablet-scroll-shield[hidden],
+.tablet-mode-hint[hidden],
+.tablet-lookup-badge[hidden],
+.tablet-annot-badge[hidden],
+.tablet-clear-hold-pill[hidden],
+.tablet-tester-pad[hidden] {
+  display: none !important;
+}
+
+/* 极简静谧微胶囊：延续「宣纸竹青 · 暗夜书桌」纸面质感，无实时模糊 */
+.tablet-mode-hint {
+  position: fixed;
+  top: 46px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-ink-toast, 245);
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--text, #1e2b29);
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.12) 0%, rgba(245, 199, 107, 0) 74%),
+    color-mix(in srgb, var(--surface, #fffefa) 95%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 24%, var(--border-strong, #cfc7b8));
+  box-shadow: 0 8px 22px rgba(18, 34, 30, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-mode-hint {
+  color: #e6efec;
+  background: rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.22);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.tablet-lookup-badge,
+.tablet-annot-badge {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-ink-badge, 238);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text, #1e2b29);
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.12) 0%, rgba(245, 199, 107, 0) 74%),
+    color-mix(in srgb, var(--surface, #fffefa) 95%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 28%, var(--border-strong, #cfc7b8));
+  box-shadow: 0 6px 18px rgba(18, 34, 30, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity 0.18s cubic-bezier(.22, 1, .36, 1), transform 0.18s cubic-bezier(.22, 1, .36, 1);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-lookup-badge,
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-annot-badge {
+  color: #e6efec;
+  background: rgba(29, 31, 30, 0.94);
+  border-color: rgba(122, 184, 163, 0.24);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.tablet-annot-badge {
+  padding: 0 5px 0 10px;
+  pointer-events: auto;
+}
+
+.tablet-annot-badge-dot,
+.tablet-lookup-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tablet-annot-badge-dot {
+  background: var(--accent, #1c7866);
+  box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--accent, #1c7866) 22%, transparent);
+}
+
+.tablet-annot-badge.is-eraser .tablet-annot-badge-dot {
+  background: var(--bad, #cf3e36);
+  box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--bad, #cf3e36) 24%, transparent);
+}
+
+.tablet-lookup-badge-dot {
+  background: #2864b4;
+  box-shadow: 0 0 0 2.5px rgba(40, 100, 180, 0.22);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-annot-badge-dot {
+  background: #6bd3b8;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-lookup-badge-dot {
+  background: #75b2ff;
+}
+
+.tablet-annot-badge-exit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--muted, #5c6a66);
+  border-radius: 50%;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.tablet-annot-badge-exit:hover {
+  background: color-mix(in srgb, var(--accent, #1c7866) 14%, transparent);
+  color: var(--accent, #1c7866);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-annot-badge-exit {
+  color: #9cb4ae;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-annot-badge-exit:hover {
+  background: rgba(107, 211, 184, 0.16);
+  color: #e6efec;
+}
+
+/* 笔上侧键长按蓄力清屏微胶囊（延迟 140ms 出现，短按零闪烁） */
+.tablet-clear-hold-pill {
+  position: fixed;
+  top: 46px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: calc(var(--z-ink-badge, 238) + 1);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 176px;
+  padding: 7px 13px 8px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text, #1e2b29);
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.16) 0%, rgba(245, 199, 107, 0) 74%),
+    color-mix(in srgb, var(--surface, #fffefa) 95%, #f6f2e8);
+  border: 1px solid color-mix(in srgb, #cf3e36 32%, var(--border-strong, #cfc7b8));
+  box-shadow: 0 10px 26px rgba(18, 34, 30, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-clear-hold-pill {
+  color: #edf2ee;
+  background:
+    radial-gradient(ellipse 84% 60% at 50% 0%, rgba(245, 199, 107, 0.12) 0%, rgba(245, 199, 107, 0) 74%),
+    rgba(29, 31, 30, 0.95);
+  border-color: rgba(242, 124, 117, 0.36);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.tablet-clear-hold-label {
+  text-align: center;
+  line-height: 1.25;
+}
+
+.tablet-clear-hold-track {
+  display: block;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--border, #d8d2c6) 55%, transparent);
+}
+
+.tablet-clear-hold-fill {
+  display: block;
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #d48617, #cf3e36);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-clear-hold-fill {
+  background: linear-gradient(90deg, #f4c158, #f27c75);
+}
+
+/* ---------------- 设置页：绘王 H950P 图解与自检仪 ---------------- */
+.tablet-engine-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border, #d8d2c6) 45%, transparent);
+  color: var(--muted, #5c6a66);
+}
+
+.tablet-engine-pill.is-ok {
+  background: color-mix(in srgb, var(--accent, #1c7866) 15%, transparent);
+  color: var(--accent, #1c7866);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-engine-pill.is-ok {
+  color: #7ee0c6;
+  background: rgba(44, 143, 122, 0.24);
+}
+
+.tablet-pref-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface, #fffefa) 92%, #f5f0e4);
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 75%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-pref-grid {
+  background: rgba(29, 31, 30, 0.72);
+  border-color: rgba(122, 184, 163, 0.16);
+}
+
+.tablet-pref-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tablet-pref-label {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.tablet-pref-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted, #4f5e5a);
+  cursor: pointer;
+}
+
+.tablet-driver-tips {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  background: color-mix(in srgb, #f5c76b 14%, var(--surface, #fffefa));
+  border: 1px solid color-mix(in srgb, #d48617 28%, transparent);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-driver-tips {
+  background: rgba(212, 134, 23, 0.12);
+  border-color: rgba(244, 193, 88, 0.28);
+}
+
+.tablet-tester-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 28%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--accent, #1c7866) 7%, var(--surface, #fffefa));
+}
+
+.tablet-tester-status {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink, #1e2b29);
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-tester-status {
+  color: #e6efec;
+}
+
+.tablet-tester-pad {
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px dashed var(--accent, #1c7866);
+  text-align: center;
+  font-size: 13px;
+  color: var(--accent, #1c7866);
+  background: color-mix(in srgb, var(--accent, #1c7866) 8%, transparent);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tablet-tester-signal {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: var(--muted, #4f5e5a);
+  background: color-mix(in srgb, var(--surface, #fffefa) 86%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 80%, transparent);
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-tester-signal {
+  color: #b7ccc5;
+  background: rgba(16, 26, 27, 0.72);
+  border-color: rgba(122, 184, 163, 0.18);
+}
+
+.tablet-key-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .tablet-key-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tablet-col-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.tablet-group-tag {
+  margin: 10px 0 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted, #5c6a66);
+}
+
+.tablet-key-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tablet-key-row {
+  display: grid;
+  grid-template-columns: 74px 96px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 82%, transparent);
+  background: var(--surface, #fffefa);
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-key-row {
+  background: rgba(28, 30, 29, 0.85);
+  border-color: rgba(122, 184, 163, 0.16);
+}
+
+.tablet-key-row.is-passed {
+  border-color: var(--accent, #1c7866);
+  background: color-mix(in srgb, var(--accent, #1c7866) 11%, var(--surface, #fffefa));
+}
+
+html[data-theme="dark"]:not([data-dark-paper="lamp"]) .tablet-key-row.is-passed {
+  border-color: #6bd3b8;
+  background: rgba(44, 143, 122, 0.22);
+}
+
+.tablet-key-id {
+  display: flex;
+  flex-direction: column;
+  font-size: 12.5px;
+}
+
+.tablet-bump-dot {
+  font-size: 10.5px;
+  color: #b77410;
+  font-weight: 600;
+}
+
+.tablet-key-combo {
+  display: inline-block;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--border, #d8d2c6) 95%, transparent);
+  background: color-mix(in srgb, var(--border, #d8d2c6) 28%, var(--surface, #fff));
+}
+
+.tablet-key-name {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tablet-key-desc {
+  font-size: 11.5px;
+  color: var(--muted, #5c6a66);
+  line-height: 1.4;
+}
+
+.tablet-key-state {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border, #d8d2c6) 45%, transparent);
+  color: var(--muted, #62716d);
+}
+
+.tablet-key-row.is-passed .tablet-key-state {
+  background: var(--accent, #1c7866);
+  color: #fff;
+}
+
+.tablet-adaptive-card {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--accent, #1c7866) 22%, var(--border, #d8d2c6));
+  background: color-mix(in srgb, var(--accent, #1c7866) 5%, var(--surface, #fffefa));
+}
+
+.tablet-adaptive-card h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+.tablet-adaptive-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--muted, #4f5e5a);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tablet-lookup-badge,
+  .tablet-annot-badge,
+  .tablet-annot-badge-exit,
+  .tablet-clear-hold-fill,
+  .tablet-key-row {
+    transition: none !important;
+    animation: none !important;
+  }
+}

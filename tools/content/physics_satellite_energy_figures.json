@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "source_files": [
+    "js/data/physics.js"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0026",
+    "PHY-MECH-0027",
+    "PHY-MECH-0028",
+    "PHY-MECH-0038"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0026",
+    "PHY-MECH-0027",
+    "PHY-MECH-0028",
+    "PHY-MECH-0038"
+  ],
+  "figures": {
+    "m26-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m26-e1-given.svg",
+      "title": "同一天体，两圆轨道半径比 1 : 4",
+      "description": "两颗卫星绕同一中心天体做圆周运动，轨道半径按题设1:4绘制。A在内轨道右端，B在外轨道上端，r₁和r₂都从球心量起。所求为线速度、加速度和周期之比；中心天体的图标尺寸仅示意。",
+      "width": 800,
+      "height": 722,
+      "stage": "given"
+    },
+    "m26-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m26-e1-solution.svg",
+      "title": "半径比 1 : 4 → 速率 2 : 1，周期 1 : 8",
+      "description": "同一天体圆轨道半径48:192严格为1:4。A在内圆右端，v₁竖直向上；B在外圆上端，v₂水平向左，均垂直各自半径且同向绕转。箭长96:48为2:1。由GMm/r²=mv²/r得v∝r⁻¹ᐟ²、a∝r⁻²、T∝r³ᐟ²，所以速率比2:1、加速度比16:1、周期比1:8。未把发射速度与圆轨道速率混同。",
+      "width": 800,
+      "height": 805,
+      "stage": "solution"
+    },
+    "m26-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m26-e2-given.svg",
+      "title": "近地圆轨道：已知地表 g 与半径 R",
+      "description": "独立训练已知地表重力加速度g、天体半径R与近地圆轨道条件。球心到地表的R与外部近地轨道分开画；轨道间隙为看清而放大，不代表给定高度。模型注明确忽略地球自转影响，g取地表引力加速度，并忽略空气阻力。图不继承母题参数。",
+      "width": 800,
+      "height": 763,
+      "stage": "given"
+    },
+    "m26-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m26-e2-solution.svg",
+      "title": "用地表 g 消去 GM：v ≈ √(gR)",
+      "description": "地表g=GM/R²，近地圆轨道r≈R，因此v²=GM/r≈GM/R=gR，v≈√(gR)。卫星位于圆轨道右端，速度箭头竖直向上且垂直径向。天体R与轨道间隙区分；间隙仅示意，没有带入母题比例或任意高度数值。模型注明忽略地球自转影响，g取地表引力加速度；近地圆轨道并忽略空气阻力。",
+      "width": 800,
+      "height": 870,
+      "stage": "solution"
+    },
+    "m27-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m27-e1-given.svg",
+      "title": "近地点 2R、远地点 6R；比较 4R 圆轨道",
+      "description": "卫星沿椭圆轨道运动，地心F位于焦点，近地点P到F的距离为2R、远地点A到F的距离为6R。另以独立比例小圆呈现原题已知的比较圆轨道，半径4R。所求为近远地点速率比和两轨道周期关系；地球图标只标识焦点位置。",
+      "width": 800,
+      "height": 780,
+      "stage": "given"
+    },
+    "m27-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m27-e1-solution.svg",
+      "title": "焦点距离定近远速率，半长轴定周期",
+      "description": "真实椭圆a=200、b=√30000、c=100像素，F为左焦点，C是几何中心。近地点P到F为100像素即2R，远地点A到F为300像素即6R，C到A为200像素即4R。P速度竖直向上120像素，A速度竖直向下40像素，均垂直径向且同向绕转。面积定律给vₚ:vₐ=3:1；a=(2R+6R)/2=4R，与原题4R圆轨道半长轴相同，故同一天体下周期相等。 此处r为地心距离，不能把椭圆近地点直接当作圆轨道。",
+      "width": 800,
+      "height": 880,
+      "stage": "solution"
+    },
+    "m27-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m27-e2-given.svg",
+      "title": "两轨道的半长轴之比为 1 : 9",
+      "description": "独立训练已知同一中心天体、两轨道半长轴比1:9。两条真实椭圆共用焦点F，C₁与C₂分别是各自几何中心，半长轴从各自中心量到长轴端点。选同形椭圆只为示意，不限定实际偏心率；下方尺寸条共用标度。",
+      "width": 800,
+      "height": 858,
+      "stage": "given"
+    },
+    "m27-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m27-e2-solution.svg",
+      "title": "半长轴比 1 : 9 → 周期比 1 : 27",
+      "description": "共同焦点F代表同一中心天体，真实椭圆半长轴22:198像素为1:9，半长轴从各自几何中心到长轴端点量取，不从焦点量取。由同一天体T²/a³相同，T₁/T₂=(1/9)³ᐟ²=1/27，周期取正。图采用同形椭圆仅为示意，结论无需偏心率相同，也不沿用母题2R与6R条件。",
+      "width": 800,
+      "height": 961,
+      "stage": "solution"
+    },
+    "m28-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m28-e1-given.svg",
+      "title": "两颗地球静止卫星，质量之比 1 : 3",
+      "description": "两栏分别标识两颗相对地面静止的卫星及已知质量比1:3，下方地球表示二者属于同一地球。对象分栏不表达轨道尺寸或三项待求关系。所求为轨道半径、角速度、线速度之比；没有给出质量数值或经度数值。",
+      "width": 800,
+      "height": 720,
+      "stage": "given"
+    },
+    "m28-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m28-e1-solution.svg",
+      "title": "同周期确定同半径，三种比值都是 1 : 1",
+      "description": "在沿地轴俯视的赤道平面内绘制同一地球静止圆轨道，两卫星处于不同经度，半径177像素相同。两切向速度箭长都86像素，方向均对应同向绕地转动。T₁=T₂=T地转，所以ω相同；GMm/r²=mω²r约去卫星质量得r³=GM/ω²，因此r相同；v=ωr得v相同。三种比值均为1:1。地球尺寸只示意，没有按质量比改变轨道。 地球静止条件为赤道面内、圆轨道、同向、同地球自转周期。",
+      "width": 800,
+      "height": 843,
+      "stage": "solution"
+    },
+    "m28-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m28-e2-given.svg",
+      "title": "同角速度：赤道地面点与静止卫星",
+      "description": "独立训练给定赤道地面物体P与地球静止卫星S角速度相同。沿地轴俯视赤道平面，P在地球表面，S在外部圆轨道，同一径向线上表示同经度的示意位置。R与r均从地轴投影O量起；地球和轨道尺寸只作示意，原题未给R或r的数值。",
+      "width": 800,
+      "height": 804,
+      "stage": "given"
+    },
+    "m28-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m28-e2-solution.svg",
+      "title": "角速度相同，卫星离地轴更远，线速度更大",
+      "description": "沿地轴俯视赤道面，地面P的轴距R=36像素，卫星S的轴距r=216像素，均从O量起。以该示意尺寸绘制切向速度箭头24与144像素，遵循v=ωr的同角速度比例，但原题未给r/R数值，图不以6作为数值答案。v星/v地=r/R>1，所以卫星更快。地面支持力不可忽略，未把地面物体当作近地圆轨道卫星。",
+      "width": 800,
+      "height": 908,
+      "stage": "solution"
+    },
+    "m38-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m38-e1-given.svg",
+      "title": "带面走 6 m，滑块走 4 m",
+      "description": "水平传送带和滑块在同一地面参考系均向右，某持续滑动阶段带面位移6米、滑块位移4米，带始终更快，摩擦大小恒为3牛。位移箭长300与200像素严格对应6:4；不显示两侧摩擦方向、功的数值、相对路程差或热量答案。装置尺寸只示意。",
+      "width": 800,
+      "height": 665,
+      "stage": "given"
+    },
+    "m38-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m38-e1-solution.svg",
+      "title": "两侧摩擦功 +12 J、−18 J，热量 6 J",
+      "description": "带始终更快，块相对带向左滑，故块受向右摩擦而带受向左摩擦。共同地面系中块向右4米、带面向右6米：块侧功+12焦耳，带侧功−18焦耳；相对滑动路程2米，恒定干滑动摩擦热量6焦耳。两功之和−6焦耳等于−Q。带与块位移箭长300:200保持6:4；不把任一单体功绝对值当作总热量，不规定电机功或热量分配。",
+      "width": 800,
+      "height": 852,
+      "stage": "solution"
+    },
+    "m38-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m38-e2-given.svg",
+      "title": "固定粗糙面：滑行 5 m，摩擦 2 N",
+      "description": "独立训练物块在固定粗糙面上滑行5米，滑动摩擦大小2牛。初末位置与向右滑行箭头仅表达本题路程，固定面以地面线标识。不继承母题3牛、6米或4米，也不呈现相对路程公式、功或热量数值。尺寸仅示意。",
+      "width": 800,
+      "height": 650,
+      "stage": "given"
+    },
+    "m38-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m38-e2-solution.svg",
+      "title": "固定面滑行：热量 10 J，块侧功 −10 J",
+      "description": "固定粗糙面不运动，物块滑行5米即相对滑动路程，恒定滑动摩擦2牛，故Q=10焦耳。块受摩擦方向与运动相反，块侧摩擦功−10焦耳；理想固定面作用点位移为零，其侧机械功0，两功之和−10焦耳等于−Q。热量表示接触对总内能增加，不指定分配，也不凭单一摩擦功断言物块全部动能变化。",
+      "width": 800,
+      "height": 805,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0026",
+      "index": 0,
+      "problem": "【原创母题】同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+      "given": "m26-e1-given",
+      "solution": "m26-e1-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0026",
+      "index": 1,
+      "problem": "【原创训练题】近地圆轨道卫星速度如何用地表$g$与半径$R$表示？",
+      "given": "m26-e2-given",
+      "solution": "m26-e2-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0027",
+      "index": 0,
+      "problem": "【原创母题】卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "given": "m27-e1-given",
+      "solution": "m27-e1-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0027",
+      "index": 1,
+      "problem": "【原创训练题】同中心天体两轨道半长轴之比为$1:9$，周期比是多少？",
+      "given": "m27-e2-given",
+      "solution": "m27-e2-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0028",
+      "index": 0,
+      "problem": "【原创母题】两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+      "given": "m28-e1-given",
+      "solution": "m28-e1-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0028",
+      "index": 1,
+      "problem": "【原创训练题】赤道地面物体与地球静止卫星角速度相同，谁的线速度更大？",
+      "given": "m28-e2-given",
+      "solution": "m28-e2-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0038",
+      "index": 0,
+      "problem": "【原创母题】水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+      "given": "m38-e1-given",
+      "solution": "m38-e1-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0038",
+      "index": 1,
+      "problem": "【原创训练题】物块在固定粗糙面上滑行$5\\,\\mathrm{m}$，摩擦$2\\,\\mathrm{N}$，热量多少？",
+      "given": "m38-e2-given",
+      "solution": "m38-e2-solution",
+      "reason": "题设图仅呈现原题已知条件；解析图在保存参考接触后显示。训练独立取原训练题，不继承母题参数。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0026-practice",
+      "prompt": "近地圆轨道卫星速度如何用地表$g$与半径$R$表示？",
+      "context": "同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+      "given": "m26-e2-given",
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0026-check",
+      "prompt": "根据一颗卫星的周期和轨道半径能求出它自身的质量吗？",
+      "context": "同一天体两颗卫星圆轨道半径之比为$1:4$，求线速度、加速度和周期之比。",
+      "given": null,
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0027-practice",
+      "prompt": "同中心天体两轨道半长轴之比为$1:9$，周期比是多少？",
+      "context": "卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "given": "m27-e2-given",
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0027-check",
+      "prompt": "卫星在椭圆轨道近地点能用$GM/r^2=v^2/r$求速率吗？",
+      "context": "卫星椭圆轨道近地点、远地点到地心距离分别为$2R$与$6R$。求这两点速率之比，以及该轨道与半径$4R$圆轨道的周期关系。",
+      "given": null,
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0028-practice",
+      "prompt": "赤道地面物体与地球静止卫星角速度相同，谁的线速度更大？",
+      "context": "两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+      "given": "m28-e2-given",
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0028-check",
+      "prompt": "一颗倾斜椭圆轨道卫星周期等于地球自转周期，必然相对地面静止吗？",
+      "context": "两颗相对地面静止的卫星质量之比为$1:3$。它们的轨道半径、角速度和线速度之比分别是多少？",
+      "given": null,
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0038-practice",
+      "prompt": "物块在固定粗糙面上滑行$5\\,\\mathrm{m}$，摩擦$2\\,\\mathrm{N}$，热量多少？",
+      "context": "水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+      "given": "m38-e2-given",
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    },
+    {
+      "question_id": "PHY-MECH-0038-check",
+      "prompt": "一对静摩擦力的总功一定是负数吗？",
+      "context": "水平传送带向右，某滑动阶段带面位移$6\\,\\mathrm{m}$、滑块位移$4\\,\\mathrm{m}$，摩擦力恒为$3\\,\\mathrm{N}$且带始终更快。求两侧摩擦功及热量。",
+      "given": null,
+      "reason": "原训练仅复用其独立题设图；检测不复用含条件或结论不匹配的图。"
+    }
+  ],
+  "verification": {
+    "recovery": "12 figures replayed from visible historical generator; m38 four figures and manifest reconstructed; no original SVG byte identity claim.",
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "human_reviewed": false,
+    "notes": "2026-10-05 recovery run: all 16 SVGs rasterized with Inkscape and inspected as four high-resolution contact sheets by the integrator. No native browser or physical-device check; not original SVG byte recovery."
+  }
+}

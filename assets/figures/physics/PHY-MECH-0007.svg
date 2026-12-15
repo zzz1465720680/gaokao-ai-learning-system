@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="受力分析四步序与假设法判弹力">
+  <title>受力分析四步序与假设法判弹力</title>
+  <desc>受力分析四步序与假设法判弹力：先找研究对象，按“重→弹→摩”排查；怀疑某弹力是否存在时，可用“假设撤去法”看状态是否改变。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0007</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">受力分析四步序与假设法判弹力</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 力学建模基础</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="308" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">受力分析规范四步操作序</text>
+    <rect x="42" y="102" width="276" height="40" rx="6" fill="#eff6ff" stroke="#1268b3"/>
+    <text x="54.0" y="126.0" font-size="12.5" fill="#1268b3" text-anchor="start" font-weight="bold">① 明确研究对象（隔离画轮廓）</text>
+    <line x1="180.0" y1="142.0" x2="180.0" y2="155.0" stroke="#1268b3" stroke-width="2" marker-end="url(#arr-blue)"/>
+    <rect x="42" y="158" width="276" height="40" rx="6" fill="#ecfdf5" stroke="#087f80"/>
+    <text x="54.0" y="182.0" font-size="12.5" fill="#087f80" text-anchor="start" font-weight="bold">② 一重二弹三摩擦（按序排查接触面）</text>
+    <line x1="180.0" y1="198.0" x2="180.0" y2="211.0" stroke="#087f80" stroke-width="2" marker-end="url(#arr-teal)"/>
+    <rect x="42" y="214" width="276" height="40" rx="6" fill="#fff7ed" stroke="#bd5d15"/>
+    <text x="54.0" y="238.0" font-size="12.5" fill="#bd5d15" text-anchor="start" font-weight="bold">③ 找施力物体（杜绝“无中生有”冲力）</text>
+    <line x1="180.0" y1="254.0" x2="180.0" y2="267.0" stroke="#bd5d15" stroke-width="2" marker-end="url(#arr-orange)"/>
+    <rect x="42" y="270" width="276" height="40" rx="6" fill="#f5f3ff" stroke="#6d28d9"/>
+    <text x="54.0" y="294.0" font-size="12.5" fill="#6d28d9" text-anchor="start" font-weight="bold">④ 结合运动状态检验（平衡或 F合=ma）</text>
+    <rect x="346" y="66" width="308" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="358.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">假设法判定接触挤压弹力（有无判断）</text>
+    <line x1="388.0" y1="118.0" x2="388.0" y2="238.0" stroke="#173047" stroke-width="2.2"/>
+    <line x1="388.0" y1="122.0" x2="381.0" y2="127.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="132.0" x2="381.0" y2="137.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="142.0" x2="381.0" y2="147.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="152.0" x2="381.0" y2="157.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="162.0" x2="381.0" y2="167.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="172.0" x2="381.0" y2="177.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="182.0" x2="381.0" y2="187.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="192.0" x2="381.0" y2="197.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="202.0" x2="381.0" y2="207.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="212.0" x2="381.0" y2="217.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="222.0" x2="381.0" y2="227.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="232.0" x2="381.0" y2="237.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="388.0" y1="238.0" x2="560.0" y2="238.0" stroke="#173047" stroke-width="2.2"/>
+    <line x1="392.0" y1="238.0" x2="387.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="402.0" y1="238.0" x2="397.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="412.0" y1="238.0" x2="407.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="422.0" y1="238.0" x2="417.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="432.0" y1="238.0" x2="427.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="442.0" y1="238.0" x2="437.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="452.0" y1="238.0" x2="447.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="462.0" y1="238.0" x2="457.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="472.0" y1="238.0" x2="467.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="482.0" y1="238.0" x2="477.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="492.0" y1="238.0" x2="487.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="502.0" y1="238.0" x2="497.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="512.0" y1="238.0" x2="507.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="522.0" y1="238.0" x2="517.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="532.0" y1="238.0" x2="527.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="542.0" y1="238.0" x2="537.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <line x1="552.0" y1="238.0" x2="547.0" y2="245.0" stroke="#64748b" stroke-width="1.1"/>
+    <circle cx="422" cy="204" r="34" fill="#dbeafe" stroke="#1268b3" stroke-width="2.2"/>
+    <text x="422.0" y="209.0" font-size="12.5" fill="#173047" text-anchor="middle" font-weight="bold">静止球</text>
+    <line x1="422.0" y1="204.0" x2="422.0" y2="262.0" stroke="#b04437" stroke-width="2.4" marker-end="url(#arr-red)"/>
+    <text x="432.0" y="260.0" font-size="12.5" fill="#b04437" text-anchor="start" font-weight="bold">mg</text>
+    <line x1="422.0" y1="204.0" x2="422.0" y2="145.0" stroke="#087f80" stroke-width="2.4" marker-end="url(#arr-teal)"/>
+    <text x="432.0" y="152.0" font-size="12.5" fill="#087f80" text-anchor="start" font-weight="bold">N地</text>
+    <line x1="388.0" y1="204.0" x2="466.0" y2="204.0" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arr-gray)"/>
+    <text x="472.0" y="208.0" font-size="12.5" fill="#b04437" text-anchor="start" font-weight="bold">N墙 = 0 ?</text>
+    <rect x="364" y="252" width="272" height="56" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+    <text x="374.0" y="274.0" font-size="12" fill="#173047" text-anchor="start" font-weight="bold">假设撤去左侧竖直墙：小球仍保持静止</text>
+    <text x="374.0" y="295.0" font-size="12" fill="#b04437" text-anchor="start" font-weight="bold">→ 不发生挤压形变，故 N墙 = 0（非接触即有力）</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">先找研究对象，按“重→弹→摩”排查；怀疑某弹力是否存在时，可用“假设撤去法”看状态是否改变。</text>
+  </g>
+</svg>

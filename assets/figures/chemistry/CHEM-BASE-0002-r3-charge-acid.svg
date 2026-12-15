@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" width="760" height="444" role="img" aria-label="胶体电性电泳辨析与向氢氧化铁胶体滴加稀硫酸两阶段现象示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-warn { fill: #fdf4f2; stroke: #e3b2aa; stroke-width: 1.2; }
+      .title-c { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-red { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #a4412e; text-anchor: middle; dominant-baseline: central; }
+      .title-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #9c6514; text-anchor: middle; dominant-baseline: central; }
+      .sub-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.2px; fill: #4a5a55; text-anchor: middle; dominant-baseline: central; }
+      .sub-l { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.2px; fill: #4a5a55; dominant-baseline: central; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#a4412e"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="444" rx="10"/>
+
+  <!-- 上半部：胶粒带电与电泳 vs 胶体电中性 -->
+  <rect class="panel" x="18" y="14" width="724" height="162" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="330" height="26" rx="13"/>
+  <text class="hdr-txt" x="197" y="37">一、胶粒带电 ≠ 胶体带电，淀粉不电泳</text>
+  <text class="sub-l" x="378" y="37">整杯体系总正电荷 = 总负电荷 → 宏观严格电中性</text>
+
+  <rect class="box-w" x="32" y="60" width="340" height="104" rx="8"/>
+  <text class="title-red" x="202" y="78">Fe(OH)₃ 胶体：胶粒吸附 Fe³⁺ 带正电 → 能电泳</text>
+  <circle cx="118" cy="118" r="18" fill="#c96b4b" stroke="#8a3820" stroke-width="1.5"/>
+  <text x="118" y="118" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-size="12" font-weight="700">胶粒+</text>
+  <text class="sub-mid" x="118" y="149">周围抗衡 Cl⁻ 平衡电性</text>
+  <line x1="146" y1="118" x2="232" y2="118" stroke="#a4412e" stroke-width="2.2" marker-end="url(#arr-r)"/>
+  <text class="title-amber" x="189" y="104">通直流电</text>
+  <rect x="242" y="98" width="114" height="40" rx="6" fill="#fdf6e6" stroke="#c48b2e" stroke-width="1.2"/>
+  <text class="title-amber" x="299" y="112">向阴极移动</text>
+  <text class="sub-mid" x="299" y="129">阴极区红褐色加深</text>
+
+  <rect class="box-warn" x="388" y="60" width="340" height="104" rx="8"/>
+  <text class="title-c" x="558" y="78">淀粉胶体：大分子胶粒呈中性 → 无电泳现象</text>
+  <circle cx="474" cy="118" r="18" fill="#e6efe9" stroke="#245f52" stroke-width="1.5"/>
+  <text x="474" y="118" text-anchor="middle" dominant-baseline="central" fill="#245f52" font-size="12" font-weight="700">淀粉 0</text>
+  <text class="sub-mid" x="474" y="149">表面不吸附带电离子</text>
+  <line x1="502" y1="118" x2="588" y2="118" stroke="#8aa39a" stroke-width="2" stroke-dasharray="4 3"/>
+  <text class="sub-mid" x="545" y="104">通直流电</text>
+  <rect x="598" y="98" width="114" height="40" rx="6" fill="#ffffff" stroke="#cddcd6" stroke-width="1.2"/>
+  <text class="title-c" x="655" y="112">不定向移动</text>
+  <text class="sub-mid" x="655" y="129">无明显电泳现象</text>
+
+  <!-- 下半部：稀硫酸两阶段作用与铁离子颜色谱 -->
+  <rect class="panel" x="18" y="188" width="724" height="188" rx="10"/>
+  <rect class="hdr-pill" x="32" y="198" width="370" height="26" rx="13"/>
+  <text class="hdr-txt" x="217" y="211">二、向 Fe(OH)₃ 胶体滴稀硫酸至过量：两阶段与颜色</text>
+  <text class="sub-l" x="416" y="211">关键颜色：Fe(OH)₃ 红褐色 → Fe³⁺ 溶液呈黄色</text>
+
+  <!-- 阶段 0：红褐色胶体 -->
+  <rect x="32" y="236" width="166" height="92" rx="8" fill="#f7e3dc" stroke="#b85a3a" stroke-width="1.5"/>
+  <text class="title-red" x="115" y="256">起始：Fe(OH)₃ 胶体</text>
+  <text class="sub-mid" x="115" y="280">红褐色透明液体</text>
+  <text class="sub-mid" x="115" y="304">胶粒带正电，互相排斥</text>
+
+  <line x1="204" y1="282" x2="274" y2="282" stroke="#245f52" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <text class="title-c" x="239" y="262">① 少量稀硫酸</text>
+  <text class="sub-mid" x="239" y="298">SO₄²⁻ 中和电荷</text>
+
+  <!-- 阶段 1：红褐色沉淀 -->
+  <rect x="282" y="236" width="186" height="92" rx="8" fill="#ecd0c5" stroke="#8a3820" stroke-width="1.6"/>
+  <text class="title-red" x="375" y="256">阶段 1：聚沉成沉淀</text>
+  <text class="sub-mid" x="375" y="280">析出红褐色 Fe(OH)₃ 沉淀</text>
+  <text class="sub-mid" x="375" y="304">（若加 Na₂SO₄ 到此为止）</text>
+
+  <line x1="474" y1="282" x2="544" y2="282" stroke="#245f52" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <text class="title-c" x="509" y="262">② 过量 H⁺</text>
+  <text class="sub-mid" x="509" y="298">酸碱中和溶解</text>
+
+  <!-- 阶段 2：黄色溶液 -->
+  <rect x="552" y="236" width="176" height="92" rx="8" fill="#fdf3d0" stroke="#c48b2e" stroke-width="1.6"/>
+  <text class="title-amber" x="640" y="256">阶段 2：黄色溶液</text>
+  <text class="sub-mid" x="640" y="280">生成可溶 Fe₂(SO₄)₃</text>
+  <text class="sub-mid" x="640" y="304">Fe³⁺ 溶液呈黄/棕黄色</text>
+
+  <text class="sub-mid" x="380" y="352">对比铁系三色：Fe(OH)₃（红褐色胶体或沉淀） · Fe³⁺ 溶液（黄色/棕黄色） · Fe²⁺ 溶液（浅绿色）</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="386" width="724" height="46" rx="8"/>
+  <text class="foot-txt" x="34" y="409"><tspan class="foot-em">判题口诀：</tspan>先看加的是“强酸”（先聚沉后酸溶变黄）还是“中性盐”（只聚沉不溶解）；电泳只认带电胶粒，淀粉不电泳。</text>
+</svg>

@@ -1,0 +1,887 @@
+{
+  "knowledge_ids": [
+    "BIO-ECO-0003",
+    "BIO-ECO-0004",
+    "BIO-ECO-0006",
+    "BIO-ECO-0007",
+    "BIO-ECO-0008"
+  ],
+  "lessons": {
+    "BIO-ECO-0003": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-ECO-0003-APPLY",
+            "Q-BIO-ECO-0003-T01",
+            "BIO-ECO-0018-APPLY",
+            "Q-BIO-EXPT-0011-T01",
+            "BIO-EXPT-0011-APPLY",
+            "BIO-ECO-0002-APPLY",
+            "Q-BIO-ECO-0002-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0003-APPLY",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：较原400大；本题关键推导或边界已讲解。；/concepts/0/body：N估计=MC/R；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；/concepts/2/body：基本比值估计在有限样本中也不保证统计无偏；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；/recap/0：80×100/20=400；脱标5后R15，约533。；回顾含本题关键提示。；/pitfalls/2：基本MC/R不保证有限样本统计无偏；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0003-T01",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：其他条件相同下估计偏大；本题关键推导或边界已讲解。；/concepts/0/body：N估计=MC/R；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；/concepts/2/body：基本比值估计在有限样本中也不保证统计无偏；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；/recap/1：60×90/18=300；回避使R/C偏低，估计趋偏大。；回顾含本题关键提示。；/pitfalls/2：基本MC/R不保证有限样本统计无偏；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0018-APPLY",
+              "knowledge_id": "BIO-ECO-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：第二次捕获本身只是样本；context局部：捕获观测/识别变化不等于总体真实数量变化，未给化学诱捕作用完整判断。；/pitfalls/0：第二次总捕获C不等于总体N；context局部：捕获观测/识别变化不等于总体真实数量变化，未给化学诱捕作用完整判断。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0011-T01",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/title：系统偏差分别处理；调查方法系统偏差不由重复自动消除的方法局部，未给慢活动类群的特定检测证据。；/concepts/5/body：持续有偏的捕获机制不能只靠重复自动消除；调查方法系统偏差不由重复自动消除的方法局部，未给慢活动类群的特定检测证据。"
+            },
+            {
+              "question_id": "BIO-EXPT-0011-APPLY",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/title：系统偏差分别处理；调查方法系统偏差不由重复自动消除的方法局部，未给慢活动类群的特定检测证据。；/concepts/5/body：持续有偏的捕获机制不能只靠重复自动消除；调查方法系统偏差不由重复自动消除的方法局部，未给慢活动类群的特定检测证据。"
+            },
+            {
+              "question_id": "BIO-ECO-0002-APPLY",
+              "knowledge_id": "BIO-ECO-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：第二次捕获本身只是样本；估计与普查真值不同的局部边界，未计算样方密度或分层权重。；/concepts/2/body：不是逐个清点的确定真值；估计与普查真值不同的局部边界，未计算样方密度或分层权重。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0002-T01",
+              "knowledge_id": "BIO-ECO-0002",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：第二次捕获本身只是样本；估计与普查真值不同的局部边界，未计算样方密度或分层权重。；/concepts/2/body：不是逐个清点的确定真值；估计与普查真值不同的局部边界，未计算样方密度或分层权重。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-ECO-0003-APPLY",
+            "Q-BIO-ECO-0003-T01",
+            "BIO-ECO-0018-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0003-APPLY",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：R由20变15，估计约533只，高于原400；偏差由可识别标记分母变小造成。；完整原题及解答已展示。；/examples/0/steps/4：分母低估使计算偏高；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；e1-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0003-T01",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：分母低估使计算偏高；两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-conclusion/exposures：两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0018-APPLY",
+              "knowledge_id": "BIO-ECO-0018",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/4：真实总体并未据此证明增加；context局部：捕获观测/识别变化不等于总体真实数量变化，未给化学诱捕作用完整判断。；e1-conclusion/exposures：context局部：捕获观测/识别变化不等于总体真实数量变化，未给化学诱捕作用完整判断。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-ECO-0003-T01",
+            "BIO-ECO-0002-APPLY",
+            "Q-BIO-ECO-0002-T01",
+            "BIO-ECO-0003-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0003-T01",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：基本估计300只；标记回避会使识别比例偏低，其他条件相同下估计偏大。；完整原题及解答已展示。；e2-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-ECO-0003-APPLY",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。；e2-conclusion/exposures：两原题共享比例反推与偏差局部，不把脱标和捕获回避当同一原因。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0002-APPLY",
+              "knowledge_id": "BIO-ECO-0002",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：不能把300当确定真值；估计与普查真值不同的局部边界，未计算样方密度或分层权重。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0002-T01",
+              "knowledge_id": "BIO-ECO-0002",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：不能把300当确定真值；估计与普查真值不同的局部边界，未计算样方密度或分层权重。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-ECO-0003-APPLY",
+            "Q-BIO-ECO-0003-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0003-APPLY",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0003-T01",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-ECO-0003-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0003-APPLY",
+              "knowledge_id": "BIO-ECO-0003",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-ECO-0004": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-ECO-0004-APPLY",
+            "Q-BIO-ECO-0004-T01",
+            "BIO-ECO-0001-APPLY",
+            "Q-BIO-ECO-0001-T01",
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-CELL-0035-T01",
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01",
+            "BIO-EXPT-0008-APPLY",
+            "BIO-ECO-0005-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0004-APPLY",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：增量却20、24；本题关键推导或边界已讲解。；/concepts/2/body：第三代期间从200到400只增200；context局部：第三代区间增量与累计增量不同，保留指定时间端点。；/recap/0：100/120/144：比1.2，差20/24。；回顾含本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0004-T01",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：两年后200×0.9²=162；本题关键推导或边界已讲解。；/recap/1：200→180→162是净下降，出生仍可能发生。；回顾含本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0001-APPLY",
+              "knowledge_id": "BIO-ECO-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0001-T01",
+              "knowledge_id": "BIO-ECO-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：出生、死亡及迁移的合计结果；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：总数量、绝对增加量与相对率应分不同指标；context/指标局部：存量与过程量不同，不能从单一数量读出全部通量；未给ATP周转数值。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：总数量、绝对增加量与相对率应分不同指标；context/指标局部：存量与过程量不同，不能从单一数量读出全部通量；未给ATP周转数值。"
+            },
+            {
+              "question_id": "BIO-EXPT-0008-APPLY",
+              "knowledge_id": "BIO-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：数量最多不代表相对增长率最大；数量与变化率须区分的局部方法；相对率不同于瞬时绝对斜率，本课未直接定位A/B或逻辑斯谛两点。"
+            },
+            {
+              "question_id": "BIO-ECO-0005-APPLY",
+              "knowledge_id": "BIO-ECO-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：数量最多不代表相对增长率最大；数量与变化率须区分的局部方法；相对率不同于瞬时绝对斜率，本课未直接定位A/B或逻辑斯谛两点。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-ECO-0004-APPLY",
+            "Q-BIO-ECO-0004-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0004-APPLY",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。λ均1.2、净相对增长率均20%，但净增量分别20和24。；完整原题及解答已展示。；e1-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0004-T01",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-ECO-0004-T01",
+            "BIO-ECO-0001-APPLY",
+            "Q-BIO-ECO-0001-T01",
+            "BIO-CELL-0035-APPLY",
+            "Q-BIO-CELL-0035-T01",
+            "BIO-CELL-0036-APPLY",
+            "Q-BIO-CELL-0036-T01",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0004-T01",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：162个体；模型只说明净下降，不能据此断言没有出生。；完整原题及解答已展示。；e2-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0001-APPLY",
+              "knowledge_id": "BIO-ECO-0001",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0001-T01",
+              "knowledge_id": "BIO-ECO-0001",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0035-APPLY",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0035-T01",
+              "knowledge_id": "BIO-CELL-0035",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0036-APPLY",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0036-T01",
+              "knowledge_id": "BIO-CELL-0036",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/3：净下降不排除期间出生；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/steps/4：出生可能被死亡和迁出等减少项抵消；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；/examples/1/transfer：净变化模型不能自动识别内部各过程；context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-analysis/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。；e2-conclusion/exposures：context/数量收支方法局部：净下降不说明没有补充或唯一死亡方式，未给癌细胞选择性或凋亡检测。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：净变化模型不能自动识别内部各过程；context/指标局部：存量与过程量不同，不能从单一数量读出全部通量；未给ATP周转数值。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0020-T01",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/transfer：净变化模型不能自动识别内部各过程；context/指标局部：存量与过程量不同，不能从单一数量读出全部通量；未给ATP周转数值。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-ECO-0004-APPLY",
+            "Q-BIO-ECO-0004-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0004-APPLY",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0004-T01",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-ECO-0004-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0004-APPLY",
+              "knowledge_id": "BIO-ECO-0004",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-ECO-0006": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-ECO-0006-APPLY",
+            "Q-BIO-ECO-0006-T01",
+            "BIO-ECO-0005-APPLY",
+            "Q-BIO-ECO-0005-T01",
+            "BIO-EXPT-0008-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不能只按总数给同等利用强度；本题关键推导或边界已讲解。；/concepts/2/body：最大自然净补充100尾/年；context局部：理论最大自然补充100尾/年及非永久保证，未替代年龄结构比较。；/recap/0：总数、年龄结构和近期补充分别核查。；回顾含本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0006-T01",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：原最大补充值不再自动适用；本题关键推导或边界已讲解。；/recap/1：栖息地变化后不能照搬旧rK/4，不作现实捕获保证。；回顾含本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0005-APPLY",
+              "knowledge_id": "BIO-ECO-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：G(N)=rN(1−N/K)；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/concepts/2/body：G(N)=rK/4−(r/K)(N−K/2)²；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/concepts/5/body：旧K/2；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/pitfalls/1：旧K/2；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/recap/1：旧rK/4；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0005-T01",
+              "knowledge_id": "BIO-ECO-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：G(N)=rN(1−N/K)；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/concepts/2/body：G(N)=rK/4−(r/K)(N−K/2)²；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/concepts/5/body：旧K/2；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/pitfalls/1：旧K/2；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；/recap/1：旧rK/4；context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。"
+            },
+            {
+              "question_id": "BIO-EXPT-0008-APPLY",
+              "knowledge_id": "BIO-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：N、K是个体数量水平；自然净补充G和捕获H是个体/时间；数量与单位时间变化流量不同的局部，未直接指认数量曲线A/B斜率。；/concepts/2/body：这个流量不是K本身；数量与单位时间变化流量不同的局部，未直接指认数量曲线A/B斜率。；/pitfalls/0：K是数量，rK/4是单位时间补充；数量与单位时间变化流量不同的局部，未直接指认数量曲线A/B斜率。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-ECO-0006-APPLY",
+            "Q-BIO-ECO-0006-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。年龄结构使近期繁殖补充潜力不同，需结合性别、存活及栖息地等条件评估。；完整原题及解答已展示。；e1-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0006-T01",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-ECO-0006-T01",
+            "BIO-ECO-0005-APPLY",
+            "Q-BIO-ECO-0005-T01",
+            "BIO-EXPT-0008-APPLY",
+            "BIO-ECO-0006-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0006-T01",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不应直接沿用。栖息地缩减可改变K、r及相对密度，需重新评估补充与安全余量。；完整原题及解答已展示。；e2-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：理论最大自然补充100尾/年及非永久保证，未替代年龄结构比较。；e2-conclusion/exposures：context局部：理论最大自然补充100尾/年及非永久保证，未替代年龄结构比较。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0005-APPLY",
+              "knowledge_id": "BIO-ECO-0005",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；e2-analysis/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；e2-conclusion/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0005-T01",
+              "knowledge_id": "BIO-ECO-0005",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；e2-analysis/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。；e2-conclusion/exposures：context/模型局部：逻辑斯谛补充抛物线极值及参数条件，未代入200/800或800全部题值。"
+            },
+            {
+              "question_id": "BIO-EXPT-0008-APPLY",
+              "knowledge_id": "BIO-EXPT-0008",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：数量与单位时间变化流量不同的局部，未直接指认数量曲线A/B斜率。；e2-conclusion/exposures：数量与单位时间变化流量不同的局部，未直接指认数量曲线A/B斜率。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-ECO-0006-APPLY",
+            "Q-BIO-ECO-0006-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0006-T01",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-ECO-0006-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-ECO-0007": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-ECO-0007-APPLY",
+            "Q-BIO-ECO-0007-T01",
+            "Q-BIO-ECO-0008-T01",
+            "BIO-ECO-0008-APPLY",
+            "Q-BIO-EXPT-0006-T01",
+            "BIO-EXPT-0005-APPLY",
+            "Q-BIO-GENE-0037-T01",
+            "BIO-ECO-0006-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：支持氮资源竞争；本题关键推导或边界已讲解。；/concepts/2/body：水温分别促进二者；context局部：共同环境可解释同步变化，不能直接推互利。；/recap/0：有限氮源、双方受抑及补氮缓解支持竞争，仍控制密度。；回顾含本题关键提示。；/pitfalls/0：同升同降可由共同温度驱动；context局部：共同环境可解释同步变化，不能直接推互利。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0007-T01",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：还缺植物是否使微生物受益的证据；本题关键推导或边界已讲解。；/concepts/0/body：互利+ /+；互利需双方效应的局部原则，未替代完整去除对照。；/concepts/3/body：一个方向已经较有依据；互利需双方效应的局部原则，未替代完整去除对照。；/recap/1：微生物→植物有据；植物→微生物待证，不能自行补箭头。；回顾含本题关键提示。；/pitfalls/1：一个方向促进还不是双方互利；互利需双方效应的局部原则，未替代完整去除对照。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/title：竞争联系有限资源与双方受限；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；/concepts/1/body：支持氮资源竞争；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；/concepts/5/body：竞争的强弱可随资源、密度和环境而改变；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。"
+            },
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/title：竞争联系有限资源与双方受限；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；/concepts/1/body：支持氮资源竞争；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；/concepts/5/body：竞争的强弱可随资源、密度和环境而改变；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0006-T01",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：补充缓解也不等于已排除所有其他机制；恢复/补回证据强度须限定的方法局部，未解释A直接催化B的具体替代路径。"
+            },
+            {
+              "question_id": "BIO-EXPT-0005-APPLY",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：并需排除去除操作的其他影响；去除操作须匹配控制的方法局部，未给手术麻醉具体条件。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0037-T01",
+              "knowledge_id": "BIO-GENE-0037",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：相关图形帮助提假说，不直接完成关系鉴定；数量波动图的解释边界局部，尚未给可遗传双向选择证据完整要求。；/concepts/4/body：捕食者和猎物可有滞后波动；数量波动图的解释边界局部，尚未给可遗传双向选择证据完整要求。"
+            },
+            {
+              "question_id": "BIO-ECO-0006-APPLY",
+              "knowledge_id": "BIO-ECO-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/title：关系效应保留环境与时间范围；生态作用的环境依赖局部，未给年龄结构和捕获模型全题。；/concepts/5/body：竞争的强弱可随资源、密度和环境而改变；生态作用的环境依赖局部，未给年龄结构和捕获模型全题。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-ECO-0007-APPLY",
+            "Q-BIO-ECO-0008-T01",
+            "BIO-ECO-0008-APPLY",
+            "Q-BIO-ECO-0007-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：支持对氮资源的竞争；补氮缓解双方抑制是关键线索，仍须统一密度等条件。；完整原题及解答已展示。；e1-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0007-T01",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：支持氮资源竞争；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；e1-analysis/exposures：共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；e1-conclusion/exposures：共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。"
+            },
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：支持氮资源竞争；共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；e1-analysis/exposures：共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。；e1-conclusion/exposures：共享有限资源可带来竞争的局部机制，未判断两鱼食性时段或两草季节分化全题。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-ECO-0007-T01",
+            "Q-BIO-EXPT-0006-T01",
+            "BIO-EXPT-0005-APPLY",
+            "BIO-ECO-0007-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0007-T01",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：还不能证明互利。已有单向促进证据，仍需植物让微生物受益的证据及操作对照。；完整原题及解答已展示。；e2-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：共同环境可解释同步变化，不能直接推互利。；e2-conclusion/exposures：context局部：共同环境可解释同步变化，不能直接推互利。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-EXPT-0006-T01",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：补测反向收益并排除去除操作混杂；恢复/补回证据强度须限定的方法局部，未解释A直接催化B的具体替代路径。"
+            },
+            {
+              "question_id": "BIO-EXPT-0005-APPLY",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：排除去除操作混杂；去除操作须匹配控制的方法局部，未给手术麻醉具体条件。；/examples/1/answer：操作对照；去除操作须匹配控制的方法局部，未给手术麻醉具体条件。；e2-analysis/exposures：去除操作须匹配控制的方法局部，未给手术麻醉具体条件。；e2-conclusion/exposures：去除操作须匹配控制的方法局部，未给手术麻醉具体条件。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-ECO-0007-APPLY",
+            "Q-BIO-ECO-0007-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0007-T01",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-ECO-0007-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-ECO-0008": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-ECO-0008-APPLY",
+            "Q-BIO-ECO-0008-T01",
+            "BIO-ECO-0007-APPLY",
+            "Q-BIO-ECO-0009-T01",
+            "Q-BIO-ECO-0020-T01",
+            "BIO-EXPT-0011-APPLY",
+            "BIO-ECO-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：生态位不完全相同；本题关键推导或边界已讲解。；/concepts/3/body：不据此判所有资源绝无竞争；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/concepts/4/title：季节分化可减轻竞争但不保证消除；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/concepts/4/body：不同季节旺盛；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/concepts/1/body：动物分层更多联系各层食物、栖息和繁殖条件；context局部：植物与动物分层依据不同，动物不是自身光合作用需求。；/recap/0：浅水相同，日夜与食物不同，生态位不完全同。；回顾含本题关键提示。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不能凭一项时间错开完全否定竞争；本题关键推导或边界已讲解。；/concepts/3/body：不据此判所有资源绝无竞争；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/concepts/4/title：季节分化可减轻竞争但不保证消除；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/concepts/4/body：不同季节旺盛；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；/recap/1：季节错开可减竞争，但共享资源仍可能存在。；回顾含本题关键提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：仍可能共享水分、矿质或空间；共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0009-T01",
+              "knowledge_id": "BIO-ECO-0009",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：群落层数也不等于物种数；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。；/pitfalls/2：层数不等于物种丰富度；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0020-T01",
+              "knowledge_id": "BIO-ECO-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：群落层数也不等于物种数；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。；/pitfalls/2：层数不等于物种丰富度；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。"
+            },
+            {
+              "question_id": "BIO-EXPT-0011-APPLY",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：群落层数也不等于物种数；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。；/pitfalls/2：层数不等于物种丰富度；结构层次与物种丰富度不同的局部指标边界，未给优势种扩张或采样努力完整解释。"
+            },
+            {
+              "question_id": "BIO-ECO-0022-APPLY",
+              "knowledge_id": "BIO-ECO-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：分层可改善资源利用，但不保证所有种类产量必增；分层措施不直接保证所有产量/工程目标的关键局部，未覆盖污染输出和长期监测全部评价。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-ECO-0008-APPLY",
+            "Q-BIO-ECO-0008-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不是。空间重叠而活动时间、食物资源不同，已有多维生态位分化。；完整原题及解答已展示。；e1-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e1-analysis/exposures：本题分析或结论。；e1-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；e1-conclusion/exposures：两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-ECO-0008-T01",
+            "BIO-ECO-0008-APPLY",
+            "BIO-ECO-0007-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能完全否定。季节分化可能减轻竞争，但共享水分、矿质或空间等仍需判断。；完整原题及解答已展示。；/examples/1/answer：水分、矿质或空间；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；e2-question/exposures：题设图新增分层/证据缺口方法提示，保守标局部接触。；e2-analysis/exposures：本题分析或结论。；e2-conclusion/exposures：本题分析或结论。"
+            },
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：水分、矿质或空间；两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；e2-question/exposures：两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；e2-analysis/exposures：两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。；e2-conclusion/exposures：两题共享的多维资源分化与残余竞争局部；不把同一维度差异当全部关系已解。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0007-APPLY",
+              "knowledge_id": "BIO-ECO-0007",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：两草仍可能共享水分矿质或空间；共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。；/examples/1/answer：共享水分、矿质或空间等仍需判断；共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。；e2-question/exposures：共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。；e2-analysis/exposures：共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。；e2-conclusion/exposures：共享有限资源可仍有竞争的局部背景，未给补氮后的因果对照全题。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-ECO-0008-APPLY",
+            "Q-BIO-ECO-0008-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0008-T01",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-ECO-0008-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0008-APPLY",
+              "knowledge_id": "BIO-ECO-0008",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

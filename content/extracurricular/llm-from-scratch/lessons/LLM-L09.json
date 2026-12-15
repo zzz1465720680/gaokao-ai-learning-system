@@ -1,0 +1,130 @@
+{
+  "id": "LLM-L09",
+  "course_id": "llm-from-scratch",
+  "order": 9,
+  "part_id": "part-4",
+  "part_title": "第四篇 · 推理与落地：模型如何吐字并走进现实",
+  "title": "推理解码、KV Cache 与显存量化：模型是怎么一个字一个字吐出来的",
+  "subtitle": "从 Prefill 与 Decode 的双相节奏、空间换时间的 KV 缓存，到采样温度与显卡显存心算",
+  "estimated_minutes": 15,
+  "tags": ["推理解码", "KV Cache", "采样策略", "模型量化", "显存心算"],
+  "lead": "在前八课里，我们见证了一个模型从一片随机数出发，吞下清洗过的文明语料，穿过 Transformer 摩天大楼，经历黑夜浓雾里的梯度下降与后训练打磨，又通过知识蒸馏把宗师的心法浓缩进轻盈的躯壳。至此，模型终于“训好了”。可真正打开对话框、敲下回车键的那一秒，显卡里面到底在发生什么？为什么你把一篇一万字的文章贴进去，它只停顿一两秒就好像“读完”了，回答却只能像老式打字机一样一个字接一个字往外蹦？为什么对话越聊越长，显存占用就悄悄飙升？为什么几百亿参数的庞然大物经过瘦身，竟然能顺滑跑在一张普通显卡甚至轻薄本上？这一课，我们掀开推理引擎的盖子，看清大模型吐字的每一拍心跳。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、按下回车后的两段式接力：Prefill（预填充）与 Decode（逐字解码）",
+      "paragraphs": [
+        "当你把一段长达上万字的资料发给大模型，并附上一句“请总结核心观点”时，你或许留意过一个耐人寻味的时间节奏：屏幕上的光标先是安静地闪烁一两秒，随后突然“叮”地亮出第一个字，紧接着剩下的几百个字像打字机敲击纸面一样，匀速地一个词接一个词往外冒。",
+        "如果大模型真的像人一样从左到右逐字阅读，读完一万字应该很慢，说完几百字反而很快才对；可现实刚好反过来。这背后的秘密，在于大语言模型推理时截然不同的两段式接力——Prefill（预填充）与 Decode（逐字解码）。",
+        "第一棒是 Prefill（预填充阶段）。你发过去的提示词虽然有一万字，但有一个天然的巨大优势：它们在按下回车的那一刻就已经全部躺在桌面上、一个不少了。第 3 课里我们说过，Transformer 抛弃了过去逐字阅读的慢吞吞循环，最擅长的就是把整段话的所有 Token 同时铺开，一眼全部看进去。于是显卡里成千上万个计算核心瞬间同时开火，把这一万个 Token 打包成一张巨大的二维矩阵，一口气穿过几十上百层自注意力与前馈网络，最终在末尾吐出回答的第 1 个词。你等的那一两秒，在工程上叫做首字延迟（TTFT，Time To First Token）。在这一棒里，显卡几乎所有算力核心都在满负荷狂奔做矩阵乘法，因此它是典型的“算力受限（Compute-bound）”阶段——显卡的计算速度越快，首字就亮得越早。",
+        "可从第 2 个字开始，接力棒就交给了完全不同性格的另一位选手：Decode（逐字解码阶段）。大模型是一个严格的自回归（Autoregressive）机器，意思是它必须把刚才吐出来的第 1 个字，重新拼回输入序列的最末尾，再预测第 2 个字；拿到第 2 个字后，再拼回去预测第 3 个字。第 500 个字没写出来之前，模型绝不可能提前算第 501 个字，因为每一步的概率分布都紧紧依赖刚刚选出的那一个词。",
+        "这一步突然变得非常孤单。每次送进网络里往前走的，不再是上万个 Token 组成的宏大矩阵，而仅仅是刚刚生成的那“孤零零的 1 个新 Token”。显卡里几千个原本准备做大型矩阵乘法的计算核心，瞬间闲得发慌，大部分算力根本派不上用场。那既然算得很少，为什么每个字还要花上几十毫秒呢？罪魁祸首是“搬运”。为了算出这区区 1 个新词的概率分布，显卡仍然要把模型几十 GB 甚至上百 GB 的全部权重参数，从高带宽显存（HBM）里一条一条搬进计算芯片里读上一遍。算力只用了百分之一，搬运货物的走廊却被堵得水泄不通。因此，Decode 阶段是典型的“显存带宽受限（Memory-bandwidth bound）”——决定吐字快慢的，不再是谁算得快，而是显存通道每秒能搬运多少数据。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "厨房备菜与单点上菜",
+        "body": "Prefill 就像同时为一桌二十位客人批量备菜，大锅翻炒一次出齐，拼的是灶台火力（显卡算力）；Decode 则像法餐的逐道上菜，客人每吃一口才决定下一道配什么酱，厨师每次都得跑回庞大的冷库取一遍全部调料，拼的是走廊宽度（显存带宽）。"
+      },
+      "diagram": {
+        "id": "diag-l09-1",
+        "title": "推理双相接力：Prefill（预填充）与 Decode（逐字解码 + KV Cache）",
+        "caption": "左半区 Prefill 将全部输入并行一次算完并填满 KV 备忘录；右半区 Decode 每次仅推进 1 个新 Token，直接复用历史 KV Cache 避免重复计算。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow9a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-accent)\"/></marker><marker id=\"arrow9g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-gold)\"/></marker></defs><rect x=\"14\" y=\"14\" width=\"342\" height=\"232\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.5\"/><text x=\"185\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"var(--ec-accent)\">1. Prefill 预填充（并行 · 算力受限）</text><rect x=\"32\" y=\"54\" width=\"306\" height=\"34\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"185\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--ec-ink)\">用户输入全序列：[今] [天] [天] [气] [真] ...</text><line x1=\"185\" y1=\"88\" x2=\"185\" y2=\"108\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9a)\"/><rect x=\"32\" y=\"112\" width=\"190\" height=\"50\" rx=\"8\" fill=\"var(--ec-accent)\" fill-opacity=\"0.14\" stroke=\"var(--ec-accent)\" stroke-width=\"1.4\"/><text x=\"127\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">Transformer 整句并行矩阵乘</text><text x=\"127\" y=\"151\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">同时算出所有词的 Q / K / V</text><line x1=\"222\" y1=\"137\" x2=\"244\" y2=\"137\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\" marker-end=\"url(#arrow9g)\"/><rect x=\"248\" y=\"112\" width=\"90\" height=\"50\" rx=\"8\" fill=\"var(--ec-gold)\" fill-opacity=\"0.16\" stroke=\"var(--ec-gold)\" stroke-width=\"1.4\"/><text x=\"293\" y=\"133\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">写入备忘录</text><text x=\"293\" y=\"150\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">KV Cache</text><line x1=\"127\" y1=\"162\" x2=\"127\" y2=\"190\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9a)\"/><rect x=\"58\" y=\"194\" width=\"138\" height=\"36\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-width=\"1.5\"/><text x=\"127\" y=\"217\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-accent)\">吐出第 1 词（TTFT）</text><text x=\"278\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">首字延迟结束</text><path d=\"M338 137 L384 137\" stroke=\"var(--ec-gold)\" stroke-width=\"2\" stroke-dasharray=\"4,3\" marker-end=\"url(#arrow9g)\"/><rect x=\"388\" y=\"14\" width=\"358\" height=\"232\" rx=\"12\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.5\"/><text x=\"567\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"var(--ec-gold)\">2. Decode 逐字解码（串行 · 带宽受限）</text><rect x=\"410\" y=\"54\" width=\"130\" height=\"34\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.3\"/><text x=\"475\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">仅送入新词 [好]</text><rect x=\"556\" y=\"54\" width=\"172\" height=\"52\" rx=\"7\" fill=\"var(--ec-gold)\" fill-opacity=\"0.14\" stroke=\"var(--ec-gold)\" stroke-width=\"1.3\"/><text x=\"642\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">直接读取历史 KV Cache</text><text x=\"642\" y=\"93\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-muted)\">老词 K/V 凝固不变，无需重算</text><line x1=\"475\" y1=\"88\" x2=\"475\" y2=\"118\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9a)\"/><line x1=\"642\" y1=\"106\" x2=\"595\" y2=\"130\" stroke=\"var(--ec-gold)\" stroke-width=\"1.8\" marker-end=\"url(#arrow9g)\"/><rect x=\"410\" y=\"122\" width=\"184\" height=\"46\" rx=\"8\" fill=\"var(--ec-accent)\" fill-opacity=\"0.14\" stroke=\"var(--ec-accent)\" stroke-width=\"1.4\"/><text x=\"502\" y=\"142\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-ink)\">仅算新词 QKV + 拼接历史 KV</text><text x=\"502\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">将新 K/V 追加进缓存末尾</text><rect x=\"614\" y=\"122\" width=\"114\" height=\"46\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-border)\"/><text x=\"671\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">单步计算量</text><text x=\"671\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-accent)\">O(N²) 降至 O(N)</text><line x1=\"502\" y1=\"168\" x2=\"502\" y2=\"192\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9a)\"/><rect x=\"424\" y=\"196\" width=\"156\" height=\"36\" rx=\"8\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.5\"/><text x=\"502\" y=\"219\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"var(--ec-gold)\">吐出下一词 → 循环接龙</text><path d=\"M580 214 L734 214 L734 71 L544 71\" fill=\"none\" stroke=\"var(--ec-muted)\" stroke-width=\"1.3\" stroke-dasharray=\"3,3\" marker-end=\"url(#arrow9a)\"/></svg>"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、KV Cache：用显存空间换时间的神来之笔",
+      "paragraphs": [
+        "刚才在图里我们悄悄埋下了一位大功臣的名字：KV Cache（键值缓存）。如果不把它的来龙去脉讲透，你可能会觉得 Decode 阶段其实慢得离谱。试想一下：如果模型已经写了 2,000 个字，现在要吐出第 2,001 个字，难道要把前面那 2,000 个字连同第 2,001 个字，像 Prefill 一样全部从头再算一遍吗？如果真这么做，写一篇 2,000 字的文章就需要算两百万次注意力交互，字数越多，吐字就会变得比蜗牛还慢。",
+        "工程师们回过头去翻看了第 3 课里那场“鸡尾酒会”，突然发现了自注意力机制里藏着一个绝妙的几何不变性。记得第 3 课说过，Decoder-only 架构里的每一层都戴着一副严格的“因果掩码（Causal Mask）”——排在前面的老客人，永远不许偷看后来才进门的新客人。第 5 个词只能看第 1 到第 5 个词；第 100 个词只能看第 1 到第 100 个词。",
+        "这意味着什么？这意味着第 5 个词在鸡尾酒会上计算出来的那张 Key（身份索引卡）和 Value（语义内容卡），早在它刚进门、第 6 个词还没影子的时候就已经彻底算定、盖棺论定了！哪怕后面又陆续进来了一万个新词，因为老词根本不允许看见新词，所以前面所有老词在每一层算出来的 Key 向量和 Value 向量，从诞生那一刻起就永远凝固不变。",
+        "既然老客人的 K 和 V 卡片永远不会改写，我们何必每次新词进门都把老客人重新拷问一遍呢？只要在显卡显存里开辟一块专门的“备忘录”，每算完一个词，就顺手把它在每一层的 K 向量和 V 向量抄进备忘录里保存起来——这就是大名鼎鼎的 KV Cache。等到生成第 2,001 个字时，模型只需要为这 1 个新词算出一份小小的 Query、Key 和 Value，然后直接从 KV Cache 备忘录里把前 2,000 个词的 K 和 V 卡片取出来拼接在一起，做一次轻量级点积匹配，顺手把第 2,001 个词的新 K、V 追加到备忘录末尾，任务就结束了。",
+        "这一招“以空间换时间”的魔法，瞬间把单步生成的时间复杂度从随着长度平方暴涨的级别压降成了平滑的线性级，让大模型流畅流式吐字成为现实。不过，宇宙里没有免费的午餐：时间省下来了，显存空间却开始发出一声沉重的叹息。当上下文拉长到几万甚至十几万个 Token 时，模型每一层都要为每一个词保存一对高维 K、V 向量，KV Cache 占用的显存很快就会膨胀到数十 GB，甚至反客为主、超过模型权重本身的体积。",
+        "为了给这块越来越臃肿的备忘录“瘦身”，这几年的架构设计师绞尽了脑汁。最早普及的一招叫 GQA（Grouped-Query Attention，分组查询注意力）：以前如果有 32 个注意力头，就要存 32 份独立的 K、V 卡片；后来大家发现，其实可以让好几个 Query 头（比如每 8 个一组）共享同一套 K、V 卡片，好比八位视角各异的记者共用同一份背景档案袋，KV Cache 体积立竿见影缩水 4 到 8 倍。而像 DeepSeek 等新一代架构更进一步提出了 MLA（Multi-Head Latent Attention，多头潜在注意力）：它在把卡片放进显存备忘录之前，先用一道线性压缩矩阵把庞大的 K 和 V 压成一张极瘦小的“潜在摘要纸条”；等到下次读取使用时，再把它还原成完整的注意力结构，把长上下文的显存门槛又狠狠往下拽了一大截。"
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "为什么多轮长对话末尾会越来越慢？",
+        "body": "即便有了 KV Cache 免去重算，每吐出 1 个新字，计算芯片依然要把越来越厚的那一整本 KV Cache 备忘录从显存里搬出来做点积匹配。所以上下文越长，Decode 阶段的“搬运负荷”就越重，吐字速度自然会比刚开新对话时慢一些。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、从概率表到最终选词：Temperature、Top-k 与 Top-p（核采样）",
+      "paragraphs": [
+        "新词一路穿过几十层摩天大楼，来到最顶层的输出端。此刻，模型并不是直接说出一个汉字，而是交出了一份打分清单——业内称为 Logits，里面列着词表里全部十万个候选词的原始偏好得分。经过 Softmax 函数的转换，这十万个得分变成了一张加起来恰好等于 $100\\%$ 的概率分布表。",
+        "看到这张表，一个最直觉的想法是：既然算出了概率，那我每次直接挑第 1 名、概率最高的那个词不就行了吗？这种做法叫贪婪解码（Greedy Decoding）。听起来很理智，但在实际使用中却有个致命的坏毛病：太呆板，甚至极易掉进“复读机死循环”。一旦在某句话里出现类似“因为我很开心，所以我很开心，因为我很开心……”的局部高频循环，贪婪解码永远只会盲目选中那一个最高分的词，一头撞进死胡同里再也出不来，写出来的文章也干瘪无味。",
+        "为了让模型既有严谨的逻辑定力，又不失语言的灵动与分寸，推理引擎在最后吐字的大门口安装了三个精巧的调音旋钮：Temperature（采样温度）、Top-k 与 Top-p（核采样）。",
+        "第一个旋钮是 Temperature（采样温度 $T$）。第 8 课讲 Hinton 经典蒸馏时，我们曾经用温度把老师的概率分布“烫”得更柔和；在推理解码的出口处，温度起着一模一样的作用。数学上，Softmax 在计算概率前会把每个词的原始得分先除以 $T$。当你把温度调得很低（比如 $T=0.1$）时，原本只差一点点的第一名和第二名，除以小数后差距会被成倍拉大，第一名的概率瞬间飙升到 $99\\%$ 以上，模型变得格外冷静、保守、每次提问几乎给出完全一致的答案——这最适合写代码、解数学题或做严谨的信息抽取。当你把温度适度调高（比如 $T=0.7 \\sim 0.9$）时，原本高高在上的头名优势被温和削平，排在第二、第三名的近义词和优美修辞开始获得被抽中的机会，文字顿时有了呼吸感。但如果你恶作剧般把温度拧到 $1.8$ 甚至 $2.0$，整张概率表就会被彻底熨平，连排在几万名开外、概率原本只有万分之一的“拖拉机”“微积分”也会突然跑出来凑热闹，模型便开始语无伦次。",
+        "温度调节了概率曲线的陡峭度，但词表里毕竟还有好几万个极不合理的“长尾怪词”。只要参与抽签，万一哪次手气极差抽中了一个千分之一概率的荒诞词，整句话的语境就瞬间毁掉了。于是工程师加上了另外两道“守门栏杆”：Top-k 与 Top-p。",
+        "Top-k 的做法简单干脆：一刀切，只允许排名前 $k$ 名（比如 $k=40$）的候选词留下来参加抽签，第 41 名往后的几万个词汇统统踢出局外，概率清零。但 Top-k 有一个不够聪明的地方——候选人数被写死了。想象两种截然不同的语境：第一种是“中国的首都是____”，此时“北京”的概率高达 $99.5\\%$，可 Top-k 还是硬要凑足前 40 名，把一些毫无干系的城市甚至标点拉进抽签池；第二种是“傍晚推开窗，我看到____”，几十种景物都完全合理，只准留前 40 名反而可能把精彩意象挡在门外。",
+        "为了解决这个问题，科学家发明了更聪明的 Top-p（Nucleus Sampling，核采样）。它不数人头，而是划定“累计概率红线”：先把所有词按概率从高到低排好队，从第 1 名开始往后累加概率，只要累计总和一跨过预设门槛 $p$（比如 $p=0.90$），后面所有长尾词立刻全部截断！你看这多优雅：面对“中国的首都是____”时，第一名“北京”自己就超过了 $90\\%$，候选池自动收缩成仅此 1 个词，稳如泰山；而面对开放式作文开头时，前 30 个词累加起来才刚刚凑够 $90\\%$，候选池便从容张开怀抱，容纳丰富的可能性。经过 Temperature 塑形与 Top-p 截断过滤后，系统再按照剩下这小撮精英词的相对权重掷出一颗随机数骰子——于是，一个既有灵气又不出格的鲜活汉字，就这样稳稳地落到了你的屏幕上。"
+      ],
+      "diagram": {
+        "id": "diag-l09-2",
+        "title": "推理解码采样漏斗：从十万词表得分到吐出最终一字",
+        "caption": "原始 Logits 先经 Temperature 调节概率陡峭程度，再经 Top-k 与 Top-p 动态剪枝长尾怪词，最后按剩余权重随机抽签输出。",
+        "svg": "<svg viewBox=\"0 0 760 260\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrow9s\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,1 L9,5 L0,9 z\" fill=\"var(--ec-accent)\"/></marker></defs><rect x=\"14\" y=\"20\" width=\"164\" height=\"220\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"96\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-ink)\">① 原始 Logits</text><text x=\"96\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">覆盖 10万+ 词表打分</text><rect x=\"28\" y=\"80\" width=\"136\" height=\"22\" rx=\"4\" fill=\"var(--ec-accent)\" fill-opacity=\"0.2\"/><text x=\"36\" y=\"95\" font-size=\"11\" fill=\"var(--ec-ink)\">星光  8.4</text><rect x=\"28\" y=\"108\" width=\"112\" height=\"22\" rx=\"4\" fill=\"var(--ec-accent)\" fill-opacity=\"0.14\"/><text x=\"36\" y=\"123\" font-size=\"11\" fill=\"var(--ec-ink)\">微风  7.1</text><rect x=\"28\" y=\"136\" width=\"92\" height=\"22\" rx=\"4\" fill=\"var(--ec-chip)\"/><text x=\"36\" y=\"151\" font-size=\"11\" fill=\"var(--ec-ink)\">灯火  6.3</text><rect x=\"28\" y=\"164\" width=\"72\" height=\"22\" rx=\"4\" fill=\"var(--ec-chip)\"/><text x=\"36\" y=\"179\" font-size=\"11\" fill=\"var(--ec-muted)\">月色  5.2</text><rect x=\"28\" y=\"192\" width=\"52\" height=\"22\" rx=\"4\" fill=\"var(--ec-rose)\" fill-opacity=\"0.15\"/><text x=\"36\" y=\"207\" font-size=\"10.5\" fill=\"var(--ec-rose)\">扳手 -2.1 ...</text><line x1=\"178\" y1=\"130\" x2=\"200\" y2=\"130\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9s)\"/><rect x=\"204\" y=\"20\" width=\"172\" height=\"220\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"290\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-gold)\">② Temperature T</text><text x=\"290\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">Softmax(Logits / T)</text><rect x=\"218\" y=\"78\" width=\"144\" height=\"68\" rx=\"7\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-accent)\" stroke-opacity=\"0.6\"/><text x=\"290\" y=\"98\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-accent)\">低温度 T = 0.2（严谨）</text><text x=\"290\" y=\"116\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-ink)\">星光 94% | 微风 5%</text><text x=\"290\" y=\"134\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">适合代码、数学、事实</text><rect x=\"218\" y=\"158\" width=\"144\" height=\"68\" rx=\"7\" fill=\"var(--ec-gold)\" fill-opacity=\"0.12\" stroke=\"var(--ec-gold)\" stroke-opacity=\"0.7\"/><text x=\"290\" y=\"178\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"bold\" fill=\"var(--ec-gold)\">高温度 T = 0.9（灵动）</text><text x=\"290\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-ink)\">星光 48% | 微风 24% | 灯火 16%</text><text x=\"290\" y=\"214\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">适合创作、头脑风暴</text><line x1=\"376\" y1=\"130\" x2=\"398\" y2=\"130\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9s)\"/><rect x=\"402\" y=\"20\" width=\"176\" height=\"220\" rx=\"10\" fill=\"var(--ec-surface)\" stroke=\"var(--ec-border)\" stroke-width=\"1.4\"/><text x=\"490\" y=\"44\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-accent)\">③ Top-p / Top-k 截断</text><text x=\"490\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-muted)\">累加满 p=90% 即拉闸</text><rect x=\"416\" y=\"78\" width=\"148\" height=\"78\" rx=\"7\" fill=\"var(--ec-accent)\" fill-opacity=\"0.12\" stroke=\"var(--ec-accent)\" stroke-width=\"1.3\"/><text x=\"490\" y=\"96\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-ink)\">保留核心池（核采样）</text><text x=\"490\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-ink)\">星光 48% + 微风 24%</text><text x=\"490\" y=\"130\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-ink)\">+ 灯火 16% + 月色 5% ≥ 90%</text><text x=\"490\" y=\"147\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-accent)\">重新归一化为 100%</text><line x1=\"416\" y1=\"168\" x2=\"564\" y2=\"168\" stroke=\"var(--ec-rose)\" stroke-width=\"1.8\" stroke-dasharray=\"5,3\"/><rect x=\"416\" y=\"178\" width=\"148\" height=\"46\" rx=\"7\" fill=\"var(--ec-rose)\" fill-opacity=\"0.12\" stroke=\"var(--ec-rose)\" stroke-opacity=\"0.6\"/><text x=\"490\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"var(--ec-rose)\">长尾怪词一律清零</text><text x=\"490\" y=\"214\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--ec-muted)\">扳手 / 乱码 等彻底踢出</text><line x1=\"578\" y1=\"130\" x2=\"600\" y2=\"130\" stroke=\"var(--ec-accent)\" stroke-width=\"2\" marker-end=\"url(#arrow9s)\"/><rect x=\"604\" y=\"52\" width=\"142\" height=\"156\" rx=\"10\" fill=\"var(--ec-chip)\" stroke=\"var(--ec-gold)\" stroke-width=\"1.6\"/><text x=\"675\" y=\"82\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-gold)\">④ 加权抽签</text><text x=\"675\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--ec-ink)\">按核心池权重掷骰</text><rect x=\"622\" y=\"122\" width=\"106\" height=\"36\" rx=\"8\" fill=\"var(--ec-accent)\" fill-opacity=\"0.18\" stroke=\"var(--ec-accent)\" stroke-width=\"1.4\"/><text x=\"675\" y=\"145\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"var(--ec-ink)\">输出：[微风]</text><text x=\"675\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--ec-muted)\">拼回句尾，继续下轮</text></svg>"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、模型瘦身术：从 FP16/BF16 到 INT4 量化（Quantization）",
+      "paragraphs": [
+        "聊完了模型是怎么吐字的，我们再来看一个困扰过无数爱好者的问题：大模型动辄几百亿参数，平时都是用精密小数存储的，可为什么在经历了“量化（Quantization）”瘦身之后，一个庞大的模型竟然能塞进一张消费级游戏显卡，甚至几十亿参数的模型还能直接跑在笔记本电脑和手机里？",
+        "要理解量化，我们可以把每个参数想象成用尺子量出来的长度。在传统的科学计算和神经网络训练里，电脑默认使用的是 FP32（32 位单精度浮点数）。每一个参数占满整整 4 个字节（32 个二进制位），精度细腻到小数点后面六七位，就像一把刻画到微米级的精密游标卡尺。这种精度在训练阶段非常重要，因为梯度下降每一步做的微调可能只有零点零零零几，尺子太粗了就感受不到微弱的坡度。",
+        "但等到模型训练完毕、进入只做推理的阶段时，工程师们发现根本用不着这么奢华的刻度。于是大家普遍把权重压成了 FP16 或更受现代芯片偏爱的 BF16（16 位半精度浮点数），每个参数只占 2 个字节，体积直接减半。BF16 尤其聪明：它保留了和 FP32 一样宽广的“指数范围”（保证数字极大或极小时不会溢出崩溃），只是把小数点后末尾几位的精细尾数截短了一点。",
+        "既然 32 位压成 16 位几乎毫无损伤，那能不能再狠一点？这就引出了真正的大杀器——整数量化，最常见的是 INT8 和 INT4。在 INT8 下，每个参数只占 1 个字节（8 位），意味着这把尺子从头到尾一共只允许划分出 $2^8 = 256$ 个整数刻度；而在极度激进的 INT4 下，每个参数只占半个字节（4 位，0.5 字节），整把尺子被粗暴地砍到只剩下 $2^4 = 16$ 个档位！模型占用的存储空间和显存，一下子比 FP16 又缩小了整整 4 倍。",
+        "听到这里，你心里肯定会咯噔一下：把每个参数的尺子从微米级一路砍成只有 16 个格子的粗木尺，丢掉四分之三的数据比特，大模型难道不会瞬间变傻吗？",
+        "奇妙的是，它几乎没怎么变傻。这背后有两层非常深刻的原因。第一，神经网络里几十亿、几百亿个参数的智慧，并不是孤注一掷压在某一个参数小数点后第五位的精准取值上的，而是蕴含在无数神经元协同配合的整体波形里，天生具备极强的“群体抗噪冗余”。打个比方，这就像把一幅 1600 万色的风景油画，压缩成精心调配的 16 种纯色版画——凑近了看，云朵边缘细腻的色彩过渡确实变粗糙了，但整幅画的山川轮廓、明暗对比、人物神韵却几乎原封不动地保留了下来。",
+        "第二，现代量化算法也并不是真的拿一把大尺子把整个模型几百亿参数“一刀切”。工程师们发明了分组量化（Group-wise Quantization）：把权重切分成每 64 个或 128 个一组，每一小组各自配一把量身定制的微型尺子；而且面对像 AWQ、GPTQ 这类激活感知量化技术时，算法还会专门盯紧那些极少数“一动就会牵一发而动全身”的关键通道，给它们留足高精度保护，只把其他平稳通道压成 INT4。更美妙的附带红利是：在刚才讲的 Decode 阶段，吐字速度受限于从显存里搬运权重的带宽；现在权重体积缩小了 4 倍，搬一趟的数据量也跟着少了 4 倍，于是 INT4 模型不仅占显存少，吐字速度往往比原版 FP16 还要快上好几倍！"
+      ],
+      "callout": {
+        "type": "note",
+        "title": "宁可要量化的 32B，也不要原生的 7B？",
+        "body": "大量评测与实际工程经验都验证了一条颇具反差感的规律：在同样只能塞进约 24 GB 显存的硬件上限下，一个经过良性 INT4 量化的 32B 模型，在逻辑推理与知识广度上往往稳稳胜过未经量化的原生 FP16 7B 模型。参数规模撑起来的智力上限，远比那一点点尾数精度更有分量。"
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、工程实战：一分钟学会的“大模型显存心算”",
+      "paragraphs": [
+        "把双相推理、KV Cache 与量化瘦身这三块拼图凑齐之后，你立刻就掌握了一项非常实用的本领：不用背任何复杂表格，只要看一眼模型名字后面的数字（比如 7B、32B、70B），就能在心里一秒钟算出你的电脑或显卡到底能不能把它跑起来。",
+        "在实际部署时，显卡显存里一共住着三样东西：第一大块是静态不动的“模型权重”；第二大块是随着对话变长而逐渐长胖的“KV Cache 备忘录”；第三大块是推理框架工作时临时占用的激活值与系统缓冲（通常预留个 $15\\% \\sim 20\\%$ 的安全裕量就够了）。",
+        "最关键的模型权重显存，心算口诀简单得像买菜算账：把参数量（以十亿 Billion，也就是 B 为单位）直接乘以每个参数占用的字节数。FP32 乘 4，FP16 或 BF16 乘 2，INT8 乘 1，INT4 乘 0.5（工程上考虑到分组量化附带的一点点缩放比例表开销，按 $0.55 \\sim 0.6$ 估算会更从容）。",
+        "让我们现场心算几个例子。一个入门级的 7B（70 亿参数）模型，在原版 FP16 精度下，光把权重放进显存就要 $7 \\times 2 = 14\\text{ GB}$；而如果换成 INT4 量化版，权重瞬间瘦身到只有 $7 \\times 0.5 = 3.5\\text{ GB}$，算上日常几千字的 KV Cache 和运行时开销，总共只要 $5 \\sim 6\\text{ GB}$ 内存或显存，哪怕是一台普通的 16 GB 轻薄本也能流畅运行。再看近两年极受欢迎的 32B 黄金甜点尺寸：FP16 权重需要 $32 \\times 2 = 64\\text{ GB}$，普通玩家根本吃不消；但经过 INT4 量化后权重降为约 $16 \\sim 18\\text{ GB}$，刚好稳稳塞进一张 24 GB 显存的桌面消费级显卡里！至于动辄 671B 总参数的超大旗舰 MoE 模型，即便压到 INT4 权重仍高达 $336\\text{ GB}$ 以上，就只能交给多张高端计算卡联手或大内存工作站去驾驭了。"
+      ],
+      "table": {
+        "title": "常见规模大模型在 FP16 与 INT4 下的显存需求参考",
+        "headers": ["参数规模", "FP16 仅权重", "INT4 仅权重", "INT4 推荐总显存（含中等上下文）", "典型部署硬件"],
+        "rows": [
+          ["7B（70 亿）", "约 14 GB", "约 3.5 GB", "约 5 ~ 6 GB", "轻薄本 / 手机 / 8GB 入门独显"],
+          ["32B（320 亿）", "约 64 GB", "约 16 GB", "约 20 ~ 24 GB", "单张 24GB 旗舰消费级显卡 / 高配统一内存"],
+          ["70B（700 亿）", "约 140 GB", "约 35 GB", "约 42 ~ 48 GB", "双 24GB 显卡 / 单张 48GB 专业卡"],
+          ["671B（旗舰 MoE）", "约 1,342 GB", "约 336 GB", "约 400 GB 以上", "多卡企业级服务器节点集群"]
+        ]
+      },
+      "math_window": {
+        "title": "数理小窗：显存心算与带宽吐字上限公式",
+        "paragraphs": [
+          "1. 权重显存公式：设模型总参数量为 $N_{\\text{B}}$（单位为十亿 B），量化后每个参数占用 $b$ 个二进制位（bit），那么仅仅加载静态权重所需的显存体积约为：$$M_{\\text{weights}} \\approx N_{\\text{B}} \\times \\frac{b}{8} \\text{ (GB)}$$ 当 $b=16$（FP16）时系数为 $2$；当 $b=4$（INT4）时系数为 $0.5$。加上每组缩放因子的微小开销后，工程上常以 $0.55 \\sim 0.6$ 倍估算 INT4 权重空间。",
+          "2. Decode 理论极限吐字速度公式：在单人对话（Batch Size = 1）的 Decode 阶段，每生成 1 个新字都必须把当前所有被激活的权重从显存搬进算力芯片读一遍。因此，硬件物理上允许的最高生成速度为：$$\\text{Tokens/s} \\le \\frac{\\text{显存带宽 (GB/s)}}{\\text{单步激活权重体积 (GB)}}$$ 举个直观的例子：假设一张消费级显卡的显存带宽是 $1,000\\text{ GB/s}$，用来跑 INT4 量化后的 7B 稠密模型（权重体积 $3.5\\text{ GB}$），那么理论吐字天花板就是 $1000 / 3.5 \\approx 285\\text{ Tokens/s}$（扣除 KV Cache 读写与调度损耗后，实测也能轻松达到每秒百余字）。这也从物理第一性原理上解释了，为什么 MoE 架构（每次只激活一小部分参数）和 INT4 量化（缩小搬运体积）能双双让模型吐字飞起来。"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "大模型推理分为并行的 Prefill（算力受限，决定首字延迟 TTFT）与串行的 Decode（显存带宽受限，决定吐字速度）两棒接力。",
+    "利用因果掩码下老词 K、V 永远不变的规律，KV Cache 用显存空间换取了推理时间，将单步复杂度从平方级降为线性级。",
+    "Temperature 控制概率表的平缓与灵感，Top-p 动态拦截长尾怪词，INT4 量化则凭借神经网络的群体容错性把权重体积压缩四倍，让普通设备也能流畅跑起大模型。"
+  ],
+  "glossary": [
+    { "term": "Prefill（预填充）", "brief": "推理第一阶段：一次性并行计算全部用户输入 Token 并填充初始 KV Cache，决定首字延迟（TTFT），受限于显卡算力。" },
+    { "term": "Decode（逐字解码）", "brief": "推理第二阶段：自回归地逐个生成新 Token 并拼回序列，每步几乎只搬运权重算一个词，受限于显存带宽。" },
+    { "term": "KV Cache（键值缓存）", "brief": "将历史 Token 在每一层算好的 Key 与 Value 向量缓存在显存中直接复用，以空间换时间避免重复计算。" },
+    { "term": "Temperature（采样温度）", "brief": "在 Softmax 前缩放 Logits 的参数：低温趋向保守确定，高温拉平概率差距增加随机性与创造力。" },
+    { "term": "Top-p（核采样）", "brief": "将候选词按概率降序累加直到总和达到阈值 p（如 0.9），动态剪除长尾低概率词汇的采样方法。" },
+    { "term": "Quantization（模型量化）", "brief": "将 FP16/BF16 等高精度浮点权重映射到 INT8、INT4 等更低位宽数值表示，大幅降低显存占用并加快搬运速度。" }
+  ]
+}

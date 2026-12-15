@@ -1,0 +1,60 @@
+{
+  "scope": "Exact reviewed material-reference contract for CW-07/CN-01/CN-02 owners and original question aliases; reject missing, cross-material, partial and unrelated mapping drift.",
+  "files": {
+    "js/core/course_content.js": {
+      "before_sha256": "a8e489ecc7b85f680de6b1fedda9dcd3acff555b815aa1fddd1139e3e00c399b",
+      "after_sha256": "7f7c495743a6abc50ccb0d9e8f07e2ab819d727367f83a7ed3005fcf731c147b",
+      "hunks": [
+        {
+          "after_start": 40,
+          "after_end": 48,
+          "before": [
+            "  // Additional references are declared by the new guide, never inferred from text.\n"
+          ],
+          "after": [
+            "  // Reviewed semantic aliases are a separate contract, never inferred from blank material_id.\n",
+            "  // Keep this bounded registry in sync only after reviewing a new material reference mapping.\n",
+            "  var reviewedMaterialReferences={\n",
+            "    'CW-07':{kid:'WRITE-0036',ids:['CX-WRITE-0036-01','CW-07-Q01']},\n",
+            "    'CN-01':{kid:'WRITE-0028',ids:['CX-WRITE-0028-01','CN-01-Q01']},\n",
+            "    'CN-02':{kid:'WRITE-0028',ids:['CN-02-Q01']}\n",
+            "  };\n",
+            "  // Additional references must match both the guide declaration and reviewed contract.\n"
+          ]
+        },
+        {
+          "after_start": 50,
+          "after_end": 52,
+          "before": [],
+          "after": [
+            "    var contract=reviewedMaterialReferences[mid];\n",
+            "    if(contract && (owners.length!==1 || owners[0]!==contract.kid))return {ok:false,reason:'材料与原题的对应关系尚未核对'};\n"
+          ]
+        },
+        {
+          "after_start": 54,
+          "after_end": 57,
+          "before": [
+            "    if(owners.length!==1 || !l || !m || (l.material_ids || []).indexOf(mid)<0 || !Array.isArray(ids) || !Array.isArray(refs) || ids.length!==refs.length || ids.length!==(l.question_ids || []).length || !ids.length ||\n",
+            "      ids.some(function(qid,i){var q=D.questions[qid];return typeof qid!=='string' || ids.indexOf(qid)!==i || refs.indexOf(qid)<0 || l.question_ids.indexOf(qid)<0 || !q || q.id!==qid || (q.knowledge_id || q.primary_knowledge_id)!==kid;}) ||\n"
+          ],
+          "after": [
+            "    if(owners.length!==1 || !l || !m || (l.material_ids || []).indexOf(mid)<0 || !Array.isArray(ids) || !Array.isArray(refs) || !ids.length ||\n",
+            "      (contract ? ids.length!==contract.ids.length || contract.ids.some(function(qid){return ids.indexOf(qid)<0;}) : ids.length!==refs.length || ids.length!==(l.question_ids || []).length) ||\n",
+            "      ids.some(function(qid,i){var q=D.questions[qid];return typeof qid!=='string' || ids.indexOf(qid)!==i || refs.indexOf(qid)<0 || l.question_ids.indexOf(qid)<0 || !q || q.id!==qid || (q.knowledge_id || q.primary_knowledge_id)!==kid || (q.material_id && q.material_id!==mid);}) ||\n"
+          ]
+        },
+        {
+          "after_start": 58,
+          "after_end": 59,
+          "before": [
+            "    return {ok:true,mapped:true,ids:ids.slice(),fingerprint:JSON.stringify([kid,ids,refs,m,ids.map(function(qid){return exposureSnapshot(D.questions[qid]);})])};\n"
+          ],
+          "after": [
+            "    return {ok:true,mapped:true,ids:ids.slice(),fingerprint:JSON.stringify([kid,ids,refs,contract || null,m,ids.map(function(qid){return exposureSnapshot(D.questions[qid]);})])};\n"
+          ]
+        }
+      ]
+    }
+  }
+}

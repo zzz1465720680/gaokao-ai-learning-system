@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 468" width="780" height="468" role="img" aria-label="英语八类基本句型三步分流判定图：先认变身版is，再数动作对象，最后验插is与删状语">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .card { fill: #ffffff; stroke: #d8e2dd; stroke-width: 1.2; }
+      .step-box { fill: #edf5f1; stroke: #245f52; stroke-width: 1.5; }
+      .step-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .step-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .res-teal { fill: #f4faf7; stroke: #58a68f; stroke-width: 1.3; }
+      .res-amber { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.4; }
+      .res-head { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .res-head-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #8f5d14; dominant-baseline: central; }
+      .en-sample { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #1f332e; dominant-baseline: central; }
+      .zh-sample { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #556661; dominant-baseline: central; }
+      .edge-lbl { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .edge-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .line-teal { fill: none; stroke: #245f52; stroke-width: 1.7; }
+      .line-amber { fill: none; stroke: #c48b2e; stroke-width: 1.7; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#245f52"/>
+    </marker>
+    <marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c48b2e"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="780" height="468" rx="10"/>
+
+  <rect class="hdr-pill" x="150" y="14" width="480" height="32" rx="16"/>
+  <text class="hdr-txt" x="390" y="30">不背字母表：看动词三步锁定英语句子骨架</text>
+
+  <!-- 第 1 关 -->
+  <rect class="step-box" x="24" y="66" width="204" height="62" rx="8"/>
+  <text class="step-title" x="126" y="86">第 1 问：句首是 There be</text>
+  <text class="step-sub" x="126" y="108">或谓语能换成“是（is）”吗？</text>
+
+  <!-- 分支 1A：There be / 主系表 -->
+  <path class="line-teal" d="M 228 97 L 288 97" marker-end="url(#arr-t)"/>
+  <text class="edge-lbl" x="258" y="84">是</text>
+
+  <rect class="res-teal" x="294" y="60" width="462" height="74" rx="8"/>
+  <text class="res-head" x="310" y="79">主系表（SP）与存现句（There be）· 后面跟表语或真正主语</text>
+  <text class="en-sample" x="310" y="101">The soup smells fresh.  |  There are two rooms.</text>
+  <text class="zh-sample" x="310" y="120">smells/remains/looks 能换 is → 后跟形容词表语；There 后面的 rooms 才是真主语</text>
+
+  <!-- 向下进入第 2 关 -->
+  <path class="line-teal" d="M 126 128 L 126 168" marker-end="url(#arr-t)"/>
+  <text class="edge-lbl" x="164" y="148">否（实义动作）</text>
+
+  <!-- 第 2 关 -->
+  <rect class="step-box" x="24" y="172" width="204" height="62" rx="8"/>
+  <text class="step-title" x="126" y="192">第 2 问：动作后面</text>
+  <text class="step-sub" x="126" y="214">跟了几个承受对象（宾语）？</text>
+
+  <!-- 分支 2A：0 个宾语 -->
+  <path class="line-teal" d="M 228 190 L 288 190" marker-end="url(#arr-t)"/>
+  <text class="edge-lbl" x="258" y="177">0 个宾语</text>
+
+  <rect class="res-teal" x="294" y="150" width="462" height="66" rx="8"/>
+  <text class="res-head" x="310" y="168">主谓（SV）与主谓状（SVA）· 不及物动词</text>
+  <text class="en-sample" x="310" y="188">The train arrived. (SV)  |  They live in Fuzhou. (SVA)</text>
+  <text class="zh-sample" x="310" y="205">删掉 in Fuzhou 会变成“他们还活着”，必留的位置短语作必选状语（SVA）</text>
+
+  <!-- 分支 2B：1 个宾语 -->
+  <path class="line-teal" d="M 228 218 L 288 254" marker-end="url(#arr-t)"/>
+  <text class="edge-lbl" x="256" y="247">1 个宾语</text>
+
+  <rect class="res-teal" x="294" y="226" width="462" height="68" rx="8"/>
+  <text class="res-head" x="310" y="244">主谓宾（SVO）与主谓宾状（SVOA）</text>
+  <text class="en-sample" x="310" y="264">I met a friend. (SVO)  |  He put the book on the desk. (SVOA)</text>
+  <text class="zh-sample" x="310" y="282">put / place / lay / tuck（放/塞）必须交代放哪儿，删掉位置短语话没说完（SVOA）</text>
+
+  <!-- 向下进入第 3 关：2 个成分 -->
+  <path class="line-amber" d="M 126 234 L 126 312" marker-end="url(#arr-a)"/>
+  <text class="edge-amber" x="172" y="274">跟了 2 个成分</text>
+
+  <!-- 第 3 关 -->
+  <rect class="step-box" x="24" y="316" width="204" height="66" rx="8"/>
+  <text class="step-title" x="126" y="337">第 3 问：两个成分中间</text>
+  <text class="step-sub" x="126" y="359">插一个 is / are 说得通吗？</text>
+
+  <!-- 分支 3A：双宾 vs 宾补 -->
+  <path class="line-amber" d="M 228 349 L 288 349" marker-end="url(#arr-a)"/>
+  <text class="edge-amber" x="258" y="335">一试便知</text>
+
+  <rect class="res-amber" x="294" y="304" width="462" height="92" rx="8"/>
+  <text class="res-head-amber" x="310" y="323">插 is 说不通 = 双宾语（SVOO）  |  插 is 说得通 = 宾语补足语（SVOC）</text>
+  <text class="en-sample" x="310" y="346">SVOO: Mina sent [her cousin] [a postcard].  （表妹 ≠ 明信片，可改 send...to）</text>
+  <text class="en-sample" x="310" y="368">SVOC: We kept [the room] [tidy]. / elected [him] [captain]. （room is tidy 成立）</text>
+  <text class="zh-sample" x="310" y="386">高考落点：宾补说明宾语状态，填形容词（tidy / comfortable），绝不填 -ly 副词</text>
+
+  <!-- 底部铁律栏 -->
+  <rect class="foot-bar" x="24" y="408" width="732" height="46" rx="8"/>
+  <text class="foot-txt" x="40" y="423">破题底线：<tspan class="foot-em">介词短语（in / on / at / near / across...）永远是括号配角</tspan>，绝不当主语或宾语；</text>
+  <text class="foot-txt" x="40" y="442">先括起普通介词短语与定语从句，再按上面三问看动词，再长的句子也能 3 秒看清骨架。</text>
+</svg>

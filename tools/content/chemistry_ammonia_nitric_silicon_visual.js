@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistryAmmoniaNitricSilicon(v){
+    var registry={"CHEM-ELEM-0023": {"asset": "assets/diagrams/ammonia-nitric-silicon-five-CHEM-ELEM-0023.svg", "width": 900, "height": 3280, "alt": "氨、硝酸与硅完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0024": {"asset": "assets/diagrams/ammonia-nitric-silicon-five-CHEM-ELEM-0024.svg", "width": 900, "height": 2790, "alt": "氨、硝酸与硅完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0025": {"asset": "assets/diagrams/ammonia-nitric-silicon-five-CHEM-ELEM-0025.svg", "width": 900, "height": 2930, "alt": "氨、硝酸与硅完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0026": {"asset": "assets/diagrams/ammonia-nitric-silicon-five-CHEM-ELEM-0026.svg", "width": 900, "height": 2830, "alt": "氨、硝酸与硅完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0027": {"asset": "assets/diagrams/ammonia-nitric-silicon-five-CHEM-ELEM-0027.svg", "width": 900, "height": 2950, "alt": "氨、硝酸与硅完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-ammonia-nitric-silicon' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-ammonia-nitric-silicon',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'氨硝酸与硅完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

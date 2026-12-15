@@ -1,0 +1,1309 @@
+{
+  "base_commit": "d03e8ecbdbc203a23ec676d3530aec23e632c628",
+  "knowledge_before": {
+    "id": "GRAM-0001",
+    "module": "B",
+    "kb": "grammar",
+    "nameCn": "五种基本句型",
+    "nameEn": "",
+    "level": 1,
+    "importance": "must",
+    "prereq": [],
+    "skillIds": [
+      "B1.1.1"
+    ],
+    "unitIds": [
+      "B-001",
+      "E-005"
+    ],
+    "what": "英语句子由「主语 + 谓语」为核心，按谓语后是否需要补足成分分为五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾补。",
+    "why": "从句、非谓语、语法填空的判断全都建立在「先找出主谓」之上；主语都找不准，后面所有考点都会连锁出错。",
+    "rules": [
+      "先找谓语动词，再往前找主语，句子主干即确定。",
+      "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+      "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+    ],
+    "conditions": [
+      "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+    ],
+    "formula": "主语 + 谓语 → 主干；再看谓语后缺什么成分",
+    "positives": [
+      "The news made us happy.",
+      "He gave me a book."
+    ],
+    "negatives": [
+      "The news made us happily.",
+      "He gave a book me."
+    ],
+    "examples": [
+      {
+        "en": "The new library, which was built last year, attracts many students.",
+        "zh": "去年建成的那座新图书馆吸引了很多学生。",
+        "analysis": "去掉 which 从句后主干是 The new library attracts many students —— 主谓宾。"
+      },
+      {
+        "en": "The reason why he was late remains a mystery.",
+        "zh": "他迟到的原因仍是个谜。",
+        "analysis": "去掉 why 从句后主干 The reason remains a mystery —— 主系表，mystery 是表语。"
+      }
+    ],
+    "examHow": [
+      "语法填空：判断空格该填谓语还是非谓语，先靠主干判断",
+      "阅读长难句：先剥出主干再读修饰成分"
+    ],
+    "examTraps": [
+      "看到 that/which 从句就忘了主干，误判谓语",
+      "把系动词后的表语当宾语，误用宾格代词"
+    ],
+    "pitfalls": [
+      "主谓一致判断错误（主干找错导致）",
+      "双宾语位置颠倒"
+    ],
+    "vsSimilar": [
+      {
+        "name": "从句分析",
+        "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+      }
+    ],
+    "typicalErrors": [
+      "The news made us happily. → happy（宾补与宾语构成逻辑主表关系，用形容词）",
+      "He gave a book me. → He gave me a book.（双宾语顺序：人 + 物）"
+    ],
+    "trainItems": [
+      "划出 10 个长句的主语与谓语并标句型",
+      "判断 15 个句子的句型类别",
+      "找出 8 个句中多余的谓语动词"
+    ],
+    "testItems": [
+      "10 句标句型全对",
+      "能口述「先找谓语再找主语」的判断顺序"
+    ],
+    "mastery": "10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。",
+    "related": [
+      "GRAM-0002",
+      "GRAM-0101"
+    ],
+    "reviewRule": "进入复习队列，按 0/1/3/7/14/30/60 天间隔复习；掌握则延长间隔，不稳定保持，错误缩短；连续 2 次错误 → REINFORCEMENT 强化训练。",
+    "foundation_condition_revisions": [
+      {
+        "id": "EFC-GRAM-0001",
+        "kind": "kb",
+        "entity_id": "GRAM-0001",
+        "knowledge_id": "GRAM-0001",
+        "source": "tools/kbdata/grammar.py",
+        "fields": [
+          {
+            "path": [
+              "rules"
+            ],
+            "before": [
+              "先找谓语动词，再往前找主语，句子主干即确定。",
+              "主系表：系动词（be/look/seem/become/get/turn）后接表语，不是宾语。",
+              "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+            ],
+            "after": [
+              "先找谓语动词，再往前找主语，句子主干即确定。",
+              "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+              "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+            ]
+          },
+          {
+            "path": [
+              "conditions"
+            ],
+            "before": [
+              "句子较长、从句嵌套时，用括号括起所有从句，露出主干"
+            ],
+            "after": [
+              "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+            ]
+          },
+          {
+            "path": [
+              "vsSimilar"
+            ],
+            "before": [
+              {
+                "name": "从句分析",
+                "diff": "基本句型只处理主干；从句属于附加层级，先主干后从句，顺序不能反。"
+              }
+            ],
+            "after": [
+              {
+                "name": "从句分析",
+                "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+              }
+            ]
+          }
+        ],
+        "anchors": {
+          "id": "GRAM-0001",
+          "skillIds": [
+            "B1.1.1"
+          ],
+          "unitIds": [
+            "B-001",
+            "E-005"
+          ],
+          "prereq": []
+        },
+        "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+        "references": [
+          "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+        ],
+        "answers_changed": false,
+        "previous_version": null,
+        "memory_tip": {
+          "source": "tools/kb/memory_tips.json",
+          "before": "系动词（be/look/sound/taste/smell/turn/become）后面接形容词，不接副词。",
+          "after": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。"
+        },
+        "version": "english-foundation-conditions-20261001-v1",
+        "date": "2026-10-01",
+        "method": "verified_source_edit",
+        "human_reviewed": false,
+        "independent_review_status": "pending",
+        "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+      }
+    ],
+    "foundation_condition_version": "english-foundation-conditions-20261001-v1",
+    "domain": "Grammar",
+    "topic": "基本句型与成分",
+    "learning_objectives": [
+      "能识别：出现「句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。」这类情境时，判断该考点是否适用。",
+      "能运用：准确复述并正确应用 3 条核心规则（首条：先找谓语动词，再往前找主语，句子主干即确定。）。",
+      "能迁移：按「主语 + 谓语 → 主干；再看谓语后缺什么成分」的判断流程独立完成同类题目。",
+      "达标线：10 句句型标注全对，并能对任一句说明谓语在哪、主语在哪。"
+    ],
+    "memory_tips": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。",
+    "question_ids": [
+      "Q-GRAM-SENT-000001",
+      "Q-GRAM-SENT-000002",
+      "Q-GRAM-SENT-000003",
+      "Q-GRAM-SENT-000004",
+      "Q-GRAM-SENT-000005",
+      "Q-GRAM-SENT-000006",
+      "Q-GRAM-SENT-000007",
+      "Q-GRAM-SENT-000008",
+      "Q-GRAM-SENT-000017",
+      "Q-GRAM-SENT-000019"
+    ],
+    "source_refs": [
+      "SR-AI1"
+    ],
+    "verification_status": "STRUCTURE_OK"
+  },
+  "course_before": {
+    "id": "GRAM-0001",
+    "title": "五种基本句型",
+    "module": "grammar",
+    "level": 1,
+    "prerequisites": [],
+    "unit_ids": [
+      "B-001",
+      "E-005"
+    ],
+    "objectives": [
+      "英语句子由「主语 + 谓语」为核心，按谓语后是否需要补足成分分为五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾补。",
+      "结合规则解释至少一道本课例题，分清适用条件与易错点。",
+      "完成本课实际提供的 2 道基础练习并复盘；本次学习不等于满足原知识库全部掌握标准。"
+    ],
+    "what": "英语句子由「主语 + 谓语」为核心，按谓语后是否需要补足成分分为五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾补。",
+    "why": "从句、非谓语、语法填空的判断全都建立在「先找出主谓」之上；主语都找不准，后面所有考点都会连锁出错。",
+    "rules": [
+      "先找谓语动词，再往前找主语，句子主干即确定。",
+      "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+      "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+    ],
+    "conditions": [
+      "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+    ],
+    "formula": "主语 + 谓语 → 主干；再看谓语后缺什么成分",
+    "examples": [
+      {
+        "en": "The new library, which was built last year, attracts many students.",
+        "zh": "去年建成的那座新图书馆吸引了很多学生。",
+        "analysis": "去掉 which 从句后主干是 The new library attracts many students —— 主谓宾。"
+      },
+      {
+        "en": "The reason why he was late remains a mystery.",
+        "zh": "他迟到的原因仍是个谜。",
+        "analysis": "去掉 why 从句后主干 The reason remains a mystery —— 主系表，mystery 是表语。"
+      }
+    ],
+    "pitfalls": [
+      "主谓一致判断错误（主干找错导致）",
+      "双宾语位置颠倒"
+    ],
+    "comparisons": [
+      {
+        "name": "从句分析",
+        "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+      }
+    ],
+    "positive_examples": [
+      "The news made us happy.",
+      "He gave me a book."
+    ],
+    "negative_examples": [
+      "The news made us happily.",
+      "He gave a book me."
+    ],
+    "question_ids": [
+      "CX-GRAM-0001-01",
+      "CX-GRAM-0001-02"
+    ],
+    "material_ids": [],
+    "extension_material_ids": [],
+    "practice_goal": "先学讲解并分析例句，再独立提交本课练习，最后写出判断依据及需要复习的点。做完本课仅记录学习完成，不代表正式掌握达标。",
+    "reflection_prompt": "回顾“五种基本句型”：写出本次一题的判断依据，再写一个下次必须核对的条件。不要只写“粗心”或抄答案。",
+    "review_plan": "第一次学完记录仍不确定的点；次日遮住解析重做错题；隔3天用不同语境检验。相同题重做记为复习，不冒充新题测评。",
+    "source": "原有知识库讲解（本版纠错）＋本地原创专项练习；非官方试题，未经独立人工审校。",
+    "status": "LOCAL_PRACTICE_AVAILABLE",
+    "version": "content-20260920-v1+english-foundation-conditions-20261001-v1",
+    "human_reviewed": false,
+    "correction_note": "",
+    "foundation_condition_revisions": [
+      {
+        "id": "EFC-GRAM-0001",
+        "kind": "kb",
+        "entity_id": "GRAM-0001",
+        "knowledge_id": "GRAM-0001",
+        "source": "tools/kbdata/grammar.py",
+        "fields": [
+          {
+            "path": [
+              "rules"
+            ],
+            "before": [
+              "先找谓语动词，再往前找主语，句子主干即确定。",
+              "主系表：系动词（be/look/seem/become/get/turn）后接表语，不是宾语。",
+              "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+            ],
+            "after": [
+              "先找谓语动词，再往前找主语，句子主干即确定。",
+              "主系表：系动词后接表语，说明主语的身份或状态，不是宾语；表语可为形容词或名词短语等，须看具体动词搭配，如 The soup tastes delicious. / He is a doctor.",
+              "主谓双宾：动作有两个对象（give sb sth）；主谓宾补：宾语后还需补语才能使意思完整（make sb happy）。"
+            ]
+          },
+          {
+            "path": [
+              "conditions"
+            ],
+            "before": [
+              "句子较长、从句嵌套时，用括号括起所有从句，露出主干"
+            ],
+            "after": [
+              "句子较长时先分清从句的整体功能：修饰性从句可暂括起来以观察骨架；作主语、宾语或表语等必要成分的从句要整体保留，再分析内部主谓，不能把所有从句一概删去。"
+            ]
+          },
+          {
+            "path": [
+              "vsSimilar"
+            ],
+            "before": [
+              {
+                "name": "从句分析",
+                "diff": "基本句型只处理主干；从句属于附加层级，先主干后从句，顺序不能反。"
+              }
+            ],
+            "after": [
+              {
+                "name": "从句分析",
+                "diff": "基本句型按所在分句分析；从句既可能作修饰成分，也可能整体作主语、宾语或表语。先确定外层功能，再分析从句内部，不能一概当附加成分删去。"
+              }
+            ]
+          }
+        ],
+        "anchors": {
+          "id": "GRAM-0001",
+          "skillIds": [
+            "B1.1.1"
+          ],
+          "unitIds": [
+            "B-001",
+            "E-005"
+          ],
+          "prereq": []
+        },
+        "reason": "区分表语与宾语；补明名词表语、主谓句型可有状语，以及必要成分从句不能一概略去。",
+        "references": [
+          "https://dictionary.cambridge.org/sv/grammatik/brittisk-grammatik/complements",
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+        ],
+        "answers_changed": false,
+        "previous_version": null,
+        "memory_tip": {
+          "source": "tools/kb/memory_tips.json",
+          "before": "系动词（be/look/sound/taste/smell/turn/become）后面接形容词，不接副词。",
+          "after": "系动词后是说明主语的表语：可为形容词，也可为名词短语等；看具体动词搭配，如 The soup tastes delicious. / He is a doctor.。主谓句型仍可带状语。"
+        },
+        "version": "english-foundation-conditions-20261001-v1",
+        "date": "2026-10-01",
+        "method": "verified_source_edit",
+        "human_reviewed": false,
+        "independent_review_status": "pending",
+        "history_policy": "Earlier attempts and scores are not regraded or rewritten."
+      }
+    ],
+    "foundation_condition_version": "english-foundation-conditions-20261001-v1"
+  },
+  "guide_before": {
+    "hook": "先把一句话读成“谁或什么，做了什么或处于什么状态”，再给这些部分起语法名字。这一课不要求先背五行字母：我们会先看每一部分在说什么，再看它们怎样组成五种基本句型。完整示范会直接给出拆解和理由，没弄懂时可以反复看，不必先做题。",
+    "concepts": [
+      {
+        "title": "先分清“一个词”和“一个位置”",
+        "body": "名词、动词、形容词是在说词本身的类别；主语、宾语、表语是在说它在这句话里的工作。map（地图）是名词，在 We found the map useful. 中，the map 整组占宾语位置。useful（有用的）是形容词，这里在说明地图的性质，占宾语补足语位置。不能只看到“是名词”就认定“是主语”，也不能把一个成分只当成一个单词。"
+      },
+      {
+        "title": "主语和谓语：先找到正在谈谁、谈什么事",
+        "body": "主语是本句要说明的对象，常是一整组表示人或事物的词。谓语动词表达它的动作、状态或变化。The young volunteers at the station gave the visitors a clear map. 说的是“车站的年轻志愿者给游客地图”。主语整组是 The young volunteers at the station，中心词是 volunteers；gave 是 give（给）的过去式，是本句谓语动词。“找主语”与“找主语中心词”是两种精细程度：整组要保留意思，中心词帮助看骨架。"
+      },
+      {
+        "title": "一个谓语动词部分，可能由几个词组成",
+        "body": "这里把句型里的 V 理解为完整的谓语动词部分。它可以只有 gave，也可以是 has changed（已经改变）、was reading（当时正在读）、had started（到过去某时之前已开始）。辅助词和后面的主要动词一起表达时态等信息。因此 has changed 不是两个互不相干的谓语；只留下 changed 又会漏掉原句时间关系。本课先看普通陈述句；疑问句倒装、祈使句省略主语等结构另有规则，不能凭“主语一定在最前面”判断所有句子。"
+      },
+      {
+        "title": "主谓与主谓宾：动作后有没有本次表达需要的对象",
+        "body": "主谓 S + V：S 是主语，V 是谓语动词。示范中的 the film / had started（电影在那之前已开始）可以独立表达核心事件，start 在这里没有接动作对象。already（已经）只是进一步交代时间意味。主谓宾 S + V + O：O 是宾语，表示动作涉及的对象。原课程的 The new library / attracts / many students. 就是“新图书馆吸引很多学生”：many students 回答“吸引谁”。一个动词是否接宾语，要看它在当前句中的用法；不是给每个动词永久贴上同一种句型标签。"
+      },
+      {
+        "title": "主系表：后半部分在描述主语，不是另找一个对象",
+        "body": "主系表写作 S + V + C，此处 C 表示表语。系动词把主语和它的性质、身份或状态连起来，系动词本身属于谓语动词；表语是后面真正说明主语的部分。The quality / was / different. 意思是“质量不同”：different（不同的）说明 quality 的状态，不是被“was”作用的对象。原课程的 The reason / remains / a mystery. 表示“原因仍是个谜”，a mystery（一个谜）是名词短语作表语。所以表语可以是形容词，也可以是名词短语，不能死记“系动词后只能是形容词”。系动词看当前用法，不是看到某个拼写就固定判定。"
+      },
+      {
+        "title": "主谓双宾：给谁，与给什么，是两条不同的信息",
+        "body": "主谓双宾写成 S + V + IO + DO。IO 是间接宾语，DO 是直接宾语；在 give 这一类表达中，可先理解为“接收者”和“给出的事物”。Volunteers / gave / visitors / a map. 中，visitors 是接收者，a map 是给出的东西；游客不是地图。原课程 He gave me a book. 同样先说给谁，再说给什么；若把书放前面，要改成 He gave a book to me.，不能直接写 gave a book me。to me 是介词短语，不再按两个连续宾语标注。这个改写适用于 give；其他动词能否这样换，需要核对它的搭配，不能照搬。"
+      },
+      {
+        "title": "send 的两种写法：接收者和寄出的东西不变",
+        "body": "send 表示“发送、寄送”，过去式是 sent。它也可以用 send + 人 + 物，或 send + 物 + to + 人。前一种先说接收者、再说寄出的东西；后一种先说东西，再用 to 指明接收者。两种写法中的人和物不能交换角色，东西移到前面后也不能把 to 丢掉。这里讲的是 send 的具体搭配，不表示每个动词都能把两个宾语这样互换。"
+      },
+      {
+        "title": "主谓宾补：后一部分在继续说明同一个宾语",
+        "body": "主谓宾补写成 S + V + O + C，C 在这里指宾语补足语。We / found / the map / useful. 是“我们发现这张地图很有用”。the map 是被评价的对象；useful 补充它的性质，可以读成“地图是有用的”。它不是第二件被找到的东西。原课程 The news / made / us / happy. 也一样：happy 描述 us 的感受，因此用形容词，而不是表示动作方式的 happily。本课的“宾语是怎样的”检验适用于这些形容词宾补；宾补还可能表示宾语做什么，后面的课程会进一步展开。"
+      },
+      {
+        "title": "五种句型是阅读起点，不是删句子的许可证",
+        "body": "先读清主语与完整谓语，再看后面是对象、对主语的说明、两个对象，还是对宾语的说明。缩句是在心里暂时放下修饰，帮助看关系；读懂后仍要补回“哪群人、哪张地图、发生在什么时候”。不能把所有介词短语或所有从句都当成可有可无：有的动词需要地点等补足信息，有的从句本身就是主语或宾语。五种基本句型概括本课的常见骨架，不穷尽英语全部结构，也不表示“句子只准有一个动作”。"
+      }
+    ],
+    "examples": [
+      {
+        "title": "把修饰先放在一边",
+        "problem": "The young volunteers at the station gave the visitors a clear map.",
+        "steps": [
+          {
+            "title": "先找动作",
+            "body": "gave 是 give 的过去式，先问“谁给？”得到 The young volunteers at the station。"
+          },
+          {
+            "title": "认出两个对象",
+            "body": "the visitors 是接收者；a clear map 是给出的事物。"
+          },
+          {
+            "title": "还原骨架",
+            "body": "Volunteers gave visitors a map. → 主语 + 谓语 + 间接宾语 + 直接宾语；at the station 修饰 volunteers。"
+          }
+        ],
+        "answer": "这句话核心意思是：志愿者给游客一张地图。",
+        "transfer": "遇到两个名词短语，不急着认成两个宾语；先问它们是否是“接收者 + 事物”。",
+        "glosses": [
+          {
+            "text": "young volunteers",
+            "meaning": "年轻的志愿者",
+            "note": ""
+          },
+          {
+            "text": "at the station",
+            "meaning": "在车站",
+            "note": "这里说明是哪群志愿者。"
+          },
+          {
+            "text": "the visitors",
+            "meaning": "游客",
+            "note": ""
+          },
+          {
+            "text": "a clear map",
+            "meaning": "一张清晰易懂的地图",
+            "note": "clear 说的是地图呈现得清楚。"
+          }
+        ],
+        "sentence_maps": [
+          {
+            "sentence": "The young volunteers at the station gave the visitors a clear map.",
+            "meaning": "车站的年轻志愿者给游客一张清晰易懂的地图。",
+            "parts": [
+              {
+                "text": "The young volunteers ",
+                "role": "主语内部：中心与前置说明",
+                "note": "volunteers 是中心，young 说明“年轻的”；再接下块地点限定，共同构成完整主语。"
+              },
+              {
+                "text": "at the station ",
+                "role": "主语内部：后置定语",
+                "note": "在这里说明是哪群志愿者；完整主语到 station 为止。"
+              },
+              {
+                "text": "gave ",
+                "role": "谓语动词",
+                "note": "give 的过去式，表示“给”。"
+              },
+              {
+                "text": "the visitors ",
+                "role": "间接宾语",
+                "note": "接收者：给谁？给这些游客。"
+              },
+              {
+                "text": "a clear map.",
+                "role": "直接宾语",
+                "note": "给出的事物：一张清晰易懂的地图；clear 在内部修饰 map。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "为什么 useful 不是第二个宾语？",
+        "problem": "We found the map useful.",
+        "steps": [
+          {
+            "title": "定位动作与对象",
+            "body": "found 表示“发现/认为”，the map 是被评价的对象。"
+          },
+          {
+            "title": "检验后项关系",
+            "body": "useful 在说地图的性质；可以理解为 the map was useful。它不是另一个被找到的东西。"
+          },
+          {
+            "title": "确定职能",
+            "body": "useful 补充说明宾语 the map，因此是宾语补足语。"
+          }
+        ],
+        "answer": "We / found / the map / useful：S + V + O + C。",
+        "transfer": "再比较 We found a map in the drawer.，in the drawer 交代发现地图的位置，不是“地图具有的性质”。",
+        "glosses": [],
+        "sentence_maps": [
+          {
+            "sentence": "We found the map useful.",
+            "meaning": "我们发现这张地图很有用。",
+            "parts": [
+              {
+                "text": "We ",
+                "role": "主语",
+                "note": "这次作出发现或评价的人：我们。"
+              },
+              {
+                "text": "found ",
+                "role": "谓语动词",
+                "note": "find 的过去式；此处指发现、认为。"
+              },
+              {
+                "text": "the map ",
+                "role": "宾语",
+                "note": "被评价的对象：这张地图。"
+              },
+              {
+                "text": "useful.",
+                "role": "宾语补足语",
+                "note": "有用的，说明地图的性质；不是另一个被找到的对象。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "contrasts": [
+      {
+        "left": "gave / the visitors / a clear map：游客接收地图，是“给谁 + 给什么”。",
+        "right": "found / the map / useful：有用的是地图，是“对象 + 对对象的说明”。",
+        "rule": "双宾语是两个角色；宾语和形容词宾补构成“这个对象具有这种性质”的关系。不能只数谓语后有几块词。"
+      },
+      {
+        "left": "The quality was different.：different 说明主语 quality，是表语。",
+        "right": "We found the map useful.：useful 说明宾语 the map，是宾语补足语。",
+        "rule": "两者都描述性质，但描述对象不同。先指出“它在说明谁”，再贴成分名称。"
+      },
+      {
+        "left": "The young volunteers at the station：完整主语，告诉我们是哪群志愿者。",
+        "right": "volunteers：主语中心词，帮助看清骨架。",
+        "rule": "缩句不是改译文。分析时能区分整组与中心，理解时不能把 young 或 at the station 的意思丢掉。"
+      }
+    ],
+    "pitfalls": [
+      "gave、has changed、was reading 都能构成完整谓语动词部分；不能把辅助词漏掉，或把同一动词组合拆成两个独立谓语。",
+      "名词短语可作宾语，也可作表语。a mystery 说明主语的身份，不因它是名词就变成宾语。",
+      "形容词宾补说明宾语的性质；本句的 happily 表动作方式。happy 与 happily 在原课程句子中不能随意互换。",
+      "“接收者 + 事物”帮助理解 give 的双宾结构，不是所有相邻的两个名词短语都能套用这个判断。",
+      "基本句型按每个分句分别分析。一个长句里可以有主句和从句，不能把整个句子的第二个动词一律判错。"
+    ],
+    "recap": [
+      "先读意思 → 找本分句的完整谓语动词 → 找它说明的主语 → 辨认后面各部分的关系。",
+      "主谓说事件；主谓宾说对谁或什么；主系表说明主语；双宾说两个角色；宾补继续说明宾语。",
+      "判断时说清“谁在做什么、后面的词说明谁”，比先背字母可靠。读懂示范后，再自行决定是否进入练习。"
+    ],
+    "anatomy": [],
+    "human_reviewed": false,
+    "source": "本次新写的基础精讲；沿用本课两则已有分步示范，并补充中文概念与句子拆解。保留原知识点主题与编号；未经独立教师审校。",
+    "provenance": {
+      "guide_origin": "new_enrichment_20261001",
+      "basis_lesson_id": "GRAM-0001",
+      "basis_sources": [
+        "js/data/courseContent.js",
+        "js/data/knowledgeBase.js"
+      ],
+      "worked_example_origin": "recovered_visible_foundation_fragments",
+      "worked_example_source": "tools/content/teaching_guides_foundation_fragments.py",
+      "preserved_example_fields": [
+        "title",
+        "problem",
+        "steps",
+        "answer",
+        "transfer"
+      ],
+      "preservation_scope": "Exact copy of the current fragment source; stable 00659f3 equality excludes separately reviewed source clarifications.",
+      "new_fields": [
+        "hook",
+        "concepts",
+        "contrasts",
+        "pitfalls",
+        "recap",
+        "sentence_maps"
+      ],
+      "historical_full_guide_recovery_claimed": false
+    }
+  },
+  "course_meta_before": {
+    "version": "content-20260920-v1+english-foundation-conditions-20261001-v1+knowledge-consistency-20261002-v1",
+    "created": "2026-09-20",
+    "status": "AI_ORIGINAL_SELF_CHECKED",
+    "official_exam": false,
+    "stats": {
+      "lesson_count": 242,
+      "question_count": 518,
+      "question_types": {
+        "open": 69,
+        "mcq": 310,
+        "fill": 139
+      },
+      "material_count": 77,
+      "materials_by_type": {
+        "reading": 12,
+        "cloze": 4,
+        "filling": 6,
+        "gapfill": 3,
+        "listening": 40,
+        "writing": 9,
+        "continuation": 3
+      },
+      "lesson_modules": {
+        "grammar": 43,
+        "filling": 14,
+        "cloze": 10,
+        "reading": 23,
+        "writing": 39,
+        "vocabulary": 89,
+        "listening": 14,
+        "strategy": 6,
+        "comprehensive": 4
+      },
+      "audio_files": 40,
+      "audio_seconds": 1321.66,
+      "explicit_day_bindings": 143,
+      "corrected_knowledge_points": 14,
+      "uncovered_knowledge_points": 0
+    },
+    "knowledge_consistency_revision": "knowledge-consistency-20261002-v1"
+  },
+  "teaching_version_before": "merged-e92460d-20261001-v1",
+  "teaching_meta_before": {
+    "lessons": 107,
+    "recovered_complete_lessons": 104,
+    "newly_enriched_lessons": 3,
+    "worked_examples": 215,
+    "supplemented_lessons": 0,
+    "supplemental_examples": 0,
+    "contextual_glosses": 36,
+    "mapped_sentences": 30,
+    "sentence_parts": 173,
+    "recovery_scope": "Verified e92460d authored sources with all 13 current guides and three current example supplements preserved; paused LISTEN entries remain archive-only. Not the prior 153-guide corpus.",
+    "human_reviewed": false
+  },
+  "teaching_sources_before": [
+    {
+      "title": "British Council · Present perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+      "scope": "现在完成时与现在的联系、已结束的过去时间；例句另行原创。"
+    },
+    {
+      "title": "British Council · Non-defining relative clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-non-defining-relative-clauses",
+      "scope": "非限定性从句的关系词和省略边界；例句另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Verb patterns",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb",
+      "scope": "动词搭配与形式影响意义；例句另行原创。"
+    },
+    {
+      "title": "British Council · Present simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple",
+      "scope": "GRAM-0005：一般现在时的惯常情况、事实及 do/does 结构；全部场景与例句另行原创。"
+    },
+    {
+      "title": "British Council · Past simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple",
+      "scope": "GRAM-0005：过去事件与过去习惯、did 后的动词形式；全部场景与例句另行原创。"
+    },
+    {
+      "title": "British Council · Present continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-continuous",
+      "scope": "GRAM-0006：正在进行、临时阶段、将来安排与状态动词边界；全部场景与例句另行原创。"
+    },
+    {
+      "title": "British Council · Past continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous",
+      "scope": "GRAM-0006：过去参照时点上的过程及背景事件；全部场景与例句另行原创。"
+    },
+    {
+      "title": "British Council · Past perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect",
+      "scope": "GRAM-0008：had + 过去分词、过去参照点、此前经历及持续状态；全部场景与例句另行原创。"
+    },
+    {
+      "title": "British Council · Passives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "scope": "GRAM-0011：被动的信息焦点、be + 过去分词及进行/完成被动结构；全部场景与例句另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Verb patterns: with and without objects",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/transitive-verbs",
+      "scope": "GRAM-0011：arrive、happen 等不及物用法，以及先检查动词是否带宾语的判断基础；例句另行原创。"
+    },
+    {
+      "title": "Purdue OWL · Subject/Verb Agreement",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+      "scope": "GRAM-0013：主语与中间修饰语、each 等单数表达、并列结构；集合名词仍须注意英美及语境差异。例句另行原创。"
+    },
+    {
+      "title": "Oxford Advanced Learner's Dictionary · Number",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/number_1",
+      "scope": "GRAM-0013：a number of 表若干人/物时的复数谓语，与 the number of 表数量时的用法对照；例句另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · That-clauses",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/that-clauses",
+      "scope": "GRAM-0203：that 引导内容从句的作用；从句对照及全部例句另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · What",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/what",
+      "scope": "GRAM-0203：what 的疑问意义、所……的事物意义，以及不能直接替代有先行词定语从句关系词的边界；例句另行原创。"
+    },
+    {
+      "title": "British Council · Verbs in time clauses and 'if' clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verbs-time-clauses-if-clauses",
+      "scope": "GRAM-0205：将来时间/条件状语从句的现在形式，以及 will 的特殊意义边界；对话与例句另行原创。"
+    },
+    {
+      "title": "British Council · Articles: 'a', 'an', 'the'",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the",
+      "scope": "GRAM-0301：可数单数限定、泛指与可识别对象、a/an 按声音选择及复数/不可数名词零冠词；场景与例句原创。"
+    },
+    {
+      "title": "British Council · 'it' and 'there' as dummy subjects",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/it-there-dummy-subjects",
+      "scope": "GRAM-0302：天气时间表达及 it 作形式主语的基础用法；不将不同 it 结构混称，例句原创。"
+    },
+    {
+      "title": "Oxford Advanced Learner’s Dictionary · It",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/it_1",
+      "scope": "GRAM-0302：it 可先占主语或宾语位置并由后续内容说明，包含 find it 结构；示范句与讲解另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Pronouns: personal",
+      "url": "https://dictionary.cambridge.org/nl/grammatica/brits-grammatica/pronouns-personal-it",
+      "scope": "GRAM-0302、READ-0002：主格宾格、指代功能、无具体所指的 it 及指代人的单数 they；原文为英语正文，示例另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Prepositional phrases",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositional-phrases",
+      "scope": "GRAM-0304：介词补足成分常为名词/代词/-ing，也可包括 wh-从句；反对“介词绝不能接从句”的过度概括。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Before",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/before",
+      "scope": "GRAM-0304、LISTEN-0001：before 严格早于、by 不晚于、until 表持续到某时点的区分；全部时间情境原创。"
+    },
+    {
+      "title": "British Council · Contrasting ideas: 'although', 'despite' and others",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "scope": "GRAM-0304：despite/in spite of 与 although 的常见后接结构，含 despite the fact that；例句与教学推理原创。"
+    },
+    {
+      "title": "British Council · 'to'-infinitives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives",
+      "scope": "GRAM-0102、0103、0105：不定式补足结构、it + 评价、for/of 与目的表达；教学场景及推理原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · It",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/it",
+      "scope": "GRAM-0102：it 先占主语或宾语位置、后续从句说明内容；不将所有 it 混称为同一结构。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Infinitives with and without to",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives-with-and-without-to",
+      "scope": "GRAM-0103、0104：带 to 与不带 to 的不定式、常见搭配以及 help 的两种形式；例句另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Make",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/make",
+      "scope": "GRAM-0104：使役 make 的主动结构使用裸不定式，被动结构使用 to-infinitive；不推广到全部动词。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Let, let’s",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/let-let-s",
+      "scope": "GRAM-0104：let 的许可意义及其被动表达通常改用 be allowed to；原创改写示范。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Hear, see, etc. + object + infinitive or -ing",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/hear-see-etc-object-infinitive-or-ing",
+      "scope": "GRAM-0104：感官动词后完整事件视角与过程视角的区别；不作过度绝对化解释。"
+    },
+    {
+      "title": "Cambridge Dictionary · Only to do something",
+      "url": "https://dictionary.cambridge.org/dictionary/english/only-to-do",
+      "scope": "GRAM-0105：only to 引出的意外结果；全部人物与情境原创，不照搬词典例句。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · For + -ing",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/for-or-to",
+      "scope": "GRAM-0105：物品用途的 for + -ing 与人的行动目的 to + infinitive；原创对比。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Too",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/too-enough",
+      "scope": "GRAM-0105：too + 形容词/副词 + to-infinitive 的程度关系；例句原创。"
+    },
+    {
+      "title": "Cambridge Dictionary · Avoiding common errors with the word enough",
+      "url": "https://dictionaryblog.cambridge.org/2016/05/25/avoiding-common-errors-with-the-word-enough/",
+      "scope": "GRAM-0105：enough 的位置及其后不定式结构，区别于行动目的。"
+    },
+    {
+      "title": "British Council · '-ing' forms",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/ing-forms",
+      "scope": "GRAM-0106、0108：-ing 整块作主语、动词或介词后的内容、名词后修饰及内部保留动词结构。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Clauses: finite and non-finite",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/clauses-finite-",
+      "scope": "GRAM-0108、0109、0111：非限定形式的时间依赖语境、名词后非谓语修饰、连词后的缩略结构。"
+    },
+    {
+      "title": "Cambridge Dictionary · Fallen",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/fallen",
+      "scope": "GRAM-0109：fallen 作名词前修饰语表达落地后的状态，不据此泛化为所有主动完成动作都可用 done。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Fall or fall down?",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/fall-or-fall-down",
+      "scope": "GRAM-0109：fall 的不及物用法与 fell/fallen 词形，支撑落叶不是被动受事的解释。"
+    },
+    {
+      "title": "British Council · Participle clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "scope": "GRAM-0110、0111、0113：分词状语的主动、被动、先时与事件结果关系；团队答复也说明带独立主体的结构；例句原创。"
+    },
+    {
+      "title": "Geoffrey K. Pullum · Non-Finite Clauses",
+      "url": "https://pullum.ppls.ed.ac.uk/grammar/nonfiniteclauses.html",
+      "scope": "GRAM-0110、0113：无主语附加语的解释与悬垂问题；不把常见主句主体关联绝对化。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Finite and non-finite verbs",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/finite-and-non-finite-",
+      "scope": "GRAM-0112、0113：限定与非限定形式区分；原创多分句、并列谓语分析及完整形式复核。"
+    },
+    {
+      "title": "Cambridge University Press · A Student’s Introduction to English Grammar, Non-Finite Clauses",
+      "url": "https://www.cambridge.org/highereducation/books/a-students-introduction-to-english-grammar/EB0ABC6005935012E5270C8470B2B740/non-finite-clauses/8C8CCC879F04B8B2014746C2804A3CAA",
+      "scope": "GRAM-0114：出版社公开章节摘要支持非谓语从句可带所有格或宾格代词主体；未声称读取付费全文。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Mind",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/mind",
+      "scope": "GRAM-0114：mind 后的 -ing 结构及非所有格代词主体的实际用法；原创例句说明语域差别。"
+    },
+    {
+      "title": "British Council · Verbs followed by '-ing' or infinitive, usage discussion",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive?page=2",
+      "scope": "GRAM-0114：LearnEnglish Team 对 admit doing / admit having done 的说明；先后已清楚时完成式并非强制。"
+    },
+    {
+      "title": "British Council · Passives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "scope": "READ-0009、WRITE-0011：主动被动改写保留动作参与者关系；被动形式及信息焦点。项目分工、通知情境与例句全部原创，不借此声称通知必须用被动。"
+    },
+    {
+      "title": "British Council · Contrasting ideas: 'although', 'despite' and others",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "scope": "READ-0017：让步关系、although 从句可置主句前后；转折不能机械变成固定答案位置。示范段落、人物意见与具体阅读推理全部原创。"
+    },
+    {
+      "title": "University of North Carolina Writing Center · Paragraphs",
+      "url": "https://writingcenter.unc.edu/tips-and-tools/paragraphs/",
+      "scope": "WRITE-0024：段落统一性、细节支撑中心和主题句位置可变化的基础原则；两份段落初稿、完整修改稿与叙事场景均原创，非改写该站示例。"
+    },
+    {
+      "title": "University of North Carolina Writing Center · Transitions",
+      "url": "https://writingcenter.unc.edu/tips-and-tools/transitions/",
+      "scope": "WRITE-0003、WRITE-0024：先整理内容关系再选过渡，连接词不能替代组织。所有活动、申请经历和教学修改步骤原创。"
+    },
+    {
+      "title": "British Council · Suggestions and obligations",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations",
+      "scope": "WRITE-0007：could、should 用于建议，以及建议与必要性表达的区分；不声称某句型最礼貌，不引用学习效果保证。信件与建议情境原创。"
+    },
+    {
+      "title": "British Council · Past simple",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple",
+      "scope": "WRITE-0030、WRITE-0032：过去事件叙述与动词过去形式；动作链和两段续写完全原创。"
+    },
+    {
+      "title": "British Council · Past continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous",
+      "scope": "WRITE-0032：过去参照点正在展开的动作，特别是 was holding 与对话中的 was looking；不把叙事时态一致解释为所有动词一种形式。"
+    },
+    {
+      "title": "British Council · Past perfect",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect",
+      "scope": "WRITE-0032：从过去参照点回看更早的动作，例句中的 had put、had noticed；情节及说明原创。"
+    },
+    {
+      "title": "Purdue OWL · Proofreading for Errors",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/proofreading_for_errors.html",
+      "scope": "WRITE-0032：主谓一致、从句残句及两个独立分句的逗号粘连检查；初稿错误、修订文本和所有具体人物故事原创。"
+    },
+    {
+      "title": "Purdue OWL · Making Subjects and Verbs Agree",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+      "scope": "WRITE-0032：只引用插入的 with 等短语不改变主语数这一原则，支持 notebook with two sheets was 的检查；未将该页其他概括扩大为无例外规则，示范句原创。"
+    },
+    {
+      "title": "British Council · Past continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-continuous",
+      "scope": "FILL-0002：过去过程与过去事件的观察方式；时间线、人物及示范推理原创。"
+    },
+    {
+      "title": "British Council · Present perfect simple and continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous?page=1",
+      "scope": "FILL-0002：现在完成一般与进行形式的联系和区别；不声称单个时间词强制唯一答案。"
+    },
+    {
+      "title": "British Council · Passives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives?page=1",
+      "scope": "FILL-0003：被动结构与不同时态的完整助动词链；不由物作主语直接推出被动。"
+    },
+    {
+      "title": "Cambridge Dictionary · Open",
+      "url": "https://dictionary.cambridge.org/dictionary/english/opened",
+      "scope": "FILL-0003：open 描述开始营业/开放时的及物与不及物用法，支持 opened 与 was opened 的语境区分。"
+    },
+    {
+      "title": "British Council · Participle clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "scope": "FILL-0004：分词形式、动作主体关系和 after 等之后的结构；教学句子另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Word formation",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-formation_2",
+      "scope": "FILL-0005：派生与词形变化不能机械添加词缀，具体形式需核对；示例语境原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Adverbs",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/adverbs_2",
+      "scope": "FILL-0005、0006：副词的修饰职能，区别于系动词后说明主语性质的形容词。"
+    },
+    {
+      "title": "British Council · Comparative and superlative adjectives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives",
+      "scope": "FILL-0006：比较形式与比较范围；原创路线距离用于解释为何背景总数量不直接决定等级。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Possession",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/possession-john-s-car-a-friend-of-mine",
+      "scope": "FILL-0007：单数、规则复数与不规则复数名词的所属形式。"
+    },
+    {
+      "title": "Purdue OWL · How to Use Articles",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/using_articles.html",
+      "scope": "FILL-0008：冠词的特指/非特指及 a/an 与紧邻声音的关系；人物、物品和回指情境原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Before",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/before",
+      "scope": "FILL-0009：before、by 与 until 的时间关系；通知中的精确时点条件为原创教学设定。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Prepositions",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/prepositions_2",
+      "scope": "FILL-0009：介词表达空间、时间和逻辑关系，不能只靠固定词组判断。"
+    },
+    {
+      "title": "Cambridge Dictionary · Succeed",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/succeed",
+      "scope": "FILL-0009：succeed in doing 的常用结构以及 succeed at 表活动成功的用法；具体标签情境另行原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Personal pronouns",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/pronouns-personal-i-me-you-him-it-they-etc.",
+      "scope": "FILL-0010：人称代词的对象、主格和宾格；原创语境区分名词距离与真正所指。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Reflexive pronouns",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/reflexive-pronouns-myself-themselves",
+      "scope": "FILL-0010：主宾同指与反身强调的区别；自学装订情境原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · It",
+      "url": "https://dictionary.cambridge.org/it/grammatica/grammatica-britannico/it-as-empty-subject",
+      "scope": "FILL-0010：形式主语和 find + it + 评价 + to do 等形式宾语结构；原文语法正文为英语。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Defining and non-defining relative clauses",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/relative-clauses-defining-and-",
+      "scope": "FILL-0011：关系从句类型、主宾职能与省略边界；不把 that 的不同用法混成一个规则。"
+    },
+    {
+      "title": "BBC Learning English · Whether and if",
+      "url": "https://downloads.bbc.co.uk/learningenglish/features/qanda/bbc_qanda_whether_if.pdf",
+      "scope": "FILL-0011：whether 与 if 的区别，特别是不定式前是否表达用 whether；原创维修选择情境。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Conjunctions",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+      "scope": "GRAM-0003：并列层级、配对连接、连接副词与从属连词的区别；情境与步骤原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Conditionals: other expressions (unless, should, as long as)",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other-",
+      "scope": "GRAM-0003、0015：or 的否则意义、should 与 were to 的假设语气；不把未来假设当已知反事实。"
+    },
+    {
+      "title": "British Council · Future forms: 'will', 'be going to' and present continuous",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous?page=1",
+      "scope": "GRAM-0009：临时决定、既有意图与已安排事件的常见表达，保留语境中的重叠可能。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Future continuous (I will be working)",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/future-continuous",
+      "scope": "GRAM-0009：will be doing 的完整形式与未来时间点的进行视角。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · As, when or while?",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/when-or-while",
+      "scope": "GRAM-0010、0403：同时关系不强制统一进行体；when/while 后的缩减结构与省略边界。"
+    },
+    {
+      "title": "British Council · Perfect aspect",
+      "url": "https://learnenglish.britishcouncil.org/comment/170398",
+      "scope": "GRAM-0010、0012、0014：完成视角相对现在、过去或将来的参照点；should have 的回看用法。"
+    },
+    {
+      "title": "British Council · Passives",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives?page=1",
+      "scope": "GRAM-0012：受事焦点，完成被动与进行被动的完整助动词链。"
+    },
+    {
+      "title": "British Council · Modals with 'have', LearnEnglish Team usage discussion",
+      "url": "https://learnenglish.britishcouncil.org/comment/177880",
+      "scope": "GRAM-0012、0014：情态后完成形式；团队解释 should have arrived 可以表示未核实的期待，不必表示责备。"
+    },
+    {
+      "title": "British Council · Modals: deductions about the past, LearnEnglish Team usage discussion",
+      "url": "https://learnenglish.britishcouncil.org/comment/189888",
+      "scope": "GRAM-0014：过去推断；团队说明 must not/mustn’t 的推断读法有方言差异，不据基础教学惯例作绝对禁令。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Should",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/should",
+      "scope": "GRAM-0014、0015：期待、建议、过去遗憾与条件用法须按意义区分。"
+    },
+    {
+      "title": "British Council · Conditionals: third and mixed",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "scope": "GRAM-0015：过去条件与过去/现在结果分别定位；不把所有 had done 条件强制配为过去结果。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Conditionals and wishes",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/conditionals-and-wishes",
+      "scope": "GRAM-0015：条件包含想象、不确定、可能与不可能情况，不能都说成与已知事实相反。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Whether",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/whether",
+      "scope": "GRAM-0204：间接是否问题、whether to、or not 的位置及让步条件意义。"
+    },
+    {
+      "title": "Oxford Advanced Learner’s Dictionary · Whether",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/whether",
+      "scope": "GRAM-0204：if/whether 在转述是否问题中的共同用法；whether 的较正式结构选择。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Although or though?",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/although-or-though",
+      "scope": "GRAM-0206、0403：让步、句末 though 与缩减从句；不同结构不凭中文近义互换。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · As, because or since?",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/as-because-or-",
+      "scope": "GRAM-0206：原因焦点与背景原因，保留 because/as/since 的实际用法重叠。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Because, because of and cos, cos of",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/because-because-of-",
+      "scope": "GRAM-0206：because 从句与 because of 名词短语的改写边界。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Comparative and superlative adjectives",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/comparative-and-",
+      "scope": "GRAM-0303：比较端与范围内极值的区别；容量、长度和面积数值以及推导均为原创。"
+    },
+    {
+      "title": "Cambridge Learner’s Dictionary · As",
+      "url": "https://dictionary.cambridge.org/dictionary/learner-english/as",
+      "scope": "GRAM-0303：as...as 与倍数修饰；总体比和增加量按原创数据分别计算。"
+    },
+    {
+      "title": "British Council · Inversion after negative adverbials",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+      "scope": "GRAM-0401：否定/限制状语前置、助动词位置、only 从句边界；no sooner 等并非所有语境只能过去完成。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Cleft sentences (It was in June we got married.)",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/cleft-sentences-it-was-in-",
+      "scope": "GRAM-0402：焦点与已知内容的分工；还原时需恢复焦点的句中位置。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · It",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/it%7C",
+      "scope": "GRAM-0402：形式主语 it 与 cleft 中 it 的区别；原创反例说明单纯删词不是充分判据。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Ellipsis",
+      "url": "https://dictionary.cambridge.org/de/grammatik/british-grammar/ellipsis",
+      "scope": "GRAM-0403：省略依赖具体结构、语境与可恢复内容，不泛化为任意删去重复成分。"
+    },
+    {
+      "title": "British Council · Participle clauses, including LearnEnglish Team usage discussion",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "scope": "GRAM-0403：主动与被动背景、with 结构；团队答复确认分词结构可带显式独立主体，不能一律判成悬垂。"
+    },
+    {
+      "title": "Geoffrey K. Pullum · Non-Finite Clauses",
+      "url": "https://pullum.ppls.ed.ac.uk/grammar/nonfiniteclauses.html",
+      "scope": "GRAM-0403：非限定附加语的主体解释与悬垂边界；具体教学场景原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Word formation",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-formation_2",
+      "scope": "GRAM-0501：派生、前后缀与不改拼写的词类转换；仅服务完整句子分析。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Prefixes",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/prefixes",
+      "scope": "GRAM-0501：前缀可以表否定、相反、重复等意义；词形须核对词汇习惯，不能仅由首字母拼装。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Such as",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/such-as",
+      "scope": "CLOZE-0003：such as 引入前述事物的例子；两侧空格的位置判断与多解示例均为原创教学分析。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · While and whilst",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/while-and-whilst",
+      "scope": "CLOZE-0006：while 可表示同时发生或对照；原创短文根据人物、时间和比较方面判断具体作用。"
+    },
+    {
+      "title": "Cambridge Dictionary · Take over",
+      "url": "https://dictionary.cambridge.org/dictionary/english/take-over",
+      "scope": "CLOZE-0009：take over 可表示开始承担原由他人负责的工作或责任；签到台短文原创。"
+    },
+    {
+      "title": "Oxford Advanced Learner’s Dictionary · Turn down",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/turn-down",
+      "scope": "CLOZE-0009：turn down 可表示拒绝提议或邀请，也可表示调低设备音量等；邀请与复习对照原创。"
+    },
+    {
+      "title": "Cambridge Dictionary · Cover",
+      "url": "https://dictionary.cambridge.org/dictionary/english/cover",
+      "scope": "CLOZE-0009：cover 的费用及包含相关用法；房间和麦克风收费情境原创。"
+    },
+    {
+      "title": "Cambridge Advanced Learner’s Dictionary · Address (publisher sample)",
+      "url": "https://assets.cambridge.org/97805215/31054/sample/9780521531054ws.pdf",
+      "scope": "CLOZE-0009：address 作动词表示关注或处理问题，并非无条件保证解决；噪声处理过程与结果分析原创。"
+    },
+    {
+      "title": "Cambridge Dictionary · Otherwise",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/otherwise",
+      "scope": "FILL-0012：otherwise 可以在命令或建议后表达不照做的后果，该词条也示范逗号连接；不能从 however 的标点规则推出 otherwise 必须用分号或句号。服装标签示例原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Conjunctions",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conjunctions",
+      "scope": "FILL-0012：并列、从属连接与 linking adjuncts 的结构区别。连接词比较和服装/展架语境均原创，不把本例候选词限制推广为所有可用表达。"
+    },
+    {
+      "title": "Purdue OWL · Extended Rules for Commas",
+      "url": "https://owl.purdue.edu/owl/general_writing/punctuation/commas/extended_rules_for_commas.html",
+      "scope": "FILL-0012：独立分句使用并列连词与逗号的连接方式、避免逗号硬接；不声称 but/yet 不能出现在句首。"
+    },
+    {
+      "title": "Purdue OWL · Making Subjects and Verbs Agree",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+      "scope": "FILL-0013、FILL-0014：主语和谓语之间的介词短语、with/together with 等不接管主语的数。只引用这些相应规则，不推广该页集合名词的概括。"
+    },
+    {
+      "title": "George Mason University Writing Center · Subject-Verb Agreement",
+      "url": "https://writingcenter.gmu.edu/writing-resources/grammar-style/subject-verb-agreement",
+      "scope": "FILL-0013、FILL-0014：动名词短语整体作主语时的单数配合；checking/reading 等完整示范句与学习记录原创。"
+    },
+    {
+      "title": "Harvard College Writing Center · Thesis",
+      "url": "https://writingcenter.fas.harvard.edu/thesis",
+      "scope": "READ-0007：中心内容的范围应能由证据支撑这一基础原则；不是该站对阅读标题题的考试规则。标题比较方法、全文与所有选项为本课程原创演示。"
+    },
+    {
+      "title": "Australian Bureau of Statistics · Correlation and causation",
+      "url": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/correlation-and-causation",
+      "scope": "READ-0016：相关不自动证明因果、其他因素可解释关联。打印与读书活动均为原创情境；不借用该站数据，不计算相关系数或声称进行真实实验。"
+    },
+    {
+      "title": "British Council · Contrasting ideas: 'although', 'despite' and others",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others",
+      "scope": "READ-0018：让步承认预期落差，although 从句可以前置或后置。对比、反例、观点归属的完整短文和推理原创，不预定作者态度位于后半句。"
+    },
+    {
+      "title": "Open University OpenLearn · Facts and opinions",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=80830&section=5.2",
+      "scope": "READ-0019：事实与评价可混合，观点需结合内容辨认。会议、告示、引述分层与作者建议均为原创示范；不沿用来源的练习、时间安排或产品例子。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Objects",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/objects",
+      "scope": "WRITE-0013：动词与宾语、双宾语及系动词后补充说明的区别；所有场景与例句原创。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Complements",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/complements",
+      "scope": "WRITE-0013：表语、宾语补足语，以及 put 等动词不能省略必要成分的边界。"
+    },
+    {
+      "title": "British Council · '-ing' forms",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/ing-forms",
+      "scope": "WRITE-0013：-ing 形式作活动主语，与 be + -ing 构成谓语的不同职能。"
+    },
+    {
+      "title": "British Council · Participle clauses",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "scope": "WRITE-0012、WRITE-0018：普通分词状语与主句主体的对应、主动被动、完成分词及时间依赖语境；不以该页支持固定句式数量或评分承诺。"
+    },
+    {
+      "title": "Purdue OWL · Parallel Structure",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html",
+      "scope": "WRITE-0012、WRITE-0039：并列项目按相应语法工作组织，原形动作列举及不定式 to 的可共享用法；本课未照搬网页示例。"
+    },
+    {
+      "title": "Purdue OWL · Commas vs. Semicolons in Compound Sentences",
+      "url": "https://owl.purdue.edu/owl/general_writing/punctuation/commas/commas_vs_semicolons.html",
+      "scope": "WRITE-0013、WRITE-0039：完整独立分句的常规连接方式，以及 however 与并列连词在标点上的区别。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Not only … but also",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/not-only-but-also",
+      "scope": "WRITE-0039：句中关联结构与否定强调置于分句开头时的助动词倒装；没有助动词时使用 do/does/did。"
+    },
+    {
+      "title": "British Council · Inversion after negative adverbials",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+      "scope": "WRITE-0039：倒装规则针对前置否定副词状语，解释强调用途及助动词与主语的位置；不把词面上的句首 not only 当作充分条件。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · By",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/by",
+      "scope": "WRITE-0012：by 表示不晚于期限；严格的周四之前采用 before Thursday，保持原创任务的时间范围。"
+    },
+    {
+      "title": "Cambridge English · C1 Advanced Reading and Use of English Part 5: Multiple choice",
+      "url": "https://www.cambridgeenglish.org/Images/583522-c1-advanced-self-access-learning-reading-and-use-of-english-part-5-multiple-choice.pdf",
+      "scope": "READ-0011、READ-0022：核对整个选项是否符合原文、说明正误依据，区分概览与细读。只参考这些阅读原则，不移用该考试的时间、题数或考试结论；六篇示范及选项均原创。"
+    },
+    {
+      "title": "University of North Carolina Learning Center · Reading Comprehension Tips",
+      "url": "https://learningcenter.unc.edu/tips-and-tools/reading-comprehension-tips/",
+      "scope": "READ-0022：按阅读目的选择重点、监控理解，并回到文本核对不清楚的内容。个人记录与节奏示范为课程原创，不借该站设定统一速度、题量、分数或成绩保证。"
+    },
+    {
+      "title": "Open University OpenLearn · Scanning for specific information",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=19202&section=3.3",
+      "scope": "READ-0022：了解组织方式与寻找目标后，查找具体信息的用途；不能从这一用途推导“找到关键词就不需读条件”。通知和通行规则是原创情境。"
+    },
+    {
+      "title": "British Council TeachingEnglish · Reading for information: Motivating learners to read efficiently",
+      "url": "https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/reading-information-motivating-learners-read",
+      "scope": "READ-0023：Dave Willis 在该教学文章中提出按目的阅读、随阅读调整预测并用原文检查期待。多种备选、车站故事、材料箱衔接和具体更新步骤均为原创，不声称该文证明固定预测命中率或提分幅度。"
+    },
+    {
+      "title": "British Council LearnEnglish · An email cover letter",
+      "url": "https://learnenglish.britishcouncil.org/skills/writing/a2-writing/email-cover-letter",
+      "scope": "WRITE-0009：申请邮件点明事项、说明相关经验与技能、礼貌结束的基本用途；不把求职示例中的简历附件或招聘要求强加给校园任务。示例场景、经历和正文均原创。"
+    },
+    {
+      "title": "Cambridge Dictionary · apply",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/apply?topic=applying-for-a-job",
+      "scope": "WRITE-0009：apply for + 申请事项与 apply + to-infinitive 的用法；不支持固定条件数量或录用承诺。"
+    },
+    {
+      "title": "British Council LearnEnglish · A thank-you message",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/writing/b1/thank-you-message",
+      "scope": "WRITE-0010：感谢信息说明具体帮助与积极影响、按关系选择语气；未来计划只在本课虚构任务明确提供时写入，不把原页的反事实句列为必用句型。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Please and thank you",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/thank-thanks",
+      "scope": "WRITE-0009、WRITE-0010、WRITE-0037：thank you/thanks for + 名词或 -ing；thanks 较随意；please 可用于礼貌祈使请求。参考只支持语言用法，不支持评分、真实经历或物品要求的变更。"
+    },
+    {
+      "title": "Oxford Advanced Learner's Dictionary · apologize",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/apologize",
+      "scope": "WRITE-0035：apologise/apologize 的拼写、动词性质及 for + 道歉事项/-ing 搭配；道歉与补救情节均为原创虚构，不把请求原谅视为普遍硬性要求。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Help somebody (to) do",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/help-somebody-to-do",
+      "scope": "WRITE-0010：help somebody 后的不定式可以带 to，也可以不带 to；本课 helping me organise 与 helping me to organise 均可用。"
+    },
+    {
+      "title": "Cambridge English Grammar Today · Before",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/before",
+      "scope": "WRITE-0035、WRITE-0037：Before, by, till, until 小节支持 before 表早于、by 表最迟的期限区别；所有本课截止时间均在虚构任务和译文中明确为“最迟”。"
+    },
+    {
+      "title": "British Council LearnEnglish · Requests, offers and invitations",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations",
+      "scope": "WRITE-0009、WRITE-0035：can/will/could/would 等请求、提议形式与语气选择；委婉形式不意味着较直接的正确句子在语法上错误。"
+    },
+    {
+      "title": "British Council LearnEnglish · Talking about the future",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future",
+      "scope": "WRITE-0035、WRITE-0037：will 可表达承诺，一般现在时可描述已安排的未来日程；不按活动文体强制所有句子使用同一时态。"
+    }
+  ],
+  "kb_sha256": "ab429a6120671fd74e031de89858ac7041fbba2d807ab1187cf3a8172ab0e341",
+  "course_sha256": "164d2ae9cb8b77bac8ac8d4c263864714aa82fa29527d369cdb62f3f4eccd618",
+  "teaching_sha256": "0c1e9b0a31f20c5a02286c4635e97f9eebe2368798e9496be30373b9b836e0a5"
+}

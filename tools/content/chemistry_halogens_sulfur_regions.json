@@ -1,0 +1,2913 @@
+{
+  "author_head": "6429024e6be35ca77a4a5c1107ace2a6fdee0018",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback. Core/partial labels are region-specific. ELEM14 covers only the oxidation step of FLOW11, so its whole-question contact remains partial. ELEM15 double-Cl counting and ELEM16 wash evidence are scoped separately by displayed region. No frozen source corrections.",
+  "lessons": {
+    "CHEM-ELEM-0013": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0013-APPLY-2",
+            "CHEM-BASE-0003-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0003",
+              "scope": "partial-answer",
+              "detail": "只在concepts给导电不直接确定电离程度的局部前提；没给强酸/醋酸不同浓度与迁移能力的完整比较。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "H⁺导致酸碱指示剂显酸性色",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能直接认定不显酸性",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "溶液导电不能把这一混合物分类成一种电解质，也不直接确定电离程度",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0003-APPLY-2",
+              "reason": "只在concepts给导电不直接确定电离程度的局部前提；没给强酸/醋酸不同浓度与迁移能力的完整比较。"
+            },
+            {
+              "excerpt": "颜色变化须排",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "颜色变化须排",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "颜色变化须排",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "颜色变化须排",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "颜色变化须排",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "2HClO→2H⁺+2Cl⁻+O₂",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            },
+            {
+              "excerpt": "Cl₂+H₂O⇌H⁺+Cl⁻+HClO",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            },
+            {
+              "excerpt": "先红归H⁺",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能直接推出不显酸性",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "酸性色，褪色是染料被破坏",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "酸性色，褪色是染料被破坏",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "酸性色，褪色是染料被破坏",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "酸性色，褪色是染料被破坏",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "酸性色，褪色是染料被破坏",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "光分解生成HCl/O₂",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "两步证据不同",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "显色/漂白机理和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "显色/漂白机理和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "显色/漂白机理和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "显色/漂白机理和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "显色/漂白机理和干扰",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "Cl₂/水的可逆反应",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0013-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "不等于H⁺消失",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "水中HCl主要作H⁺/Cl⁻",
+              "locator": "/examples/1/steps/0",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0013-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "先红：支持体系酸性",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能由漂白下降直接判不显酸性",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "两种作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "两种作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "两种作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "两种作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "两种作用",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "2HClO → 2H⁺+2Cl⁻+O₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            },
+            {
+              "excerpt": "Cl₂+H₂O ⇌ H⁺+Cl⁻+HClO",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            },
+            {
+              "excerpt": "后褪色支持氧化漂白物种破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不能由漂白下降直接断言不显酸性",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "第一箭头H⁺、第二氧化破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "第一箭头H⁺、第二氧化破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "第一箭头H⁺、第二氧化破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "第一箭头H⁺、第二氧化破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "第一箭头H⁺、第二氧化破坏染料",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区仅给同一观察需分路径/排干扰的局部证据方法；氯水指示剂不能替代候选银盐/钡盐/淀粉或SO₂微观机制的完整判定。"
+            },
+            {
+              "excerpt": "2HClO→2H⁺+2Cl⁻+O₂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区给HClO光分解生成氯离子/HCl的局部产物路径；没有ClO⁻中Cl+1价态、逐mol2e或候选完整电子量。"
+            },
+            {
+              "excerpt": "Cl₂+H₂O⇌H⁺+Cl⁻+HClO",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅氯水Cl₂到Cl⁻/HClO的分路产物前提；这里水中可逆模型不是冷稀碱主式，没有Cl形式价态/逐mol单侧电子数或候选数值。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0014": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。；本区实际给同投料Cl₂0.050→Br₂0.050及Br⁻消耗0.10的1:1:2量关系，已给候选氧化第一步核心；本区没有完整净式，也没有吸收还原的后续完整计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Br₂0.050mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "不是淀粉直接检验Br⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "每Cl₂对应一Br₂、二Br⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "reason": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "Cl₂+2e⁻→2Cl⁻",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "不是完整唯一I₂浓度测定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是完整唯一I₂浓度测定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是完整唯一I₂浓度测定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是完整唯一I₂浓度测定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是完整唯一I₂浓度测定",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "Br⁻消耗与单侧e报告0.10mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "生成碘物种",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Br₂0.050mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "reason": "本区实际给同投料Cl₂0.050→Br₂0.050及Br⁻消耗0.10的1:1:2量关系，已给候选氧化第一步核心；本区没有完整净式，也没有吸收还原的后续完整计算。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "只报一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "干扰另核",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "干扰另核",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "干扰另核",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "干扰另核",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "干扰另核",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Br⁻消耗报告0.10mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2Br⁻→2Cl⁻+Br₂",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "reason": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "两个Cl0各降−1共得2e",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "生成可显色碘物种",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "原阴离子",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "原阴离子",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "原阴离子",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "原阴离子",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "原阴离子",
+              "locator": "/examples/1/transfer",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-FLOW-0011-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "knowledge_id": "CHEM-FLOW-0011",
+              "scope": "partial-answer",
+              "detail": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0016",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Br₂0.050mol；Br⁻消耗报告0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "支持生成可显色碘物种",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2Br⁻→2Cl⁻+Br₂",
+              "locator": "svg:text",
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "reason": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "单侧电子报告0.10mol，得失不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "Br⁻消耗与单侧电子报告0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "淀粉不直接检验Br⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "真实1:1:2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-FLOW-0011-APPLY-1",
+              "reason": "本区完整Cl₂/Br⁻主式和1:1:2系数给候选第一步氧化的关键依据；没有吸收还原路线、损失/回收或完整全程元素量结论。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "得失不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "仅给按实际变价原子/配平mol取单侧电子的局部方法；此处Cl0全部降−1，候选Fe/Mn/Cu/N/O/S或Cl+1降−1、冷碱歧化须重建半式/分路，不给其全部结果。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            },
+            {
+              "excerpt": "不是唯一I₂浓度测量",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只给原物种/反应后显色物种和干扰要区分的局部证据方法；本区碘/淀粉不提供候选氯水酸漂白、银盐/钡盐或SO₂特定机制的完整结论。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0015": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "core-answer",
+              "detail": "本区实际给Cl₂冷稀碱完整式及每mol单侧1e，已给候选关键计数路线；未给候选投料的完整数值结果。；本区实际给Cl₂冷稀碱每mol单侧1e的关键计数依据；图/备用文还有两个Cl相反分路，未给候选投料结果或完整冷碱式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "core-answer",
+              "detail": "仅concepts实际提示HClO光分解不推出酸性消失，给候选关键逻辑前提；未给原样最终pH或其它区现象全判断。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "本区实际给HClO为漂白活性物种的局部前提；没有石蕊先红的酸性依据或原题两步现象的完整归因。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "单侧电子0.10×2=0.20mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "10×0.40=4.0g",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "每Cl₂单侧转1mol电子",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "本区实际给Cl₂冷稀碱完整式及每mol单侧1e，已给候选关键计数路线；未给候选投料的完整数值结果。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每Cl由+1降−1得2e",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "不推酸性必消失",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-2",
+              "reason": "仅concepts实际提示HClO光分解不推出酸性消失，给候选关键逻辑前提；未给原样最终pH或其它区现象全判断。"
+            },
+            {
+              "excerpt": "形成HClO供漂白",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给HClO为漂白活性物种的局部前提；没有石蕊先红的酸性依据或原题两步现象的完整归因。"
+            },
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "4.0g有效成分",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "歧化单侧1e不同",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "本区实际给Cl₂冷稀碱每mol单侧1e的关键计数依据；图/备用文还有两个Cl相反分路，未给候选投料结果或完整冷碱式。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "每ClO⁻全还原得2e",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "本区只给冷稀碱歧化部分Cl降价/不同于ClO⁻全还原的关键分路提示，没有候选投料的完整数值或整式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "单侧电子0.20mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "只有一半Cl降价",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "本区只给冷稀碱歧化部分Cl降价/不同于ClO⁻全还原的关键分路提示，没有候选投料的完整数值或整式。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "取接受这一侧",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "4.0g有效成分",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0015-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "core-answer",
+              "detail": "本区实际给Cl₂冷稀碱每mol单侧1e的关键计数依据；图/备用文还有两个Cl相反分路，未给候选投料结果或完整冷碱式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "本区实际给HClO为漂白活性物种的局部前提；没有石蕊先红的酸性依据或原题两步现象的完整归因。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "n(e)=0.10×2=0.20mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "用4.0g有效成分",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl⁻：Cl0→−1，得1e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "本区实际给Cl₂冷稀碱每mol单侧1e的关键计数依据；图/备用文还有两个Cl相反分路，未给候选投料结果或完整冷碱式。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "电子取一侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "沉淀模型 / 漂白物种",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给HClO为漂白活性物种的局部前提；没有石蕊先红的酸性依据或原题两步现象的完整归因。"
+            },
+            {
+              "excerpt": "n(e)=0.10×2=0.20mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "从4.0g有效成分出发",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "一个Cl0到Cl⁻得1e",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "本区实际给Cl₂冷稀碱每mol单侧1e的关键计数依据；图/备用文还有两个Cl相反分路，未给候选投料结果或完整冷碱式。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "只给实际变价mol乘价差/单侧核查的局部方法；此处Cl+1→−1，候选Cl0全还原、Fe/Mn/Cu/N/O/S变价须重建半式，不给其全部计算。"
+            },
+            {
+              "excerpt": "后者为漂白物种",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区实际给HClO为漂白活性物种的局部前提；没有石蕊先红的酸性依据或原题两步现象的完整归因。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0016": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0016-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-1",
+            "CHEM-EXPT-0015-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ORGC-0013-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "core-answer",
+              "detail": "concepts给末次洗液独立取样与本次未检出而非绝对零的关键方案/边界；其他区只有银盐排干扰/分样/空白的局部方法，未给候选洗涤取样全方案。；只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "core-answer",
+              "detail": "concepts实际给有溶解度时反复大量洗涤导致损失/重量降低的关键方向；其他区只有理论/实测损失边界，未给洗液温度用量因果全解释。；本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "knowledge_id": "CHEM-ORGC-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "报告1.4g",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0016-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "取末次洗液独立检验",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "concepts给末次洗液独立取样与本次未检出而非绝对零的关键方案/边界；其他区只有银盐排干扰/分样/空白的局部方法，未给候选洗涤取样全方案。"
+            },
+            {
+              "excerpt": "使回收/重量结果降低",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "reason": "concepts实际给有溶解度时反复大量洗涤导致损失/重量降低的关键方向；其他区只有理论/实测损失边界，未给洗液温度用量因果全解释。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "直接加Ag⁺出现沉淀不唯一",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "先去CO₃²⁻干扰",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "报告1.4g",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0016-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "方法阴性不表示Cl⁻绝对零",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "excerpt": "洗涤损失",
+              "locator": "/pitfalls/2",
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "reason": "本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "排干扰而非HCl引Cl",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-EXPT-0015-APPLY-1",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ORGC-0013-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "knowledge_id": "CHEM-ORGC-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "CO₃²⁻也能沉淀",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "独立取样",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "残碱/其他沉淀干扰和试剂引入",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/examples/0/checks/0",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0016-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "报告1.4g",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0016-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "溶失会影响实测",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "reason": "本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0016-APPLY-1",
+            "CHEM-ELEM-0016-APPLY-2",
+            "CHEM-EXPT-0015-APPLY-1",
+            "CHEM-EXPT-0015-APPLY-2",
+            "CHEM-BASE-0017-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-ORGC-0013-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-2",
+            "CHEM-ELEM-0013-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2",
+            "CHEM-BASE-0014-APPLY-1",
+            "CHEM-BASE-0014-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "knowledge_id": "CHEM-EXPT-0015",
+              "scope": "partial-answer",
+              "detail": "本图只给实测净重/干燥/光变另核的称量边界；没有显示洗涤或溶失途径，也未给候选大量热水洗涤造成偏低的完整原因。；本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "knowledge_id": "CHEM-ORGC-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0013",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0014",
+              "scope": "partial-answer",
+              "detail": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "直接加Ag⁺不足以唯一判断Cl⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "理论报告1.4g",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0016-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "颜色/空白/酸中行为需合看",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "excerpt": "实测净/干燥/光变另核",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "reason": "本图只给实测净重/干燥/光变另核的称量边界；没有显示洗涤或溶失途径，也未给候选大量热水洗涤造成偏低的完整原因。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "沉淀一现象不唯一",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "直接Ag⁺沉淀不足以唯一判断Cl⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0016-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "理论报告1.4g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0016-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "应分样先去碳酸根",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0015-APPLY-1",
+              "reason": "只给独立分样/排干扰/方法阴性限制的局部依据；本区未写末次洗液取样对象及完整洗净检验方案。"
+            },
+            {
+              "excerpt": "溶失需另核",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0015-APPLY-2",
+              "reason": "本区仅给实测/理论不同与损失需要核查的局部边界；未给大量温热洗液造成溶解损失并使重量偏低的完整因果。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ORGC-0013-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0013-APPLY-1",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "不把色/阴性单独作唯一证据",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "本区分样/排干扰/不由一现象唯一回推的局部方法；不是候选钡盐、反离子、残碱银氧化物或淀粉/氯水/SO₂机制全部答案。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-1",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            },
+            {
+              "excerpt": "CO₃²⁻+2H⁺→CO₂+H₂O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0014-APPLY-2",
+              "reason": "concepts/examples/图给碳酸根受酸或主要离子保留的局部前提，不给难溶CaCO₃不拆、HCO₃⁻独立微粒与完整候选离子式。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-ELEM-0017": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-ELEM-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0018",
+              "scope": "partial-answer",
+              "detail": "只在concepts给SO₂含S+4可按实际反应升价/降价、角色受条件影响的局部前提；没有品红特定可逆漂白或Mn被还原及完整两机制比较。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "单侧转e0.40mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "单质硫在本反应作氧化剂",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "电子不把供受0.40各加为总转移",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "SO₂中S+4",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0018-APPLY-2",
+              "reason": "只在concepts给SO₂含S+4可按实际反应升价/降价、角色受条件影响的局部前提；没有品红特定可逆漂白或Mn被还原及完整两机制比较。"
+            },
+            {
+              "excerpt": "单侧e0.40mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "本反应为氧化剂",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "只取一侧电子",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "S原子当量0.30mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "单侧互核",
+              "locator": "/examples/0/steps/0",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-ELEM-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [],
+          "author_reason_locators": [
+            {
+              "excerpt": "氧化剂",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0013-APPLY-1",
+            "CHEM-BASE-0013-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0014-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0013",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0014",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "S原子当量0.30mol；单侧e0.40mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "单质硫为氧化剂",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e，取单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "S原子当量0.30mol、单侧e0.40mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "单质硫作氧化剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "本区实际给本课原题核心依据/结论，先讲解后不计陌生题独立能力。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0013-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0014-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            },
+            {
+              "excerpt": "失4e=得4e取单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "仅实际变价原子mol乘价差、分路与单侧核查的局部方法；本区硫归中/降价不是候选Cl/Fe/Mn/Cu/N/O的完整半式或计量，须按其物种/介质重建。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

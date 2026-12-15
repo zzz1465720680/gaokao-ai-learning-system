@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="强电解质、弱电解质与非电解质微观粒子形态及导电能力对比示意图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .col-card { fill: #ffffff; stroke: #c6dcd3; stroke-width: 1.3; }
+      .tag-strong { fill: #edf5f1; stroke: #245f52; stroke-width: 1.3; }
+      .tag-weak { fill: #fdf6e6; stroke: #c48b2e; stroke-width: 1.3; }
+      .tag-none { fill: #f3f7f5; stroke: #8aa39a; stroke-width: 1.3; }
+      .tag-txt-strong { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .tag-txt-weak { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; dominant-baseline: central; }
+      .tag-txt-none { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #52605b; text-anchor: middle; dominant-baseline: central; }
+      .wire { fill: none; stroke: #52605b; stroke-width: 1.6; }
+      .electrode { fill: #63716a; }
+      .beaker { fill: none; stroke: #52605b; stroke-width: 1.7; }
+      .liq-strong { fill: #edf5f1; }
+      .liq-weak { fill: #fdf8ee; }
+      .liq-none { fill: #f5f7f6; }
+      .bulb-on { fill: #f8d470; stroke: #c48b2e; stroke-width: 1.6; }
+      .bulb-dim { fill: #faecc3; stroke: #c48b2e; stroke-width: 1.3; }
+      .bulb-off { fill: #eceee9; stroke: #8aa39a; stroke-width: 1.3; }
+      .ray { stroke: #c48b2e; stroke-width: 1.6; }
+      .ion-pos { fill: #fdf1ef; stroke: #b84a39; stroke-width: 1.3; }
+      .ion-neg { fill: #edf5f1; stroke: #245f52; stroke-width: 1.3; }
+      .mol-neutral { fill: #f3f4f1; stroke: #63716a; stroke-width: 1.3; }
+      .ion-txt-pos { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .ion-txt-neg { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .mol-txt { font-family: "Cambria Math", Georgia, "Times New Roman", serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .lbl-sub { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; }
+      .lbl-em { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; }
+      .lbl-warn { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; text-anchor: middle; }
+      .note-box-l { fill: #fdf6e6; stroke: #e3c994; stroke-width: 1.2; }
+      .note-box-r { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1.2; }
+      .note-title { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; }
+      .note-title-w { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #8f5d14; }
+      .note-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; fill: #3f4d49; text-anchor: middle; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="520" rx="10"/>
+
+  <!-- 顶部标题 -->
+  <rect class="hdr-pill" x="24" y="14" width="712" height="34" rx="17"/>
+  <text class="hdr-txt" x="380" y="31">强弱电解质与非电解质微观对比（0.1 mol·L⁻¹ 水溶液）</text>
+
+  <!-- 左栏：强电解质 -->
+  <rect class="col-card" x="24" y="60" width="224" height="304" rx="8"/>
+  <rect class="tag-strong" x="34" y="70" width="204" height="28" rx="14"/>
+  <text class="tag-txt-strong" x="136" y="84">强电解质（HCl 溶液）</text>
+
+  <text class="lbl-warn" x="136" y="114">灯泡很亮</text>
+  <polyline class="wire" points="74,162 74,134 124,134"/>
+  <polyline class="wire" points="148,134 198,134 198,162"/>
+  <circle class="bulb-on" cx="136" cy="134" r="11"/>
+  <line class="ray" x1="118" y1="122" x2="122" y2="125"/>
+  <line class="ray" x1="154" y1="122" x2="150" y2="125"/>
+  <line class="ray" x1="116" y1="141" x2="121" y2="138"/>
+  <line class="ray" x1="156" y1="141" x2="151" y2="138"/>
+
+  <rect class="liq-strong" x="58" y="162" width="156" height="106" rx="4"/>
+  <rect class="electrode" x="70" y="152" width="7" height="68" rx="2"/>
+  <rect class="electrode" x="195" y="152" width="7" height="68" rx="2"/>
+  <path class="beaker" d="M 56 148 L 58 268 Q 58 272 62 272 L 210 272 Q 214 272 214 268 L 216 148"/>
+
+  <circle class="ion-pos" cx="102" cy="182" r="13"/>
+  <text class="ion-txt-pos" x="102" y="182">H⁺</text>
+  <circle class="ion-neg" cx="156" cy="182" r="14"/>
+  <text class="ion-txt-neg" x="156" y="182">Cl⁻</text>
+  <circle class="ion-pos" cx="132" cy="215" r="13"/>
+  <text class="ion-txt-pos" x="132" y="215">H⁺</text>
+  <circle class="ion-neg" cx="102" cy="246" r="14"/>
+  <text class="ion-txt-neg" x="102" y="246">Cl⁻</text>
+  <circle class="ion-pos" cx="164" cy="246" r="13"/>
+  <text class="ion-txt-pos" x="164" y="246">H⁺</text>
+
+  <text class="lbl-em" x="136" y="298">完全电离（α ≈ 1）</text>
+  <text class="lbl-sub" x="136" y="324">无未电离中性分子</text>
+  <text class="lbl-sub" x="136" y="348">难溶盐 BaSO₄ 亦全电离</text>
+
+  <!-- 中栏：弱电解质 -->
+  <rect class="col-card" x="268" y="60" width="224" height="304" rx="8"/>
+  <rect class="tag-weak" x="278" y="70" width="204" height="28" rx="14"/>
+  <text class="tag-txt-weak" x="380" y="84">弱电解质（CH₃COOH）</text>
+
+  <text class="lbl-sub" x="380" y="114">灯泡较暗</text>
+  <polyline class="wire" points="318,162 318,134 368,134"/>
+  <polyline class="wire" points="392,134 442,134 442,162"/>
+  <circle class="bulb-dim" cx="380" cy="134" r="11"/>
+
+  <rect class="liq-weak" x="302" y="162" width="156" height="106" rx="4"/>
+  <rect class="electrode" x="314" y="152" width="7" height="68" rx="2"/>
+  <rect class="electrode" x="439" y="152" width="7" height="68" rx="2"/>
+  <path class="beaker" d="M 300 148 L 302 268 Q 302 272 306 272 L 454 272 Q 458 272 458 268 L 460 148"/>
+
+  <rect class="mol-neutral" x="324" y="170" width="84" height="24" rx="12"/>
+  <text class="mol-txt" x="366" y="182">CH₃COOH</text>
+  <rect class="mol-neutral" x="348" y="202" width="84" height="24" rx="12"/>
+  <text class="mol-txt" x="390" y="214">CH₃COOH</text>
+  <rect class="mol-neutral" x="324" y="234" width="84" height="24" rx="12"/>
+  <text class="mol-txt" x="366" y="246">CH₃COOH</text>
+
+  <circle class="ion-pos" cx="426" cy="182" r="12"/>
+  <text class="ion-txt-pos" x="426" y="182">H⁺</text>
+  <rect class="ion-neg" x="414" y="234" width="40" height="24" rx="12"/>
+  <text class="ion-txt-neg" x="434" y="246">Ac⁻</text>
+
+  <text class="lbl-warn" x="380" y="298">部分电离（存在平衡）</text>
+  <text class="lbl-sub" x="380" y="324">主要以分子形式存在</text>
+  <text class="lbl-sub" x="380" y="348">（Ac⁻ 即 CH₃COO⁻）</text>
+
+  <!-- 右栏：非电解质 -->
+  <rect class="col-card" x="512" y="60" width="224" height="304" rx="8"/>
+  <rect class="tag-none" x="522" y="70" width="204" height="28" rx="14"/>
+  <text class="tag-txt-none" x="624" y="84">非电解质（蔗糖溶液）</text>
+
+  <text class="lbl-sub" x="624" y="114">灯泡不亮</text>
+  <polyline class="wire" points="562,162 562,134 612,134"/>
+  <polyline class="wire" points="636,134 686,134 686,162"/>
+  <circle class="bulb-off" cx="624" cy="134" r="11"/>
+
+  <rect class="liq-none" x="546" y="162" width="156" height="106" rx="4"/>
+  <rect class="electrode" x="558" y="152" width="7" height="68" rx="2"/>
+  <rect class="electrode" x="683" y="152" width="7" height="68" rx="2"/>
+  <path class="beaker" d="M 544 148 L 546 268 Q 546 272 550 272 L 698 272 Q 702 272 702 268 L 704 148"/>
+
+  <rect class="mol-neutral" x="572" y="170" width="76" height="24" rx="12"/>
+  <text class="mol-txt" x="610" y="182">蔗糖分子</text>
+  <rect class="mol-neutral" x="604" y="202" width="76" height="24" rx="12"/>
+  <text class="mol-txt" x="642" y="214">蔗糖分子</text>
+  <rect class="mol-neutral" x="570" y="234" width="76" height="24" rx="12"/>
+  <text class="mol-txt" x="608" y="246">蔗糖分子</text>
+
+  <text class="lbl-sub" x="624" y="298">不电离（无自由离子）</text>
+  <text class="lbl-sub" x="624" y="324">干燥 NaCl 晶体离子</text>
+  <text class="lbl-sub" x="624" y="348">受晶格束缚也不导电</text>
+
+  <!-- 底部左右对比框 -->
+  <rect class="note-box-l" x="24" y="376" width="346" height="84" rx="8"/>
+  <text class="note-title-w" x="38" y="398">易混点 1：导电能力 ≠ 电解质强弱</text>
+  <text class="note-txt" x="38" y="422">导电强弱取决于「自由离子浓度 × 电荷数」</text>
+  <text class="note-txt" x="38" y="444">例：1.0 mol·L⁻¹ 醋酸导电可强于极稀盐酸</text>
+
+  <rect class="note-box-r" x="390" y="376" width="346" height="84" rx="8"/>
+  <text class="note-title" x="404" y="398">易混点 2：必须是“化合物自身电离”</text>
+  <text class="note-txt" x="404" y="422">CO₂、NH₃ 靠反应产物导电，自身属非电解质</text>
+  <text class="note-txt" x="404" y="444">单质（Cu）与混合物（盐酸）均不属此分类</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="24" y="472" width="712" height="34" rx="8"/>
+  <text class="foot-txt" x="380" y="489">两把尺子：强弱看<tspan class="foot-em">已溶部分电离程度</tspan>（无关溶解度），导电看<tspan class="foot-em">自由离子浓度与价态</tspan></text>
+</svg>

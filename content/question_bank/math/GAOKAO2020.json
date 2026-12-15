@@ -1,0 +1,318 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "GAOKAO2020",
+  "module_name": "GAOKAO2020",
+  "updated_at": "2026-11-23",
+  "questions": [
+    {
+      "id": "GAOKAO-MATH-ZJ-2020-06",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-zhejiang-gaokao-math",
+      "source_question": "6",
+      "source_kind": "gaokao",
+      "source": "2020年浙江省普通高考数学第6题",
+      "source_year": 2020,
+      "region": "浙江",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "已知空间中不过同一点的三条直线 $m, n, l$，则“$m, n, l$ 在同一平面”是“$m, n, l$ 两两相交”的（　）",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充分必要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": "B",
+      "knowledge_id": "MATH-GEO-0001",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "利用点线面的基本事实判断互推关系：同一平面内的三条直线可以平行而不两两相交；若不过同一点的三条直线两两相交，则必有三个不共线的交点，由不共线三点确定一个平面且直线上的两点在平面内则直线在平面内。",
+        "pitfall": "切勿遗漏前提“不过同一点”；若允许三条直线交于同一点，则两两相交也可以不在同一平面内（如三棱锥的三条侧棱）。"
+      },
+      "analysis": [
+        "充分性检验：当 $m, n, l$ 在同一平面内时，它们可能相互平行（或两条平行并与第三条相交），此时不满足“两两相交”，故充分性不成立。",
+        "必要性检验：若 $m, n, l$ 不过同一点且两两相交，设 $m \\cap n = A$，$n \\cap l = B$，$m \\cap l = C$，则 $A, B, C$ 为三个不共线的点。",
+        "由平面的基本事实，不共线三点 $A, B, C$ 确定唯一平面 $\\alpha$，又每条直线上均有两个点在 $\\alpha$ 内，故三条直线 $m, n, l$ 都在平面 $\\alpha$ 内，必要性成立。因此是必要不充分条件，选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-NC-2020-03",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-national-gaokao-math",
+      "source_question": "3",
+      "source_kind": "gaokao",
+      "source": "2020年全国新高考I卷数学第3题",
+      "source_year": 2020,
+      "region": "全国",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "$6$ 名同学到甲、乙、丙三个场馆做志愿者，每名同学只去一个场馆，甲场馆安排 $1$ 名，乙场馆安排 $2$ 名，丙场馆安排 $3$ 名，则不同的安排方法共有（　）",
+      "options": [
+        "$120$ 种",
+        "$90$ 种",
+        "$60$ 种",
+        "$30$ 种"
+      ],
+      "answer": "C",
+      "knowledge_id": "MATH-COUNT-0005",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "三个场馆的人数指标互不相等（分别为 $1$、$2$、$3$ 名）且场馆已明确区分（带有标签），只需分步使用组合数依次选人即可，无需再除以或乘以排列数。",
+        "pitfall": "若组别人数相等时需防重复，但本题分组人数 $1, 2, 3$ 各异且场馆固定，不要额外乘以 $A_3^3$。"
+      },
+      "analysis": [
+        "分三步安排：第一步从 $6$ 名同学中选 $1$ 名去甲场馆，有 $C_6^1 = 6$ 种选法。",
+        "第二步从余下 $5$ 名同学中选 $2$ 名去乙场馆，有 $C_5^2 = 10$ 种选法；第三步余下 $3$ 名去丙场馆，有 $C_3^3 = 1$ 种选法。",
+        "由分步乘法计数原理，共有 $6 \\times 10 \\times 1 = 60$ 种不同安排方法，选 C。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-JS-2020-17",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "open",
+      "raw_paper_id": "2020-jiangsu-gaokao-math",
+      "source_question": "17",
+      "source_kind": "gaokao",
+      "source": "2020年江苏省普通高考数学第17题",
+      "source_year": 2020,
+      "region": "江苏",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "某地准备在山谷中建一座桥梁，桥址位置的竖直截面图如图所示：谷底 $O$ 在水平线 $MN$ 上，桥 $AB$ 与 $MN$ 平行，$OO'$ 为铅垂线（$O'$ 在 $AB$ 上）。经测量，左侧曲线 $AO$ 上任一点 $D$ 到 $MN$ 的距离 $h_1$（米）与 $D$ 到 $OO'$ 的距离 $a$（米）之间满足关系式 $h_1 = \\dfrac{1}{40}a^2$；右侧曲线 $BO$ 上任一点 $F$ 到 $MN$ 的距离 $h_2$（米）与 $F$ 到 $OO'$ 的距离 $b$（米）之间满足关系式 $h_2 = -\\dfrac{1}{800}b^3 + 6b$。已知点 $B$ 到 $OO'$ 的距离为 $40$ 米。\n（1）求桥 $AB$ 的长度；\n（2）计划在谷底两侧建造平行于 $OO'$ 的桥墩 $CD$ 和 $EF$，且 $CE$ 为 $80$ 米，其中 $C, E$ 在 $AB$ 上（不包括端点）。桥墩 $EF$ 每米造价 $k$（万元），桥墩 $CD$ 每米造价 $\\dfrac{3}{2}k$（万元）（$k>0$），问 $O'E$ 为多少米时，桥墩 $CD$ 与 $EF$ 的总造价最低？",
+      "options": [],
+      "answer": "（1）$120$ 米；（2）$O'E = 20$ 米时总造价最低",
+      "knowledge_id": "MATH-DER-0013",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "利用 $AB \\parallel MN$ 先由 $b=40$ 求出桥面高度，再反解左侧抛物线端点横坐标得桥长 $AB$；设 $O'E = x$ 并确定定义域 $x \\in (0, 40)$，写出两桥墩长度与总造价函数 $f(x)$ 后求导找极小值点。",
+        "pitfall": "切勿忘记检验可行域 $0 < x < 40$（若 $x \\ge 40$ 则 $E$ 超出 $O'B$，若 $x \\le 0$ 则越过谷底）；求导后需核对导数符号由负变正以确认是最小值。"
+      },
+      "analysis": [
+        "（1）因为点 $B$ 到 $OO'$ 的距离 $b = 40$ 米，所以点 $B$ 到 $MN$ 的距离为 $h_B = -\\dfrac{1}{800}\\times 40^3 + 6\\times 40 = 160$ 米。由于 $AB \\parallel MN$，点 $A$ 到 $MN$ 的距离也为 $160$ 米，代入 $h_1 = \\dfrac{1}{40}a^2 = 160$ 得 $a = 80$ 米，故桥长 $AB = 80 + 40 = 120$ 米。",
+        "（2）设 $O'E = x$ 米，由 $C, E$ 在 $AB$ 上且不含端点，得 $0 < x < 40$（此时 $O'C = 80 - x \\in (40, 80)$ 在 $O'A$ 内）。桥墩 $EF = 160 - (-\\dfrac{1}{800}x^3 + 6x)$，桥墩 $CD = 160 - \\dfrac{1}{40}(80 - x)^2$。",
+        "总造价 $f(x) = k\\left[160 + \\dfrac{1}{800}x^3 - 6x + \\dfrac{3}{2}\\left(160 - \\dfrac{(80-x)^2}{40}\\right)\\right]$。求导得 $f'(x) = k\\left(\\dfrac{3x^2}{800} - 6 + \\dfrac{3(80-x)}{40}\\right) = \\dfrac{3k}{800}x(x - 20)$。当 $x \\in (0, 20)$ 时 $f'(x) < 0$；当 $x \\in (20, 40)$ 时 $f'(x) > 0$。故当 $O'E = 20$ 米时总造价最低。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/math/GAOKAO-MATH-JS-2020-17-fig1.png",
+          "title": "山谷桥梁与桥墩竖直截面示意图",
+          "caption": "谷底O在水平线MN上，OO'铅垂，桥AB平行MN，左侧曲线AO过点D，右侧曲线BO过点F。",
+          "source": "GAOKAO-MATH-JS-2020-17；content/raw_papers/math/2020-jiangsu-gaokao-math/q17-41.png"
+        }
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-BJ-2020-02",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-beijing-gaokao-math",
+      "source_question": "2",
+      "source_kind": "gaokao",
+      "source": "2020年北京市普通高考数学第2题",
+      "source_year": 2020,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "在复平面内，复数 $z$ 对应的点的坐标是 $(1, 2)$，则 $\\mathrm{i}\\cdot z =$（　）",
+      "options": [
+        "$1 + 2\\mathrm{i}$",
+        "$-2 + \\mathrm{i}$",
+        "$1 - 2\\mathrm{i}$",
+        "$-2 - \\mathrm{i}$"
+      ],
+      "answer": "B",
+      "knowledge_id": "MATH-CPLX-0003",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "由复平面坐标写出代数形式 $z = 1 + 2\\mathrm{i}$，再乘以 $\\mathrm{i}$（几何意义为将对应向量绕原点逆时针旋转 $90^\\circ$，即 $(1, 2) \\mapsto (-2, 1)$）。",
+        "pitfall": "计算 $\\mathrm{i}\\cdot 2\\mathrm{i} = 2\\mathrm{i}^2 = -2$ 时注意符号变化，勿误写成 $+2$。"
+      },
+      "analysis": [
+        "复数 $z$ 在复平面内对应点 $(1, 2)$，因此 $z = 1 + 2\\mathrm{i}$。",
+        "计算 $\\mathrm{i}\\cdot z = \\mathrm{i}(1 + 2\\mathrm{i}) = \\mathrm{i} + 2\\mathrm{i}^2 = -2 + \\mathrm{i}$（从几何上看等价于把点 $(1, 2)$ 绕原点逆时针旋转 $90^\\circ$ 得到点 $(-2, 1)$），选 B。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-BJ-2020-10",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-beijing-gaokao-math",
+      "source_question": "10",
+      "source_kind": "gaokao",
+      "source": "2020年北京市普通高考数学第10题",
+      "source_year": 2020,
+      "region": "北京",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "$2020$ 年 $3$ 月 $14$ 日是全球首个国际圆周率日（$\\pi$ Day）。历史上，求圆周率 $\\pi$ 的方法有多种，与中国传统数学中的“割圆术”相似，数学家阿尔·卡西的方法是：当正整数 $n$ 充分大时，计算单位圆的内接正 $6n$ 边形的周长和外切正 $6n$ 边形（各边均与圆相切的正 $6n$ 边形）的周长，将它们的算术平均数作为 $2\\pi$ 的近似值。按照阿尔·卡西的方法，$\\pi$ 的近似值的表达式是（　）",
+      "options": [
+        "$3n\\left(\\sin\\frac{30^\\circ}{n} + \\tan\\frac{30^\\circ}{n}\\right)$",
+        "$6n\\left(\\sin\\frac{30^\\circ}{n} + \\tan\\frac{30^\\circ}{n}\\right)$",
+        "$3n\\left(\\sin\\frac{60^\\circ}{n} + \\tan\\frac{60^\\circ}{n}\\right)$",
+        "$6n\\left(\\sin\\frac{60^\\circ}{n} + \\tan\\frac{60^\\circ}{n}\\right)$"
+      ],
+      "answer": "A",
+      "knowledge_id": "MATH-TRIG-0002",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "在单位圆（半径 $R=1$）中，正 $6n$ 边形每条边所对圆心角为 $\\frac{360^\\circ}{6n} = \\frac{60^\\circ}{n}$，作垂径后半圆心角为 $\\frac{30^\\circ}{n}$，利用单位圆上正弦与正切线段几何意义分别求内接边长与外切边长。",
+        "pitfall": "注意两组边界：一是半角 $\\frac{30^\\circ}{n}$ 而非 $\\frac{60^\\circ}{n}$；二是算术平均数近似 $2\\pi$，求 $\\pi$ 的近似值还需再除以 $2$。"
+      },
+      "analysis": [
+        "在单位圆（$r=1$）中，正 $6n$ 边形每边所对的圆心角为 $\\frac{360^\\circ}{6n} = \\frac{60^\\circ}{n}$，平分圆心角得半角 $\\theta = \\frac{30^\\circ}{n}$。",
+        "由三角函数定义，内接正 $6n$ 边形每边长为 $2\\sin\\frac{30^\\circ}{n}$，周长为 $12n\\sin\\frac{30^\\circ}{n}$；外切正 $6n$ 边形每边长为 $2\\tan\\frac{30^\\circ}{n}$，周长为 $12n\\tan\\frac{30^\\circ}{n}$。",
+        "两者算术平均数为 $\\frac{1}{2}\\left(12n\\sin\\frac{30^\\circ}{n} + 12n\\tan\\frac{30^\\circ}{n}\\right) = 6n\\left(\\sin\\frac{30^\\circ}{n} + \\tan\\frac{30^\\circ}{n}\\right) \\approx 2\\pi$，故 $\\pi \\approx 3n\\left(\\sin\\frac{30^\\circ}{n} + \\tan\\frac{30^\\circ}{n}\\right)$，选 A。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "GAOKAO-MATH-FJ-2020-05",
+      "subject": "math",
+      "origin": "sourced",
+      "type": "mcq",
+      "raw_paper_id": "2020-fujian-gaokao-math",
+      "source_question": "5",
+      "source_kind": "gaokao",
+      "source": "2020年福建省普通高考数学第5题",
+      "source_year": 2020,
+      "region": "福建",
+      "answer_source": "unofficial",
+      "verbatim": true,
+      "stem": "某校一个课外学习小组为研究某作物种子的发芽率 $y$ 和温度 $x$（单位：$^\\circ\\mathrm{C}$）的关系，在 $20$ 个不同的温度条件下进行种子的发芽实验，由实验数据 $(x_i, y_i)\\,(i = 1, 2, \\cdots, 20)$ 得到下面的散点图。\n由此散点图，在 $10^\\circ\\mathrm{C}$ 至 $40^\\circ\\mathrm{C}$ 之间，下面四个回归方程类型中最适宜作为发芽率 $y$ 和温度 $x$ 的回归方程类型的是（　）",
+      "options": [
+        "$y = a + bx$",
+        "$y = a + bx^2$",
+        "$y = a + b\\mathrm{e}^x$",
+        "$y = a + b\\ln x$"
+      ],
+      "answer": "D",
+      "knowledge_id": "MATH-STAT-0009",
+      "secondary_ids": [],
+      "thinking": {
+        "breakthrough": "观察散点图走势的凹凸性与增长趋势：当温度从 $10^\\circ\\mathrm{C}$ 升高到 $40^\\circ\\mathrm{C}$ 时，发芽率先快速上升、随后增长趋于平缓（呈上凸递减增幅形态），符合对数型非线性回归模型 $y = a + b\\ln x$（$b > 0$）的特征。",
+        "pitfall": "切勿误选递增且增幅越来越快的指数或二次幂函数（B、C 均为下凹加速上升图像），也不能用直线（A）强行拟合明显弯曲饱和的数据。"
+      },
+      "analysis": [
+        "观察散点图：随着温度 $x$ 升高，发芽率 $y$ 在 $10^\\circ\\mathrm{C}\\sim 15^\\circ\\mathrm{C}$ 区间快速攀升，在 $20^\\circ\\mathrm{C}\\sim 35^\\circ\\mathrm{C}$ 区间增速明显放缓并趋近于 $80\\%$ 附近，曲线整体呈单调递增且上凸（一阶导数随 $x$ 增大而减小）的形态。",
+        "对照四个备选回归函数图像（在第一象限且增函数情形下）：A 为直线；B、C 均为下凹曲线，增长越来越陡峭；只有对数型变换模型 $y = a + b\\ln x$（$b > 0$）呈“先快后慢”的上凸递增形态，最适宜作非线性回归拟合，选 D。"
+      ],
+      "quality_rating": {
+        "anti_formulaic": false,
+        "cross_module": false,
+        "essential_concept": false,
+        "think_more_calc_less": false
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "meta": {
+        "human_reviewed": false
+      },
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "figures": [
+        {
+          "asset": "assets/figures/math/GAOKAO-MATH-FJ-2020-05-fig1.png",
+          "title": "种子发芽率y与温度x散点图",
+          "caption": "横轴为温度（0-40℃），纵轴为发芽率（0%-100%）；10℃时约41%，随后快速升至15℃约69%，再缓慢趋平于80%附近。",
+          "source": "GAOKAO-MATH-FJ-2020-05；content/raw_papers/math/2020-fujian-gaokao-math/q05-3.png"
+        }
+      ]
+    }
+  ]
+}

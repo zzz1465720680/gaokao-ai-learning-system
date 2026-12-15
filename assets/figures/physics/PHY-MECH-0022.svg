@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="同轴传动 ω 同 vs 皮带齿轮传动 v 同">
+  <title>同轴传动 ω 同 vs 皮带齿轮传动 v 同</title>
+  <desc>同轴传动 ω 同 vs 皮带齿轮传动 v 同：同轴刚性转动角速度 ω 相等（v ∝ r）；不打滑皮带/齿轮边缘线速度 v 相等（ω ∝ 1/r）。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0022</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">同轴传动 ω 同 vs 皮带齿轮传动 v 同</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 圆周运动约束</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="306" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">① 同轴刚性转动：角速度 ω 相同</text>
+    <circle cx="178" cy="186" r="76" fill="#eff6ff" stroke="#1268b3" stroke-width="2.4"/>
+    <circle cx="178" cy="186" r="38" fill="#dbeafe" stroke="#087f80" stroke-width="2.2"/>
+    <circle cx="178" cy="186" r="5" fill="#173047"/>
+    <line x1="178.0" y1="186.0" x2="254.0" y2="186.0" stroke="#173047" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <circle cx="216" cy="186" r="4" fill="#087f80"/>
+    <circle cx="254" cy="186" r="4" fill="#1268b3"/>
+    <line x1="216.0" y1="186.0" x2="216.0" y2="152.0" stroke="#087f80" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+    <text x="204.0" y="150.0" font-size="12" fill="#087f80" text-anchor="end" font-weight="bold">v_A</text>
+    <line x1="254.0" y1="186.0" x2="254.0" y2="120.0" stroke="#1268b3" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+    <text x="262.0" y="128.0" font-size="12.5" fill="#1268b3" text-anchor="start" font-weight="bold">v_B</text>
+    <text x="178.0" y="174.0" font-size="12" fill="#087f80" text-anchor="middle">r_A</text>
+    <text x="236.0" y="202.0" font-size="12" fill="#1268b3" text-anchor="middle">r_B</text>
+    <text x="44.0" y="286.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">ω_A = ω_B，T_A = T_B</text>
+    <text x="44.0" y="306.0" font-size="12.5" fill="#1268b3" text-anchor="start" font-weight="bold">v = ωr ∝ r，a_n = ω²r ∝ r</text>
+    <rect x="344" y="66" width="310" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="356.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">② 皮带/齿轮不打滑传动：线速度 v 相同</text>
+    <circle cx="432" cy="186" r="54" fill="#fff7ed" stroke="#bd5d15" stroke-width="2.4"/>
+    <circle cx="582" cy="186" r="32" fill="#fef2f2" stroke="#b04437" stroke-width="2.4"/>
+    <line x1="438.0" y1="132.0" x2="586.0" y2="154.0" stroke="#173047" stroke-width="2.4"/>
+    <line x1="438.0" y1="240.0" x2="586.0" y2="218.0" stroke="#173047" stroke-width="2.4"/>
+    <circle cx="432" cy="186" r="4" fill="#173047"/>
+    <circle cx="582" cy="186" r="4" fill="#173047"/>
+    <circle cx="432" cy="132" r="4" fill="#bd5d15"/>
+    <circle cx="582" cy="154" r="4" fill="#b04437"/>
+    <line x1="432.0" y1="132.0" x2="480.0" y2="132.0" stroke="#bd5d15" stroke-width="2.4" marker-end="url(#arr-orange)"/>
+    <text x="470.0" y="120.0" font-size="12" fill="#bd5d15" text-anchor="middle" font-weight="bold">v_C</text>
+    <line x1="582.0" y1="154.0" x2="630.0" y2="154.0" stroke="#b04437" stroke-width="2.4" marker-end="url(#arr-red)"/>
+    <text x="618.0" y="142.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">v_D</text>
+    <text x="432.0" y="206.0" font-size="12.5" fill="#bd5d15" text-anchor="middle" font-weight="bold">R</text>
+    <text x="582.0" y="206.0" font-size="12.5" fill="#b04437" text-anchor="middle" font-weight="bold">r</text>
+    <text x="362.0" y="286.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">边缘 v_C = v_D（同皮带/啮合齿）</text>
+    <text x="362.0" y="306.0" font-size="12.5" fill="#b04437" text-anchor="start" font-weight="bold">ω = v/r ∝ 1/r，a_n = v²/r ∝ 1/r</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">同轴刚性转动角速度 ω 相等（v ∝ r）；不打滑皮带/齿轮边缘线速度 v 相等（ω ∝ 1/r）。</text>
+  </g>
+</svg>

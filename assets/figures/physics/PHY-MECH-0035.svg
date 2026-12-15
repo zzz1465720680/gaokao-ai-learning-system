@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="重力做功的路径无关性与保守力">
+  <title>重力做功的路径无关性与保守力</title>
+  <desc>重力做功的路径无关性与保守力：重力属于保守力，做功只取决于初末高度差 W_G = mgh = −ΔEp，与具体曲面或折线路径无关。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0035</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">重力做功的路径无关性与保守力</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 重力势能</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="404" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">重力做功只取决于初末高度差 h = h₁ − h₂</text>
+    <line x1="48.0" y1="116.0" x2="406.0" y2="116.0" stroke="#1268b3" stroke-width="1.6" stroke-dasharray="5,4"/>
+    <text x="52.0" y="108.0" font-size="12" fill="#1268b3" text-anchor="start" font-weight="bold">初高度 h₁</text>
+    <line x1="48.0" y1="266.0" x2="406.0" y2="266.0" stroke="#087f80" stroke-width="1.6" stroke-dasharray="5,4"/>
+    <text x="52.0" y="284.0" font-size="12" fill="#087f80" text-anchor="start" font-weight="bold">末高度 h₂（零势能参考面）</text>
+    <line x1="76.0" y1="116.0" x2="76.0" y2="266.0" stroke="#173047" stroke-width="1.8" marker-start="url(#arr-ink)" marker-end="url(#arr-ink)"/>
+    <text x="84.0" y="196.0" font-size="13" fill="#173047" text-anchor="start" font-weight="bold">h</text>
+    <line x1="140.0" y1="116.0" x2="140.0" y2="262.0" stroke="#b04437" stroke-width="2.6" marker-end="url(#arr-red)"/>
+    <text x="140.0" y="298.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">① 竖直</text>
+    <line x1="140.0" y1="116.0" x2="268.0" y2="262.0" stroke="#bd5d15" stroke-width="2.6" marker-end="url(#arr-orange)"/>
+    <text x="268.0" y="298.0" font-size="12" fill="#bd5d15" text-anchor="middle" font-weight="bold">② 斜面</text>
+    <path d="M 140 116 C 260 116, 240 218, 372 262" fill="none" stroke="#087f80" stroke-width="2.8"/>
+    <line x1="356.0" y1="254.0" x2="372.0" y2="262.0" stroke="#087f80" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+    <text x="372.0" y="298.0" font-size="12" fill="#087f80" text-anchor="middle" font-weight="bold">③ 曲面</text>
+    <circle cx="140" cy="116" r="5" fill="#173047"/>
+    <text x="140.0" y="106.0" font-size="12.5" fill="#173047" text-anchor="middle" font-weight="bold">A</text>
+    <text x="226.0" y="144.0" font-size="13" fill="#173047" text-anchor="start" font-weight="bold">均满足 W_G = mgh</text>
+    <rect x="442" y="66" width="212" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="454.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">保守力与重力势能</text>
+    <text x="456.0" y="114.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">1. 路径无关性：</text>
+    <text x="456.0" y="136.0" font-size="12" fill="#64748b" text-anchor="start">沿 ① ② ③ 下到同一高度</text>
+    <text x="456.0" y="158.0" font-size="12" fill="#1268b3" text-anchor="start" font-weight="bold">W_G1 = W_G2 = W_G3 = mgh</text>
+    <line x1="456.0" y1="174.0" x2="636.0" y2="174.0" stroke="#dce7ed" stroke-width="1"/>
+    <text x="456.0" y="198.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">2. 与重力势能关系：</text>
+    <text x="456.0" y="222.0" font-size="12.5" fill="#b04437" text-anchor="start" font-weight="bold">W_G = Ep₁ − Ep₂ = −ΔEp</text>
+    <text x="456.0" y="248.0" font-size="12.5" fill="#173047" text-anchor="start" font-weight="bold">3. 零势能面约定：</text>
+    <text x="456.0" y="270.0" font-size="12" fill="#087f80" text-anchor="start" font-weight="bold">Ep 值相对，但 ΔEp 绝对不变</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">重力属于保守力，做功只取决于初末高度差 W_G = mgh = −ΔEp，与具体曲面或折线路径无关。</text>
+  </g>
+</svg>

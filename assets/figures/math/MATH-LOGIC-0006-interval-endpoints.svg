@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 468" width="760" height="468" role="img" aria-label="含参区间包含与交集为空的空集分支及数轴端点开闭检验图">
+  <defs>
+    <style>
+      .bg { fill: #fffefa; }
+      .panel { fill: #f8faf9; stroke: #d7e3de; stroke-width: 1.2; }
+      .hdr-pill { fill: #edf5f1; stroke: #c6dcd3; stroke-width: 1; }
+      .hdr-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .title-l { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #245f52; dominant-baseline: central; }
+      .txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #45544f; dominant-baseline: central; }
+      .txt-mid { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 12.5px; fill: #45544f; text-anchor: middle; dominant-baseline: central; }
+      .em-ok { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #245f52; text-anchor: middle; dominant-baseline: central; }
+      .em-no { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #b84a39; text-anchor: middle; dominant-baseline: central; }
+      .em-amber { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #9c6514; dominant-baseline: central; }
+      .axis { stroke: #6e857d; stroke-width: 1.6; }
+      .seg-b { fill: none; stroke: #245f52; stroke-width: 2.2; }
+      .seg-a { fill: none; stroke: #c48b2e; stroke-width: 2.2; }
+      .dot-closed-b { fill: #245f52; stroke: #245f52; stroke-width: 1.6; }
+      .dot-open-b { fill: #ffffff; stroke: #245f52; stroke-width: 2; }
+      .dot-closed-a { fill: #c48b2e; stroke: #c48b2e; stroke-width: 1.6; }
+      .dot-open-a { fill: #ffffff; stroke: #c48b2e; stroke-width: 2; }
+      .box-w { fill: #ffffff; stroke: #cddcd6; stroke-width: 1.2; }
+      .box-warn { fill: #fdf4f2; stroke: #e3b2aa; stroke-width: 1.2; }
+      .foot-bar { fill: #f5f3ec; stroke: #dcded8; stroke-width: 1; }
+      .foot-txt { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; font-size: 13px; fill: #3f4d49; dominant-baseline: central; }
+      .foot-em { font-weight: 700; fill: #245f52; }
+    </style>
+    <marker id="arr-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6e857d"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="468" rx="10"/>
+
+  <!-- 区块一：空集优先分支 -->
+  <rect class="panel" x="18" y="14" width="724" height="106" rx="10"/>
+  <rect class="hdr-pill" x="32" y="24" width="240" height="26" rx="13"/>
+  <text class="hdr-txt" x="152" y="37">第一步：空集优先（A = ∅）</text>
+  <text class="txt" x="288" y="37">见 A ⊆ B、A ∩ B = A、A ∪ B = B 或 A ∩ B = ∅，先单列 A = ∅！</text>
+
+  <rect class="box-w" x="32" y="60" width="336" height="48" rx="7"/>
+  <text class="title-l" x="48" y="76">闭区间 [m, n] 为空：严格 m &gt; n</text>
+  <text class="txt" x="48" y="95">注意 m = n 时为单元素集 {m} ≠ ∅，不可算空集</text>
+
+  <rect class="box-w" x="386" y="60" width="340" height="48" rx="7"/>
+  <text class="title-l" x="402" y="76">开/半开区间 (m, n), [m, n), (m, n] 为空：m ≥ n</text>
+  <text class="txt" x="402" y="95">只要有一侧不含端点，m = n 时即无实数元素</text>
+
+  <!-- 区块二：A ⊆ B 端点重合检验（四类组合对照） -->
+  <rect class="panel" x="18" y="132" width="724" height="174" rx="10"/>
+  <rect class="hdr-pill" x="32" y="142" width="320" height="26" rx="13"/>
+  <text class="hdr-txt" x="192" y="155">第二步：非空包含 A ⊆ B 的端点重合检验</text>
+  <text class="txt" x="368" y="155">绿线 = 母集 B，金线 = 子集 A，实心 = 含端，空心 = 不含</text>
+
+  <!-- 左图：可取等的三类（示例 子集开 ⊆ 母集闭） -->
+  <rect class="box-w" x="32" y="178" width="338" height="116" rx="8"/>
+  <text class="em-ok" x="201" y="196">外实内虚 / 同开同闭：边界可取等号（≤ 或 ≥）</text>
+  <line class="axis" x1="56" y1="258" x2="346" y2="258" marker-end="url(#arr-ax)"/>
+  <!-- B 闭区间 -->
+  <path class="seg-b" d="M 96 258 L 96 218 L 296 218 L 296 258"/>
+  <circle class="dot-closed-b" cx="96" cy="258" r="4.5"/>
+  <circle class="dot-closed-b" cx="296" cy="258" r="4.5"/>
+  <!-- A 开区间右端重合 -->
+  <path class="seg-a" d="M 146 258 L 146 234 L 296 234 L 296 258"/>
+  <circle class="dot-open-a" cx="146" cy="258" r="4.5"/>
+  <circle class="dot-open-a" cx="296" cy="246" r="4.5"/>
+  <text class="txt-mid" x="296" y="276">右端重合：A 不含此点，B 含此点 ✓</text>
+
+  <!-- 右图：不可取等（子集闭 ⊆ 母集开） -->
+  <rect class="box-warn" x="386" y="178" width="340" height="116" rx="8"/>
+  <text class="em-no" x="556" y="196">外虚内实（子集闭 ⊆ 母集开）：严禁取等号（&lt; 或 &gt;）</text>
+  <line class="axis" x1="410" y1="258" x2="702" y2="258" marker-end="url(#arr-ax)"/>
+  <!-- B 开区间 -->
+  <path class="seg-b" d="M 450 258 L 450 218 L 650 218 L 650 258"/>
+  <circle class="dot-open-b" cx="450" cy="258" r="4.5"/>
+  <circle class="dot-open-b" cx="650" cy="258" r="4.5"/>
+  <!-- A 闭区间右端重合则逸出 -->
+  <path class="seg-a" d="M 500 258 L 500 234 L 650 234 L 650 258"/>
+  <circle class="dot-closed-a" cx="500" cy="258" r="4.5"/>
+  <circle class="dot-closed-a" cx="650" cy="246" r="4.5"/>
+  <text class="em-no" x="556" y="276">若重合：A 含此点但 B 不含，子集逸出 ✕</text>
+
+  <!-- 区块三：A ∩ B = ∅ 分离端点检验 -->
+  <rect class="panel" x="18" y="318" width="724" height="84" rx="10"/>
+  <rect class="hdr-pill" x="32" y="328" width="290" height="26" rx="13"/>
+  <text class="hdr-txt" x="177" y="341">补充场景：交集为空 A ∩ B = ∅</text>
+  <text class="txt" x="338" y="341">先分 A = ∅；A 非空时位于 B 左侧或右侧（注意临界碰头）</text>
+  <text class="em-amber" x="38" y="378">端点相碰规则：</text>
+  <text class="txt" x="134" y="378">至少一方为空心（开）→ 端点重合时无公共元素，可取等号；双方皆实心（闭）→ 重合含公共点，严禁取等。</text>
+
+  <!-- 底部规律带 -->
+  <rect class="foot-bar" x="18" y="412" width="724" height="44" rx="8"/>
+  <text class="foot-txt" x="34" y="434"><tspan class="foot-em">万能检验动作：</tspan>写完边界不等式后，把端点相等的参数临界值直接代回原集合 A、B 验证，最后把空集分支与非空分支取并集。</text>
+</svg>

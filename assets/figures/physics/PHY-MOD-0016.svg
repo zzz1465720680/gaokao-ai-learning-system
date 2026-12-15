@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="16" y="10" width="648" height="48" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="24" y="20" width="128" height="28" rx="6" fill="#1d4ed8"/>
+  <text x="88" y="39" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">PHY-MOD-0016</text>
+  <text x="164" y="31" font-size="15" fill="#0f172a" font-weight="bold">星系光谱吸收线红移与哈勃膨胀规律对照</text>
+  <text x="164" y="49" font-size="12" fill="#64748b">元素特征谱线间距比例不变，但波长整体向红端移动</text>
+  <rect x="16" y="64" width="648" height="302" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="42" y="92" text-anchor="start" font-size="12" fill="#475569" font-weight="bold">波长轴：紫短波 (400 nm) ─────────────────────────► 红长波 (700 nm)</text>
+<defs><linearGradient id="spec-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="25%" stop-color="#3b82f6"/><stop offset="50%" stop-color="#22c55e"/><stop offset="75%" stop-color="#eab308"/><stop offset="100%" stop-color="#ef4444"/></linearGradient></defs>
+  <text x="42" y="128" text-anchor="start" font-size="12.5" fill="#0f172a" font-weight="bold">① 实验室静止基准光源吸收线（λ₀）：</text>
+<rect x="42" y="138" width="380" height="28" rx="4" fill="url(#spec-grad)" stroke="#334155" stroke-width="1.2"/>
+<rect x="115" y="138" width="5" height="28" fill="#0f172a"/>
+<rect x="195" y="138" width="5" height="28" fill="#0f172a"/>
+<rect x="275" y="138" width="5" height="28" fill="#0f172a"/>
+  <text x="42" y="196" text-anchor="start" font-size="12.5" fill="#1d4ed8" font-weight="bold">② 较近星系光谱（轻度红移 Δλ₁）：</text>
+<rect x="42" y="206" width="380" height="28" rx="4" fill="url(#spec-grad)" stroke="#334155" stroke-width="1.2"/>
+<rect x="140" y="206" width="5" height="28" fill="#0f172a"/>
+<rect x="220" y="206" width="5" height="28" fill="#0f172a"/>
+<rect x="300" y="206" width="5" height="28" fill="#0f172a"/>
+  <line x1="197" y1="174" x2="222" y2="200" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <text x="42" y="264" text-anchor="start" font-size="12.5" fill="#dc2626" font-weight="bold">③ 遥远星系光谱（显著红移 Δλ₂ &gt; Δλ₁）：</text>
+<rect x="42" y="274" width="380" height="28" rx="4" fill="url(#spec-grad)" stroke="#334155" stroke-width="1.2"/>
+<rect x="180" y="274" width="5" height="28" fill="#0f172a"/>
+<rect x="260" y="274" width="5" height="28" fill="#0f172a"/>
+<rect x="340" y="274" width="5" height="28" fill="#0f172a"/>
+  <line x1="222" y1="242" x2="262" y2="268" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <text x="232" y="332" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="bold">谱线间隔特征比例相同，但整体向红端（长波）平移！</text>
+  <rect x="448" y="82" width="202" height="266" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="549" y="108" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">宇宙红移与哈勃定律</text>
+  <text x="460" y="138" text-anchor="start" font-size="12" fill="#dc2626" font-weight="bold">1. 红移量定义：</text>
+  <text x="460" y="158" text-anchor="start" font-size="12" fill="#0f172a" font-weight="bold">   z = (λ测 - λ₀) / λ₀ &gt; 0</text>
+  <text x="460" y="188" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="bold">2. 哈勃定律（低红移近似）：</text>
+  <text x="460" y="208" text-anchor="start" font-size="13" fill="#1d4ed8" font-weight="bold">   v = H₀ · d（v=cz）</text>
+  <text x="460" y="228" text-anchor="start" font-size="12" fill="#334155">   星系距地球越远，退行速度越大</text>
+  <text x="460" y="258" text-anchor="start" font-size="12" fill="#15803d" font-weight="bold">3. 物理本质：</text>
+  <text x="460" y="278" text-anchor="start" font-size="12" fill="#334155">   空间本身在膨胀拉长光波，</text>
+  <text x="460" y="298" text-anchor="start" font-size="12" fill="#334155">   与微波背景辐射共同支持</text>
+  <text x="460" y="318" text-anchor="start" font-size="12" fill="#b45309" font-weight="bold">   热大爆炸宇宙模型</text>
+</svg>

@@ -1,0 +1,149 @@
+{
+  "id": "CRYPTO-L04",
+  "course_id": "cryptography-and-pqc",
+  "order": 4,
+  "part_id": "part-2",
+  "part_title": "第二篇 · 公钥奇迹与数论命门：RSA、DH 与椭圆曲线",
+  "title": "公开世界里的密信奇迹：Diffie-Hellman 与 RSA 的数论魔法",
+  "subtitle": "从当众调出同一桶秘密颜料到把锁和钥匙劈成两半，看清经典公钥的辉煌与量子命门",
+  "estimated_minutes": 16,
+  "tags": ["Diffie-Hellman", "RSA算法", "OAEP填充", "大数分解", "Shor算法"],
+  "lead": "上一课末尾，我们撞上了一堵困住人类两千年的高墙——密钥配送悖论：两个素未谋面的人隔着满屋窃听者的公开网络，怎么可能不提前见面，就商量出一把只有他俩知道的秘密钥匙？1976 年，斯坦福大学的惠特菲尔德·迪菲与马丁·赫尔曼发表了一篇震动世界的论文，紧接着麻省理工学院的三位学者写出了 RSA——人类第一次利用古老的初等数论，在众目睽睽的广场上变出了“单向陷门”的惊天魔术。然而，从课本里的三行模幂公式到真正保护全球银行与网站的工业级 RSA，中间还隔着 OAEP 随机填充的生死防线；而它高度精密的模算术周期结构，也早早埋下了 1994 年量子 Shor 算法一剑封喉的伏笔。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、1976 年的惊雷：当着满屋窃听者，怎么调出同一桶秘密颜料？",
+      "paragraphs": [
+        "1976 年 11 月，一篇刊登在《IEEE 信息论汇刊》上的论文《*密码学的新方向（New Directions in Cryptography）*》彻底改写了人类信息文明的走向。作者是当时在斯坦福大学一间简陋办公室里冥思苦想的年轻学者惠特菲尔德·迪菲（Whitfield Diffie）与他的导师马丁·赫尔曼（Martin Hellman）。在这篇不朽的论文里，他们用一种让全世界情报机关瞠目结舌的方案——**Diffie-Hellman（DH）密钥交换协议**——一举击碎了两千年的密钥配送悖论。",
+        "为了直观感受这出魔术的精妙，先忘掉一切数学符号，想象你（Alice）和远方的朋友（Bob）站在一间挤满窃听者的大厅两端，你们想在众目睽睽之下调出一桶只有你们两人知道、但大厅里所有人盯着看都调不出来的**秘密颜料**。唯一利用的物理常识是：**把两种颜料倒进桶里搅匀极其容易，可要把搅匀后的混合颜料重新精准分离回原来的两种纯色，却几乎不可能！**",
+        "魔术分三步上演：\n第一步，你俩大大方方地冲大厅喊出一种公开底色——比如**标准柠檬黄**，在场所有窃听者都可以抄走这桶黄色。\n第二步，你们各自背过身，偷偷选一种绝对不告诉任何人的**私密纯色**——你悄悄选了深海蓝，Bob 悄悄选了绯红。你把自己的深海蓝倒进一桶公开柠檬黄里，搅成一桶翠绿；Bob 把自己的绯红倒进一桶公开柠檬黄里，搅成一桶橙红。\n第三步，你俩当着满屋窃听者的面，把各自的混合桶公开递给对方！窃听者手里现在有：公开柠檬黄、你的翠绿桶、Bob 的橙红桶，但因为颜料搅匀了分不开，他既抠不出你的深海蓝，也抠不出 Bob 的绯红。\n奇迹发生在最后一秒：你把自己的秘密深海蓝倒进 Bob 递来的橙红桶里，Bob 把他的秘密绯红倒进你递来的翠绿桶里——两只桶里装的都是**一模一样的“柠檬黄 + 深海蓝 + 绯红”**，瞬间变成了完全相同的秘密深褐色！而满屋盯着你们交换的窃听者，手里只有两桶各含一份柠檬黄的混合液，如果强行混在一起，里面会多出一份柠檬黄，永远调不出你们手里那桶独一无二的秘密深褐色！",
+        "Diffie 和 Hellman 的天才之处，在于他们用高中数学的**模算术（时钟算术）**，完美找到了颜料混合的数学替身——**离散模幂运算**。约定一个公开的大素数 $p$（时钟表盘的刻度总数）和一个公开底数 $g$（生成元）：你心里默念一个保密大整数 $a$，公开算并发送 $A = g^a \\bmod p$；Bob 心里默念一个保密大整数 $b$，公开算并发送 $B = g^b \\bmod p$。接下来，你拿 Bob 发来的 $B$ 算 $B^a \\bmod p$，Bob 拿你发来的 $A$ 算 $A^b \\bmod p$。根据高中指数幂的乘方律：$$(g^b)^a \\equiv g^{ab} \\equiv (g^a)^b \\pmod p$$你们凭空算出了完全一模一样的共享大数字 $S = g^{ab} \\bmod p$，拿它做一把 AES-256 钥匙就大功告成！而窃听者哪怕盯着公开的 $p, g, A, B$ 看到眼睛酸痛，想要从 $A = g^a \\bmod p$ 里把藏在指数里的秘密 $a$ 反推出来，就会一头撞上数论界著名的高墙——**离散对数难题（Discrete Logarithm Problem, DLP）**：在几千位的大素数表盘上，正着算一次幂只需几毫秒，倒着猜指数却比在宇宙里捞针还要艰难！"
+      ],
+      "quote_block": {
+        "label": "1976 年 · 公钥密码学诞生的宣言",
+        "after_paragraph": 0,
+        "lines": [
+          "We stand today on the brink of a revolution in cryptography.（我们今天正站在密码学革命的门槛之上。）",
+          "—— Whitfield Diffie & Martin E. Hellman, 《New Directions in Cryptography》开篇第一句（1976）"
+        ]
+      },
+      "diagram": {
+        "id": "diag-crypto-l04-1",
+        "title": "Diffie-Hellman 公开通道奇迹：颜料直觉与时钟模幂实战（p=23, g=5）",
+        "caption": "上方呈现公开底色加各自秘密纯色的直觉模型；下方用经过精确验算的小数字（p=23, g=5, a=6, b=15）展示 Alice 与 Bob 如何在窃听者眼皮底下算出同一个共享密钥 S=2。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='35' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>Diffie-Hellman 密钥交换：窃听者看得见全部传输，却算不出共享秘密</text><rect x='255' y='46' width='250' height='32' rx='16' fill='var(--ec-gold)' fill-opacity='0.16' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='380' y='66' text-anchor='middle' font-size='10.8' font-weight='bold' fill='var(--ec-gold)'>全网公开参数：素数 p = 23，底数 g = 5</text><rect x='28' y='92' width='208' height='154' rx='8' fill='var(--ec-accent)' fill-opacity='0.10' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='132' y='113' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>Alice（发信方）</text><text x='42' y='134' font-size='10.3' fill='var(--ec-ink)'>1. 秘选私钥：a = 6（绝不外传）</text><text x='42' y='154' font-size='10.3' fill='var(--ec-ink)'>2. 计算公开值：</text><text x='52' y='171' font-size='10.2' font-family='monospace' fill='var(--ec-accent)'>A = 5⁶ mod 23 = 8</text><text x='42' y='196' font-size='10.3' fill='var(--ec-ink)'>3. 收到 B=19 后，用 a 合成：</text><rect x='42' y='206' width='180' height='28' rx='5' fill='var(--ec-accent)' fill-opacity='0.18'/><text x='132' y='224' text-anchor='middle' font-size='10.8' font-family='monospace' font-weight='bold' fill='var(--ec-accent)'>S = 19⁶ mod 23 = 2</text><rect x='524' y='92' width='208' height='154' rx='8' fill='var(--ec-accent)' fill-opacity='0.10' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='628' y='113' text-anchor='middle' font-size='12' font-weight='bold' fill='var(--ec-accent)'>Bob（收信方）</text><text x='538' y='134' font-size='10.3' fill='var(--ec-ink)'>1. 秘选私钥：b = 15（绝不外传）</text><text x='538' y='154' font-size='10.3' fill='var(--ec-ink)'>2. 计算公开值：</text><text x='548' y='171' font-size='10.2' font-family='monospace' fill='var(--ec-accent)'>B = 5¹⁵ mod 23 = 19</text><text x='538' y='196' font-size='10.3' fill='var(--ec-ink)'>3. 收到 A=8 后，用 b 合成：</text><rect x='538' y='206' width='180' height='28' rx='5' fill='var(--ec-accent)' fill-opacity='0.18'/><text x='628' y='224' text-anchor='middle' font-size='10.8' font-family='monospace' font-weight='bold' fill='var(--ec-accent)'>S = 8¹⁵ mod 23 = 2</text><line x1='238' y1='132' x2='514' y2='132' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='512,127 521,132 512,137' fill='var(--ec-accent)'/><rect x='306' y='118' width='148' height='22' rx='4' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1'/><text x='380' y='133' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-accent)'>明文发送 A = 8 →</text><line x1='522' y1='164' x2='246' y2='164' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='248,159 239,164 248,169' fill='var(--ec-accent)'/><rect x='306' y='150' width='148' height='22' rx='4' fill='var(--ec-surface)' stroke='var(--ec-accent)' stroke-width='1'/><text x='380' y='165' text-anchor='middle' font-size='10' font-weight='bold' fill='var(--ec-accent)'>← 明文发送 B = 19</text><rect x='254' y='184' width='252' height='62' rx='7' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.2' stroke-dasharray='4 3'/><text x='380' y='204' text-anchor='middle' font-size='10.8' font-weight='bold' fill='var(--ec-rose)'>中间窃听者 Eve 看到的全部信息</text><text x='380' y='221' text-anchor='middle' font-size='9.8' fill='var(--ec-ink)'>仅知 p=23, g=5, A=8, B=19</text><text x='380' y='237' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>大素数下无法由 A 反求 a → 永远算不出 S</text></svg>"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、把锁和钥匙劈成两半：RSA 的单向陷门与数字签名反演",
+      "paragraphs": [
+        "Diffie-Hellman 虽然解决了“当众协商一把对称钥匙”的世纪难题，但当时还有两个悬而未决的梦想：能不能像挂锁一样，把一把**公钥**大摇大摆印在电话簿上，让任何人在我离线睡觉时也能直接给我寄加密信？更重要的是，能不能实现一种全网通用的**数字签名**——证明这封电子合同确确实实是我本人亲手签发的，既不可冒充、我也无法事后赖账？",
+        "1977 年，麻省理工学院的三位学者罗纳德·李维斯特（Rivest）、阿迪·萨莫尔（Shamir）与伦纳德·阿德曼（Adleman）经过一整年几十次推翻重来，终于在一个彻夜未眠的复活节周末找到了答案，并用三人姓氏首字母命名为 **RSA**。（有趣的是，几十年后解密档案才披露，英国政府通信总部 GCHQ 的数学家早在 1970–1973 年就已秘密独立发现过类似思想，只是因军方绝密禁令一直锁在铁柜里未曾造福互联网。）",
+        "RSA 的数学心脏同样建立在一个连小学生都懂、却让全人类超级计算机抓狂的**单向计算不对称**之上：**把两个长达三百多位十进制的随机大质数 $p$ 和 $q$ 乘在一起得到合数 $N = p \\times q$，电脑一毫秒就能算完；可反过来，把乘积 $N$ 公布给全世界，想把它重新拆回原来那两个素因子 $p$ 和 $q$，却需要耗费数以亿年计的算力！**",
+        "借助数论里的**欧拉定理**，这对大质数 $p$ 和 $q$ 就成了一扇精妙的**单向陷门（Trapdoor One-Way Function）**：只有造锁人自己知道 $p$ 和 $q$，从而能一秒算出欧拉函数 $\\varphi(N) = (p-1)(q-1)$，进而像配一对互咬齿轮一样，给公开的加密指数 $e$（现代工程几乎统一取 $e = 65537$）配出一把唯一对应的秘密解密指数 $d$，使它满足 $e \\cdot d \\equiv 1 \\pmod{\\varphi(N)}$。随后，造锁人销毁 $p, q$ 和 $\\varphi(N)$，把公钥 $(N, e)$ 公开贴满全网，只把私钥 $d$ 锁进保险箱。",
+        "接下来两出魔术同时上演：\n• **公钥加密（保密）**：任何人拿你的公钥把明文数字 $m$ 算一次 $c = m^e \\bmod N$，密文就锁死了，连发信人自己都解不开；唯独手握私钥 $d$ 的你算一次 $c^d \\bmod N = m^{ed} \\bmod N = m$，原封不动还原出明文！\n• **私钥签名（认证）**：如果你要发一份公开公告，只需先算出公告的 SHA-256 指纹 $h$，拿自己的**私钥 $d$** 算一枚签名 $s = h^d \\bmod N$ 附在文末；全地球任何人只需拿你的**公钥 $(N, e)$** 算一次 $s^e \\bmod N$，看算出的结果是不是严丝合缝等于公告的 SHA-256 指纹 $h$！因为全世界只有你握着 $d$，没人能替你盖出这枚章，公告哪怕被黑客改了一个小数点，验章也会当场亮红灯！"
+      ],
+      "callout": {
+        "type": "analogy",
+        "title": "单向陷门的精妙比喻：打碎的玻璃与自带拼装蓝图的匠人",
+        "body": "在密码学里，单向函数就像把一只玻璃杯摔碎在地上（正着摔一秒，倒着拼回原样难如登天）；而**单向陷门函数**则是给造杯匠留了一张隐形秘密蓝图（$p$ 和 $q$）——外人面对满地碎玻璃束手无策，唯有握着秘密蓝图的匠人，一抬手就能让碎玻璃时光倒流、瞬间复原。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、千万别直接上线“教科书 RSA”：OAEP 与 PSS 随机填充的生死防线",
+      "paragraphs": [
+        "如果你以为把 $c = m^e \\bmod N$ 和 $s = h^d \\bmod N$ 写成十行 Python 代码就能上线保护银行网站，那在真实世界里不出五分钟就会被职业安全研究员撕得粉碎。在密码工程圈，直接裸算 $m^e \\bmod N$ 被称为**“教科书 RSA（Textbook RSA）”**——它只用来在黑板上讲原理，**在生产环境里严禁直接使用**！",
+        "裸奔的教科书 RSA 至少藏着三道致命硬伤。第一道硬伤是**完全确定性**：如果你用老师的公钥加密“同意”或“不同意”两个极短选项，因为每次算出的 $m^e \\bmod N$ 一模一样，窃听者只需要自己拿公开的公钥分别把“同意”和“不同意”各算一遍密文，拿来跟网线上截获的密文一对比，连私钥都不用猜就直接破案了！",
+        "第二道硬伤更加诡异——**乘法同态漏洞**：因为模幂满足 $(m_1 \\cdot m_2)^e \\equiv m_1^e \\cdot m_2^e \\pmod N$，两个密文直接相乘，解密出来的竟然恰好是两段明文的乘积！如果黑客截获了一段加密后的转账金额密文 $c = m^e \\bmod N$，他只需自己算出 $2^e \\bmod N$ 乘在 $c$ 上面发给银行，收款方解密出来的金额就会神不知鬼不觉地翻倍变成 $2m$！此外，当 $m$ 很小且 $e$ 很小（如早期用 $e=3$）时，$m^3$ 甚至还没超过模数 $N$，攻击者连模算术都不用管，直接对密文开立方根就拿到了原文！",
+        "怎样把脆皮的教科书公式锻造成百毒不侵的工业级 RSA？答案是在做模幂运算之前，先给明文穿上一层精巧的**随机哈希装甲——填充机制（Padding）**！现代标准规定：做 RSA 加密必须使用 **RSA-OAEP（最优非对称加密填充）**，每次加密都会新掷出一串新鲜随机种子，通过 SHA-256 像两层交错织网一样把明文彻底随机化打散，让同一句“你好”加密一万次吐出一万份毫无关联的乱码，彻底粉碎乘法同态与猜词对比；做 RSA 签名则必须使用 **RSA-PSS（概率签名方案）**，同样在哈希摘要中揉入新鲜随机盐，把严密的理论安全证明补齐到滴水不漏。记住这条跨越所有密码体制的铁律：**算法公式只是发动机，规范的随机填充与协议封装才是防撞车身**。"
+      ],
+      "callout": {
+        "type": "caution",
+        "title": "历史上著名的“Bleichenbacher 百万密文攻击”",
+        "body": "即便是早期广泛使用的旧版填充标准 PKCS#1 v1.5，也曾因为服务器在解密失败时不小心泄露了“填充格式错没对上”的细微报错差异（侧信道神谕），让攻击者只需发送约一百万次探测包就能逐位逼近并解开明文！正是这些惨痛教训，推动 TLS 1.3 干脆彻底废除了古老的 RSA 密钥传输模式，只保留更现代的 RSA-PSS 签名与临时密钥交换。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、RSA 的双重宿命：经典亚指数膨胀，以及 Shor 算法的周期绝杀",
+      "paragraphs": [
+        "尽管 RSA 凭借简洁优雅统治了互联网近半个世纪，它却天生背负着两道越来越沉重的枷锁。",
+        "第一道枷锁来自经典数学的步步紧逼。分解大整数 $N = p \\times q$ 并不需要像攻破 AES-256 那样老老实实暴力穷举——数论学家早就发明了一套极厉害的经典捷径，叫做**普通数域筛法（General Number Field Sieve, GNFS）**。它虽然还够不上多项式级，却已经把复杂度从纯粹的指数级大幅压低到了**亚指数级**！结果就是：RSA 的密钥必须像吹气球一样越做越胖，才能勉强跟上人类经典算力的脚步。1999 年 512 位 RSA 宣告失守；2010 年代 1024 位退场；到了今天，广泛服役的 **RSA-2048** 其实只相当于大约 **112 比特** 的经典安全强度，甚至略低于现代 128 比特黄金基准！这也是为什么在 2026 年 12 月 NSA 的 `PP-26-4956` 技术通告与 CNSA 2.0 过渡指南里，明确把传统过渡底线从 RSA-2048 抬高到了 **RSA-3072**（相当于 128 位经典强度）——因为面对经典数域筛与前沿 AI 数学探索的双重夹击，2048 位的安全余量已经越来越薄。",
+        "而真正给 RSA 与传统 Diffie-Hellman 下达“终极死缓判决书”的，是 1994 年贝尔实验室数学家彼得·肖尔（Peter Shor）发现的**量子 Shor 算法**。许多人误以为量子计算机之所以能秒破 RSA，是靠“量子并行把所有质因子同时试一遍”——**大错特错！** 如果只是并行盲试，量子力学能给你的极限只是上一课讲的 Grover 开平方加速，压根破不了 RSA。",
+        "Shor 算法真正惊为天人的巧思，在于把“拆解大整数 $N$”这个棘手难题，通过一条巧妙的数论桥梁，等价转化成了**“寻找周期函数 $f(x) = a^x \\bmod N$ 的最小正周期 $r$”**！举个高中生一秒就能懂的例子：随机挑一个与 $N$ 互质的数 $a$，如果量子计算机帮你听出了 $a^r \\equiv 1 \\pmod N$ 的偶数周期 $r$，那么挪一下项，用初中平方差公式立刻得到：$$(a^{r/2} - 1)(a^{r/2} + 1) = a^r - 1 \\equiv 0 \\pmod N$$这意味着 $N$ 整除这两个括号的乘积！只要两个括号本身不是 $N$ 的平凡倍数，用两千年前欧几里得辗转相除法求一遍 $\\gcd(a^{r/2} - 1, N)$，**藏得再深的大质数 $p$ 或 $q$ 瞬间就会像苹果一样掉进你怀里**！",
+        "而寻找函数的隐藏周期，恰恰是量子力学最拿手的绝活——利用量子态的叠加与**量子傅里叶变换（QFT）**，正确的周期频率像共振的琴弦一样产生相长干涉、振幅骤增，所有错误的猜测则像反相水波一样相消干涉、归于沉寂！于是，无论你把 RSA 密钥拉长到 2048 位、4096 位还是 8192 位，在足够规模的容错量子计算机面前，都会从指数高塔瞬间塌缩成多项式级 $O(n^3)$ 的坦途。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l04-2",
+        "title": "RSA 单向陷门闭环与量子 Shor 算法“周期转分解”绝杀路径",
+        "caption": "左图展示 RSA 如何借助质数乘积与欧拉定理构建公私钥单向陷门；右图拆解 Shor 算法如何借量子傅里叶变换听出模幂周期 r，再用平方差公式与辗转相除法直接剥出素因子。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='354' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='189' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-ink)'>RSA 陷门：正算一毫秒，反拆亿万年</text><rect x='30' y='52' width='136' height='50' rx='7' fill='var(--ec-rose)' fill-opacity='0.12' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='98' y='72' text-anchor='middle' font-size='10.8' font-weight='bold' fill='var(--ec-rose)'>秘密质数 p, q</text><text x='98' y='90' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>算出 φ(N)=(p-1)(q-1)</text><line x1='168' y1='77' x2='196' y2='77' stroke='var(--ec-accent)' stroke-width='1.8'/><polygon points='194,72 203,77 194,82' fill='var(--ec-accent)'/><text x='183' y='69' text-anchor='middle' font-size='9' fill='var(--ec-accent)'>相乘易</text><rect x='205' y='52' width='142' height='50' rx='7' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1.2'/><text x='276' y='72' text-anchor='middle' font-size='10.8' font-weight='bold' fill='var(--ec-accent)'>公开公钥 (N, e)</text><text x='276' y='90' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>N = p×q，e=65537</text><path d='M 276 104 C 276 122 98 122 98 104' fill='none' stroke='var(--ec-rose)' stroke-width='1.3' stroke-dasharray='4 3'/><text x='189' y='125' text-anchor='middle' font-size='9.5' fill='var(--ec-rose)'>经典分解 N → p, q（亚指数难题）</text><rect x='30' y='140' width='318' height='50' rx='7' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='44' y='160' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>① 加密：c = mᵉ mod N（加 OAEP 随机填充）</text><text x='44' y='178' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>② 解密：m = cᵈ mod N（唯有私钥 d 解开）</text><rect x='30' y='200' width='318' height='48' rx='7' fill='var(--ec-gold)' fill-opacity='0.13' stroke='var(--ec-gold)' stroke-width='1'/><text x='44' y='220' font-size='10.3' font-weight='bold' fill='var(--ec-gold)'>③ 数字签名：私钥算 s = hᵈ，公钥验 sᵉ == h</text><text x='44' y='237' font-size='9.5' fill='var(--ec-muted)'>证明消息源自私钥持有者且一字未改（须配 PSS）</text><rect x='382' y='12' width='366' height='251' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='565' y='36' text-anchor='middle' font-size='12.5' font-weight='bold' fill='var(--ec-rose)'>量子 Shor 算法：如何用“听周期”击穿 RSA</text><rect x='400' y='52' width='330' height='40' rx='7' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='565' y='70' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>第 1 步：任选底数 a，构造函数 f(x) = aˣ mod N</text><text x='565' y='85' text-anchor='middle' font-size='9.3' fill='var(--ec-muted)'>该函数呈严格周期循环，隐藏着周期 r（满足 aʳ ≡ 1 mod N）</text><line x1='565' y1='92' x2='565' y2='108' stroke='var(--ec-rose)' stroke-width='1.8'/><polygon points='560,106 565,113 570,106' fill='var(--ec-rose)'/><rect x='400' y='114' width='330' height='46' rx='7' fill='var(--ec-rose)' fill-opacity='0.13' stroke='var(--ec-rose)' stroke-width='1.3'/><text x='565' y='133' text-anchor='middle' font-size='10.8' font-weight='bold' fill='var(--ec-rose)'>第 2 步：量子傅里叶变换（QFT）干涉提取周期 r</text><text x='565' y='150' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>正确周期波峰相长共振，错误相位相消 → 多项式 O(n³) 搞定</text><line x1='565' y1='160' x2='565' y2='176' stroke='var(--ec-rose)' stroke-width='1.8'/><polygon points='560,174 565,181 570,174' fill='var(--ec-rose)'/><rect x='400' y='182' width='330' height='66' rx='7' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='565' y='202' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>第 3 步：初中平方差公式 + 辗转相除法直接破局</text><text x='565' y='220' text-anchor='middle' font-size='10.2' font-family='monospace' fill='var(--ec-rose)'>(aʳ/² - 1)(aʳ/² + 1) ≡ 0 (mod N)</text><text x='565' y='238' text-anchor='middle' font-size='9.8' fill='var(--ec-muted)'>算 gcd(aʳ/² ± 1, N) → 瞬间剥出大质数 p 与 q，私钥 d 暴露！</text></svg>"
+      },
+      "table": {
+        "title": "经典对称密码 vs RSA 密钥位宽与等效安全强度对照表",
+        "headers": ["等效经典安全强度", "对称密钥位宽（AES）", "传统 RSA / DH 模数位宽", "现实工程地位与 2026 状态"],
+        "rows": [
+          ["80 比特（已淘汰）", "—", "RSA-1024", "早已失去安全余量，全网禁签"],
+          ["112 比特（偏薄）", "—", "RSA-2048", "目前存量最广，但低于 128 位基准，NSA 已促淘汰"],
+          ["128 比特（现代基准）", "AES-128", "RSA-3072", "NSA PP-26-4956 过渡期传统底线，运算已明显变重"],
+          ["192 比特（高敏级）", "AES-192", "RSA-7680", "密钥极其庞大，实时握手几乎无人使用"],
+          ["256 比特（抗 Grover）", "AES-256", "RSA-15360", "生成一次密钥耗费数秒，在移动端完全不切实际"]
+        ]
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、当 3072 位的锁太沉重：数学家把目光投向了三次曲线",
+      "paragraphs": [
+        "看一眼上面那张对照表，你立刻就能体会到上世纪八九十年代互联网工程师的抓狂：为了让经典安全强度从 112 比特勉强爬到 128 比特，RSA 钥匙必须从 2048 位暴涨到 3072 位，模幂运算耗时直接翻了三四倍；要是想达到 256 比特等效经典强度，RSA 钥匙竟然要肿胀到惊人的 **15,360 位**——在手机芯片、银行卡 IC 芯片和每秒要处理百万次 HTTPS 建连的云服务器上，这简直像给自行车装了一把重达两吨的铁锁！",
+        "问题出在哪里？因为整数乘法里的普通数域筛法（GNFS）太聪明了，它把 RSA 的安全效率压得太低。于是，1985 年，两位数学家尼尔·科布利茨（Neal Koblitz）与维克托·米勒（Victor Miller）独立提出了一个惊艳绝伦的新想法：如果我们搬离拥挤的整数乘法群，换到高中解析几何里一种看似奇特的三次曲线——**椭圆曲线（Elliptic Curve）**上去定义“点加法”，是不是就能把 3072 位的巨无霸钥匙，一下子浓缩成只有 **256 位** 的精巧水晶钥匙？下一课，我们就踏上这趟迷人的几何魔术之旅。"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "公钥密码从来不是用来加密整部电影的",
+        "body": "哪怕是最快的公钥算法，运算速度也比 AES-256 慢上几百到几千倍。因此真实互联网永远采用**混合加密体制**：只用极其珍贵的公钥魔法在连接开头那几毫秒里，安全商量出一把短短 256 位的临时 AES 钥匙（再给身份盖个章），随后所有网页、视频与聊天流全部交回给第一根支柱 AES-256-GCM 狂奔加密。"
+      },
+      "math_window": {
+        "title": "数理小窗：用高中欧拉定理，亲手算通一遍迷你版 RSA（p=61, q=53）",
+        "paragraphs": [
+          "1. **生成公私钥（造锁）**：选两个小素数 $p = 61$、$q = 53$。\n• 公开模数 $N = 61 \\times 53 = 3233$。\n• 秘密欧拉函数 $\\varphi(N) = (61-1)(53-1) = 60 \\times 52 = 3120$。\n• 选公开加密指数 $e = 17$（与 $3120$ 互质）。\n• 用扩展欧几里得算法求 $17$ 在模 $3120$ 下的乘法逆元 $d$：经精确验算，$17 \\times 2753 = 46801 = 15 \\times 3120 + 1 \\equiv 1 \\pmod{3120}$，故私钥 $d = 2753$！",
+          "2. **公钥加密与私钥解密（实战验算）**：假设我们要秘密发送字母 `A`（ASCII 编码 $m = 65$）。\n• **加密**：发信人只用公开的 $(N=3233, e=17)$，用“快速平方求幂法”把指数 $17$ 拆成二进制 $16 + 1$，只需连续做四次平方模乘即可算完：$$65^2 = 4225 \\equiv 992, \\qquad 65^4 \\equiv 992^2 = 984064 \\equiv 1232 \\pmod{3233}$$ $$65^8 \\equiv 1232^2 = 1517824 \\equiv 1547, \\qquad 65^{16} \\equiv 1547^2 = 2393209 \\equiv 789 \\pmod{3233}$$最后乘上一次 $65^1$：$$c = 65^{17} = 65^{16} \\cdot 65 \\equiv 789 \\times 65 = 51285 = 15 \\times 3233 + 2790 \\equiv 2790 \\pmod{3233}$$密文 $c = 2790$ 诞生！哪怕指数高达几百位，快速平方求幂也只需几百次乘法，一毫秒内瞬间完成。\n• **解密**：收信人拿私钥 $d = 2753$ 计算 $2790^{2753} \\bmod 3233$，因为 $17 \\times 2753 = 1 + 15 \\cdot \\varphi(3233)$，由欧拉定理 $m^{\\varphi(N)} \\equiv 1 \\pmod N$ 直接保证：$$c^d \\equiv (m^e)^d = m^{1 + 15\\varphi(N)} = m \\cdot \\bigl(m^{\\varphi(N)}\\bigr)^{15} \\equiv m \\cdot 1^{15} = 65 \\pmod{3233}$$明文 `65` 毫发无损归来！",
+          "3. **为什么不直接告诉外人 $\\varphi(N)$**？因为一旦外人同时知道 $N = pq$ 与 $\\varphi(N) = pq - (p+q) + 1$，立刻得出两根之和 $p+q = N - \\varphi(N) + 1$，套用初中韦达定理列一元二次方程 $x^2 - (p+q)x + N = 0$，一秒就能解出 $p$ 和 $q$！所以保护 $p, q$ 与保护 $\\varphi(N)$ 完全等价。"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "Diffie-Hellman 借模幂运算 $g^{ab} \\bmod p$ 打破两千年的密钥配送悖论，让素未谋面的双方在窃听者注视下凭空协商出共享秘密。",
+    "RSA 以“大质数相乘容易、分解极难”为单向陷门同时实现公钥加密与数字签名，但生产环境绝不可裸跑教科书公式，必须搭配 OAEP/PSS 随机填充防同态与猜词攻击。",
+    "受经典数域筛法逼迫，RSA 密钥不断膨胀（过渡底线已抬至 3072 位），且因模幂函数暗藏严格周期，终将败给量子 Shor 算法的量子傅里叶周期查找。"
+  ],
+  "glossary": [
+    {
+      "term": "Diffie-Hellman（DH）密钥交换",
+      "brief": "1976 年问世的里程碑协议，利用离散模幂的单向性让通信双方在不安全信道上当众协商出一致的秘密会话密钥。"
+    },
+    {
+      "term": "RSA 公钥密码",
+      "brief": "基于大整数质因数分解难题与欧拉定理的单向陷门公钥体制，既可用于公钥加密，也可反向实现不可伪造的数字签名。"
+    },
+    {
+      "term": "OAEP / PSS 随机填充",
+      "brief": "工业级 RSA 必备的随机化预处理封装，彻底消除确定性加密与乘法同态等教科书 RSA 致命漏洞。"
+    },
+    {
+      "term": "普通数域筛法（GNFS）",
+      "brief": "目前经典计算机上已知最快的通用大整数分解算法，具备亚指数复杂度，迫使 RSA 密钥不断加长至 3072 位以上。"
+    },
+    {
+      "term": "量子 Shor 算法",
+      "brief": "1994 年提出的量子算法，通过量子傅里叶变换在多项式时间内提取模幂或椭圆曲线群周期，彻底瓦解 RSA 与传统 DH/ECC 安全基础。"
+    },
+    {
+      "term": "单向陷门函数（Trapdoor One-Way Function）",
+      "brief": "正向计算极快、逆向求解极难，但只要掌握特定秘密信息（陷门）即可轻松反转的特殊数学函数，是公钥加密的核心机制。"
+    }
+  ]
+}

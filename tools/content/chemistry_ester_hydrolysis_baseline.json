@@ -1,0 +1,671 @@
+{
+  "science_sha256": "d9875fb9d469017c4b9eef5fe0f260ac6558e9261eb1cce783ef6569cad9a2ed",
+  "science_version": "merged-science-e92460d-20261001-v1+nucleic-chemistry-20261002-v1+math-venn-20261002-v1+math-bisection-20261002-v1+physics-sensor-control-20261002-v1+biology-experimental-units-20261002-v1+chemistry-solution-preparation-20261002-v1+math-finite-geometric-sum-20261002-v1+math-weighted-geometric-20261002-v1+physics-spring-process-20261002-v1+math-sequence-representation-20261002-v1",
+  "science_meta": {
+    "lessons": 43,
+    "worked_examples": 86,
+    "worked_steps": 470,
+    "native_diagrams": 13,
+    "unsupported_native_diagrams": 4,
+    "human_reviewed": false,
+    "recovery_scope": "24 verified e92460d authored guides plus the 9 unchanged current guides; scope adapters reuse exact source wording. Not the prior full corpus. Later outline addition: one authored chemistry nucleic-acid lesson, not historical recovery. Later outline deepening: Venn explanations for an existing set topic; no new knowledge point or questions. Later outline deepening: existing bisection examples, stopping branches and a fixed four-halving demonstration. Existing physics sensor topic gains two worked control/verification examples and one fixed circuit/flow visual; original card and questions are unchanged, and real experiment completion is not inferred from simulation. Existing biology experimental-unit topic gains two worked design/data examples and one fixed fictional hierarchy visual; original cards and questions remain unchanged, and diagram use is not evidence of actual experimentation. Existing chemistry solution-preparation topic gains two complete examples and a fixed procedure/n-over-V visual; original card and questions remain unchanged. Models do not certify an actual solution or completion of the required experiment. Existing finite geometric-sum topic gains two fully explained examples and one exponent-aligned visual; original card, definition prerequisite and questions remain unchanged. Finite-sum branches do not certify the entire sequence unit. Existing weighted geometric-sum topic gains one deepened source example and one signed boundary-transfer example with aligned coefficient/value rows; three worked practice answers are reference-gated, while original questions and history remain unchanged. Existing spring experiment gains two worked examples and a fixed-data coordinate visual; original source conditions are separately versioned, numerical answers and IDs stay unchanged, and fictional records are not real experiment completion. Existing sequence definition topic gains table/discrete-point/formula reading for two existing models, with explicit first-term and empty-sum boundaries; all mathematics cards and questions remain unchanged.",
+    "outline_added_ids": [
+      "CHEM-ORGC-0033"
+    ],
+    "outline_deepened_ids": [
+      "MATH-LOGIC-0003",
+      "MATH-FUNC-0018",
+      "PHY-EXP-0023",
+      "BIO-EXPT-0007",
+      "CHEM-EXPT-0008",
+      "MATH-SEQ-0005",
+      "MATH-SEQ-0011",
+      "PHY-EXP-0005",
+      "MATH-SEQ-0001"
+    ]
+  },
+  "science_sources": [
+    {
+      "subject": "physics",
+      "title": "OpenStax Physics 2.4 — Velocity vs. Time Graphs",
+      "url": "https://openstax.org/books/physics/pages/2-4-velocity-vs-time-graphs",
+      "supports": [
+        "PHY-MECH-0004"
+      ],
+      "scope": "速度—时间图像的斜率与位移面积；原创数据和逐差算例由代数独立核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 1, 6.1 — Solving Problems with Newton’s Laws",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws",
+      "supports": [
+        "PHY-MECH-0014"
+      ],
+      "scope": "研究对象、隔离受力图与连接体的牛顿第二定律；原创摩擦参数单独核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Intermediate Algebra 2e, 7.6 — Solve Rational Inequalities",
+      "url": "https://openstax.org/books/intermediate-algebra-2e/pages/7-6-solve-rational-inequalities",
+      "supports": [
+        "MATH-ALG-0004"
+      ],
+      "scope": "分式不等式的定义域、关键点与区间判号。基本不等式指南另给出平方非负的自包含依据与等号检查。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry, 4.3 — Reaction Stoichiometry",
+      "url": "https://openstax.org/books/chemistry/pages/4-3-reaction-stoichiometry",
+      "supports": [
+        "CHEM-BASE-0012"
+      ],
+      "scope": "配平方程式的摩尔计量关系；原创建模明确完全反应与限量条件。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry, 17.1 — Balancing Oxidation-Reduction Reactions",
+      "url": "https://openstax.org/books/chemistry/pages/17-1-balancing-oxidation-reduction-reactions",
+      "supports": [
+        "CHEM-BASE-0013"
+      ],
+      "scope": "氧化失电子、还原得电子与半反应电子配平。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology, 3.4 — Proteins",
+      "url": "https://openstax.org/books/biology/pages/3-4-proteins",
+      "supports": [
+        "BIO-CELL-0008"
+      ],
+      "scope": "氨基酸残基、肽键与脱水连接的结构关系；线性/环状计数和给定质量由原创条件推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 12.3 — Laws of Inheritance",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "supports": [
+        "BIO-GENE-0006"
+      ],
+      "scope": "分离定律、独立分配和遗传概率；原创条件筛选与致死模型已写明全部假设。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 1, 6.3 — Centripetal Force",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+      "supports": [
+        "PHY-MECH-0024"
+      ],
+      "scope": "径向加速度与实际力的合成；绳与杆的约束、强度区间及有限时间边界由本指南在明确模型下推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 2, 8.1 — Capacitors and Capacitance",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+      "supports": [
+        "PHY-EM-0011"
+      ],
+      "scope": "平行板电容、几何结构、场强与电荷面密度关系；原创恒压和孤立电荷守恒分支另行核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Calculus Volume 1, 4.5 — Derivatives and the Shape of a Graph",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "supports": [
+        "MATH-DER-0008"
+      ],
+      "scope": "由导数符号判断区间单调性；原创参数范围、必要性反例和边界立方改写均在解答中自包含证明。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e, 3.3 — Two Basic Rules of Probability",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability",
+      "supports": [
+        "MATH-PROB-0007"
+      ],
+      "scope": "条件概率的乘法与互斥事件加法；原创三来源归一化、无放回抽球和第三次预测由这些关系推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 13.4 — Equilibrium Calculations",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations",
+      "supports": [
+        "CHEM-PRIN-0017"
+      ],
+      "scope": "初始—变化—平衡的组织方式、反应方向和结果核验；本题平衡常数是明确给定的教学条件，非实际温度数据引用。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 14.3 — Relative Strengths of Acids and Bases",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+      "supports": [
+        "CHEM-PRIN-0024"
+      ],
+      "scope": "酸电离平衡、小电离近似与比例检查；本指南将 5% 明确为题目精度约定，并独立检查水电离。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 46.2 — Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "supports": [
+        "BIO-CELL-0028"
+      ],
+      "scope": "总初级生产与扣除生产者呼吸后的净量关系；分段 CO₂ 与明暗瓶 O₂ 场景为原创，暗呼吸替代及全天外推均另列假设。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 11.1 — The Process of Meiosis",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+      "supports": [
+        "BIO-GENE-0002"
+      ],
+      "scope": "减一同源分离、减二姐妹分离及两次分裂间无再次复制；原创染色体与核 DNA 质量计数固定对象和 n/C 基准。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Calculus Volume 1, 4.5 — Derivatives and the Shape of a Graph",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "supports": [
+        "MATH-DER-0010"
+      ],
+      "scope": "导数符号、单调分支与极值；本指南的三次函数参数分类、受限对数方程值域和临界去重均另行完整推导，不引用教材例题。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax University Physics Volume 2, 13.3 — Motional Emf",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf",
+      "supports": [
+        "PHY-EM-0042"
+      ],
+      "scope": "动生电动势、导杆电流与安培力以及机械功率和焦耳热的关系；原创非稳态功率、阻值分热和累计电荷计算在明确模型下推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 15.1 — Precipitation and Dissolution",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+      "supports": [
+        "CHEM-PRIN-0031"
+      ],
+      "scope": "溶度积、离子积、共离子浓度与选择性沉淀判据；原创建模金属及常数为题设数据，去除标准与允许损失的交集另行计算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 45.3 — Environmental Limits to Population Growth",
+      "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+      "supports": [
+        "BIO-ECO-0005"
+      ],
+      "scope": "经典逻辑斯谛模型、环境容纳量和数量超过 K 时的负净增长；原创参数反推、配方极值与两情景的条件改变均由给定方程核算。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e · 4.3 Binomial Distribution",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution",
+      "supports": [
+        "MATH-PROB-0010"
+      ],
+      "scope": "仅核对二项模型的固定次数、独立、同概率条件及均值/方差公式；两组题设、数值、推导和图解为原创。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "math",
+      "title": "OpenStax Introductory Statistics 2e · 4.5 Hypergeometric Distribution",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-5-hypergeometric-distribution",
+      "supports": [
+        "MATH-PROB-0010"
+      ],
+      "scope": "仅核对有限总体不放回抽样的依赖关系；本指南的组合概率、两种方差对比均按原创题设另行推导。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "physics",
+      "title": "OpenStax College Physics 2e, 8.5 — Inelastic Collisions in One Dimension",
+      "url": "https://openstax.org/books/college-physics-2e/pages/8-5-inelastic-collisions-in-one-dimension",
+      "supports": [
+        "PHY-MECH-0044"
+      ],
+      "scope": "完全非弹性碰撞的共同速度、动量与动能的区别；相向车与碰后摩擦滑行的数字、分段推导和图示均为原创，不照搬教材题目。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Chemistry 2e, 17.7 — Electrolysis",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+      "supports": [
+        "CHEM-PRIN-0037"
+      ],
+      "scope": "电荷、法拉第常数与半反应的电子计量；库存耗尽切换、副反应份额和串联参数是本指南明确给出的原创模型条件。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "IUPAC Gold Book — current efficiency (C01458)",
+      "url": "https://goldbook.iupac.org/terms/view/C01458",
+      "supports": [
+        "CHEM-PRIN-0037"
+      ],
+      "scope": "目标电极反应电流与总电流的比值及其与产率的关系；本题只含同向阴极还原反应，无金属再溶解，按题设阶段使用恒定电流效率。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "biology",
+      "title": "OpenStax Biology 2e, 46.2 — Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "supports": [
+        "BIO-ECO-0012"
+      ],
+      "scope": "支持食物网中的能量流、呼吸耗散及生物量与能量流的区别；该书另以生产量比定义 TLTE，本指南不将其等同于题设的同化量比。本文公式口径、简化收支、份额与效率区间均在题目内单独定义。",
+      "accessed": "2026-09-30"
+    },
+    {
+      "subject": "chemistry",
+      "title": "普通高中化学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%889%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+      "printed_pages": [
+        49,
+        51
+      ],
+      "pdf_pages": [
+        52,
+        54
+      ],
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "选择性必修有机化学基础：核酸组成、结构、功能；磷酯键识别与氢键配对。",
+      "original_standard_term": "磷酯键"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.1 — Nucleotides and Nucleic Acids",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-1-nucleotides-and-nucleic-acids",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "核苷/核苷酸、2′糖差异和3′/5′磷酸二酯连接。仅核对基础事实，以下题目、文字与图为原创。",
+      "accessed": "2026-10-02"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.2 — Base Pairing in DNA",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-2-base-pairing-in-dna",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "反向平行、互补配对与常见碱基间氢键模型；计数案例原创。",
+      "accessed": "2026-10-02"
+    },
+    {
+      "title": "普通高中数学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        15
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "scope": "已有集合知识点的Venn图形表达；一则原例扩展图解，一则原创人数情境，不新增刷题。",
+      "subject": "math",
+      "supports": [
+        "MATH-LOGIC-0003"
+      ]
+    },
+    {
+      "title": "普通高中数学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        22
+      ],
+      "pdf_pages": [
+        25
+      ],
+      "scope": "已有二分法知识点的程序框图、区间更新和误差控制；不新增卡片或练习题。",
+      "subject": "math",
+      "supports": [
+        "MATH-FUNC-0018"
+      ]
+    },
+    {
+      "title": "2025物理课标：传感器与简单自动控制实验",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%888%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "bd3df92fb779dbac6ce5bbc55dd4f5f0c9cecd45d34a14b99245739db88ab559",
+      "printed_pages": [
+        29,
+        42
+      ],
+      "pdf_pages": [
+        32,
+        45
+      ],
+      "subject": "physics",
+      "supports": [
+        "PHY-EXP-0023"
+      ],
+      "scope": "传感器与学生必做实验的学习流程支持；示范和图不等于实际实验完成。",
+      "principle_sources": [
+        {
+          "title": "OpenStax University Physics Volume2 §10.2",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+          "supports": "串并联、分压与输入负载原则，原创数值另行核算。"
+        },
+        {
+          "title": "Texas Instruments: CIRCUIT060076 overview",
+          "url": "https://www.ti.com/tool/CIRCUIT060076",
+          "supports": "仅阈值附近噪声与滞回边界；未照搬其反相电路或参数。"
+        }
+      ]
+    },
+    {
+      "id": "biology-experimental-units-20261002",
+      "title": "2025生物学课标：探究设计、如实记录与定量解释",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%8810%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "printed_pages": [
+        6,
+        51,
+        52,
+        57,
+        75
+      ],
+      "pdf_pages": [
+        9,
+        54,
+        55,
+        60,
+        78
+      ],
+      "scope": "Inquiry and evidence requirements; fictional values and unit-count examples are authored teaching models, not official sample-size requirements or completed experiments.",
+      "human_reviewed": false
+    },
+    {
+      "id": "chemistry-solution-preparation-20261002",
+      "title": "2025化学课标：必修配液实验与完整过程",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%889%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "printed_pages": [
+        12,
+        104
+      ],
+      "pdf_pages": [
+        15,
+        107
+      ],
+      "scope": "Required solution-preparation experiment; authored classroom models explain operations and n/V but do not certify real preparation or replace supervised practical work.",
+      "human_reviewed": false
+    },
+    {
+      "id": "math-finite-geometric-sum-20261002",
+      "title": "2025数学课标：探索有限等比数列前n项和",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "scope": "Explore finite geometric sums and applications; current course retains nonzero-term/nonzero-ratio definition. This does not claim all sequence representations or optional induction are covered.",
+      "human_reviewed": false
+    },
+    {
+      "id": "math-weighted-geometric-20261002",
+      "title": "2025数学课标：有限数列求和的探索与应用",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "scope": "Representative finite-sum reasoning beyond the basic geometric formula; does not label this named technique as an independently enumerated official compulsory clause or certify the whole unit.",
+      "human_reviewed": false
+    },
+    {
+      "title": "2025物理课标：弹力实验、探究证据与学生必做实验",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%888%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%89%A9%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "bd3df92fb779dbac6ce5bbc55dd4f5f0c9cecd45d34a14b99245739db88ab559",
+      "printed_pages": [
+        11,
+        12,
+        13,
+        41
+      ],
+      "pdf_pages": [
+        14,
+        15,
+        16,
+        44
+      ]
+    },
+    {
+      "title": "2025数学课标：数列的列表、图像、通项表示与特殊函数",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%883%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "fc9258bb37ed2e052a4b1be608865a5481f770ae7e28ce536e835d2354353f86",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ]
+    }
+  ],
+  "chemistry_sha256": "f5a3bd80f0e1b8069b8e591595d467747988aa95a004b14dec232f8002919961",
+  "chemistry_card": {
+    "id": "CHEM-ORGC-0022",
+    "module": "ORGC",
+    "kb": "chemistry",
+    "nameCn": "酯水解、酚酯与总耗碱量",
+    "nameEn": "",
+    "level": 3,
+    "importance": "important",
+    "prereq": [
+      "CHEM-ORGC-0021",
+      "CHEM-ORGC-0017",
+      "CHEM-ORGC-0020"
+    ],
+    "skillIds": [],
+    "unitIds": [],
+    "what": "酯水解断开酰基与单键氧之间的联系，碱性条件形成羧酸盐；若生成酚或原分子另含酸性基团，还会额外消耗碱。",
+    "why": "总耗碱量是各独立反应当量之和，不等于所有酯基一律只计一，也不等于所有氧一律计一。",
+    "rules": [
+      "普通醇酯碱性完全水解每个酯基通常消耗一摩尔氢氧根。",
+      "酚酯水解生成的酚在足量强碱中可进一步成盐，故对应酯结构总计通常两当量。",
+      "原有羧基、酚羟基等需另计，普通醇羟基不按同法计入。"
+    ],
+    "conditions": [
+      "本卡假设足量强碱、反应完全且无其他可耗碱官能团或副反应；“最大耗碱”须明确反应条件。"
+    ],
+    "formula": "$\\mathrm{CH_3COOC_6H_5+2NaOH\\rightarrow CH_3COONa+C_6H_5ONa+H_2O}$。",
+    "positives": [
+      "苯甲酸甲酯虽含苯环，但水解释放甲醇，不能因此按酚酯计两当量。"
+    ],
+    "negatives": [
+      "凡含苯环的酯水解都消耗两摩尔氢氧化钠。"
+    ],
+    "examples": [
+      {
+        "en": "",
+        "zh": "【原创母题】比较一摩尔乙酸苯酯与一摩尔苯甲酸甲酯在足量强碱中完全反应的耗碱量。",
+        "analysis": "乙酸苯酯生成乙酸盐和酚盐，耗两摩尔氢氧化钠；苯甲酸甲酯生成苯甲酸盐和甲醇，耗一摩尔。关键是氧连接芳环的位置，而非有无苯环。"
+      },
+      {
+        "en": "",
+        "zh": "【原创变式】某分子含一个普通醇酯基、一个游离羧基和一个酚羟基，假设相互不重叠且全反应，一摩尔最多耗多少氢氧化钠？",
+        "analysis": "酯水解一当量、羧基中和一当量、酚羟基成盐一当量，共三摩尔。要先验证结构三者独立，避免同一个氧片段被重复计数。"
+      }
+    ],
+    "examHow": [
+      "有机耗碱量。",
+      "酚酯与普通芳香酯区分。"
+    ],
+    "examTraps": [
+      "含苯环就判酚酯。",
+      "重叠官能团重复计数。"
+    ],
+    "pitfalls": [
+      "若在同一条件下继续耗碱，应计入。",
+      "必须按完整官能团及反应过程计数。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "酸性水解",
+        "diff": "可逆且最终常保留酸与醇，酸催化剂通常不按碱性皂化的净耗碱关系计量。"
+      }
+    ],
+    "typicalErrors": [
+      "水解后生成的官能团不必再考虑→若在同一条件下继续耗碱，应计入。",
+      "一个氧等于一个耗碱位→必须按完整官能团及反应过程计数。"
+    ],
+    "trainItems": [
+      "先画全部水解产物再数耗碱。",
+      "给芳香酯标出酰基侧与醇或酚侧。"
+    ],
+    "testItems": [
+      "闭卷完成本卡两道原创母题，并逐步说明依据。",
+      "能通过产物追踪计算总耗碱，准确区分酚酯和普通芳香酯。"
+    ],
+    "mastery": "能通过产物追踪计算总耗碱，准确区分酚酯和普通芳香酯。",
+    "related": [
+      "CHEM-ORGC-0021",
+      "CHEM-ORGC-0017",
+      "CHEM-ORGC-0020",
+      "CHEM-ORGC-0025",
+      "CHEM-ORGC-0026",
+      "CHEM-ORGC-0032",
+      "CHEM-ORGC-0013",
+      "CHEM-ORGC-0014"
+    ],
+    "reviewRule": "建议初始间隔为0/1/3/7/14/30/60天；闭卷作答正确且能解释条件才延长间隔，猜对或依赖提示保持短间隔，错误缩短间隔；连续2次错误进入REINFORCEMENT并复习前置卡片。此表是可配置的启发式安排，不是对所有学习者均最优的实证结论。",
+    "domain": "有机化学基础",
+    "topic": "含氧与卤代衍生物",
+    "learning_objectives": [
+      "解释酯水解、酚酯与总耗碱量的核心含义，并标明对象与适用条件。",
+      "能用本卡规则完成两道母题并纠正反例。",
+      "能通过产物追踪计算总耗碱，准确区分酚酯和普通芳香酯。"
+    ],
+    "memory_tips": "先水解画产物，再数后续耗碱。",
+    "question_ids": [],
+    "source_refs": [
+      "SR-CHEM-AUTHOR-20260920",
+      "SR-CHEM-SCOPE",
+      "SR-CHEM-SCHEMA"
+    ],
+    "verification_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+  },
+  "chemistry_lesson": {
+    "id": "CHEM-ORGC-0022",
+    "subject": "chemistry",
+    "title": "酯水解、酚酯与总耗碱量",
+    "module": "ORGC",
+    "topic": "含氧与卤代衍生物",
+    "objectives": [
+      "解释酯水解、酚酯与总耗碱量的核心含义，并标明对象与适用条件。",
+      "能用本卡规则完成两道母题并纠正反例。",
+      "完成本课两道核心题，对照解析说明依据；指出一处易错点，并标记仍有疑惑的题目。"
+    ],
+    "prerequisites": [
+      "CHEM-ORGC-0021",
+      "CHEM-ORGC-0017",
+      "CHEM-ORGC-0020"
+    ],
+    "related": [
+      "CHEM-ORGC-0021",
+      "CHEM-ORGC-0017",
+      "CHEM-ORGC-0020",
+      "CHEM-ORGC-0025",
+      "CHEM-ORGC-0026",
+      "CHEM-ORGC-0032",
+      "CHEM-ORGC-0013",
+      "CHEM-ORGC-0014"
+    ],
+    "question_ids": [
+      "CHEM-ORGC-0022-APPLY-1",
+      "CHEM-ORGC-0022-APPLY-2"
+    ],
+    "extension_ids": [],
+    "worked_examples": [],
+    "minutes": 35,
+    "completion": "两道核心题各标记“学会了”或“有疑惑”，自动保存本课进度并安排复习。",
+    "tasks": [
+      {
+        "title": "理解概念与条件",
+        "minutes": 7,
+        "goal": "解释酯水解、酚酯与总耗碱量的核心含义，并标明对象与适用条件。"
+      },
+      {
+        "title": "完成两道核心题",
+        "minutes": 25,
+        "goal": "先独立思考，再展开参考；解释所用规律，并逐题标记学会或疑惑。"
+      },
+      {
+        "title": "检查易错点与知识联系",
+        "minutes": 3,
+        "goal": "用一条易错点检查思路；有疑惑的内容留在记录中，按到期日期复习。"
+      }
+    ]
+  },
+  "chemistry_questions": {
+    "CHEM-ORGC-0022-APPLY-1": {
+      "id": "CHEM-ORGC-0022-APPLY-1",
+      "knowledge_id": "CHEM-ORGC-0022",
+      "subject": "chemistry",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "比较一摩尔乙酸苯酯与一摩尔苯甲酸甲酯在足量强碱中完全反应的耗碱量。",
+      "context": "",
+      "answer": "乙酸苯酯生成乙酸盐和酚盐，耗两摩尔氢氧化钠；苯甲酸甲酯生成苯甲酸盐和甲醇，耗一摩尔。关键是氧连接芳环的位置，而非有无苯环。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "化学知识库原创例题转练习",
+      "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    },
+    "CHEM-ORGC-0022-APPLY-2": {
+      "id": "CHEM-ORGC-0022-APPLY-2",
+      "knowledge_id": "CHEM-ORGC-0022",
+      "subject": "chemistry",
+      "type": "open",
+      "stage": "practice",
+      "prompt": "某分子含一个普通醇酯基、一个游离羧基和一个酚羟基，假设相互不重叠且全反应，一摩尔最多耗多少氢氧化钠？",
+      "context": "同课基础情境：比较一摩尔乙酸苯酯与一摩尔苯甲酸甲酯在足量强碱中完全反应的耗碱量。",
+      "answer": "酯水解一当量、羧基中和一当量、酚羟基成盐一当量，共三摩尔。要先验证结构三者独立，避免同一个氧片段被重复计数。",
+      "rubric": [
+        "说明依据与适用条件，再对照参考过程检查。"
+      ],
+      "source": "化学知识库原创例题转练习",
+      "review_status": "STRUCTURE_OK_CONTENT_REVIEW_PENDING"
+    }
+  },
+  "renderer_before_sha256": "783a20a9dbf434f4142cab2eef0902f1b60bf5bfee1f5ae0068f7430f5a8a54d",
+  "submission_sha256": "7f4794d5ecf7453b825afccf5c925c3bed8d56da7ff06e5b3579d887c16a7413",
+  "svg_sha256": "a8efd71a4f9b8698bbbedf2ca0c9ba92f7ac9420843b47419976b95ed6119e10",
+  "renderer_after_sha256": "af3124bb9d2a67a52cce9c2613076347486b5c59969557e4dff9a23e68601d50",
+  "visual_fragment_sha256": "49ef41e7b49c8bfae6c3e88f85394debb0ddc0afc1ac65e68f39c0c742594090",
+  "chemistry_bytes_sha256": "196d77e84077686aed047e75e321051d5948906c4b6b447d6540b168794600cc"
+}

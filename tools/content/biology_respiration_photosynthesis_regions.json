@@ -1,0 +1,780 @@
+{
+  "knowledge_ids": [
+    "BIO-CELL-0022",
+    "BIO-CELL-0023",
+    "BIO-CELL-0024",
+    "BIO-CELL-0025",
+    "BIO-CELL-0026"
+  ],
+  "lessons": {
+    "BIO-CELL-0022": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01",
+            "Q-BIO-CELL-0021-T01",
+            "BIO-CELL-0023-APPLY",
+            "Q-BIO-CELL-0023-T01",
+            "Q-BIO-CELL-0030-T01",
+            "BIO-CELL-0030-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：乳酸；本题核心机制、计算或边界已讲解。；/pitfalls/1：O2=CO2；标题/易错/回顾暴露关键方法或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：耗氧/6；本题核心机制、计算或边界已讲解。；/recap/0：气体账；标题/易错/回顾暴露关键方法或结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0021-T01",
+              "knowledge_id": "BIO-CELL-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：后续步骤再生NAD+；关键局部：发酵再生糖酵解受体，支持短时不直接用氧过程。"
+            },
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：酒精发酵对应2份乙醇和2份CO2；局部context：低氧时CO2回升可来自酒精途径。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0023-T01",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：酒精发酵对应2份乙醇；局部：乙醇可来自发酵，但不证明全部损伤原因。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：不改变这两个气体的差值；关键局部：零净气体差不能排除乳酸等不显气体的途径。；/pitfalls/1：O2=CO2不能排除乳酸发酵；关键局部：装置净气体为零不排除隐蔽支路。"
+            },
+            {
+              "question_id": "BIO-CELL-0030-APPLY",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：气体溶解与吸收剂可改变读数含义；局部context：吸收剂改变净气体读数，未给装置差值的完整计算。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0030-T01",
+            "Q-BIO-CELL-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。乳酸途径不直接形成CO2，其并行存在可不改变O2与CO2相等的现象，需独立测乳酸或底物消耗。；完整原题及逐步答案已展示。；e1-question/exposures：本题原题摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：第二题排除乳酸途径才可唯一算总用糖的边界已提前说明。；e1-conclusion/exposures：第二题排除乳酸途径才可唯一算总用糖的边界已提前说明。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0030-T01",
+              "knowledge_id": "BIO-CELL-0030",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：不改变两者差值；关键局部：相等气体不能排除无气体支路。；e1-analysis/exposures：关键局部：气体差值不能排除乳酸。；e1-conclusion/exposures：关键局部：重复右图的隐藏支路提示。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0022-T01",
+            "BIO-CELL-0023-APPLY",
+            "BIO-CELL-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：有氧用糖2毫摩尔，酒精发酵用糖3毫摩尔，总计5毫摩尔；这个总量只在题目排除其他途径时成立。；完整原题及逐步答案已展示。；e2-question/exposures：本题原题摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。；e2-conclusion/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/2：酒精发酵贡献；局部context：CO2可来自发酵。；e2-question/exposures：局部context：发酵可贡献CO2，不说明该果实已经确证。；e2-analysis/exposures：局部context：额外CO2与发酵相联系。；e2-conclusion/exposures：局部context：额外CO2与发酵相联系。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0023": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0023-APPLY",
+            "Q-BIO-CELL-0023-T01",
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：Q/10；本题核心机制、计算或边界已讲解。；/pitfalls/0：单位质量；标题/易错/回顾暴露关键方法或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0023-T01",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：第一组；本题核心机制、计算或边界已讲解。；/title：低耗氧不是唯一好指标；标题/易错/回顾暴露关键方法或结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：酒精发酵增强；局部context：CO2来源不能只归有氧，未解6/10的具体计量。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：酒精发酵增强；局部：酒精途径可贡献CO2，未给两途径定量。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0023-APPLY",
+            "Q-BIO-CELL-0023-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：在相同含水量和测量条件等前提下，10克组单位质量耗氧率为20克组两倍。；完整原题及逐步答案已展示。；e1-question/exposures：本题原题摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0023-T01",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0023-T01",
+            "BIO-CELL-0022-APPLY",
+            "Q-BIO-CELL-0022-T01",
+            "BIO-CELL-0023-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0023-T01",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能。低耗氧伴乙醇积累和组织损伤可能是异常低氧代谢，需综合活性、品质、失水和腐败等指标，不能只用气体读数评最佳。；完整原题及逐步答案已展示。；e2-question/exposures：本题原题摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。；e2-conclusion/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0022-APPLY",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：低氧可能限制有氧途径并改变发酵；局部context：存在不同呼吸途径与气体来源。；e2-analysis/exposures：局部context：低氧代谢可包含发酵。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0022-T01",
+              "knowledge_id": "BIO-CELL-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：低氧可能限制有氧途径并改变发酵；局部：有氧与发酵区分，不给定量。；e2-analysis/exposures：局部：有氧以外还可有发酵，不提供计量公式。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0023-APPLY",
+            "Q-BIO-CELL-0023-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0023-T01",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0023-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0023-APPLY",
+              "knowledge_id": "BIO-CELL-0023",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0024": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0024-APPLY",
+            "Q-BIO-CELL-0024-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0024-APPLY",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：纸上；本题核心机制、计算或边界已讲解。；/pitfalls/0：样品线；标题/易错/回顾暴露关键方法或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0024-T01",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：0.75；本题核心机制、计算或边界已讲解。；/recap/1：0.75；标题/易错/回顾暴露关键方法或结论。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0024-APPLY",
+            "Q-BIO-CELL-0024-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0024-APPLY",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：优先检查色素线是否被液面淹没，或纸固定/上样异常使色素洗入溶剂；不能只由少色带断言无色素。；完整原题及逐步答案已展示。；e1-question/exposures：本题原题摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0024-T01",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0024-T01",
+            "BIO-CELL-0024-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0024-T01",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：甲迁移率0.75，乙0.50；甲相对迁移更远，但不能据此比较原始含量，需校准定量方法。；完整原题及逐步答案已展示。；e2-question/exposures：本题原题摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0024-APPLY",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。；e2-conclusion/exposures：本题完整原对象context所需的相关计算方法或机制已局部提示；不把不同数值当同一题。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0024-APPLY",
+            "Q-BIO-CELL-0024-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0024-APPLY",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0024-T01",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0024-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0024-APPLY",
+              "knowledge_id": "BIO-CELL-0024",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0025": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0025-APPLY",
+            "Q-BIO-CELL-0025-T01",
+            "BIO-CELL-0026-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：梯度；本题核心机制、计算或边界已讲解。；/pitfalls/2：因果链；标题/易错/回顾暴露关键方法或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0025-T01",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：分离类囊体；本题核心机制、计算或边界已讲解。；/pitfalls/1：能放氧；标题/易错/回顾暴露关键方法或结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：ATP合成也可能受限；关键局部：光反应供能受限影响后续受体再生。；/recap/0：ATP/NADPH；局部：光反应产物与碳同化联系。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：碳还原和受体再生；关键局部：还原与受体再生依赖供能。；/recap/0：ATP/NADPH；局部：后续阶段的能量/还原力来自光反应。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：ATP合成受限；局部context：遮光相关ATP减少可限制碳还原，未完整给C3/C5趋势。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：ATP合成受限；局部：ATP改变可影响碳还原，不能只想CO2一条原因。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：碳还原和受体再生等需ATP环节；局部：ATP不足影响具体合成与再生反应。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0025-APPLY",
+            "BIO-CELL-0026-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0025-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：梯度消散可限制ATP合成，继而限制需ATP的碳还原和受体再生，降低碳同化；还要检测NADPH、膜与酶，排除或识别其他影响。；完整原题及逐步答案已展示。；e1-question/exposures：本题原题摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0025-T01",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：受体再生；关键局部：受体再生依赖ATP。；e1-analysis/exposures：关键局部：供能不足影响还原与再生。；e1-conclusion/exposures：关键局部：重复右图给ATP供给限制。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：碳还原与受体再生；关键局部：还原受限关联再生不足。；e1-analysis/exposures：关键局部：还原与再生关联。；e1-conclusion/exposures：重复分区图显示ATP供给与碳同化相联系，局部提示还原/再生供能背景，未给C3/C5的全部趋势。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：ATP供应；局部context：供能降低可限制碳还原。；e1-analysis/exposures：局部context：光反应相关ATP不足影响后续还原。；e1-conclusion/exposures：局部context：光反应相关ATP不足影响后续还原。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：ATP供应；局部：消耗环节受供能影响是另一类原因。；e1-analysis/exposures：局部：供能变化可影响三碳物消耗，不唯一归CO2。；e1-conclusion/exposures：局部：供能变化可影响三碳物消耗，不唯一归CO2。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/2：需要ATP；局部：ATP不足会影响特定合成反应。；e1-analysis/exposures：局部：ATP不足影响合成/再生过程。；e1-conclusion/exposures：局部：ATP不足影响合成/再生过程。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0025-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0025-T01",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能否定。类囊体可进行相应光反应，而成糖还需基质碳同化酶系、CO2等；单一分离组分不必完成全过程。；完整原题及逐步答案已展示。；e2-question/exposures：本题原题摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0025-APPLY",
+            "Q-BIO-CELL-0025-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0025-T01",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0025-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-CELL-0026": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-CELL-0026-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "BIO-CELL-0025-APPLY",
+            "Q-BIO-CELL-0025-T01",
+            "BIO-CELL-0027-APPLY",
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：缺少能量与还原力；本题核心机制、计算或边界已讲解。；/recap/0：能量条件；标题/易错/回顾暴露关键方法或结论。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：三碳物还原受阻；本题核心机制、计算或边界已讲解。；/pitfalls/2：C3增加；标题/易错/回顾暴露关键方法或结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：还原和再生缺少能量与还原力；关键局部：ATP/NADPH供给受限的下游影响。；/recap/0：能量条件；局部：碳循环持续依赖供能。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0025-T01",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：叶绿体基质；局部：碳同化场所不在孤立类囊体膜本身。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：缺少能量与还原力；关键局部context：缺光反应产物可限制还原与受体再生。；/pitfalls/2：短时C3增加、C5下降；关键局部context：碳还原受限的短时趋势。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：三碳物还原受阻；关键局部：C3积累可来自消耗受阻，不必只有CO2增加。；/pitfalls/2：短时C3增加、C5下降；关键局部：同一C3趋势有条件，不唯一定位CO2。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：还原和再生缺少能量；局部：ATP供给不足影响耗能合成过程。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-CELL-0026-APPLY",
+            "BIO-CELL-0025-APPLY",
+            "BIO-CELL-0027-APPLY",
+            "BIO-CELL-0020-APPLY",
+            "Q-BIO-CELL-0026-T01",
+            "Q-BIO-CELL-0027-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：还原与再生缺ATP和NADPH，已有五碳受体消耗后回补不足；CO2只提供碳源，不能代替能量和还原力，因此循环难长期维持。；完整原题及逐步答案已展示。；e1-question/exposures：本题原题摘要及图示；e1-analysis/exposures：本题分析或结论；e1-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：同课两题共享还原/再生受限和受体消耗机制，当前图面对另一题已有局部提示。；e1-conclusion/exposures：同课两题共享还原/再生受限和受体消耗机制，当前图面对另一题已有局部提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：ATP和NADPH；关键局部：光反应产物与后续过程相联系。；e1-analysis/exposures：关键局部：供能不足的下游过程。；e1-conclusion/exposures：关键局部：图示还原和受体回补限制。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：三碳物还原；关键局部context：还原受限使形成/消耗失衡。；e1-analysis/exposures：关键局部context：还原受阻对应碳循环供给变化。；e1-conclusion/exposures：关键局部context：还原受阻对应碳循环供给变化。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：能量与还原力；局部：ATP供应不足的下游影响。；e1-question/exposures：局部：具体耗能循环受ATP供给影响，题设本身尚非完整后果。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：右图给出CO2增加之外的还原消耗受阻机制，局部提示C3增多不可唯一归因。；e1-conclusion/exposures：右图给出CO2增加之外的还原消耗受阻机制，局部提示C3增多不可唯一归因。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-CELL-0026-T01",
+            "Q-BIO-CELL-0027-T01",
+            "BIO-CELL-0025-APPLY",
+            "BIO-CELL-0027-APPLY",
+            "BIO-CELL-0026-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：在其他条件短时不变的模型中，三碳物形成继续而还原消耗受阻，趋积累；五碳受体被消耗且再生不足，趋下降。长期趋势不能直接照搬。；完整原题及逐步答案已展示。；e2-question/exposures：本题原题摘要及图示；e2-analysis/exposures：本题分析或结论；e2-conclusion/exposures：本题分析或结论"
+            },
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：同课两题共享还原/再生受限和受体消耗机制，当前图面对另一题已有局部提示。；e2-conclusion/exposures：同课两题共享还原/再生受限和受体消耗机制，当前图面对另一题已有局部提示。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0027-T01",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：三碳物主要消耗方向减弱；关键局部：给出C3增加的非CO2原因。；e2-analysis/exposures：关键局部：C3消耗受阻可积累，非CO2唯一原因。；e2-conclusion/exposures：关键局部：重复右图保留C3增加的另一机制。"
+            },
+            {
+              "question_id": "BIO-CELL-0025-APPLY",
+              "knowledge_id": "BIO-CELL-0025",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：关键局部：图示还原和受体回补限制。；e2-conclusion/exposures：关键局部：图示还原和受体回补限制。"
+            },
+            {
+              "question_id": "BIO-CELL-0027-APPLY",
+              "knowledge_id": "BIO-CELL-0027",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：关键局部context：还原受阻对应碳循环供给变化。；e2-conclusion/exposures：关键局部context：还原受阻对应碳循环供给变化。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-CELL-0026-APPLY",
+            "Q-BIO-CELL-0026-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0026-T01",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-CELL-0026-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0026-APPLY",
+              "knowledge_id": "BIO-CELL-0026",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

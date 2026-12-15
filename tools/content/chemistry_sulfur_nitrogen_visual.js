@@ -1,0 +1,8 @@
+  // Fixed accepted full explanation SVGs. Never used as question-preview figures.
+  function chemistrySulfurNitrogen(v){
+    var registry={"CHEM-ELEM-0018": {"asset": "assets/diagrams/sulfur-nitrogen-reaction-stages-five-CHEM-ELEM-0018.svg", "width": 900, "height": 2790, "alt": "硫氮物种与反应阶段完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0019": {"asset": "assets/diagrams/sulfur-nitrogen-reaction-stages-five-CHEM-ELEM-0019.svg", "width": 900, "height": 2800, "alt": "硫氮物种与反应阶段完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0020": {"asset": "assets/diagrams/sulfur-nitrogen-reaction-stages-five-CHEM-ELEM-0020.svg", "width": 900, "height": 2760, "alt": "硫氮物种与反应阶段完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0021": {"asset": "assets/diagrams/sulfur-nitrogen-reaction-stages-five-CHEM-ELEM-0021.svg", "width": 900, "height": 2780, "alt": "硫氮物种与反应阶段完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}, "CHEM-ELEM-0022": {"asset": "assets/diagrams/sulfur-nitrogen-reaction-stages-five-CHEM-ELEM-0022.svg", "width": 900, "height": 2850, "alt": "硫氮物种与反应阶段完整讲解图，含两道原题分析和结论；完整备用文字与图共同受保存门控。"}};
+    if(v.source!=='fixed-accepted-chemistry-sulfur-nitrogen' || !Object.prototype.hasOwnProperty.call(registry,v.knowledge_id))return null;
+    var item=registry[v.knowledge_id];if(v.asset!==item.asset)return null;
+    var img=h('img',{src:item.asset,alt:item.alt,width:item.width,height:item.height,style:{width:item.width+'px',minWidth:item.width+'px',maxWidth:'none',height:'auto',display:'block'}});
+    return h('div.chemistry-sulfur-nitrogen',[h('p.hint',{text:'完整讲解图包含两题分析与结论，保存接触记录后显示。窄屏可在图内左右滑动；图片失败时完整文字说明仍保留。'}),h('div',{role:'region',tabindex:0,'aria-label':'硫氮反应阶段完整讲解图，窄屏可左右查看',style:{maxWidth:'100%',overflowX:'auto'}},[img])]);
+  }

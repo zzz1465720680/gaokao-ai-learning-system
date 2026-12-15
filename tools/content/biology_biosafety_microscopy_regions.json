@@ -1,0 +1,1102 @@
+{
+  "knowledge_ids": [
+    "BIO-TECH-0025",
+    "BIO-TECH-0026",
+    "BIO-TECH-0027",
+    "BIO-TECH-0028",
+    "BIO-EXPT-0001"
+  ],
+  "lessons": {
+    "BIO-TECH-0025": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-TECH-0025-APPLY",
+            "Q-BIO-TECH-0025-T01",
+            "BIO-TECH-0010-APPLY",
+            "BIO-TECH-0019-APPLY",
+            "BIO-TECH-0018-APPLY",
+            "Q-BIO-TECH-0019-T01",
+            "BIO-TECH-0022-APPLY",
+            "BIO-TECH-0023-APPLY",
+            "Q-BIO-TECH-0023-T01",
+            "Q-BIO-GENE-0024-T01",
+            "BIO-GENE-0024-APPLY",
+            "BIO-GENE-0025-APPLY",
+            "Q-BIO-GENE-0025-T01",
+            "BIO-TECH-0013-APPLY",
+            "BIO-TECH-0016-APPLY",
+            "Q-BIO-TECH-0024-T01",
+            "Q-BIO-TECH-0022-T01",
+            "BIO-TECH-0021-APPLY",
+            "Q-BIO-EXPT-0006-T01",
+            "BIO-EXPT-0006-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0025-APPLY",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：未测DNA不能画成乙已经缺失；本题核心判断与推导已讲解。；/recap/0：甲有效乙无效，只能从功能差异出发分层核查，不能直接断DNA缺失。；回顾含本题结论。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0025-T01",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：局部阳性不能保证全身细胞或全部配子都具有该改变；本题核心判断与推导已讲解。；/recap/1：部分细胞改变不能保证全身与全部配子相同。；回顾含本题结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0010-APPLY",
+              "knowledge_id": "BIO-TECH-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；/pitfalls/1：功能未出现不等于DNA必然缺失；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；/recap/0：功能差异；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。"
+            },
+            {
+              "question_id": "BIO-TECH-0019-APPLY",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；/pitfalls/1：功能未出现不等于DNA必然缺失；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；/recap/0：功能差异；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。"
+            },
+            {
+              "question_id": "BIO-TECH-0018-APPLY",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：DNA、RNA、蛋白质和功能四层；序列存在与可表达分开的局部；不解反向插入的方向读码全部条件或抗性context。；/concepts/2/body：DNA存在与序列、转录；序列存在与可表达分开的局部；不解反向插入的方向读码全部条件或抗性context。；/concepts/3/body：DNA存在不保证有mRNA；序列存在与可表达分开的局部；不解反向插入的方向读码全部条件或抗性context。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0019-T01",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：资源条件或蛋白稳定性；RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。；/concepts/3/body：mRNA存在也不保证蛋白足量、有正确折叠或所需修饰；RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0022-APPLY",
+              "knowledge_id": "BIO-TECH-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：资源条件或蛋白稳定性；RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。；/concepts/3/body：mRNA存在也不保证蛋白足量、有正确折叠或所需修饰；RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0023-APPLY",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：蛋白量及状态、最终功能各需对应证据；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；/concepts/3/body：蛋白量与单位量活性不同；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0023-T01",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：蛋白量及状态、最终功能各需对应证据；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；/concepts/3/body：蛋白量与单位量活性不同；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0024-T01",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：蛋白量及状态、最终功能各需对应证据；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；/concepts/3/body：蛋白量与单位量活性不同；DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/concepts/3/body：末端功能不能唯一反推上游转录；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/recap/0：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-GENE-0025-APPLY",
+              "knowledge_id": "BIO-GENE-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/concepts/3/body：末端功能不能唯一反推上游转录；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/recap/0：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0025-T01",
+              "knowledge_id": "BIO-GENE-0025",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/concepts/3/body：末端功能不能唯一反推上游转录；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/recap/0：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-TECH-0013-APPLY",
+              "knowledge_id": "BIO-TECH-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/concepts/3/body：末端功能不能唯一反推上游转录；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/recap/0：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-TECH-0016-APPLY",
+              "knowledge_id": "BIO-TECH-0016",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/concepts/3/body：末端功能不能唯一反推上游转录；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；/recap/0：功能差异；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0024-T01",
+              "knowledge_id": "BIO-TECH-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：蛋白量与单位量活性不同；总表达量与单位量活性区分局部，未证明单分子性能提高或保持不变。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0022-T01",
+              "knowledge_id": "BIO-TECH-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：不能用一个采样百分比直接替代所有组织、所有配子或稳定遗传比例；短期/取样指标不自动替代稳定遗传指标的局部；未展示40%与8%算术。"
+            },
+            {
+              "question_id": "BIO-TECH-0021-APPLY",
+              "knowledge_id": "BIO-TECH-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：实际序列是否符合题定目标；序列身份需要序列证据的局部；未给电泳条带特异性、分子数或迁移context全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0006-T01",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：末端功能不能唯一反推上游转录；功能结果不唯一确定上游机制的局部，未解补救实验与直接催化判据全部问题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0006-APPLY",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：资源条件或蛋白稳定性不匹配均可使输出不足；无输出也可能条件不匹配的局部，未列植物器官形成的全部条件或受体补回context。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-TECH-0025-APPLY",
+            "BIO-TECH-0010-APPLY",
+            "BIO-TECH-0019-APPLY",
+            "BIO-TECH-0018-APPLY",
+            "BIO-GENE-0024-APPLY",
+            "BIO-GENE-0025-APPLY",
+            "Q-BIO-GENE-0025-T01",
+            "BIO-TECH-0013-APPLY",
+            "BIO-TECH-0016-APPLY",
+            "Q-BIO-EXPT-0006-T01",
+            "BIO-EXPT-0006-APPLY",
+            "Q-BIO-TECH-0019-T01",
+            "BIO-TECH-0022-APPLY",
+            "BIO-TECH-0023-APPLY",
+            "Q-BIO-TECH-0023-T01",
+            "Q-BIO-TECH-0025-T01",
+            "Q-BIO-GENE-0024-T01",
+            "BIO-TECH-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0025-APPLY",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不必然。乙功能无效不足证明模块DNA缺失，需DNA到功能的分层证据。；本题完整原题与逐步解答已展示。；e1-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e1-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e1-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0025-T01",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0010-APPLY",
+              "knowledge_id": "BIO-TECH-0010",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：功能无效不足证明模块DNA缺失；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；e1-question/exposures：无输出不证明DNA缺失的同义提示已在题设图出现；未解植物条件或mRNA来源context全题。；e1-analysis/exposures：未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；e1-conclusion/exposures：未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。"
+            },
+            {
+              "question_id": "BIO-TECH-0019-APPLY",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：功能无效不足证明模块DNA缺失；未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；e1-question/exposures：无输出不证明DNA缺失的同义提示已在题设图出现；未解植物条件或mRNA来源context全题。；e1-analysis/exposures：未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。；e1-conclusion/exposures：未表达/无功能不等于遗传信息缺失的局部；TECH19为prompt同义，TECH10为形态输出同义，未解其全部context。"
+            },
+            {
+              "question_id": "BIO-TECH-0018-APPLY",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：序列、转录、蛋白、功能四层；序列存在与可表达分开的局部；不解反向插入的方向读码全部条件或抗性context。；/examples/0/transfer：证据层次；图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-question/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-analysis/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-conclusion/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。"
+            },
+            {
+              "question_id": "BIO-GENE-0024-APPLY",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；e1-analysis/exposures：表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-GENE-0025-APPLY",
+              "knowledge_id": "BIO-GENE-0025",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；e1-analysis/exposures：表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0025-T01",
+              "knowledge_id": "BIO-GENE-0025",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；e1-analysis/exposures：表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-TECH-0013-APPLY",
+              "knowledge_id": "BIO-TECH-0013",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；e1-analysis/exposures：表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "BIO-TECH-0016-APPLY",
+              "knowledge_id": "BIO-TECH-0016",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。；e1-analysis/exposures：表型/输出与遗传机制分开的局部方法提示；未证明具体突变、稳定表观传递、核来源或家系来源。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0006-T01",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：不由输出唯一反推遗传信息；功能结果不唯一确定上游机制的局部，未解补救实验与直接催化判据全部问题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0006-APPLY",
+              "knowledge_id": "BIO-EXPT-0006",
+              "scope": "partial-answer",
+              "detail": "/examples/0/assumptions/1：宿主调控、资源与蛋白状态等不同解释；无输出也可能条件不匹配的局部，未列植物器官形成的全部条件或受体补回context。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0019-T01",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：证据层次；图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-question/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-analysis/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-conclusion/exposures：RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0022-APPLY",
+              "knowledge_id": "BIO-TECH-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：证据层次；图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-question/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-analysis/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-conclusion/exposures：RNA/导入层不保证天然蛋白功能的局部；未给分泌等全链具体事实或稳定新品种context全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0023-APPLY",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：证据层次；图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-question/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-analysis/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；e1-conclusion/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0023-T01",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：证据层次；图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-question/exposures：图表将DNA、转录、蛋白状态、功能分层，构成局部方法提示；未给各题方向、修饰、稳定遗传或两个机制全部答案。；e1-analysis/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；e1-conclusion/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0024-T01",
+              "knowledge_id": "BIO-GENE-0024",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。；e1-conclusion/exposures：DNA/RNA/蛋白量/活性分层或蛋白稳定性候选的局部；不据候选反推具体处理已发生，也未完整解mRNA积累的两个机制。"
+            },
+            {
+              "question_id": "BIO-TECH-0021-APPLY",
+              "knowledge_id": "BIO-TECH-0021",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：序列身份需要序列证据的局部；未给电泳条带特异性、分子数或迁移context全题。；e1-conclusion/exposures：序列身份需要序列证据的局部；未给电泳条带特异性、分子数或迁移context全题。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-TECH-0025-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-TECH-0025-T01",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能保证。可能嵌合或谱系差异，须分别核实组织范围与生殖细胞贡献。；本题完整原题与逐步解答已展示。；e2-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e2-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e2-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-TECH-0025-APPLY",
+            "Q-BIO-TECH-0025-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0025-APPLY",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0025-T01",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-TECH-0025-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0025-APPLY",
+              "knowledge_id": "BIO-TECH-0025",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-TECH-0026": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-TECH-0026-APPLY",
+            "Q-BIO-TECH-0026-T01",
+            "Q-BIO-CELL-0009-T01",
+            "BIO-TECH-0021-APPLY",
+            "BIO-CELL-0010-APPLY",
+            "Q-BIO-CELL-0010-T01",
+            "Q-BIO-EXPT-0005-T01",
+            "Q-BIO-TECH-0018-T01",
+            "Q-BIO-EXPT-0011-T01",
+            "Q-BIO-EXPT-0013-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0026-APPLY",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：不能称已得到高纯度完整DNA；本题核心判断与推导已讲解。；/recap/0：较高分子DNA信号加杂带，不能认证高纯度和完整性。；回顾含本题结论。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0026-T01",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：若仅留上清，会丢失主要目标DNA；本题核心判断与推导已讲解。；/recap/1：DNA已转沉淀时只保留上清会丢失主要目标。；回顾含本题结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0009-T01",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：样品中存在相应DNA；化学成分存在不证明混合样品纯度/来源的局部，未给病毒两类遗传物质归属全题。；/concepts/3/body：不能以单一总信号或外观作为纯度；化学成分存在不证明混合样品纯度/来源的局部，未给病毒两类遗传物质归属全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0021-APPLY",
+              "knowledge_id": "BIO-TECH-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：大小相似不等于每个碱基正确；电泳尺度不认证序列和全部质量的局部，不给context分子数、大小迁移全解。"
+            },
+            {
+              "question_id": "BIO-CELL-0010-APPLY",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：已知目标物阳性对照用于确认体系能检出；阳性能力与背景对照的局部；CELL10-APPLY只对应context失效试剂，未给铜盐干扰和具体处理全部解答。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0010-T01",
+              "knowledge_id": "BIO-CELL-0010",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：已知目标物阳性对照用于确认体系能检出；阳性能力与背景对照的局部；CELL10-APPLY只对应context失效试剂，未给铜盐干扰和具体处理全部解答。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0005-T01",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：已知目标物阳性对照用于确认体系能检出；阳性能力与背景对照的局部；CELL10-APPLY只对应context失效试剂，未给铜盐干扰和具体处理全部解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0018-T01",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：所有样品无信号不能直接证明无目标；未检出需核检测体系的局部，不给空载体、片段缺失及抗性筛选全解。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0011-T01",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：所有样品无信号不能直接证明无目标；未检出不等于不存在的局部，不解活动快慢采样偏差与重复方案全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0013-T01",
+              "knowledge_id": "BIO-EXPT-0013",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：样品本底、试剂背景与真实目标信号；空白与信号分开的方法提示，不给重复扣空白或0.6/3题值答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-TECH-0026-APPLY",
+            "Q-BIO-TECH-0026-T01",
+            "Q-BIO-CELL-0009-T01",
+            "BIO-TECH-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0026-APPLY",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。支持存在DNA，但杂带及未测成分使纯度、完整性仍需进一步核查。；本题完整原题与逐步解答已展示。；e1-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e1-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e1-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0026-T01",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-CELL-0009-T01",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "e1-question/exposures：化学成分存在不证明混合样品纯度/来源的局部，未给病毒两类遗传物质归属全题。；e1-analysis/exposures：化学成分存在不证明混合样品纯度/来源的局部，未给病毒两类遗传物质归属全题。；e1-conclusion/exposures：化学成分存在不证明混合样品纯度/来源的局部，未给病毒两类遗传物质归属全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0021-APPLY",
+              "knowledge_id": "BIO-TECH-0021",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：电泳尺度不认证序列和全部质量的局部，不给context分子数、大小迁移全解。；e1-conclusion/exposures：电泳尺度不认证序列和全部质量的局部，不给context分子数、大小迁移全解。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-TECH-0026-T01",
+            "BIO-TECH-0026-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-TECH-0026-T01",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：只留上清会丢失主要目标DNA；此步应按题设回收沉淀，不机械套用取滤液。；本题完整原题与逐步解答已展示。；e2-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e2-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e2-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "BIO-TECH-0026-APPLY",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：context局部：前步液相过滤后保留滤液，后步沉淀转取固相；这不等于杂带纯度题全部已解。；e2-analysis/exposures：context局部：前步液相过滤后保留滤液，后步沉淀转取固相；这不等于杂带纯度题全部已解。；e2-conclusion/exposures：context局部：前步液相过滤后保留滤液，后步沉淀转取固相；这不等于杂带纯度题全部已解。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-TECH-0026-APPLY",
+            "Q-BIO-TECH-0026-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0026-APPLY",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0026-T01",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "core-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。；原source0明确前一步保留含DNA滤液、后一步回收DNA沉淀，取舍跟目标所在相走，覆盖T01取舍核心依据；只此完整保存后source0区域升级，整例0与题设阶段不升级。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-TECH-0026-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0026-APPLY",
+              "knowledge_id": "BIO-TECH-0026",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-TECH-0027": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-TECH-0027-APPLY",
+            "Q-BIO-TECH-0027-T01",
+            "BIO-ECO-0022-APPLY",
+            "Q-BIO-ECO-0022-T01",
+            "Q-BIO-ECO-0021-T01",
+            "BIO-ECO-0021-APPLY",
+            "Q-BIO-EXPT-0003-T01",
+            "Q-BIO-EXPT-0004-T01",
+            "BIO-EXPT-0005-APPLY",
+            "BIO-EXPT-0011-APPLY",
+            "Q-BIO-EXPT-0012-T01",
+            "Q-BIO-EXPT-0011-T01",
+            "BIO-TECH-0028-APPLY",
+            "BIO-EXPT-0004-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：繁殖、行为、其他物种、长期及间接作用并未由此完成评价；本题核心判断与推导已讲解。；/recap/0：一种生物短期存活无变化，不能排除繁殖、行为、其他物种和长期效应。；回顾含本题结论。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：并未测试所有产品、剂量和环境；本题核心判断与推导已讲解。；/recap/1：一个产品特定剂量的证据，不能无条件推广所有产品、剂量和环境。；回顾含本题结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0022-APPLY",
+              "knowledge_id": "BIO-ECO-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：繁殖、行为、其他物种、长期及间接作用；生态效果需多维证据的局部；未给茶园产量品质指标完整清单或湿地氮负荷context计算。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0022-T01",
+              "knowledge_id": "BIO-ECO-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：风险分析还需发生可能性与后果严重性；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；/concepts/3/title：一个短期指标不能排除全部生态效应；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；/pitfalls/2：潜在分支既不算已排除；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0021-T01",
+              "knowledge_id": "BIO-ECO-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：风险分析还需发生可能性与后果严重性；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；/concepts/3/title：一个短期指标不能排除全部生态效应；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；/pitfalls/2：潜在分支既不算已排除；单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。"
+            },
+            {
+              "question_id": "BIO-ECO-0021-APPLY",
+              "knowledge_id": "BIO-ECO-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：繁殖、行为、其他物种、长期及间接作用；观测指标与生态遗传结果不能替代的方法局部，未给有效基因交流及遗传指标全解。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0003-T01",
+              "knowledge_id": "BIO-EXPT-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：背景或管理条件；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；/pitfalls/1：遗传背景和管理差异可能混杂；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0004-T01",
+              "knowledge_id": "BIO-EXPT-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：背景或管理条件；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；/pitfalls/1：遗传背景和管理差异可能混杂；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0005-APPLY",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：背景或管理条件；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；/pitfalls/1：遗传背景和管理差异可能混杂；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0011-APPLY",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：背景或管理条件；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；/pitfalls/1：遗传背景和管理差异可能混杂；背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0012-T01",
+              "knowledge_id": "BIO-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：当前未见差异不等于效应精确为零；未获得差异证据不能证明绝对相同的局部，未给统计功效/效应区间的完整判断。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0011-T01",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：检测能力下该指标未检测到变化；检测范围限制的方法局部，未给具体分离方法偏差或补充方案。；/pitfalls/0：未发现某效应不等于永不存在任何效应；检测范围限制的方法局部，未给具体分离方法偏差或补充方案。"
+            },
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：只改变一项条件也可能改变适用范围；体外到普遍临床外推边界与风险的局部，未给同意/许可及遗传资料context完整讨论。"
+            },
+            {
+              "question_id": "BIO-EXPT-0004-APPLY",
+              "knowledge_id": "BIO-EXPT-0004",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：不能共享一个包办结论；所测指标不能替代另一目标的局部，关联其context高度不替代净光合速率；未讲酶终点和初速全题。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-TECH-0027-APPLY",
+            "BIO-ECO-0022-APPLY",
+            "BIO-ECO-0021-APPLY",
+            "Q-BIO-EXPT-0011-T01",
+            "BIO-EXPT-0004-APPLY",
+            "Q-BIO-TECH-0027-T01",
+            "BIO-TECH-0028-APPLY",
+            "Q-BIO-ECO-0022-T01",
+            "Q-BIO-ECO-0021-T01",
+            "Q-BIO-EXPT-0003-T01",
+            "Q-BIO-EXPT-0004-T01",
+            "BIO-EXPT-0005-APPLY",
+            "BIO-EXPT-0011-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能排除全部生态效应；当前结果仅覆盖这一对象、条件、时段及存活指标。；本题完整原题与逐步解答已展示。；e1-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e1-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e1-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-question/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。；e1-analysis/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。；e1-conclusion/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-ECO-0022-APPLY",
+              "knowledge_id": "BIO-ECO-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：未测不能称已排除；生态效果需多维证据的局部；未给茶园产量品质指标完整清单或湿地氮负荷context计算。；e1-question/exposures：题设图已给多终点/长期风险方法提示；未解生态工程和集中保护的具体全题或数值。；e1-analysis/exposures：生态效果需多维证据的局部；未给茶园产量品质指标完整清单或湿地氮负荷context计算。；e1-conclusion/exposures：题设图已给多终点/长期风险方法提示；未解生态工程和集中保护的具体全题或数值。"
+            },
+            {
+              "question_id": "BIO-ECO-0021-APPLY",
+              "knowledge_id": "BIO-ECO-0021",
+              "scope": "partial-answer",
+              "detail": "/examples/0/assumptions/1：只测短期存活率；观测指标与生态遗传结果不能替代的方法局部，未给有效基因交流及遗传指标全解。；/examples/0/checks/0：一个观察框扩成整个生态系统；观测指标与生态遗传结果不能替代的方法局部，未给有效基因交流及遗传指标全解。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0011-T01",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：当前测量范围内未检测到变化；检测范围限制的方法局部，未给具体分离方法偏差或补充方案。"
+            },
+            {
+              "question_id": "BIO-EXPT-0004-APPLY",
+              "knowledge_id": "BIO-EXPT-0004",
+              "scope": "partial-answer",
+              "detail": "/examples/0/checks/0：一个观察框扩成整个生态系统；所测指标不能替代另一目标的局部，关联其context高度不替代净光合速率；未讲酶终点和初速全题。"
+            },
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "e1-question/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。；e1-analysis/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。；e1-conclusion/exposures：单一对象/时段/指标不能无条件扩大到所有情境的局部；不是对应产品剂量或临床题的全部解答。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0022-T01",
+              "knowledge_id": "BIO-ECO-0022",
+              "scope": "partial-answer",
+              "detail": "e1-question/exposures：题设图已给多终点/长期风险方法提示；未解生态工程和集中保护的具体全题或数值。；e1-analysis/exposures：单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；e1-conclusion/exposures：单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。"
+            },
+            {
+              "question_id": "Q-BIO-ECO-0021-T01",
+              "knowledge_id": "BIO-ECO-0021",
+              "scope": "partial-answer",
+              "detail": "e1-question/exposures：题设图已给多终点/长期风险方法提示；未解生态工程和集中保护的具体全题或数值。；e1-analysis/exposures：单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。；e1-conclusion/exposures：单一有利结果不保证无其他风险的局部；未计算氮储量或具体单地点集中保存风险。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0003-T01",
+              "knowledge_id": "BIO-EXPT-0003",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；e1-conclusion/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0004-T01",
+              "knowledge_id": "BIO-EXPT-0004",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；e1-conclusion/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0005-APPLY",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；e1-conclusion/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            },
+            {
+              "question_id": "BIO-EXPT-0011-APPLY",
+              "knowledge_id": "BIO-EXPT-0011",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。；e1-conclusion/exposures：背景不匹配会混杂归因的方法局部；不解温度、初重、手术或采样努力的各题专属改进及context全题。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-TECH-0027-T01",
+            "Q-BIO-EXPT-0012-T01",
+            "BIO-TECH-0027-APPLY",
+            "BIO-TECH-0028-APPLY",
+            "BIO-EXPT-0013-APPLY",
+            "BIO-EXPT-0004-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能。产品、剂量、对象、环境和检测终点都限定证据范围。；本题完整原题与逐步解答已展示。；e2-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e2-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e2-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：证据范围；证据对象与终点限定范围的局部；第二示范不等于已经逐项解答非目标生物生态全题。；e2-question/exposures：证据对象与终点限定范围的局部；第二示范不等于已经逐项解答非目标生物生态全题。；e2-analysis/exposures：证据对象与终点限定范围的局部；第二示范不等于已经逐项解答非目标生物生态全题。；e2-conclusion/exposures：证据对象与终点限定范围的局部；第二示范不等于已经逐项解答非目标生物生态全题。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-EXPT-0012-T01",
+              "knowledge_id": "BIO-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/1/checks/1：将未达到差异标准当作绝对一样；未获得差异证据不能证明绝对相同的局部，未给统计功效/效应区间的完整判断。；e2-analysis/exposures：未获得差异证据不能证明绝对相同的局部，未给统计功效/效应区间的完整判断。；e2-conclusion/exposures：未获得差异证据不能证明绝对相同的局部，未给统计功效/效应区间的完整判断。"
+            },
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：证据适用范围方法提示已在题设右图出现；未解各题专属层次、饱和补测或初始速率方法。；e2-analysis/exposures：体外到普遍临床外推边界与风险的局部，未给同意/许可及遗传资料context完整讨论。；e2-conclusion/exposures：体外到普遍临床外推边界与风险的局部，未给同意/许可及遗传资料context完整讨论。"
+            },
+            {
+              "question_id": "BIO-EXPT-0013-APPLY",
+              "knowledge_id": "BIO-EXPT-0013",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：证据适用范围方法提示已在题设右图出现；未解各题专属层次、饱和补测或初始速率方法。；e2-analysis/exposures：证据不越过已验证范围的方法局部，不给饱和与稀释重测计算。；e2-conclusion/exposures：证据不越过已验证范围的方法局部，不给饱和与稀释重测计算。"
+            },
+            {
+              "question_id": "BIO-EXPT-0004-APPLY",
+              "knowledge_id": "BIO-EXPT-0004",
+              "scope": "partial-answer",
+              "detail": "e2-question/exposures：证据适用范围方法提示已在题设右图出现；未解各题专属层次、饱和补测或初始速率方法。；e2-analysis/exposures：所测指标不能替代另一目标的局部，关联其context高度不替代净光合速率；未讲酶终点和初速全题。；e2-conclusion/exposures：证据适用范围方法提示已在题设右图出现；未解各题专属层次、饱和补测或初始速率方法。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-TECH-0027-APPLY",
+            "Q-BIO-TECH-0027-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-TECH-0027-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-TECH-0028": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-TECH-0028-APPLY",
+            "Q-BIO-TECH-0028-T01",
+            "BIO-TECH-0027-APPLY",
+            "Q-BIO-TECH-0027-T01",
+            "Q-BIO-EXPT-0012-T01",
+            "BIO-EXPT-0005-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不能据此保证所有患者有效；本题核心判断与推导已讲解。；/recap/0：体外研究到普遍临床疗效之间仍有对象、效果与风险证据缺口。；回顾含本题结论。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0028-T01",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：潜在公共利益并不自动授权省略参与者知情同意或隐私保护；本题核心判断与推导已讲解。；/recap/1：公共利益不能自动代替知情同意和隐私保护。；回顾含本题结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/title：体外潜力不能写成普遍临床疗效；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/concepts/1/body：体外观察说明特定体系；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/recap/0：证据缺口；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/title：体外潜力不能写成普遍临床疗效；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/concepts/1/body：体外观察说明特定体系；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/recap/0：证据缺口；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0012-T01",
+              "knowledge_id": "BIO-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：“无风险”还抹去了未解决的不确定性；未发现/未测不能证明零效应的局部，未给统计不显著的完整判据。"
+            },
+            {
+              "question_id": "BIO-EXPT-0005-APPLY",
+              "knowledge_id": "BIO-EXPT-0005",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：动物研究讨论可用替代、减少和优化的3R原则；动物处理实验应有伦理限制的局部，未给假手术匹配麻醉创伤及溶剂context全题。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-TECH-0028-APPLY",
+            "BIO-TECH-0027-APPLY",
+            "Q-BIO-TECH-0027-T01",
+            "Q-BIO-EXPT-0012-T01",
+            "Q-BIO-TECH-0028-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：宣传将体外潜力外推为普遍临床疗效并抹去风险，证据层次不匹配。；本题完整原题与逐步解答已展示。；e1-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e1-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e1-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0028-T01",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0027-APPLY",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：证据层次不匹配；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/examples/0/checks/1：缺乏风险资料写成风险为零；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-question/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-analysis/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-conclusion/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0027-T01",
+              "knowledge_id": "BIO-TECH-0027",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：证据层次不匹配；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；/examples/0/checks/1：缺乏风险资料写成风险为零；对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-question/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-analysis/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。；e1-conclusion/exposures：对象/环境/风险证据外推的局部，未完整解生态生物维度或产品剂量全题。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0012-T01",
+              "knowledge_id": "BIO-EXPT-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：抹去风险；未发现/未测不能证明零效应的局部，未给统计不显著的完整判据。；/examples/0/checks/1：缺乏风险资料写成风险为零；未发现/未测不能证明零效应的局部，未给统计不显著的完整判据。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-TECH-0028-T01",
+            "BIO-TECH-0028-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-TECH-0028-T01",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：不能仅凭潜在公共利益自行省略；应在适用规范与审查下保护同意和隐私。；本题完整原题与逐步解答已展示。；e2-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e2-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e2-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：学生遗传资料公开涉及同意与隐私，不能据此声称临床疗效题全文在这一阶段已解。；e2-conclusion/exposures：context局部：学生遗传资料公开涉及同意与隐私，不能据此声称临床疗效题全文在这一阶段已解。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-TECH-0028-APPLY",
+            "Q-BIO-TECH-0028-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0028-T01",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-TECH-0028-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0028-APPLY",
+              "knowledge_id": "BIO-TECH-0028",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-EXPT-0001": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-EXPT-0001-APPLY",
+            "Q-BIO-EXPT-0001-T01",
+            "BIO-EXPT-0003-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-EXPT-0001-APPLY",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：所以装片向左下移动；本题核心判断与推导已讲解。；/concepts/3/title：100到400；context局部：保持同一目镜/视场且仅换物镜，均匀铺满二维视野按面积估计约10；不能把这部分当方向题已完整讲解。；/concepts/3/body：160/16=10；context局部：保持同一目镜/视场且仅换物镜，均匀铺满二维视野按面积估计约10；不能把这部分当方向题已完整讲解。；/recap/0：左下物像回中央需向右上，故装片向左下。；回顾含本题结论。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0001-T01",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：新直径1×200/400=0.5毫米；面积比例(0.5/1)²=1/4；本题核心判断与推导已讲解。；/recap/1：固定同一目镜/视场、仅换物镜：200→400，直径0.5毫米、面积1/4。；回顾含本题结论。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-EXPT-0003-APPLY",
+              "knowledge_id": "BIO-EXPT-0003",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：若整体边界和颗粒同步漂移，应先核装片移动；context局部：边界和颗粒同步漂移不直接证实胞质流动；未给20/10=2μm/s计算和全部局部流速边界。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-EXPT-0001-APPLY",
+            "Q-BIO-EXPT-0001-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-EXPT-0001-APPLY",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：装片向左下方移动，物像相对向右上方回到中央。；本题完整原题与逐步解答已展示。；e1-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e1-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e1-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0001-T01",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-EXPT-0001-T01",
+            "BIO-EXPT-0001-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-EXPT-0001-T01",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：新直径约0.5毫米，面积为原来的1/4。；本题完整原题与逐步解答已展示。；e2-question/exposures：题设阶段的左右像素并集中已有分层、范围或图形方法提示，保守记局部解答接触。；e2-analysis/exposures：本题分析/结论左右图文已展示核心解答。；e2-conclusion/exposures：本题分析/结论左右图文已展示核心解答。"
+            },
+            {
+              "question_id": "BIO-EXPT-0001-APPLY",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context局部：保持同一目镜/视场且仅换物镜，均匀铺满二维视野按面积估计约10；不能把这部分当方向题已完整讲解。；e2-conclusion/exposures：context局部：保持同一目镜/视场且仅换物镜，均匀铺满二维视野按面积估计约10；不能把这部分当方向题已完整讲解。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-EXPT-0001-APPLY",
+            "Q-BIO-EXPT-0001-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-EXPT-0001-APPLY",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-EXPT-0001-T01",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-EXPT-0001-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-EXPT-0001-APPLY",
+              "knowledge_id": "BIO-EXPT-0001",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

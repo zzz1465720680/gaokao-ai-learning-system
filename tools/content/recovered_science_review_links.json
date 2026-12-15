@@ -1,0 +1,501 @@
+{
+  "version": "recovered-science-exposure-review-20261001-v1",
+  "scope": "24 archived guides; 66 same-card questions; AI semantic comparison only; no teacher certification",
+  "policy": "Associate a specific worked answer/subcalculation or explicitly supplied conceptual diagnosis. Do not associate numeric variants or changed scenarios merely because the same method/formula is taught.",
+  "guides": {
+    "PHY-MECH-0004": {
+      "review_question_ids": [],
+      "guide_sha256": "7613c27c8d7fe36bce3a002156748359958baf37e999729ae928e2987290378f",
+      "evidence": []
+    },
+    "PHY-MECH-0014": {
+      "review_question_ids": [
+        "PHY-MECH-0014-check"
+      ],
+      "guide_sha256": "e43d596f40e169d749887f6b1ab7f21559706e14844e6e37d363df6843b0468a",
+      "evidence": [
+        {
+          "question_id": "PHY-MECH-0014-check",
+          "question_sha256": "d29f3920129469e09f5d14950d5c1ea64ac7ccb2255430239c7755b52eec03d8",
+          "classification": "direct_conceptual_answer",
+          "reason": "同一叠块模型与同一失效条件：所需静摩擦超过上限，应撤销共同加速度假设，分别列滑动阶段方程。指南直接展示并总结了本题所问处理办法。",
+          "question_prompt": "叠放两物块共同加速后算出的所需静摩擦超过最大值，该如何处理？",
+          "question_answer": "共同运动假设失效；改为相对滑动，分别列两物块动力学方程，不能继续使用同一加速度。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides.py",
+              "source_object": "SCIENCE_GUIDES[PHY-MECH-0014]",
+              "field": "examples.1.steps.3.body",
+              "quote": "当 $F=25\\,\\mathrm{N}$，若强行共同加速需 $f=10\\,\\mathrm{N}$，超过上限，假设不成立。滑动阶段 $f_k=0.30\\times20=6\\,\\mathrm{N}$。A 受摩擦向右，$a_A=6/2=3\\,\\mathrm{m/s^2}$；B 受摩擦向左，$a_B=(25-6)/3=19/3\\,\\mathrm{m/s^2}$，均向右。"
+            },
+            {
+              "source": "tools/content/science_guides.py",
+              "source_object": "SCIENCE_GUIDES[PHY-MECH-0014]",
+              "field": "examples.1.transfer",
+              "quote": "先口述“假设共同运动—求摩擦需求—查上限—必要时分开列式”。若拉力改为直接作用在上方 A，临界式要重新写，不能沿用本题 $20\\,\\mathrm{N}$。"
+            }
+          ]
+        }
+      ]
+    },
+    "MATH-ALG-0004": {
+      "review_question_ids": [],
+      "guide_sha256": "d78a3035d8e2b7df3baad64b141e36370c683e23d54e84a5e7bdffc3c1705937",
+      "evidence": []
+    },
+    "MATH-ALG-0007": {
+      "review_question_ids": [],
+      "guide_sha256": "470bba3962a74c8d470916565d25c3aaa0dc10c4560040bf71b80ec3c610af22",
+      "evidence": []
+    },
+    "CHEM-BASE-0012": {
+      "review_question_ids": [],
+      "guide_sha256": "7bbd30eb86acd05530ae5e65b4713989aba7e815794d81686f82dbb838a16e88",
+      "evidence": []
+    },
+    "CHEM-BASE-0013": {
+      "review_question_ids": [],
+      "guide_sha256": "0f1dea66a224e26917331243089b691250f1e532900021f35410752b5c6d696b",
+      "evidence": []
+    },
+    "BIO-CELL-0008": {
+      "review_question_ids": [],
+      "guide_sha256": "ef26b450b77d99342655730cd248fb3bf8b76adb9d66c909254f5bd998a5c944",
+      "evidence": []
+    },
+    "BIO-GENE-0006": {
+      "review_question_ids": [],
+      "guide_sha256": "7b3b472da8bf1df1a173b49164cd5ebb99c87b8785589689b302756368a9bf86",
+      "evidence": []
+    },
+    "PHY-MECH-0024": {
+      "review_question_ids": [
+        "PHY-MECH-0024-check"
+      ],
+      "guide_sha256": "d4139ca72b3883eeca7db56848d9591e4b57b89338ef3378799a0da16e4af1eb",
+      "evidence": [
+        {
+          "question_id": "PHY-MECH-0024-check",
+          "question_sha256": "566332144a7ffabaf424f3a10480b61d28c32a852554c6e3c54918e37cea48f6",
+          "classification": "direct_boundary_reasoning",
+          "reason": "指南明确列出最高点 mg+T=mv²/r、v²≥gr 的绳约束，并明确允许临界零张力。该原题正问 v²=gr 边界；此时零的是张力，mg 仍在径向方程中。不是把一般杆力公式覆盖到另一道零速杆题。",
+          "question_prompt": "绳球到最高点速度恰为$\\sqrt{gr}$时，是否没有重力？",
+          "question_answer": "不是，绳张力为零，重力单独提供所需向心力。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[PHY-MECH-0024]",
+              "field": "examples.0.steps.1.body",
+              "quote": "顶端指向圆心为向下，故 $mg+T_t=mv_t^2/r$。绳只能拉，须 $T_t\\ge0$，即 $v_t^2\\ge gr=5$，所以 $v_b^2\\ge25$。仅要求能量上 $v_t^2\\ge0$ 会误给 $v_b^2\\ge20$，不能保证绳不松。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[PHY-MECH-0024]",
+              "field": "examples.0.steps.3.body",
+              "quote": "令 $\\theta$ 从最低点半径起算，能量给 $v^2=v_b^2-2gr(1-\\cos\\theta)$；径向方程为 $T-mg\\cos\\theta=mv^2/r$，合并得 $T=mv_b^2/r-2mg+3mg\\cos\\theta$。因此全周张力在底端最大、顶端最小，前两项检查覆盖全程。允许范围为 $5\\le v_b\\le\\sqrt{30}\\,\\mathrm{m/s}$，临界零张力按理想模型允许。"
+            }
+          ]
+        }
+      ]
+    },
+    "PHY-EM-0011": {
+      "review_question_ids": [
+        "PHY-EM-0011-check"
+      ],
+      "guide_sha256": "54d396f8932628989fbd87bb18274e957abe20b257d35b85298583f91afdf60e",
+      "evidence": [
+        {
+          "question_id": "PHY-EM-0011-check",
+          "question_sha256": "774d8c442bbbefb9e78df22e68c5a958352934c374416d99ef5bf99433f2db39",
+          "classification": "direct_conceptual_answer",
+          "reason": "题目问断电后电压是否永远不变；指南直接给出绝缘断电守 Q，并展示结构改变使 U 从200变400、800，明确同一否定判断。",
+          "question_prompt": "电容器断开电源后“电压永远不变”对吗？",
+          "question_answer": "不对。保存的是电荷近似不变，结构改变时电容变，电压随之改变。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[PHY-EM-0011]",
+              "field": "recap.0",
+              "quote": "先判断不变量：始终接理想恒压电源时电压 $U$ 不变；断开且无漏电时每块极板的电荷量大小 $Q$ 不变。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[PHY-EM-0011]",
+              "field": "examples.1.steps.1.body",
+              "quote": "$d$ 加倍、$S$ 不变，故 $C_1=C_0/2=6.0\\,\\mathrm{pF}$。由 $U_1=Q/C_1$ 得 $400\\,\\mathrm V$；$E_1=400/(8.0\\times10^{-3})=5.0\\times10^4\\,\\mathrm{V/m}$，仍等于初态。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[PHY-EM-0011]",
+              "field": "examples.1.transfer",
+              "quote": "若只说“断电后电场不变”，第二步就是反例。正确表述必须补上“只改变板距，面积与介质不变”。"
+            }
+          ]
+        }
+      ]
+    },
+    "MATH-DER-0008": {
+      "review_question_ids": [
+        "Q-MATH-DER-0008-TE-02"
+      ],
+      "guide_sha256": "e1b36a7aa3e79eccf05c7fc5e707b3b1927dae26d3856f3c7557e04e8ce79bc0",
+      "evidence": [
+        {
+          "question_id": "Q-MATH-DER-0008-TE-02",
+          "question_sha256": "6e42139bea2ac4cfcd7ff453182144d7e4f51100fcb410b4bceec091dcb1811e",
+          "classification": "direct_conceptual_answer",
+          "reason": "题目仅问 a=0 能否保留；代入即恒定函数。指南已直接给出“有恒定区间则不能严格递增”的否定理由。没有据此扩大到本卡需要另求参数范围的其他题。",
+          "question_prompt": "$f(x)=ax^3$在实数上严格递增，能保留$a=0$吗？",
+          "question_answer": "不能；$a=0$使整个函数恒定，故$a>0$。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[MATH-DER-0008]",
+              "field": "recap.1",
+              "quote": "可导函数严格递增不要求每一点导数都大于零；孤立的导数零点可以存在，但不能出现恒定子区间。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[MATH-DER-0008]",
+              "field": "pitfalls.0",
+              "quote": "严格递增可有孤立驻点；但若某段导数恒为零，则这一段函数恒定，不能称严格递增。"
+            }
+          ]
+        }
+      ]
+    },
+    "MATH-PROB-0007": {
+      "review_question_ids": [
+        "Q-MATH-PROB-0007-TR-03"
+      ],
+      "guide_sha256": "bd234e60f1cd95f68b6e6b401eaa62562f25e80740f16cc8ce2084b60e53acb0",
+      "evidence": [
+        {
+          "question_id": "Q-MATH-PROB-0007-TR-03",
+          "question_sha256": "6095c7a44c0cfc568c966bd59b87139558879b935c4d5a245f9e19994d6e7830",
+          "classification": "direct_conceptual_answer",
+          "reason": "题目只问逆向条件概率的分母；指南直接回答所有来源产生已观察结果的总体概率，并明确不是某条来源内部的概率。",
+          "question_prompt": "计算逆向条件概率的分母是什么？",
+          "question_answer": "已观察到的结果的总体发生概率，而不是某个来源的原概率。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[MATH-PROB-0007]",
+              "field": "recap.0",
+              "quote": "已知结果求来源时，先算“来源且结果”的联合概率，再除以所有来源产生该结果的总概率。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[MATH-PROB-0007]",
+              "field": "examples.0.steps.1.body",
+              "quote": "三条来源互斥且完备，所以 $P(D)=0.010+0.012+0.010=0.032$。不能只用乙线的 $4\\%$ 当作分母，因为已经看到的次品可能来自任意一条线。"
+            }
+          ]
+        }
+      ]
+    },
+    "CHEM-PRIN-0017": {
+      "review_question_ids": [],
+      "guide_sha256": "c1ec2d02ae3318a95884d8ffd10617d967f616268c01f39c2cd9c12ccd2f7862",
+      "evidence": []
+    },
+    "CHEM-PRIN-0024": {
+      "review_question_ids": [],
+      "guide_sha256": "cbd9491e841702175edd9186006790e29b5bb81d182cd4943a926537c5f4158a",
+      "evidence": []
+    },
+    "BIO-CELL-0028": {
+      "review_question_ids": [],
+      "guide_sha256": "2b81a59f86130defd5a0255299fa4fcde461a3180016ac315b2616bd0bb404f2",
+      "evidence": []
+    },
+    "BIO-GENE-0002": {
+      "review_question_ids": [
+        "BIO-GENE-0002-APPLY",
+        "Q-BIO-GENE-0002-T01"
+      ],
+      "guide_sha256": "058e6b3d94ab1edab7b6947cfeb09b33a408dc61ee97978c34afc88533cea088",
+      "evidence": [
+        {
+          "question_id": "BIO-GENE-0002-APPLY",
+          "question_sha256": "9797bba210240e2657091bec2ea34da26797315edf290ac2564c71f34e287598",
+          "classification": "direct_conceptual_answer",
+          "reason": "指南同时明确G1为2C、次级细胞中期为2C，并在竞争解释中否定仅凭数量唯一判定。因此直接回答题目的不能及多阶段共用2C理由。",
+          "question_prompt": "某细胞DNA量为2C，能否唯一判为减数第二次分裂？",
+          "question_answer": "不能。G1体细胞、次级母细胞及其他阶段都可能具有2C，需结合染色体数、同源关系和核膜状态等证据。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "examples.0.steps.0.body",
+              "quote": "由 $2n=8$ 得 $n=4$。G₁ 期二倍体核 DNA 为 $2C=6.0\\,\\mathrm{pg}$，所以 $C=3.0\\,\\mathrm{pg}$。未复制的每条染色体含一个双链 DNA 分子，复制后每条由两条姐妹染色单体构成，含两个双链 DNA 分子。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "examples.0.steps.2.body",
+              "quote": "同源染色体分向不同子细胞，每个次级精母细胞在中期有 4 条染色体，每条仍含两条姐妹染色单体，故为 8 个核 DNA 分子、$2C=6.0\\,\\mathrm{pg}$。两次分裂之间无新一轮 DNA 复制。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "examples.1.steps.2.body",
+              "quote": "丙为 $10/10$，每条染色体对应一个 DNA 分子。正常二倍体的 G₁ 期体细胞可以有这种数量；一个减数第二次分裂后期、尚未分胞的次级细胞也可以有同样数量。无图像时不能唯一定位，更不能因为 10 条等于体细胞数就断言一定是体细胞。"
+            }
+          ]
+        },
+        {
+          "question_id": "Q-BIO-GENE-0002-T01",
+          "question_sha256": "08f2d10e0033baab71ffb2e3ae9ef6692f0d54aeb3838609d46043752a4cee09",
+          "classification": "worked_answer_repeated",
+          "reason": "指南与原题都是正常2n=8的一个次级细胞中期，明确4条染色体、每条2姐妹染色单体、8个核DNA；精母/卵母名称差异不改变这一计数。不是用“同课”代替原题匹配。",
+          "question_prompt": "某生物体细胞2n为8，次级卵母细胞中期有多少染色体、染色单体和核DNA分子？",
+          "question_answer": "分别为4、8、8；这些染色体来自第一次分裂后的一个同源集合，不能把8条染色单体当作8条染色体。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "examples.0.problem",
+              "quote": "某动物体细胞染色体数为 $2n=8$，G₁ 期每个体细胞的核 DNA 质量为 $6.0\\,\\mathrm{pg}$。本题忽略性染色体及同源染色体间的 DNA 含量差异，按核 DNA 等量分配的教学模型计算。一个精原细胞正常复制后进入减数分裂。分别求减数第一次分裂中期、一个次级精母细胞中期、一个次级精母细胞后期尚未胞质分裂时、最终一个精细胞的染色体数、核 DNA 分子数及核 DNA 质量；并求全部四个精细胞的核 DNA 总质量。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "examples.0.steps.2.body",
+              "quote": "同源染色体分向不同子细胞，每个次级精母细胞在中期有 4 条染色体，每条仍含两条姐妹染色单体，故为 8 个核 DNA 分子、$2C=6.0\\,\\mathrm{pg}$。两次分裂之间无新一轮 DNA 复制。"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "diagram.visual.glyphLegend.replicated",
+              "quote": "X：1 条染色体、2 个 DNA 分子"
+            },
+            {
+              "source": "tools/content/science_guides_extension.py",
+              "source_object": "EXTRA_SCIENCE_GUIDES[BIO-GENE-0002]",
+              "field": "diagram.visual.stages.1.countLabel",
+              "quote": "4 条 / 8 DNA / 6 pg"
+            }
+          ]
+        }
+      ]
+    },
+    "MATH-DER-0010": {
+      "review_question_ids": [
+        "Q-MATH-DER-0010-TR-01",
+        "Q-MATH-DER-0010-TE-02"
+      ],
+      "guide_sha256": "4d2b8d325ffa9af96b7c1368e1ace4bdb23a6a226b9f1e1a9e146888d2c6aac8",
+      "evidence": [
+        {
+          "question_id": "Q-MATH-DER-0010-TR-01",
+          "question_sha256": "ca3c296008e314d4afff8e8317372c92706f698722f1990eec4bb768c09f465f",
+          "classification": "worked_answer_repeated",
+          "reason": "指南在 b=-2 的核验中明确写出 u³−3u=0，并列出对应三个平移根。把未知量 u 改名 x 不改变方程及三根结论；不是只介绍三次函数的通用方法。",
+          "question_prompt": "$x^3-3x=0$有几根？",
+          "question_answer": "三根$0,\\pm\\sqrt3$。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[MATH-DER-0010]",
+              "field": "examples.0.steps.4.body",
+              "quote": "若 $b<-4$，两个极值都负，左支和中支没有零点，只有右支从负值升到正无穷，故一根。若 $b>0$，两个极值都正，只有左支从负无穷升到正值，故一根。作内部核验：$b=-2$ 时令 $u=x-2$，原式化为 $u^3-3u=0$，根为 $x=2-\\sqrt3,2,2+\\sqrt3$，分别落在三条分支内。"
+            }
+          ]
+        },
+        {
+          "question_id": "Q-MATH-DER-0010-TE-02",
+          "question_sha256": "47c733942fb1413b369ceb4bb0f900d01dd043e41ebb5b17bbd33023c5131873",
+          "classification": "direct_conceptual_answer",
+          "reason": "题目问仅凭极值均正能否断定全实数唯一零点。指南明确补查定义域和两端趋势，并解释正首项三次式是依靠负无穷左端才得到一根；直接覆盖本题的否定判断与缺失条件。",
+          "question_prompt": "已知连续函数先增后减再增，两个极值都为正，能仅凭此断定全实数上唯一零点吗？",
+          "question_answer": "不能；还须掌握两端趋势和完整定义域。对首项系数正的三次多项式可结合两端无界趋势得到一根。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[MATH-DER-0010]",
+              "field": "recap.2",
+              "quote": "临界高度、定义域端点和无穷远趋势都要检查。极值点上的同一个根不能在相邻两段重复计数。"
+            },
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[MATH-DER-0010]",
+              "field": "examples.0.steps.1.body",
+              "quote": "极大值为 $f_b(1)=b+4$，极小值为 $f_b(3)=b$。因最高次项为 $x^3$，当 $x\\to-\\infty$ 时 $f_b(x)\\to-\\infty$，当 $x\\to+\\infty$ 时 $f_b(x)\\to+\\infty$。由此，三段函数值依次从负无穷升到 $b+4$、降到 $b$、再升向正无穷。"
+            },
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[MATH-DER-0010]",
+              "field": "examples.0.steps.4.body",
+              "quote": "若 $b<-4$，两个极值都负，左支和中支没有零点，只有右支从负值升到正无穷，故一根。若 $b>0$，两个极值都正，只有左支从负无穷升到正值，故一根。作内部核验：$b=-2$ 时令 $u=x-2$，原式化为 $u^3-3u=0$，根为 $x=2-\\sqrt3,2,2+\\sqrt3$，分别落在三条分支内。"
+            }
+          ]
+        }
+      ]
+    },
+    "PHY-EM-0042": {
+      "review_question_ids": [
+        "PHY-EM-0042-practice",
+        "PHY-EM-0042-check"
+      ],
+      "guide_sha256": "ea3405e12d84ba0d3ab8c56cc0988b61b39319296875dcf1859625d06a39f947",
+      "evidence": [
+        {
+          "question_id": "PHY-EM-0042-practice",
+          "question_sha256": "f4d9864286317fce79257c470075ed7087cd6850fad04072860f07ef0ee8e8c6",
+          "classification": "direct_limit_answer",
+          "reason": "同一无驱动力、无其他耗散的导杆模型：指南明确损失动能全部成为电热，并给出 v→0 时总热量等于初动能的极限。只关联总热量问法，不把其他不同数值电磁题泛化关联。",
+          "question_prompt": "无驱动力的杆带初速度滑入相同电阻回路，最终静止且无其他耗散，电路总热量等于什么？",
+          "question_answer": "等于杆损失的初始动能$\\frac12mv_0^2$，若其他元件也运动则还需计其能量。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[PHY-EM-0042]",
+              "field": "examples.1.steps.3.body",
+              "quote": "无外加水平力做功，忽略自感储能和其他耗散，导杆减少的动能全部成为电热：$Q_{\\mathrm{总}}=\\frac12m(v_0^2-v^2)=\\frac12\\times0.50\\times(9-1)=2.0\\,\\mathrm J$。位移并不能代入一个固定阻力来替代这一步，因为阻力一直变化。"
+            },
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[PHY-EM-0042]",
+              "field": "examples.1.transfer",
+              "quote": "若考察 $v\\to0$ 的极限，上述关系给出总位移趋向 $3.0\\,\\mathrm m$、总热量趋向 $2.25\\,\\mathrm J$。有限的极限位移不等于有限时间内严格停住；在这一纯线性电磁阻力模型中，速度是逐渐趋近零的。"
+            }
+          ]
+        },
+        {
+          "question_id": "PHY-EM-0042-check",
+          "question_sha256": "ff623faa8827867e0b4186735965c35dbb631a584b493e68ddb8b95de31372e8",
+          "classification": "direct_conceptual_answer",
+          "reason": "指南直接说明终端状态动能增加率为零，但拉力持续输入并转成电热，逐字覆盖本题所问的关键区分。",
+          "question_prompt": "终端速度下加速度为零，能说没有能量转化吗？",
+          "question_answer": "不能。动能不再改变，但外界持续做功并持续转化为电热。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_next.py",
+              "source_object": "NEXT_SCIENCE_GUIDES[PHY-EM-0042]",
+              "field": "examples.0.steps.4.body",
+              "quote": "终端电流 $I_{\\mathrm{终}}=BLv_{\\mathrm{终}}/(R+r)=1.5\\,\\mathrm A$。外电阻热功率为 $1.5^2\\times1.5=3.375\\,\\mathrm W$，导杆热功率为 $1.5^2\\times0.50=1.125\\,\\mathrm W$，合计 $4.50\\,\\mathrm W$，恰等于 $F_0v_{\\mathrm{终}}=4.50\\,\\mathrm W$。此时动能增加率为零，但能量仍持续从拉力输入并转为热。"
+            }
+          ]
+        }
+      ]
+    },
+    "CHEM-PRIN-0031": {
+      "review_question_ids": [],
+      "guide_sha256": "485faa2274a6bee475bf0dae2c40d0045be1e5d8f879cdb6f854ea9f78c79efc",
+      "evidence": []
+    },
+    "BIO-ECO-0005": {
+      "review_question_ids": [],
+      "guide_sha256": "c46a144b45767a3367c6491553856c6ed7fa495e6abed545962e384f97d6f5f7",
+      "evidence": []
+    },
+    "MATH-PROB-0010": {
+      "review_question_ids": [
+        "Q-MATH-PROB-0010-TR-02"
+      ],
+      "guide_sha256": "742480dd560617efcad6e3b7b57b9ef89b5bef4be346834eba37737dc8580b60",
+      "evidence": [
+        {
+          "question_id": "Q-MATH-PROB-0010-TR-02",
+          "question_sha256": "1bf560f2029ade0020a59e6c646fb52e6aa3cffa6f430924af8327ee10d3d11b",
+          "classification": "direct_conceptual_answer",
+          "reason": "两者都问能否把三个独立但不同成功率的试验用平均概率替换为普通二项分布。数字不同，但“不能、同概率条件失败、均值相同不推出分布相同”的完整判断已经明示；没有标记需新算概率或方差的题。",
+          "question_prompt": "三次独立成功率分别为$0.2,0.4,0.6$，成功总数是$B(3,0.4)$吗？",
+          "question_answer": "不是，成功率不相同；虽然期望同为$1.2$，分布一般不同。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_applications.py",
+              "source_object": "APPLICATION_SCIENCE_GUIDES[MATH-PROB-0010]",
+              "field": "examples.1.problem",
+              "quote": "三台独立指示装置各测试一次，点亮概率分别为 $1/4,1/2,3/4$。令 $Y$ 为点亮的台数。有人把三者平均概率 $1/2$ 代入 $B(3,1/2)$。请求真实的 $P(Y=2)$、$P(Y\\ge1)$、期望和方差，并说明这个替代为什么不成立。"
+            },
+            {
+              "source": "tools/content/science_guides_applications.py",
+              "source_object": "APPLICATION_SCIENCE_GUIDES[MATH-PROB-0010]",
+              "field": "examples.1.steps.0.body",
+              "quote": "测试次数为三，装置各有点亮/未点亮两种结果，也明确相互独立；但三个成功率不同，所以普通二项模型的同一成功率条件不成立。不能因其中三项条件成立就忽略第四项。"
+            },
+            {
+              "source": "tools/content/science_guides_applications.py",
+              "source_object": "APPLICATION_SCIENCE_GUIDES[MATH-PROB-0010]",
+              "field": "examples.1.steps.4.body",
+              "quote": "若误用 $B(3,1/2)$，会得到 $P(Y=2)=3/8=12/32$、$P(Y\\ge1)=7/8=28/32$、期望 $3/2$、方差 $3/4$。采用平均成功率会保留期望，但这里的两项概率和方差均不同。不能由相同均值推出分布相同。"
+            }
+          ]
+        }
+      ]
+    },
+    "PHY-MECH-0044": {
+      "review_question_ids": [
+        "PHY-MECH-0044-check"
+      ],
+      "guide_sha256": "f33b08b8bf462aab438e6a353a84cd31c42f6ecd41e412c22703d6d620546bc7",
+      "evidence": [
+        {
+          "question_id": "PHY-MECH-0044-check",
+          "question_sha256": "3c56a893954f97062730c33bcb273df34c3a24c6822083c651cfe93af45364b1",
+          "classification": "direct_conceptual_answer",
+          "reason": "题目诊断把粘弹碰撞前动能直接等于碰后爬升势能的错误。指南明确粘连不提供动能守恒条件、碰撞与后续爬升要分段，并展示错误地把入射动能直接用于碰后阶段的同一遗漏。摆动的具体高度未披露，本题的诊断理由已披露。",
+          "question_prompt": "用碰前弹丸动能直接等于摆体粘弹后的最大重力势能，错在哪里？",
+          "question_answer": "粘弹碰撞损失机械能，应先用碰撞动量求共同速度，再对后续无耗散摆动用机械能守恒。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_applied_sciences.py",
+              "source_object": "APPLIED_SCIENCE_GUIDES[PHY-MECH-0044]",
+              "field": "recap.0",
+              "quote": "短时碰撞先选系统与正方向：只有所研究方向的合外力冲量可忽略，才可写 $m_1u_1+m_2u_2=(m_1+m_2)v$。粘连提供共同速度条件，不提供动能守恒条件。"
+            },
+            {
+              "source": "tools/content/science_guides_applied_sciences.py",
+              "source_object": "APPLIED_SCIENCE_GUIDES[PHY-MECH-0044]",
+              "field": "recap.2",
+              "quote": "碰撞后的滑动、爬升等阶段要重新选规律。动能减少可转化为内能、形变等，总能量仍守恒；不同阶段的能量转化不能混成一次机械能守恒。"
+            },
+            {
+              "source": "tools/content/science_guides_applied_sciences.py",
+              "source_object": "APPLIED_SCIENCE_GUIDES[PHY-MECH-0044]",
+              "field": "examples.1.steps.0.body",
+              "quote": "记小块入射速度为 $u$，粘连后瞬间速度为 $v$。碰撞段对小块与接收器整体使用水平动量守恒；随后滑动段有持续外摩擦，整体动量不守恒，应使用动能定理。不能把两段从头到尾写成同一个动量守恒式。"
+            },
+            {
+              "source": "tools/content/science_guides_applied_sciences.py",
+              "source_object": "APPLIED_SCIENCE_GUIDES[PHY-MECH-0044]",
+              "field": "examples.1.steps.4.body",
+              "quote": "滑动减速度大小 $a=f/M=2.5\\,\\mathrm{m/s^2}$，停止距离 $v^2/(2a)=16/5=3.2\\,\\mathrm m$，与题设一致。全程初动能 $80\\,\\mathrm J=72\\,\\mathrm J+8.0\\,\\mathrm J$，最终宏观动能为零。若错误地令入射动能直接等于摩擦功，会得到 $u=\\sqrt{160}\\,\\mathrm{m/s}$，无法满足碰撞段动量守恒。"
+            }
+          ]
+        }
+      ]
+    },
+    "CHEM-PRIN-0037": {
+      "review_question_ids": [
+        "CHEM-PRIN-0037-APPLY-1"
+      ],
+      "guide_sha256": "544222b83a3b8a8bc3b1226ac3e22d66f793831b2fea2c1524319ad8113b4fad",
+      "evidence": [
+        {
+          "question_id": "CHEM-PRIN-0037-APPLY-1",
+          "question_sha256": "79d37b3664b74c879daec431b25dc339f96c668dcacf7a4a08df2cc535b1ebdb",
+          "classification": "worked_subcalculation_repeated",
+          "reason": "原题1 A×9650 s与指南1.93 A×5000 s产生相同9650 C；指南已明确算出0.100 mol电子及80%效率、2电子下0.0400 mol铜。指南随后因自身额外0.0300 mol库存而否定把这一值当它的最终产量；这不抹去对原题所需理论计算的数值披露。原题没有该库存限制，不能把指南最终1.92 g替换到原题。",
+          "question_prompt": "电流$1.00\\,\\mathrm{A}$持续$9650\\,\\mathrm{s}$，铜析出反应需两电子且电流效率$80\\%$，求析铜量。",
+          "question_answer": "总电荷$9650\\,\\mathrm{C}$对应电子$0.100\\,\\mathrm{mol}$；目标使用$0.0800$摩尔电子，析出铜$0.0400\\,\\mathrm{mol}$。若取铜摩尔质量$64\\,\\mathrm{g\\,mol^{-1}}$，质量为$2.56\\,\\mathrm{g}$。",
+          "passages": [
+            {
+              "source": "tools/content/science_guides_applied_sciences.py",
+              "source_object": "APPLIED_SCIENCE_GUIDES[CHEM-PRIN-0037]",
+              "field": "examples.0.steps.0.body",
+              "quote": "初始 $n_0(\\mathrm{Cu^{2+}})=0.100\\times0.300=0.0300\\,\\mathrm{mol}$。全程总电荷 $Q=1.93\\times5000=9650\\,\\mathrm C$，对应 $n(e^-)=9650/96500=0.100\\,\\mathrm{mol}$。若全程都用 $80\\%$ 算，得到 $0.80\\times0.100/2=0.0400\\,\\mathrm{mol}$ 铜，超过库存，因此必须分段。"
+            }
+          ]
+        }
+      ]
+    },
+    "BIO-ECO-0012": {
+      "review_question_ids": [],
+      "guide_sha256": "cbe124c5dc6751af55e2be6a290ad4544f4a20fb90c88519478eda4aeb376c1e",
+      "evidence": []
+    }
+  }
+}

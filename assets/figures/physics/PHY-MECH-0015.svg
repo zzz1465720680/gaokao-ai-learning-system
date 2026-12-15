@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="超重、失重与完全失重四象限对比">
+  <title>超重、失重与完全失重四象限对比</title>
+  <desc>超重、失重与完全失重四象限对比：超重或失重只看竖直加速度 a_y 方向，不看速度方向；a_y = g 向下时 N = 0（完全失重）。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#1268b3"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-MECH-0015</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">超重、失重与完全失重四象限对比</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">力学 · 视重与加速度</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <text x="340.0" y="78.0" font-size="13" fill="#173047" text-anchor="middle" font-weight="bold">核心公式：N − mg = m a_y（重力 mg 本身从未改变，改变的是支持力/拉力 N）</text>
+    <rect x="30" y="96" width="148" height="212" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <text x="104.0" y="118.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="bold">静止或匀速</text>
+    <text x="104.0" y="138.0" font-size="12" fill="#173047" text-anchor="middle">a_y = 0</text>
+    <rect x="66" y="152" width="76" height="82" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="86" y="200" width="36" height="28" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+    <text x="104.0" y="218.0" font-size="12" fill="#173047" text-anchor="middle" font-weight="bold">m</text>
+    <line x1="104.0" y1="228.0" x2="104.0" y2="258.0" stroke="#b04437" stroke-width="2" marker-end="url(#arr-red)"/>
+    <line x1="104.0" y1="200.0" x2="104.0" y2="172.0" stroke="#087f80" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+    <text x="104.0" y="276.0" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold">N = mg</text>
+    <text x="104.0" y="296.0" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold">正常视重</text>
+    <rect x="188" y="96" width="148" height="212" rx="8" fill="#fef2f2" stroke="#b04437" stroke-width="1.5"/>
+    <text x="262.0" y="118.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">向上加速 / 向下减速</text>
+    <text x="262.0" y="138.0" font-size="12" fill="#173047" text-anchor="middle">a_y 向上 (+)</text>
+    <rect x="224" y="152" width="76" height="82" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="244" y="200" width="36" height="28" rx="3" fill="#dbeafe" stroke="#b04437" stroke-width="1.5"/>
+    <text x="262.0" y="218.0" font-size="12" fill="#173047" text-anchor="middle" font-weight="bold">m</text>
+    <line x1="262.0" y1="228.0" x2="262.0" y2="258.0" stroke="#b04437" stroke-width="2" marker-end="url(#arr-red)"/>
+    <line x1="262.0" y1="200.0" x2="262.0" y2="162.0" stroke="#087f80" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+    <line x1="310.0" y1="211.0" x2="310.0" y2="171.0" stroke="#b04437" stroke-width="2.2" marker-end="url(#arr-red)"/>
+    <text x="310.0" y="166.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">a</text>
+    <text x="262.0" y="276.0" font-size="12.5" fill="#b04437" text-anchor="middle" font-weight="bold">N = m(g + a) &gt; mg</text>
+    <text x="262.0" y="296.0" font-size="12.5" fill="#b04437" text-anchor="middle" font-weight="bold">超重状态</text>
+    <rect x="346" y="96" width="148" height="212" rx="8" fill="#eff6ff" stroke="#1268b3" stroke-width="1.5"/>
+    <text x="420.0" y="118.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">向下加速 / 向上减速</text>
+    <text x="420.0" y="138.0" font-size="12" fill="#173047" text-anchor="middle">a_y 向下 (−)</text>
+    <rect x="382" y="152" width="76" height="82" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="402" y="200" width="36" height="28" rx="3" fill="#dbeafe" stroke="#1268b3" stroke-width="1.5"/>
+    <text x="420.0" y="218.0" font-size="12" fill="#173047" text-anchor="middle" font-weight="bold">m</text>
+    <line x1="420.0" y1="228.0" x2="420.0" y2="258.0" stroke="#b04437" stroke-width="2" marker-end="url(#arr-red)"/>
+    <line x1="420.0" y1="200.0" x2="420.0" y2="180.0" stroke="#087f80" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+    <line x1="468.0" y1="171.0" x2="468.0" y2="211.0" stroke="#1268b3" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+    <text x="468.0" y="226.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">a</text>
+    <text x="420.0" y="276.0" font-size="12.5" fill="#1268b3" text-anchor="middle" font-weight="bold">N = m(g − a) &lt; mg</text>
+    <text x="420.0" y="296.0" font-size="12.5" fill="#1268b3" text-anchor="middle" font-weight="bold">失重状态</text>
+    <rect x="504" y="96" width="148" height="212" rx="8" fill="#ecfdf5" stroke="#087f80" stroke-width="1.5"/>
+    <text x="578.0" y="118.0" font-size="12" fill="#087f80" text-anchor="middle" font-weight="bold">自由落体 / 竖直抛</text>
+    <text x="578.0" y="138.0" font-size="12" fill="#173047" text-anchor="middle">a_y = g 向下</text>
+    <rect x="540" y="152" width="76" height="82" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <rect x="560" y="200" width="36" height="28" rx="3" fill="#dbeafe" stroke="#087f80" stroke-width="1.5"/>
+    <text x="578.0" y="218.0" font-size="12" fill="#173047" text-anchor="middle" font-weight="bold">m</text>
+    <line x1="578.0" y1="228.0" x2="578.0" y2="258.0" stroke="#b04437" stroke-width="2" marker-end="url(#arr-red)"/>
+    <line x1="626.0" y1="171.0" x2="626.0" y2="211.0" stroke="#1268b3" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+    <text x="626.0" y="226.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">a</text>
+    <text x="578.0" y="276.0" font-size="12.5" fill="#087f80" text-anchor="middle" font-weight="bold">N = 0</text>
+    <text x="578.0" y="296.0" font-size="12.5" fill="#087f80" text-anchor="middle" font-weight="bold">完全失重</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#eff6ff" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#1268b3">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">超重或失重只看竖直加速度 a_y 方向，不看速度方向；a_y = g 向下时 N = 0（完全失重）。</text>
+  </g>
+</svg>

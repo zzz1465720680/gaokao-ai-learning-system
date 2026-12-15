@@ -1,0 +1,191 @@
+{
+  "version": "physics-electric-notes-20261008-v1",
+  "operation": "revise-existing-guide",
+  "base_commit": "3d324112e944887d63204fb72549b6e6c7ed151f",
+  "guides": {
+    "PHY-EM-0045": {
+      "module_path": "js/data/science-modules/legacy-science-024.js",
+      "set": {
+        "source_refs": [
+          "docs/collaboration/submissions/physics-charge-ac-transmission-five/PHY-EM-0045/lesson.json",
+          "docs/collaboration/submissions/physics-charge-ac-transmission-five/PHY-EM-0045/diagram.svg",
+          "用户提供《高考学霸笔记·物理手写版》（2015版），PDF第82页／书第74页及PDF第130页／书第122页：理想变压器与多副线圈关系。实际读取扫描图；仅作概念补充来源，不作现行考试范围依据。"
+        ],
+        "concept_review": [
+          {
+            "title": "共同磁通给电压比",
+            "body": "两绕组链过同一交变主磁通，感应电动势按匝数成比例。理想模型下U1/U2=N1/N2；实际端压会受绕组压降等影响。"
+          },
+          {
+            "title": "匝比先决定输出电压",
+            "body": "当原边电压与匝比固定，副边U2固定。不要由负载电阻改动先猜U2按I变化；理想源和理想耦合正是本题的边界。"
+          },
+          {
+            "title": "副边电流由负载决定",
+            "body": "副边接电阻R，I2=U2/R。匝比不会凭空强制某个绝对电流；负载变化先改I2，再由功率关系回推I1。"
+          },
+          {
+            "title": "理想功率守恒推输入",
+            "body": "纯电阻负载与所用理想模型中，U1I1=U2I2。结合匝比得I1/I2=N2/N1，电流比与电压比倒置。没有凭空增加能量，升压对应减流。"
+          },
+          {
+            "title": "阻抗反映到原边",
+            "body": "在本理想纯阻负载下，原边等效输入电阻为(N1/N2)²R。副边R加倍会使原边等效负载也加倍，固定U1下I1减半，与分段求法一致。"
+          },
+          {
+            "title": "空载理想与真实不同",
+            "body": "忽略励磁电流和损耗的极限模型可在副边开路时有I1≈0。真实变压器需要励磁且有铁损等，空载原边电流不严格为零；不能拿理想值当设备实测要求。"
+          },
+          {
+            "title": "直流不能照搬交流变比",
+            "body": "恒定直流稳态没有周期变化主磁通，普通变压器不能持续按同样匝比变换电压。真实直流接入还可能导致大电流/损坏，本课不是接线实验指令。"
+          },
+          {
+            "title": "跨侧量不能混代",
+            "body": "原边U1配原边I1，副边U2配副边I2。求一侧功率用同侧量，不能拿U1乘I2当任何一侧真实功率。"
+          },
+          {
+            "title": "多副边先逐路定压，再把功率相加",
+            "body": "补充到多个互相独立的副线圈：各绕组链过同一主磁通，仍有$U_j/U_1=N_j/N_1$。在原边有效电压固定、理想耦合、忽略励磁电流与损耗且各副边接纯电阻时，分别求$I_j=U_j/R_j$，再用$U_1I_1=\\sum_j U_jI_j$。于是$N_1I_1=\\sum_j N_jI_j$；右边是各负载贡献的总和，不能对每一路都套同一个$I_1/I_j=N_j/N_1$。"
+          },
+          {
+            "title": "原创核算：两个副边共同供能",
+            "body": "设$U_1=120\\,\\mathrm V$，$N_1:N_2:N_3=600:100:200$，独立电阻$R_2=10\\,\\Omega$、$R_3=20\\,\\Omega$。先得$U_2=20\\,\\mathrm V$、$U_3=40\\,\\mathrm V$；再得$I_2=2\\,\\mathrm A$、$I_3=2\\,\\mathrm A$。两路分别消耗40 W与80 W，故$I_1=(40+80)/120=1\\,\\mathrm A$。检验$600\\times1=100\\times2+200\\times2$；各路副边电流相同，并不意味着各路功率相同。"
+          },
+          {
+            "title": "只改一支路，不把总输入电流一起减半",
+            "body": "沿用上面的独立双副边装置，仅令$R_2$加倍到$20\\,\\Omega$，原边电压与其他条件不变。两路副边电压仍不变；第二绕组电流减至1 A、功率减至20 W，第三绕组仍为2 A、80 W。总输入电流为$(20+80)/120=5/6\\,\\mathrm A$，不是原来的1/2。这不改变本课原训练的单副边答案：单副边时输入只供那一路，故才跟随该路减半。若负载有相位差，应分别求有功功率，不能把这里的有效值电流大小加权式直接照搬；副线圈串接还须另判同名端与电压相位，本图不作串接接线说明。"
+          }
+        ],
+        "diagram": {
+          "kind": "comparison",
+          "title": "独立双副边：分别定压，总功率反推输入",
+          "description": "理想正弦交流、固定原边有效电压、纯电阻独立负载。两个副边分别输出40 W、80 W，原边输入120 W；只有一路电阻加倍时，总输入功率降为100 W。此图为概念分析，不是新题目或接线操作。",
+          "nodes": [],
+          "visual": {
+            "kind": "physics-kinematics",
+            "source": "fixed-physics-kinematics",
+            "key": "notes-em45-multiple-secondary"
+          },
+          "review_question_ids": [
+            "PHY-EM-0045-practice",
+            "PHY-EXP-0026-practice",
+            "PHY-EM-0046-check"
+          ]
+        },
+        "diagram_same_question_exposures": [
+          {
+            "question_id": "PHY-EM-0045-practice",
+            "knowledge_id": "PHY-EM-0045",
+            "scope": "partial-answer",
+            "detail": "partial-answer：图示固定原边时副边定压、负载定流，提示原单副边训练的关键方法；图中双副边数值不替代原题完整结论。"
+          }
+        ],
+        "diagram_cross_question_exposures": [
+          {
+            "question_id": "PHY-EXP-0026-practice",
+            "knowledge_id": "PHY-EXP-0026",
+            "scope": "partial-answer",
+            "detail": "partial-answer：给出电压与匝数的比例方法，未代入实验原题数据。"
+          },
+          {
+            "question_id": "PHY-EM-0046-check",
+            "knowledge_id": "PHY-EM-0046",
+            "scope": "partial-answer",
+            "detail": "partial-answer：图中功率均由同侧电压和电流配对核算，提示跨侧辨析但未直接展开目标题结论。"
+          }
+        ],
+        "supplement_revision": {
+          "version": "physics-electric-notes-20261008-v1",
+          "operation": "revise-existing-guide",
+          "source_pages": [
+            {
+              "pdf_page": 82,
+              "printed_page": 74
+            },
+            {
+              "pdf_page": 130,
+              "printed_page": 122
+            }
+          ],
+          "scope": "补足原知识卡已有的多副边功率关系；原创算例只进入概念区，原示范与问题不变",
+          "human_reviewed": false
+        }
+      },
+      "before": {
+        "source_refs": [
+          "docs/collaboration/submissions/physics-charge-ac-transmission-five/PHY-EM-0045/lesson.json",
+          "docs/collaboration/submissions/physics-charge-ac-transmission-five/PHY-EM-0045/diagram.svg"
+        ],
+        "concept_review": [
+          {
+            "title": "共同磁通给电压比",
+            "body": "两绕组链过同一交变主磁通，感应电动势按匝数成比例。理想模型下U1/U2=N1/N2；实际端压会受绕组压降等影响。"
+          },
+          {
+            "title": "匝比先决定输出电压",
+            "body": "当原边电压与匝比固定，副边U2固定。不要由负载电阻改动先猜U2按I变化；理想源和理想耦合正是本题的边界。"
+          },
+          {
+            "title": "副边电流由负载决定",
+            "body": "副边接电阻R，I2=U2/R。匝比不会凭空强制某个绝对电流；负载变化先改I2，再由功率关系回推I1。"
+          },
+          {
+            "title": "理想功率守恒推输入",
+            "body": "纯电阻负载与所用理想模型中，U1I1=U2I2。结合匝比得I1/I2=N2/N1，电流比与电压比倒置。没有凭空增加能量，升压对应减流。"
+          },
+          {
+            "title": "阻抗反映到原边",
+            "body": "在本理想纯阻负载下，原边等效输入电阻为(N1/N2)²R。副边R加倍会使原边等效负载也加倍，固定U1下I1减半，与分段求法一致。"
+          },
+          {
+            "title": "空载理想与真实不同",
+            "body": "忽略励磁电流和损耗的极限模型可在副边开路时有I1≈0。真实变压器需要励磁且有铁损等，空载原边电流不严格为零；不能拿理想值当设备实测要求。"
+          },
+          {
+            "title": "直流不能照搬交流变比",
+            "body": "恒定直流稳态没有周期变化主磁通，普通变压器不能持续按同样匝比变换电压。真实直流接入还可能导致大电流/损坏，本课不是接线实验指令。"
+          },
+          {
+            "title": "跨侧量不能混代",
+            "body": "原边U1配原边I1，副边U2配副边I2。求一侧功率用同侧量，不能拿U1乘I2当任何一侧真实功率。"
+          }
+        ],
+        "diagram": {
+          "kind": "comparison",
+          "title": "先明确题设与适用条件",
+          "description": "对照原题确认对象、条件、单位与方向，具体推导见对应例题。",
+          "nodes": [],
+          "review_question_ids": []
+        },
+        "diagram_same_question_exposures": [],
+        "diagram_cross_question_exposures": [],
+        "supplement_revision": null
+      }
+    }
+  },
+  "figures": {
+    "notes-em45-multiple-secondary": {
+      "asset": "assets/diagrams/physics-kinematics-notes-em45-multiple-secondary.svg",
+      "stage": "solution",
+      "title": "独立双副边：分别定压，总功率反推输入",
+      "description": "理想正弦交流、固定原边有效电压、纯电阻独立负载。两个副边分别输出40 W、80 W，原边输入120 W；只有一路电阻加倍时，总输入功率降为100 W。此图为概念分析，不是新题目或接线操作。",
+      "width": 1000,
+      "height": 730
+    }
+  },
+  "preserve": [
+    "examples",
+    "question IDs and answers",
+    "course order",
+    "learning state",
+    "original concept order and exposure scopes"
+  ],
+  "registry_patch": {
+    "path": "js/data/scienceGuideSeed.js",
+    "package": "physics-charge-ac-transmission-five",
+    "knowledge_id": "PHY-EM-0045",
+    "before": "12697:e88081de",
+    "after": "14620:ad5520a5"
+  }
+}

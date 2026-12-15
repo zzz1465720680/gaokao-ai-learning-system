@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380" role="img" aria-label="电场强度的矢量叠加平行四边形法">
+  <title>电场强度的矢量叠加平行四边形法</title>
+  <desc>电场强度的矢量叠加平行四边形法：某点合场强等于各分场强的矢量和：公式算大小不代正负号，电性用来定背离或指向，再矢量合成。</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#173047"/></marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1268b3"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#087f80"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#bd5d15"/></marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b04437"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6d28d9"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" rx="12" fill="#f8fafc"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#173047">
+    <!-- 顶部标题栏 -->
+    <rect x="14" y="10" width="652" height="38" rx="8" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="22" y="17" width="118" height="24" rx="5" fill="#087f80"/>
+    <text x="81" y="33.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PHY-EM-0003</text>
+    <text x="150" y="34" font-size="15" font-weight="bold" fill="#173047">电场强度的矢量叠加平行四边形法</text>
+    <text x="654" y="33.5" text-anchor="end" font-size="12" fill="#64748b">电磁 · 场强叠加原理</text>
+    <!-- 主物理情景画布 -->
+    <rect x="14" y="54" width="652" height="278" rx="10" fill="#ffffff" stroke="#dce7ed" stroke-width="1.2"/>
+    <rect x="26" y="66" width="392" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="38.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">场强叠加平行四边形法则（测试点 P）</text>
+    <circle cx="92" cy="266" r="13" fill="#fef2f2" stroke="#b04437" stroke-width="2"/>
+    <text x="92.0" y="270.5" font-size="14" fill="#b04437" text-anchor="middle" font-weight="bold">+</text>
+    <text x="92.0" y="294.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">+q₁</text>
+    <circle cx="344" cy="266" r="13" fill="#eff6ff" stroke="#1268b3" stroke-width="2"/>
+    <text x="344.0" y="270.5" font-size="14" fill="#1268b3" text-anchor="middle" font-weight="bold">−</text>
+    <text x="344.0" y="294.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">−q₂</text>
+    <circle cx="218" cy="178" r="5" fill="#173047"/>
+    <text x="218.0" y="198.0" font-size="13" fill="#173047" text-anchor="middle" font-weight="bold">P</text>
+    <line x1="92.0" y1="266.0" x2="218.0" y2="178.0" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <line x1="344.0" y1="266.0" x2="218.0" y2="178.0" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <line x1="218.0" y1="178.0" x2="293.0" y2="126.0" stroke="#b04437" stroke-width="2.6" marker-end="url(#arr-red)"/>
+    <text x="278.0" y="114.0" font-size="12" fill="#b04437" text-anchor="middle" font-weight="bold">E₁ (背离 +q₁)</text>
+    <line x1="218.0" y1="178.0" x2="287.0" y2="226.0" stroke="#1268b3" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+    <text x="286.0" y="242.0" font-size="12" fill="#1268b3" text-anchor="middle" font-weight="bold">E₂ (指向 −q₂)</text>
+    <line x1="293.0" y1="126.0" x2="362.0" y2="174.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <line x1="287.0" y1="226.0" x2="362.0" y2="174.0" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <line x1="218.0" y1="178.0" x2="360.0" y2="174.0" stroke="#087f80" stroke-width="3.2" marker-end="url(#arr-teal)"/>
+    <text x="366.0" y="178.0" font-size="13.5" fill="#087f80" text-anchor="start" font-weight="bold">E合</text>
+    <rect x="430" y="66" width="224" height="254" rx="8" fill="#fbfdff" stroke="#dce7ed" stroke-width="1.1"/>
+    <text x="442.0" y="87.0" font-size="13.5" fill="#173047" text-anchor="start" font-weight="bold">场强叠加标准四步动作</text>
+    <text x="444.0" y="114.0" font-size="12" fill="#173047" text-anchor="start" font-weight="bold">① 遮住其他，逐个求分场强</text>
+    <text x="444.0" y="136.0" font-size="12" fill="#64748b" text-anchor="start">E_i = k|Q_i| / r_i²（不带正负号）</text>
+    <text x="444.0" y="168.0" font-size="12" fill="#173047" text-anchor="start" font-weight="bold">② 正负只用来判断方向</text>
+    <text x="444.0" y="190.0" font-size="12" fill="#b04437" text-anchor="start">正源背离、负源指向目标点 P</text>
+    <text x="444.0" y="222.0" font-size="12" fill="#173047" text-anchor="start" font-weight="bold">③ 平行四边形或正交分解</text>
+    <text x="444.0" y="244.0" font-size="12" fill="#087f80" text-anchor="start">对称分布优先利用垂直分量抵消</text>
+    <text x="444.0" y="276.0" font-size="12" fill="#1268b3" text-anchor="start" font-weight="bold">④ 切记：电势是标量直接代数加，</text>
+    <text x="444.0" y="296.0" font-size="12" fill="#1268b3" text-anchor="start" font-weight="bold">场强是矢量必须矢量和！</text>
+    <!-- 底部核心判据栏 -->
+    <rect x="14" y="338" width="652" height="32" rx="7" fill="#ecfdf5" stroke="#dce7ed" stroke-width="1"/>
+    <text x="26" y="358.5" font-size="12.5" font-weight="bold" fill="#087f80">核心规律：</text>
+    <text x="96" y="358.5" font-size="12.5" fill="#173047">某点合场强等于各分场强的矢量和：公式算大小不代正负号，电性用来定背离或指向，再矢量合成。</text>
+  </g>
+</svg>

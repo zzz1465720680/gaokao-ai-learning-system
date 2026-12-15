@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "source_files": [
+    "physics-mechanics-review/source.json"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0005",
+    "PHY-MECH-0006",
+    "PHY-MECH-0007",
+    "PHY-MECH-0008"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0005",
+    "PHY-MECH-0006",
+    "PHY-MECH-0007",
+    "PHY-MECH-0008"
+  ],
+  "figures": {
+    "m05-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m05-e1-given.svg",
+      "title": "竖直上抛：初速度与目标高度",
+      "description": "小球从抛出点以20 m/s竖直向上抛出；抛出点上方15 m是待到达的高度。g=10 m/s²，方向竖直向下。没有标到达时刻、最高点或该高度处速度。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m05-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m05-e1-solution.svg",
+      "title": "同一高度在上升、下降时各经过一次",
+      "description": "取抛出点为零高度、向上为正，y=20t−5t²。y–t抛物线在t=1 s和3 s经过y=15 m；对应速度+10 m/s和−10 m/s。顶点是t=2 s、y=20 m，此处瞬时速度为零但加速度仍竖直向下。图的横轴是时间，不是空间位置。",
+      "width": 800,
+      "height": 605,
+      "stage": "solution"
+    },
+    "m05-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m05-e2-given.svg",
+      "title": "从 45 m 高处自由落下",
+      "description": "物体由地面上方45 m处从静止自由落下，g=10 m/s²。图中只标释放初态、地面及高度，不标待求的落地时间与速率。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m05-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m05-e2-solution.svg",
+      "title": "从 45 m 高处自由落下",
+      "description": "物体由地面上方45 m处从静止自由落下，g=10 m/s²。释放至首次触地的时间为3 s；落地前速率30 m/s，速度竖直向下。",
+      "width": 800,
+      "height": 605,
+      "stage": "solution"
+    },
+    "m06-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m06-e1-given.svg",
+      "title": "从静止追赶匀速前车",
+      "description": "初始时刻甲在乙后方20 m，甲从静止以2 m/s²向前匀加速，乙同时以4 m/s向前匀速。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m06-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m06-e2-given.svg",
+      "title": "同向匀速追及的初始条件",
+      "description": "后车在前车后方40 m，后车10 m/s、前车6 m/s，同向匀速；车辆作为质点，初距按位置参考线读取。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m06-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m06-e1-solution.svg",
+      "title": "间距先增后减，降到零才相遇",
+      "description": "以甲的初位置为原点、向前为正，x甲=t²，x乙=20+4t，间距d=x乙−x甲=20+4t−t²。d–t图从20 m开始，在t=2 s达到最大24 m，此时两者速度相等但位置不同；在t=2+2√6 s约6.90 s首次降到零，才相遇。",
+      "width": 800,
+      "height": 615,
+      "stage": "solution"
+    },
+    "m06-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m06-e2-solution.svg",
+      "title": "相对速度补齐 40 m 的初始间距",
+      "description": "后车10 m/s、前车6 m/s，同向匀速，相对速度4 m/s。经过10 s，后车从x=0到100 m，前车从x=40 m再前进60 m，也到100 m；两车位移差40 m正好补偿初始间距。",
+      "width": 800,
+      "height": 585,
+      "stage": "solution"
+    },
+    "m07-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m07-e1-given.svg",
+      "title": "物块沿光滑固定斜面下滑",
+      "description": "质量m的物块与倾角θ的光滑固定斜面接触，正在沿斜面向下滑动；图中倾角只用θ表示，不指定数值。题设图没有画重力、支持力、分力或加速度答案。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m07-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m07-e1-solution.svg",
+      "title": "真实受力与斜面方向的动力学",
+      "description": "物块仅受地球施加的重力mg（竖直向下）和斜面施加的支持力N（垂直斜面向外）。受力图没有再画重力分量或合力。固定斜面上物块法向加速度为零，故N=mg cosθ；沿斜面mg sinθ=ma，a=g sinθ沿斜面向下。加速度另在运动方向小图中表示，不混为第三个力。",
+      "width": 800,
+      "height": 610,
+      "stage": "solution"
+    },
+    "m07-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m07-e2-given.svg",
+      "title": "水平抛出的小球已经离手",
+      "description": "小球已离手并悬空，初速度为水平方向，忽略空气阻力。图中唯一箭头表示水平初速度v₀，没有给数值，没有画力或待求的受力结论。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m07-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m07-e2-solution.svg",
+      "title": "离手后只画地球对小球的重力",
+      "description": "忽略空气阻力，小球离手并悬空后只受地球的重力mg，方向竖直向下。受力图只有一个从球心向下的mg箭头，没有水平推力、速度或加速度箭头。初速度不需要持续水平推力维持。",
+      "width": 800,
+      "height": 540,
+      "stage": "solution"
+    },
+    "m08-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m08-e1-given.svg",
+      "title": "竖直轻弹簧：原长与静止总长",
+      "description": "同一竖直轻弹簧的原长20 cm，悬挂质量0.50 kg物体后静止时总长25 cm，g=10 m/s²。两状态采用同一长度比例。没有标伸长量、弹力或劲度系数答案。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m08-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m08-e1-solution.svg",
+      "title": "竖直轻弹簧：原长与静止总长",
+      "description": "同一竖直轻弹簧的原长20 cm，悬挂质量0.50 kg物体后静止时总长25 cm，g=10 m/s²。两状态采用同一长度比例。伸长量x=25−20=5 cm=0.05 m；静止时弹力5 N，劲度系数k=100 N/m。",
+      "width": 800,
+      "height": 640,
+      "stage": "solution"
+    },
+    "m08-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m08-e2-given.svg",
+      "title": "压缩量是两种长度之差",
+      "description": "劲度系数k=200 N/m，弹簧压缩2 cm。图中用两条沿弹簧轴线的长度状态对比表示原长ℓ₀与压缩后总长ℓ，二者数值未指定，相差2 cm，示意长度未按比例。横向排版仅作长度对比，不规定实际放置方向；虚线为对齐参考，不是墙或固定支架。不画力箭头或弹力数值。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m08-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m08-e2-solution.svg",
+      "title": "压缩量是两种长度之差",
+      "description": "劲度系数k=200 N/m，弹簧压缩2 cm。图中用两条沿弹簧轴线的长度状态对比表示原长ℓ₀与压缩后总长ℓ，二者数值未指定，相差2 cm，示意长度未按比例。横向排版仅作长度对比，不规定实际放置方向；虚线为对齐参考，不是墙或固定支架。形变量大小0.02 m，弹力大小4 N。",
+      "width": 800,
+      "height": 585,
+      "stage": "solution"
+    },
+    "m07-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-m07-q-check.svg",
+      "title": "物块静止接触墙面的几何关系",
+      "description": "物块静止并与竖直墙面接触，图只呈现物块与墙面的位置关系；其他约束、光滑与否及外力均未给出。没有画支持力、重力或摩擦力，也没有补造维持静止的装置。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    },
+    "m08-q-check": {
+      "asset": "assets/diagrams/physics-kinematics-m08-q-check.svg",
+      "title": "弹簧两端各受一个 10 N 拉力",
+      "description": "理想弹簧左端受向左10 N拉力，右端受向右10 N拉力，两个外力等大反向。图中只画这两个已知端部拉力，不标内部张力、劲度系数、伸长量或应代入胡克定律的力。",
+      "width": 800,
+      "height": 540,
+      "stage": "given"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0005",
+      "index": 0,
+      "problem": "【原创母题】小球以$20\\,\\mathrm{m/s}$竖直上抛，$g=10\\,\\mathrm{m/s^2}$，何时位于抛出点上方$15\\,\\mathrm{m}$？",
+      "given": "m05-e1-given",
+      "solution": "m05-e1-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0005",
+      "index": 1,
+      "problem": "【原创训练题】从$45\\,\\mathrm{m}$高处自由落下，取$g=10\\,\\mathrm{m/s^2}$，落地时间和速率是多少？",
+      "given": "m05-e2-given",
+      "solution": "m05-e2-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0006",
+      "index": 0,
+      "problem": "【原创母题】甲在乙后方$20\\,\\mathrm{m}$，甲以$2\\,\\mathrm{m/s^2}$从静止出发，乙同时以$4\\,\\mathrm{m/s}$匀速前进。何时相遇？",
+      "given": "m06-e1-given",
+      "solution": "m06-e1-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0006",
+      "index": 1,
+      "problem": "【原创训练题】后车$10\\,\\mathrm{m/s}$、前车$6\\,\\mathrm{m/s}$，初距$40\\,\\mathrm{m}$且同向匀速，追及时间多少？",
+      "given": "m06-e2-given",
+      "solution": "m06-e2-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0007",
+      "index": 0,
+      "problem": "【原创母题】质量$m$的物块在倾角$\\theta$的光滑固定斜面上下滑。画受力并求支持力和加速度。",
+      "given": "m07-e1-given",
+      "solution": "m07-e1-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0007",
+      "index": 1,
+      "problem": "【原创训练题】悬空水平抛出的小球，忽略空气阻力，离手后受哪些力？",
+      "given": "m07-e2-given",
+      "solution": "m07-e2-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0008",
+      "index": 0,
+      "problem": "【原创母题】竖直轻弹簧原长$20\\,\\mathrm{cm}$，悬挂$0.50\\,\\mathrm{kg}$物体静止时长$25\\,\\mathrm{cm}$。取$g=10\\,\\mathrm{m/s^2}$，求$k$。",
+      "given": "m08-e1-given",
+      "solution": "m08-e1-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0008",
+      "index": 1,
+      "problem": "【原创训练题】$k=200\\,\\mathrm{N/m}$的弹簧压缩$2\\,\\mathrm{cm}$，弹力多大？",
+      "given": "m08-e2-given",
+      "solution": "m08-e2-solution",
+      "reason": "题设图仅呈现本题已知条件与几何或运动关系；解析图独立呈现待求物理量、受力或结果。不同例题不继承另一题的参数。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0005-practice",
+      "prompt": "从$45\\,\\mathrm{m}$高处自由落下，取$g=10\\,\\mathrm{m/s^2}$，落地时间和速率是多少？",
+      "context": "小球以$20\\,\\mathrm{m/s}$竖直上抛，$g=10\\,\\mathrm{m/s^2}$，何时位于抛出点上方$15\\,\\mathrm{m}$？",
+      "given": "m05-e2-given",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    },
+    {
+      "question_id": "PHY-MECH-0005-check",
+      "prompt": "有明显空气阻力时，同一高度上升与下降的速率还能相等吗？",
+      "context": "小球以$20\\,\\mathrm{m/s}$竖直上抛，$g=10\\,\\mathrm{m/s^2}$，何时位于抛出点上方$15\\,\\mathrm{m}$？",
+      "given": null,
+      "reason": "有明显空气阻力的概念比较未指定阻力模型；若画等高速度箭长或非对称高度—时间曲线会抢先给出结论或附加条件，因此不配题设图。"
+    },
+    {
+      "question_id": "PHY-MECH-0006-practice",
+      "prompt": "后车$10\\,\\mathrm{m/s}$、前车$6\\,\\mathrm{m/s}$，初距$40\\,\\mathrm{m}$且同向匀速，追及时间多少？",
+      "context": "甲在乙后方$20\\,\\mathrm{m}$，甲以$2\\,\\mathrm{m/s^2}$从静止出发，乙同时以$4\\,\\mathrm{m/s}$匀速前进。何时相遇？",
+      "given": "m06-e2-given",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    },
+    {
+      "question_id": "PHY-MECH-0006-check",
+      "prompt": "两车速度—时间图像交点能否直接给相遇时刻？",
+      "context": "甲在乙后方$20\\,\\mathrm{m}$，甲以$2\\,\\mathrm{m/s^2}$从静止出发，乙同时以$4\\,\\mathrm{m/s}$匀速前进。何时相遇？",
+      "given": null,
+      "reason": "泛问两车速度—时间交点，没有给具体曲线；任造图线会附加数据，标间距/面积补偿又会提示答案，因此不配题设图。"
+    },
+    {
+      "question_id": "PHY-MECH-0007-practice",
+      "prompt": "悬空水平抛出的小球，忽略空气阻力，离手后受哪些力？",
+      "context": "质量$m$的物块在倾角$\\theta$的光滑固定斜面上下滑。画受力并求支持力和加速度。",
+      "given": "m07-e2-given",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    },
+    {
+      "question_id": "PHY-MECH-0007-check",
+      "prompt": "物块静止接触墙面，墙的支持力是否一定等于$mg$？",
+      "context": "质量$m$的物块在倾角$\\theta$的光滑固定斜面上下滑。画受力并求支持力和加速度。",
+      "given": "m07-q-check",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    },
+    {
+      "question_id": "PHY-MECH-0008-practice",
+      "prompt": "$k=200\\,\\mathrm{N/m}$的弹簧压缩$2\\,\\mathrm{cm}$，弹力多大？",
+      "context": "竖直轻弹簧原长$20\\,\\mathrm{cm}$，悬挂$0.50\\,\\mathrm{kg}$物体静止时长$25\\,\\mathrm{cm}$。取$g=10\\,\\mathrm{m/s^2}$，求$k$。",
+      "given": "m08-e2-given",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    },
+    {
+      "question_id": "PHY-MECH-0008-check",
+      "prompt": "理想弹簧两端各受到相反方向$10\\,\\mathrm{N}$拉力，应以$10$还是$20\\,\\mathrm{N}$算伸长量？",
+      "context": "竖直轻弹簧原长$20\\,\\mathrm{cm}$，悬挂$0.50\\,\\mathrm{kg}$物体静止时长$25\\,\\mathrm{cm}$。取$g=10\\,\\mathrm{m/s^2}$，求$k$。",
+      "given": "m08-q-check",
+      "reason": "仅配本题prompt指定的已知图，不把context中的另一题参数继承到本题；题面条件保真且不暴露答案。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "rasterizer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "svg_count": 18,
+    "given_count": 10,
+    "solution_count": 8,
+    "contact_sheets": [
+      "mechanics-contact-01.png",
+      "mechanics-contact-02.png",
+      "mechanics-contact-03.png"
+    ],
+    "individual_png_directory": "physics-mechanics-review/figure-png",
+    "individual_inspection_report": "physics-mechanics-review/mechanics-figures-verification.json",
+    "exact_source_text_checks": "PASS: all8 original example problems and8 formal prompt/context pairs match source.json exactly.",
+    "asset_reference_checks": "PASS: all18 SVGs parse, dimensions match PNG, stages match references, no script/externalhref/foreignObject.",
+    "scientific_direction_check": "PASS after correction: incline N is upper-left perpendicular to upper-right slope; mg down; separate a is downhill.",
+    "notes": "All18 final SVGs were rendered with Inkscape and individually viewed as PNGs. Initial label overlaps and slope normal direction were corrected and rerendered. No sharedJS/catalog, source cards, browser runtime, publication or deployment changed."
+  }
+}

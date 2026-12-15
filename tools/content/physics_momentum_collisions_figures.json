@@ -1,0 +1,423 @@
+{
+  "version": "physics-momentum-collisions-five-20261006-v1",
+  "knowledge_ids": [
+    "PHY-MECH-0040",
+    "PHY-MECH-0041",
+    "PHY-MECH-0042",
+    "PHY-MECH-0043",
+    "PHY-MECH-0045"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0040",
+    "PHY-MECH-0041",
+    "PHY-MECH-0042",
+    "PHY-MECH-0043",
+    "PHY-MECH-0045"
+  ],
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0040",
+      "index": 0,
+      "problem": "【原创母题】$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+      "given": "m40-e1-given",
+      "solution": "m40-e1-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0040",
+      "index": 1,
+      "problem": "【原创训练题】质量分别为$m$、$4m$的物体具有相同动能，动量大小比是多少？",
+      "given": "m40-e2-given",
+      "solution": "m40-e2-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0041",
+      "index": 0,
+      "problem": "【原创母题】$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+      "given": "m41-e1-given",
+      "solution": "m41-e1-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0041",
+      "index": 1,
+      "problem": "【原创训练题】力—时间图像为底$0.20\\,\\mathrm{s}$、高$40\\,\\mathrm{N}$的正三角形，冲量多少？",
+      "given": "m41-e2-given",
+      "solution": "m41-e2-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0042",
+      "index": 0,
+      "problem": "【原创母题】$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+      "given": "m42-e1-given",
+      "solution": "m42-e1-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0042",
+      "index": 1,
+      "problem": "【原创训练题】两个物体系统竖直受重力但无水平外力，哪一方向可以使用动量守恒？",
+      "given": "m42-e2-given",
+      "solution": "m42-e2-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0043",
+      "index": 0,
+      "problem": "【原创母题】质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+      "given": "m43-e1-given",
+      "solution": "m43-e1-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0043",
+      "index": 1,
+      "problem": "【原创训练题】等质量小球以$3\\,\\mathrm{m/s}$和$-1\\,\\mathrm{m/s}$相向弹性正碰，碰后速度是什么？",
+      "given": "m43-e2-given",
+      "solution": "m43-e2-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0045",
+      "index": 0,
+      "problem": "【原创母题】静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+      "given": "m45-e1-given",
+      "solution": "m45-e1-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    },
+    {
+      "knowledge_id": "PHY-MECH-0045",
+      "index": 1,
+      "problem": "【原创训练题】人在无水平外力的小船上向右抛出物体，小船和人整体怎样反冲？",
+      "given": "m45-e2-given",
+      "solution": "m45-e2-solution",
+      "reason": "Only the original question panel is visible before saving; this example’s own analysis/conclusion and stage-specific fallback follow saved exposure and the eight-step derivation."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0040-practice",
+      "prompt": "质量分别为$m$、$4m$的物体具有相同动能，动量大小比是多少？",
+      "context": "$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+      "given": "m40-e2-given",
+      "reason": "Question conditions only: original training panel."
+    },
+    {
+      "question_id": "PHY-MECH-0040-check",
+      "prompt": "系统总动量为零，系统总动能是否一定为零？",
+      "context": "$0.20\\,\\mathrm{kg}$小球以$5\\,\\mathrm{m/s}$水平向右撞墙后以$3\\,\\mathrm{m/s}$向左反弹。求动量变化。",
+      "given": "m40-e1-given",
+      "reason": "Only the original mother-context conditions; the conceptual answer and all solution panels stay behind the answer gate."
+    },
+    {
+      "question_id": "PHY-MECH-0041-practice",
+      "prompt": "力—时间图像为底$0.20\\,\\mathrm{s}$、高$40\\,\\mathrm{N}$的正三角形，冲量多少？",
+      "context": "$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+      "given": "m41-e2-given",
+      "reason": "Question conditions only: original training panel."
+    },
+    {
+      "question_id": "PHY-MECH-0041-check",
+      "prompt": "知道冲量和接触时间，能唯一确定接触力峰值吗？",
+      "context": "$0.50\\,\\mathrm{kg}$小球以$4\\,\\mathrm{m/s}$向下撞地并以$2\\,\\mathrm{m/s}$向上弹起，接触$0.10\\,\\mathrm{s}$，$g=10$。求地面平均支持力。",
+      "given": "m41-e1-given",
+      "reason": "Only the original mother-context conditions; the conceptual answer and all solution panels stay behind the answer gate."
+    },
+    {
+      "question_id": "PHY-MECH-0042-practice",
+      "prompt": "两个物体系统竖直受重力但无水平外力，哪一方向可以使用动量守恒？",
+      "context": "$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+      "given": "m42-e2-given",
+      "reason": "Question conditions only: original training panel."
+    },
+    {
+      "question_id": "PHY-MECH-0042-check",
+      "prompt": "单独选被撞物体，它在碰撞前后动量守恒吗？",
+      "context": "$1\\,\\mathrm{kg}$物体以$6\\,\\mathrm{m/s}$在光滑水平面撞上静止的$2\\,\\mathrm{kg}$物体后粘在一起，求共同速度。",
+      "given": "m42-e1-given",
+      "reason": "Only the original mother-context conditions; the conceptual answer and all solution panels stay behind the answer gate."
+    },
+    {
+      "question_id": "PHY-MECH-0043-practice",
+      "prompt": "等质量小球以$3\\,\\mathrm{m/s}$和$-1\\,\\mathrm{m/s}$相向弹性正碰，碰后速度是什么？",
+      "context": "质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+      "given": "m43-e2-given",
+      "reason": "Question conditions only: original training panel."
+    },
+    {
+      "question_id": "PHY-MECH-0043-check",
+      "prompt": "弹性碰撞最大压缩时两球共速，能说总动能与碰前相同吗？",
+      "context": "质量$m$的小球以$6\\,\\mathrm{m/s}$正碰静止的质量$2m$小球，碰撞完全弹性。求碰后速度。",
+      "given": "m43-e1-given",
+      "reason": "Only the original mother-context conditions; the conceptual answer and all solution panels stay behind the answer gate."
+    },
+    {
+      "question_id": "PHY-MECH-0045-practice",
+      "prompt": "人在无水平外力的小船上向右抛出物体，小船和人整体怎样反冲？",
+      "context": "静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+      "given": "m45-e2-given",
+      "reason": "Question conditions only: original training panel."
+    },
+    {
+      "question_id": "PHY-MECH-0045-check",
+      "prompt": "把物体分离后的相对船速度直接代入对地动量方程可以吗？",
+      "context": "静止物体爆炸成质量$m$和$3m$两块，释放为平动动能的能量为$E$。两块动能各是多少？",
+      "given": "m45-e1-given",
+      "reason": "Only the original mother-context conditions; the conceptual answer and all solution panels stay behind the answer gate."
+    }
+  ],
+  "figures": {
+    "m40-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m40-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 动量、动量变化与矢量性（题设）",
+      "description": "【stage-question-1】小球质量0.20kg，接触前向右5m/s、接触后向左3m/s，两状态旁为墙；取右为正，仅题设，求动量变化。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m40-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m40-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 动量、动量变化与矢量性（分析与核对）",
+      "description": "【stage-analysis-1】右为正，Δv=−3−5=−8m/s。初p=+1.0kg·m/s箭头向右，末p=−0.60箭头向左；同起点，变化箭头从初端指向末端，同尺长度1.0:0.60:1.60。\n【stage-conclusion-1】Δp=−1.60kg·m/s，大小1.60、向左；末动量大小0.60，动能变化−1.6J是不同物理量。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m40-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m40-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 动量、动量变化与矢量性（题设）",
+      "description": "【stage-question-2】两物体质量m与4m，动能相同，实际方向未给；求动量大小比，不继承撞墙数据。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m40-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m40-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 动量、动量变化与矢量性（分析与核对）",
+      "description": "【stage-analysis-2】K=p²/(2m)，p₁=√(2mK)、p₂=√(8mK)。同尺箭头长度1:2，只为比较大小而平行摆放，不添加真实方向。\n【stage-conclusion-2】非零相同动能时p₁:p₂=1:2，速率比2:1与质量乘速率一致；方向未给，K=0的0:0没有比值定义。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0040/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m41-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m41-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 冲量与动量定理（题设）",
+      "description": "【stage-question-1】0.50kg小球接触前向下4m/s，接触后向上2m/s，地面接触0.10s，g=10m/s²；右侧接触受力球球底贴地，向上N(t)、向下mg，旁标向上正轴，力箭头只示意。求平均支持力，不给力波形。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m41-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m41-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 冲量与动量定理（分析与核对）",
+      "description": "【stage-analysis-1】向上为正，Δp=+3Ns。支持力冲量向上+3.50Ns、重力冲量向下−0.50Ns、合冲量向上+3.00Ns，箭头同尺7:1:6；这不是瞬时力波形。\n【stage-conclusion-1】平均支持力35N、平均合力30N、重力5N；35−5=30。重力冲量与Δp比约16.7%，不能自动忽略；未知接触波形不求峰值。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m41-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m41-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 冲量与动量定理（题设）",
+      "description": "【stage-question-2】训练F-t轴为N和s，正三角形底0.20s、高40N，求该力冲量；峰的位置只是示意，不由底高确定，不继承母题接触时间或受力。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m41-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m41-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 冲量与动量定理（分析与核对）",
+      "description": "【stage-analysis-2】三角形有向面积½×0.20×40=+4Ns。平均20N水平线位于40N峰的一半高度，等面积20×0.20=4Ns的矩形只是平均替代。\n【stage-conclusion-2】该力冲量+4Ns；本题给波形所以平均20N、峰40N。只给冲量和时间不能唯一确定峰值；若非合力还须合并其他冲量才能求Δp。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0041/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m42-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m42-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 动量守恒的系统、方向与时间尺度（题设）",
+      "description": "【stage-question-1】光滑水平面两物体1kg与2kg，第一以6m/s向右、第二静止，碰后粘连；虚线圈选双方，求共同速度，不给答案。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m42-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m42-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 动量守恒的系统、方向与时间尺度（分析与核对）",
+      "description": "【stage-analysis-1】两物体之间的等大反向接触力属于内力；竖直重力和支持力不贡献水平冲量。水平外冲量0，动量式6=(1+2)v；不能将内力在单物体上相消。\n【stage-conclusion-1】粘连两块共同向右2m/s，与题设6m/s速度箭头同尺3:1。合质量3kg，初末总动量均+6kg·m/s，两条同尺等长动量箭头向右；动能18→6J、12J转为内能形变等。各物体动量分别改变，系统总量保持。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m42-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m42-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 动量守恒的系统、方向与时间尺度（题设）",
+      "description": "【stage-question-2】训练虚线只圈两物体，分别受向下重力，无水平外力；画x向右、y向上，题设没有保证其他竖直外力抵消，不补设地面支承。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m42-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m42-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 动量守恒的系统、方向与时间尺度（分析与核对）",
+      "description": "【stage-analysis-2】x方向I外,x=0，所以P末,x=P初,x。y方向先查其他外力是否抵消重力；若没有，ΔP_y=−MgΔt。短时近似须比较量级，不无条件推广。\n【stage-conclusion-2】水平方向可以总动量守恒；竖直方向通常不可以，外力抵消或充分短时忽略条件另判。系统总量不变不代表各物体动量不变。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0042/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m43-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m43-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 一维弹性碰撞与速度交换（题设）",
+      "description": "【stage-question-1】m球在左向右6m/s，前方2m球静止，完全弹性正碰且外冲量可忽略；取右为正，仅求两末速度，未画已知答案。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m43-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m43-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 一维弹性碰撞与速度交换（分析与核对）",
+      "description": "【stage-analysis-1】两式6=v₁+2v₂、v₂−v₁=6。解v₁=−2m/s向左、v₂=+4m/s向右；速度箭头同尺1:2。仍接近的6、0初态解不是碰后分离解。下方接触中间态最大压缩，两球共速+2m/s，总动能E₀/3，其余2E₀/3暂存弹性势能。\n【stage-conclusion-1】两末速−2和+4，分离速率6。动量单位m·(1m/s)，初总+6与末两球−2、+8用同尺有向箭头，长度6:2:8，−2+8=+6；动能共同系数4+2×16=36。以初动能E₀为单位，末能量条严格1/9与8/9，和E₀。最大压缩是中间态，不是分离态。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m43-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m43-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 一维弹性碰撞与速度交换（题设）",
+      "description": "【stage-question-2】训练两球等质量，第一球在左向右+3m/s，第二球在右向左−1m/s，完全弹性；带身份的速度箭头同尺3:1，仅题设。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m43-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m43-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 一维弹性碰撞与速度交换（分析与核对）",
+      "description": "【stage-analysis-2】动量和v₁+v₂=2、分离差v₂−v₁=4，得第一球向左−1m/s、第二球向右+3m/s；速度箭头同尺1:3，球身份不交换。\n【stage-conclusion-2】带号速度交换为−1、+3m/s，动量和2、平方和10，真正分离。另画接触中间态：最大压缩共速+1m/s，动能为初值1/5，其余暂存弹性势能；瞬时共速不代表对地静止或加速度相同。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0043/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    },
+    "m45-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m45-e1-given.svg",
+      "stage": "given",
+      "title": "原母题 · 爆炸、反冲与内能释放（题设）",
+      "description": "【stage-question-1】初整体静止，分为m和3m两块，题给能量E全入两块平动动能；图仅初态分界，求两块动能，不给速度或能量答案。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/diagram.svg",
+      "source_stages": [
+        "stage-question-1"
+      ]
+    },
+    "m45-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m45-e1-solution.svg",
+      "stage": "solution",
+      "title": "原母题 · 爆炸、反冲与内能释放（分析与核对）",
+      "description": "【stage-analysis-1】两块动量等大反向，任选轻块向左、重块向右，动量箭头同尺等长。p₁+p₂=0、速率比3:1；K₁=p²/(2m)、K₂=p²/(6m)，动能比3:1。\n【stage-conclusion-1】轻块3E/4、重块E/4，能量条严格3:1、和E。总动量零，内部储能转为平动动能，不是能量凭空增加。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/diagram.svg",
+      "source_stages": [
+        "stage-analysis-1",
+        "stage-conclusion-1"
+      ]
+    },
+    "m45-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m45-e2-given.svg",
+      "stage": "given",
+      "title": "原训练 · 爆炸、反冲与内能释放（题设）",
+      "description": "【stage-question-2】真实小船/人/抛出物示意：物体向右抛，人船反冲方向待判；原题未给初整体速度，图不在题设给人船向左答案。",
+      "width": 900,
+      "height": 390,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/diagram.svg",
+      "source_stages": [
+        "stage-question-2"
+      ]
+    },
+    "m45-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m45-e2-solution.svg",
+      "stage": "solution",
+      "title": "原训练 · 爆炸、反冲与内能释放（分析与核对）",
+      "description": "【stage-analysis-2】若抛出前整体对地静止，MV+mv=0且v>0时V<0，船人与物体动量等大反向。若给相对船速度u，先用v=V+u转换到地面系，再列动量。\n【stage-conclusion-2】初静止且u>0时V=−mu/(M+m)，船人向左；初有共速V₀时V=V₀−mu/(M+m)，只向左改变速度，未必对地向左。M为人船质量，u是物体相对船速度；原题原解保留，初态澄清另作版本化建议。",
+      "width": 900,
+      "height": 690,
+      "source_asset": "docs/collaboration/submissions/physics-momentum-collisions-five/PHY-MECH-0045/diagram.svg",
+      "source_stages": [
+        "stage-analysis-2",
+        "stage-conclusion-2"
+      ]
+    }
+  }
+}

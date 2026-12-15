@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="883" viewBox="0 0 600 883" role="img" aria-label="量纲排错与单位消去">
+<title>量纲排错与单位消去</title>
+<desc>v0t量纲为长度，at量纲为速度，不能相加。at²才具有长度量纲，但单凭量纲不能求出二分之一系数。恒加速度且从x=0起算时，x=v0t+二分之一at²。72千米每小时乘以1000米每千米及1小时每3600秒，等于20米每秒；匀速行驶5秒，路程100米。</desc>
+<defs>
+<marker id="arrow-ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#173047"/></marker>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#1268b3"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#087f80"/></marker>
+<marker id="arrow-orange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#bd5d15"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#b04437"/></marker>
+<marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#b5c4cc"/></marker>
+</defs>
+<rect width="600" height="883" fill="#f7fafc"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#173047">
+<text x="28" y="32" font-size="14" fill="#087f80" font-weight="bold" text-anchor="start">基础与建模 · 03</text>
+<text x="28" y="70" font-size="26" fill="#173047" font-weight="bold" text-anchor="start">先查量的类型，再统一单位</text>
+<text x="28" y="99" font-size="17" fill="#536779" font-weight="normal" text-anchor="start">量纲正确是必要条件，不能保证公式正确</text>
+<rect x="24" y="121" width="552" height="216" rx="12" fill="#ffffff" stroke="#dce7ed"/>
+<text x="42" y="153" font-size="21" fill="#b04437" font-weight="bold" text-anchor="start">① 这两项不能直接相加</text>
+<text x="300" y="196" font-size="29" fill="#b04437" font-weight="bold" text-anchor="middle">x = v₀t + at</text>
+<rect x="43" y="215" width="232" height="79" rx="12" fill="#ecf6f5"/>
+<rect x="324" y="215" width="232" height="79" rx="12" fill="#fff0eb"/>
+<text x="159" y="247" font-size="18" fill="#087f80" font-weight="bold" text-anchor="middle">v₀t：速度 × 时间</text>
+<text x="159" y="279" font-size="20" fill="#087f80" font-weight="normal" text-anchor="middle">(m/s) × s = m</text>
+<text x="440" y="247" font-size="18" fill="#b04437" font-weight="bold" text-anchor="middle">at：加速度 × 时间</text>
+<text x="440" y="279" font-size="19" fill="#b04437" font-weight="normal" text-anchor="middle">(m/s²) × s = m/s</text>
+<text x="300" y="268" font-size="28" fill="#536779" font-weight="bold" text-anchor="middle">≠</text>
+<text x="42" y="321" font-size="18" fill="#173047" font-weight="normal" text-anchor="start">长度和速度不是同类量，不能相加。</text>
+<rect x="24" y="355" width="552" height="185" rx="12" fill="#e8f3fa"/>
+<text x="42" y="387" font-size="20" fill="#1268b3" font-weight="bold" text-anchor="start">② 量纲提示平方，物理规律决定系数</text>
+<text x="42" y="426" font-size="23" fill="#1268b3" font-weight="bold" text-anchor="start">at²：(m/s²) × s² = m</text>
+<text x="42" y="462" font-size="20" fill="#173047" font-weight="normal" text-anchor="start">恒加速度、从 x = 0 起算：x = v₀t + ½at²</text>
+<text x="42" y="498" font-size="18" fill="#173047" font-weight="normal" text-anchor="start">量纲只要求第二项是长度。</text>
+<text x="42" y="523" font-size="18" fill="#b04437" font-weight="bold" text-anchor="start">系数 ½ 无量纲，不能仅由量纲检验推出。</text>
+<rect x="24" y="558" width="552" height="299" rx="12" fill="#ffffff" stroke="#dce7ed"/>
+<text x="42" y="591" font-size="21" fill="#173047" font-weight="bold" text-anchor="start">③ 单位随数值一起参与运算</text>
+<text x="65" y="643" font-size="23" fill="#173047" font-weight="bold" text-anchor="start">72</text>
+<text x="111" y="626" font-size="21" fill="#bd5d15" font-weight="normal" text-anchor="start">km</text>
+<line x1="106" y1="635" x2="157" y2="635" stroke="#173047" stroke-width="1.5"/>
+<text x="129" y="658" font-size="21" fill="#087f80" font-weight="normal" text-anchor="middle">h</text>
+<text x="176" y="643" font-size="23" fill="#173047" font-weight="normal" text-anchor="start">×</text>
+<text x="258" y="626" font-size="21" fill="#173047" font-weight="normal" text-anchor="middle">1000 m</text>
+<line x1="211" y1="635" x2="305" y2="635" stroke="#173047" stroke-width="1.5"/>
+<text x="258" y="658" font-size="21" fill="#bd5d15" font-weight="normal" text-anchor="middle">1 km</text>
+<text x="324" y="643" font-size="23" fill="#173047" font-weight="normal" text-anchor="start">×</text>
+<text x="405" y="626" font-size="21" fill="#087f80" font-weight="normal" text-anchor="middle">1 h</text>
+<line x1="361" y1="635" x2="452" y2="635" stroke="#173047" stroke-width="1.5"/>
+<text x="405" y="658" font-size="21" fill="#173047" font-weight="normal" text-anchor="middle">3600 s</text>
+<line x1="110" y1="620" x2="149" y2="627" stroke="#bd5d15" stroke-width="2"/>
+<line x1="248" y1="649" x2="280" y2="657" stroke="#bd5d15" stroke-width="2"/>
+<line x1="124" y1="649" x2="139" y2="657" stroke="#087f80" stroke-width="2"/>
+<line x1="405" y1="616" x2="419" y2="625" stroke="#087f80" stroke-width="2"/>
+<text x="300" y="698" font-size="18" fill="#536779" font-weight="normal" text-anchor="middle">km 与 km、h 与 h 消去，只留下 m/s</text>
+<text x="300" y="738" font-size="25" fill="#1268b3" font-weight="bold" text-anchor="middle">72 km/h = 20 m/s</text>
+<line x1="60" y1="758" x2="540" y2="758" stroke="#b5c4cc" stroke-width="1"/>
+<text x="300" y="794" font-size="23" fill="#173047" font-weight="bold" text-anchor="middle">s = vt = (20 m/s) × 5 s = 100 m</text>
+<text x="300" y="833" font-size="18" fill="#536779" font-weight="normal" text-anchor="middle">匀速 5 s；时间单位 s 消去，路程单位为 m。</text>
+</g>
+</svg>

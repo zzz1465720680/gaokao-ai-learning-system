@@ -1,0 +1,103 @@
+{
+  "version": "physics-momentum-notes-20261008-v1",
+  "base_commit": "3d324112e944887d63204fb72549b6e6c7ed151f",
+  "operation": "revise-existing-guide",
+  "knowledge_id": "PHY-MECH-0041",
+  "concept_review_append": [
+    {
+      "title": "连续水流也能用定质量系统：先截出一小段",
+      "body": "水平稳定水流垂直撞击固定挡板，撞后沿板流走且水的水平方向速度变为零。设入射截面积为$S$、流速为$v$、密度为$\\rho$，在短时间$\\Delta t$内到达挡板的水柱长$v\\Delta t$，质量$\\Delta m=\\rho Sv\\Delta t$。选这批确定的水为系统，分别比较撞前和撞后，不把“某处不断进出水的区域”误当同一个定质量物体。"
+    },
+    {
+      "title": "从动量变化率求力，不把动能流率当功率",
+      "body": "取入射方向为正，忽略空气阻力等其他水平力，挡板对这批水的水平冲量为$-\\Delta m\\,v$。稳定状态下平均作用力$F_{\\text{板对水},x}=-\\rho Sv^2$，故水对板的力沿入射方向，大小$\\rho Sv^2$。入射水流的动能输运率是$\\tfrac12\\rho Sv^3$；但固定挡板受力点不动，力对板做功的功率为零，不能把这两个量相等。水流动能如何转为沿板流动、内能等，还取决于后续流动。"
+    },
+    {
+      "title": "量纲、数值与适用条件一并核对",
+      "body": "原创核算：$\\rho=1000\\,\\mathrm{kg/m^3}$、$S=2.0\\times10^{-4}\\,\\mathrm{m^2}$、$v=3.0\\,\\mathrm{m/s}$，得质量流率$0.60\\,\\mathrm{kg/s}$、水对板的水平力$1.8\\,\\mathrm N$，入射动能输运率$2.7\\,\\mathrm W$。取$\\Delta t=0.20\\,\\mathrm s$，这批水质量$0.12\\,\\mathrm{kg}$，水平动量变化$-0.36\\,\\mathrm{N\\,s}$，除以时间仍为$-1.8\\,\\mathrm N$。若板移动、流速不稳定、水反向弹回或撞后仍有水平速度，必须重算单位时间实际碰上的水量与速度变化，不能照抄$\\rho Sv^2$。"
+    }
+  ],
+  "diagram": {
+    "kind": "comparison",
+    "title": "连续水流：质量流率、冲量与固定挡板",
+    "description": "稳定水流到固定挡板后水平速度变零；0.20秒内到达的0.12千克水水平动量减少0.36牛秒，水对板平均水平力1.8牛。入射动能输运率2.7瓦不等于固定板受力功率。",
+    "nodes": [
+      {
+        "label": "参考系与边界",
+        "detail": "研究哪个对象？初末状态在哪里？哪些条件保持不变？"
+      },
+      {
+        "label": "原题条件与未知量",
+        "detail": "先圈出本题已知量与所求，不继承另一道题的参数。"
+      },
+      {
+        "label": "推理与核对",
+        "detail": "列式后按原问题序回答，检查单位、符号和模型范围。"
+      }
+    ],
+    "review_question_ids": [
+      "PHY-MECH-0041-check",
+      "PHY-MECH-0042-practice",
+      "PHY-BASE-0004-practice",
+      "PHY-BASE-0004-check"
+    ],
+    "visual": {
+      "kind": "physics-kinematics",
+      "source": "fixed-physics-kinematics",
+      "key": "momentum-notes-m41-concept-solution"
+    }
+  },
+  "source_ref_append": "用户提供《高考学霸笔记·物理手写版》（2015版），PDF第53页／书第45页：水流冲量模型。原创重述并补足系统和参考系条件；不据此声明现行考试范围。",
+  "supplement_revision": {
+    "version": "physics-momentum-notes-20261008-v1",
+    "base_knowledge_id": "PHY-MECH-0041",
+    "source_pages": [
+      {
+        "pdf_page": 53,
+        "printed_page": 45
+      }
+    ],
+    "human_reviewed": false,
+    "scope": "只追加必要概念推理与原创概念图；保留原例题、题库、顺序及学习身份"
+  },
+  "figure": {
+    "momentum-notes-m41-concept-solution": {
+      "asset": "assets/diagrams/physics-kinematics-momentum-notes-m41-concept-solution.svg",
+      "stage": "solution",
+      "title": "连续水流：质量流率、冲量与固定挡板",
+      "description": "稳定水流到固定挡板后水平速度变零；0.20秒内到达的0.12千克水水平动量减少0.36牛秒，水对板平均水平力1.8牛。入射动能输运率2.7瓦不等于固定板受力功率。",
+      "width": 960,
+      "height": 650
+    }
+  },
+  "diagram_exposure_fields": {
+    "diagram_same_question_exposures": [
+      {
+        "question_id": "PHY-MECH-0041-check",
+        "knowledge_id": "PHY-MECH-0041",
+        "scope": "core-answer",
+        "detail": "[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/concepts/3/body：在同一时间段，高度为$F_0$的矩形和峰为$2F_0$的三角形可有相同面积。已知冲量与接触时间只能确定平均力；峰值还取决于曲线形状，不能据此唯一确定。题干明确三角形时才有额外波形信息。\n[core-answer] 平均值/面积不唯一确定峰值；给同面积不同峰值或明确未知波形不能定峰时为核心接触。\n/pitfalls/2：未知波形只能由冲量和时间求平均值，不能唯一求力峰值。"
+      }
+    ],
+    "diagram_cross_question_exposures": [
+      {
+        "question_id": "PHY-MECH-0042-practice",
+        "knowledge_id": "PHY-MECH-0042",
+        "scope": "partial-answer",
+        "detail": "[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/concepts/5/body：重力冲量大小为$mg\\Delta t$，应与碰撞造成的特征动量变化或接触冲量比较。时间短只是一条线索；若该项相对结果并不小，就不能自动删去。不存在“碰撞中重力从不产生冲量”的规则。\n[partial-answer] 按方向检查外冲量；只有短时取舍方法时为部分提示，完整水平可/竖直条件判断时为核心接触。\n/recap/2：重力冲量的忽略需量级依据；平均量不替代未知峰值。"
+      },
+      {
+        "question_id": "PHY-BASE-0004-practice",
+        "knowledge_id": "PHY-BASE-0004",
+        "scope": "partial-answer",
+        "detail": "[partial-answer] 有向面积、平均矩形与轴单位的方法提示，没有给原v-t分段3与−1、2s的4m/8m答案。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。"
+      },
+      {
+        "question_id": "PHY-BASE-0004-check",
+        "knowledge_id": "PHY-BASE-0004",
+        "scope": "partial-answer",
+        "detail": "[partial-answer] 三角面积和力图轴解释方法，没有代入原弹簧100N/m与0.10m得到0.50J；单位/物理通道不同，保持部分接触。\n/concepts/6/body：横轴为$t$、纵轴为$F$时，有向面积是冲量；$F-x$面积才可能是功，$v-t$面积是位移。负面积须带负号加，不把几何面积之和当有向总量；三角面积只依据给出的底、高和坐标单位。"
+      }
+    ]
+  }
+}

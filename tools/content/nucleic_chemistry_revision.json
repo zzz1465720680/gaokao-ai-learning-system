@@ -1,0 +1,316 @@
+{
+  "status": "INDEPENDENT_AI_NARROW_CONTENT_VISUAL_AND_INTEGRATION_REVIEW_PASSED",
+  "proposed_knowledge_id": "CHEM-ORGC-0033",
+  "current_id_check": "Absent from current192chemistry cards; ORGC existing maximum0032 (checked2026-10-02).",
+  "card": {
+    "id": "CHEM-ORGC-0033",
+    "module": "ORGC",
+    "kb": "chemistry",
+    "nameCn": "核酸的化学结构：糖、磷酸连接与碱基配对",
+    "nameEn": "",
+    "level": 2,
+    "importance": "important",
+    "prereq": [
+      "CHEM-STRC-0015",
+      "CHEM-ORGC-0021"
+    ],
+    "skillIds": [],
+    "unitIds": [],
+    "what": "DNA与RNA是由核苷酸单位构成的生物大分子。化学分析要分清糖的结构、沿链的磷酸二酯共价连接，以及碱基之间的氢键配对，不能只记住A、T、G、C、U的名称。",
+    "why": "结构决定链怎样连接、怎样配对和怎样携带序列信息。核酸是化学课标中的生物大分子内容，生物课中的遗传结论需要回到具体键型与连接位置来理解。",
+    "rules": [
+      "核苷由五碳糖与碱基构成；核苷酸还含磷酸基团。糖的1′位连接碱基，常见成链骨架连接糖的3′位与相邻糖的5′位。",
+      "常见未修饰RNA的糖为核糖，2′位有—OH；DNA为2′-脱氧核糖，2′位为H。两者共同的A、G、C不能单独用于判断核酸类别。",
+      "沿链的磷酸二酯连接属于共价骨架，是磷酸衍生的酯；不要把它直接画成羧酸酯的—C(=O)—O—，也不能把它误当碱基配对氢键。",
+      "常见DNA两链反向平行，标准模型A—T与G—C分别形成2和3条配对氢键。RNA也可有局部互补配对，通常单链不等于完全没有氢键。",
+      "解开碱基配对与水解骨架是不同变化；计数前先说明所数的是碱基对、核苷酸单位、相邻单位连接桥还是氢键。",
+      "在细胞中，DNA通常储存遗传信息；RNA参与信息传递、表达及调节等过程。序列信息与化学结构相联系，不能把常见功能简化成DNA只在细胞核、RNA只在细胞质。"
+    ],
+    "conditions": [
+      "本课采用常见未修饰DNA/RNA模型；计数例限定线性、无缺口、无分支、完全标准配对，不推广至环形或复杂折叠结构。",
+      "示意图仅说明连接和计数；省略完整电荷、立体构型及末端酸碱形态，不用于推出实际反应条件或精确键角。"
+    ],
+    "formula": "先分糖/碱基/磷酸 → 沿链找3′/5′共价连接 → 横向看碱基氢键；一条线性n单位链的相邻连接桥为n−1。",
+    "positives": [
+      "2′位为H的脱氧核糖仍含糖环氧和其他含氧基团，“脱氧”不表示完全无氧。",
+      "骨架完整的两条DNA链解除配对后，核苷酸单位数与沿链共价连接数不变。"
+    ],
+    "negatives": [
+      "核酸两链分开后就自动变成游离核苷酸单体。",
+      "磷酸二酯连接与A—T/G—C之间的氢键是同一种键。"
+    ],
+    "examples": [
+      {
+        "en": "",
+        "zh": "【原创讲解例】比较两个未修饰核苷酸的平面连接示意。两者的碱基都为A，碱基接糖的1′位，磷酸基团接糖的5′位，糖的3′位保留羟基；甲的2′位为—OH，乙的2′位为—H。判断甲、乙分别属于哪类常见核酸的构成单位，解释“核苷”与“核苷酸”的区别，并指出相邻单位成链时的3′/5′连接。图只表达连接位置，不表达立体构型或溶液电荷状态。",
+        "analysis": "甲为核糖核苷酸、乙为脱氧核糖核苷酸；区别位于糖的2′位。核苷为糖与碱基的组合，核苷酸还含磷酸基团。成链的常见骨架经3′/5′磷酸二酯连接，碱基配对氢键属于另一层关系。"
+      },
+      {
+        "en": "",
+        "zh": "【原创讲解例】给定理想线性DNA小片段，两条链分别为5′-AGTC-3′和3′-TCAG-5′，均无缺口、分支、修饰或末端闭环，4对碱基完全按A—T、G—C配对。仅计沿链相邻核苷酸之间的磷酸二酯连接桥，以及标准碱基配对的氢键：求核苷酸单位数、连接桥数和配对氢键数。再比较两种模型变化：甲仅将两链配对解开且骨架完整；乙在完全分开后，将其中一条链中央的一个相邻单位连接水解断开。乙最终有几段共价连接的核酸片段、还剩几处连接桥？",
+        "analysis": "原片段8个核苷酸单位、6处沿链磷酸二酯连接桥、10条标准配对氢键。甲保留两条完整单链及6处骨架连接；乙在甲基础上断开一处连接后有3段核酸片段、5处连接桥，单位总数不变。"
+      }
+    ],
+    "examHow": [
+      "根据连接图识别核酸糖的2′位差别及磷酸酯连接位置。",
+      "在明确模型下比较共价骨架改变与碱基配对改变，并检查计数对象。"
+    ],
+    "examTraps": [
+      "把“脱氧”理解为整个糖不含氧，或只凭A/G/C判断DNA与RNA。",
+      "把碱基对数、核苷酸单位数、连接桥数与原子间单键数混为一谈。"
+    ],
+    "pitfalls": [
+      "先核对线性、缺口与配对条件，不能把2(n−1)推广到一切核酸结构。",
+      "磷酸酯与羧酸酯有不同酸部分；本课不由名称推同一水解条件或耗碱量。"
+    ],
+    "vsSimilar": [
+      {
+        "name": "生物中的DNA结构",
+        "diff": "生物课关注遗传、复制和表达，本课补足糖位点、磷酸酯共价连接与氢键的化学识别；两个视角相连，但不能将一科的课题存在当作另一科已经讲透。"
+      }
+    ],
+    "typicalErrors": [
+      "把6处磷酸二酯连接桥当作骨架只含6条原子间单键：应先定义计数单位，每座桥包含多个原子间键。",
+      "由解链直接推骨架水解：配对氢键改变与共价连接断裂必须分别判断。"
+    ],
+    "trainItems": [
+      "先跟读两则完整示范，对照连接图指出每类相互作用的位置。",
+      "理解后可自行解释改变糖2′位、解开配对或切断一处骨架分别改变什么。"
+    ],
+    "testItems": [
+      "本课两例已经展示完整解析，再做只作为复述和复习，不冒充未见检测。",
+      "独立掌握还需在未见连接图与明确条件中说明键型、结构关系与计数依据；本课自评不自动证明这一点。"
+    ],
+    "mastery": "能在未见且条件明确的连接示意中区分糖类型、沿链磷酸二酯连接和碱基氢键，并解释计数及模型边界；本课示范与自评仅记录学习。",
+    "related": [
+      "CHEM-STRC-0015",
+      "CHEM-ORGC-0021",
+      "CHEM-ORGC-0028"
+    ],
+    "reviewRule": "按已有复习队列记录理解与疑惑；看过解析的题目作为复习，独立掌握需另有未见任务证据。",
+    "domain": "有机化学基础",
+    "topic": "生物大分子的结构与联系",
+    "learning_objectives": [
+      "从2′位结构区分常见DNA/RNA糖，并辨别核苷与核苷酸。",
+      "从连接示意区分磷酸二酯共价骨架与碱基氢键。",
+      "跟随两则示范解释计数对象与模型条件；不把完成阅读换算为独立掌握。"
+    ],
+    "memory_tips": "沿链看糖—磷酸，跨链看配对；先说清在数哪一种关系。",
+    "question_ids": [],
+    "source_refs": [
+      "CURRICULUM-CHEM-2025-ORGANIC-3.2",
+      "AUTHOR-NUCLEIC-CHEM-20261002"
+    ],
+    "verification_status": "AI_AUTHORED_REVIEW_PENDING",
+    "human_reviewed": false
+  },
+  "guide": {
+    "subject": "chemistry",
+    "scope": [
+      "本课采用常见未修饰DNA/RNA模型；计数例限定线性、无缺口、无分支、完全标准配对，不推广至环形或复杂折叠结构。",
+      "示意图仅说明连接和计数；省略完整电荷、立体构型及末端酸碱形态，不用于推出实际反应条件或精确键角。"
+    ],
+    "examples": [
+      {
+        "title": "少一个氧，少的是哪个位置",
+        "problem": "比较两个未修饰核苷酸的平面连接示意。两者的碱基都为A，碱基接糖的1′位，磷酸基团接糖的5′位，糖的3′位保留羟基；甲的2′位为—OH，乙的2′位为—H。判断甲、乙分别属于哪类常见核酸的构成单位，解释“核苷”与“核苷酸”的区别，并指出相邻单位成链时的3′/5′连接。图只表达连接位置，不表达立体构型或溶液电荷状态。",
+        "steps": [
+          {
+            "title": "先固定相同之处",
+            "body": "两者都有五碳糖、碱基A和磷酸基团。A同时出现在常见DNA和RNA中，因此不能仅靠A区分两者。"
+          },
+          {
+            "title": "对照2′位差别",
+            "body": "甲2′位有羟基—OH，对应核糖核苷酸，是常见RNA的构成单位；乙2′位为H，对应2′-脱氧核糖核苷酸，是常见DNA的构成单位。脱氧说的是与核糖相比2′位少一个氧，不是糖不含氧。"
+          },
+          {
+            "title": "分清两个组合层级",
+            "body": "碱基与糖连接构成核苷；再连接磷酸基团才称核苷酸。核苷酸不是只有碱基，糖与磷酸也属于其组成。"
+          },
+          {
+            "title": "把链连接画到正确位置",
+            "body": "一个糖的3′位经氧连接磷酸基团，磷酸再经氧连接相邻糖的5′位，形成3′—O—P—O—5′的连接路径。这里P表示磷酸基团的中心，省略其余氧、电荷和具体酸碱形态，不能把这条简写当成P只有两条键。"
+          },
+          {
+            "title": "区分两种不同的键关系",
+            "body": "同一核苷酸内糖与碱基之间是共价连接；沿链方向是磷酸二酯连接。两条常见DNA链之间的互补碱基则通过氢键配对，不能将三种关系混为一类。"
+          }
+        ],
+        "answer": "甲为核糖核苷酸、乙为脱氧核糖核苷酸；区别位于糖的2′位。核苷为糖与碱基的组合，核苷酸还含磷酸基团。成链的常见骨架经3′/5′磷酸二酯连接，碱基配对氢键属于另一层关系。",
+        "transfer": "若把甲的碱基A换成G，2′位仍是—OH，它仍是核糖核苷酸。判断糖的类别与判断碱基类别是两个问题；不能只凭碱基含氮就决定DNA或RNA。"
+      },
+      {
+        "title": "把两条链分开，与把链剪断，是两件事",
+        "problem": "给定理想线性DNA小片段，两条链分别为5′-AGTC-3′和3′-TCAG-5′，均无缺口、分支、修饰或末端闭环，4对碱基完全按A—T、G—C配对。仅计沿链相邻核苷酸之间的磷酸二酯连接桥，以及标准碱基配对的氢键：求核苷酸单位数、连接桥数和配对氢键数。再比较两种模型变化：甲仅将两链配对解开且骨架完整；乙在完全分开后，将其中一条链中央的一个相邻单位连接水解断开。乙最终有几段共价连接的核酸片段、还剩几处连接桥？",
+        "steps": [
+          {
+            "title": "先写清计数对象",
+            "body": "4是碱基对数；每对来自两条链，各含一个核苷酸单位，因此共有2×4=8个核苷酸单位。一个核苷酸单位不等于一个碱基对。"
+          },
+          {
+            "title": "逐条链数相邻连接",
+            "body": "每条线性4单位链有4−1=3处相邻单位连接，两条合计2×3=6处磷酸二酯连接桥。这里一次计一座跨接两个糖的桥，不是数所有P—O或C—O原子间单键。"
+          },
+          {
+            "title": "配对类型决定氢键数",
+            "body": "这个片段有2对A—T与2对G—C；按标准模型分别2和3条配对氢键，合计2×2+2×3=10。没有把与水或其他分子的氢键计入。"
+          },
+          {
+            "title": "甲只解除配对",
+            "body": "甲的8个核苷酸单位和6处骨架连接仍保留，得到两条完整单链。基间配对被解开不等于把磷酸二酯骨架水解成8个单体。这里仅比较结构连接，不描述真实解链的全部能量来源。"
+          },
+          {
+            "title": "乙再断开一处骨架连接",
+            "body": "原本两条4单位单链，其中一条中央被切成两段2单位片段，另一条4单位链保留，所以共有3段共价连接的片段。连接桥从6减到5；也可复核(2−1)+(2−1)+(4−1)=5。"
+          },
+          {
+            "title": "说明不能从本图额外推出什么",
+            "body": "单位总数仍是8，但末端基团的具体化学形态取决于断裂位置与条件，本题不作指定；也不能由6处连接桥推细胞合成时放出6个水。细胞使用活化核苷酸并由酶催化，不能把骨架简图直接当作实际合成方程式。"
+          }
+        ],
+        "answer": "原片段8个核苷酸单位、6处沿链磷酸二酯连接桥、10条标准配对氢键。甲保留两条完整单链及6处骨架连接；乙在甲基础上断开一处连接后有3段核酸片段、5处连接桥，单位总数不变。",
+        "transfer": "若每条线性链改为n个单位，两条完整链共有2n个单位、2(n−1)处骨架连接；配对氢键数仍需知道A—T与G—C各有多少。闭环、缺口或非标准配对不直接套本式。"
+      }
+    ],
+    "review_question_ids": [
+      "CHEM-ORGC-0033-APPLY-1",
+      "CHEM-ORGC-0033-APPLY-2"
+    ],
+    "pitfalls": [
+      "先核对线性、缺口与配对条件，不能把2(n−1)推广到一切核酸结构。",
+      "磷酸酯与羧酸酯有不同酸部分；本课不由名称推同一水解条件或耗碱量。",
+      "不由形式上的酯连接桥数推细胞合成中水的数目。"
+    ],
+    "recap": [
+      "糖的2′位区分常见核糖与脱氧核糖；碱基A同时可出现在两类核酸。",
+      "同一条链靠磷酸二酯共价骨架连接；标准碱基配对靠氢键，两个方向不可混称。",
+      "核酸序列提供信息；认识结构是理解化学在生命科学中作用的起点。",
+      "已展示的例题算复习，不算新的独立检测。"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "三个连接层级分别看",
+      "description": "平面连接示意，电荷、立体构型和P的其余连接省略，不是完整结构式。后续结构图须保留3′/5′与2′位标记。",
+      "nodes": [
+        {
+          "label": "单位内",
+          "detail": "糖1′位—碱基；2′位OH/H"
+        },
+        {
+          "label": "沿链",
+          "detail": "糖3′—O—磷酸—O—5′糖"
+        },
+        {
+          "label": "配对",
+          "detail": "A··T为2；G···C为3条氢键"
+        }
+      ],
+      "visual": {
+        "kind": "nucleic-chemical-connections",
+        "title": "糖位点、共价骨架与碱基配对",
+        "description": "三层连接图；示意只表达连接位置，不表示立体构型、真实键角或全部原子。",
+        "sugar_cases": [
+          {
+            "key": "rna",
+            "label": "RNA：2′位为OH",
+            "substituent": "OH",
+            "summary": "核糖的2′位带羟基；碱基接1′位，成链位置看3′和5′。"
+          },
+          {
+            "key": "dna",
+            "label": "DNA：2′位为H",
+            "substituent": "H",
+            "summary": "2′-脱氧核糖的2′位为H；其他氧仍保留，不能说“糖完全无氧”。"
+          }
+        ],
+        "upper": "AGTC",
+        "lower": "TCAG",
+        "states": [
+          {
+            "key": "paired",
+            "label": "完整配对",
+            "bridges": 6,
+            "hydrogen_bonds": 10,
+            "fragments": 2,
+            "summary": "4对碱基，8个核苷酸单位；6处沿链连接桥，10条标准配对氢键；两条共价链组成一个双链片段。"
+          },
+          {
+            "key": "separated",
+            "label": "只解除配对",
+            "bridges": 6,
+            "hydrogen_bonds": 0,
+            "fragments": 2,
+            "summary": "配对解开，保留两条完整共价链：8个单位、6处骨架连接。0仅指本图原有配对氢键，不表示分子不能再与水形成氢键。"
+          },
+          {
+            "key": "cut",
+            "label": "再切断一处骨架",
+            "bridges": 5,
+            "hydrogen_bonds": 0,
+            "fragments": 3,
+            "summary": "在已分开的左链中央再断开一处连接：2+2+4单位共三段，仍8个单位，剩5处沿链连接桥。"
+          }
+        ],
+        "limitation": "图中P只标磷酸基团中心，其余氧、电荷、糖的隐含氢及立体构型省略；线性未修饰标准配对模型。磷酸二酯连接桥不是所有原子间单键的计数。"
+      }
+    },
+    "human_reviewed": false,
+    "source": "依据2025化学课标印刷49/51页编写的原创教学稿；结构基础经一手资料核对，内容已作独立AI窄复核，未经教师审校。"
+  },
+  "sources": [
+    {
+      "subject": "chemistry",
+      "title": "普通高中化学课程标准（2017年版2025年修订）",
+      "url": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%889%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "pdf_sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+      "printed_pages": [
+        49,
+        51
+      ],
+      "pdf_pages": [
+        52,
+        54
+      ],
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "选择性必修有机化学基础：核酸组成、结构、功能；磷酯键识别与氢键配对。",
+      "original_standard_term": "磷酯键"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.1 — Nucleotides and Nucleic Acids",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-1-nucleotides-and-nucleic-acids",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "核苷/核苷酸、2′糖差异和3′/5′磷酸二酯连接。仅核对基础事实，以下题目、文字与图为原创。",
+      "accessed": "2026-10-02"
+    },
+    {
+      "subject": "chemistry",
+      "title": "OpenStax Organic Chemistry 28.2 — Base Pairing in DNA",
+      "url": "https://openstax.org/books/organic-chemistry/pages/28-2-base-pairing-in-dna",
+      "supports": [
+        "CHEM-ORGC-0033"
+      ],
+      "scope": "反向平行、互补配对与常见碱基间氢键模型；计数案例原创。",
+      "accessed": "2026-10-02"
+    }
+  ],
+  "integration_notes": [
+    "Append the new authored source card without modifying original supplied package bytes or existing192cards/384questions.",
+    "Use existing optional-practice conversion; both new APPLY IDs are explicitly already-explained review links.",
+    "Do not automatically label copied examples as independent assessment or teacher reviewed.",
+    "Existing global/module counters, graph and source provenance need separate integration tests.",
+    "Add a source-native chemical connection diagram with checked sugar numbering; plain nodes are fallback until the diagram is reviewed.",
+    "Use a realistic estimated reading/worked-example time for this new lesson, without changing old saved task budgets."
+  ],
+  "independent_review": {
+    "reviewer": "parent agent",
+    "as_of_utc": "2026-10-02T03:36:30Z",
+    "scope": "Full two-example content and standard paragraphs;12 SVG states; source helper and builder integration; independently reran9source+7controlledDOM groups. Not teacher, browser or Windows review."
+  },
+  "version": "nucleic-chemistry-20261002-v1",
+  "authored_lesson_minutes": 20
+}

@@ -1,0 +1,1638 @@
+{
+  "author_head": "c764a34b656b62a158f56a0fcf8d884bf63d0d9b",
+  "mapping_policy": "Exact concept+other_text, each indexed example, and full SVG+fallback. Strength is region-specific; BASE18 to BASE4 is core only where both half reactions are actually supplied. No frozen source corrections.",
+  "lessons": {
+    "CHEM-BASE-0018": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "core-answer",
+              "detail": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "core-answer",
+              "detail": "关键两半式已接触：本区给Fe²⁺→Fe³⁺+e⁻及Cl₂+2e⁻→2Cl⁻，可组合推出候选Fe:Cl₂=2:1、每mol Cl₂转移2mol电子，失得也提示两物质角色。当前本课氯总式是歧化；不能将其净式直接当候选氯气全部还原反应。；有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "partial-answer",
+              "detail": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "core-answer",
+              "detail": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2OH⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "excerpt": "每Fe失1e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "关键两半式已接触：本区给Fe²⁺→Fe³⁺+e⁻及Cl₂+2e⁻→2Cl⁻，可组合推出候选Fe:Cl₂=2:1、每mol Cl₂转移2mol电子，失得也提示两物质角色。当前本课氯总式是歧化；不能将其净式直接当候选氯气全部还原反应。"
+            },
+            {
+              "excerpt": "每Fe失1e⁻",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "Cl⁻+ClO⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "excerpt": "失得5e⁻只计一次",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "excerpt": "失得5e⁻只计一次",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "失得5e⁻只计一次",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "乘5合并",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "乘5合并",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "5:1",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2OH⁻",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "5:1",
+              "locator": "/recap/0",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "excerpt": "每份失1e⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "每份失1e⁻",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "一Cl升、一Cl降",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "excerpt": "不把两侧相加",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "excerpt": "不把两侧相加",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "不把两侧相加",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "先使失、得电子相等",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "先使失、得电子相等",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "core-answer",
+              "detail": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "core-answer",
+              "detail": "关键两半式已接触：本区给Fe²⁺→Fe³⁺+e⁻及Cl₂+2e⁻→2Cl⁻，可组合推出候选Fe:Cl₂=2:1、每mol Cl₂转移2mol电子，失得也提示两物质角色。当前本课氯总式是歧化；不能将其净式直接当候选氯气全部还原反应。"
+            },
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "partial-answer",
+              "detail": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "5:1",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "excerpt": "Fe²⁺→Fe³⁺+e⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "关键两半式已接触：本区给Fe²⁺→Fe³⁺+e⁻及Cl₂+2e⁻→2Cl⁻，可组合推出候选Fe:Cl₂=2:1、每mol Cl₂转移2mol电子，失得也提示两物质角色。当前本课氯总式是歧化；不能将其净式直接当候选氯气全部还原反应。"
+            },
+            {
+              "excerpt": "Fe²⁺→Fe³⁺+e⁻",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "转移只计",
+              "locator": "/examples/0/checks/1",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "excerpt": "乘5使形式电子数相等",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "乘5使形式电子数相等",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "core-answer",
+              "detail": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Cl₂+2OH⁻",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "转移1e⁻",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "excerpt": "形式转移1e⁻",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "形式转移1e⁻",
+              "locator": "/examples/1/checks/1",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-EXPT-0012-APPLY-1",
+            "CHEM-BASE-0004-APPLY-1",
+            "CHEM-BASE-0016-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-ELEM-0015-APPLY-1",
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "knowledge_id": "CHEM-EXPT-0012",
+              "scope": "core-answer",
+              "detail": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0004",
+              "scope": "partial-answer",
+              "detail": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0016",
+              "scope": "partial-answer",
+              "detail": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "core-answer",
+              "detail": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0019",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2OH⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "excerpt": "各失1e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "各失1e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "一Cl得1e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "5Fe²⁺各失1e⁻，共5e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "5Fe²⁺各失1e⁻，共5e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "Cl₂+2OH⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "5Fe²⁺",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-EXPT-0012-APPLY-1",
+              "reason": "核心计量方法已给酸性MnO₄⁻与Fe²⁺5:1；未给候选滴定n/cV与浓度数值。"
+            },
+            {
+              "excerpt": "各失1e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0004-APPLY-1",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "各失1e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0016-APPLY-2",
+              "reason": "有限Fe²⁺→Fe³⁺失1e⁻前提；未给候选氯气系数或硝酸根/中性与强酸共存判断。"
+            },
+            {
+              "excerpt": "各Cl从0到−1/+1",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "给Cl₂分两Cl升/降与每份形式转移1e⁻的关键计数；未计算候选0.10mol总量。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "部分歧化/电子不重复记账方法；未给H₂O₂的氧价态分配或2mol电子答案。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "转移只记单侧",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "有限价差与单侧形式电子量方法；未给Na₂O₂实际分配或ClO⁻全还原2e⁻的候选数值。"
+            },
+            {
+              "excerpt": "Mn形式上得5e⁻，5Fe²⁺各失1e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            },
+            {
+              "excerpt": "Mn形式上得5e⁻，5Fe²⁺各失1e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "局部配对方法：使失、得电子等量，再调整实际参加反应份数，电子转移取单侧；未给硫物种价态、硫归中2:1或有限硫化氢原题的数值结果。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0019": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "core-answer",
+              "detail": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "转移2 mol电子",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "mol比2:1",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "只记任一侧",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "只记任一侧",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "升价、降价部分",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "excerpt": "2H₂S+SO₂→3S+2H₂O",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "excerpt": "每mol H₂S中S失2 mol e⁻",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "excerpt": "n×价差",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "excerpt": "n×价差",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            },
+            {
+              "excerpt": "转移2mol电子",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "H₂S:SO₂=2:1",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "只取单侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "升/降的份数",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "excerpt": "每S失2/得4",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "excerpt": "从−2/+4归中0",
+              "locator": "/recap/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "excerpt": "得电子总量与失电子总量相等",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "excerpt": "转移量只取单侧",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0018-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "2mol电子",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "不累加得失",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "不累加得失",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "变价比例",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "core-answer",
+              "detail": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "2:1",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "两H₂S失4e⁻",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "excerpt": "到S(0)",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "excerpt": "使失得量相等",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "excerpt": "使失得量相等",
+              "locator": "/examples/1/steps/2",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0019-APPLY-1",
+            "CHEM-BASE-0019-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-2",
+            "CHEM-BASE-0024-APPLY-2",
+            "CHEM-BASE-0018-APPLY-2",
+            "CHEM-ELEM-0017-APPLY-1",
+            "CHEM-ELEM-0017-APPLY-2",
+            "CHEM-BASE-0018-APPLY-1",
+            "CHEM-ELEM-0015-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0024",
+              "scope": "partial-answer",
+              "detail": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "core-answer",
+              "detail": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "knowledge_id": "CHEM-ELEM-0017",
+              "scope": "partial-answer",
+              "detail": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0018",
+              "scope": "partial-answer",
+              "detail": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0015",
+              "scope": "partial-answer",
+              "detail": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "单侧2mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "H₂S:SO₂=2:1",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "不相加",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "两条价态路",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "excerpt": "2H₂S+SO₂→3S+2H₂O",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "excerpt": "2S(−2)",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "excerpt": "共失4e⁻",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "excerpt": "单侧2mol电子",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            },
+            {
+              "excerpt": "转移2mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "H₂S:SO₂=2:1",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0019-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0002-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0024-APPLY-2",
+              "reason": "部分歧化计数：升/降分开且电子取单侧；未给候选Na₂O₂或Cl₂量的完整数值答案。"
+            },
+            {
+              "excerpt": "由−1到−2",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-2",
+              "reason": "部分歧化两支与条件方法；未给Cl⁻/ClO⁻碱性净式或消H约水过程。"
+            },
+            {
+              "excerpt": "两个S(−2)失共4e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-1",
+              "reason": "已给H₂S/SO₂归中2:1、每两H₂S失4e⁻并产三份硫的核心计量，未换算候选0.20mol数值。"
+            },
+            {
+              "excerpt": "S(−2)",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0017-APPLY-2",
+              "reason": "有限S(−2)/S(0)价差2的前提，未给候选单质硫降价角色与0.10mol数值。"
+            },
+            {
+              "excerpt": "失共4e⁻",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0018-APPLY-1",
+              "reason": "局部电子得失配对且单侧记量的方法，未给Mn/Fe半式、系数或介质；不冒称完整酸性配平。"
+            },
+            {
+              "excerpt": "转移2mol而不相加",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0015-APPLY-1",
+              "reason": "局部电子量方法：只取升价或降价一侧，以参与物质的量和对应价差计；未给候选ClO⁻(+1)到Cl⁻(−1)的价差2、全部还原条件或0.20mol答案。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0020": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1",
+            "CHEM-ELEM-0029-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "n(Cl⁻)=0.40mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "23.3g",
+              "locator": "/concepts/3/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "总正负电荷相等",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "excerpt": "开放容器可随逸气/投料",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放容器可随逸气/投料",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放容器可随逸气/投料",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放容器可随逸气/投料",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "Cl⁻0.40mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "23.3g",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "电荷绝对值",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "excerpt": "开放边界有进出物",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放边界有进出物",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放边界有进出物",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "开放边界有进出物",
+              "locator": "/pitfalls/1",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0017-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "有限总正负电荷约束及阴离子不唯一的方法；未给NaNO₃反例或候选Cl⁻是否必有的直接结论。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.40mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "不足以唯一辨认阴离子",
+              "locator": "/examples/0/transfer",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "有限总正负电荷约束及阴离子不唯一的方法；未给NaNO₃反例或候选Cl⁻是否必有的直接结论。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1",
+            "CHEM-ELEM-0029-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "23.3g",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "来自加入物",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "来自加入物",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "来自加入物",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "来自加入物",
+              "locator": "/examples/1/checks/0",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0020-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-BASE-0017-APPLY-2",
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1",
+            "CHEM-ELEM-0029-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0017",
+              "scope": "partial-answer",
+              "detail": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0021",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "partial-answer",
+              "detail": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "Cl⁻需0.40mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "23.3g",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "总正=总负",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "excerpt": "外加Ba²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外加Ba²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外加Ba²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外加Ba²⁺",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "Cl⁻0.40mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "23.3g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "单位电荷相等",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0017-APPLY-2",
+              "reason": "局部电中性约束前提：总正负单位电荷量相等，二价离子须乘电荷权重；此区未论证候选三种离子中Cl⁻存在与否，也未提供NaNO₃反例。"
+            },
+            {
+              "excerpt": "外来试剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外来试剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外来试剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            },
+            {
+              "excerpt": "外来试剂",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "有限开放质量边界与元素进出方法；未给对应氧化物氧量、置换析/溶质量差或过氧化物产气/净增重数值。"
+            }
+          ]
+        }
+      }
+    },
+    "CHEM-BASE-0021": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "core-answer",
+              "detail": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。；局部元素量与质量/molar质量换算方法：CuO一份O及1.60g/16g每mol换算；未给SO₄²⁻到BaSO₄的1S关系、233g/mol或23.3g答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原CuO0.100mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "0.10mol",
+              "locator": "/concepts/2/body",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "1.60g÷16g/mol=0.100mol",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "excerpt": "Cu:O=1:1",
+              "locator": "/concepts/1/body",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            },
+            {
+              "excerpt": "所有进出物",
+              "locator": "/concepts/0/body",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            },
+            {
+              "excerpt": "0.100mol原CuO",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "0.10mol Fe",
+              "locator": "/recap/1",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "1.60/16=0.100mol",
+              "locator": "/recap/0",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "excerpt": "1.60/16=0.100mol O",
+              "locator": "/recap/0",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "局部元素量与质量/molar质量换算方法：CuO一份O及1.60g/16g每mol换算；未给SO₄²⁻到BaSO₄的1S关系、233g/mol或23.3g答案。"
+            },
+            {
+              "excerpt": "扣掉溶解部分",
+              "locator": "/pitfalls/0",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ]
+        },
+        "example0": {
+          "question_ids": [
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "core-answer",
+              "detail": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.100mol",
+              "locator": "/examples/0/answer",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "1.60g",
+              "locator": "/examples/0/steps/1",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "excerpt": "每CuO化学式1O",
+              "locator": "/examples/0/steps/2",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "0.10mol",
+              "locator": "/examples/1/answer",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "固体差量",
+              "locator": "/examples/1/steps/1",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [
+            "CHEM-BASE-0021-APPLY-1",
+            "CHEM-BASE-0021-APPLY-2",
+            "CHEM-ELEM-0029-APPLY-1",
+            "CHEM-BASE-0020-APPLY-2",
+            "CHEM-ELEM-0002-APPLY-1"
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0029",
+              "scope": "core-answer",
+              "detail": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "knowledge_id": "CHEM-BASE-0020",
+              "scope": "partial-answer",
+              "detail": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            },
+            {
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "knowledge_id": "CHEM-ELEM-0002",
+              "scope": "partial-answer",
+              "detail": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ],
+          "author_reason_locators": [
+            {
+              "excerpt": "原CuO0.100mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "n(Fe)=0.80/8=0.10mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "1.60/16=0.100mol",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "excerpt": "每CuO含1O",
+              "locator": "svg:text",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            },
+            {
+              "excerpt": "净差64−56",
+              "locator": "svg:text",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            },
+            {
+              "excerpt": "原CuO0.100mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-1",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "n(Fe)=0.80/8=0.10mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0021-APPLY-2",
+              "reason": "本课原题核心推理/结论已在本区域给出；先读讲解后不再计为陌生题独立能力。"
+            },
+            {
+              "excerpt": "1.60/16=0.100mol",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0029-APPLY-1",
+              "reason": "氧量与CuO1:1以及0.100mol对应失1.60g已完整接触候选减重数值关系；本区域H₂产水不覆盖候选CO产CO₂的化学事实。"
+            },
+            {
+              "excerpt": "每CuO含1O",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-BASE-0020-APPLY-2",
+              "reason": "有限按元素份与质量/mol量对应的守恒方法；未给SO₄²⁻/BaSO₄关系、233g/mol或质量答案。"
+            },
+            {
+              "excerpt": "出56g而Cu进64g",
+              "locator": "/diagram/fallback",
+              "question_id": "CHEM-ELEM-0002-APPLY-1",
+              "reason": "净差量及进出质量方法已给，未给Na₂O₂/CO₂方程式、每mol增重或气量答案。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

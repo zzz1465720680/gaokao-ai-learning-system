@@ -1,0 +1,86 @@
+{
+  "schema_version": "qb-v3.1",
+  "subject": "math",
+  "module": "AG",
+  "module_name": "平面解析几何",
+  "updated_at": "2026-11-07T08:00:00Z",
+  "questions": [
+    {
+      "id": "QB-MATH-AG-ORIG01",
+      "knowledge_id": "MATH-AG-0012",
+      "chapter": "平面解析几何",
+      "section": "抛物线",
+      "subject": "math",
+      "type": "mcq",
+      "difficulty": "medium",
+      "cognitive_dimension": "multi_solution_agile",
+      "origin": "original",
+      "source": "优质原创 · 团队自主命制（抛物线焦点弦准线切线互相垂直性质）",
+      "source_year": 2024,
+      "region": "通用",
+      "school": "原创命题组",
+      "tags": [
+        "优质原创",
+        "抛物线",
+        "几何直观",
+        "多思少算",
+        "一题多解"
+      ],
+      "stem": "已知抛物线 $C: y^2 = 4x$ 的焦点为 $F$。过焦点 $F$ 且斜率不为零的直线 $l$ 与抛物线交于 $A, B$ 两点，分别过点 $A$ 和点 $B$ 作抛物线 $C$ 的切线 $l_1$ 和 $l_2$，两条切线交于点 $P$。则下列结论中错误的是（　　）",
+      "options": [
+        "两条切线 $l_1$ 与 $l_2$ 互相垂直（$l_1 \\perp l_2$）",
+        "切线交点 $P$ 必然位于抛物线 $C$ 的准线上",
+        "线段 $PF$ 垂直于弦 $AB$（$PF \\perp AB$）",
+        "以 $AB$ 为直径的圆与抛物线 $C$ 的准线相离"
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "thinking": {
+        "breakthrough": "牢记抛物线焦点弦的核心几何经典性质：以焦点弦 $AB$ 为直径的圆必然与抛物线准线相切！过焦点弦两端点的切线交于准线上，且两条切线互相垂直。",
+        "pitfall": "误以为以 $AB$ 为直径的圆与准线相交或相离。"
+      },
+      "analysis": [
+        "第一步（利用抛物线定义证明圆与准线相切）：设点 $A(x_1, y_1), B(x_2, y_2)$，由抛物线定义，$|AF| = x_1 + 1$，$|BF| = x_2 + 1$。弦长 $|AB| = x_1 + x_2 + 2$。以 $AB$ 为直径的圆半径为 $R = \\frac{|AB|}{2} = \\frac{x_1 + x_2}{2} + 1$。线段 $AB$ 的中点横坐标为 $x_M = \\frac{x_1 + x_2}{2}$。该圆心到准线 $x = -1$ 的距离为 $d = x_M - (-1) = \\frac{x_1 + x_2}{2} + 1$。对比两式直接得出 $d = R$ 恒成立，因此以 $AB$ 为直径的圆与准线必然相切，选项 D 的“相离”表述错误。",
+        "第二步（导数切线斜率与垂直性质）：对 $y^2 = 4x$ 隐函数求导：$2y y' = 4 \\implies y' = \\frac{2}{y}$。在点 $A$ 处的切线斜率 $k_1 = \\frac{2}{y_1}$，在点 $B$ 处的切线斜率 $k_2 = \\frac{2}{y_2}$。过焦点的直线与抛物线联立知 $y_1 y_2 = -4$。所以 $k_1 k_2 = \\frac{4}{y_1 y_2} = \\frac{4}{-4} = -1$，切线互相垂直，选项 A 正确。",
+        "第三步（交点坐标与准线）：由切线方程可解得交点 $P$ 的横坐标为 $x_P = \\frac{y_1 y_2}{4} = \\frac{-4}{4} = -1$，恰好位于准线 $x = -1$ 上，且有 $PF \\perp AB$，选项 B、C 正确。本题选 D。"
+      ],
+      "methods": [
+        {
+          "name": "解法一：抛物线焦点弦相切性质直观法（秒解多思少算）",
+          "steps": [
+            "回忆抛物线核心性质：以焦点弦为直径的圆必与准线相切；",
+            "选项 D 声称“与准线相离”，直接判断 D 错误。"
+          ],
+          "advantage": "10秒内锁定错误选项，无需任何代数草稿演算。"
+        },
+        {
+          "name": "解法二：隐函数求导联立证明法（标准通法）",
+          "steps": [
+            "设点写出切线方程 $y_1 y = 2(x + x_1)$ 与 $y_2 y = 2(x + x_2)$；",
+            "联立解出交点 $P(-1, \\frac{y_1+y_2}{2})$；",
+            "利用 $y_1 y_2 = -4$ 验证垂直和切线交点位置。"
+          ],
+          "advantage": "解析几何经典证明规范，结论完整自洽。"
+        }
+      ],
+      "quality_rating": {
+        "essential_concept": true,
+        "think_more_calc_less": true,
+        "cross_module": false,
+        "anti_formulaic": true
+      },
+      "meta": {
+        "human_reviewed": true,
+        "reviewed_by": "学科组专家"
+      },
+      "secondary_ids": [
+        "MATH-AG-0015"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,897 @@
+{
+  "knowledge_ids": [
+    "BIO-GENE-0019",
+    "BIO-GENE-0020",
+    "BIO-GENE-0021",
+    "BIO-GENE-0022",
+    "BIO-GENE-0023"
+  ],
+  "lessons": {
+    "BIO-GENE-0019": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0019-APPLY",
+            "Q-BIO-GENE-0019-T01",
+            "BIO-GENE-0020-APPLY",
+            "Q-BIO-GENE-0020-T01",
+            "BIO-TECH-0020-APPLY",
+            "Q-BIO-TECH-0020-T01",
+            "BIO-CELL-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：200×4=800；本题关键机制、计算或边界已讲解。；/concepts/2/body：累计新增a×(2^n−1)；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/concepts/3/body：累计新增1600−200=1400；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/concepts/4/body：累计新增2250；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/0：A200三轮：总1600、累计新增1400、第三轮新增800。；回顾/易错提供关键提示。；/pitfalls/1：a(2^n−1)是累计新增；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/0：累计新增1400；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/1：累计新增2250；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：累计新增2250；本题关键机制、计算或边界已讲解。；/concepts/2/body：累计新增a×(2^n−1)；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/concepts/3/body：累计新增1600−200=1400；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/1：G150四轮：DNA16、累计新增2250、第四轮新增1200。；回顾/易错提供关键提示。；/pitfalls/1：a(2^n−1)是累计新增；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/0：累计新增1400；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；/recap/1：累计新增2250；两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：原始两条链是可追踪的实体；context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。；/concepts/5/body：原始两条链在至少一轮后的两个不同子DNA；context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。；/pitfalls/2：原始两条链不随DNA总数倍增；context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：四轮后16个双链DNA；四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。；/pitfalls/2：原始两条链不随DNA总数倍增；四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：理想完整复制n轮得2^n；context局部：理想完整倍增计数方法，不给引物向内方向，也未计算起始2个五轮的64。；/concepts/3/body：三轮后8个DNA；context局部：理想完整倍增计数方法，不给引物向内方向，也未计算起始2个五轮的64。；/concepts/1/body：新链从5′端向3′端延长；引物延伸方向所依赖的新DNA合成方向局部，不直接画双引物向内结合方案。；/pitfalls/0：新链一律5′到3′延伸；引物延伸方向所依赖的新DNA合成方向局部，不直接画双引物向内结合方案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0020-T01",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：累计新增a×(2^n−1)；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；/concepts/3/body：累计新增1600−200=1400；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；/concepts/4/body：累计新增2250；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；/recap/0：累计新增1400；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；/recap/1：累计新增2250；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。"
+            },
+            {
+              "question_id": "BIO-CELL-0020-APPLY",
+              "knowledge_id": "BIO-CELL-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：复制需模板、脱氧核苷酸、有关酶及能量条件；合成过程有能量需求的局部，不判断其他运输或运动过程。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0019-APPLY",
+            "BIO-GENE-0020-APPLY",
+            "Q-BIO-GENE-0019-T01",
+            "Q-BIO-GENE-0020-T01",
+            "BIO-TECH-0020-APPLY",
+            "Q-BIO-TECH-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：第三轮本轮新增含A核苷酸800个；前三轮累计为1400个，二者不同。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e1-analysis/exposures：本题分析或结论已展示。；e1-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：右表并列最终1600 A与累计新增1400 A，展示总量扣原始A200的累计方法局部；未给目标题G150四轮或3模板四轮及对照异常的全部答案。；e1-conclusion/exposures：两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：第三轮开始已完成两轮，有2^2=4个DNA；context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。；e1-analysis/exposures：context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。；e1-conclusion/exposures：context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。；e1-conclusion/exposures：四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：右图明确新DNA合成5′到3′及模板相反方向，是引物延伸方向局部；表中理想倍增还接触context计数方法，未给双引物向内结合全部方案。；e1-conclusion/exposures：右图明确新DNA合成5′到3′及模板相反方向，是引物延伸方向局部；表中理想倍增还接触context计数方法，未给双引物向内结合全部方案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0020-T01",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：右表并列最终1600 A与累计新增1400 A，展示总量扣原始A200的累计方法局部；未给目标题G150四轮或3模板四轮及对照异常的全部答案。；e1-conclusion/exposures：理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0019-T01",
+            "Q-BIO-GENE-0020-T01",
+            "BIO-TECH-0020-APPLY",
+            "Q-BIO-TECH-0020-T01",
+            "BIO-GENE-0020-APPLY",
+            "BIO-GENE-0019-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：最终16个双链DNA；累计新增G2250个；第四轮新增G1200个。；完整原题及新增解答已展示。；e2-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e2-analysis/exposures：本题分析或结论已展示。；e2-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。；e2-conclusion/exposures：两题共享累计/单轮区分方法；具体碱基和轮次仍分别计算。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：最终16个双链DNA；四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。；/examples/1/steps/0：最终DNA数2^4=16；四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。；e2-analysis/exposures：四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。；e2-conclusion/exposures：四轮16分子及原始两链保留的关键局部，未直接给H链32分母和两个比例。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：最终DNA数2^4=16；context局部：理想完整倍增计数方法，不给引物向内方向，也未计算起始2个五轮的64。；e2-analysis/exposures：右图明确新DNA合成5′到3′及模板相反方向，是引物延伸方向局部；表中理想倍增还接触context计数方法，未给双引物向内结合全部方案。；e2-conclusion/exposures：右图明确新DNA合成5′到3′及模板相反方向，是引物延伸方向局部；表中理想倍增还接触context计数方法，未给双引物向内结合全部方案。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0020-T01",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：最终16个双链DNA；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；/examples/1/steps/0：最终DNA数2^4=16；理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；e2-analysis/exposures：理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。；e2-conclusion/exposures：理想倍增与扣除起始量的方法局部，当前起始一个且碱基计数，不给3模板48/45及无模板对照异常。"
+            },
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "e2-analysis/exposures：context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。；e2-conclusion/exposures：context及题目局部：原重链不增殖、至少一轮后分居两个子DNA，是含重链/解链计数基础；未给二轮H:L1:3。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0019-APPLY",
+            "Q-BIO-GENE-0019-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "core-answer",
+              "detail": "旧源例原解析已经明确第三轮本轮新增量800，直接给出本APPLY答案；累计1400与单轮800不混同。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0019-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0020": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0020-APPLY",
+            "Q-BIO-GENE-0020-T01",
+            "BIO-GENE-0019-APPLY",
+            "Q-BIO-GENE-0019-T01",
+            "BIO-TECH-0020-APPLY",
+            "Q-BIO-TECH-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：H2、L6，即重轻单链1:3；本题关键机制、计算或边界已讲解。；/concepts/2/body：原H链始终2条；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/concepts/3/body：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/recap/0：二轮2HL+2LL，解链H2L6。；回顾/易错提供关键提示。；/recap/0：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：H链比例1/16；本题关键机制、计算或边界已讲解。；/concepts/2/body：原H链始终2条；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/concepts/3/body：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/recap/1：四轮2HL+14LL，含H分子1/8、H链1/16。；回顾/易错提供关键提示。；/recap/0：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：2^n个双链；本题第三轮开始有4个DNA的数量或倍增方法局部，不直接给A200×4。；/concepts/4/body：第三轮8个双链；本题第三轮开始有4个DNA的数量或倍增方法局部，不直接给A200×4。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：四轮16个双链；原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。；/recap/1：四轮2HL+14LL；原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：2^n个双链；context局部：理想倍增数量方法，未求起始2模板五轮64或双引物方向。；/recap/1：四轮2HL+14LL；context局部：理想倍增数量方法，未求起始2模板五轮64或双引物方向。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0020-T01",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：2^n个双链；四轮倍增因子的关键局部；当前起始一个，未给3模板48/45或阴性对照异常。；/recap/1：四轮2HL+14LL；四轮倍增因子的关键局部；当前起始一个，未给3模板48/45或阴性对照异常。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0020-APPLY",
+            "BIO-GENE-0019-APPLY",
+            "Q-BIO-GENE-0020-T01",
+            "BIO-TECH-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：解链后重链2条、轻链6条，重:轻=1:3。；完整原题及新增解答已展示。；/examples/0/steps/3：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；e1-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e1-analysis/exposures：本题分析或结论已展示。；e1-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/3：H2；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；e1-analysis/exposures：两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；e1-conclusion/exposures：两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0019-APPLY",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：二轮后的双链组成是2HL与2LL；本题第三轮开始有4个DNA的数量或倍增方法局部，不直接给A200×4。；e1-analysis/exposures：本题第三轮开始有4个DNA的数量或倍增方法局部，不直接给A200×4。；e1-conclusion/exposures：本题第三轮开始有4个DNA的数量或倍增方法局部，不直接给A200×4。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "e1-analysis/exposures：context局部：理想倍增数量方法，未求起始2模板五轮64或双引物方向。；e1-conclusion/exposures：右图二轮共有4个双链，为目标context理想倍增数量方法局部，未给起始2模板五轮64或引物方向。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0020-T01",
+            "Q-BIO-GENE-0019-T01",
+            "BIO-TECH-0020-APPLY",
+            "Q-BIO-TECH-0020-T01",
+            "BIO-GENE-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：含重链DNA占1/8；重链占全部链1/16。四轮共16个双链，其中2HL、14LL。；完整原题及新增解答已展示。；/examples/1/checks/1：原始H始终两条；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/examples/1/steps/1：原始两条H链仍在两个HL；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；e2-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e2-analysis/exposures：本题分析或结论已展示。；e2-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/checks/1：原始H始终两条；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；/examples/1/steps/1：原始两条H链仍在两个HL；两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；e2-analysis/exposures：两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。；e2-conclusion/exposures：两题共享原H链始终两条的关键机制，但轮次与统计单位分别处理。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0019-T01",
+              "knowledge_id": "BIO-GENE-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：四轮共16个双链；原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。；/examples/1/steps/0：四轮DNA分子共2^4=16；原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。；e2-analysis/exposures：原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。；e2-conclusion/exposures：原题第一问四轮16个DNA的关键局部，不计算G150累计/本轮新增。"
+            },
+            {
+              "question_id": "BIO-TECH-0020-APPLY",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：四轮DNA分子共2^4=16；context局部：理想倍增数量方法，未求起始2模板五轮64或双引物方向。；e2-analysis/exposures：context局部：理想倍增数量方法，未求起始2模板五轮64或双引物方向。；e2-conclusion/exposures：右图四轮16个双链，展示从一个模板四轮倍增16倍的局部；目标起始数及对照异常未解答。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0020-T01",
+              "knowledge_id": "BIO-TECH-0020",
+              "scope": "partial-answer",
+              "detail": "/examples/1/answer：四轮共16个双链；四轮倍增因子的关键局部；当前起始一个，未给3模板48/45或阴性对照异常。；/examples/1/steps/0：四轮DNA分子共2^4=16；四轮倍增因子的关键局部；当前起始一个，未给3模板48/45或阴性对照异常。；e2-analysis/exposures：四轮倍增因子的关键局部；当前起始一个，未给3模板48/45或阴性对照异常。；e2-conclusion/exposures：右图四轮16个双链，展示从一个模板四轮倍增16倍的局部；目标起始数及对照异常未解答。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0020-APPLY",
+            "Q-BIO-GENE-0020-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0020-T01",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0020-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0020-APPLY",
+              "knowledge_id": "BIO-GENE-0020",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0021": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0021-APPLY",
+            "Q-BIO-GENE-0021-T01",
+            "BIO-CELL-0009-APPLY",
+            "BIO-TECH-0018-APPLY",
+            "BIO-TECH-0019-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0021-APPLY",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：5′-AUGGCU-3′；本题关键机制、计算或边界已讲解。；/concepts/4/body：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；/recap/0：编码ATGGCT与模板AGCCAT（均5′到3′）都对应RNA AUGGCU，但理由不同。；回顾/易错提供关键提示。；/pitfalls/0：反向互补；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；/recap/1：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：5′-AUGGCU-3′；本题关键机制、计算或边界已讲解。；/concepts/3/body：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；/recap/1：模板3′-TACCGA-5′与RNA5′-AUGGCU-3′反向配对。；回顾/易错提供关键提示。；/pitfalls/0：反向互补；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；/recap/1：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不同转录单位可选择不同DNA链作模板；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；/concepts/5/body：RNA还包括rRNA、tRNA等，并非每个转录产物都是mRNA；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；/title：先认链身份；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；/pitfalls/2：转录包括非编码RNA；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；/recap/0：编码ATGGCT与模板AGCCAT；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。"
+            },
+            {
+              "question_id": "BIO-TECH-0018-APPLY",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：不同转录单位可选择不同DNA链作模板；转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；/concepts/4/title：模板给5′到3′时先反向；转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；/pitfalls/0：模板需反向互补；转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。"
+            },
+            {
+              "question_id": "BIO-TECH-0019-APPLY",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：内含子移除、外显子相接；context局部：成熟RNA经过去内含子/接外显子，给mRNA逆转录cDNA结构判断提供必要部分；未宣称mRNA阴性等于DNA缺失。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0021-APPLY",
+            "BIO-CELL-0009-APPLY",
+            "BIO-TECH-0018-APPLY",
+            "Q-BIO-GENE-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0021-APPLY",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：RNA为5′-AUGGCU-3′；编码链同向仅T改U。；完整原题及新增解答已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/0/answer：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/0/steps/3：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e1-question/exposures：题给摘要；运行时仍须保留完整原题和context。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e1-analysis/exposures：本题分析或结论已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e1-conclusion/exposures：本题分析或结论已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/0/steps/3：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e1-analysis/exposures：两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e1-conclusion/exposures：两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：辨认“编码链”而非模板；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；e1-analysis/exposures：右图相同三行序列明确编码/模板身份与转录方向，提供表达信息依方向和区段身份的局部；不判所有同组成DNA。；e1-conclusion/exposures：编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。"
+            },
+            {
+              "question_id": "BIO-TECH-0018-APPLY",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/0：辨认“编码链”而非模板；转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；e1-analysis/exposures：转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；e1-conclusion/exposures：转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0021-T01",
+            "BIO-CELL-0009-APPLY",
+            "BIO-TECH-0018-APPLY",
+            "BIO-GENE-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：RNA为5′-AUGGCU-3′；需反向互补，不能对原模板只T改U。；完整原题及新增解答已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/1/answer：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/1/steps/3：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e2-question/exposures：题给摘要；运行时仍须保留完整原题和context。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e2-analysis/exposures：本题分析或结论已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e2-conclusion/exposures：本题分析或结论已展示。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。"
+            },
+            {
+              "question_id": "BIO-GENE-0021-APPLY",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；/examples/1/steps/3：5′-AUGGCU-3′；两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e2-analysis/exposures：两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。；e2-conclusion/exposures：两原题最终RNA相同，且图面同时给两条DNA身份/方向，因此已接触对应答案或关键方法。；运行时实际显示核对：两题图文均完整给出编码链、反向模板链、三行方向与相同最终RNA，直接涵盖另一题完整答案。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0009-APPLY",
+              "knowledge_id": "BIO-CELL-0009",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：先按相反方向重写；编码区身份和转录方向影响表达信息的局部；未比较两段同组成DNA全部可能性。；e2-analysis/exposures：右图相同三行序列明确编码/模板身份与转录方向，提供表达信息依方向和区段身份的局部；不判所有同组成DNA。；e2-conclusion/exposures：右图相同三行序列明确编码/模板身份与转录方向，提供表达信息依方向和区段身份的局部；不判所有同组成DNA。"
+            },
+            {
+              "question_id": "BIO-TECH-0018-APPLY",
+              "knowledge_id": "BIO-TECH-0018",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：先按相反方向重写；转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；e2-analysis/exposures：转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。；e2-conclusion/exposures：转录方向与模板身份的关键局部，不直接给启动子后反向插入的表达验证。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0021-APPLY",
+            "Q-BIO-GENE-0021-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0021-APPLY",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0021-T01",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0021-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0021-APPLY",
+              "knowledge_id": "BIO-GENE-0021",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0022": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0022-APPLY",
+            "Q-BIO-GENE-0022-T01",
+            "BIO-TECH-0024-APPLY",
+            "BIO-CELL-0014-APPLY",
+            "Q-BIO-CELL-0012-T01",
+            "Q-BIO-TECH-0019-T01",
+            "BIO-TECH-0022-APPLY",
+            "Q-BIO-CELL-0033-T01",
+            "Q-BIO-TECH-0023-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0022-APPLY",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：不是五段拼成一条；本题关键机制、计算或边界已讲解。；/concepts/1/body：终止密码子不编码氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。；/recap/0：同一阅读框的五个核糖体：五次独立合成，瞬时长短可不同。；回顾/易错提供关键提示。；/pitfalls/0：起始通常计一个氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0022-T01",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/4/body：初生链50个氨基酸；本题关键机制、计算或边界已讲解。；/concepts/1/body：终止密码子不编码氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。；/recap/1：153含一个终止：51密码子、50氨基酸、49肽键。；回顾/易错提供关键提示。；/pitfalls/0：起始通常计一个氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0024-APPLY",
+              "knowledge_id": "BIO-TECH-0024",
+              "scope": "partial-answer",
+              "detail": "/concepts/0/body：多种密码子可指定同一种氨基酸；同义密码子的定义局部，说明密码子变动不必改变该位点氨基酸；未判断表达影响。"
+            },
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：核糖体从题定起始位点；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；/concepts/3/body：各核糖体独立得到同序列完整多肽；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；/pitfalls/1：核糖体各合成整链；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；/recap/0：同一阅读框的五个核糖体：五次独立合成；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：各核糖体独立得到同序列完整多肽；核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。；/pitfalls/1：核糖体各合成整链；核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。；/recap/0：同一阅读框的五个核糖体：五次独立合成；核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0019-T01",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：切除起始残基、信号肽加工、多个链组成蛋白；翻译初生链和进一步加工成熟产物不同的局部，不保证细菌具所有真核加工或天然活性。"
+            },
+            {
+              "question_id": "BIO-TECH-0022-APPLY",
+              "knowledge_id": "BIO-TECH-0022",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：切除起始残基、信号肽加工、多个链组成蛋白；初生链到成熟产物还涉及加工的局部，不把高导入率直接等同于功能。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：提高单位时间产量；翻译环节可改变蛋白产量的局部，未给等mRNA下差异归因或降解/时序验证。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0023-T01",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/3/body：提高单位时间产量；翻译环节与产量关系的局部，不把mRNA变化直接当蛋白变化；未提供两种完整解释。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0022-APPLY",
+            "BIO-CELL-0014-APPLY",
+            "Q-BIO-CELL-0012-T01",
+            "Q-BIO-CELL-0033-T01",
+            "Q-BIO-TECH-0023-T01",
+            "Q-BIO-GENE-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0022-APPLY",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不是五段拼接。限定同一开放阅读框时，每个核糖体独立合成同序列完整多肽；瞬时长度可不同。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e1-analysis/exposures：本题分析或结论已展示。；e1-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0022-T01",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：每个核糖体独立合成同序列完整多肽；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；/examples/0/steps/0：每个核糖体有各自的延长中多肽；核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；e1-analysis/exposures：核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。；e1-conclusion/exposures：核糖体直接合成多肽的场所局部，不把核仁关联变化作为合成场所证明。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/examples/0/answer：每个核糖体独立合成同序列完整多肽；核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。；/examples/0/steps/0：每个核糖体有各自的延长中多肽；核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。；e1-analysis/exposures：核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。；e1-conclusion/exposures：核糖体负责多肽合成的作用局部，尚未定位分泌下降的内质网/高尔基/囊泡环节。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0033-T01",
+              "knowledge_id": "BIO-CELL-0033",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：多核糖体主要改变并行产量；翻译环节可改变蛋白产量的局部，未给等mRNA下差异归因或降解/时序验证。"
+            },
+            {
+              "question_id": "Q-BIO-TECH-0023-T01",
+              "knowledge_id": "BIO-TECH-0023",
+              "scope": "partial-answer",
+              "detail": "/examples/0/transfer：多核糖体主要改变并行产量；翻译环节与产量关系的局部，不把mRNA变化直接当蛋白变化；未提供两种完整解释。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0022-T01",
+            "Q-BIO-TECH-0019-T01",
+            "BIO-TECH-0022-APPLY",
+            "BIO-GENE-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0022-T01",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：初生多肽50个氨基酸、49个肽键。153核苷酸含一个终止密码子，起始仍计入。；完整原题及新增解答已展示。；/examples/1/steps/1：终止密码子不编码氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。；e2-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e2-analysis/exposures：本题分析或结论已展示。；e2-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "BIO-GENE-0022-APPLY",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/1：终止密码子不编码氨基酸；context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。；e2-analysis/exposures：context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。；e2-conclusion/exposures：context局部：基础603翻译区与153翻译区共享一个终止不编码的计数规则，不称五核糖体问题已完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-TECH-0019-T01",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：区分初生链与可能进一步切割加工的成熟产物；翻译初生链和进一步加工成熟产物不同的局部，不保证细菌具所有真核加工或天然活性。"
+            },
+            {
+              "question_id": "BIO-TECH-0022-APPLY",
+              "knowledge_id": "BIO-TECH-0022",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/4：区分初生链与可能进一步切割加工的成熟产物；初生链到成熟产物还涉及加工的局部，不把高导入率直接等同于功能。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0022-APPLY",
+            "Q-BIO-GENE-0022-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0022-APPLY",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0022-T01",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0022-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0022-APPLY",
+              "knowledge_id": "BIO-GENE-0022",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    },
+    "BIO-GENE-0023": {
+      "regions": {
+        "concept": {
+          "question_ids": [
+            "BIO-GENE-0023-APPLY",
+            "Q-BIO-GENE-0023-T01",
+            "Q-BIO-GENE-0017-T01",
+            "BIO-TECH-0019-APPLY",
+            "BIO-CELL-0014-APPLY",
+            "Q-BIO-CELL-0012-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0023-APPLY",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：原子和原料再利用；本题关键机制、计算或边界已讲解。；/concepts/1/body：RNA到DNA是逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/concepts/4/body：RNA到DNA的逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/pitfalls/1：蛋白降解N回收不能证明蛋白到核酸的序列信息流。；回顾/易错提供关键提示。；/pitfalls/0：RNA到DNA是逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/recap/0：RNA到DNA逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0023-T01",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "/concepts/5/body：不由核糖体完成；本题关键机制、计算或边界已讲解。；/concepts/1/body：RNA到DNA是逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/concepts/4/body：RNA到DNA的逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/recap/0：按模板/产物命名：RNA到DNA逆转录，再DNA到DNA复制。；回顾/易错提供关键提示。；/pitfalls/0：RNA到DNA是逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；/recap/0：RNA到DNA逆转录；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "/concepts/2/body：含氮组分经代谢可重新用于核苷酸合成；蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。；/pitfalls/1：蛋白降解N；蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。"
+            },
+            {
+              "question_id": "BIO-TECH-0019-APPLY",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/concepts/1/body：RNA到DNA是逆转录；context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；/concepts/4/body：RNA到DNA的逆转录；context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；/pitfalls/0：RNA到DNA是逆转录；context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；/recap/0：RNA到DNA逆转录；context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。"
+            },
+            {
+              "question_id": "BIO-CELL-0014-APPLY",
+              "knowledge_id": "BIO-CELL-0014",
+              "scope": "partial-answer",
+              "detail": "/recap/1：核糖体合成多肽；核糖体负责多肽合成的场所局部，不把相关核仁变化当合成场所。"
+            },
+            {
+              "question_id": "Q-BIO-CELL-0012-T01",
+              "knowledge_id": "BIO-CELL-0012",
+              "scope": "partial-answer",
+              "detail": "/recap/1：核糖体合成多肽；核糖体作用为多肽合成的局部，未推导分泌受阻位置。"
+            }
+          ]
+        },
+        "diagram": {
+          "question_ids": [],
+          "same_question_exposures": [],
+          "cross_question_exposures": []
+        },
+        "example0": {
+          "question_ids": [
+            "BIO-GENE-0023-APPLY",
+            "Q-BIO-GENE-0017-T01",
+            "Q-BIO-GENE-0023-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0023-APPLY",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "core-answer",
+              "detail": "/examples/0/answer：不能。N再利用是物质回收，不是原蛋白序列逐位规定核酸序列，不能据此主张反向信息流。；完整原题及新增解答已展示。；e1-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e1-analysis/exposures：本题分析或结论已展示。；e1-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0023-T01",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "完整保留APPLY原context：同课基础情境，与迁移题部分条件相同，不展示其完整解答。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0017-T01",
+              "knowledge_id": "BIO-GENE-0017",
+              "scope": "partial-answer",
+              "detail": "/examples/0/steps/1：原料进入核苷酸只说明代谢回收；蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。；e1-question/exposures：蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。；e1-analysis/exposures：蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。；e1-conclusion/exposures：蛋白及核苷酸中均可含N的组成局部，不给经典S/P完整选择。"
+            }
+          ]
+        },
+        "example1": {
+          "question_ids": [
+            "Q-BIO-GENE-0023-T01",
+            "BIO-TECH-0019-APPLY",
+            "BIO-GENE-0023-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "Q-BIO-GENE-0023-T01",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "core-answer",
+              "detail": "/examples/1/answer：第一步为逆转录，后续为DNA复制型扩增；第一步不由核糖体直接完成，不能与酶自身此前的翻译混淆。；完整原题及新增解答已展示。；/examples/1/steps/0：第一步模板RNA，产物DNA；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；e2-question/exposures：题给摘要；运行时仍须保留完整原题和context。；e2-analysis/exposures：本题分析或结论已展示。；e2-conclusion/exposures：本题分析或结论已展示。"
+            },
+            {
+              "question_id": "BIO-GENE-0023-APPLY",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：第一步模板RNA，产物DNA；context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；e2-question/exposures：context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；e2-analysis/exposures：context局部：本课基础RNA模板合成DNA所需的逆转录箭头；原例题有物质回收与两步流程不同要求。；e2-conclusion/exposures：右图RNA到DNA箭头标逆转录，接触基础context的RNA作模板生成DNA方向；不补cDNA结构或蛋白N回收的整题判断。"
+            }
+          ],
+          "cross_question_exposures": [
+            {
+              "question_id": "BIO-TECH-0019-APPLY",
+              "knowledge_id": "BIO-TECH-0019",
+              "scope": "partial-answer",
+              "detail": "/examples/1/steps/0：第一步模板RNA，产物DNA；context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；e2-question/exposures：context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；e2-analysis/exposures：context局部：RNA作模板生成cDNA这一反应方向；未在此讲外显子/内含子结构或检测阴性原因。；e2-conclusion/exposures：右图RNA到DNA箭头标逆转录，接触基础context的RNA作模板生成DNA方向；不补cDNA结构或蛋白N回收的整题判断。"
+            }
+          ]
+        },
+        "source0": {
+          "question_ids": [
+            "BIO-GENE-0023-APPLY",
+            "Q-BIO-GENE-0023-T01"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0023-APPLY",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            },
+            {
+              "question_id": "Q-BIO-GENE-0023-T01",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "partial-answer",
+              "detail": "保留源例 source:0 的原文与解析，只提示本题背景/部分方法，不自动展示该题完整参考答案。"
+            }
+          ],
+          "cross_question_exposures": []
+        },
+        "source2": {
+          "question_ids": [
+            "BIO-GENE-0023-APPLY"
+          ],
+          "same_question_exposures": [
+            {
+              "question_id": "BIO-GENE-0023-APPLY",
+              "knowledge_id": "BIO-GENE-0023",
+              "scope": "core-answer",
+              "detail": "保留源卡第二例及原解析，为本课APPLY完整原参考。"
+            }
+          ],
+          "cross_question_exposures": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "version": "english-foundation-recovered-20261001-v1",
+  "date": "2026-10-01",
+  "human_reviewed": false,
+  "independent_review_status": "pending",
+  "recovered_tense_patch_sha256": "058a1a6c074da1dd492c438c0d1938918845f89300b0ef8669a42b9fd01f0023",
+  "unavailable_fragments": [
+    "Rui returned-to-the-boat reasoning",
+    "Rui returned-to-the-boat answer"
+  ],
+  "revisions": [
+    {
+      "id": "EFR-GRAM-0004",
+      "kind": "recovered_example",
+      "entity_id": "GRAM-0004",
+      "source": "tools/content/teaching_guides_foundation_fragments.py",
+      "fields": [
+        {
+          "path": [
+            "examples",
+            1,
+            "steps",
+            1,
+            "body"
+          ],
+          "before": "电影开始在我们到达之前，而不是现在之前。",
+          "after": "电影开始早于我们到达，也早于现在；本句的过去完成时以“到达”为参照，说明到达时电影已经开始。"
+        }
+      ],
+      "anchors": {
+        "problem": "When we reached the cinema, the film had already started."
+      },
+      "reason": "逐字复用已恢复并曾独立审过的 tense patch 的 cinema 字段；过去的过去仍早于现在，只是参照点在过去。",
+      "references": [
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/past-perfect-simple"
+      ],
+      "answers_changed": false
+    },
+    {
+      "id": "EFR-GRAM-0002",
+      "kind": "recovered_example",
+      "entity_id": "GRAM-0002",
+      "source": "tools/content/teaching_guides_foundation_fragments.py",
+      "fields": [
+        {
+          "path": [
+            "examples",
+            1,
+            "steps",
+            0,
+            "body"
+          ],
+          "before": "The quality 是主语中心，of the answers 和 from the two groups 提供限定。",
+          "after": "主语中心词是 quality；The quality 是保留限定词的简化主语，of the answers 和 from the two groups 提供限定。"
+        }
+      ],
+      "anchors": {
+        "problem": "The quality of the answers from the two groups was different."
+      },
+      "reason": "quality 是词级中心；The quality 是保留限定词后的简化主语短语。",
+      "references": [
+        "https://dictionary.cambridge.org/us/grammar/british-grammar/introduction"
+      ],
+      "answers_changed": false
+    }
+  ]
+}

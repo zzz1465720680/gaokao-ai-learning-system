@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "source_files": [
+    "tools/content/physics_friction_dynamics_baseline.json"
+  ],
+  "knowledge_ids": [
+    "PHY-MECH-0009",
+    "PHY-MECH-0010",
+    "PHY-MECH-0011",
+    "PHY-MECH-0012"
+  ],
+  "new_knowledge_ids": [
+    "PHY-MECH-0009",
+    "PHY-MECH-0010",
+    "PHY-MECH-0011",
+    "PHY-MECH-0012"
+  ],
+  "figures": {
+    "m09-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m09-e1-given.svg",
+      "title": "同一物块：拉力从 6 N 增到 10 N",
+      "description": "质量2 kg的物块与水平地面接触，μs=0.4、μk=0.3、g=10 m/s²。拉力水平向右，先6 N后增到10 N。图中不标摩擦力、运动状态、速度或加速度，不把待判断的运动状态画成已知。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m09-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m09-e1-solution.svg",
+      "title": "先检查静摩擦极限，再判断是否滑动",
+      "description": "依据原解析采用物块初始静止、拉力由6 N增至10 N的过程。N=mg=20 N，最大静摩擦8 N。6 N时fs=6 N向左；10 N超过极限，滑动后fk=6 N向左、a=2 m/s²向右。两受力图的N向上、mg向下、拉力向右、摩擦向左；加速度只以文字说明，不混作真实力。",
+      "width": 800,
+      "height": 670,
+      "stage": "solution"
+    },
+    "m09-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m09-e2-given.svg",
+      "title": "向右滑动时，向左的拉力增大",
+      "description": "水平面上的滑块当前相对地面向右滑动，水平向左的拉力增大。蓝色箭头表示向右速度，橙色箭头表示向左拉力。图中不画待判断的摩擦力，不给本题未指定的质量、摩擦系数或力的数值。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m09-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m09-e2-solution.svg",
+      "title": "摩擦反对相对滑动，不能只跟着拉力改向",
+      "description": "滑块仍相对地面向右滑时，动摩擦向左；向左拉力增大不立即改变动摩擦方向。受力包括向上N、向下mg、向左F和向左fk，两水平力略作错位。速度另外表示。相对速度为零时需重判摩擦类型，只有随后确实反向滑动时滑动摩擦才反向。",
+      "width": 800,
+      "height": 640,
+      "stage": "solution"
+    },
+    "m10-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m10-e1-given.svg",
+      "title": "两根对称轻绳悬灯：与竖直各成 60°",
+      "description": "质量2 kg的灯由两根对称轻绳悬挂，g=10 m/s²。每根绳相对竖直参考线均为真实60°，绳相对水平为30°；两绳汇于同一悬点。题设图未给张力、分量或数值答案。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m10-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m10-e1-solution.svg",
+      "title": "两绳的竖直分量共同平衡重力",
+      "description": "灯受两绳张力和重力。两张力真实与竖直成60°，方向分别左上、右上；重力竖直向下。水平分量抵消，2T cos60°=20 N，故每绳张力20 N。受力图只画三个真实力，分量只在方程出现。",
+      "width": 800,
+      "height": 660,
+      "stage": "solution"
+    },
+    "m10-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m10-e2-given.svg",
+      "title": "30° 光滑斜面上，由绳拉住的物块",
+      "description": "质量1 kg的物块与30°光滑斜面接触，由沿斜面向上的绳拉住，g=10 m/s²。斜面与水平的真实夹角30°，绳平行斜面，物块底边贴斜面。题设图没有给张力、支持力或分力答案。",
+      "width": 800,
+      "height": 565,
+      "stage": "given"
+    },
+    "m10-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m10-e2-solution.svg",
+      "title": "沿斜面平衡，求出绳的张力",
+      "description": "物块受竖直向下的重力mg、垂直斜面向左上的支持力N和沿斜面向右上的绳张力T。T方向与水平真实成30°，N与斜面垂直。平衡给T=mg sin30°=5 N，N=5√3 N。图中只画三个真实力，不将重力分量重复画成力。",
+      "width": 800,
+      "height": 640,
+      "stage": "solution"
+    },
+    "m11-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m11-e1-given.svg",
+      "title": "斜向上拉着物块在水平地面匀速滑动",
+      "description": "质量m的物块在水平粗糙地面上匀速滑动，动摩擦因数μ。图示选择向右为滑动方向，拉力向右上且与水平夹角为符号α。角度只作示意，没有指定数值，不标最优角度、摩擦力、支持力或最小拉力。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m11-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m11-e1-solution.svg",
+      "title": "最小拉力要同时满足平衡与接触条件",
+      "description": "物块持续接触水平地面并向右匀速滑动。真实受力是拉力F向右上、支持力N向上、重力mg向下、滑动摩擦fk=μN向左。α是未指定数值的符号角。N=mg−F sinα，F cosα=μN，故F=μmg/(cosα+μ sinα)。当μ>0且0≤α<90°时，tanα=μ给出唯一最优角，Fmin=μmg/√(1+μ²)，此时N=mg/(1+μ²)>0。当μ=0时，Fmin=0且角度不唯一。",
+      "width": 800,
+      "height": 760,
+      "stage": "solution"
+    },
+    "m11-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m11-e2-given.svg",
+      "title": "倾角缓慢增大，达到临界角 θc",
+      "description": "物块静止在粗糙斜面上，倾角逐渐增大至临界角θc。物块底面接触斜面。角度只有符号θc、不指定数值；没有画摩擦力方向、支持力、重力分量或静摩擦系数答案。",
+      "width": 800,
+      "height": 565,
+      "stage": "given"
+    },
+    "m11-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m11-e2-solution.svg",
+      "title": "临界下滑时，取最大静摩擦力",
+      "description": "物块在增大倾角的粗糙斜面上即将向下滑动时，静摩擦达到上限且方向沿斜面向上，支持力垂直斜面向外左上，重力竖直向下。N=mg cosθc，mg sinθc=μsN，所以μs=tanθc。θc只有符号不指定数值；临界时不令支持力为零。",
+      "width": 800,
+      "height": 660,
+      "stage": "solution"
+    },
+    "m12-e1-given": {
+      "asset": "assets/diagrams/physics-kinematics-m12-e1-given.svg",
+      "title": "两车接触碰撞：质量不同，接触力已知",
+      "description": "汽车A质量1000 kg，小车B质量100 kg，在某瞬间接触碰撞，接触力大小2000 N，忽略其他水平方向力。两车保险杠在同一竖直接触线相接。题设图没有画力对方向、速度或加速度，不预先给水平加速度答案，也不假定竖直平衡。",
+      "width": 800,
+      "height": 560,
+      "stage": "given"
+    },
+    "m12-e1-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m12-e1-solution.svg",
+      "title": "相互作用力等大，分别对两车列动力学方程",
+      "description": "只突出两车的水平方向接触力，B对A的力2000 N向左，作用于A；A对B的力2000 N向右，作用于B。两个箭头等长、分别用引线连接各自车体，作用力与反作用力不画在同一对象上。分别由水平方向F=ma得水平加速度大小A为2 m/s²向左、B为20 m/s²向右。没有指定速度方向；竖直力省略且明确声明，不假定竖直平衡。",
+      "width": 800,
+      "height": 660,
+      "stage": "solution"
+    },
+    "m12-e2-given": {
+      "asset": "assets/diagrams/physics-kinematics-m12-e2-given.svg",
+      "title": "书静止在桌面上：先认清研究对象",
+      "description": "书的底边与水平桌面上边在同一高度接触，书相对桌面静止。图中没有给质量，没有画重力、支持力或压力，没有预先给出平衡力或第三定律力对的结论。",
+      "width": 800,
+      "height": 565,
+      "stage": "given"
+    },
+    "m12-e2-solution": {
+      "asset": "assets/diagrams/physics-kinematics-m12-e2-solution.svg",
+      "title": "同物上的平衡力，与分属两物的接触力对",
+      "description": "左图研究同一本书，桌对书的支持力向上、地球对书的重力向下，是平衡力。右图书底与桌面明确接触，从接触处向上的N桌→书作用于书，向下的F书→桌作用于桌，是作用力与反作用力。右图只突出接触力对，不画其余力。压力的受体明确为桌，不与书的重力混淆。",
+      "width": 800,
+      "height": 690,
+      "stage": "solution"
+    }
+  },
+  "examples": [
+    {
+      "knowledge_id": "PHY-MECH-0009",
+      "index": 0,
+      "problem": "【原创母题】$2\\,\\mathrm{kg}$物块放水平地面，$\\mu_s=0.4$、$\\mu_k=0.3$，$g=10\\,\\mathrm{m/s^2}$。施加$6\\,\\mathrm{N}$水平拉力时摩擦是多少？增到$10\\,\\mathrm{N}$后呢？",
+      "given": "m09-e1-given",
+      "solution": "m09-e1-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。原题未明说初态，题设图不擅自补成静止或滑动；解析图依据原解解释初始静止情境。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0009",
+      "index": 1,
+      "problem": "【原创训练题】水平面上滑块正向右滑，一水平向左拉力增大，摩擦方向立即改变吗？",
+      "given": "m09-e2-given",
+      "solution": "m09-e2-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0010",
+      "index": 0,
+      "problem": "【原创母题】质量$2\\,\\mathrm{kg}$的灯由两根对称轻绳悬挂，每根绳与竖直方向夹$60^\\circ$。取$g=10\\,\\mathrm{m/s^2}$，各绳张力多少？",
+      "given": "m10-e1-given",
+      "solution": "m10-e1-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0010",
+      "index": 1,
+      "problem": "【原创训练题】光滑斜面倾角$30^\\circ$，$1\\,\\mathrm{kg}$物块由沿斜面向上的绳拉住，$g=10$，张力多少？",
+      "given": "m10-e2-given",
+      "solution": "m10-e2-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0011",
+      "index": 0,
+      "problem": "【原创母题】质量$m$的物块在水平地面匀速滑动，动摩擦因数$\\mu$，拉力与水平夹角$\\alpha$向上。何种角度使拉力最小？",
+      "given": "m11-e1-given",
+      "solution": "m11-e1-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0011",
+      "index": 1,
+      "problem": "【原创训练题】物块静止在粗糙斜面上，逐渐增大倾角，临界角为$\\theta_c$，求静摩擦系数。",
+      "given": "m11-e2-given",
+      "solution": "m11-e2-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0012",
+      "index": 0,
+      "problem": "【原创母题】$1000\\,\\mathrm{kg}$汽车与$100\\,\\mathrm{kg}$小车相互碰撞，某瞬间接触力大小为$2000\\,\\mathrm{N}$，忽略其他水平方向力。两车加速度大小如何？",
+      "given": "m12-e1-given",
+      "solution": "m12-e1-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    },
+    {
+      "knowledge_id": "PHY-MECH-0012",
+      "index": 1,
+      "problem": "【原创训练题】书静止在桌面上，书的重力与桌面对书的支持力是第三定律力对吗？",
+      "given": "m12-e2-given",
+      "solution": "m12-e2-solution",
+      "reason": "题设图只呈现本题已知的接触、几何、拉力或运动条件，不画待求结论；解析图另给真实受力和方程。不同例题参数不混用。"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "PHY-MECH-0009-practice",
+      "prompt": "水平面上滑块正向右滑，一水平向左拉力增大，摩擦方向立即改变吗？",
+      "context": "$2\\,\\mathrm{kg}$物块放水平地面，$\\mu_s=0.4$、$\\mu_k=0.3$，$g=10\\,\\mathrm{m/s^2}$。施加$6\\,\\mathrm{N}$水平拉力时摩擦是多少？增到$10\\,\\mathrm{N}$后呢？",
+      "given": "m09-e2-given",
+      "reason": "只依据本题prompt配置题设图；context中的上一题只作背景，不继承其数值或条件，也不提前暴露摩擦、张力或力对结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0009-check",
+      "prompt": "静摩擦力能对物体做正功吗？举一个条件明确的例子。",
+      "context": "$2\\,\\mathrm{kg}$物块放水平地面，$\\mu_s=0.4$、$\\mu_k=0.3$，$g=10\\,\\mathrm{m/s^2}$。施加$6\\,\\mathrm{N}$水平拉力时摩擦是多少？增到$10\\,\\mathrm{N}$后呢？",
+      "given": null,
+      "reason": "这是要求自行举例的开放概念题。提前绘制加速车厢等示例会代替作答，且题面没有给具体运动条件，因此不配题设图。"
+    },
+    {
+      "question_id": "PHY-MECH-0010-practice",
+      "prompt": "光滑斜面倾角$30^\\circ$，$1\\,\\mathrm{kg}$物块由沿斜面向上的绳拉住，$g=10$，张力多少？",
+      "context": "质量$2\\,\\mathrm{kg}$的灯由两根对称轻绳悬挂，每根绳与竖直方向夹$60^\\circ$。取$g=10\\,\\mathrm{m/s^2}$，各绳张力多少？",
+      "given": "m10-e2-given",
+      "reason": "只依据本题prompt配置题设图；context中的上一题只作背景，不继承其数值或条件，也不提前暴露摩擦、张力或力对结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0010-check",
+      "prompt": "两根对称绳越来越接近水平，悬挂同一物体时张力怎样变化？",
+      "context": "质量$2\\,\\mathrm{kg}$的灯由两根对称轻绳悬挂，每根绳与竖直方向夹$60^\\circ$。取$g=10\\,\\mathrm{m/s^2}$，各绳张力多少？",
+      "given": null,
+      "reason": "这是对称绳接近水平的定性变化题。题面未给新的数值角度，原例60°图不能代表整个变化过程；不复用它以免固定参数或提前提示张力趋势。"
+    },
+    {
+      "question_id": "PHY-MECH-0011-practice",
+      "prompt": "物块静止在粗糙斜面上，逐渐增大倾角，临界角为$\\theta_c$，求静摩擦系数。",
+      "context": "质量$m$的物块在水平地面匀速滑动，动摩擦因数$\\mu$，拉力与水平夹角$\\alpha$向上。何种角度使拉力最小？",
+      "given": "m11-e2-given",
+      "reason": "只依据本题prompt配置题设图；context中的上一题只作背景，不继承其数值或条件，也不提前暴露摩擦、张力或力对结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0011-check",
+      "prompt": "支持力算出负数意味着什么？",
+      "context": "质量$m$的物块在水平地面匀速滑动，动摩擦因数$\\mu$，拉力与水平夹角$\\alpha$向上。何种角度使拉力最小？",
+      "given": null,
+      "reason": "这是支持力算出负数时如何审查模型的概念题，没有独立具体几何或数值；画离面状态会直接泄露待答的模型结论，因此不配题设图。"
+    },
+    {
+      "question_id": "PHY-MECH-0012-practice",
+      "prompt": "书静止在桌面上，书的重力与桌面对书的支持力是第三定律力对吗？",
+      "context": "$1000\\,\\mathrm{kg}$汽车与$100\\,\\mathrm{kg}$小车相互碰撞，某瞬间接触力大小为$2000\\,\\mathrm{N}$，忽略其他水平方向力。两车加速度大小如何？",
+      "given": "m12-e2-given",
+      "reason": "只依据本题prompt配置题设图；context中的上一题只作背景，不继承其数值或条件，也不提前暴露摩擦、张力或力对结论。"
+    },
+    {
+      "question_id": "PHY-MECH-0012-check",
+      "prompt": "宇航员在失重舱内的惯性是否消失？",
+      "context": "$1000\\,\\mathrm{kg}$汽车与$100\\,\\mathrm{kg}$小车相互碰撞，某瞬间接触力大小为$2000\\,\\mathrm{N}$，忽略其他水平方向力。两车加速度大小如何？",
+      "given": null,
+      "reason": "这是失重与惯性的概念辨析，没有指定舱内运动细节；画力或轨迹会附加条件或提示答案，因此不配题设图。"
+    }
+  ],
+  "verification": {
+    "rasterized": true,
+    "visually_inspected": true,
+    "browser_verified": false,
+    "svg_count": 16,
+    "given_count": 8,
+    "solution_count": 8,
+    "individual_png_directory": "physics-friction-dynamics-review/figure-png",
+    "individual_inspection_report": "physics-friction-dynamics-review/friction-dynamics-figures-verification.json",
+    "notes": "All 16 final SVG contents were rasterized and individually viewed. Changed figures were rerendered and viewed again. Final report records each SVG/PNG hash and individual consistency observations. No shared runtime JS, source cards, browser runtime, publication or deployment changed by this figure task.",
+    "rasterizer": "Inkscape 1.4",
+    "exact_source_text_checks": "PASS: all 8 original example problems and 8 formal prompt/context pairs match js/data/physics.js exactly.",
+    "asset_reference_checks": "PASS: all 16 SVGs parse, PNG dimensions match metadata, references have correct stages, no scripts/external href/foreignObject.",
+    "scientific_direction_check": "PASS: physical 60° ropes, 30° incline, correct F/N/mg/friction directions, equal/opposite forces on distinct cars, and book/table contact verified."
+  }
+}

@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# WebView2 Runtime caches & local profile session cache
+server/data/desktop_profile/
+server/data/backups/
+server/data/ai_config.bin
+server/data/mobile_snapshot.json
+server/data/doubt_captures/
+server/data/doubt_reviews.json
+
+# Temp files & generated test reports
+tmp/
+*.tmp
+*.log
+tools/tests/e2e-report.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Local dependencies
+node_modules/
+.venv/
+venv/
+
+# Agent teamwork metadata & caches
+.agents/teamwork/
+.dsh-tmp/
+.zcode/
+
+# Paper import build caches & raw audio
+imports/**/_work/
+imports/**/raw/audio/
+imports/**/audio/_build/work/

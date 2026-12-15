@@ -1,0 +1,135 @@
+{
+  "id": "CRYPTO-L06",
+  "course_id": "cryptography-and-pqc",
+  "order": 6,
+  "part_id": "part-3",
+  "part_title": "第三篇 · 互联网信任底座与现代密码奇迹：TLS、区块链与零知识",
+  "title": "浏览器小锁背后：TLS 1.3 握手、前向保密与 PKI 证书信任链",
+  "subtitle": "拆解一次五十毫秒的 HTTPS 建连交响乐，看透“先收集后解密”为何把密钥交换推上最前线",
+  "estimated_minutes": 16,
+  "tags": ["TLS1.3握手", "PKI证书链", "前向保密", "先收集后解密HNDL", "先信任后伪造TNFL"],
+  "lead": "前面五课，我们像走进一座精密钟表工坊，把对称加密 AES-GCM、密码学哈希 SHA-256、Diffie-Hellman、RSA 与椭圆曲线这些核心齿轮逐一拆解擦亮。现在，是时候看它们如何在真实世界里严丝合缝地咬合运转了！每当你点开一个网页，地址栏左上角那枚安静的小锁，背后其实是一场在五十毫秒内完成的精密交响乐——TLS 1.3 握手与全球 PKI 信任链。只有真正钻进这场握手里，看清“身份签名”与“密钥交换”截然不同的时间属性，你才会恍然大悟：为什么在 2026 年 12 月 NSA 的紧急通告里，加密建连握手与硬件固件签名排在最高警戒线，而网站的 HTTPS 证书反而可以留出从容过渡的窗口。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "一、五十毫秒的交响乐：一次真实的 TLS 1.3 握手全拆解",
+      "paragraphs": [
+        "回到上世纪九十年代互联网刚起步的“蛮荒时代”，几乎所有网页都跑在明文裸奔的 **HTTP** 协议上。你坐在咖啡馆连上无线网络，敲下的账号、密码、邮件内容和搜索词，全都像一张张没装信封的明信片，经过路由器、校园网网关和运营商基站一路裸传到远方服务器——路边任何一个懂点抓包工具的黑客，都能轻轻松松把整家咖啡馆的上网记录尽收眼底，甚至半路往你打开的网页里插进一段恶意弹窗广告。",
+        "为了给整座互联网套上防弹玻璃，工程师打造了 **TLS（传输层安全协议）**，把裸奔的 HTTP 升级成了如今覆盖全网逾九成流量的 **HTTPS**。而今天最现代、最干练的版本，是 2018 年正式定案并已成全网绝对主力的 **TLS 1.3**。相比老旧繁琐、来回寒暄两轮才肯说正事的 TLS 1.2，TLS 1.3 把整场建连握手浓缩成了一次极其优雅的 **1-RTT（仅需一次网络往返）**双人舞：",
+        "**第一拍（客户端起手 `ClientHello`）**：你的浏览器主动向服务器打招呼，顺手递出三件东西——① 一串 32 字节的新鲜客户端随机数；② 一张“加密菜谱”（比如我支持 `AES-256-GCM`、`ChaCha20-Poly1305`）；③ 最关键的是，浏览器**不等对方回话，就已经先在本地现捏了一对用完即弃的临时密钥**（例如 `X25519` 公钥份额，或者升级后的后量子混合份额 `X25519MLKEM768`），直接装进第一个数据包发给服务器！",
+        "**第二拍（服务器一锤定音 `ServerHello` + 加密认证包）**：服务器收到后同样在半毫秒内现捏一对临时密钥，当场拿客户端发来的公钥份额算出了双方共享的秘密 $Z$，立即通过基于 SHA-256/384 的密钥派生引擎 **HKDF** 算出握手加密钥匙！于是，就在发回 `ServerHello`（明文附带服务器临时公钥份额）的**同一个数据包航班里**，服务器已经抢先把后续所有身份信息全部加密发了回来：包括自己的 **X.509 数字证书**、用长期身份私钥对整场握手摘要盖下的 **`CertificateVerify` 数字签名**，以及一枚用 HMAC 封口的 **`Finished` 完整性确认章**。",
+        "**第三拍（浏览器验真并正式开跑）**：浏览器收到服务器份额后，瞬间算出同一把握手密钥，解密读出服务器证书和签名——核验“对方确实是真正的官网且握手全程一字未被篡改”后，回发一枚自己的 `Finished` 确认章，同时顺着这趟航班直接发出加密后的网页请求！从此刻起，第三根支柱（公钥密码）功成身退，整条连接正式切换为第一根支柱 **AES-256-GCM** 或 **ChaCha20-Poly1305** 高速狂奔。短短五十毫秒，现代密码学的三根顶梁柱在你的屏幕上完成了一次完美的接力。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l06-1",
+        "title": "TLS 1.3 一次完整 1-RTT 握手时序图（三根支柱的毫秒级接力）",
+        "caption": "TLS 1.3 在单次网络往返内同时完成临时密钥协商与身份签名认证：证书与签名全部在握手加密态下传输，建连成功后由 AEAD 对称加密全面接管海量网页流量。",
+        "svg": "<svg viewBox='0 0 760 280' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='256' rx='10' fill='var(--ec-surface)' stroke='var(--ec-border)' stroke-width='1.4'/><text x='380' y='35' text-anchor='middle' font-size='13' font-weight='bold' fill='var(--ec-ink)'>TLS 1.3（1-RTT）握手全流程：公钥协商 + 签名验真 + 对称狂奔</text><rect x='46' y='48' width='146' height='32' rx='6' fill='var(--ec-accent)' fill-opacity='0.14' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='119' y='69' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-accent)'>浏览器（Client）</text><rect x='568' y='48' width='146' height='32' rx='6' fill='var(--ec-gold)' fill-opacity='0.15' stroke='var(--ec-gold)' stroke-width='1.3'/><text x='641' y='69' text-anchor='middle' font-size='11.5' font-weight='bold' fill='var(--ec-gold)'>网站服务器（Server）</text><line x1='119' y1='80' x2='119' y2='252' stroke='var(--ec-border)' stroke-width='2'/><line x1='641' y1='80' x2='641' y2='252' stroke='var(--ec-border)' stroke-width='2'/><line x1='124' y1='104' x2='630' y2='104' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='628,99 637,104 628,109' fill='var(--ec-accent)'/><rect x='184' y='88' width='392' height='26' rx='5' fill='var(--ec-chip)' stroke='var(--ec-accent)' stroke-width='1'/><text x='380' y='105' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-ink)'>① ClientHello：随机数 + 加密套件 + 临时公钥份额 KeyShare</text><rect x='546' y='118' width='184' height='26' rx='5' fill='var(--ec-gold)' fill-opacity='0.14' stroke='var(--ec-gold)' stroke-width='1'/><text x='638' y='135' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-gold)'>算共享秘密 Z → HKDF 派生密钥</text><line x1='636' y1='164' x2='130' y2='164' stroke='var(--ec-gold)' stroke-width='2'/><polygon points='132,159 123,164 132,169' fill='var(--ec-gold)'/><rect x='166' y='148' width='428' height='38' rx='5' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.2'/><text x='380' y='164' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-gold)'>② ServerHello（服务端份额）+ {证书 + CertificateVerify 签名 + Finished}</text><text x='380' y='180' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>大括号内已用握手密钥加密，防止中间窃听者窥视网站证书身份</text><rect x='26' y='192' width='186' height='28' rx='5' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1'/><text x='119' y='210' text-anchor='middle' font-size='9.5' font-weight='bold' fill='var(--ec-accent)'>验 CA 证书链与签名 · 派生会话密钥</text><line x1='124' y1='236' x2='630' y2='236' stroke='var(--ec-accent)' stroke-width='2.4'/><polygon points='628,231 637,236 628,241' fill='var(--ec-accent)'/><polygon points='132,231 123,236 132,241' fill='var(--ec-accent)'/><rect x='194' y='222' width='372' height='28' rx='14' fill='var(--ec-accent)' fill-opacity='0.16' stroke='var(--ec-accent)' stroke-width='1.3'/><text x='380' y='240' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>③ Finished + 双向高速加密通道（AES-256-GCM / ChaCha20-Poly1305）</text></svg>"
+      }
+    },
+    {
+      "id": "sec-2",
+      "title": "二、你怎么知道对面不是“中间人”？PKI 公钥基础设施与证书信任链",
+      "paragraphs": [
+        "细心的读者肯定会立刻追问一个直击灵魂的问题：光靠 Diffie-Hellman 协商密钥，确实能挡住只会悄悄偷听的“被动窃听者”；可如果咖啡馆里的黑客控制了路由器，直接发动**主动中间人攻击（Man-in-the-Middle, MITM）**呢？你以为自己在跟银行官网交换临时公钥，黑客却在半路上截胡，假装银行跟你协商出一把钥匙 $K_1$，同时又假装你跟真银行协商出另一把钥匙 $K_2$——你的密码一发出去，黑客用 $K_1$ 解开抄下来，再拿 $K_2$ 封好转发给银行，两头滴水不漏、谁都没察觉！",
+        "化解中间人攻击的唯一办法，是**在交换密钥的同时验明对方公钥的真实身份**——你必须百分百确信，眼前这串公钥确确实实归属于 `bank.example.com`，而不是路边路由器里伪造的冒牌货。可在拥有数十亿个网站的茫茫互联网上，你总不可能把地球上每家网站的公钥都提前背进电脑里吧？",
+        "于是，全人类搭建了一套跨越国界、支撑起整座数字商业帝国的信任金字塔——**PKI（Public Key Infrastructure，公钥基础设施）**。它的运作方式就像现实世界里的**护照制度**：你并不认识地球上每一位陌生人，但只要他的护照上盖着各国公认的权威发证机构防伪钢印，你就能相信他的身份。",
+        "在互联网上，这些权威发证机构叫做**证书颁发机构（CA, Certificate Authority）**，例如 DigiCert、Let's Encrypt、Google Trust Services 等。你的操作系统（Windows、macOS、iOS、Android）和浏览器出厂时，里面早就预先写死了一小份经过极其严苛审计的**根证书（Root CA）**公钥清单，它们是整座互联网信任链的“最终基石”。\n当银行要上线新官网时，银行向受信任的中间 CA 提交域名控制权验证；核实无误后，CA 用自己的私钥，把“域名名称 + 银行公钥 + 有效期”打包盖上一枚不可伪造的数字签名，颁发成一份 **X.509 数字证书**。等你访问官网时，服务器把自己的叶证书连同中间 CA 证书一并递给浏览器：浏览器顺着**“操作系统内置根 CA → 验中间 CA 签名 → 验网站叶证书签名 → 用叶证书公钥验本次 TLS 握手签名”**一路核对到底。哪怕黑客能劫持整条光缆，只要他偷不到 CA 的离线根私钥、又骗不到 CA 给他签发假证书，他伪造的假网站在你的浏览器面前就会瞬间弹出刺眼的红色安全警告！",
+        "为了防止历史上极少数发生过的“某家 CA 被黑客入侵或违规偷偷给大网站签发假证书”的极端事故，现代浏览器（如 Chrome 与 Safari）还强制要求每一张公网 HTTPS 证书都必须同步登记进全球公开、只许追加不可篡改的**证书透明度（Certificate Transparency, CT）**公共 Merkle 树账本里——网站主人只需盯着这份全球公示栏，一旦发现有人冒名给自己偷偷申请了假证书，几分钟内就能拉响警报并全网吊销！"
+      ],
+      "callout": {
+        "type": "analogy",
+        "title": "PKI 信任链 = 护照 + 领事馆公章 + 全球透明公示栏",
+        "body": "根证书是刻在你手机出厂芯片里的“各国防伪印鉴样本”，网站 X.509 证书就是对方递来的“电子护照”，TLS 握手里的 `CertificateVerify` 则是请对方“当场签个字核对笔迹”，防止有人捡了别人的护照来冒名顶替；而 CT 日志就像把全地球签发的每一本护照都贴上公开公告板，让任何暗箱操作无处遁形。"
+      }
+    },
+    {
+      "id": "sec-3",
+      "title": "三、一次握手的“左右手分工”与前向保密：为什么过去与未来的风险截然不同？",
+      "paragraphs": [
+        "看懂了 TLS 1.3 握手和 PKI 信任链之后，请你把注意力聚焦在一次握手里**公钥密码干的两件截然不同的工作**上——正是这两者的“时间维度差异”，决定了一切后量子迁移的先后生死顺序！",
+        "**左手负责身份认证（数字签名）**：服务器用证书对应的长期私钥对握手记录盖章，证明此刻对面确实是真网站。请仔细品一品它的**时间属性**：**身份签名只在“建立连接的那五十毫秒当下”发挥作用！** 假设今天你安全地连上了官网、传完了数据，就算十年后黑客造出了巨型量子计算机并破解了 RSA-2048 签名算法，他最多能从**十年后那一刻起**伪造假网站去骗未来的用户（前提是人家十年后还没换掉旧证书）；但他**绝对不可能拿着十年前录下来的一段历史握手签名，穿越回十年前去篡改已经发生过的历史对话**！",
+        "**右手负责密钥交换（防窃听保密）**：为了不把所有鸡蛋都绑在服务器那张长期证书私钥上，TLS 1.3 彻底废除了早期 TLS 1.2 里“直接用服务器 RSA 公钥加密会话密钥”的老土做法——那种老做法有个致命毛病：一旦黑客五年后偷走了服务器硬盘上的那把 RSA 长期私钥，就能把过去五年录制下来的所有历史流量一锅端全部解开！\n现代 TLS 1.3 强制要求每次建连都用临时生成的 `ECDHE`（如 `X25519`）钥匙现场协商出一次性会话密钥，通信一结束立刻从内存里彻底销毁临时私钥。这赋予了互联网一项极其宝贵的护盾——**前向保密（Forward Secrecy）**：哪怕黑客明天攻破机房偷走了服务器的长期身份私钥，对着昨天已经结束的加密录像照样束手无策。",
+        "然而——最关键的转折来了——**前向保密防得了“服务器私钥以后被偷”，却防不了“密钥交换所使用的数学难题本身，在未来被量子计算机或新算法算破”！**"
+      ],
+      "callout": {
+        "type": "insight",
+        "title": "前向保密的隐形死角：它挡不住数学本身的跨时空破译",
+        "body": "在前向保密的握手里，虽然临时私钥 $x$ 和 $y$ 在连接结束后立刻销毁了，可双方公开交换的临时公钥份额 $A = xG$ 与 $B = yG$ 却是明文跑在网线上的！只要敌手今天顺手录下 $A$、$B$ 和紧随其后的加密数据流，未来某天一旦掌握了由 $A$ 反推 $x$ 的数学或量子武器，照样能离线重算出当年的临时会话密钥——前向保密瞬间失效。"
+      }
+    },
+    {
+      "id": "sec-4",
+      "title": "四、跨越时间的双重悬剑：“先收集、后解密（HNDL）”与“先信任、后伪造（TNFL）”",
+      "paragraphs": [
+        "现在，再翻开 2026 年 12 月 2 日美国国家安全局那份编号 `PP-26-4956` 的技术通告，你瞬间就能像顶级安全架构师一样读懂字里行间的全部轻重缓急！NSA 通告之所以急迫地把两类威胁置顶，正是因为它们都具有致命的**跨时间杀伤力**——分别是 **HNDL** 与 **TNFL**。",
+        "第一把悬剑叫 **HNDL（Harvest Now, Decrypt Later，“先收集、后解密”）**。如今企业级硬盘存储便宜得像白菜，高阶对手完全不需要今天就能解开你的密文——他们只需在跨洋光缆节点或关键链路旁架起镜像录制设备，把今天仍在裸跑传统 `X25519` 或 `P-256` 密钥交换的政务电文、新药研发分子式、核心源码同步流与跨机房金融流水，连同握手份额原封不动存进冷存储机房里慢慢等。等到五年、十年后量子计算机成熟或新的数学捷径诞生，对手把冷硬盘里尘封的旧流量拖出来离线解开，那些要求保密十到三十年的商业机密与国防情报瞬间裸奔！",
+        "加拿大密码学家米歇尔·莫斯卡（Michele Mosca）曾写下一条极其冷峻的判断准则——**Mosca 不等式**：记你的敏感数据必须保密的年限为 $Y$，把整套复杂系统彻底升级成抗量子算法所需的工程工期为 $M$，而对手获得破译现役密码能力距离今天的剩余时间为 $T$。只要满足：$$Y + M > T$$对不起，**泄密倒计时并不是在未来第 $T$ 年才开始，而是从今天这一秒就已经敲响了警钟！** 这正是为什么哪怕官方评估“尚不构成立即且广泛的破译威胁”，全网依然必须**立刻、马上**把 TLS 1.3 的密钥交换升级成后量子混合方案（`X25519MLKEM768`），彻底废掉敌手今天录制流量的价值。",
+        "第二把容易被外行忽略、却在 NSA 通告里被反复画红线的悬剑，叫 **TNFL（Trust Now, Forge Later，“先信任、后伪造”）**。刚才我们不是说“网站 HTTPS 证书签名的有效期很短、可以稍缓升级”吗？没错，公网网站证书如今每 47 到 90 天就会自动轮换一次，就算明年换后量子证书也完全来得及。**可硬件芯片、卫星通信终端、电网工控设备与服务器主板里的“固件启动签名与硬件信任根（Hardware Root of Trust）”完全是另一回事！** 一颗出厂时把 RSA-2048 验签公钥直接烧死在只读熔丝（ROM）里的工业设备或国防硬件，要在野外部署服役十五到二十年，根本没法远程换掉那枚信任根！如果今天（2026 年底、2027 年采购前）还在把脆弱的传统公钥写死进新采购硬件里，等到十年后传统签名被破，攻击者就能直接伪造带合法官方签名的恶意固件接管整批关键基础设施！这正是 NSA 通告将“TLS 1.3 密钥交换”与“长周期硬件/固件抗量子签名”同时推上最前排、并紧盯 2027 年 1 月 1 日 CNSA 2.0 采购红线的深层工程逻辑。"
+      ],
+      "diagram": {
+        "id": "diag-crypto-l06-2",
+        "title": "两类跨时间威胁模型对比：HNDL（先收集后解密）vs TNFL（先信任后伪造）",
+        "caption": "上方展示针对机密数据流量的 HNDL 回溯解密威胁（决定密钥交换今日必改）；下方展示针对长周期固件与芯片信任根的 TNFL 威胁（决定新采购硬件签名今日必改，而短周期网站证书可平稳过渡）。",
+        "svg": "<svg viewBox='0 0 760 275' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='736' height='122' rx='10' fill='var(--ec-surface)' stroke='var(--ec-rose)' stroke-width='1.4'/><text x='32' y='35' font-size='12' font-weight='bold' fill='var(--ec-rose)'>威胁一 · HNDL（先收集、后解密）→ 针对机密通信密钥交换（最高紧迫度）</text><line x1='46' y1='80' x2='714' y2='80' stroke='var(--ec-muted)' stroke-width='2'/><polygon points='712,75 721,80 712,85' fill='var(--ec-muted)'/><circle cx='106' cy='80' r='7' fill='var(--ec-accent)'/><text x='106' y='62' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>2026（今天）</text><text x='106' y='103' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>敌手录制经典 KEX 握手</text><text x='106' y='117' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>与全部加密数据流</text><rect x='254' y='54' width='188' height='46' rx='6' fill='var(--ec-gold)' fill-opacity='0.16' stroke='var(--ec-gold)' stroke-width='1'/><text x='348' y='73' text-anchor='middle' font-size='10.2' font-weight='bold' fill='var(--ec-gold)'>廉价冷硬盘长期囤积</text><text x='348' y='90' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>等待数据保密期 Y 内的破译窗口</text><circle cx='610' cy='80' r='7' fill='var(--ec-rose)'/><text x='610' y='62' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>未来第 T 年</text><text x='610' y='103' text-anchor='middle' font-size='9.5' fill='var(--ec-rose)'>破译当年握手公钥份额</text><text x='610' y='117' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>历史医疗/政务/源码密文全泄</text><rect x='12' y='146' width='736' height='118' rx='10' fill='var(--ec-surface)' stroke='var(--ec-gold)' stroke-width='1.4'/><text x='32' y='169' font-size='12' font-weight='bold' fill='var(--ec-gold)'>威胁二 · TNFL（先信任、后伪造）→ 针对烧死在硬件里的长寿命签名信任根</text><rect x='34' y='184' width='214' height='64' rx='7' fill='var(--ec-chip)' stroke='var(--ec-border)' stroke-width='1'/><text x='141' y='204' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-ink)'>今天烧死旧公钥进芯片 ROM</text><text x='141' y='222' text-anchor='middle' font-size='9.5' fill='var(--ec-muted)'>卫星 / 电网 / 主板固件验签锚</text><text x='141' y='237' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>服役期 15–20 年且无法换芯</text><line x1='252' y1='216' x2='282' y2='216' stroke='var(--ec-gold)' stroke-width='2'/><polygon points='280,211 289,216 280,221' fill='var(--ec-gold)'/><rect x='291' y='184' width='208' height='64' rx='7' fill='var(--ec-rose)' fill-opacity='0.11' stroke='var(--ec-rose)' stroke-width='1.2'/><text x='395' y='204' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-rose)'>未来传统签名一旦被攻破</text><text x='395' y='222' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>攻击者伪造合法固件更新包</text><text x='395' y='237' text-anchor='middle' font-size='9.2' fill='var(--ec-muted)'>直接劫持仍在野服役的关键设备</text><line x1='503' y1='216' x2='533' y2='216' stroke='var(--ec-accent)' stroke-width='2'/><polygon points='531,211 540,216 531,221' fill='var(--ec-accent)'/><rect x='542' y='184' width='186' height='64' rx='7' fill='var(--ec-accent)' fill-opacity='0.12' stroke='var(--ec-accent)' stroke-width='1.2'/><text x='635' y='204' text-anchor='middle' font-size='10.5' font-weight='bold' fill='var(--ec-accent)'>分层迁移节奏一目了然</text><text x='635' y='222' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>① 握手 KEX 与新硬件立即换</text><text x='635' y='237' text-anchor='middle' font-size='9.5' fill='var(--ec-ink)'>② 90 天公网证书从容切换</text></svg>"
+      },
+      "table": {
+        "title": "互联网安全各环节后量子迁移紧迫度分级表",
+        "headers": ["安全环节", "核心密码职能", "面临威胁类型", "迁移紧迫度与原因"],
+        "rows": [
+          ["TLS 1.3 / SSH / VPN 密钥交换", "协商会话对称密钥", "HNDL（先收集、后解密）", "极高（立刻行动）：历史录盘流量不可挽回，且混合握手仅增 ~1.2 KB"],
+          ["硬件信任根 / 固件签名", "设备启动验签与补丁校验", "TNFL（先信任、后伪造）", "极高（新采购即强制）：设备服役 15–20 年，烧死在 ROM 后无法更换"],
+          ["软件源 / 长期文档签名", "证明软件包与归档完整性", "长期可信度与供应链防伪", "高（近期推进）：可采用 ML-DSA 主签 + SLH-DSA / LMS 纯哈希兜底"],
+          ["公网网站 HTTPS 证书", "握手当刻证明服务器身份", "仅需防“实时”冒充（无回溯）", "中（分阶段推进）：证书 47–90 天一换，待 Merkle 树证书（MTC）成熟切换"]
+        ]
+      }
+    },
+    {
+      "id": "sec-5",
+      "title": "五、当互联网离开中心化裁判：走进端到端、区块链与零知识的世界",
+      "paragraphs": [
+        "看到这里，我们已经彻底破译了浏览器地址栏那把小小绿锁里的全部奥秘：从五十毫秒的 1-RTT 握手，到层层背书的 PKI 证书链，再到用完即焚的前向保密与 HNDL/TNFL 跨时间警钟。然而，HTTPS 与传统银行背后都站着强大的“中心化守夜人”——操作系统厂商、权威 CA、银行清算中心与云服务运维团队。",
+        "如果有一天，我们不想把聊天隐私托付给任何一家聊天软件公司的服务器；或者像比特币那样，干脆造一个没有任何银行和客服能按“暂停键”的去中心化公开账本；甚至更疯狂一点——你想在不暴露任何秘密底牌的前提下，向素未谋面的陌生人百分百证明自己手里握着真答案……密码学还能变出什么更不可思议的戏法？下一课，我们将一口气走进当代密码学最酷的三大前沿应用战场：**端到端双棘轮通信、公有区块链公钥危机，以及宛如逻辑魔术的零知识证明**。"
+      ],
+      "math_window": {
+        "title": "数理小窗：HKDF 密钥派生链条与 Mosca 不等式实战核算",
+        "paragraphs": [
+          "1. **TLS 1.3 如何把共享秘密安全锻造成会话钥匙（HKDF）**：在 ECDHE 算出的共享点 $Z$（比如 X25519 坐标）里，随机性分布并不均匀。TLS 1.3 通过两步 **HKDF（基于 HMAC 的密钥派生函数）**提纯并隔离不同用途的密钥：\n• **提取（Extract）**：$\\text{PRK} = \\text{HMAC-SHA256}(\\text{salt}, Z)$，把原始共享秘密浓缩成满熵伪随机密钥；\n• **扩展（Expand）**：将完整握手消息的累计哈希 `transcript_hash` 一并喂入，分别派生出“客户端发服务端”与“服务端发客户端”的独立流量密钥：$$K_{\\text{app}} = \\text{HKDF-Expand-Label}(\\text{PRK},\\; \\text{\"c ap traffic\"},\\; \\text{Hash}(\\text{握手全文}))$$正因绑定了整场握手全文哈希，只要中间人在握手阶段偷偷删改哪怕一个候选加密套件，双方算出的 `transcript_hash` 立刻错位，派生出的密钥风马牛不相及，降级攻击当场暴露！",
+          "2. **为什么 HNDL 绕过前向保密**：记临时密钥为 $x, y$，长期证书私钥为 $sk_{\\text{cert}}$。因为 $sk_{\\text{cert}}$ 仅用来对握手哈希签名，从未参与 $Z = xyG$ 的运算，所以就算日后 $sk_{\\text{cert}}$ 失窃，敌手仍求不出 $Z$（前向保密成立）。但如果未来敌手凭算法从公开录下的 $A = xG$ 直接解出 $x$，他就能立刻重算 $Z = xB$、重跑上述公开的 HKDF 步骤，把十年前录下的所有密文还原得一清二楚！",
+          "3. **代入现实数字演练 Mosca 不等式（$Y + M > T$）**：假设一家三甲医院传输的患者基因测序与电子病历依法须保密 $Y = 15$ 年，将全院老旧医疗系统与数据库平稳迁移至抗量子体系需要工期 $M = 3$ 年。只要专家评估传统公钥可能在未来 $T = 15$ 年内（甚至因 AI 数学突破提前至更早）面临破译风险，则 $Y + M = 18 > 15$——这说明**今天每多拖延一天未开启混合密钥交换，今天传输出去的病历档案在法定保密期满前就已注定面临回溯泄密风险**！"
+        ]
+      }
+    }
+  ],
+  "takeaways": [
+    "TLS 1.3 在一次网络往返（1-RTT）内协调三根密码支柱：用 PKI 证书链与签名验明真身，用临时公钥协商会话密钥并实现前向保密，再用 AES-GCM / ChaCha20-Poly1305 高速加密正文。",
+    "握手的“左右手”时间属性截然不同：数字签名只保连接当刻不被冒充，密钥交换却决定历史密文未来几十年的安全——“先收集、后解密（HNDL）”迫使全网立刻升级混合密钥交换。",
+    "除 HNDL 外，“先信任、后伪造（TNFL）”让烧死在长周期芯片与固件里的信任根签名同样十万火急，而 90 天轮换的公网 HTTPS 网站证书则可有序平稳切换。"
+  ],
+  "glossary": [
+    {
+      "term": "TLS 1.3 握手（1-RTT）",
+      "brief": "现代 HTTPS 的核心安全传输协议，单次网络往返即可完成临时密钥交换、证书身份校验与 AEAD 加密信道建立。"
+    },
+    {
+      "term": "PKI 与 X.509 证书链",
+      "brief": "以操作系统内置根 CA 为信任锚、逐级签名背书域名与公钥绑定关系的全球信任体系，辅以 CT 透明日志防违规签发。"
+    },
+    {
+      "term": "前向保密（Forward Secrecy）",
+      "brief": "每次连接生成用完即毁的临时协商密钥，确保即便服务器长期身份私钥日后被盗，也无法解密此前录制的通信密文。"
+    },
+    {
+      "term": "先收集、后解密（HNDL）",
+      "brief": "Harvest Now, Decrypt Later，敌手在当下批量录存加密流量，等待未来量子计算或新算法攻破经典密钥交换后再离线还原历史机密。"
+    },
+    {
+      "term": "先信任、后伪造（TNFL）",
+      "brief": "Trust Now, Forge Later，针对写入长寿命硬件 ROM 或固件验证锚的传统公钥，待未来签名算法被破后伪造合法更新接管设备的跨时间威胁。"
+    },
+    {
+      "term": "Mosca 不等式",
+      "brief": "评估后量子迁移紧迫性的判据 $Y + M > T$（数据保密年限 + 迁移工期 > 算法破译倒计时），一旦成立即意味着当下已处于风险窗口。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "knowledge_id": "PHY-MECH-0009",
+  "baseline_commit": "e9bc25fd0ca4e313c92c2b1953543c86dee5752d",
+  "operation": "append-concept-review",
+  "concept_review_append": [
+    {
+      "title": "叠块临界的等号：到上限不等于已经相对滑动",
+      "body": "补充一幅叠块迁移图：光滑水平地面上的A、B质量都为m，A叠在B上，外力F只水平向右拉B，二者从静止开始；界面最大静摩擦为5 N。先假设共同加速，整体给出a=F/(2m)，单独看A得所需静摩擦fs=ma=F/2，方向向右。因此共同运动的可行条件是0≤F≤10 N。F=10 N时静摩擦恰到上限，理想模型仍允许不滑；超过10 N才使这一共同运动假设失效。“临界力10 N”指边界，不能把等号直接写成已经有相对滑动。"
+    },
+    {
+      "title": "跨过临界后重新选定律，不能把最大静摩擦搬过去",
+      "body": "上述叠块一旦相对滑动，才改用fk=μkN。只给最大静摩擦5 N而没有动摩擦系数，就不能算出滑动后两个物体的具体加速度，也不能擅自令滑动摩擦等于5 N。临界处应分别检查相对速度、所需静摩擦及它的上限；不能因为处于边界，就宣称静摩擦和滑动摩擦的全部性质同时成立。"
+    }
+  ],
+  "source_append": {
+    "id": "physics-handwritten-notes-2015-selective-forces",
+    "title": "高考学霸笔记·物理手写版（2015年1月版）",
+    "url": "https://drive.google.com/file/d/1HXTiHZY4LJb_nQhVPct_EWREP2Ui0Fbj/view",
+    "scope": "PDF第160页／书页152：叠块静摩擦临界；已纠正临界与滑动混用，公式独立推导。"
+  },
+  "preserve": "All existing keys, lesson/question/example identity and order, original problems and content, and learner records. No new guide or question."
+}

@@ -1,0 +1,155 @@
+/* ==========================================================================
+   ink-layers.css — 全系统手写/批注/草稿纸统一层级 Token 与声明式交互样式
+   --------------------------------------------------------------------------
+   1. 用单调 z-index 阶梯（25 -> 245）统一文档层、画布层、浮条、抽屉、弹窗、
+      灯箱与提示，彻底消除 145-240 与 11400-12100 两套量级撕裂。
+   2. 用声明式 touch-action 与局部类替代落笔频繁切换 body.classList 重算。
+   3. 严格遵守 A9 守卫：显式声明 [hidden] 与 prefers-reduced-motion。
+   ========================================================================== */
+
+:root {
+  --z-ink-doubt-pins: 25;
+  --z-ink-annot-svg: 26;
+  --z-ink-focus-backdrop: 130;
+  --z-ink-dual-desk: 135;
+  --z-ink-annot-canvas: 145;
+  --z-ink-annot-canvas-dual: 150;
+  --z-ink-annot-bar: 174;
+  --z-ink-scratchpad: 178;
+  --z-ink-study-assist: 182;
+  --z-ink-word-lookup: 192;
+  --z-ink-focus-pause: 196;
+  --z-ink-ime-wide: 200;
+  --z-ink-modal: 205;
+  --z-ink-doubt-overlay: 215;
+  --z-ink-doubt-popover: 220;
+  --z-ink-eraser-ring: 225;
+  --z-ink-lightbox: 230;
+  --z-ink-scroll-shield: 235;
+  --z-ink-badge: 238;
+  --z-ink-toast: 245;
+}
+
+/* ---------- A9 显式隐藏守卫（防 flex/grid 浮层覆写原生 hidden） ---------- */
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- 声明式笔墨画布与滚动表面（零延迟命中合成器手势策略） ---------- */
+[data-ink-canvas="1"],
+.ink-canvas-surface {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.ink-scroll-surface,
+[data-ink-scrollable="1"] {
+  touch-action: pan-y;
+}
+
+.ink-scroll-surface-xy,
+[data-ink-scrollable="xy"] {
+  touch-action: pan-x pan-y;
+}
+
+/* 局部笔激活态（挂于画布/局部容器，避免落笔时改写整页 body 触发大面积重算） */
+.ink-pen-active {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ink-pen-active[data-ink-cursor="pen"] {
+  cursor: crosshair;
+}
+
+/* 统一由 #scratchpadEraserRing 按 InkSession.eraserRadius 绘制等比擦除范围，画布光标统一用十字准星 */
+.hw-canvas.ink-erasing,
+.hw-ime-root canvas.ink-erasing,
+.hw-canvas.is-eraser {
+  cursor: crosshair;
+}
+
+.ink-pen-active[data-ink-cursor="eraser"] {
+  cursor: none;
+}
+
+.ink-pen-active[data-ink-cursor="pan"] {
+  cursor: grab;
+}
+
+.ink-pen-active[data-ink-cursor="pan-dragging"] {
+  cursor: grabbing;
+}
+
+/* ---------- 双层增量画布容器（静态已提交层 + 透明活动落墨层） ---------- */
+.ink-dual-stage {
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.ink-dual-stage > .ink-layer-static,
+.ink-dual-stage > .ink-layer-live {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ink-dual-stage > .ink-layer-static {
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ink-dual-stage > .ink-layer-live {
+  touch-action: none;
+  z-index: 2;
+}
+
+/* ---------- 透明穿透护盾 / 矢量覆盖层（hitTestSurface 自动跳过） ---------- */
+.ink-passthrough-shield,
+[data-ink-passthrough="1"] {
+  pointer-events: none;
+}
+
+/* ---------- 单调层级语义锚点类（供各模块直接消费） ---------- */
+.ink-z-doubt-pins { z-index: var(--z-ink-doubt-pins); }
+.ink-z-annot-svg { z-index: var(--z-ink-annot-svg); }
+.ink-z-focus-backdrop { z-index: var(--z-ink-focus-backdrop); }
+.ink-z-dual-desk { z-index: var(--z-ink-dual-desk); }
+.ink-z-annot-canvas { z-index: var(--z-ink-annot-canvas); }
+.ink-z-annot-canvas-dual { z-index: var(--z-ink-annot-canvas-dual); }
+.ink-z-annot-bar { z-index: var(--z-ink-annot-bar); }
+.ink-z-scratchpad { z-index: var(--z-ink-scratchpad); }
+.ink-z-eraser-ring { z-index: var(--z-ink-eraser-ring); }
+.ink-z-study-assist { z-index: var(--z-ink-study-assist); }
+.ink-z-word-lookup { z-index: var(--z-ink-word-lookup); }
+.ink-z-focus-pause { z-index: var(--z-ink-focus-pause); }
+.ink-z-ime-wide { z-index: var(--z-ink-ime-wide); }
+.ink-z-modal { z-index: var(--z-ink-modal); }
+.ink-z-doubt-overlay { z-index: var(--z-ink-doubt-overlay); }
+.ink-z-doubt-popover { z-index: var(--z-ink-doubt-popover); }
+.ink-z-lightbox { z-index: var(--z-ink-lightbox); }
+.ink-z-scroll-shield { z-index: var(--z-ink-scroll-shield); }
+.ink-z-badge { z-index: var(--z-ink-badge); }
+.ink-z-toast { z-index: var(--z-ink-toast); }
+
+/* ---------- A9 减动效无障碍守卫 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .ink-dual-stage,
+  .ink-canvas-surface,
+  [data-ink-canvas="1"],
+  .ink-z-annot-bar,
+  .ink-z-scratchpad,
+  .ink-z-eraser-ring,
+  .ink-z-badge,
+  .ink-z-toast {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

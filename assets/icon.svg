@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- 深青墨暗夜书桌漆面底板 -->
+    <linearGradient id="deskBase" x1="16%" y1="4%" x2="84%" y2="96%">
+      <stop offset="0%" stop-color="#193D35"/>
+      <stop offset="48%" stop-color="#0D221E"/>
+      <stop offset="100%" stop-color="#06100E"/>
+    </linearGradient>
+
+    <!-- 破晓暖光自中轴升起 -->
+    <radialGradient id="dawnHorizon" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F6D588" stop-opacity="0.34"/>
+      <stop offset="44%" stop-color="#DFB256" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#DFB256" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 漆面顶棱内描边 -->
+    <linearGradient id="rimStroke" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#B9E5D5" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#9CD6C1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#E5BC68" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- 破晓日轮：温润哑金渐变 -->
+    <linearGradient id="dawnSun" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFF6DA"/>
+      <stop offset="46%" stop-color="#F1CB75"/>
+      <stop offset="100%" stop-color="#C89135"/>
+    </linearGradient>
+
+    <!-- 日轮外晕 -->
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F9DF9B" stop-opacity="0.48"/>
+      <stop offset="56%" stop-color="#E4B85E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E4B85E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 左主书页：宣纸象牙白（含近书脊自然折阴） -->
+    <linearGradient id="xuanFront" x1="0%" y1="18%" x2="100%" y2="48%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="68%" stop-color="#F1E9D9"/>
+      <stop offset="92%" stop-color="#DFD5C0"/>
+      <stop offset="100%" stop-color="#C2B69D"/>
+    </linearGradient>
+
+    <!-- 左次书页：折叶暗宣 -->
+    <linearGradient id="xuanBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCD3BF"/>
+      <stop offset="100%" stop-color="#988F7C"/>
+    </linearGradient>
+
+    <!-- 右主书页：竹青玉色（近书脊略深，外缘承晨光） -->
+    <linearGradient id="bambooFront" x1="0%" y1="48%" x2="100%" y2="18%">
+      <stop offset="0%" stop-color="#3C816F"/>
+      <stop offset="14%" stop-color="#60AD96"/>
+      <stop offset="62%" stop-color="#58A68F"/>
+      <stop offset="100%" stop-color="#296758"/>
+    </linearGradient>
+
+    <!-- 右页顶缘受晨光微映 -->
+    <linearGradient id="bambooTopLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B0E4D2" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#89CCB6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#245F52" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 右次书页：深竹青衬叶 -->
+    <linearGradient id="bambooBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#347564"/>
+      <stop offset="100%" stop-color="#173D34"/>
+    </linearGradient>
+
+    <!-- 书脊中轴微光 -->
+    <linearGradient id="spineGold" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C2" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#E4B85E" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8A6522" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <!-- 裁切日轮：干净止于开卷书脊谷口之上，绝不渗入中缝 -->
+    <clipPath id="sunClip">
+      <rect x="76" y="54" width="104" height="72"/>
+    </clipPath>
+
+    <!-- 柔和书体投影 -->
+    <filter id="bookDrop" x="-14%" y="-14%" width="128%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6.5" flood-color="#020807" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+
+  <!-- 1. 连续曲率超椭圆底板 -->
+  <path d="M 128,8 H 188 C 228,8 248,28 248,68 V 188 C 248,228 228,248 188,248 H 68 C 28,248 8,228 8,188 V 68 C 8,28 28,8 68,8 Z" fill="url(#deskBase)"/>
+  <path d="M 128,8 H 188 C 228,8 248,28 248,68 V 188 C 248,228 228,248 188,248 H 68 C 28,248 8,228 8,188 V 68 C 8,28 28,8 68,8 Z" fill="url(#dawnHorizon)"/>
+  <path d="M 128,9.5 H 187.5 C 226.5,9.5 246.5,29.5 246.5,68.5 V 187.5 C 246.5,226.5 226.5,246.5 187.5,246.5 H 68.5 C 29.5,246.5 9.5,226.5 9.5,187.5 V 68.5 C 9.5,29.5 29.5,9.5 68.5,9.5 Z" fill="none" stroke="url(#rimStroke)" stroke-width="1.6"/>
+
+  <!-- 2. 极克制天顶晨弧与单点暖金天顶星（建筑留白秩序） -->
+  <path d="M 60,118 A 68,68 0 0 1 196,118" fill="none" stroke="#F0CF7E" stroke-opacity="0.18" stroke-width="1.25"/>
+  <circle cx="128" cy="50" r="2.6" fill="#F4D382" fill-opacity="0.88"/>
+
+  <!-- 3. 破晓日轮：嵌于书卷谷口之后，升起而非悬空 -->
+  <circle cx="128" cy="108" r="58" fill="url(#sunHalo)"/>
+  <circle cx="128" cy="108" r="34" fill="url(#dawnSun)" clip-path="url(#sunClip)"/>
+
+  <!-- 4. 开卷书册：建筑折叶几何（双层书页 + 装帧硬壳托底） -->
+  <g filter="url(#bookDrop)">
+    <!-- 底层硬壳封底：外缘贴合后层书页，底脊收束稳重 -->
+    <path d="M 42,118 C 42,115 44.5,113 47.5,113.5 L 128,134 L 208.5,113.5 C 211.5,113 214,115 214,118 V 185.5 C 214,189 211.5,191.6 208,191.9 C 178,189.8 150,195 128,204.5 C 106,195 78,189.8 48,191.9 C 44.5,191.6 42,189 42,185.5 Z" fill="#112B25"/>
+
+    <!-- 后层展开书页（左右微阶，厚重典籍层次） -->
+    <path d="M 47,104 C 74,104 103,111 125.6,127.5 V 196 C 103,182 74,177.5 47,181.5 C 44.2,181.9 42,179.8 42,177 V 109 C 42,106.2 44.2,104 47,104 Z" fill="url(#xuanBack)"/>
+    <path d="M 209,104 C 182,104 153,111 130.4,127.5 V 196 C 153,182 182,177.5 209,181.5 C 211.8,181.9 214,179.8 214,177 V 109 C 214,106.2 211.8,104 209,104 Z" fill="url(#bambooBack)"/>
+
+    <!-- 深青墨书脊中缝托底（隔断背后日轮，形成利落中槽，严密收于书脊内） -->
+    <rect x="125" y="122" width="6" height="71" fill="#0A1B18"/>
+
+    <!-- 前层主书页：左页宣纸象牙白 -->
+    <path d="M 60,91 C 85,93 109,103 126.2,122.5 V 192.5 C 107.5,176 83.5,168.5 58.5,170.5 C 55.6,170.7 53.5,168.5 53.5,165.6 V 96 C 53.5,93.1 56.4,90.8 60,91 Z" fill="url(#xuanFront)"/>
+
+    <!-- 前层主书页：右页竹青玉 -->
+    <path d="M 196,91 C 171,93 147,103 129.8,122.5 V 192.5 C 148.5,176 172.5,168.5 197.5,170.5 C 200.4,170.7 202.5,168.5 202.5,165.6 V 96 C 202.5,93.1 199.6,90.8 196,91 Z" fill="url(#bambooFront)"/>
+    <path d="M 196,91 C 171,93 147,103 129.8,122.5 V 192.5 C 148.5,176 172.5,168.5 197.5,170.5 C 200.4,170.7 202.5,168.5 202.5,165.6 V 96 C 202.5,93.1 199.6,90.8 196,91 Z" fill="url(#bambooTopLight)"/>
+
+    <!-- 中轴书脊暖金微线 -->
+    <path d="M 128,123.5 V 195" stroke="url(#spineGold)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

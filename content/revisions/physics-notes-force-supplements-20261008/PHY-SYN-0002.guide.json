@@ -1,0 +1,687 @@
+{
+  "subject": "physics",
+  "knowledge_id": "PHY-SYN-0002",
+  "title": "传送带：速度匹配、停留时间与电机功",
+  "source_examples_first": true,
+  "human_reviewed": false,
+  "source": "physics-mechanics-synthesis-four",
+  "hook": "恒速传送带通过摩擦改变物块速度，直到相对速度消失或物块离开带面。电机输入可同时增加物块动能并产生摩擦热，不能把物块获得的能量当全部电机功。",
+  "reading_goal": "水平传送带相对地面恒速4m/s，1kg物块从起端由静止放上，动摩擦因数恒定；带两端位置固定，带长是物块从起端到末端的对地行程。",
+  "prerequisites": [
+    "PHY-MECH-0003",
+    "PHY-MECH-0038",
+    "PHY-MECH-0039"
+  ],
+  "source_refs": [
+    "docs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/lesson.json",
+    "docs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg",
+    "content/revisions/physics-notes-force-supplements-20261008/source-map.md"
+  ],
+  "sources": [
+    {
+      "id": "friction",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "locator": "6.2 Friction：动摩擦与静摩擦、接触面相对运动及受力方向；本课将这些原则用于移动木板与恒速传送带。",
+      "supports": [
+        "动摩擦大小及方向需结合相对滑动，静摩擦由实际受力需求决定。"
+      ],
+      "limits": "本任务已于2026-10-06核对相应教材的一般原理；题目与数值采用冻结原创材料并在本课推导，不声称外部教材包含这些原题、国内现行考纲认证或人工审定；未复制外部题图。",
+      "read": true
+    },
+    {
+      "id": "energy",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "locator": "8.3 Conservation of Energy：系统能量守恒、机械能与非保守作用；具体摩擦热、附加功和阶段能量式由本课列账推导。",
+      "supports": [
+        "明确系统与过程后区分机械能守恒、能量输入及内能增加。"
+      ],
+      "limits": "本任务已于2026-10-06核对相应教材的一般原理；题目与数值采用冻结原创材料并在本课推导，不声称外部教材包含这些原题、国内现行考纲认证或人工审定；未复制外部题图。",
+      "read": true
+    },
+    {
+      "id": "physics-handwritten-notes-2015-selective-forces",
+      "title": "高考学霸笔记·物理手写版（2015年1月版）",
+      "url": "https://drive.google.com/file/d/1HXTiHZY4LJb_nQhVPct_EWREP2Ui0Fbj/view",
+      "scope": "PDF第150页／书页142：斜传送带相对滑动与摩擦转向；迁移示例明确补足μs=μk条件，数值独立复算。"
+    }
+  ],
+  "concept_review": [
+    {
+      "title": "摩擦反对相对滑动，不必反对物块运动",
+      "body": "物块刚放上时对地速度为零，带面向右运动，所以物块相对带向左滑，受到向右的滑动摩擦。它开始向右运动后，只要仍比带慢，摩擦仍向右并做正功。摩擦方向须通过接触面相对速度判断，不能用“摩擦总阻碍物体向前运动”代替分析；若物块比带快，方向就可能反转。"
+    },
+    {
+      "title": "匹配带速先算时间与距离",
+      "body": "水平支持力N=mg=10N，摩擦f=μmg=2N，物块加速度a=f/m=2m/s²。由静止加速到带速4m/s，需要t匹=4/2=2s，物块对地前进s匹=at匹²/2=4m。这两个量只描述候选的速度匹配过程，下一步还要检查带长能否容纳4m的加速路程。"
+    },
+    {
+      "title": "有限带长决定有几个阶段",
+      "body": "带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。"
+    },
+    {
+      "title": "同速后水平摩擦可以为零",
+      "body": "在本课水平、恒带速且物块无其他水平外力的条件下，达到4m/s后不再需要水平力维持匀速，摩擦为零。不能继续给物块大小2N的向前动摩擦，否则就会虚构继续加速和额外生热。同速只是没有相对滑动，是否需要静摩擦仍应按实际受力判断，不能推广成所有装置同速必无摩擦。"
+    },
+    {
+      "title": "滑动热用同一时段两种位移之差",
+      "body": "前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。"
+    },
+    {
+      "title": "附加电机功与物块摩擦功不同",
+      "body": "物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。"
+    },
+    {
+      "title": "短带在出口速度仍小于带速",
+      "body": "改为2m短带时，2m<4m匹配距离，因此物块全程以2m/s²加速。由v离²=2as得到v离²=8m²/s²，即v离=2√2m/s，约2.83m/s，仍小于4m/s；由2m=at²/2还得离带时间√2s<2s。到末端即结束带上阶段，不能为了凑带速继续增加加速时间。"
+    },
+    {
+      "title": "斜带同速仍须检验静摩擦",
+      "body": "把装置改成斜面后，沿带方向还可能有重力分量。物块若要恒速随带运动，往往需要静摩擦抵消该分量，而且所需静摩擦不能超过最大静摩擦；仅知道物块与带瞬时同速，并不足以保证之后一直相对静止。斜带必须重新列沿带受力与接触条件，也不能把水平模型的附加功分配原样照搬。"
+    },
+    {
+      "title": "同速检查写成不等式：斜带是否能一直带着走",
+      "body": "把原水平模型迁移到倾角θ的恒速直传送带，且沿带方向没有其他外力、物块持续贴带。设想物块与带保持同速，则沿带加速度必须为零，所需静摩擦向上、大小mg sinθ，法向力N=mg cosθ。因此只有μs≥tanθ时这一随带匀速状态才可行。μs表示最大静摩擦系数，不能用只给出的μk代替；题目没有说明两者关系时，同速后的分支可能缺条件。等号是理想临界可行状态，不能仅由同速判成滑动或判摩擦为零。"
+    },
+    {
+      "title": "一个明确不能保持同速的分支：摩擦转向但加速度不反向",
+      "body": "原创迁移示例：传送带沿37°斜面向下以10 m/s匀速运行，长16 m，物块从上端静止放上；取g=10 m/s²、sin37°=0.60、cos37°=0.80，并明确取μs=μk=0.50。物块比带慢时，相对带向上滑，滑动摩擦向下，a1=g(sinθ+μk cosθ)=10 m/s²；1 s后达到带速，沿带位移5 m。同速时所需向上静摩擦为0.60mg，超过0.40mg的上限，故不能保持共速。物块随后比带快、相对带向下滑，摩擦转向上，但a2=g(sinθ−μk cosθ)=2 m/s²仍向下，物块继续加速。"
+    },
+    {
+      "title": "分段速度图必须接上同一初态，并在出口停止计算",
+      "body": "前述16 m斜带示例在t=1 s处速度连续为10 m/s，加速度由10变为2 m/s²；没有水平带的匀速段。剩余11 m满足11=10τ+τ²，正根τ=1 s，所以总用时2 s，离带速率12 m/s。v-t图上斜率变小但仍为正，折点速度没有跳变。若带长不足5 m，就在第一段先离带；若提高μs至能满足静摩擦上限，又可能进入恒速分支。本例的数值和系数是单独声明的迁移条件，不替换原水平母题或训练题。"
+    }
+  ],
+  "scope": [
+    "水平传送带相对地面恒速4m/s，1kg物块从起端由静止放上，动摩擦因数恒定；带两端位置固定，带长是物块从起端到末端的对地行程。",
+    "忽略传送带自身其他损耗；电机附加功专指为克服物块对带的摩擦、维持带速所作的额外机械功，不代表整台设备电耗或电机效率。"
+  ],
+  "recap": [
+    "5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。",
+    "滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+  ],
+  "pitfalls": [
+    "以带速乘总时间代替物块分段位移，或把带长与相对滑程比较。",
+    "达到同速后继续施加μmg动摩擦、继续算加速或滑动生热。",
+    "电机附加功只算成物块动能8J，或把16J描述为整套设备实际电耗。",
+    "短带仍照抄匹配时间2s；将水平同速摩擦为零的结论直接用于斜带。"
+  ],
+  "persist_source_concepts": true,
+  "show_recap": true,
+  "diagram": {
+    "kind": "comparison",
+    "title": "先明确题设与适用条件",
+    "description": "对照原题确认对象、条件、单位与方向，具体推导见对应例题。",
+    "nodes": [
+      {
+        "label": "斜传送带同速后的静摩擦检查",
+        "detail": "37°恒速下行斜带：带速10 m/s、长16 m，物块从上端静止释放；g=10 m/s²、sinθ=0.60、cosθ=0.80，并明确μs=μk=0.50。块慢时摩擦沿面向下，a1=10 m/s²；1 s走5 m达到带速，但所需静摩擦0.60mg超过上限0.40mg。随后块快于带、摩擦沿面向上，a2=2 m/s²仍向下。余11 m需1 s，总2 s、离带12 m/s。两真实受力图只画mg、N、f；速度图在1 s连续并由陡变缓。"
+      }
+    ],
+    "review_question_ids": [
+      "PHY-SYN-0002-check",
+      "PHY-MECH-0014-check",
+      "PHY-SYN-0008-check"
+    ],
+    "visual": {
+      "kind": "physics-kinematics",
+      "source": "fixed-physics-kinematics",
+      "key": "notes-conveyor-slip-solution"
+    }
+  },
+  "examples": [
+    {
+      "title": "原母题 · 传送带：速度匹配、停留时间与电机功",
+      "problem": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+      "question_preview": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+      "answer": "加速度2米每二次方秒，匹配时间$t_c=4/2=2\\,\\mathrm s$，位移$s_c=4\\,\\mathrm m$，余1米匀速用0.25秒，总时间2.25秒。滑动期间带走8米、物块走4米，相对4米，热量$Q=2\\times4=8\\,\\mathrm J$。电机附加功$W=2\\times4\\times2=16\\,\\mathrm J$，等于物块动能增加8焦耳与热量8焦耳之和。",
+      "steps": [
+        {
+          "title": "确认原题与条件",
+          "body": "适用条件：传送带水平且相对地面恒速4m/s，m=1kg、μ=0.20、g=10m/s²，物块由起端静止放上。\n无其他水平外力，匹配后可匀速随带；忽略设备其他损耗，仅求维持带速克服该物块摩擦的附加机械功。\n支持力N=mg=10N，滑动摩擦f=μN=2N，方向向前；物块加速度a=2m/s²。"
+        },
+        {
+          "title": "选择对象与符号",
+          "body": "达到带速需要t匹=4/2=2s，对地加速位移s匹=2×2²/2=4m。"
+        },
+        {
+          "title": "确定物理关系",
+          "body": "4m小于5m带长，所以能在离带前匹配速度，剩余距离为5−4=1m。"
+        },
+        {
+          "title": "连接已知与所求",
+          "body": "匹配后本题摩擦为零，物块以4m/s走余下1m，用时0.25s，总通过时间2+0.25=2.25s。"
+        },
+        {
+          "title": "代入或建立判断",
+          "body": "只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+        },
+        {
+          "title": "交叉核对推理",
+          "body": "摩擦热Q=2×4=8J；后段无相对滑动，不再增加滑动热。"
+        },
+        {
+          "title": "解释结果与边界",
+          "body": "电机为抵消物块对带的反向摩擦所作附加机械功W附加=f s带=2×8=16J。"
+        },
+        {
+          "title": "回看答案与迁移",
+          "body": "核对物块动能增加ΔK=1×4²/2=8J，故W附加=8+8=16J；该值不是包含电机和设备所有损耗的耗电量。\n核对：物块总位移4m+4m/s×0.25s=5m；不能用带速4m/s直接乘全程来描述物块运动。\n滑动期间带位移8m、物块位移4m；附加功16J、物块摩擦功8J与热8J各有不同对象。\n作者结论：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。"
+        }
+      ],
+      "transfer": "匹配带速所需距离先与带长比较，再分段算物块时间；相对路程算热，带面受摩擦阶段的路程算电机附加机械功。",
+      "source_kind": "original-mother",
+      "source_locator": "docs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/lesson.json#/examples/0",
+      "reference_examples_contract": "physics-content-plugin-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-SYN-0002-mother",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "core-answer",
+          "detail": "core-answer：本区给完整原题答案和限定。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。",
+          "snapshot": {
+            "id": "PHY-SYN-0002-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-SYN-0002",
+            "type": "open",
+            "prompt": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+            "context": "",
+            "answer": "加速度2米每二次方秒，匹配时间$t_c=4/2=2\\,\\mathrm s$，位移$s_c=4\\,\\mathrm m$，余1米匀速用0.25秒，总时间2.25秒。滑动期间带走8米、物块走4米，相对4米，热量$Q=2\\times4=8\\,\\mathrm J$。电机附加功$W=2\\times4\\times2=16\\,\\mathrm J$，等于物块动能增加8焦耳与热量8焦耳之和。"
+          }
+        },
+        {
+          "question_id": "PHY-SYN-0001-mother",
+          "knowledge_id": "PHY-SYN-0001",
+          "scope": "partial-answer",
+          "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。",
+          "snapshot": {
+            "id": "PHY-SYN-0001-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-SYN-0001",
+            "type": "open",
+            "prompt": "【原创母题】滑块质量1千克、木板2千克，板长8米，滑块以6米每秒从静止木板左端向右滑入，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。能否共速而不滑出？求共速和总热量。",
+            "context": "",
+            "answer": "滑块加速度$-2\\,\\mathrm{m/s^2}$，木板加速度$+1\\,\\mathrm{m/s^2}$，相对初速6、相对加速度$-3$，故$t_c=2\\,\\mathrm s$。相对位移$6\\times2-3\\times2^2/2=6\\,\\mathrm m<8\\,\\mathrm m$，能共速。总动量守恒得$v_c=6/3=2\\,\\mathrm{m/s}$。热量$Q=2\\times6=12\\,\\mathrm J$，也等于初动能18减末动能6。"
+          }
+        }
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-SYN-0002-practice",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "partial-answer",
+          "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。"
+        },
+        {
+          "question_id": "PHY-SYN-0002-check",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "partial-answer",
+          "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。"
+        }
+      ],
+      "diagram": {
+        "kind": "comparison",
+        "nodes": [],
+        "title": "原母题 · 逐步分析图",
+        "description": "【stage-analysis-1】例1 · 分析：匹配速度后还有1m 带速4m/s → 0→2s：加速走4m 余1m 地面路径按5m比例；带面标记在2s内走8m 相对滑程8−4=4m，Q=8J 【stage-conclusion-1】例1 · 结论：2.25s，热8J，附加功16J t=2+1/4=2.25s 带克服摩擦做功=2N×4m/s×2s=16J 16J=块ΔK8J+热8J，不只算块摩擦功",
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "syn02-e1-solution"
+        }
+      }
+    },
+    {
+      "title": "原训练题 · 传送带：速度匹配、停留时间与电机功",
+      "problem": "【原创训练题】带长改为2米，物块离开时能达到4米每秒吗？",
+      "question_preview": "【原创训练题】带长改为2米，物块离开时能达到4米每秒吗？",
+      "answer": "【答案与解析；作答后显示】不能。只有2米加速距离，$v=\\sqrt{2as}=\\sqrt8=2\\sqrt2\\,\\mathrm{m/s}<4\\,\\mathrm{m/s}$，离开时仍在滑动。",
+      "steps": [
+        {
+          "title": "确认原题与条件",
+          "body": "适用条件：仅把带长改为2m，仍水平恒速4m/s、物块初静止、μ=0.20、g=10m/s²。\n出口为固定空间位置；问题只问离带瞬间，之后的运动不再套带上摩擦模型。\n水平滑动摩擦仍为2N，物块加速度仍为2m/s²。"
+        },
+        {
+          "title": "选择对象与符号",
+          "body": "若要由静止加速到4m/s，需要距离s匹=4²/(2×2)=4m。"
+        },
+        {
+          "title": "确定物理关系",
+          "body": "实际带长2m小于4m，先到出口而后才可能匹配，故实际带上没有同速匀速阶段。"
+        },
+        {
+          "title": "连接已知与所求",
+          "body": "从静止到出口全段匀加速，可用v离²−0²=2aL。"
+        },
+        {
+          "title": "代入或建立判断",
+          "body": "代入a=2m/s²、L=2m，得v离²=2×2×2=8m²/s²。"
+        },
+        {
+          "title": "交叉核对推理",
+          "body": "速度方向向前，取正根v离=√8m/s=2√2m/s≈2.83m/s。"
+        },
+        {
+          "title": "解释结果与边界",
+          "body": "与带速比较2.83m/s<4m/s，离带时仍有向后的相对滑动，未达到带速。"
+        },
+        {
+          "title": "回看答案与迁移",
+          "body": "再由L=at离²/2得t离=√2s≈1.41s，小于匹配时间2s，验证长度与时间给出同一判断。\n核对：所需匹配距离4m超过实际2m，不能照搬长带的2s加速和其后匀速阶段。\n2m/s²×√2s=2√2m/s，与v²=2aL结果一致，离带时相对速度尚不为零。\n作者结论：不能。离带速度为√8m/s=2√2m/s，约2.83m/s，小于带速4m/s。"
+        }
+      ],
+      "transfer": "有限传送带先核“到末端”和“速度匹配”哪个先发生；若先离带，就在实际带长处结束加速计算。",
+      "source_kind": "original-training",
+      "source_locator": "docs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/lesson.json#/examples/1",
+      "reference_examples_contract": "physics-content-plugin-v1",
+      "reference_examples": [
+        {
+          "question_id": "PHY-SYN-0002-mother",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "partial-answer",
+          "detail": "partial-answer：例2第2步给出母题从静止匹配4m/s所需的4m加速距离，是母题中间量；未给母题完整通过时间、摩擦热和电机附加功。记录局部答案接触，不计独立作答或掌握。\n/examples/1/steps/1：若要由静止加速到4m/s，需要距离s匹=4²/(2×2)=4m。\npartial-answer：例2末步明确复述母题匹配时间2s，是母题中间量；本段算短带离带时间，不是母题完整通过时间、摩擦热和电机附加功答案。记录局部答案接触，不计掌握。\n/examples/1/steps/7：再由L=at离²/2得t离=√2s≈1.41s，小于匹配时间2s，验证长度与时间给出同一判断。\npartial-answer：例2检查项复述母题4m匹配距离和2s加速时间，已暴露母题中间结果；未独立给出母题三项完整答案。记录局部答案接触，不计掌握。\n/examples/1/checks/0：所需匹配距离4m超过实际2m，不能照搬长带的2s加速和其后匀速阶段。",
+          "snapshot": {
+            "id": "PHY-SYN-0002-mother",
+            "subject": "physics",
+            "knowledge_id": "PHY-SYN-0002",
+            "type": "open",
+            "prompt": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+            "context": "",
+            "answer": "加速度2米每二次方秒，匹配时间$t_c=4/2=2\\,\\mathrm s$，位移$s_c=4\\,\\mathrm m$，余1米匀速用0.25秒，总时间2.25秒。滑动期间带走8米、物块走4米，相对4米，热量$Q=2\\times4=8\\,\\mathrm J$。电机附加功$W=2\\times4\\times2=16\\,\\mathrm J$，等于物块动能增加8焦耳与热量8焦耳之和。"
+          }
+        }
+      ],
+      "same_question_exposures": [
+        {
+          "question_id": "PHY-SYN-0002-practice",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "core-answer",
+          "detail": "core-answer：本区给完整原题答案和限定。\n/examples/1/answer：不能。离带速度为√8m/s=2√2m/s，约2.83m/s，小于带速4m/s。\npartial-answer：继承context母题已解，须记真实接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+        },
+        {
+          "question_id": "PHY-SYN-0002-check",
+          "knowledge_id": "PHY-SYN-0002",
+          "scope": "core-answer",
+          "detail": "core-answer：图/回退给本检测的关键条件或反例，记真实答案接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-conclusion-2：改成斜带则须静摩擦平衡重力沿坡分量"
+        }
+      ],
+      "original_question_context": "1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+      "persist_question_preview": true,
+      "diagram": {
+        "kind": "comparison",
+        "nodes": [],
+        "title": "原训练题 · 逐步分析图",
+        "description": "【stage-analysis-2】例2 · 分析：离带时仍在滑动 2m<4m，整个接触段都匀加速 v²=2as=2×2×2=8m²/s² 离带v=2√2m/s<4m/s 【stage-conclusion-2】例2 · 结论：离带前不能达到4m/s 水平无其他力时同速后可无摩擦 改成斜带则须静摩擦平衡重力沿坡分量 还需核最大静摩擦，不能由同速判摩擦零",
+        "visual": {
+          "kind": "physics-kinematics",
+          "source": "fixed-physics-kinematics",
+          "key": "syn02-e2-solution"
+        }
+      }
+    }
+  ],
+  "reference_examples_contract": "physics-content-plugin-v1",
+  "content_package": "physics-mechanics-synthesis-four",
+  "author_provenance": {
+    "head": "504b0c62839509ddb389f3e0f6bb1b38c36c48f6",
+    "task": "physics-mechanics-synthesis-four",
+    "source_preserved": true
+  },
+  "neutral_stage_recap": "回看本题条件、符号约定与推理，再按自己的理解记录学习状态。",
+  "concept_same_question_exposures": [
+    {
+      "question_id": "PHY-SYN-0002-practice",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/6/body：改为2m短带时，2m<4m匹配距离，因此物块全程以2m/s²加速。由v离²=2as得到v离²=8m²/s²，即v离=2√2m/s，约2.83m/s，仍小于4m/s；由2m=at²/2还得离带时间√2s<2s。到末端即结束带上阶段，不能为了凑带速继续增加加速时间。\ncore-answer：回顾已给本练习完整答案。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。"
+    },
+    {
+      "question_id": "PHY-SYN-0002-check",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/7/body：把装置改成斜面后，沿带方向还可能有重力分量。物块若要恒速随带运动，往往需要静摩擦抵消该分量，而且所需静摩擦不能超过最大静摩擦；仅知道物块与带瞬时同速，并不足以保证之后一直相对静止。斜带必须重新列沿带受力与接触条件，也不能把水平模型的附加功分配原样照搬。\npartial-answer：回顾提供检测题条件或同一母题context提示；直接完整处另记core。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\ncore-answer：斜带同速仍需静摩擦及上限，完整回答。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    }
+  ],
+  "concept_cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0003-practice",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。"
+    },
+    {
+      "question_id": "PHY-MECH-0003-check",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。"
+    },
+    {
+      "question_id": "PHY-MECH-0038-practice",
+      "knowledge_id": "PHY-MECH-0038",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-MECH-0038-check",
+      "knowledge_id": "PHY-MECH-0038",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-MECH-0039-practice",
+      "knowledge_id": "PHY-MECH-0039",
+      "scope": "partial-answer",
+      "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-MECH-0039-check",
+      "knowledge_id": "PHY-MECH-0039",
+      "scope": "partial-answer",
+      "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-SYN-0001-practice",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-SYN-0001-check",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    },
+    {
+      "question_id": "PHY-MECH-0014-check",
+      "knowledge_id": "PHY-MECH-0014",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\n/concepts/7/body：把装置改成斜面后，沿带方向还可能有重力分量。物块若要恒速随带运动，往往需要静摩擦抵消该分量，而且所需静摩擦不能超过最大静摩擦；仅知道物块与带瞬时同速，并不足以保证之后一直相对静止。斜带必须重新列沿带受力与接触条件，也不能把水平模型的附加功分配原样照搬。\npartial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。"
+    }
+  ],
+  "concept_reference_examples": [
+    {
+      "question_id": "PHY-SYN-0002-mother",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：本段提供对应计算关系或完整判断。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\ncore-answer：本段提供对应计算关系或完整判断。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\ncore-answer：本回顾区域结合各条给本母题完整答案。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。",
+      "snapshot": {
+        "id": "PHY-SYN-0002-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-SYN-0002",
+        "type": "open",
+        "prompt": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+        "context": "",
+        "answer": "加速度2米每二次方秒，匹配时间$t_c=4/2=2\\,\\mathrm s$，位移$s_c=4\\,\\mathrm m$，余1米匀速用0.25秒，总时间2.25秒。滑动期间带走8米、物块走4米，相对4米，热量$Q=2\\times4=8\\,\\mathrm J$。电机附加功$W=2\\times4\\times2=16\\,\\mathrm J$，等于物块动能增加8焦耳与热量8焦耳之和。"
+      }
+    },
+    {
+      "question_id": "PHY-SYN-0001-mother",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。",
+      "snapshot": {
+        "id": "PHY-SYN-0001-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-SYN-0001",
+        "type": "open",
+        "prompt": "【原创母题】滑块质量1千克、木板2千克，板长8米，滑块以6米每秒从静止木板左端向右滑入，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。能否共速而不滑出？求共速和总热量。",
+        "context": "",
+        "answer": "滑块加速度$-2\\,\\mathrm{m/s^2}$，木板加速度$+1\\,\\mathrm{m/s^2}$，相对初速6、相对加速度$-3$，故$t_c=2\\,\\mathrm s$。相对位移$6\\times2-3\\times2^2/2=6\\,\\mathrm m<8\\,\\mathrm m$，能共速。总动量守恒得$v_c=6/3=2\\,\\mathrm{m/s}$。热量$Q=2\\times6=12\\,\\mathrm J$，也等于初动能18减末动能6。"
+      }
+    }
+  ],
+  "concept_review_question_ids": [
+    "PHY-SYN-0002-practice",
+    "PHY-SYN-0002-check",
+    "PHY-MECH-0003-practice",
+    "PHY-MECH-0003-check",
+    "PHY-MECH-0038-practice",
+    "PHY-MECH-0038-check",
+    "PHY-MECH-0039-practice",
+    "PHY-MECH-0039-check",
+    "PHY-SYN-0001-practice",
+    "PHY-SYN-0001-check",
+    "PHY-MECH-0014-check",
+    "PHY-SYN-0008-check"
+  ],
+  "diagram_same_question_exposures": [],
+  "diagram_cross_question_exposures": [],
+  "diagram_reference_examples": [],
+  "example_review_question_ids": [
+    [
+      "PHY-SYN-0002-practice",
+      "PHY-SYN-0002-check",
+      "PHY-MECH-0038-practice",
+      "PHY-MECH-0038-check",
+      "PHY-MECH-0039-practice",
+      "PHY-MECH-0039-check",
+      "PHY-SYN-0001-practice",
+      "PHY-SYN-0001-check",
+      "PHY-MECH-0003-practice",
+      "PHY-MECH-0003-check"
+    ],
+    [
+      "PHY-SYN-0002-practice",
+      "PHY-MECH-0003-practice",
+      "PHY-MECH-0003-check",
+      "PHY-SYN-0002-check",
+      "PHY-MECH-0014-check"
+    ]
+  ],
+  "example_same_question_exposures": [
+    [
+      {
+        "question_id": "PHY-SYN-0002-practice",
+        "knowledge_id": "PHY-SYN-0002",
+        "scope": "partial-answer",
+        "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。"
+      },
+      {
+        "question_id": "PHY-SYN-0002-check",
+        "knowledge_id": "PHY-SYN-0002",
+        "scope": "partial-answer",
+        "detail": "partial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。"
+      }
+    ],
+    [
+      {
+        "question_id": "PHY-SYN-0002-practice",
+        "knowledge_id": "PHY-SYN-0002",
+        "scope": "core-answer",
+        "detail": "core-answer：本区给完整原题答案和限定。\n/examples/1/answer：不能。离带速度为√8m/s=2√2m/s，约2.83m/s，小于带速4m/s。\npartial-answer：继承context母题已解，须记真实接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+      },
+      {
+        "question_id": "PHY-SYN-0002-check",
+        "knowledge_id": "PHY-SYN-0002",
+        "scope": "core-answer",
+        "detail": "core-answer：图/回退给本检测的关键条件或反例，记真实答案接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-conclusion-2：改成斜带则须静摩擦平衡重力沿坡分量"
+      }
+    ]
+  ],
+  "same_question_exposures": [
+    {
+      "question_id": "PHY-SYN-0002-practice",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/6/body：改为2m短带时，2m<4m匹配距离，因此物块全程以2m/s²加速。由v离²=2as得到v离²=8m²/s²，即v离=2√2m/s，约2.83m/s，仍小于4m/s；由2m=at²/2还得离带时间√2s<2s。到末端即结束带上阶段，不能为了凑带速继续增加加速时间。\ncore-answer：回顾已给本练习完整答案。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。\npartial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。\ncore-answer：本区给完整原题答案和限定。\n/examples/1/answer：不能。离带速度为√8m/s=2√2m/s，约2.83m/s，小于带速4m/s。\npartial-answer：继承context母题已解，须记真实接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+    },
+    {
+      "question_id": "PHY-SYN-0002-check",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "core-answer：本段提供对应计算关系或完整判断。\n/concepts/7/body：把装置改成斜面后，沿带方向还可能有重力分量。物块若要恒速随带运动，往往需要静摩擦抵消该分量，而且所需静摩擦不能超过最大静摩擦；仅知道物块与带瞬时同速，并不足以保证之后一直相对静止。斜带必须重新列沿带受力与接触条件，也不能把水平模型的附加功分配原样照搬。\npartial-answer：回顾提供检测题条件或同一母题context提示；直接完整处另记core。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\ncore-answer：斜带同速仍需静摩擦及上限，完整回答。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：继承context母题已解，须记真实接触。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。\ncore-answer：图/回退给本检测的关键条件或反例，记真实答案接触。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-conclusion-2：改成斜带则须静摩擦平衡重力沿坡分量"
+    }
+  ],
+  "example_cross_question_exposures": [
+    [
+      {
+        "question_id": "PHY-MECH-0038-practice",
+        "knowledge_id": "PHY-MECH-0038",
+        "scope": "partial-answer",
+        "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+      },
+      {
+        "question_id": "PHY-MECH-0038-check",
+        "knowledge_id": "PHY-MECH-0038",
+        "scope": "partial-answer",
+        "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+      },
+      {
+        "question_id": "PHY-MECH-0039-practice",
+        "knowledge_id": "PHY-MECH-0039",
+        "scope": "partial-answer",
+        "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/examples/0/steps/7：核对物块动能增加ΔK=1×4²/2=8J，故W附加=8+8=16J；该值不是包含电机和设备所有损耗的耗电量。"
+      },
+      {
+        "question_id": "PHY-MECH-0039-check",
+        "knowledge_id": "PHY-MECH-0039",
+        "scope": "partial-answer",
+        "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/examples/0/steps/7：核对物块动能增加ΔK=1×4²/2=8J，故W附加=8+8=16J；该值不是包含电机和设备所有损耗的耗电量。"
+      },
+      {
+        "question_id": "PHY-SYN-0001-practice",
+        "knowledge_id": "PHY-SYN-0001",
+        "scope": "partial-answer",
+        "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+      },
+      {
+        "question_id": "PHY-SYN-0001-check",
+        "knowledge_id": "PHY-SYN-0001",
+        "scope": "partial-answer",
+        "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+      },
+      {
+        "question_id": "PHY-MECH-0003-practice",
+        "knowledge_id": "PHY-MECH-0003",
+        "scope": "partial-answer",
+        "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-analysis-1：0→2s：加速走4m"
+      },
+      {
+        "question_id": "PHY-MECH-0003-check",
+        "knowledge_id": "PHY-MECH-0003",
+        "scope": "partial-answer",
+        "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-analysis-1：0→2s：加速走4m"
+      }
+    ],
+    [
+      {
+        "question_id": "PHY-MECH-0003-practice",
+        "knowledge_id": "PHY-MECH-0003",
+        "scope": "partial-answer",
+        "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/examples/1/steps/3：从静止到出口全段匀加速，可用v离²−0²=2aL。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+      },
+      {
+        "question_id": "PHY-MECH-0003-check",
+        "knowledge_id": "PHY-MECH-0003",
+        "scope": "partial-answer",
+        "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/examples/1/steps/3：从静止到出口全段匀加速，可用v离²−0²=2aL。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+      },
+      {
+        "question_id": "PHY-MECH-0014-check",
+        "knowledge_id": "PHY-MECH-0014",
+        "scope": "partial-answer",
+        "detail": "partial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-conclusion-2：还需核最大静摩擦，不能由同速判摩擦零"
+      }
+    ]
+  ],
+  "cross_question_exposures": [
+    {
+      "question_id": "PHY-MECH-0003-practice",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-analysis-1：0→2s：加速走4m\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/examples/1/steps/3：从静止到出口全段匀加速，可用v离²−0²=2aL。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+    },
+    {
+      "question_id": "PHY-MECH-0003-check",
+      "knowledge_id": "PHY-MECH-0003",
+      "scope": "partial-answer",
+      "detail": "partial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-analysis-1：0→2s：加速走4m\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\n/examples/1/steps/3：从静止到出口全段匀加速，可用v离²−0²=2aL。\npartial-answer：匀加速位移及先后运动阶段提供原刹车context的计算方法，不照解20m/s与5m/s²。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-question-2：先比较长度与4m加速距离"
+    },
+    {
+      "question_id": "PHY-MECH-0038-practice",
+      "knowledge_id": "PHY-MECH-0038",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+    },
+    {
+      "question_id": "PHY-MECH-0038-check",
+      "knowledge_id": "PHY-MECH-0038",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：同一时间带位移减块位移得滑程、热f滑程与各侧摩擦功，提供原母题context部分方法。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+    },
+    {
+      "question_id": "PHY-MECH-0039-practice",
+      "knowledge_id": "PHY-MECH-0039",
+      "scope": "partial-answer",
+      "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/examples/0/steps/7：核对物块动能增加ΔK=1×4²/2=8J，故W附加=8+8=16J；该值不是包含电机和设备所有损耗的耗电量。"
+    },
+    {
+      "question_id": "PHY-MECH-0039-check",
+      "knowledge_id": "PHY-MECH-0039",
+      "scope": "partial-answer",
+      "detail": "partial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：外附加机械功=物块动能增加+摩擦热，提供原能量账本context方法，未代50J/4N/5m。\n/examples/0/steps/7：核对物块动能增加ΔK=1×4²/2=8J，故W附加=8+8=16J；该值不是包含电机和设备所有损耗的耗电量。"
+    },
+    {
+      "question_id": "PHY-SYN-0001-practice",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+    },
+    {
+      "question_id": "PHY-SYN-0001-check",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。\npartial-answer：热取两接触面相对滑程，给木板8−2的部分机制；未在这些区域代算16/4/12。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。"
+    },
+    {
+      "question_id": "PHY-MECH-0014-check",
+      "knowledge_id": "PHY-MECH-0014",
+      "scope": "partial-answer",
+      "detail": "partial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\n/concepts/7/body：把装置改成斜面后，沿带方向还可能有重力分量。物块若要恒速随带运动，往往需要静摩擦抵消该分量，而且所需静摩擦不能超过最大静摩擦；仅知道物块与带瞬时同速，并不足以保证之后一直相对静止。斜带必须重新列沿带受力与接触条件，也不能把水平模型的附加功分配原样照搬。\npartial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：同速不能免检最大静摩擦，超过上限须重判相对滑动，提供原叠块检测部分条件。\ndocs/collaboration/submissions/physics-mechanics-synthesis-four/PHY-SYN-0002/diagram.svg#stage-conclusion-2：还需核最大静摩擦，不能由同速判摩擦零"
+    }
+  ],
+  "reference_examples": [
+    {
+      "question_id": "PHY-SYN-0002-mother",
+      "knowledge_id": "PHY-SYN-0002",
+      "scope": "core-answer",
+      "detail": "partial-answer：本段提供对应计算关系或完整判断。\n/concepts/2/body：带长5m大于匹配所需4m，故先加速2s，再以4m/s匀速走剩余1m，后段用时1/4=0.25s，通过总时间2.25s。若带长小于4m，物块在尚未匹配带速时就离带，整段只有加速过程。这里比较的是物块对地位移与两端间距离，不是它相对带面滑过的距离。\npartial-answer：本段提供对应计算关系或完整判断。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\ncore-answer：本段提供对应计算关系或完整判断。\n/concepts/5/body：物块受到摩擦而增加动能8J，等于它的摩擦功2N×4m。与此同时，物块给带向后的2N摩擦，维持带速的电机须提供对应附加驱动，所作附加机械功为2N×8m=16J。能量账本是W附加=ΔK物+Q=8J+8J；只把物块获得的8J当电机总附加功，会遗漏界面发热。\ncore-answer：本回顾区域结合各条给本母题完整答案。\n/recap/0：5m长带：a=2m/s²，2s加速走4m，余1m匀速用0.25s，总2.25s；2m短带先离带，速度√8m/s<4m/s。\ncore-answer：本区给完整原题答案和限定。\n/examples/0/answer：通过时间2.25s，滑动摩擦热8J，电机附加机械功16J；后者等于物块动能增加8J与摩擦热8J之和。\npartial-answer：例2第2步给出母题从静止匹配4m/s所需的4m加速距离，是母题中间量；未给母题完整通过时间、摩擦热和电机附加功。记录局部答案接触，不计独立作答或掌握。\n/examples/1/steps/1：若要由静止加速到4m/s，需要距离s匹=4²/(2×2)=4m。\npartial-answer：例2末步明确复述母题匹配时间2s，是母题中间量；本段算短带离带时间，不是母题完整通过时间、摩擦热和电机附加功答案。记录局部答案接触，不计掌握。\n/examples/1/steps/7：再由L=at离²/2得t离=√2s≈1.41s，小于匹配时间2s，验证长度与时间给出同一判断。\npartial-answer：例2检查项复述母题4m匹配距离和2s加速时间，已暴露母题中间结果；未独立给出母题三项完整答案。记录局部答案接触，不计掌握。\n/examples/1/checks/0：所需匹配距离4m超过实际2m，不能照搬长带的2s加速和其后匀速阶段。",
+      "snapshot": {
+        "id": "PHY-SYN-0002-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-SYN-0002",
+        "type": "open",
+        "prompt": "【原创母题】1千克物块从静止放到长5米、速率4米每秒的水平带起端，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。求通过时间、摩擦热和电机附加功。",
+        "context": "",
+        "answer": "加速度2米每二次方秒，匹配时间$t_c=4/2=2\\,\\mathrm s$，位移$s_c=4\\,\\mathrm m$，余1米匀速用0.25秒，总时间2.25秒。滑动期间带走8米、物块走4米，相对4米，热量$Q=2\\times4=8\\,\\mathrm J$。电机附加功$W=2\\times4\\times2=16\\,\\mathrm J$，等于物块动能增加8焦耳与热量8焦耳之和。"
+      }
+    },
+    {
+      "question_id": "PHY-SYN-0001-mother",
+      "knowledge_id": "PHY-SYN-0001",
+      "scope": "partial-answer",
+      "detail": "partial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/concepts/4/body：前2s滑动期间，带面通过距离s带=4×2=8m，物块前进s物=4m，界面相对滑程为8−4=4m，所以Q=f s相=2×4=8J。后0.25s两者同速、没有相对滑动，本模型不再新增滑动热。带面8m与物块4m必须取自同一滑动时间段，不能把不同时段的数据相减。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/recap/1：滑动段带走8m、物块走4m，热8J；附加机械功16J=动能增量8J+热8J。斜带同速仍须查静摩擦及其上限。\npartial-answer：热量用接触面相对滑程而非单体位移，提示木板母题/context及检测关键关系，未解板运动数值。\n/examples/0/steps/4：只看前2s滑动段：带面通过8m，物块前进4m，相对滑程为8−4=4m。",
+      "snapshot": {
+        "id": "PHY-SYN-0001-mother",
+        "subject": "physics",
+        "knowledge_id": "PHY-SYN-0001",
+        "type": "open",
+        "prompt": "【原创母题】滑块质量1千克、木板2千克，板长8米，滑块以6米每秒从静止木板左端向右滑入，动摩擦因数0.20，取$g=10\\,\\mathrm{m/s^2}$。能否共速而不滑出？求共速和总热量。",
+        "context": "",
+        "answer": "滑块加速度$-2\\,\\mathrm{m/s^2}$，木板加速度$+1\\,\\mathrm{m/s^2}$，相对初速6、相对加速度$-3$，故$t_c=2\\,\\mathrm s$。相对位移$6\\times2-3\\times2^2/2=6\\,\\mathrm m<8\\,\\mathrm m$，能共速。总动量守恒得$v_c=6/3=2\\,\\mathrm{m/s}$。热量$Q=2\\times6=12\\,\\mathrm J$，也等于初动能18减末动能6。"
+      }
+    }
+  ],
+  "review_question_ids": [
+    "PHY-SYN-0002-practice",
+    "PHY-SYN-0002-check",
+    "PHY-MECH-0003-practice",
+    "PHY-MECH-0003-check",
+    "PHY-MECH-0038-practice",
+    "PHY-MECH-0038-check",
+    "PHY-MECH-0039-practice",
+    "PHY-MECH-0039-check",
+    "PHY-SYN-0001-practice",
+    "PHY-SYN-0001-check",
+    "PHY-MECH-0014-check"
+  ]
+}
