@@ -1137,17 +1137,20 @@
       draftVal = String(ctrl.value != null ? ctrl.value : draftVal || '');
       var val = draftVal.trim();
       if (hwPad && hwPad.finishInput) hwPad.finishInput();
-      var useHw = !!(hwPad && hwPad.isHandwritingMode() && hwPad.hasInk());
-      if (!useHw && !val && hwPad && hwPad.hasInk()) useHw = true;
+      var useHw = !!hwPad;
       var hwSub = null;
       if (useHw) {
+        if (!hwPad.hasInk()) {
+          U.aiGradingError(errorBox, { reason: '请先在手写区写下你的作答内容后再提交 AI 批改。' }, runAiGrade);
+          return;
+        }
         hwSub = hwPad.exportSubmission();
         if (!hwSub || !hwSub.imageDataUrl) {
-          U.aiGradingError(errorBox, { reason: '手写图片导出失败，请重试或切换打字提交。' }, runAiGrade);
+          U.aiGradingError(errorBox, { reason: '手写图片导出失败，请重试。' }, runAiGrade);
           return;
         }
       } else if (!val) {
-        U.aiGradingError(errorBox, { reason: hwPad && hwPad.isHandwritingMode() ? '请先在手写区写下你的作答内容后再提交 AI 批改。' : '请先写下你的作答内容后再提交 AI 批改。' }, runAiGrade);
+        U.aiGradingError(errorBox, { reason: '请先写下你的作答内容后再提交 AI 批改。' }, runAiGrade);
         return;
       }
       var myRunId = ++activeRunId;
@@ -1344,7 +1347,6 @@
           handwritingId: r && r.handwritingId ? r.handwritingId : '',
           hideMyAnswer: !!submittedAnswerNode,
           hintNote: (r.correct && usedHintOnResp) ? '提示后答对 · 次日无提示复检' : '',
-          onEditTextRegrade: regradeDrawer ? regradeDrawer.openTextRegrade : null,
           onEditInkRegrade: regradeDrawer ? regradeDrawer.openInkRegrade : null,
           followupParts: aiFollowupParts,
           afterSolutionNode: regradeDrawer ? regradeDrawer.container : null

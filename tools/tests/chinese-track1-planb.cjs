@@ -812,8 +812,7 @@ async function createFullUiRuntime(opts) {
       if (q.type === 'fill' || q.type === 'open') {
         const res = await api.submitWithAI(targetKid, q.id, q.answer, roundNum);
         assert.equal(res.ok, true, `${q.id} (${q.type}) submitWithAI 应成功: ${res && res.reason}`);
-        if (q.type === 'fill') assert.equal(res.localExact, true, `${q.id} 精准填空应命中 local-exact 快车道`);
-        if (q.type === 'open') assert.equal(res.ai, true, `${q.id} 主观简答/翻译应走 AI 批改`);
+        assert.equal(res.ai, true, `${q.id} (${q.type}) 填空与简答均须走 AI 批改（已移除 local-exact）`);
         return res;
       }
       const res = api.submit(targetKid, q.id, q.option_ids && q.option_ids.length ? (q.answer_id || q.answer) : q.answer, roundNum);

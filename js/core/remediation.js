@@ -165,36 +165,7 @@
     });
     return lines.join('\n');
   }
-  function normalizeFillExact(val, caseSensitive) {
-    var s = String(val == null ? '' : val).normalize('NFKC').trim();
-    if (!s) return '';
-    if (!caseSensitive) s = s.toLowerCase();
-    return s.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').replace(/\s*([;,])\s*/g, '$1');
-  }
-  function isExactFillMatch(q, value) {
-    if (!q || q.type !== 'fill') return false;
-    var caseSensitive = !!(q.answer_rules && q.answer_rules.case_sensitive);
-    var vNorm = normalizeFillExact(value, caseSensitive);
-    if (!vNorm) return false;
-    var rawCands = [];
-    if (q.answer != null && String(q.answer).trim()) rawCands.push(q.answer);
-    if (Array.isArray(q.accepted)) {
-      q.accepted.forEach(function (a) { if (a != null && String(a).trim()) rawCands.push(a); });
-    }
-    return rawCands.some(function (cand) { return normalizeFillExact(cand, caseSensitive) === vNorm; });
-  }
-  function buildLocalExactGrading(stdAnswer, analysisData) {
-    var solText = Array.isArray(analysisData) ? analysisData.join('\n') : String(analysisData || '作答与标准/等效答案一致。');
-    return {
-      correct: true,
-      gradingSource: 'local-exact',
-      localExact: true,
-      thought: '作答与标准答案或等效答案精确匹配，本地已直接判对。',
-      solution: solText || '作答与标准答案一致。',
-      standard_answer: stdAnswer,
-      rubric_results: []
-    };
-  }
+  /* 变式补习填空/简答统一交在线 AI 批改，不再启用本地字符串快判。 */
   function commitGradingResult(id, v, gradingData, isAi, commitOpts) {
     commitOpts = commitOpts || {};
     var isRegrade = commitOpts.regrade === true;
@@ -282,11 +253,6 @@
       : String(q.answer != null ? q.answer : (q.answer_id != null ? q.answer_id : ''));
     var rubricData = Array.isArray(q.rubric) && q.rubric.length ? q.rubric : (Array.isArray(q.analysis) ? q.analysis : []);
     var analysisData = q.analysis || q.plain_explanation || q.explain || [];
-
-    if (!hasHw && q.type === 'fill' && isExactFillMatch(q, v)) {
-      var localRes = buildLocalExactGrading(stdAnswer, analysisData);
-      return Promise.resolve(commitGradingResult(id, v, localRes, false, { regrade: isRegrade, handwritingId: opts.handwritingId, expectedStartedAt: expectedStartedAt }));
-    }
 
     var aiReady = isGradingAIReady();
     if (!aiReady) {

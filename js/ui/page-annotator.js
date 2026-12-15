@@ -261,7 +261,7 @@
       rootObj.courses[currentCtx.key] = { title: currentCtx.title || '', updatedAt: new Date().toISOString(), strokes: annotStrokes };
       ok = writeStorageBucket(rootObj, currentCtx.key);
     }
-    annotDirty = false; syncEntryButtons(); return ok;
+    annotDirty = !ok; syncEntryButtons(); return ok;
   }
   function isActivelyDrawing() { return !!((pointerCtrl && pointerCtrl.isActive()) || tempStrokeSession); }
   function scheduleAnnotSave() {

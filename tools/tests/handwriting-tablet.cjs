@@ -478,6 +478,11 @@ async function runTests() {
   env.viewEl.appendChild(pad.el);
   assert.equal(pad.isHandwritingMode(), true, 'default mode must be handwriting-first');
   assert.equal(linkedTa.classList.contains('hw-linked-ctrl-hidden'), true);
+  assert.equal(pad.el.querySelector('.hw-mode-switch'), null, '已移除手写/打字模式切换栏');
+  pad.setMode('type');
+  HandwritingPad.setGlobalMode('type');
+  assert.equal(pad.isHandwritingMode(), true, '纯手写模式不可再切回打字模式');
+  assert.equal(linkedTa.classList.contains('hw-linked-ctrl-hidden'), true, '关联打字文本框必须保持隐藏');
 
   pad._addStrokeForTest({ tool: 'pen', width: 2.5, points: [[10, 10], [40, 40], [80, 20]] });
   assert.equal(pad.hasInk(), true);

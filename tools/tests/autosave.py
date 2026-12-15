@@ -1,6 +1,7 @@
 import importlib.util
 import os
 from pathlib import Path
+from queue import Queue
 import sys
 import tempfile
 import threading
@@ -74,13 +75,13 @@ class Window:
         self.events = type('Events', (), {'loaded': threading.Event()})()
         self.events.loaded.set()
         self.response = response
-        self.callback = None
+        self.callbacks = Queue()
         self.destroyed = False
         self.messages = []
 
     def evaluate_js(self, script, callback=None):
         if callback:
-            self.callback = callback
+            self.callbacks.put(callback)
             if self.response is not None: callback(self.response)
         else: self.messages.append(script)
 
@@ -96,13 +97,14 @@ class CloseTests(unittest.TestCase):
         w = Window(None)
         g = d.CloseSaveGuard(w, timeout=.5)
         self.assertFalse(g.on_closing())
-        deadline = time.monotonic() + 1
-        while w.callback is None and time.monotonic() < deadline: time.sleep(.005)
+        complete = w.callbacks.get(timeout=1)
         self.assertFalse(w.destroyed)
         self.assertFalse(g.on_closing())
-        w.callback({'ok': True})
+        complete({'ok': True, 'pending': False})
         self.wait(g)
         self.assertTrue(w.destroyed)
+        self.assertTrue(w.callbacks.empty(), '连续关窗只能发起一次保存')
+        self.assertFalse(w.messages)
         self.assertTrue(g.on_closing())
 
     def test_failed_close_keeps_window_and_allows_retry(self):
@@ -117,9 +119,43 @@ class CloseTests(unittest.TestCase):
         self.wait(g)
         self.assertTrue(w.destroyed)
 
-    def test_timeout_keeps_window_open(self):
+    def test_pending_write_blocks_close_until_retry(self):
+        w = Window({'ok': True, 'pending': True})
+        g = d.CloseSaveGuard(w)
+        self.assertFalse(g.on_closing())
+        self.wait(g)
+        self.assertFalse(w.destroyed)
+        self.assertFalse(g.ready)
+        w.response = {'ok': True, 'pending': False}
+        self.assertFalse(g.on_closing())
+        self.wait(g)
+        self.assertTrue(w.destroyed)
+
+    def test_late_success_after_timeout_cannot_authorize_retry(self):
         w = Window(None)
         g = d.CloseSaveGuard(w, timeout=.03)
+        self.assertFalse(g.on_closing())
+        old_complete = w.callbacks.get(timeout=1)
+        self.wait(g)
+        self.assertFalse(w.destroyed)
+        g.timeout = .5
+        self.assertFalse(g.on_closing())
+        retry_complete = w.callbacks.get(timeout=1)
+        old_complete({'ok': True, 'pending': False})
+        old_complete({'ok': True, 'pending': False})
+        retry_complete({'ok': False, 'pending': True})
+        self.wait(g)
+        self.assertFalse(g.ready)
+        self.assertFalse(w.destroyed)
+
+    def test_failed_window_destroy_requires_fresh_save(self):
+        w = Window({'ok': True, 'pending': False})
+        g = d.CloseSaveGuard(w)
+        with patch.object(w, 'destroy', side_effect=RuntimeError('模拟系统关窗失败')):
+            self.assertFalse(g.on_closing())
+            self.wait(g)
+        self.assertFalse(g.ready, '系统关窗失败后，下次退出必须重新保存')
+        w.response = {'ok': False, 'pending': True}
         self.assertFalse(g.on_closing())
         self.wait(g)
         self.assertFalse(w.destroyed)

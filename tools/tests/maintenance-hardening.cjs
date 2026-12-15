@@ -160,6 +160,70 @@ function readZIndex(relCss, selector) {
     ]);
   });
 
+  await test('3b. DesktopWindow.closeApp() 保存挂起超时后恢复按钮、忽略迟到回执，并允许重试关闭', async () => {
+    let releaseHungDraft = null;
+    let storeFlushCalls = 0;
+    let closeCalls = 0;
+    const toasts = [];
+    const closeBtnEl = { disabled: false, hidden: true, addEventListener: () => {} };
+    const ctx = {
+      console, Promise, Object, String, Boolean, Error, Math, isFinite,
+      setTimeout, clearTimeout,
+      document: {
+        getElementById: (id) => (id === 'closeAppBtn' ? closeBtnEl : null),
+        addEventListener: () => {}
+      },
+      addEventListener: () => {},
+      UI: { toast: (msg) => { toasts.push(msg); } },
+      PageLifecycle: {
+        flushAllDraftsAsync: () => new Promise((resolve) => {
+          if (!releaseHungDraft) {
+            releaseHungDraft = resolve;
+          } else {
+            resolve({ ok: true });
+          }
+        })
+      },
+      Store: {
+        flush: () => {
+          storeFlushCalls += 1;
+          return Promise.resolve({ ok: true, pending: false });
+        }
+      },
+      pywebview: {
+        api: {
+          toggle_fullscreen: () => Promise.resolve({ ok: true, fullscreen: true }),
+          close_app: () => {
+            closeCalls += 1;
+            return Promise.resolve({ ok: true });
+          }
+        }
+      }
+    };
+    ctx.window = ctx;
+    vm.createContext(ctx);
+    vm.runInContext(fs.readFileSync(path.join(root, 'js/ui/desktop-window.js'), 'utf8'), ctx, { filename: 'js/ui/desktop-window.js' });
+
+    const timedOut = await ctx.DesktopWindow.closeApp({ timeoutMs: 25 });
+    assert.equal(timedOut.ok, false, '挂起超过超时阈值必须返回失败');
+    assert.equal(closeBtnEl.disabled, false, '超时后必须恢复关闭按钮可用');
+    assert.equal(storeFlushCalls, 0, '草稿阶段超时不应继续触发 Store.flush');
+    assert.equal(closeCalls, 0, '超时后绝不能调用 close_app');
+    assert.ok(toasts.some(t => t.includes('超时')), '超时应给出明确提示');
+
+    // 释放挂起的旧请求：迟到完成不得触发 Store.flush 或意外关窗
+    releaseHungDraft({ ok: true });
+    await new Promise(r => setTimeout(r, 20));
+    assert.equal(storeFlushCalls, 0, '迟到回执不得继续推进旧的 Store.flush');
+    assert.equal(closeCalls, 0, '迟到回执不得意外关闭窗口');
+
+    // 重新点击关闭：应正常保存并关窗
+    const retryRes = await ctx.DesktopWindow.closeApp({ timeoutMs: 200 });
+    assert.equal(retryRes.ok, true, '超时恢复后再次点击关闭应成功');
+    assert.equal(storeFlushCalls, 1);
+    assert.equal(closeCalls, 1);
+  });
+
   await test('4. pages-physics.js 切课主动释放阅读监听器，且 hidden #modalBack 不拦截推导翻段', () => {
     const phySrc = fs.readFileSync(path.join(root, 'js/ui/pages-physics.js'), 'utf8');
     assert.ok(phySrc.includes('var activeOutlineCleanup = null;'), '应维护 activeOutlineCleanup');

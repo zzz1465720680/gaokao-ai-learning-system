@@ -18,6 +18,9 @@
   // 新容器走 defaultState 补齐 + migrate 自愈 + 导入白名单/原子保护，迁移回归
   // 见 tools/tests/topic-test.cjs（旧 4 版存档无损补齐、导入冲突 keep-local）。
   var SCHEMA = 4;
+  // 历史一次性重置（2026-11-06 用户授权）仅锁定在 4 版以前的旧存档，
+  // 绝不与未来升级后的 SCHEMA 耦合，防止日后升至 5+ 时误清空既有 4 版学习进度。
+  var LEGACY_RESET_BELOW_SCHEMA = 4;
 
   /* ---------------- 默认状态 ---------------- */
   function defaultState() {
@@ -407,7 +410,7 @@
     // 真实客户端启动加载旧 schema (< 4) 数据（或显式标记 _resetOnSchema4Upgrade）时，
     // 按用户授权清空旧学习进度（含 269 天计划、旧作答、复习队列等）以重新开始上课，
     // 仅保留个人基础设置与自定义试卷目录。显式备份导入（previewImport）与隔离测试命名空间保持兼容。
-    var shouldResetLegacy = (sourceSchema !== undefined && sourceSchema < SCHEMA && s._preserveLegacyForTest !== true) &&
+    var shouldResetLegacy = (sourceSchema !== undefined && sourceSchema < LEGACY_RESET_BELOW_SCHEMA && s._preserveLegacyForTest !== true) &&
       (s._resetOnSchema4Upgrade === true || (isStartupLoad && !!global.document && !global.GK_STORAGE_NAMESPACE));
     if (shouldResetLegacy) {
       return resetLegacyState(s);
@@ -584,7 +587,7 @@
     if (!raw) { state = defaultState(); persist(true); notifyStateReplaced('load'); return state; }
     try {
       var parsed = JSON.parse(raw);
-      var wasLegacyReset = parsed && typeof parsed === 'object' && parsed.schema !== undefined && parsed.schema < SCHEMA &&
+      var wasLegacyReset = parsed && typeof parsed === 'object' && parsed.schema !== undefined && parsed.schema < LEGACY_RESET_BELOW_SCHEMA &&
         (parsed._resetOnSchema4Upgrade === true || (!!global.document && !global.GK_STORAGE_NAMESPACE));
       state = migrate(parsed, { fromLoad: true });
       if (wasLegacyReset) persist(true);

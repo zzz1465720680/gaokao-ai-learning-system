@@ -2670,4 +2670,38 @@ test('33. 页边留白与旧阶段批注擦除闭环（左右留白、专注模�
   assert.equal(sandbox.PageAnnotator.getStrokeCount(), 0, '从旧 baseKey 继承的笔迹全部擦空后，重新打开不得复活');
 });
 
+test('34. 收起草稿纸自动还原答题态（不误关主动批注）与写入失败保留未存态', () => {
+  const env = createDomEnv();
+  const { sandbox } = env;
+  sandbox.TabletMode = { syncAnnotBadge: () => {} };
+  assert.equal(sandbox.InkSession.getNavMode(), 'scroll');
+
+  // 场景 A（A04）：普通答题态 -> 打开草稿纸 -> 白板内选钢笔 -> 收起草稿纸 -> 必须自动回到 scroll 答题态
+  sandbox.Scratchpad.open();
+  sandbox.Scratchpad.setTool('pen', false);
+  assert.equal(sandbox.InkSession.getNavMode(), 'annot-pen');
+  sandbox.Scratchpad.close();
+  assert.equal(sandbox.InkSession.getNavMode(), 'scroll', '白板内选笔后收起草稿纸必须还原为 scroll，不得遗留透明批注层拦住答题');
+
+  // 场景 B：原本主动处于页面批注态 -> 打开草稿纸 -> 换橡皮 -> 收起草稿纸 -> 保留批注态（不破坏平板连续批注）
+  sandbox.InkSession.setNavMode('annot-pen', { source: 'tablet-mode' });
+  sandbox.Scratchpad.open();
+  sandbox.Scratchpad.setTool('eraser', false);
+  sandbox.Scratchpad.close();
+  assert.equal(sandbox.InkSession.getNavMode(), 'annot-eraser', '打开草稿纸前已主动批注时，收起后应保留当前批注态');
+
+  // 场景 C（B01）：本机存储配额满导致 setItem 抛错时，flushSave 返回 false 且不误清未存标记
+  const origSetItem = sandbox.localStorage.setItem;
+  sandbox.Scratchpad.open();
+  sandbox.Scratchpad.setTool('pen', false);
+  const cv = env.document.getElementById('scratchpadCanvas');
+  cv.dispatchEvent({ type: 'pointerdown', button: 0, buttons: 1, pointerId: 501, pointerType: 'pen', isPrimary: true, clientX: 80, clientY: 80 });
+  cv.dispatchEvent({ type: 'pointermove', buttons: 1, pointerId: 501, pointerType: 'pen', isPrimary: true, clientX: 120, clientY: 120 });
+  cv.dispatchEvent({ type: 'pointerup', pointerId: 501, pointerType: 'pen', isPrimary: true, clientX: 120, clientY: 120 });
+  sandbox.localStorage.setItem = () => { throw new Error('QuotaExceededError'); };
+  assert.equal(sandbox.Scratchpad.flushSave(), false, 'localStorage 写满失败时 flushSave 必须返回 false');
+  sandbox.localStorage.setItem = origSetItem;
+  assert.equal(sandbox.Scratchpad.flushSave(), true, '恢复可写后再次 flushSave 必须仍能把未存草稿落盘成功');
+});
+
 console.log('\nAll ' + passed + ' scratchpad tests passed.');

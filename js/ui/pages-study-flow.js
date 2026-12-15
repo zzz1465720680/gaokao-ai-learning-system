@@ -368,13 +368,16 @@
             var domDraft = remField && remField.value != null ? String(remField.value) : '';
             var curDraft = String(domDraft || (Remediation.state()[r.id] && Remediation.state()[r.id].active && Remediation.state()[r.id].active.draft) || draftVal || '').trim();
             if (remHwPad && remHwPad.finishInput) remHwPad.finishInput();
-            var useHw = !!(remHwPad && remHwPad.isHandwritingMode() && remHwPad.hasInk());
-            if (!useHw && !curDraft && remHwPad && remHwPad.hasInk()) useHw = true;
+            var useHw = !!remHwPad;
             var hwSub = null;
             if (useHw) {
+              if (!remHwPad.hasInk()) {
+                U.aiGradingError(remErrBox, { reason: '请先在手写区写下你的作答内容后再提交 AI 批改。' }, runRemAi);
+                return;
+              }
               hwSub = remHwPad.exportSubmission();
               if (!hwSub || !hwSub.imageDataUrl) {
-                U.aiGradingError(remErrBox, { reason: '手写图片导出失败，请重试或切换打字提交。' }, runRemAi);
+                U.aiGradingError(remErrBox, { reason: '手写图片导出失败，请重试。' }, runRemAi);
                 return;
               }
             } else if (!curDraft) {
@@ -536,7 +539,6 @@
           remAction = U.aiGradingCard(q, remGradingObj, a.value, a.correct, [momentum ? momentumRemedyReference(r, q, 'active', true) : reference(q)], {
             handwritingId: a.handwritingId || '',
             hideMyAnswer: !!remSubmittedView,
-            onEditTextRegrade: remRegradeDrawer ? remRegradeDrawer.openTextRegrade : null,
             onEditInkRegrade: remRegradeDrawer ? remRegradeDrawer.openInkRegrade : null,
             followupParts: remFollowupParts,
             afterSolutionNode: remRegradeDrawer ? remRegradeDrawer.container : null

@@ -13,29 +13,61 @@ _common.py 的构造器签名固定，位置参数多一个或少一个都会导
 """
 import ast
 import glob
+import inspect
 import io
 import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KB = os.path.join(HERE, 'kbdata')
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
 
-EXPECT = {'simp': 24, 's': 24, 'w': 23, 'v': 23, 'gram': 23, 'writing': 23, 'vocabulary': 23}
-ALLOWED = ('prereq', 'nameEn', 'genre', 'tiers', 'word', 'pos', 'phonetic', 'meaningCn',
-           'meaningEn', 'examMeaning', 'unfamiliarMeaning', 'collocations', 'phrases',
-           'derivatives', 'synonyms', 'antonyms', 'forms', 'contexts', 'confusables',
-           'difficulty', 'frequency', 'theme', 'relatedGrammar', 'relatedReadingSkill')
+from kbdata import _common as _kb_common
+
+SIGNATURES = {
+    'simp': inspect.signature(_kb_common.simp),
+    's': inspect.signature(_kb_common.simp),
+    'gram': inspect.signature(_kb_common.gram),
+    'w': inspect.signature(_kb_common.writing),
+    'writing': inspect.signature(_kb_common.writing),
+    'v': inspect.signature(_kb_common.vocabulary),
+    'vocabulary': inspect.signature(_kb_common.vocabulary),
+}
 
 
 def entry_id(call):
-    """取出该调用的 Knowledge ID：第一个字符串常量，或第二个（s 的形态）"""
+    """取出该调用的 Knowledge ID：先查位置参数，再查关键字参数 id"""
     for a in call.args:
         if isinstance(a, ast.Constant) and isinstance(a.value, str):
             v = a.value
             if '-' in v and v.split('-')[0].isupper() and len(v.split('-')[1]) == 4:
                 return v
-    # s('D', 'CLOZE-0001', ...) 已在上面覆盖；若有 nameEn 关键字也可忽略
+    for kw in call.keywords:
+        if kw.arg == 'id' and isinstance(kw.value, ast.Constant) and isinstance(kw.value.value, str):
+            return kw.value.value
     return '<unknown>'
+
+
+def check_call_binding(fname, node):
+    """按 _common.py 真实函数签名绑定位置参数与具名参数，拦截缺参、重名与未知关键字。"""
+    sig = SIGNATURES[fname]
+    pos_args = [object()] * len(node.args)
+    kw_args = {}
+    dup_kws = []
+    for kw in node.keywords:
+        if kw.arg is None:
+            continue
+        if kw.arg in kw_args:
+            dup_kws.append(kw.arg)
+        kw_args[kw.arg] = object()
+    if dup_kws:
+        return '重复关键字参数: ' + ', '.join(dup_kws)
+    try:
+        sig.bind(*pos_args, **kw_args)
+    except TypeError as exc:
+        return str(exc)
+    return None
 
 
 def main():
@@ -51,24 +83,19 @@ def main():
                 continue
             fn = node.func
             fname = fn.id if isinstance(fn, ast.Name) else (fn.attr if isinstance(fn, ast.Attribute) else None)
-            if fname not in EXPECT:
+            if fname not in SIGNATURES:
                 continue
             total += 1
-            exp = EXPECT[fname]
-            got = len(node.args)
-            kws = [k.arg for k in node.keywords if k.arg]
-            unknown = [k for k in kws if k not in ALLOWED]
-            if got != exp or unknown:
-                bad.append((name, node.lineno, entry_id(node), fname, got, exp, unknown))
+            err = check_call_binding(fname, node)
+            if err:
+                bad.append((name, node.lineno, entry_id(node), fname, err))
     print('检查卡片 %d 条' % total)
     if not bad:
-        print('全部位置参数个数正确。')
+        print('全部卡片参数绑定正确。')
         return 0
     print('发现问题 %d 条：' % len(bad))
-    for name, ln, kid, fname, got, exp, unknown in bad:
-        print('  %-20s L%-5s %-12s %s() 位置参数 %d（应 %d）%s' %
-              (name, ln, kid, fname, got, exp,
-               '  未知关键字: ' + ','.join(unknown) if unknown else ''))
+    for name, ln, kid, fname, err in bad:
+        print('  %-20s L%-5s %-12s %s() %s' % (name, ln, kid, fname, err))
     return 1
 
 

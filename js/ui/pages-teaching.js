@@ -470,7 +470,6 @@
               handwritingId:r.handwritingId || '',
               hideMyAnswer:!!submittedAnswerNode,
               hintNote:r.correct && r.hint_used ? '提示后答对 · 次日无提示复检' : '',
-              onEditTextRegrade:regradeDrawer?regradeDrawer.openTextRegrade:null,
               onEditInkRegrade:regradeDrawer?regradeDrawer.openInkRegrade:null,
               followupParts:followupParts,
               footerActions:fullTransBtn ? [fullTransBtn] : [],
@@ -596,12 +595,12 @@
           if(aiBusy)return;
           value = String(input.value != null ? input.value : value || '');
           if(hwPad && hwPad.finishInput)hwPad.finishInput();
-          var useHw=!!(hwPad && hwPad.isHandwritingMode() && hwPad.hasInk());
-          if(!useHw && !value.trim() && hwPad && hwPad.hasInk())useHw=true;
+          var useHw=!!hwPad;
           var hwSub=null;
           if(useHw){
+            if(!hwPad.hasInk()){renderError({reason:'请先在手写区写下你的作答内容后再提交 AI 批改。'});return;}
             hwSub=hwPad.exportSubmission();
-            if(!hwSub || !hwSub.imageDataUrl){renderError({reason:'手写图片导出失败，请重试或切换打字提交。'});return;}
+            if(!hwSub || !hwSub.imageDataUrl){renderError({reason:'手写图片导出失败，请重试。'});return;}
           }else if(!value.trim()){renderError({reason:'请写下你的作答内容后再提交 AI 批改。'});return;}
           var myRunId=++activeRunId;
           var AbortCtor=typeof AbortController==='function'?AbortController:global.AbortController;

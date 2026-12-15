@@ -735,16 +735,33 @@
     var heroSubj = (lastTarget && Subjects.registry[lastTarget.subject] && lastTarget.subject) ||
       (last && Subjects.registry[last.subject] && last.subject) ||
       Subjects.active() || 'english';
+    var curPlan = (global.StudyFlow && typeof StudyFlow.plan === 'function') ? StudyFlow.plan() : null;
+    var shortBudgetEmpty = !activeResume && !completedLast && !allDone &&
+      !!(curPlan && Array.isArray(curPlan.items) && curPlan.items.length === 0 && Number(curPlan.minutes) > 0);
     var heroTitle = activeResume
       ? (last.title || (lastTarget && lastTarget.title) || '上次学习内容')
       : completedLast
         ? (allDone ? '今日已全部完成，可以回看刚学完的内容' : '上次学习已完成，可以回看课程内容')
-        : (allDone ? '今日已全部完成' : '今天暂无待做安排');
+        : allDone
+          ? '今日已全部完成'
+          : shortBudgetEmpty
+            ? ('当前 ' + curPlan.minutes + ' 分钟放不下一整项任务')
+            : '今天暂无待做安排';
     var heroReason = activeResume
       ? '你在课程库还有未学完的内容，可以直接接着上次的位置往下推进。'
       : completedLast
         ? '点击“回看上次课程”回到刚才学完的页面，或到课程库按专题自主加学。'
-        : '在右侧选择学科与今日学习时长，点击“按这个时间安排”生成任务。';
+        : shortBudgetEmpty
+          ? '这段时间不够完整推进一整课。可以调长今日可用时间，或直接打开课程库挑一节先看核心讲解。'
+          : '在右侧选择学科与今日学习时长，点击“按这个时间安排”生成任务。';
+    var heroStatusPill = activeResume
+      ? '进行中'
+      : (completedLast || allDone ? '已完成' : (shortBudgetEmpty ? '时长偏短' : '待安排'));
+    var heroSuggestText = activeResume
+      ? '先完成这节未闭环课程，再回看错题或进入专题复习。'
+      : shortBudgetEmpty
+        ? '把今日时长调到 20 分钟以上即可排入任务，或先去课程库按专题自主推进。'
+        : '保持节奏，明天系统会自动安排到期复习与新课推进。';
 
     return h('section.today-focus.nav-hero-card', { 'data-subject': heroSubj }, [
       h('div.nav-hero-top', [
@@ -752,14 +769,14 @@
       ]),
       h('div.nav-hero-meta', [
         subjPill(heroSubj),
-        h('span.nav-pill', { text: activeResume ? '进行中' : (completedLast || allDone ? '已完成' : '待安排') })
+        h('span.nav-pill', { text: heroStatusPill })
       ]),
       h('h2', { text: heroTitle }),
       h('p.nav-hero-reason', { text: heroReason }),
       h('div.nav-hero-bottom', [
         h('div.nav-goal-box', [
           h('span.nav-goal-label', { text: '建议' }),
-          h('p.nav-goal-text', { text: activeResume ? '先完成这节未闭环课程，再回看错题或进入专题复习。' : '保持节奏，明天系统会自动安排到期复习与新课推进。' })
+          h('p.nav-goal-text', { text: heroSuggestText })
         ]),
         h('div.nav-hero-actions', [fallbackPrimary])
       ])

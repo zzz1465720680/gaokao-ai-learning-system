@@ -187,6 +187,11 @@ async function runAllTests() {
     const c = createTestRuntime('2026-11-07T04:00:00Z');
     const p = c.SubjectLearning.get('physics');
     const kid = 'PHY-BASE-0001';
+    c.AI.isAIReady = () => true;
+    c.AI.gradeQuestion = (params) => Promise.resolve({
+      ok: true,
+      data: { correct: true, thought: '正确', solution: params.standardAnswer || '正解', standard_answer: params.standardAnswer || '' }
+    });
 
     // 完成 PHY-BASE-0001 首学（含 1 道错题）并结课
     await p.gradeWithAI(kid, 'PHY-BASE-0001-P01', 'B', 1);
@@ -278,6 +283,11 @@ async function runAllTests() {
     const p = c.SubjectLearning.get('physics');
     const kid = 'PHY-BASE-0001';
     const originalQid = 'PHY-BASE-0001-P01';
+    c.AI.isAIReady = () => true;
+    c.AI.gradeQuestion = (params) => Promise.resolve({
+      ok: true,
+      data: { correct: true, thought: '正确', solution: params.standardAnswer || '正解', standard_answer: params.standardAnswer || '' }
+    });
 
     // 1) v3.1 课程首学含错题结课 → 次日开启第 2 轮，自动从 retest[] 换题重测并收敛 Store.reviews
     await p.gradeWithAI(kid, originalQid, 'B', 1);
@@ -343,6 +353,11 @@ async function runAllTests() {
     const c = createTestRuntime('2026-11-07T04:00:00Z');
     const chemApi = c.SubjectLearning.get('chemistry');
     const mathApi = c.SubjectLearning.get('math');
+    c.AI.isAIReady = () => true;
+    c.AI.gradeQuestion = (params) => Promise.resolve({
+      ok: true,
+      data: { correct: params.studentAnswer !== 'wrong', thought: '批改完成', solution: params.standardAnswer || '正解', standard_answer: params.standardAnswer || '' }
+    });
 
     // 化学课完成首学（含错题）
     const chemReqs = Array.from(chemApi.requiredQuestionIds('CHEM-BASE-0001'));
@@ -861,13 +876,13 @@ async function runAllTests() {
       vm.runInContext(fs.readFileSync(path.join(root, rel), 'utf8'), c, { filename: rel });
     }
 
-    // 11B. 离线精确答案走 local-exact 快车道
+    // 11B. 离线状态下填空题不再走 local-exact 快车道，而是提示需连接 AI 且保留草稿
     c.AI.isAIReady = () => false;
     c.AI.isConfigured = () => false;
     let gradeCallCount = 0;
     c.AI.gradeQuestion = () => {
       gradeCallCount++;
-      return Promise.reject(new Error('精确匹配不应调用 AI.gradeQuestion'));
+      return Promise.reject(new Error('离线拦截阶段不应发起真实 AI 请求'));
     };
     c.LearningUI.openPhysics('PHY-BASE-0001');
     const exactPage = c.Pages.physicsStudy.render();
@@ -883,15 +898,9 @@ async function runAllTests() {
     p05Sec.querySelectorAll('button').find((b) => b.textContent === '提交 AI 批改').click();
     await new Promise((r) => setTimeout(r, 15));
 
-    assert.equal(gradeCallCount, 0, '精确命中填空题不得请求 AI');
+    assert.equal(gradeCallCount, 0, '离线拦截时不得调用 AI.gradeQuestion');
     const p05Saved = c.SubjectLearning.get('physics').context('PHY-BASE-0001').responses['PHY-BASE-0001-P05'];
-    assert.ok(p05Saved && p05Saved.correct === true && p05Saved.gradingSource === 'local-exact' && p05Saved.localGrading && !p05Saved.aiGrading, '必须写入 localGrading 与 local-exact 来源');
-    const exactAfter = c.Pages.physicsStudy.render();
-    const p05After = exactAfter.querySelectorAll('section').find((s) => s.getAttribute('data-question-id') === 'PHY-BASE-0001-P05');
-    const exactCardText = p05After.querySelector('.ai-grading-card').textContent;
-    assert.ok(exactCardText.includes('✓ 回答正确'), 'UI 卡片应统一展示回答正确');
-    assert.ok(!exactCardText.includes('本地直判') && !exactCardText.includes('诊断思路：'), 'UI 卡片不得暴露内部判分来源或诊断思路');
-    assert.ok(!p05After.querySelector('.ai-grading-score'), '填空题本地直判卡片不得展示分数徽章');
+    assert.equal(p05Saved, undefined, '已禁用 local-exact：离线状态不得写入本地直判结果');
 
     // 11C. 三大页面「取消」按钮与 AbortController 状态恢复
     c.AI.isConfigured = () => true;

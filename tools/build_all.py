@@ -53,21 +53,36 @@ STEPS = [
 
 def main():
     only = sys.argv[1:] or None
+    known_names = {name for name, _, _ in STEPS}
+    if only:
+        unknown = [arg for arg in only if arg not in known_names]
+        if unknown:
+            print('错误：未知构建目标：%s' % ', '.join(unknown))
+            print('可用目标：%s' % ', '.join(name for name, _, _ in STEPS))
+            return 1
     print('=' * 70)
     print('高考英语 AI 学习系统 · 数据层一键重建')
     print('=' * 70)
     failed = []
+    executed = 0
+    skipped_optional = []
     child_env = dict(os.environ, PYTHONUTF8='1')
     for name, desc, required in STEPS:
         if only and name not in only:
             continue
         path = os.path.join(HERE, name)
         if not os.path.exists(path):
-            print('\n[跳过] %-22s %s（文件不存在）' % (name, desc))
+            if required:
+                failed.append(name)
+                print('\n!! 必需构建脚本缺失：%-22s %s' % (name, desc))
+                break
+            skipped_optional.append(name)
+            print('\n[跳过] %-22s %s（可选脚本不存在）' % (name, desc))
             continue
         print('\n' + '-' * 70)
         print('[执行] %-22s %s' % (name, desc))
         print('-' * 70)
+        executed += 1
         r = subprocess.run([PY, '-X', 'utf8', path], cwd=os.path.dirname(HERE), env=child_env)
         if r.returncode != 0:
             failed.append(name)
@@ -79,7 +94,12 @@ def main():
     if failed:
         print('完成，但有失败步骤：%s' % ', '.join(failed))
         return 1
-    print('全部步骤执行成功。')
+    if executed == 0:
+        print('错误：未执行任何构建步骤。')
+        return 1
+    if skipped_optional:
+        print('注意：已跳过 %d 个可选缺失步骤：%s' % (len(skipped_optional), ', '.join(skipped_optional)))
+    print('全部 %d 个步骤执行成功。' % executed)
     return 0
 
 

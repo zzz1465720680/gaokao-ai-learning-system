@@ -1574,7 +1574,7 @@
             h('span.set-tile-icon', { text: '↓', 'aria-hidden': 'true' }),
             h('span.set-tile-body', [
               h('strong.set-tile-title', { text: '导出备份' }),
-              h('span.set-tile-desc', { text: '换电脑、重装或大改前，先导出一份 JSON' })
+              h('span.set-tile-desc', { text: '备份学习进度、作答与复习记录（不含本机暂存的草稿纸与原题批注）' })
             ])
           ]),
           h('button.set-backup-tile', {

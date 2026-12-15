@@ -1238,14 +1238,7 @@
       ]);
       rows[item.id] = row; return row;
     }
-    var hwBtn = h('button.btn.sm' + (prefs.inputMode === 'handwrite' ? '.primary' : ''), {
-      type: 'button', text: '手写优先（推荐）',
-      onclick: function () { if (global.HandwritingPad) HandwritingPad.setGlobalMode('handwrite'); else savePrefs({ inputMode: 'handwrite' }); hwBtn.classList.add('primary'); typeBtn.classList.remove('primary'); if (global.UI && UI.toast) UI.toast('已设为「手写优先」：填空/大题默认展开手写答题纸'); }
-    });
-    var typeBtn = h('button.btn.sm' + (prefs.inputMode === 'type' ? '.primary' : ''), {
-      type: 'button', text: '键盘打字优先',
-      onclick: function () { if (global.HandwritingPad) HandwritingPad.setGlobalMode('type'); else savePrefs({ inputMode: 'type' }); typeBtn.classList.add('primary'); hwBtn.classList.remove('primary'); if (global.UI && UI.toast) UI.toast('已设为「键盘打字优先」：需要时可随时切回手写'); }
-    });
+    var hwModeBadge = h('span.tablet-engine-pill.is-ok', { text: '纯手写（填空与大题直接交 AI 看图批改）' });
     var scrollCb = h('input', {
       type: 'checkbox', checked: prefs.penScroll !== false ? 'checked' : null,
       onchange: function () { savePrefs({ penScroll: !!scrollCb.checked }); syncPenScrollReadyClass(); if (global.UI && UI.toast) UI.toast(scrollCb.checked ? '已开启：用笔在讲义上拖动可直接丝滑滑屏' : '已关闭笔直接滑屏'); }
@@ -1261,7 +1254,7 @@
     return h('section#set-sec-tablet.set-card.set-anchor', [
       h('div.set-card-head', [h('div.set-card-head-left', [h('h2.set-card-title', { text: '数位板与快捷键（绘王 H950P）' }), h('span.set-card-sub', { text: '默认滑动 · 按键写擦 · 8+2 键位对照与实时自检' })]), engEl]),
       h('div.tablet-pref-grid', [
-        h('div.tablet-pref-item', [h('div.tablet-pref-label', { text: '填空与大题默认作答方式' }), h('div.btn-row', [hwBtn, typeBtn])]),
+        h('div.tablet-pref-item', [h('div.tablet-pref-label', { text: '填空与大题作答方式' }), hwModeBadge]),
         h('label.tablet-pref-check', [scrollCb, h('span', { text: '在讲义/题干区域用笔直接上下拖动即可丝滑滑屏（轻按笔下键切批注画笔，按住 K5/F9 查词划词）' })])
       ]),
       h('div.tablet-driver-tips', [h('strong', { text: '绘王驱动（HuionTablet）' }), h('span', { text: '若 K1～K8 都没有信号，先打开驱动，确认已连接并勾选「启用硬快捷键」和「开启 Windows Ink」。上键只录 F7，下键只录 F8。照下表配置后点「开始检测按键」。' })]),

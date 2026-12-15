@@ -72,7 +72,7 @@
       meta: { updatedAt: '' },
       settings: {
         studentName: '',
-        examDate: '2027-06-08',
+        examDate: '2027-06-07',
         dailyMinutes: 360,
         dailyVocabulary: false,
         dailyListening: false
@@ -613,7 +613,8 @@
       weak += st.weak;
       due += st.due;
     });
-    var examDate = (state().settings && state().settings.examDate) || '2027-06-08';
+    var rawExamDate = (state().settings && state().settings.examDate) || '2027-06-07';
+    var examDate = rawExamDate === '2027-06-08' ? '2027-06-07' : rawExamDate;
     var daysLeft = Math.max(0, Math.round((Date.parse(examDate + 'T00:00:00Z') - Date.parse(todayKey() + 'T00:00:00Z')) / 86400000));
     return {
       total: total,

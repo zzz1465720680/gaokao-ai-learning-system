@@ -1295,42 +1295,7 @@
     return lines.join('\n');
   }
 
-  function normalizeFillExact(val, caseSensitive) {
-    var s = String(val == null ? '' : val).normalize('NFKC').trim();
-    if (!s) return '';
-    if (!caseSensitive) s = s.toLowerCase();
-    return s.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').replace(/\s*([;,])\s*/g, '$1');
-  }
-
-  function isExactFillMatch(q, value) {
-    if (!q || q.type !== 'fill') return false;
-    var caseSensitive = !!(q.answer_rules && q.answer_rules.case_sensitive);
-    var vNorm = normalizeFillExact(value, caseSensitive);
-    if (!vNorm) return false;
-    var rawCands = [];
-    if (q.answer != null && String(q.answer).trim()) rawCands.push(q.answer);
-    if (Array.isArray(q.accepted)) {
-      q.accepted.forEach(function (a) {
-        if (a != null && String(a).trim()) rawCands.push(a);
-      });
-    }
-    return rawCands.some(function (cand) {
-      return normalizeFillExact(cand, caseSensitive) === vNorm;
-    });
-  }
-
-  function buildLocalExactGrading(stdAnswer, analysisData) {
-    var solText = Array.isArray(analysisData) ? analysisData.join('\n') : String(analysisData || '作答与标准/等效答案一致。');
-    return {
-      correct: true,
-      gradingSource: 'local-exact',
-      localExact: true,
-      thought: '作答与标准答案或等效答案精确匹配，本地已直接判对。',
-      solution: solText || '作答与标准答案一致。',
-      standard_answer: stdAnswer,
-      rubric_results: []
-    };
-  }
+  /* 填空/简答统一交在线 AI 批改，不再启用本地字符串精确快判（避免 mA/MA、10²⁰/1020 等异义误判对）。 */
 
   function createLearner(sid) {
     var data = datasets[sid], lessonMap = {};
@@ -1856,27 +1821,11 @@
       var rubricData = gradeQ.rubric && gradeQ.rubric.length ? gradeQ.rubric : (Array.isArray(gradeQ.analysis) ? gradeQ.analysis : []);
       var analysisData = gradeQ.analysis || gradeQ.explain || [];
 
-      // 填空题本地精确命中快车道：仅纯文本且明确精确命中时本地判对；手写图或未命中交在线 AI 评判
+      // 填空题与简答/计算题统一交在线 AI 批改（不再启用本地字符串快判，避免单位/大小写/上下标歧义误判）
       var passedHelp = Math.max(
         normalizeHelpLevel(opts.helpLevel != null ? opts.helpLevel : (opts.help_level != null ? opts.help_level : (opts.hint_used ? 1 : 0))),
         normalizeHelpLevel((context(id).questionHelp || {})[qid])
       );
-      if (!hasHw && gradeQ.type === 'fill' && isExactFillMatch(gradeQ, v)) {
-        var localRes = buildLocalExactGrading(stdAnswer, analysisData);
-        var exactSub = submit(id, qid, v, round, { localResult: localRes, gradingSource: 'local-exact', regrade: isRegrade, handwritingId: opts.handwritingId, helpLevel: passedHelp });
-        if (!exactSub || !exactSub.ok) {
-          return Promise.resolve(exactSub || { ok: false, retryable: true, reason: 'save_failed', draft: v, message: '作答记录保存失败，请重试。' });
-        }
-        return Promise.resolve({
-          ok: true,
-          graded: true,
-          ai: false,
-          localExact: true,
-          gradingSource: 'local-exact',
-          data: localRes,
-          response: exactSub.response
-        });
-      }
 
       var aiReady = isGradingAIReady();
       if (!aiReady) {

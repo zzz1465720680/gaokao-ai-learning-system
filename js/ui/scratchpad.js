@@ -295,7 +295,7 @@
     undoStacks = pages.map(function () { return []; });
     redoStacks = pages.map(function () { return []; });
     dirty = false;
-    statusNote = courseHasContent(pages) ? '已载入本课暂存草稿' : '按本课自动暂存';
+    statusNote = courseHasContent(pages) ? '已载入本课暂存草稿（仅本机）' : '仅本机暂存（不随主备份导出）';
     var v = pageView(); rasterView = { x: v.x, y: v.y, zoom: v.zoom };
   }
   function commitSave() {
@@ -303,15 +303,21 @@
     if (!currentCtx || !currentCtx.key) return true;
     var rootObj = readStorageBucket(STORAGE_KEY);
     if (!courseHasContent(pages)) {
+      var clearedOk = true;
       if (rootObj.courses && Object.prototype.hasOwnProperty.call(rootObj.courses, currentCtx.key)) {
-        delete rootObj.courses[currentCtx.key]; writeStorageBucket(STORAGE_KEY, rootObj, currentCtx.key);
+        delete rootObj.courses[currentCtx.key];
+        clearedOk = writeStorageBucket(STORAGE_KEY, rootObj, currentCtx.key);
       }
-      dirty = false; statusNote = '空白草稿纸 · 按本课自动暂存'; updateChromeState();
-      return true;
+      dirty = !clearedOk;
+      statusNote = clearedOk ? '空白草稿纸 · 仅本机暂存' : '本机存储写入失败，待重试保存';
+      updateChromeState();
+      return clearedOk;
     }
     rootObj.courses[currentCtx.key] = { title: currentCtx.title, updatedAt: new Date().toISOString(), pageIndex: pageIndex, pages: pages };
     var ok = writeStorageBucket(STORAGE_KEY, rootObj, currentCtx.key);
-    dirty = false; statusNote = ok ? '已自动暂存到本课' : '本机存储空间不足，暂仅当前会话保留'; updateChromeState();
+    dirty = !ok;
+    statusNote = ok ? '仅本机暂存（不随主备份导出）' : '本机存储空间不足，暂仅当前会话保留（未落盘）';
+    updateChromeState();
     return ok;
   }
   function scheduleSave() {
@@ -329,8 +335,11 @@
   }
   function flushSave() {
     finishBoardInput();
-    if (saveTimer || dirty) commitSave();
-    callPA(['flushPendingSave', 'flushSave'], [], true);
+    var wbOk = true;
+    if (saveTimer || dirty) wbOk = commitSave();
+    var paRes = callPA(['flushPendingSave', 'flushSave'], [], true);
+    var paOk = paRes !== false && !(paRes && paRes.ok === false);
+    return !!(wbOk && paOk);
   }
   function syncContext(forceReload, pageArg) {
     var next = resolveContext(pageArg);
@@ -1544,8 +1553,15 @@
     else finishBoardInput();
     if (callPA(['isQuickAnnotActive'], [], false)) callPA(['endQuickAnnotStroke'], [], false);
   }
+  var navModeBeforeOpen = 'scroll';
+  var navChangedOnlyByScratchpad = false;
+
   function open() {
-    if (!openState) finishBeforeDrawerChange();
+    if (!openState) {
+      finishBeforeDrawerChange();
+      navModeBeforeOpen = (global.InkSession && InkSession.getNavMode) ? InkSession.getNavMode() : 'scroll';
+      navChangedOnlyByScratchpad = false;
+    }
     mount(); if (global.StudyAssist && StudyAssist.isOpen && StudyAssist.isOpen()) StudyAssist.close();
     syncContext(false); if (!openState) boardOpenedSeq = ++layerSeq;
     openState = true;
@@ -1557,6 +1573,9 @@
   }
   function close() {
     if (!openState) return false;
+    var shouldRestoreScroll = navChangedOnlyByScratchpad;
+    navChangedOnlyByScratchpad = false;
+    navModeBeforeOpen = 'scroll';
     if (cancelResizeDrag) cancelResizeDrag(); cancelViewSettleTimer();
     finishBeforeDrawerChange();
     releaseWbSpacePan(); clearSelection(false); hideEraserRing();
@@ -1564,6 +1583,9 @@
     openState = false; boardOpenedSeq = 0; dragging = false; if (ui.panel) ui.panel.hidden = true;
     var d = doc(); if (d && d.body && d.body.classList) d.body.classList.remove('scratchpad-open', 'scratchpad-shift', 'scratchpad-dock-right', 'scratchpad-dock-bottom', 'scratchpad-resizing');
     if (global.InkSession && InkSession.getDrawer && InkSession.getDrawer() === 'scratchpad') InkSession.setDrawer('none', { source: 'scratchpad' });
+    if (shouldRestoreScroll && global.InkSession && InkSession.setNavMode && (!InkSession.isAnnotBarOpen || !InkSession.isAnnotBarOpen()) && InkSession.isAnnotating && InkSession.isAnnotating()) {
+      InkSession.setNavMode('scroll', { source: 'scratchpad-close' });
+    }
     callPA(['syncLayout', 'syncAnnotLayout'], [{ reason: 'wb-close' }], false); /* R3：仅通知布局，绝不锁屏 */
     updateHeader(); updateChromeState(); syncEntryButtons(); return true;
   }
@@ -1738,8 +1760,24 @@
         if (ev.drawer !== 'scratchpad' && openState) close();
         else if (ev.drawer === 'scratchpad' && !openState && (!ev.opts || ev.opts.source !== 'scratchpad')) open();
       });
-      InkSession.on('annot-bar-change', function (ev) { annotOpenedSeq = (ev && ev.open) ? ++layerSeq : 0; updateHeader(); updateChromeState(); syncEntryButtons(); });
-      InkSession.on('nav-change', function () {
+      InkSession.on('annot-bar-change', function (ev) {
+        if (ev && ev.open) navChangedOnlyByScratchpad = false;
+        annotOpenedSeq = (ev && ev.open) ? ++layerSeq : 0; updateHeader(); updateChromeState(); syncEntryButtons();
+      });
+      InkSession.on('nav-change', function (ev) {
+        if (openState && ev) {
+          var src = ev.opts && ev.opts.source;
+          if (src === 'scratchpad') {
+            if (navModeBeforeOpen === 'scroll' && (ev.mode === 'annot-pen' || ev.mode === 'annot-eraser')) {
+              navChangedOnlyByScratchpad = true;
+            } else if (ev.mode === 'scroll') {
+              navChangedOnlyByScratchpad = false;
+            }
+          } else {
+            navChangedOnlyByScratchpad = false;
+            if (ev.mode) navModeBeforeOpen = ev.mode;
+          }
+        }
         if (getWbTool() !== 'eraser') hideEraserRing(ui.canvas || 'whiteboard');
         updateToolbarState(); updateHeader(); updateChromeState(); syncEntryButtons();
       });

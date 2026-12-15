@@ -171,15 +171,22 @@
     });
   }
 
-  function closeApp() {
+  var CLOSE_TIMEOUT_MS = 8000;
+
+  function closeApp(opts) {
     var bridge = api();
     if (closeLock.isBusy()) return Promise.resolve({ ok: false, busy: true });
     if (!bridge || typeof bridge.close_app !== 'function') {
       return Promise.resolve({ ok: false, error: '当前环境不支持直接关闭窗口' });
     }
+    var timeoutMs = (opts && typeof opts.timeoutMs === 'number' && isFinite(opts.timeoutMs) && opts.timeoutMs > 0)
+      ? Math.round(opts.timeoutMs)
+      : CLOSE_TIMEOUT_MS;
     return closeLock.run(function () {
       if (closeBtn) closeBtn.disabled = true;
-      return Promise.resolve().then(function () {
+      var aborted = false;
+      var timer = null;
+      var workPromise = Promise.resolve().then(function () {
         if (global.PageLifecycle && typeof PageLifecycle.flushAllDraftsAsync === 'function') {
           return PageLifecycle.flushAllDraftsAsync();
         }
@@ -190,25 +197,48 @@
         try { if (global.Scratchpad && typeof Scratchpad.flushSave === 'function') Scratchpad.flushSave(); } catch (e) {}
         return { ok: true };
       }).then(function (draftRes) {
+        if (aborted) return { ok: false, aborted: true };
         if (draftRes && draftRes.ok === false) {
           throw new Error(draftRes.error || '手写答卷或草稿尚未保存完成');
         }
         if (global.Store && typeof Store.flush === 'function') return Store.flush({ waitMobileSync: true, reason: 'close' });
         return { ok: true, pending: false };
       }).then(function (saved) {
+        if (aborted) return { ok: false, aborted: true };
         if (!saved || !saved.ok || saved.pending) {
           throw new Error((saved && (saved.error || saved.reason)) || '学习记录尚未保存');
         }
         return bridge.close_app();
       }).then(function (res) {
+        if (aborted) return { ok: false, aborted: true };
         if (res && res.ok === false) throw new Error(res.error || '关闭窗口失败');
         return { ok: true };
-      }).catch(function (error) {
+      });
+      var raced;
+      if (typeof global.setTimeout === 'function') {
+        var timeoutPromise = new Promise(function (_, reject) {
+          timer = global.setTimeout(function () {
+            timer = null;
+            aborted = true;
+            reject(new Error('保存等待超时，请稍后重试'));
+          }, timeoutMs);
+        });
+        // 避免超时后后台挂起链路迟到 reject 引发未捕获拒绝
+        workPromise.catch(function () {});
+        raced = Promise.race([workPromise, timeoutPromise]);
+      } else {
+        raced = workPromise;
+      }
+      return raced.catch(function (error) {
         if (global.UI && typeof UI.toast === 'function') {
           UI.toast('学习记录尚未保存完成，窗口已保留：' + ((error && error.message) || '请稍后重试'));
         }
         return { ok: false, error: (error && error.message) || '关闭窗口失败' };
       }).then(function (out) {
+        if (timer !== null && typeof global.clearTimeout === 'function') {
+          global.clearTimeout(timer);
+          timer = null;
+        }
         if (closeBtn) closeBtn.disabled = false;
         return out;
       });

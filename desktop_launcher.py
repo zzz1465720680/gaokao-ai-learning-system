@@ -10,6 +10,7 @@ desktop_launcher.py — 高考英语 AI 学习系统 · 桌面独立客户端启
   4. 绑定生命周期：窗口关闭时自动释放后台服务端口
 """
 
+from concurrent.futures import Future
 import math
 import os
 import sys
@@ -792,7 +793,7 @@ class DesktopApi:
 
 
 class CloseSaveGuard:
-    """Keep the UI alive until its pending learning records have committed."""
+    """收到本次保存成功的回执后，才允许桌面窗口关闭。"""
     def __init__(self, window, timeout=8.0):
         self.window = window
         self.timeout = timeout
@@ -809,16 +810,17 @@ class CloseSaveGuard:
                 self.saving = True
         if should_start:
             threading.Thread(target=self._flush, daemon=True).start()
-        # The native UI thread must remain free for JavaScript/IDB callbacks.
+        # 原生界面线程需要继续处理脚本和数据库的回调。
         return False
 
     def _flush(self):
-        finished = threading.Event()
-        result = {}
+        # 脚本派发返回时，草稿和学习记录可能仍在写入。每次关窗只等自己的回执。
+        receipt = Future()
+        notice = '学习记录尚未确认保存，窗口已保留。请稍后重试关闭，或在设置中导出待保存数据。'
 
         def receive(value):
-            result['value'] = value
-            finished.set()
+            if not receipt.done():
+                receipt.set_result(value)
 
         try:
             self.window.evaluate_js(
@@ -835,23 +837,24 @@ class CloseSaveGuard:
                 "try{return await Store.flush({waitMobileSync:true,reason:'close'});}catch(e){return {ok:false,pending:true,error:String(e)};}})()",
                 callback=receive,
             )
-            val = result.get('value')
-            if finished.wait(self.timeout) and isinstance(val, dict) and val.get('ok') and not val.get('pending'):
+            saved = receipt.result(timeout=self.timeout)
+            if isinstance(saved, dict) and saved.get('ok') is True and not saved.get('pending'):
                 with self._lock:
                     self.ready = True
+                notice = '学习记录已保存，但窗口未能关闭。请稍后重试。'
                 self.window.destroy()
                 return
         except Exception as exc:
-            print(f'[退出保存] 保存未完成: {exc}')
+            # 原生关窗失败时，用户还会继续编辑，不能沿用上一次的放行状态。
+            with self._lock:
+                self.ready = False
+            print(f'[退出保存] {notice}（{type(exc).__name__}）')
         finally:
             with self._lock:
                 self.saving = False
 
-        # Failed saves must stay visible and exportable instead of closing silently.
         try:
-            self.window.evaluate_js(
-                "if(window.UI) UI.toast('学习记录尚未保存，窗口已保留。请稍后重试关闭，或在设置中导出待保存数据。');"
-            )
+            self.window.evaluate_js(f"if(window.UI) UI.toast('{notice}');")
         except Exception:
             pass
 

@@ -631,8 +631,8 @@ test('P1: 6-subject Chinese prompt, anti-injection statement, context/figures fo
   assert.ok(chiUsr.includes('【题目总分】：5 分'));
 });
 
-// 11. P1 填空本地精确匹配快车道 (local-exact) 与非精确仍走在线 AI
-test('P1: fill local-exact fast track offline vs non-exact still requiring AI', async () => {
+// 11. 填空题已关闭本地精确字符串快判：无论单位/大小写/上下标或完全一致，离线均须交在线 AI 批改
+test('P1: fill questions bypass local-exact and require AI grading (blocks unit/case/superscript collisions)', async () => {
   const r = makeTestRuntime();
   const api = r.SubjectLearning.get('physics');
   const kid = api.next().id;
@@ -646,37 +646,21 @@ test('P1: fill local-exact fast track offline vs non-exact still requiring AI', 
     knowledge_id: kid,
     type: 'fill',
     prompt: '写出结果',
-    answer: '80；5',
-    accepted: ['80，5', '80 m/s；5 s']
+    answer: '1500 Ω；1.0 mA',
+    accepted: ['80 m/s；5 s', '0.00025；1.0×10²⁰']
   };
 
-  // 精确匹配（含大小写与首尾空白规范化）离线直接判对，不触发 fetch
-  const exactRes = await api.gradeWithAI(kid, qids[0], '  80 M/S；5 s  ', 1);
-  assert.equal(exactRes.ok, true);
-  assert.equal(exactRes.ai, false);
-  assert.equal(exactRes.localExact, true);
-  assert.equal(exactRes.gradingSource, 'local-exact');
+  // 大小写/单位/上下标异义写法（MA vs mA、1020 vs 10²⁰）及标准答案本身在离线状态下绝不得走 local-exact 直接判对
+  for (const cand of ['1500 Ω；1.0 MA', '0.00025；1.0×1020', '  80 M/S；5 s  ', '1500 Ω；1.0 mA']) {
+    const res = await api.gradeWithAI(kid, qids[0], cand, 1);
+    assert.equal(res.ok, false);
+    assert.equal(res.needConfig, true);
+    assert.notEqual(res.localExact, true);
+    assert.equal(api.context(kid).responses[qids[0]], undefined);
+  }
   assert.equal(r.mockCalls.length, 0);
-  assert.equal(exactRes.response.gradingSource, 'local-exact');
-  assert.ok(exactRes.response.localGrading && !exactRes.response.aiGrading);
-  const lastAttempt = r.Store.get().attempts[r.Store.get().attempts.length - 1];
-  assert.equal(lastAttempt.gradingSource, 'local-exact');
 
-  // 非精确表达绝不本地判错，离线返回 needConfig
-  api.data.questions[qids[1]] = {
-    id: qids[1],
-    knowledge_id: kid,
-    type: 'fill',
-    prompt: '写出另一个结果',
-    answer: '80；5',
-    accepted: ['80，5']
-  };
-  const nonExactOff = await api.gradeWithAI(kid, qids[1], '大约80和5', 1);
-  assert.equal(nonExactOff.ok, false);
-  assert.equal(nonExactOff.needConfig, true);
-  assert.equal(api.context(kid).responses[qids[1]], undefined);
-
-  // Remediation.submitWithAI 精确匹配同样走 local-exact，非精确离线拦住
+  // Remediation.submitWithAI 同样禁用 local-exact（naoh / nacl 等绝不离线误判对）
   const remExactId = 'rem-fill-exact';
   r.Store.get().remediation.items[remExactId] = {
     id: remExactId, subject: 'physics', knowledge_id: kid,
@@ -684,22 +668,18 @@ test('P1: fill local-exact fast track offline vs non-exact still requiring AI', 
     sourceQuestion: { id: 'SQ', prompt: '原题' },
     status: 'retest', dueDate: api.dayKey(0), cause: 'unsure',
     active: {
-      question: { id: 'RQ-FILL', knowledge_id: kid, subject: 'physics', type: 'fill', prompt: '填空', answer: 'NaCl', accepted: ['氯化钠'] },
+      question: { id: 'RQ-FILL', knowledge_id: kid, subject: 'physics', type: 'fill', prompt: '填空', answer: 'NaOH', accepted: ['NaCl'] },
       stage: 'retest', fresh: true, independent: false, draft: '', startedAt: new Date().toISOString(), submittedAt: ''
     },
     exposures: [], history: [], createdAt: new Date().toISOString(), updatedAt: new Date().toISOString()
   };
-  const remNonExact = await r.Remediation.submitWithAI(remExactId, '食盐');
-  assert.equal(remNonExact.ok, false);
-  assert.equal(remNonExact.needConfig, true);
-  assert.equal(r.Store.get().remediation.items[remExactId].status, 'retest');
-
-  const remExact = await r.Remediation.submitWithAI(remExactId, '  nacl ');
-  assert.equal(remExact.ok, true);
-  assert.equal(remExact.ai, false);
-  assert.equal(remExact.localExact, true);
-  assert.equal(remExact.gradingSource, 'local-exact');
-  assert.equal(r.Store.get().remediation.items[remExactId].status, 'resolved');
+  for (const cand of ['naoh', '  nacl ', 'NaOH']) {
+    const remRes = await r.Remediation.submitWithAI(remExactId, cand);
+    assert.equal(remRes.ok, false);
+    assert.equal(remRes.needConfig, true);
+    assert.notEqual(remRes.localExact, true);
+    assert.equal(r.Store.get().remediation.items[remExactId].status, 'retest');
+  }
 });
 
 // 12. AI.getUsage 接口调用成功与 404 容错

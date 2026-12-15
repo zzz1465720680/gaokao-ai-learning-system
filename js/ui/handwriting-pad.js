@@ -89,7 +89,7 @@
     return forceLight ? '#1e2b29' : (isDarkTheme() ? '#edf2ee' : '#1e2b29');
   }
 
-  /* ---------------- 全局模式偏好（手写优先 / 打字） ---------------- */
+  /* ---------------- 全局数位板偏好（填空/大题固定纯手写） ---------------- */
   function loadTabletPrefs() {
     var base = { inputMode: 'handwrite', penScroll: true, imePauseMs: 900 };
     try {
@@ -97,7 +97,6 @@
       if (raw) {
         var p = JSON.parse(raw);
         if (p && typeof p === 'object') {
-          if (p.inputMode === 'handwrite' || p.inputMode === 'type') base.inputMode = p.inputMode;
           if (typeof p.penScroll === 'boolean') base.penScroll = p.penScroll;
           if (isFinite(Number(p.imePauseMs))) base.imePauseMs = Math.max(0, Math.min(3000, Math.round(Number(p.imePauseMs))));
         }
@@ -106,19 +105,18 @@
     return base;
   }
   function saveTabletPrefs(next) {
-    var merged = Object.assign(loadTabletPrefs(), next || {});
+    var merged = Object.assign(loadTabletPrefs(), next || {}, { inputMode: 'handwrite' });
     try { if (global.localStorage) global.localStorage.setItem(PREFS_KEY, JSON.stringify(merged)); } catch (e) {}
     return merged;
   }
-  function getGlobalMode() { return loadTabletPrefs().inputMode; }
-  function setGlobalMode(mode) {
-    if (mode !== 'handwrite' && mode !== 'type') return getGlobalMode();
-    saveTabletPrefs({ inputMode: mode });
+  function getGlobalMode() { return 'handwrite'; }
+  function setGlobalMode() {
+    saveTabletPrefs({ inputMode: 'handwrite' });
     pruneMounted();
     for (var i = 0; i < mountedInstances.length; i++) {
-      if (mountedInstances[i] && typeof mountedInstances[i]._syncFromGlobalMode === 'function') mountedInstances[i]._syncFromGlobalMode(mode);
+      if (mountedInstances[i] && typeof mountedInstances[i]._syncFromGlobalMode === 'function') mountedInstances[i]._syncFromGlobalMode('handwrite');
     }
-    return mode;
+    return 'handwrite';
   }
 
   /* ---------------- 本机独立手写图库（IndexedDB + 内存 + localStorage 兜底） ---------------- */
@@ -519,10 +517,8 @@
       if (layoutPlan.slots[0]) layoutPlan.slots[0].height = baseSlotHeight;
     }
     var textControl = opts.textControl || null, mathPreviewNode = opts.mathPreviewNode || null, disabled = !!opts.disabled;
-    var forceInitialMode = (opts.initialMode === 'handwrite' || opts.initialMode === 'type') ? opts.initialMode : null;
-    var hasExistingText = !!(textControl && String(textControl.value || '').trim());
-    var currentMode = forceInitialMode || (opts.initialRecordId ? 'handwrite' : (hasExistingText && !opts.preferHandwriteEvenWithText ? 'type' : getGlobalMode()));
-    var ocrBusy = false, saveTimer = null, draftRev = 0, cleanedUp = false;
+    var currentMode = 'handwrite';
+    var saveTimer = null, draftRev = 0, cleanedUp = false;
 
     var slots = [];
     for (var si = 0; si < slotCount; si++) {
@@ -941,7 +937,7 @@
       return any;
     }
     function canAcceptCrossErase(opts) {
-      if (currentMode !== 'handwrite' || disabled || ocrBusy || !hasInk() || !isLivePad(instance)) return false;
+      if (currentMode !== 'handwrite' || disabled || !hasInk() || !isLivePad(instance)) return false;
       if (isDualDeskOpen() && !dualDeskOpen) return false;
       if (opts && opts.sourceZone === 'whiteboard' && !opts.force) {
         if (getEffectiveHwTool(opts.pointerType) !== 'eraser') return false;
@@ -989,7 +985,7 @@
       var cv = slot.canvas;
       cv.addEventListener('contextmenu', function (e) { if (e && e.preventDefault) e.preventDefault(); });
       cv.addEventListener('pointermove', function (e) {
-        if (!e || disabled || ocrBusy || isSlotInteracting(slot) || e.buttons) return;
+        if (!e || disabled || isSlotInteracting(slot) || e.buttons) return;
         if (getEffectiveHwTool(e.pointerType) === 'eraser' && e.clientX != null && e.clientY != null) {
           showHwEraserRing(e.clientX, e.clientY, false, getSharedBrush().eraserRadius, cv);
         }
@@ -1001,7 +997,7 @@
         slot.pointerCtrl = InkEngine.createPointerController(cv, {
           minDistPx: 1.0, capture: true, preventDefault: true, getTool: getEffectiveHwTool, classroom: true,
           resolveMode: function (e, hwFlags) {
-            if (disabled || ocrBusy) return null;
+            if (disabled) return null;
             var isTempEr = !!(hwFlags.isTailEraser || hwFlags.isTempBarrel);
             if (!hwFlags.resume && !isTempEr && e.button != null && e.button !== 0) return null;
             var effTool = getEffectiveHwTool(e.pointerType), br = getSharedBrush(), isEr = isTempEr || effTool === 'eraser';
@@ -1119,7 +1115,7 @@
         var st = slot.activeStroke; slot.activeStroke = null; commitSlotStroke(slot, st);
       }
       cv.addEventListener('pointerdown', function (e) {
-        if (disabled || ocrBusy || !e || e.isPrimary === false) return;
+        if (disabled || !e || e.isPrimary === false) return;
         var tempEr = e.button === 2 || ((e.buttons || 0) & 2) !== 0 || (e.pointerType === 'pen' && (e.button === 5 || ((e.buttons || 0) & 32) !== 0));
         if (!tempEr && getEffectiveHwTool(e.pointerType) === 'scroll') return;
         if (!tempEr && e.button != null && e.button !== 0) return;
@@ -1189,7 +1185,7 @@
       return null;
     }
     function restoreChange(from, to, target) {
-      if (disabled || ocrBusy) return false;
+      if (disabled) return false;
       finishInput();
       var slotEl = target && target.closest && target.closest('.hw-slot-stage');
       var touched = [], index = from.length - 1;
@@ -1221,7 +1217,7 @@
     function redo(target) { return restoreChange(redoHistory, undoHistory, target); }
     /* 笔上键只清笔尖命中的单张画布。工具栏仍保留显式的整题清空。 */
     function clearAt(target) {
-      if (disabled || ocrBusy) return false;
+      if (disabled) return false;
       if (slots.length > 1 && !(target && target.closest && target.closest('.hw-slot-stage'))) return false;
       var slot = targetSlot(target);
       if (!slot) return false;
@@ -1235,7 +1231,7 @@
       return true;
     }
     function clearAll() {
-      if (disabled || ocrBusy) return false;
+      if (disabled) return false;
       finishInput();
       if (!hasInk()) return false;
       rememberChange(null);
@@ -1273,39 +1269,7 @@
       scheduleDraftPersist();
       return true;
     }
-    function recognizeIntoTextControl() {
-      if (disabled || ocrBusy) return;
-      finishInput();
-      if (!hasInk()) { if (global.UI && UI.toast) UI.toast('请先在手写区写下内容再识别'); return; }
-      if (!global.AI || typeof AI.recognizeHandwriting !== 'function') { if (global.UI && UI.toast) UI.toast('AI 识别接口未就绪'); return; }
-      var img = exportImageDataUrl();
-      if (!img) { if (global.UI && UI.toast) UI.toast('导出手写图片失败，请重试'); return; }
-      ocrBusy = true; ocrBtn.disabled = true; ocrBtn.textContent = '识别中…';
-      var reqId = ('ocr_' + draftKey + '_' + Date.now().toString(36)).replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 120);
-      Promise.resolve().then(function () {
-        return AI.recognizeHandwriting({ imageDataUrl: img, subject: subject, questionType: isOpenType ? 'open' : 'fill', blankCount: multiBlanks ? multiBlanks.length : 0 }, { requestId: reqId });
-      }).then(function (res) {
-        if (rootEl.isConnected === false) return;
-        if (res && res.ok && res.data && (res.data.text || (res.data.blanks && res.data.blanks.some(Boolean)))) {
-          writeTextToControl(textControl, res.data.text, res.data.blanks);
-          setMode('type', false);
-          if (textControl && typeof textControl.focus === 'function') { try { textControl.focus(); } catch (e) {} }
-          if (global.UI && UI.toast) UI.toast('已将手写内容识别填入答题框，可核对微调后提交');
-        } else if (global.UI && UI.toast) {
-          UI.toast((res && res.error && res.error.message) || '手写识别失败，请检查 AI 配置后重试', 4500);
-        }
-      }).catch(function (err) {
-        if (rootEl.isConnected !== false && global.UI && UI.toast) UI.toast('手写识别异常：' + ((err && err.message) || '未知错误'), 4500);
-      }).then(function () {
-        ocrBusy = false;
-        if (ocrBtn) { ocrBtn.disabled = disabled; UI.clear(ocrBtn); ocrBtn.appendChild(svgIcon('ocr')); ocrBtn.appendChild(h('span', { text: '识别填入框' })); }
-      });
-    }
-
-    /* ---------------- DOM 构造（现行 H950P 8+2 快捷键文案） ---------------- */
-    var modeHwBtn = h('button.hw-mode-btn', { type: 'button', title: '直接提笔手写答题（全局记住偏好）', onclick: function () { setMode('handwrite', true); } }, [svgIcon('pen'), h('span', { text: '手写' })]);
-    var modeTypeBtn = h('button.hw-mode-btn', { type: 'button', title: '切换为键盘输入答题（全局记住偏好）', onclick: function () { setMode('type', true); } }, [svgIcon('keyboard'), h('span', { text: '打字' })]);
-    var modeGroup = h('div.hw-mode-switch', { role: 'group', 'aria-label': '作答方式切换' }, [modeHwBtn, modeTypeBtn]);
+    /* ---------------- DOM 构造（现行 H950P 8+2 快捷键文案 · 纯手写答题区） ---------------- */
 
     var toolBtns = [
       { id: 'pen', label: '钢笔（K3 / Alt+T 循环切换工具）' },
@@ -1320,9 +1284,8 @@
     var clearBtn = h('button.hw-tool-btn.is-danger', { type: 'button', title: '清空本题全部笔迹（长按 F7 只清笔尖所在画布，K6 撤销）', 'aria-label': '清空本题全部笔迹', onclick: function () { clearAll(); setActiveInstance(instance); } }, [svgIcon('clear')]);
     var extendBtn = h('button.hw-pill-btn', { type: 'button', title: multiBlanks ? '同步加长各空手写区（K4 / Alt+N）' : '加长答题纸继续写（K4 / Alt+N）', onclick: function () { extendHeight(); setActiveInstance(instance); } }, [svgIcon('extend'), h('span', { text: '加长' })]);
     var dualBtn = (isOpenType && !multiBlanks) ? h('button.hw-pill-btn.hw-dual-trigger', { type: 'button', title: '展开双栏答题纸（左题干可批注 + 答卷① ｜ 右答卷②）', onclick: function () { openDualDesk(); setActiveInstance(instance); } }, [svgIcon('dual'), h('span', { text: '双栏' })]) : null;
-    var ocrBtn = textControl ? h('button.hw-pill-btn', { type: 'button', title: '仅把当前手写内容识别成文字/公式填入输入框，核对修改后再提交', onclick: recognizeIntoTextControl }, [svgIcon('ocr'), h('span', { text: '识别填入框' })]) : null;
-    var hwToolsWrap = h('div.hw-tools-inline', [h('div.hw-tool-group', toolBtns), h('div.hw-tool-group', [undoBtn, redoBtn, clearBtn]), extendBtn, dualBtn, ocrBtn]);
-    var headBar = h('div.hw-head-bar', [modeGroup, hwToolsWrap]);
+    var hwToolsWrap = h('div.hw-tools-inline', [h('div.hw-tool-group', toolBtns), h('div.hw-tool-group', [undoBtn, redoBtn, clearBtn]), extendBtn, dualBtn]);
+    var headBar = h('div.hw-head-bar', [hwToolsWrap]);
 
     function buildSlotStage(slot, showLabel) {
       /* 活层画布放前、静态画布放后（视觉由 z-index 保证活层在上），确保 querySelector('canvas') 精准命中交互层 */
@@ -1454,15 +1417,20 @@
       }
     }
     function updateToolbarState() {
-      var isHw = currentMode === 'handwrite', effTool = getEffectiveHwTool(), br = getSharedBrush();
-      modeHwBtn.classList.toggle('is-active', isHw); modeHwBtn.setAttribute('aria-pressed', isHw ? 'true' : 'false');
-      modeTypeBtn.classList.toggle('is-active', !isHw); modeTypeBtn.setAttribute('aria-pressed', !isHw ? 'true' : 'false');
-      hwToolsWrap.hidden = !isHw; padBody.hidden = !isHw;
-      if (hwToolsWrap.setAttribute) { if (!isHw) hwToolsWrap.setAttribute('hidden', ''); else hwToolsWrap.removeAttribute('hidden'); }
-      if (padBody.setAttribute) { if (!isHw) padBody.setAttribute('hidden', ''); else padBody.removeAttribute('hidden'); }
-      rootEl.classList.toggle('is-handwrite', isHw); rootEl.classList.toggle('is-type', !isHw); rootEl.classList.toggle('is-disabled', disabled);
-      applyCtrlVisibility(textControl, isHw);
-      if (mathPreviewNode && mathPreviewNode.classList) mathPreviewNode.classList.toggle('hw-linked-ctrl-hidden', isHw);
+      var isHw = true, effTool = getEffectiveHwTool(), br = getSharedBrush();
+      hwToolsWrap.hidden = false; padBody.hidden = false;
+      if (hwToolsWrap.removeAttribute) hwToolsWrap.removeAttribute('hidden');
+      if (padBody.removeAttribute) padBody.removeAttribute('hidden');
+      rootEl.classList.toggle('is-handwrite', isHw); rootEl.classList.toggle('is-type', false); rootEl.classList.toggle('is-disabled', disabled);
+      applyCtrlVisibility(textControl, true);
+      if (textControl) {
+        textControl.hidden = true;
+        if (textControl.setAttribute) textControl.setAttribute('hidden', '');
+      }
+      if (mathPreviewNode && mathPreviewNode.classList) {
+        mathPreviewNode.classList.toggle('hw-linked-ctrl-hidden', true);
+        mathPreviewNode.hidden = true;
+      }
       applyToolButtonsState(toolBtns, effTool, br);
       var canU = canUndo(), canR = canRedo();
       undoBtn.disabled = disabled || !canU; redoBtn.disabled = disabled || !canR; clearBtn.disabled = disabled || !hasInk();
@@ -1472,7 +1440,6 @@
         dualBtn.classList.toggle('is-active', !!dualDeskOpen);
         dualBtn.classList.toggle('has-col2', !!(slots[1] && slots[1].strokes.length > 0));
       }
-      if (ocrBtn) ocrBtn.disabled = disabled || ocrBusy || !hasInk();
       if (dualBarRefs) {
         applyToolButtonsState(dualBarRefs.toolBtns, effTool, br);
         dualBarRefs.undoBtn.disabled = disabled || !canU; dualBarRefs.redoBtn.disabled = disabled || !canR;
@@ -1483,23 +1450,12 @@
         if (slots[j].canvas && slots[j].canvas.classList) slots[j].canvas.classList.toggle('is-eraser', effTool === 'eraser');
       }
     }
-    function setMode(mode, persistGlobal) {
-      if (mode !== 'handwrite' && mode !== 'type') return;
-      if (mode !== currentMode) { finishInput(); if (mode === 'type') hideAllSlotRings(); }
-      currentMode = mode;
-      if (persistGlobal) {
-        saveTabletPrefs({ inputMode: mode }); pruneMounted();
-        for (var i = 0; i < mountedInstances.length; i++) {
-          var inst = mountedInstances[i];
-          if (inst && inst !== instance && typeof inst._syncFromGlobalMode === 'function') inst._syncFromGlobalMode(mode);
-        }
-      }
+    function setMode() {
+      currentMode = 'handwrite';
       updateToolbarState();
-      if (currentMode === 'handwrite') {
-        setActiveInstance(instance);
-        if (typeof global.requestAnimationFrame === 'function') global.requestAnimationFrame(redrawAll);
-        else redrawAll();
-      }
+      setActiveInstance(instance);
+      if (typeof global.requestAnimationFrame === 'function') global.requestAnimationFrame(redrawAll);
+      else redrawAll();
     }
     function loadInitialRecord(rec) {
       if (!rec || !Array.isArray(rec.blanks)) return;
@@ -1553,7 +1509,7 @@
       el: rootEl, draftKey: draftKey, surfaceId: surfaceId, textControl: textControl, finishInput: finishInput,
       isHandwritingMode: function () { return currentMode === 'handwrite'; },
       setMode: setMode,
-      _syncFromGlobalMode: function (mode) { if (disabled || (mode === 'type' && hasInk())) return; currentMode = mode; updateToolbarState(); if (currentMode === 'handwrite') redrawAll(); },
+      _syncFromGlobalMode: function () { currentMode = 'handwrite'; updateToolbarState(); redrawAll(); },
       _syncBrushUi: updateToolbarState,
       _getActiveHostEl: function () { return (dualDeskOpen && dualOverlayEl) ? dualOverlayEl : rootEl; },
       _cleanupDisconnected: cleanupResources,
@@ -1569,9 +1525,8 @@
       getDraftRev: function () { return draftRev; },
       undo: undo, redo: redo, canUndo: canUndo, canRedo: canRedo, clear: clearAll, clearAt: clearAt,
       setTool: setTool, toggleEraser: toggleEraser, cycleTool: cycleTool, extendHeight: extendHeight,
-      recognizeIntoTextControl: recognizeIntoTextControl,
       triggerSubmit: function () {
-        if (disabled || ocrBusy || typeof opts.onSubmit !== 'function') return false;
+        if (disabled || typeof opts.onSubmit !== 'function') return false;
         finishInput(); opts.onSubmit(); return true;
       },
       setDisabled: function (flag) { disabled = !!flag; if (disabled) hideAllSlotRings(); updateToolbarState(); },

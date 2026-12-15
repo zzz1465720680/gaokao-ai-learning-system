@@ -134,9 +134,9 @@
     });
   }
   function contextMaterials(id){var x=id.slice(2),item=id.slice(0,2)==='K:'?byLesson[x]:null;return item?(item.material_ids || []).map(function(k){return D.materials[k];}).filter(Boolean):D.materials[x]?[D.materials[x]]:[];}
-  function exposed(qid){
+  function exposed(qid,submittingCtx){
     var q=typeof qid==='object'?qid:D.questions[qid] || (global.Subjects && Subjects.newQuestionById && Subjects.newQuestionById(qid)) || (global.QuestionEngine && QuestionEngine.byId(qid)) || {id:qid};
-    if(global.LearningEvidence)return LearningEvidence.seen(q);
+    if(global.LearningEvidence)return LearningEvidence.seen(q,null,submittingCtx);
     return Store.get().question_attempts.some(function(a){return a.question_id===(q.id || q.question_id);}) || Object.values(state().contexts).some(function(c){return !!(c.exposures && c.exposures[q.id || q.question_id]);});
   }
   function hint(id,qid,level){
@@ -279,36 +279,7 @@
     });
     return lines.join('\n');
   }
-  function normalizeFillExact(val,caseSensitive){
-    var s=String(val==null?'':val).normalize('NFKC').trim();
-    if(!s)return '';
-    if(!caseSensitive)s=s.toLowerCase();
-    return s.replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').replace(/\s*([;,])\s*/g,'$1');
-  }
-  function isExactFillMatch(q,value){
-    if(!q || q.type!=='fill')return false;
-    var caseSensitive=!!(q.answer_rules && q.answer_rules.case_sensitive);
-    var vNorm=normalizeFillExact(value,caseSensitive);
-    if(!vNorm)return false;
-    var rawCands=[];
-    if(q.answer!=null && String(q.answer).trim())rawCands.push(q.answer);
-    if(Array.isArray(q.accepted)){
-      q.accepted.forEach(function(a){if(a!=null && String(a).trim())rawCands.push(a);});
-    }
-    return rawCands.some(function(cand){return normalizeFillExact(cand,caseSensitive)===vNorm;});
-  }
-  function buildLocalExactGrading(stdAnswer,analysisData){
-    var solText=Array.isArray(analysisData)?analysisData.join('\n'):String(analysisData || '作答与标准/等效答案一致。');
-    return {
-      correct:true,
-      gradingSource:'local-exact',
-      localExact:true,
-      thought:'作答与标准答案或等效答案精确匹配，本地已直接判对。',
-      solution:solText || '作答与标准答案一致。',
-      standard_answer:stdAnswer,
-      rubric_results:[]
-    };
-  }
+  /* 填空/简答统一交在线 AI 批改，不再启用本地字符串快判。 */
   function submit(id,qid,value,opts){
     var q=contextQuestions(id).find(function(x){return x.id===qid;});
     if(!q)return {ok:false,reason:'当前课程没有这道题。'};
@@ -321,7 +292,7 @@
     var hasAiResult=!!(opts.aiResult && typeof opts.aiResult.correct==='boolean');
     var hasLocalResult=!!(opts.localResult && typeof opts.localResult.correct==='boolean');
     return Store.transaction(function(){
-      var c=context(id),seen=exposed(qid),now=new Date().toISOString();
+      var c=context(id),seen=exposed(q,c),now=new Date().toISOString();
       var origAt=(isRegrade && existing)?(existing.at || now):now;
       var correct=hasAiResult?opts.aiResult.correct:(hasLocalResult?opts.localResult.correct:(q.type==='open'?null:q.type==='mcq'?v===q.answer_id:[q.answer].concat(q.accepted || []).some(function(a){return normalize(a)===normalize(v);})));
       var aid=(isRegrade && existing && existing.attempt_id)?existing.attempt_id:['LOCAL',id,c.round,qid].join(':');
@@ -451,14 +422,6 @@
       normalizeHelpLevel(opts.helpLevel!=null?opts.helpLevel:(opts.help_level!=null?opts.help_level:(opts.hint_used?1:0))),
       normalizeHelpLevel((context(id).questionHelp || {})[qid])
     );
-    if(!hasHw && q.type==='fill' && isExactFillMatch(q,v)){
-      var localRes=buildLocalExactGrading(stdAnswer,analysisData);
-      var exactSub=submit(id,qid,v,{localResult:localRes,gradingSource:'local-exact',regrade:isRegrade,handwritingId:opts.handwritingId,helpLevel:passedHelp});
-      if(!exactSub || !exactSub.ok){
-        return Promise.resolve(exactSub || {ok:false,retryable:true,reason:'save_failed',draft:v,message:'作答记录保存失败，请重试。'});
-      }
-      return Promise.resolve({ok:true,graded:true,ai:false,localExact:true,gradingSource:'local-exact',data:localRes,response:exactSub.response});
-    }
     var aiReady=isGradingAIReady();
     if(!aiReady){
       return Promise.resolve({

@@ -364,12 +364,13 @@
       }
     }
 
-    function makeRec(kind, lessonId, lessonTitle, cta, reason, unsteadyCount, onlyLearned, testCount) {
+    function makeRec(kind, lessonId, lessonTitle, cta, reason, unsteadyCount, onlyLearned, testCount, tagText) {
       return {
         kind: kind, subject: sid, chapterId: ch.id, lessonId: lessonId, lessonTitle: lessonTitle,
         cta: cta, reason: reason, unsteadyCount: unsteadyCount,
         learnedCount: learnedCount, activeCount: activeLessons.length,
-        onlyLearned: !!onlyLearned, testCount: testCount || 0
+        onlyLearned: !!onlyLearned, testCount: testCount || 0,
+        tagText: tagText || ''
       };
     }
 
@@ -381,6 +382,8 @@
       });
       var top = unsteady[0];
       var topTitle = top.item.title || top.item.id;
+      var topTag = '巩固本课';
+      var topCta = '巩固本课：《' + topTitle + '》';
       var reason = '还有 ' + unsteady.length + ' 课未稳，先巩固本课';
       if (top.dueInfo && (top.dueInfo.consolidate || top.dueInfo.wrongCount > 0)) {
         reason = '还有 ' + unsteady.length + ' 课未稳，本课已到巩固复习日（含 ' + (top.dueInfo.wrongCount || 1) + ' 题待修），先巩固本课';
@@ -391,9 +394,11 @@
       } else if (top.lowMastery) {
         reason = '还有 ' + unsteady.length + ' 课未稳（本课独立正确率 ' + top.m.accuracy + '%），先巩固本课';
       } else if (top.prog === 'started') {
+        topTag = '继续学习';
+        topCta = '继续本课：《' + topTitle + '》';
         reason = '本课尚未学完，专题内还有 ' + unsteady.length + ' 课未稳，先继续本课';
       }
-      return makeRec('continue_lesson', top.item.id, topTitle, '继续本课：《' + topTitle + '》', reason, unsteady.length, false, 0);
+      return makeRec('continue_lesson', top.item.id, topTitle, topCta, reason, unsteady.length, false, 0, topTag);
     }
 
     var minLearnedForMixed = Math.min(2, activeLessons.length);
@@ -409,24 +414,29 @@
         return makeRec(
           'learned_mixed_test', '', '', '进入已学混合测',
           '本专题已学 ' + learnedCount + ' 课基础较稳，适合混题验选法（仅含已学考点，共 ' + preview.questions.length + ' 题）',
-          0, true, preview.questions.length
+          0, true, preview.questions.length, '仅限已学考点'
         );
       }
     }
 
     var nextItem = unlearnedList[0] || activeLessons[0];
     var nextTitle = nextItem ? (nextItem.title || nextItem.id) : '';
+    var nextProg = nextItem ? (cache ? cache.getProgress(sid, nextItem.id) : Subjects.progress(sid, nextItem.id, 'lessons')) : 'new';
+    var nextTag = nextProg === 'done' ? '回看巩固' : (nextProg === 'started' ? '继续学习' : '开始学习');
+    var nextCta = nextTitle
+      ? ((nextProg === 'done' ? '回看本课：《' : (nextProg === 'started' ? '继续本课：《' : '开始学习：《')) + nextTitle + '》')
+      : '浏览本专题课程';
     var nextReason = learnedCount === 0
-      ? ('本专题共 ' + activeLessons.length + ' 课尚未学稳，先从本课打好基础')
+      ? ('本专题共 ' + activeLessons.length + ' 课尚未开始，先从第 1 课打好基础')
       : (unlearnedList.length > 0 && steadyLearnedCount < minLearnedForMixed)
-        ? ('本专题已学 ' + learnedCount + ' 课，还有 ' + unlearnedList.length + ' 课待学，先继续本课后再开已学混合测')
+        ? ('本专题已学 ' + learnedCount + ' 课，还有 ' + unlearnedList.length + ' 课待学，先推进新课后再开已学混合测')
         : (unlearnedList.length > 0)
-          ? ('本专题已学 ' + learnedCount + ' 课，当前已学考点暂缺足够可自动判分的混测题，先继续本课')
+          ? ('本专题已学 ' + learnedCount + ' 课，当前已学考点暂缺足够可自动判分的混测题，先推进下一课')
           : ('本专题已学 ' + learnedCount + ' 课基础较稳，当前暂缺足够可自动判分的混测题，可先回看本课或自选下方练习');
     return makeRec(
       'continue_lesson', nextItem ? nextItem.id : '', nextTitle,
-      nextTitle ? ('继续本课：《' + nextTitle + '》') : '浏览本专题课程',
-      nextReason, unlearnedList.length, false, 0
+      nextCta,
+      nextReason, unlearnedList.length, false, 0, nextTag
     );
   }
 
@@ -903,7 +913,7 @@
       h('div.nav-ch-reco-head', [
         h('span.nav-ch-reco-kicker', { text: '当前最推荐动作' }),
         h('span.nav-ch-reco-tag' + (chapterRec.kind === 'learned_mixed_test' ? '.is-mixed' : ''), {
-          text: chapterRec.kind === 'learned_mixed_test' ? '仅限已学考点' : '巩固本课'
+          text: chapterRec.tagText || (chapterRec.kind === 'learned_mixed_test' ? '仅限已学考点' : '巩固本课')
         })
       ]),
       primaryRecoBtn,
@@ -1875,7 +1885,7 @@
         var btnEl = withSubjColor(h('button.module-tile.subject-tab' + (act ? '.is-active' : ''), {
           type: 'button',
           'data-subject': tabSid,
-          'aria-selected': act ? 'true' : 'false',
+          'aria-pressed': act ? 'true' : 'false',
           onclick: function () {
             library.subject = tabSid;
             library.module = '';
