@@ -87,8 +87,8 @@
           promises.push({ id: list[i].id, promise: ret });
         } else if (ret && ret.promise && typeof ret.promise.then === 'function') {
           promises.push({ id: list[i].id, promise: ret.promise });
-        } else if (ret && ret.ok === false) {
-          errors.push({ id: list[i].id, error: new Error(ret.error || ret.reason || '草稿保存失败') });
+        } else if (ret === false || (ret && ret.ok === false)) {
+          errors.push({ id: list[i].id, error: new Error((ret && (ret.error || ret.reason)) || '草稿保存失败') });
         }
       } catch (e) {
         errors.push({ id: list[i].id, error: e });
@@ -107,8 +107,8 @@
         var bRet = barriers[i].fn();
         if (bRet && typeof bRet.then === 'function') {
           pending.push({ id: barriers[i].id, promise: bRet });
-        } else if (bRet && bRet.ok === false) {
-          errors.push({ id: barriers[i].id, error: new Error(bRet.error || bRet.reason || '辅助存储落盘失败') });
+        } else if (bRet === false || (bRet && bRet.ok === false)) {
+          errors.push({ id: barriers[i].id, error: new Error((bRet && (bRet.error || bRet.reason)) || '辅助存储落盘失败') });
         }
       } catch (e) {
         errors.push({ id: barriers[i].id, error: e });

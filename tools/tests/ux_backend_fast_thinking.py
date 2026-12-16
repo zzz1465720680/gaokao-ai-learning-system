@@ -6,6 +6,8 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import threading
+import time
 import unittest
 import urllib.error
 from unittest.mock import patch
@@ -204,9 +206,17 @@ class FakeWindow:
     def __init__(self):
         self.toggle_calls = 0
         self.destroy_calls = 0
+        self.eval_scripts = []
+        self.events = type('Events', (), {'loaded': threading.Event()})()
+        self.events.loaded.set()
 
     def toggle_fullscreen(self):
         self.toggle_calls += 1
+
+    def evaluate_js(self, script, callback=None):
+        self.eval_scripts.append(script)
+        if callback:
+            callback({'ok': True, 'pending': False})
 
     def destroy(self):
         self.destroy_calls += 1
@@ -237,10 +247,21 @@ class DesktopApiTests(unittest.TestCase):
         self.assertEqual(res_off_again, {'ok': True, 'fullscreen': False})
         self.assertEqual(win.toggle_calls, 1)
 
-        # close_app destroys window
+        # Without CloseSaveGuard bound, close_app must refuse instead of bypassing save protection
+        self.assertEqual(api.close_app()['ok'], False)
+        self.assertEqual(win.destroy_calls, 0)
+
+        # With CloseSaveGuard bound, close_app routes through unified single-transaction save & destroy
+        guard = dl.CloseSaveGuard(win, timeout=0.5)
+        api._close_guard = guard
         res_close = api.close_app()
-        self.assertEqual(res_close, {'ok': True})
+        self.assertEqual(res_close, {'ok': True, 'pending': True})
+        deadline = time.monotonic() + 1.0
+        while (guard.saving or win.destroy_calls == 0) and time.monotonic() < deadline:
+            time.sleep(0.005)
+        self.assertFalse(guard.saving)
         self.assertEqual(win.destroy_calls, 1)
+        self.assertTrue(any('DesktopWindow.flushForClose' in s for s in win.eval_scripts))
 
         # Verify main() configures create_window(..., fullscreen=True)
         src = (ROOT / 'desktop_launcher.py').read_text(encoding='utf-8')

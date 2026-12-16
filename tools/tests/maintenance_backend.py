@@ -75,11 +75,17 @@ class MaintenanceBackendTests(unittest.TestCase):
 
     def test_desktop_launcher_hardening_and_health_check(self):
         src = (ROOT / 'desktop_launcher.py').read_text(encoding='utf-8')
+        dw_src = (ROOT / 'js' / 'ui' / 'desktop-window.js').read_text(encoding='utf-8')
         self.assertIn('ole32.CoInitializeEx.restype = ctypes.c_long', src)
         self.assertIn('need_uninit = hr_co in (0, 1)', src)
         self.assertIn('ole32.CoUninitialize()', src)
-        self.assertIn('FocusMode.flushNotes', src)
-        self.assertIn('Scratchpad.flushSave', src)
+        self.assertIn('window.DesktopWindow.flushForClose(', src)
+        self.assertIn('harden_edgechrome_evaluate_js(', src)
+        self.assertIn('cancel_pending_evals(', src)
+        self.assertIn('PageLifecycle.flushAllDraftsAsync', dw_src)
+        self.assertIn('FocusMode.flushNotes', dw_src)
+        self.assertIn('Scratchpad.flushSave', dw_src)
+        self.assertIn("Store.flush({ waitMobileSync: true, reason: 'close' })", dw_src)
         self.assertIn('def is_app_server_healthy(', src)
 
         # 不引入 pywebview 运行时也能独立验证健康检查逻辑

@@ -272,7 +272,7 @@
   }
   function flushPendingSave() {
     if (isActivelyDrawing()) endAllActiveInteractions();
-    if (annotSaveTimer || annotDirty) commitAnnotSave();
+    return (annotSaveTimer || annotDirty) ? commitAnnotSave() : true;
   }
   function syncContext(forceReload, pageArg) {
     var nextCtx = resolveCurrentContext(pageArg), changed = !currentCtx || currentCtx.key !== nextCtx.key, studyChanged = !currentCtx || currentCtx.isStudyPage !== nextCtx.isStudyPage;

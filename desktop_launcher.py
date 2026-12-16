@@ -10,7 +10,8 @@ desktop_launcher.py — 高考英语 AI 学习系统 · 桌面独立客户端启
   4. 绑定生命周期：窗口关闭时自动释放后台服务端口
 """
 
-from concurrent.futures import Future
+from concurrent.futures import Future, TimeoutError as FutureTimeout
+import json
 import math
 import os
 import sys
@@ -56,9 +57,6 @@ def _load_webview():
         import webview as _wv
         webview = _wv
     return webview
-
-
-# 注：公开版已因隐私考虑剥离个人本地网关自动拉起逻辑。
 
 
 def _maybe_run_initial_migration(profile_dir):
@@ -119,6 +117,12 @@ class _Win32FullscreenController:
         self._applying = False
         self._hooked = False
         self._recheck_timer = None
+        self._recheck_tick_delegate = None
+        self._bound_native = None
+        self._ui_thread_id = None
+        self._activated_delegate = None
+        self._size_changed_delegate = None
+        self._disposed_delegate = None
         self._saved_state = None
         self._saved_style = None
         self._saved_size = None
@@ -130,28 +134,47 @@ class _Win32FullscreenController:
     def has_native(self):
         return sys.platform == 'win32' and self._native() is not None
 
+    @staticmethod
+    def _make_event_handler(target_obj, fn):
+        if target_obj is None or not hasattr(target_obj, 'GetType'):
+            return fn
+        try:
+            from System import EventHandler
+            return EventHandler(fn)
+        except Exception:
+            return fn
+
     def attach(self):
         if self._hooked or not self.has_native():
             return False
         native = self._native()
+        if getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+            return False
         try:
-            from System import Action
             import System.Windows.Forms as WinForms
+            attached = [False]
 
             def _bind():
-                if self._hooked:
+                if self._hooked or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
                     return
                 self._hooked = True
+                self._bound_native = native
+                self._ui_thread_id = threading.get_ident()
                 # 首次建立前记录 pywebview 预先保存的还原尺寸
                 self._snapshot_from_native(native, WinForms)
-                native.Activated += self._on_activated
-                native.SizeChanged += self._on_size_changed
-                native.Disposed += self._on_disposed
+                self._activated_delegate = self._make_event_handler(native, self._on_activated)
+                self._size_changed_delegate = self._make_event_handler(native, self._on_size_changed)
+                self._disposed_delegate = self._make_event_handler(native, self._on_disposed)
+                native.Activated += self._activated_delegate
+                native.SizeChanged += self._size_changed_delegate
+                native.Disposed += self._disposed_delegate
                 if self._desired:
                     self._apply_ui(True, force=True)
+                attached[0] = True
 
-            native.Invoke(Action(_bind))
-            return True
+            if not _invoke_ui_control(native, _bind, ui_thread_id=self._ui_thread_id):
+                return False
+            return attached[0]
         except Exception:
             return False
 
@@ -174,25 +197,67 @@ class _Win32FullscreenController:
             self._saved_location = native.Location
 
     def _on_disposed(self, _sender, _args):
-        if self._recheck_timer is not None:
+        self._hooked = False
+        native = self._bound_native or self._native()
+        ui_tid = self._ui_thread_id
+        act_dlg = self._activated_delegate
+        sz_dlg = self._size_changed_delegate
+        disp_dlg = self._disposed_delegate
+        timer = self._recheck_timer
+        tick_dlg = self._recheck_tick_delegate
+        self._bound_native = None
+        self._ui_thread_id = None
+        self._activated_delegate = None
+        self._size_changed_delegate = None
+        self._disposed_delegate = None
+        self._recheck_timer = None
+        self._recheck_tick_delegate = None
+
+        on_ui_thread = (
+            (ui_tid is None or threading.get_ident() == ui_tid)
+            and (native is None or not getattr(native, 'InvokeRequired', False))
+        )
+        if native is not None and on_ui_thread:
+            for attr, dlg in (
+                ('Activated', act_dlg),
+                ('SizeChanged', sz_dlg),
+                ('Disposed', disp_dlg),
+            ):
+                if dlg is None:
+                    continue
+                try:
+                    if attr == 'Activated':
+                        native.Activated -= dlg
+                    elif attr == 'SizeChanged':
+                        native.SizeChanged -= dlg
+                    elif attr == 'Disposed':
+                        native.Disposed -= dlg
+                except Exception:
+                    pass
+        if timer is not None and on_ui_thread:
             try:
-                self._recheck_timer.Stop()
-                self._recheck_timer.Dispose()
+                if tick_dlg is not None:
+                    timer.Tick -= tick_dlg
             except Exception:
                 pass
-            self._recheck_timer = None
+            try:
+                timer.Stop()
+                timer.Dispose()
+            except Exception:
+                pass
 
     def _on_activated(self, _sender, _args):
         if not self._desired or self._applying:
             return
         native = self._native()
-        if native is not None:
-            try:
-                import System.Windows.Forms as WinForms
-                if getattr(native, 'is_fullscreen', False) and self._matches_screen_fullscreen(native, WinForms):
-                    return
-            except Exception:
-                pass
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+            return
+        try:
+            import System.Windows.Forms as WinForms
+            if getattr(native, 'is_fullscreen', False) and self._matches_screen_fullscreen(native, WinForms):
+                return
+        except Exception:
+            pass
         self._apply_ui(True, force=True)
         self._schedule_recheck()
 
@@ -200,7 +265,7 @@ class _Win32FullscreenController:
         if not self._desired or self._applying:
             return
         native = self._native()
-        if native is None:
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
             return
         try:
             import System.Windows.Forms as WinForms
@@ -213,14 +278,16 @@ class _Win32FullscreenController:
 
     def _schedule_recheck(self, delay_ms=110):
         native = self._native()
-        if native is None:
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
             return
         try:
             import System.Windows.Forms as WinForms
             if self._recheck_timer is None:
                 timer = WinForms.Timer()
-                timer.Tick += self._on_recheck_tick
+                tick_dlg = self._make_event_handler(timer, self._on_recheck_tick)
+                timer.Tick += tick_dlg
                 self._recheck_timer = timer
+                self._recheck_tick_delegate = tick_dlg
             else:
                 self._recheck_timer.Stop()
             self._recheck_timer.Interval = int(delay_ms)
@@ -236,13 +303,14 @@ class _Win32FullscreenController:
         if not self._desired or self._applying:
             return
         native = self._native()
-        if native is not None:
-            try:
-                import System.Windows.Forms as WinForms
-                if getattr(native, 'is_fullscreen', False) and self._matches_screen_fullscreen(native, WinForms):
-                    return
-            except Exception:
-                pass
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+            return
+        try:
+            import System.Windows.Forms as WinForms
+            if getattr(native, 'is_fullscreen', False) and self._matches_screen_fullscreen(native, WinForms):
+                return
+        except Exception:
+            pass
         self._apply_ui(True, force=True)
 
     def _screen_bounds(self, native, WinForms):
@@ -271,18 +339,19 @@ class _Win32FullscreenController:
         if not self.has_native():
             return self._desired
         native = self._native()
+        if getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+            return self._desired
         result = [self._desired]
         try:
-            from System import Action
             import System.Windows.Forms as WinForms
 
             def _check():
+                if getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+                    return
+                self._ui_thread_id = threading.get_ident()
                 result[0] = self._matches_screen_fullscreen(native, WinForms)
 
-            if getattr(native, 'InvokeRequired', False):
-                native.Invoke(Action(_check))
-            else:
-                _check()
+            _invoke_ui_control(native, _check, ui_thread_id=self._ui_thread_id)
         except Exception:
             pass
         return result[0]
@@ -291,19 +360,20 @@ class _Win32FullscreenController:
         target = bool(enabled)
         self._desired = target
         native = self._native()
-        if native is None:
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
             return False
         try:
-            from System import Action
+            applied = [False]
 
             def _run():
-                self._apply_ui(target, force=force)
+                if getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+                    return
+                self._ui_thread_id = threading.get_ident()
+                applied[0] = bool(self._apply_ui(target, force=force))
 
-            if getattr(native, 'InvokeRequired', False):
-                native.Invoke(Action(_run))
-            else:
-                _run()
-            return True
+            if not _invoke_ui_control(native, _run, ui_thread_id=self._ui_thread_id):
+                return False
+            return applied[0]
         except Exception:
             return False
 
@@ -399,10 +469,10 @@ class _Win32FullscreenController:
 
     def _apply_ui(self, target, force=False):
         if self._applying:
-            return
+            return False
         native = self._native()
-        if native is None:
-            return
+        if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
+            return False
         self._applying = True
         try:
             import ctypes
@@ -423,7 +493,7 @@ class _Win32FullscreenController:
             if target:
                 if native.WindowState == WinForms.FormWindowState.Minimized:
                     if not is_foreground:
-                        return
+                        return False
                     native.WindowState = WinForms.FormWindowState.Normal
 
                 if not getattr(native, 'is_fullscreen', False):
@@ -459,6 +529,11 @@ class _Win32FullscreenController:
                 elif force:
                     self._apply_dwm_and_taskbar(hwnd, True)
             else:
+                if self._recheck_timer is not None:
+                    try:
+                        self._recheck_timer.Stop()
+                    except Exception:
+                        pass
                 self._snapshot_from_native(native, WinForms)
                 self._apply_dwm_and_taskbar(hwnd, False)
                 style = self._saved_style if self._saved_style is not None else WinForms.FormBorderStyle.Sizable
@@ -471,11 +546,77 @@ class _Win32FullscreenController:
                 native.is_fullscreen = False
                 flags = self.SWP_NOZORDER | self.SWP_NOACTIVATE | self.SWP_FRAMECHANGED | self.SWP_SHOWWINDOW
                 b = native.Bounds
+                hwnd = native.Handle.ToInt64()
                 user32.SetWindowPos(wintypes.HWND(hwnd), wintypes.HWND(0), b.X, b.Y, b.Width, b.Height, flags)
+            return True
         except Exception:
-            pass
+            return False
         finally:
             self._applying = False
+
+
+def _invoke_ui_control(control, fn, ui_thread_id=None, abort_check=None, timeout=2.5):
+    """安全地在 WinForms UI 线程执行回调，避免销毁期 InvokeRequired=False 误判与同步 Invoke 永久阻塞。"""
+    if control is None:
+        return False
+    if getattr(control, 'IsDisposed', False) or getattr(control, 'Disposing', False):
+        return False
+    if abort_check is not None and abort_check():
+        return False
+    try:
+        if getattr(control, 'InvokeRequired', False):
+            from System import Action
+            if hasattr(control, 'BeginInvoke'):
+                done = threading.Event()
+                failed = [False]
+
+                def _trampoline():
+                    try:
+                        if (
+                            getattr(control, 'IsDisposed', False)
+                            or getattr(control, 'Disposing', False)
+                            or (abort_check is not None and abort_check())
+                        ):
+                            failed[0] = True
+                            return
+                        fn()
+                    except Exception:
+                        failed[0] = True
+                    finally:
+                        done.set()
+
+                control.BeginInvoke(Action(_trampoline))
+                deadline = (time.monotonic() + float(timeout)) if timeout is not None else None
+                step = 0.005
+                while not done.wait(step):
+                    if (
+                        getattr(control, 'IsDisposed', False)
+                        or getattr(control, 'Disposing', False)
+                        or (abort_check is not None and abort_check())
+                    ):
+                        return False
+                    if deadline is not None and time.monotonic() >= deadline:
+                        return False
+                    if step < 0.04:
+                        step = min(0.04, step * 2.0)
+                return not failed[0]
+            control.Invoke(Action(fn))
+            return True
+
+        # WinForms 控件句柄销毁后 InvokeRequired 会在任意线程返回 False；
+        # 仅当确在已记录的 UI 线程且句柄有效时才允许直接执行。
+        if ui_thread_id is not None and threading.get_ident() != ui_thread_id:
+            return False
+        if not getattr(control, 'IsHandleCreated', True):
+            return False
+        if getattr(control, 'IsDisposed', False) or getattr(control, 'Disposing', False):
+            return False
+        if abort_check is not None and abort_check():
+            return False
+        fn()
+        return True
+    except Exception:
+        return False
 
 
 class DesktopApi:
@@ -486,8 +627,23 @@ class DesktopApi:
         self._fullscreen_lock = threading.Lock()
         self._win32_fs = None
 
+    def _is_native_closing(self):
+        native = getattr(self._window, 'native', None) if self._window is not None else None
+        return bool(
+            native is not None
+            and (getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False))
+        )
+
+    def _is_closing_or_disposing(self):
+        if self._is_native_closing():
+            return True
+        guard = getattr(self, '_close_guard', None)
+        return bool(guard is not None and (getattr(guard, 'saving', False) or getattr(guard, 'ready', False)))
+
     def bind_window(self, window):
         self._window = window
+        if self._is_closing_or_disposing():
+            return
         if sys.platform == 'win32' and getattr(window, 'native', None) is not None:
             if self._win32_fs is None or self._win32_fs._window is not window:
                 self._win32_fs = _Win32FullscreenController(window, initial_fullscreen=self._fullscreen)
@@ -512,10 +668,14 @@ class DesktopApi:
         with self._fullscreen_lock:
             if self._window is None:
                 return {'ok': False, 'error': '桌面窗口尚未就绪'}
+            if self._is_closing_or_disposing():
+                return {'ok': False, 'error': '桌面窗口正在关闭'}
             try:
                 if self._has_win32_helper():
                     helper = self._ensure_win32_helper()
                     actual = helper.is_actually_fullscreen()
+                    if self._is_closing_or_disposing():
+                        return {'ok': False, 'error': '桌面窗口正在关闭'}
                     # 若当前逻辑全屏但 Win 键已打断原生全屏，优先恢复全屏而非反向退出
                     if self._fullscreen and not actual:
                         target = True
@@ -524,6 +684,10 @@ class DesktopApi:
                     if helper.set_fullscreen(target, force=True):
                         self._fullscreen = target
                         return {'ok': True, 'fullscreen': self._fullscreen}
+                    return {
+                        'ok': False,
+                        'error': '桌面窗口正在关闭' if self._is_closing_or_disposing() else '全屏切换失败，请稍后重试',
+                    }
                 self._window.toggle_fullscreen()
                 self._fullscreen = not self._fullscreen
                 return {'ok': True, 'fullscreen': self._fullscreen}
@@ -535,9 +699,13 @@ class DesktopApi:
         with self._fullscreen_lock:
             if self._window is None:
                 return {'ok': False, 'error': '桌面窗口尚未就绪'}
+            if self._is_closing_or_disposing():
+                return {'ok': False, 'error': '桌面窗口正在关闭'}
             if self._has_win32_helper():
                 helper = self._ensure_win32_helper()
                 actual = helper.is_actually_fullscreen()
+                if self._is_closing_or_disposing():
+                    return {'ok': False, 'error': '桌面窗口正在关闭'}
                 if target == self._fullscreen and actual == target:
                     return {'ok': True, 'fullscreen': self._fullscreen}
                 try:
@@ -546,6 +714,10 @@ class DesktopApi:
                         return {'ok': True, 'fullscreen': self._fullscreen}
                 except Exception:
                     return {'ok': False, 'error': '全屏切换失败，请稍后重试'}
+                return {
+                    'ok': False,
+                    'error': '桌面窗口正在关闭' if self._is_closing_or_disposing() else '全屏切换失败，请稍后重试',
+                }
             if target == self._fullscreen:
                 return {'ok': True, 'fullscreen': self._fullscreen}
             try:
@@ -555,18 +727,20 @@ class DesktopApi:
             except Exception:
                 return {'ok': False, 'error': '全屏切换失败，请稍后重试'}
 
+    def request_close_app(self):
+        guard = getattr(self, '_close_guard', None)
+        if guard is None:
+            return {'ok': False, 'error': '桌面退出功能尚未就绪，请稍后重试。'}
+        # 立即向 JS 确认收到请求。原生窗口不在 pywebview API 调用线程内关闭。
+        return guard.request_close()
+
     def close_app(self):
-        if self._window is None:
-            return {'ok': False, 'error': '桌面窗口尚未就绪'}
-        try:
-            self._window.destroy()
-            return {'ok': True}
-        except Exception as e:
-            return {'ok': False, 'error': str(e) or '关闭窗口失败，请稍后重试'}
+        # 向尚未刷新脚本的客户端保留旧桥接名称，不允许它绕过保存保护。
+        return self.request_close_app()
 
     def get_system_info(self):
         fs = self._fullscreen
-        if self._has_win32_helper() and self._win32_fs is not None:
+        if not self._is_closing_or_disposing() and self._has_win32_helper() and self._win32_fs is not None:
             fs = self._win32_fs.is_actually_fullscreen()
         return {
             'is_desktop': True,
@@ -621,71 +795,77 @@ class DesktopApi:
         except Exception as exc:
             return {'ok': False, 'error': '缺少图像处理模块：' + str(exc)}
 
+        if self._is_closing_or_disposing():
+            return {'ok': False, 'error': '桌面窗口正在关闭'}
+
         native = self._window.native
+        ui_tid = getattr(self._win32_fs, '_ui_thread_id', None) if self._win32_fs is not None else None
         png_bytes = None
         method = ''
 
-        # 通道 A：WebView2 CoreWebView2.CapturePreviewAsync（零窗口遮挡、无 DPI 错位）
+        # 通道 A：WebView2 CoreWebView2.CapturePreviewAsync（零窗口遮挡、无 DPI 错位；
+        # 纯轮询 Task.IsCompleted，不向 .NET ThreadPool 暴露 Python 委托，杜绝关窗期间 0xE0434352 崩溃）
         try:
-            from System import Action
             from System.IO import MemoryStream
 
-            done_ev = threading.Event()
-            holder = {'bytes': None, 'error': None}
+            holder = {'task': None, 'ms': None, 'error': None}
 
             def _start_capture():
                 ms = None
-                transferred = False
                 try:
                     browser = getattr(native, 'browser', None)
                     control = getattr(browser, 'webview', None)
                     core = getattr(control, 'CoreWebView2', None)
                     if core is None:
                         holder['error'] = 'CoreWebView2 尚未初始化'
-                        done_ev.set()
                         return
                     from Microsoft.Web.WebView2.Core import CoreWebView2CapturePreviewImageFormat
                     ms = MemoryStream()
-                    task = core.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, ms)
-                    awaiter = task.GetAwaiter()
-
-                    def _on_complete():
-                        try:
-                            awaiter.GetResult()
-                            ms.Position = 0
-                            holder['bytes'] = bytes(ms.ToArray())
-                        except Exception as inner_exc:
-                            holder['error'] = str(inner_exc)
-                        finally:
-                            try:
-                                ms.Dispose()
-                            except Exception:
-                                pass
-                            done_ev.set()
-
-                    if awaiter.IsCompleted:
-                        transferred = True
-                        _on_complete()
-                    else:
-                        awaiter.OnCompleted(Action(_on_complete))
-                        transferred = True
+                    holder['task'] = core.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, ms)
+                    holder['ms'] = ms
                 except Exception as inner_exc:
-                    if ms is not None and not transferred:
+                    if ms is not None:
                         try:
                             ms.Dispose()
                         except Exception:
                             pass
                     holder['error'] = str(inner_exc)
-                    done_ev.set()
 
-            if getattr(native, 'InvokeRequired', False):
-                native.Invoke(Action(_start_capture))
-            else:
-                _start_capture()
-
-            if done_ev.wait(3.5) and holder['bytes']:
-                png_bytes = holder['bytes']
-                method = 'webview2'
+            if self._is_closing_or_disposing():
+                return {'ok': False, 'error': '桌面窗口正在关闭'}
+            dispatched = _invoke_ui_control(
+                native,
+                _start_capture,
+                ui_thread_id=ui_tid,
+                abort_check=self._is_closing_or_disposing,
+                timeout=1.5,
+            )
+            task = holder['task'] if dispatched else None
+            ms = holder['ms'] if dispatched else None
+            if task is not None and ms is not None:
+                deadline = time.monotonic() + 3.5
+                step = 0.005
+                while not getattr(task, 'IsCompleted', False):
+                    if self._is_closing_or_disposing() or time.monotonic() >= deadline:
+                        break
+                    time.sleep(step)
+                    if step < 0.02:
+                        step = min(0.02, step * 2.0)
+                if getattr(task, 'IsCompleted', False):
+                    try:
+                        if getattr(task, 'IsFaulted', False):
+                            _ = getattr(task, 'Exception', None)
+                        elif not getattr(task, 'IsCanceled', False):
+                            ms.Position = 0
+                            png_bytes = bytes(ms.ToArray())
+                            method = 'webview2'
+                    except Exception:
+                        png_bytes = None
+                    finally:
+                        try:
+                            ms.Dispose()
+                        except Exception:
+                            pass
         except Exception:
             png_bytes = None
 
@@ -701,8 +881,9 @@ class DesktopApi:
                 png_bytes = None
 
         if full_img is None:
+            if self._is_closing_or_disposing():
+                return {'ok': False, 'error': '桌面窗口正在关闭'}
             try:
-                from System import Action
                 from System.Drawing import Point
                 from PIL import ImageGrab
 
@@ -718,10 +899,14 @@ class DesktopApi:
                     geom['width'] = int(sz.Width)
                     geom['height'] = int(sz.Height)
 
-                if getattr(native, 'InvokeRequired', False):
-                    native.Invoke(Action(_read_geom))
-                else:
-                    _read_geom()
+                if not _invoke_ui_control(
+                    native,
+                    _read_geom,
+                    ui_thread_id=ui_tid,
+                    abort_check=self._is_closing_or_disposing,
+                    timeout=1.5,
+                ):
+                    return {'ok': False, 'error': '桌面窗口正在关闭'}
 
                 if geom.get('width', 0) > 0 and geom.get('height', 0) > 0:
                     bbox = (
@@ -793,11 +978,14 @@ class DesktopApi:
 
 
 class CloseSaveGuard:
-    """收到本次保存成功的回执后，才允许桌面窗口关闭。"""
+    """网页关闭键和系统关窗共用一个保存与关窗事务。"""
     def __init__(self, window, timeout=8.0):
         self.window = window
         self.timeout = timeout
         self._lock = threading.Lock()
+        self._seq = 0
+        self._receipt = None
+        self._dispatching = False
         self.saving = False
         self.ready = False
 
@@ -805,56 +993,85 @@ class CloseSaveGuard:
         with self._lock:
             if self.ready or not self.window.events.loaded.is_set():
                 return True
-            should_start = not self.saving
-            if should_start:
-                self.saving = True
-        if should_start:
-            threading.Thread(target=self._flush, daemon=True).start()
-        # 原生界面线程需要继续处理脚本和数据库的回调。
+        self.request_close()
+        # 原生界面线程必须继续处理脚本和 IndexedDB 回调。
         return False
 
-    def _flush(self):
-        # 脚本派发返回时，草稿和学习记录可能仍在写入。每次关窗只等自己的回执。
-        receipt = Future()
-        notice = '学习记录尚未确认保存，窗口已保留。请稍后重试关闭，或在设置中导出待保存数据。'
+    def request_close(self):
+        with self._lock:
+            if self.saving or self.ready:
+                return {'ok': True, 'pending': True}
+            if not self.window.events.loaded.is_set():
+                return {'ok': False, 'error': '学习页面尚未就绪，请稍后重试。'}
+            if self._dispatching:
+                return {'ok': False, 'error': '学习页面还在处理上一次保存，请稍后重试。'}
+            self._seq += 1
+            token = self._seq
+            receipt = self._receipt = Future()
+            self.saving = True
+            self._dispatching = True
+        # 先开始限时等候，再向 WebView 派发；其同步派发本身也可能不返回。
+        threading.Thread(target=self._finish, args=(token, receipt), daemon=True).start()
+        threading.Thread(target=self._dispatch, args=(token, receipt), daemon=True).start()
+        return {'ok': True, 'pending': True}
 
+    def _dispatch(self, token, receipt):
         def receive(value):
-            if not receipt.done():
-                receipt.set_result(value)
+            with self._lock:
+                if self._receipt is receipt and not receipt.done():
+                    receipt.set_result(value)
 
         try:
             self.window.evaluate_js(
-                "(async function(){"
-                "var dr={ok:true};"
-                "if(window.PageLifecycle&&typeof PageLifecycle.flushAllDraftsAsync==='function'){dr=await PageLifecycle.flushAllDraftsAsync();}"
-                "else if(window.PageLifecycle&&typeof PageLifecycle.flushAllDrafts==='function'){dr=PageLifecycle.flushAllDrafts();}"
-                "else{"
-                "try{if(window.FocusMode&&typeof FocusMode.flushNotes==='function')FocusMode.flushNotes();}catch(e){}"
-                "try{if(window.Scratchpad&&typeof Scratchpad.flushSave==='function')Scratchpad.flushSave();}catch(e){}"
-                "}"
-                "if(dr&&dr.ok===false)return {ok:false,pending:true,error:dr.error||'草稿落盘失败'};"
-                "if(!window.Store)return {ok:true,pending:false};"
-                "try{return await Store.flush({waitMobileSync:true,reason:'close'});}catch(e){return {ok:false,pending:true,error:String(e)};}})()",
+                "(window.DesktopWindow && typeof window.DesktopWindow.flushForClose === 'function'"
+                f" ? window.DesktopWindow.flushForClose({token})"
+                " : Promise.resolve({ok:false,error:'退出脚本尚未载入，请刷新页面后重试。'}))",
                 callback=receive,
             )
-            saved = receipt.result(timeout=self.timeout)
-            if isinstance(saved, dict) and saved.get('ok') is True and not saved.get('pending'):
-                with self._lock:
-                    self.ready = True
-                notice = '学习记录已保存，但窗口未能关闭。请稍后重试。'
-                self.window.destroy()
-                return
         except Exception as exc:
-            # 原生关窗失败时，用户还会继续编辑，不能沿用上一次的放行状态。
-            with self._lock:
-                self.ready = False
-            print(f'[退出保存] {notice}（{type(exc).__name__}）')
+            print(f'[退出保存] 无法派发保存（{type(exc).__name__}）')
+            receive({'ok': False, 'error': '无法与学习页面通信，请稍后重试。'})
         finally:
             with self._lock:
-                self.saving = False
+                self._dispatching = False
 
+    def _finish(self, token, receipt):
+        message = None
         try:
-            self.window.evaluate_js(f"if(window.UI) UI.toast('{notice}');")
+            saved = receipt.result(timeout=self.timeout)
+            if not isinstance(saved, dict) or saved.get('ok') is not True or saved.get('pending'):
+                reason = saved.get('error') if isinstance(saved, dict) else None
+                message = '窗口已保留：' + (str(reason) if reason else '本次学习记录尚未确认保存，请稍后重试。')
+                return
+            with self._lock:
+                self.ready = True
+            # 原生事件重新进入 on_closing 时只放行，不二次刷新草稿。
+            self.window.destroy()
+            closed = getattr(self.window.events, 'closed', None)
+            if closed is not None and not closed.wait(1.0):
+                raise RuntimeError('native close did not complete')
+        except FutureTimeout:
+            message = '退出保存超时，窗口已保留。请稍后重试，或在设置中导出待保存数据。'
+        except Exception as exc:
+            print(f'[退出保存] 退出未完成（{type(exc).__name__}）')
+            message = '学习记录已保存，但窗口未能关闭。请稍后重试。'
+        finally:
+            with self._lock:
+                self._receipt = None
+                self.saving = False
+                if message is not None:
+                    self.ready = False
+            if message is not None:
+                self._show_failure(token, message)
+
+    def _show_failure(self, token, message):
+        # 不在锁内等待 WebView。旧回执迟到时不得改变新一轮状态。
+        try:
+            self.window.evaluate_js(
+                "if(window.DesktopWindow&&DesktopWindow.showCloseFailure)"
+                f" DesktopWindow.showCloseFailure({token},{json.dumps(message)});"
+                f"else if(window.UI) UI.toast({json.dumps(message)});"
+            )
         except Exception:
             pass
 
@@ -1015,6 +1232,7 @@ class _WebView2ShortcutGuard:
     def __init__(self, window, modifier_getter=None):
         self._window = window
         self._modifier_getter = modifier_getter or _read_win32_modifiers
+        self._ui_thread_id = None
         self._native = None
         self._control = None
         self._controller = None
@@ -1044,11 +1262,8 @@ class _WebView2ShortcutGuard:
             result[0] = self._apply_on_ui_thread(native)
 
         try:
-            if getattr(native, 'InvokeRequired', False):
-                from System import Action
-                native.Invoke(Action(_apply))
-            else:
-                _apply()
+            if not _invoke_ui_control(native, _apply, ui_thread_id=self._ui_thread_id):
+                return False
         except Exception as exc:
             print(f'[桌面快捷键] 应用 WebView2 快捷键守卫失败: {exc}')
             return False
@@ -1113,51 +1328,55 @@ class _WebView2ShortcutGuard:
             pass
 
     def _detach_init_completed(self):
-        if self._init_bound_control is not None and self._init_delegate is not None:
-            try:
-                self._init_bound_control.CoreWebView2InitializationCompleted -= self._init_delegate
-            except Exception:
-                pass
+        ctrl, dlg = self._init_bound_control, self._init_delegate
         self._init_bound_control = None
         self._init_delegate = None
+        if ctrl is not None and dlg is not None:
+            try:
+                ctrl.CoreWebView2InitializationCompleted -= dlg
+            except Exception:
+                pass
 
     def _on_core_init_completed(self, _sender, args):
         self._detach_init_completed()
         if args is not None and not getattr(args, 'IsSuccess', True):
             return
         native = self._native
-        if native is not None and not getattr(native, 'IsDisposed', False):
+        if native is not None and not getattr(native, 'IsDisposed', False) and not getattr(native, 'Disposing', False):
             try:
                 self._apply_on_ui_thread(native)
             except Exception:
                 pass
 
     def _detach_accelerator(self):
-        if self._accel_bound_controller is not None and self._accel_delegate is not None:
-            try:
-                self._accel_bound_controller.AcceleratorKeyPressed -= self._accel_delegate
-            except Exception:
-                pass
+        ctrl, dlg = self._accel_bound_controller, self._accel_delegate
         self._accel_bound_controller = None
         self._accel_delegate = None
+        if ctrl is not None and dlg is not None:
+            try:
+                ctrl.AcceleratorKeyPressed -= dlg
+            except Exception:
+                pass
 
     def _detach_control_keydown(self):
-        if self._keydown_bound_control is not None and self._keydown_delegate is not None:
-            try:
-                self._keydown_bound_control.KeyDown -= self._keydown_delegate
-            except Exception:
-                pass
+        ctrl, dlg = self._keydown_bound_control, self._keydown_delegate
         self._keydown_bound_control = None
         self._keydown_delegate = None
-
-    def _detach_context_menu(self):
-        if self._ctx_bound_core is not None and self._ctx_delegate is not None:
+        if ctrl is not None and dlg is not None:
             try:
-                self._ctx_bound_core.ContextMenuRequested -= self._ctx_delegate
+                ctrl.KeyDown -= dlg
             except Exception:
                 pass
+
+    def _detach_context_menu(self):
+        core, dlg = self._ctx_bound_core, self._ctx_delegate
         self._ctx_bound_core = None
         self._ctx_delegate = None
+        if core is not None and dlg is not None:
+            try:
+                core.ContextMenuRequested -= dlg
+            except Exception:
+                pass
 
     def _apply_context_menu_policy(self, core, settings):
         """非输入区完全禁止浏览器右键菜单，仅输入框保留纯文本编辑菜单；不可用时直接禁用默认右键。"""
@@ -1191,11 +1410,12 @@ class _WebView2ShortcutGuard:
     def _apply_on_ui_thread(self, native):
         if native is None or getattr(native, 'IsDisposed', False) or getattr(native, 'Disposing', False):
             return False
+        self._ui_thread_id = threading.get_ident()
         self._bind_disposed(native)
 
         browser = getattr(native, 'browser', None)
         control = getattr(browser, 'webview', None)
-        if control is None:
+        if control is None or getattr(control, 'IsDisposed', False) or getattr(control, 'Disposing', False):
             return False
         self._control = control
 
@@ -1420,19 +1640,39 @@ class _WebView2ShortcutGuard:
             except Exception:
                 pass
 
-    def _on_disposed(self, _sender, _args):
-        self.detach()
+    def _can_touch_ui_objects(self):
+        """仅在绑定时的 WinForms UI STA 线程且 InvokeRequired=False 时才允许解绑 COM/WinForms 委托。
 
-    def detach(self):
-        self._detach_accelerator()
-        self._detach_control_keydown()
-        self._detach_context_menu()
-        self._detach_init_completed()
-        if self._disposed_bound_native is not None and self._disposed_delegate is not None:
+        注意：WinForms Form/Control 在 Dispose 销毁 HWND 后，InvokeRequired 会在任意线程返回 False；
+        因此必须先校验精确的 UI 线程 ID（_ui_thread_id），杜绝后台线程/MainThread 误触 COM `-=`。"""
+        if self._ui_thread_id is not None and threading.get_ident() != self._ui_thread_id:
+            return False
+        for obj in (
+            self._native,
+            self._disposed_bound_native,
+            self._control,
+            self._keydown_bound_control,
+            self._init_bound_control,
+        ):
+            if obj is None:
+                continue
             try:
-                self._disposed_bound_native.Disposed -= self._disposed_delegate
+                if getattr(obj, 'InvokeRequired', False):
+                    return False
             except Exception:
-                pass
+                return False
+        return True
+
+    def _clear_references(self):
+        self._ui_thread_id = None
+        self._accel_bound_controller = None
+        self._accel_delegate = None
+        self._keydown_bound_control = None
+        self._keydown_delegate = None
+        self._ctx_bound_core = None
+        self._ctx_delegate = None
+        self._init_bound_control = None
+        self._init_delegate = None
         self._disposed_bound_native = None
         self._disposed_delegate = None
         self._native = None
@@ -1445,6 +1685,28 @@ class _WebView2ShortcutGuard:
             with _SHORTCUT_GUARDS_LOCK:
                 if _SHORTCUT_GUARDS.get(id(win)) is self:
                     _SHORTCUT_GUARDS.pop(id(win), None)
+
+    def _on_disposed(self, _sender, _args):
+        self.detach()
+
+    def detach(self):
+        if not self._can_touch_ui_objects():
+            # 绝不在非 UI 线程调用 COM/WinForms `-=`；仅清空 Python 引用并注销登记。
+            self._clear_references()
+            return
+        self._detach_accelerator()
+        self._detach_control_keydown()
+        self._detach_context_menu()
+        self._detach_init_completed()
+        disp_native, disp_dlg = self._disposed_bound_native, self._disposed_delegate
+        self._disposed_bound_native = None
+        self._disposed_delegate = None
+        if disp_native is not None and disp_dlg is not None:
+            try:
+                disp_native.Disposed -= disp_dlg
+            except Exception:
+                pass
+        self._clear_references()
 
 
 def restore_desktop_shortcuts(window):
@@ -1462,6 +1724,174 @@ def restore_desktop_shortcuts(window):
     except Exception:
         print('[桌面快捷键] 本次未能启用快捷键白名单守卫，其他桌面功能仍可使用。')
         return False
+
+
+_EVAL_GUARDS_LOCK = threading.Lock()
+_EVAL_GUARDS = {}
+
+
+class _EdgeChromeEvalGuard:
+    """加固 pywebview EdgeChrome.evaluate_js，杜绝关窗瞬间非守护线程卡死在 semaphore.acquire()。
+
+    上游 pywebview 6.2.1 存在两处退出挂起风险：
+      1. EdgeChrome.evaluate_js 每次新建局部 Semaphore(0)，BrowserForm.on_close 释放的
+         self.browser.js_result_semaphore 从未被 evaluate_js 等待；
+      2. ContinueWith 直接读 task.Result 且绑在 syncContextTaskScheduler，一旦窗口关闭导致
+         Task 取消/异常或 WinForms 消息循环提前退出，semaphore 永不释放，js_bridge_call 的
+         非守护线程会永久阻塞并卡死 Python 进程退出（threading._shutdown）。
+    """
+
+    def __init__(self, window, native, browser, webview_ctrl):
+        self._window = window
+        self._form = native
+        self._browser = browser
+        self._webview = webview_ctrl
+        self._lock = threading.Lock()
+        self._pending = set()
+        self._closed = False
+        self._ui_thread_id = None
+
+    def _is_disposing(self):
+        for obj in (self._form, self._webview):
+            if obj is None:
+                continue
+            try:
+                if getattr(obj, 'IsDisposed', False) or getattr(obj, 'Disposing', False):
+                    return True
+            except Exception:
+                return True
+        return False
+
+    def cancel_pending(self):
+        with self._lock:
+            self._closed = True
+            waiters = list(self._pending)
+        for ev in waiters:
+            try:
+                ev.set()
+            except Exception:
+                pass
+
+    def evaluate_js(self, script, parse_json):
+        if self._closed or self._is_disposing():
+            return None
+        dispatched = threading.Event()
+        cancel_ev = threading.Event()
+        holder = {'task': None}
+        with self._lock:
+            if self._closed:
+                return None
+            self._pending.add(dispatched)
+            self._pending.add(cancel_ev)
+        try:
+            def _dispatch_on_ui():
+                self._ui_thread_id = threading.get_ident()
+                try:
+                    if self._closed or self._is_disposing():
+                        return
+                    if getattr(self._webview, 'CoreWebView2', None) is None:
+                        return
+                    # 不向 Task.ContinueWith 传递 Python 委托：窗口关闭进入 Py_FinalizeEx 时，
+                    # .NET ThreadPool 回调 Python 委托会引发 0xE0434352 未处理 CLR 异常或退出死锁。
+                    holder['task'] = self._webview.ExecuteScriptAsync(script)
+                except Exception:
+                    holder['task'] = None
+                finally:
+                    dispatched.set()
+
+            if self._closed or self._is_disposing():
+                return None
+            if getattr(self._webview, 'InvokeRequired', False):
+                from System import Action
+                if hasattr(self._webview, 'BeginInvoke'):
+                    self._webview.BeginInvoke(Action(_dispatch_on_ui))
+                    step = 0.002
+                    while not dispatched.wait(step):
+                        if self._closed or self._is_disposing():
+                            return None
+                        if step < 0.02:
+                            step = min(0.02, step * 2.0)
+                else:
+                    self._webview.Invoke(Action(_dispatch_on_ui))
+            else:
+                # 句柄已销毁时 InvokeRequired 也会在后台线程返回 False；仅当确实在 UI 线程或句柄存在时直接执行
+                if self._ui_thread_id is not None and threading.get_ident() != self._ui_thread_id:
+                    return None
+                if not getattr(self._webview, 'IsHandleCreated', True):
+                    return None
+                _dispatch_on_ui()
+
+            if self._closed or self._is_disposing():
+                return None
+            task = holder['task']
+            if task is None:
+                return None
+
+            step = 0.002
+            while not getattr(task, 'IsCompleted', False):
+                if self._closed or self._is_disposing():
+                    return None
+                if cancel_ev.wait(step):
+                    return None
+                if step < 0.02:
+                    step = min(0.02, step * 2.0)
+
+            if self._closed or self._is_disposing():
+                return None
+            if getattr(task, 'IsFaulted', False):
+                _ = getattr(task, 'Exception', None)
+                return None
+            if getattr(task, 'IsCanceled', False):
+                return None
+
+            raw = task.Result
+            if raw is None:
+                return None
+            decoded = json.loads(raw)
+            if parse_json and decoded is not None:
+                try:
+                    return json.loads(decoded)
+                except Exception:
+                    return decoded
+            return decoded
+        except Exception:
+            return None
+        finally:
+            with self._lock:
+                self._pending.discard(dispatched)
+                self._pending.discard(cancel_ev)
+
+
+def harden_edgechrome_evaluate_js(window):
+    """幂等加固 EdgeChrome.evaluate_js，使窗口关闭时在途脚本调用立刻安全返回而不阻塞退出。"""
+    if sys.platform != 'win32' or window is None:
+        return None
+    native = getattr(window, 'native', None)
+    browser = getattr(native, 'browser', None) if native is not None else None
+    webview_ctrl = getattr(browser, 'webview', None) if browser is not None else None
+    if browser is None or webview_ctrl is None:
+        return None
+    if not hasattr(webview_ctrl, 'ExecuteScriptAsync') or not hasattr(browser, 'evaluate_js'):
+        return None
+    key = id(window)
+    with _EVAL_GUARDS_LOCK:
+        existing = _EVAL_GUARDS.get(key)
+        if existing is not None and existing._browser is browser:
+            return existing
+        guard = _EdgeChromeEvalGuard(window, native, browser, webview_ctrl)
+        browser.evaluate_js = guard.evaluate_js
+        _EVAL_GUARDS[key] = guard
+        return guard
+
+
+def cancel_pending_evals(window):
+    """在窗口已关闭后唤醒所有在途 evaluate_js 等待者并注销登记（纯 Python，不触碰 COM/WinForms）。"""
+    if window is None:
+        return
+    with _EVAL_GUARDS_LOCK:
+        guard = _EVAL_GUARDS.pop(id(window), None)
+    if guard is not None:
+        guard.cancel_pending()
 
 
 def main():
@@ -1525,8 +1955,6 @@ def main():
     server_ready.wait(timeout=4.0)
     server_instance = server_holder['instance']
 
-    # 注：公开版已因隐私考虑剥离个人本地网关自动拉起逻辑。
-
     # 3. 创建桌面端原生应用窗口（山岚晴空底色对齐开屏首帧，避免启动瞬间的白屏/黑屏闪烁）
     api = DesktopApi(fullscreen=True)
     window = wv.create_window(
@@ -1546,6 +1974,7 @@ def main():
 
     def _on_window_ready():
         api.bind_window(window)
+        harden_edgechrome_evaluate_js(window)
         restore_desktop_shortcuts(window)
 
     if hasattr(window.events, 'shown'):
@@ -1555,11 +1984,7 @@ def main():
     cleanup_lock = threading.Lock()
     cleaned_up = {'done': False}
 
-    def _cleanup_resources():
-        with cleanup_lock:
-            if cleaned_up['done']:
-                return
-            cleaned_up['done'] = True
+    def _cleanup_shortcut_guard():
         with _SHORTCUT_GUARDS_LOCK:
             guard = _SHORTCUT_GUARDS.pop(id(window), None)
         if guard is not None:
@@ -1567,6 +1992,12 @@ def main():
                 guard.detach()
             except Exception:
                 pass
+
+    def _cleanup_resources():
+        with cleanup_lock:
+            if cleaned_up['done']:
+                return
+            cleaned_up['done'] = True
         if server_instance is not None:
             try:
                 server_instance.shutdown()
@@ -1584,10 +2015,15 @@ def main():
                     pass
 
     def on_closed():
+        # 注意：on_closed 在 pywebview 后台线程执行，与 UI 线程 FormClosed/_shutdown/Disposed 并发，
+        # 严禁在此跨线程解绑 WebView2/WinForms 委托；快捷键守卫由 UI 线程 native.Disposed 解绑，
+        # 并在 wv.start() 返回后的 finally 中兜底清理引用。
+        cancel_pending_evals(window)
         print("\n[退出处理] 窗口已关闭，正在清理后台资源...")
         _cleanup_resources()
 
     close_save_guard = CloseSaveGuard(window)
+    api._close_guard = close_save_guard
     window.events.closing += close_save_guard.on_closing
     window.events.closed += on_closed
 
@@ -1601,6 +2037,8 @@ def main():
             icon=icon_to_use
         )
     finally:
+        cancel_pending_evals(window)
+        _cleanup_shortcut_guard()
         _cleanup_resources()
 
 

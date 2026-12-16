@@ -90,7 +90,7 @@
     var bridge = api();
     var mine = fsSeq.current();
     if (button) button.hidden = !bridge;
-    if (closeBtn) closeBtn.hidden = !(bridge && typeof bridge.close_app === 'function');
+    if (closeBtn) closeBtn.hidden = !(bridge && (typeof bridge.request_close_app === 'function' || typeof bridge.close_app === 'function'));
     if (bridge && typeof bridge.get_system_info === 'function') {
       Promise.resolve().then(function () {
         return bridge.get_system_info();
@@ -172,9 +172,93 @@
   }
 
   var CLOSE_TIMEOUT_MS = 8000;
+  var nativePending = false;
+  var nativeStatusTimer = null;
+  var lastNativeToken = 0;
+  var closeUiSeq = 0;
+
+  function setClosePending(pending) {
+    nativePending = pending;
+    if (nativeStatusTimer !== null) global.clearTimeout(nativeStatusTimer);
+    nativeStatusTimer = null;
+    if (closeBtn) {
+      closeBtn.disabled = pending;
+      closeBtn.setAttribute('aria-busy', String(pending));
+      closeBtn.setAttribute('aria-label', pending ? '正在保存学习记录' : '退出学习系统');
+      closeBtn.textContent = pending ? '…' : '✕';
+      closeBtn.title = pending ? '正在保存并退出…' : '保存并退出桌面客户端';
+    }
+    if (pending) {
+      // 即使桥接消息丢失，也恢复按钮。JS 不凭超时授权原生关窗。
+      nativeStatusTimer = global.setTimeout(function () {
+        showCloseFailure(lastNativeToken, '还未收到退出确认，窗口已保留。请稍后重试。');
+      }, CLOSE_TIMEOUT_MS + 3000);
+    }
+  }
+
+  function showCloseFailure(token, message) {
+    if (typeof token === 'number' && token < lastNativeToken) return;
+    if (typeof token === 'number') lastNativeToken = token;
+    closeUiSeq++;
+    setClosePending(false);
+    if (global.UI && typeof UI.toast === 'function') UI.toast(message);
+  }
+
+  function saveForClose(isCancelled) {
+    return Promise.resolve().then(function () {
+      if (global.PageLifecycle && typeof PageLifecycle.flushAllDraftsAsync === 'function') {
+        return PageLifecycle.flushAllDraftsAsync();
+      }
+      if (global.PageLifecycle && typeof PageLifecycle.flushAllDrafts === 'function') {
+        return PageLifecycle.flushAllDrafts();
+      }
+      if (global.FocusMode && typeof FocusMode.flushNotes === 'function') FocusMode.flushNotes();
+      if (global.Scratchpad && typeof Scratchpad.flushSave === 'function' && Scratchpad.flushSave() === false) {
+        return { ok: false, error: '草稿纸尚未保存，请稍后重试。' };
+      }
+      return { ok: true };
+    }).then(function (drafts) {
+      if (isCancelled && isCancelled()) return { ok: false, aborted: true };
+      if (drafts === false || (drafts && drafts.ok === false)) {
+        return { ok: false, error: (drafts && drafts.error) || '手写答卷或草稿尚未保存完成。' };
+      }
+      if (global.Store && typeof Store.flush === 'function') return Store.flush({ waitMobileSync: true, reason: 'close' });
+      return { ok: false, error: '学习记录存储尚未就绪，请稍后重试。' };
+    });
+  }
+
+  function flushForClose(token) {
+    if (token < lastNativeToken) return Promise.resolve({ ok: false, error: '本次退出请求已过期。' });
+    lastNativeToken = token;
+    setClosePending(true);
+    return saveForClose(function () {
+      return token !== lastNativeToken || !nativePending;
+    }).catch(function (error) {
+      return { ok: false, error: (error && error.message) || '保存学习记录失败。' };
+    });
+  }
+
+  function requestNativeClose(bridge) {
+    if (nativePending) return Promise.resolve({ ok: false, busy: true });
+    setClosePending(true);
+    var request = ++closeUiSeq;
+    return Promise.resolve().then(function () {
+      return bridge.request_close_app();
+    }).then(function (res) {
+      if (!res || res.ok !== true) throw new Error((res && res.error) || '退出请求未被接收，请重试。');
+      // pending 只表示请求已接收，不表示保存完成或窗口已关闭。
+      return { ok: true, pending: true };
+    }).catch(function (error) {
+      var message = error && error.message || '退出请求未被接收，请重试。';
+      if (request === closeUiSeq) showCloseFailure(lastNativeToken, message);
+      return { ok: false, error: message };
+    });
+  }
 
   function closeApp(opts) {
     var bridge = api();
+    if (bridge && typeof bridge.request_close_app === 'function') return requestNativeClose(bridge);
+    // 旧壳兼容路径：没有新事务桥接时仍先落盘；新壳不进入这条路径。
     if (closeLock.isBusy()) return Promise.resolve({ ok: false, busy: true });
     if (!bridge || typeof bridge.close_app !== 'function') {
       return Promise.resolve({ ok: false, error: '当前环境不支持直接关闭窗口' });
@@ -186,24 +270,7 @@
       if (closeBtn) closeBtn.disabled = true;
       var aborted = false;
       var timer = null;
-      var workPromise = Promise.resolve().then(function () {
-        if (global.PageLifecycle && typeof PageLifecycle.flushAllDraftsAsync === 'function') {
-          return PageLifecycle.flushAllDraftsAsync();
-        }
-        if (global.PageLifecycle && typeof PageLifecycle.flushAllDrafts === 'function') {
-          return PageLifecycle.flushAllDrafts();
-        }
-        try { if (global.FocusMode && typeof FocusMode.flushNotes === 'function') FocusMode.flushNotes(); } catch (e) {}
-        try { if (global.Scratchpad && typeof Scratchpad.flushSave === 'function') Scratchpad.flushSave(); } catch (e) {}
-        return { ok: true };
-      }).then(function (draftRes) {
-        if (aborted) return { ok: false, aborted: true };
-        if (draftRes && draftRes.ok === false) {
-          throw new Error(draftRes.error || '手写答卷或草稿尚未保存完成');
-        }
-        if (global.Store && typeof Store.flush === 'function') return Store.flush({ waitMobileSync: true, reason: 'close' });
-        return { ok: true, pending: false };
-      }).then(function (saved) {
+      var workPromise = saveForClose(function () { return aborted; }).then(function (saved) {
         if (aborted) return { ok: false, aborted: true };
         if (!saved || !saved.ok || saved.pending) {
           throw new Error((saved && (saved.error || saved.reason)) || '学习记录尚未保存');
@@ -294,6 +361,8 @@
     toggleFullscreen: toggleFullscreen,
     setFullscreen: setFullscreen,
     closeApp: closeApp,
+    flushForClose: flushForClose,
+    showCloseFailure: showCloseFailure,
     captureViewportRect: captureViewportRect
   };
 })(window);

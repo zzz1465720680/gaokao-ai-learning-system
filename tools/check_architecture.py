@@ -150,8 +150,10 @@ def check_a3_lifecycle_sot():
     for rel, needle in (
         ('js/ui/app.js', 'PageLifecycle.runCleanups(current)'),
         ('js/ui/app.js', 'PageLifecycle.flushAllDrafts()'),
-        ('js/ui/desktop-window.js', 'PageLifecycle.flushAllDrafts()'),
-        ('desktop_launcher.py', 'PageLifecycle.flushAllDrafts()'),
+        # 原生窗口也走这一条 JS 保存链，不在 Python 里复写草稿/Store 调用。
+        ('js/ui/desktop-window.js', 'PageLifecycle.flushAllDraftsAsync()'),
+        ('js/ui/desktop-window.js', 'flushForClose: flushForClose'),
+        ('desktop_launcher.py', 'window.DesktopWindow.flushForClose('),
     ):
         txt = read_text(rel)
         if needle not in txt:
