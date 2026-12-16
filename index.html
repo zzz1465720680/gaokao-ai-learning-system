@@ -11,19 +11,19 @@
 <link rel="preload" as="image" type="image/webp" href="assets/boot-splash-hero.webp?v=20261126-splash-4" media="(min-width: 641px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="assets/boot-splash-mobile.webp?v=20261126-splash-4" media="(max-width: 640px)" fetchpriority="high">
 <link rel="stylesheet" href="css/boot-splash.css?v=20261204-perf-1">
-<link rel="stylesheet" href="css/style.css?v=20261209-text-sel-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/style.css?v=20261209-text-sel-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 <link rel="stylesheet" href="css/course-content.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/subjects.css?v=20261209-scroll-perf-1" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/reading-room.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/subjects.css?v=20261209-scroll-perf-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
+<link rel="stylesheet" href="css/reading-room.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 <link rel="stylesheet" href="css/science-reading.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/ink-layers.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/study-assist.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/question-followup.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/navigation.css?v=20261215-cleanup-1" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/navigation.css?v=20261215-cleanup-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 <link rel="stylesheet" href="css/chinese-workbench.css?v=20261214-topbar-1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/star-map.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/focus-mode.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/focus-mode.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 <link rel="stylesheet" href="css/scratchpad.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/handwriting-pad.css?v=20261214-ink-rw2" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/handwriting-ime.css?v=20261215-eraser-1" media="print" onload="this.media='all'" data-defer-css>
@@ -31,8 +31,8 @@
 <link rel="stylesheet" href="css/doubt-annotator.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/word-lookup.css?v=20261214-ink-rw1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="css/extracurricular.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/scene-backdrop.css?v=20261214-topbar-1" media="print" onload="this.media='all'" data-defer-css>
-<link rel="stylesheet" href="css/dark-lamp-paper.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css>
+<link rel="stylesheet" href="css/scene-backdrop.css?v=20261214-topbar-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
+<link rel="stylesheet" href="css/dark-lamp-paper.css?v=20261214-classroom-5" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 </head>
 <body>
 
@@ -157,11 +157,11 @@
 <script src="js/core/storage_db.js?v=20260930-1" defer></script>
 <script src="js/core/store.js?v=20261215-bugfix-2" defer></script>
 <script src="js/core/async_utils.js?v=20261128-arch-2" defer></script>
-<script src="js/core/lazy_data.js?v=20261208-fast-boot-2" defer></script>
+<script src="js/core/lazy_data.js?v=20261216-study-pack-1" defer></script>
 <script src="js/core/fuzhou_sun.js?v=20261127-scenes-1" defer></script>
 <script src="js/core/engine.js?v=20261125-round1-plan-1" defer></script>
   <script src="js/core/exam_methods.js?v=20261213-methods-1" defer></script>
-<script src="js/core/review_policy.js?v=20261213-methods-1" defer></script>
+<script src="js/core/review_policy.js?v=20261216-study-pack-1" defer></script>
 <script src="js/core/question_engine.js?v=20261125-maint-1" defer></script>
 <script src="js/core/lesson_contract.js?v=20261125-maint-1" defer></script>
 <script src="js/core/ai.js?v=20261209-grade-equiv-3" defer></script>
@@ -171,7 +171,7 @@
 <script type="application/x-lazy-data" data-lazy-key="taskContracts" data-url="js/data/taskContracts.js?v=20260920-2"></script>
 <script src="js/core/curriculum_runtime.js?v=20260920-2" defer></script>
 <script src="js/data/courseContent.js?v=20260920-2" defer></script>
-<script src="js/core/course_content.js?v=20261215-bugfix-2" defer></script>
+<script src="js/core/course_content.js?v=20261216-study-pack-1" defer></script>
 <script src="js/core/lesson.js?v=20261125-maint-1" defer></script>
 <script type="application/x-lazy-data" data-lazy-key="speechOutput" data-url="js/data/speechOutput.js?v=20261206a"></script>
 <script src="js/core/speech_output.js?v=20261206a" defer></script>
@@ -182,11 +182,13 @@
 <script src="js/data/chinese.js?v=20261203-morning-1" defer></script>
 <script src="js/data/subjectConnections.js?v=20260921-5" defer></script>
 <script src="js/data/biologyContentPlugins.js?v=biology-calibration-evidence-plugin-20261007" defer></script>
-<script src="js/data/unifiedLessons.js?v=20261213-methods-2" defer></script>
+<!-- 首屏只取得课程目录、编排与证据索引；正文、旧理科讲解和真题按课读取。 -->
+<script src="js/data/studyCatalog.js?v=study-1fb932fa3f191a8ded8f" defer></script>
+<script src="js/core/study_packs.js?v=20261216-study-pack-1" defer></script>
 <script src="js/data/reviewBriefs.js?v=20261215-public-1" defer></script>
-<script src="js/core/subjects.js?v=20261215-hw-only-1" defer></script>
-<script src="js/core/review_selector.js?v=20261213-methods-1" defer></script>
-<script src="js/core/qbank5.js?v=20261125-maint-1" defer></script>
+<script src="js/core/subjects.js?v=20261216-study-pack-1" defer></script>
+<script src="js/core/review_selector.js?v=20261216-study-pack-1" defer></script>
+<script src="js/core/qbank5.js?v=20261216-study-pack-1" defer></script>
 <script type="application/x-lazy-data" data-lazy-key="importedPapers" data-url="js/data/importedPapers.js?v=20260921-1"></script>
 <script src="js/core/papers.js?v=20261208-fast-boot-1" defer></script>
 <script src="js/data/physicsChecks.js?v=20260921-2" defer></script>
@@ -201,59 +203,12 @@
 <script src="assets/vendor/katex/katex.min.js" defer></script>
 <script src="assets/vendor/katex/auto-render.min.js" defer></script>
 <!-- UI 层 -->
-<script src="js/ui/dom.js?v=20261211-4mod-1" defer></script>
+<script src="js/ui/dom.js?v=20261216-course-viewport-1" defer></script>
 <script src="js/ui/page-lifecycle.js?v=20261216-close-single-1" defer></script>
 <script src="js/ui/ink-session.js?v=20261215-eraser-2" defer></script>
 <script src="js/ui/ink-engine.js?v=20261215-eraser-2" defer></script>
 <script src="js/ui/reference-panels.js?v=20261206a" defer></script>
 <script type="application/x-lazy-data" data-lazy-key="teachingGuides" data-url="js/data/teachingGuides.js?v=20261206a"></script>
-<script src="js/data/scienceGuideSeed.js?v=module-interface-20261008" defer></script>
-<script src="js/data/scienceBaseModuleManifest.js?v=module-interface-20261008" defer></script>
-<script src="js/data/scienceModuleManifest.js?v=science-modules-20261007" defer></script>
-<script src="js/core/science-guide-modules.js?v=20261120-perf-fs-2" defer></script>
-<script src="js/data/science-modules/legacy-science-001.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-002.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-003.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-004.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-005.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-006.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-007.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-008.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-009.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-010.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-011.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-012.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-013.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-014.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-015.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-016.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-017.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-018.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-019.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-020.js?v=20261029-bio-lesson3-v2" defer></script>
-<script src="js/data/science-modules/legacy-science-021.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-022.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-023.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-024.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-025.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-026.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-027.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-028.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-029.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-030.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-031.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-032.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-033.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/legacy-science-034.js?v=module-interface-20261008" defer></script>
-<script src="js/data/science-modules/biology-microbiology-evidence-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-cell-engineering-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-embryos-dna-tools-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-expression-verification-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-biosafety-microscopy-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-observation-controls-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-quantitative-experiments-five.js?v=science-modules-20261007" defer></script>
-<script src="js/data/science-modules/biology-calibration-evidence-four.js?v=science-modules-20261007" defer></script>
-<script src="js/core/science-guide-modules-finish.js?v=science-modules-20261007" defer></script>
 <script src="js/ui/pages-dashboard.js?v=20261210-examdate-1" defer></script>
 <script src="js/ui/pages-plan.js?v=20261119-settings-redesign-1" defer></script>
 <script src="js/ui/pages-kb.js?v=20260921-1" defer></script>
@@ -316,6 +271,6 @@
 <script type="application/x-lazy-data" data-lazy-key="extracurricular" data-url="js/data/extracurricularData.js?v=20261203-crypto-v2"></script>
 <script src="js/ui/pages-extracurricular.js?v=20261203-glm54-1" defer></script>
 <script src="js/ui/scene-backdrop.js?v=20261209-banana3-25d-5" defer></script>
-<script src="js/ui/app.js?v=20261215-cleanup-1" defer></script>
+<script src="js/ui/app.js?v=20261216-study-pack-1" defer></script>
 </body>
 </html>

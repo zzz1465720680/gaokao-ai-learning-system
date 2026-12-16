@@ -763,6 +763,9 @@ def main():
     ok, compiled = builder.build(check_only=args.check_only, custom_out=args.out)
     if not ok:
         sys.exit(1)
+    if not args.check_only and args.out is None:
+        from build_study_packs import main as refresh_study_packs
+        refresh_study_packs([])
 
     if args.json_out:
         with open(args.json_out, "w", encoding="utf-8") as f:

@@ -23,21 +23,6 @@
     speechOutput: { globalKey: 'SPEECH_OUTPUT', fallbackUrl: 'js/data/speechOutput.js' }
   };
 
-  /* 闲时预载顺序：先小后大，逐个错峰加载，避免抢占首屏交互主线程 */
-  var PRELOAD_ORDER = [
-    'speechOutput',
-    'importedPapers',
-    'solidGeometryFigures',
-    'taskMaterials',
-    'physicsKinematicsFigures',
-    'extracurricular',
-    'teachingGuides',
-    'wordList3500',
-    'taskContracts',
-    'chineseWorkbench',
-    'questionBank5'
-  ];
-
   /* 各路由所需懒加载数据包（blocking: true 表示页面主体强依赖该数据包） */
   var PAGE_DEPS = {
     topicTest: { keys: ['questionBank5', 'wordList3500'], blocking: true },
@@ -45,14 +30,13 @@
     'chinese-workbench': { keys: ['chineseWorkbench'], blocking: true },
     extracurricular: { keys: ['extracurricular'], blocking: true },
     speechOutput: { keys: ['speechOutput', 'wordList3500'], blocking: true },
-    courses: { keys: ['questionBank5'], blocking: false },
     papers: { keys: ['questionBank5', 'importedPapers'], blocking: false },
     paperStudy: { keys: ['wordList3500', 'importedPapers', 'physicsKinematicsFigures'], blocking: false },
     remediationStudy: { keys: ['wordList3500'], blocking: false },
     settings: { keys: ['questionBank5'], blocking: false },
     mastery: { keys: ['questionBank5'], blocking: false },
-    physicsStudy: { keys: ['questionBank5', 'physicsKinematicsFigures'], blocking: false },
-    subjectStudy: { keys: ['questionBank5', 'wordList3500', 'physicsKinematicsFigures', 'solidGeometryFigures'], blocking: false },
+    physicsStudy: { keys: ['physicsKinematicsFigures'], blocking: true },
+    subjectStudy: { keys: ['physicsKinematicsFigures', 'solidGeometryFigures'], blocking: true },
     physicsCheck: { keys: ['questionBank5'], blocking: false },
     courseStudy: { keys: ['wordList3500', 'teachingGuides', 'taskContracts', 'taskMaterials'], blocking: false },
     courseMaterials: { keys: ['wordList3500', 'teachingGuides', 'taskContracts', 'taskMaterials'], blocking: false },
@@ -61,13 +45,15 @@
     plan: { keys: ['taskContracts'], blocking: false },
     dashboard: { keys: ['taskContracts'], blocking: false },
     records: { keys: ['wordList3500'], blocking: false },
+    wrong: { keys: ['questionBank5'], blocking: false },
+    review: { keys: ['questionBank5'], blocking: false },
+    reviewQueue: { keys: ['questionBank5'], blocking: false },
     progress: { keys: ['wordList3500'], blocking: false }
   };
 
   var urlCache = null;
   var inflight = Object.create(null);
   var failedMap = Object.create(null);
-  var preloadStarted = false;
   var LOAD_TIMEOUT_MS = 15000;
 
   function doc() {
@@ -97,7 +83,9 @@
     return REGISTRY[key] ? REGISTRY[key].fallbackUrl : '';
   }
 
+  function isLessonKey(key) { return typeof key === 'string' && key.indexOf('lesson:') === 0; }
   function isLoaded(key) {
+    if (isLessonKey(key)) return !!global.StudyPacks && StudyPacks.loaded(key.slice(7));
     var entry = REGISTRY[key];
     if (!entry) return true;
     return global[entry.globalKey] !== undefined && global[entry.globalKey] !== null;
@@ -123,6 +111,12 @@
   }
 
   function ensure(key, opts) {
+    if (isLessonKey(key)) {
+      return StudyPacks.ensure(key.slice(7)).then(function (res) {
+        if (res.ok) delete failedMap[key]; else failedMap[key] = res.error;
+        return { ok: res.ok, key: key, error: res.error || '', cached: !!res.skipped };
+      });
+    }
     if (!REGISTRY[key] || isLoaded(key)) {
       delete failedMap[key];
       return Promise.resolve({ ok: true, key: key, cached: true });
@@ -188,8 +182,63 @@
     return p;
   }
 
+  function selectedPacks(page) {
+    var packs = global.StudyPacks, state = global.Store && Store.get ? Store.get() : null;
+    if (!packs || !state) return [];
+    var ui = state.ui || {}, id = '', sid = '', ids = [];
+    if (page === 'courseStudy') {
+      id = String(ui.contentContext || '');
+      if (id.indexOf('K:') === 0) ids.push(id.slice(2));
+    } else if (page === 'physicsStudy' || page === 'subjectStudy') {
+      sid = page === 'physicsStudy' ? 'physics' : ui.studySubject;
+      if (!sid && global.Subjects && Subjects.active) sid = Subjects.active();
+      id = page === 'physicsStudy' ? ui.physicsLesson : (ui.subjectLessons || {})[sid];
+      if (!id && global.SubjectLearning && SubjectLearning.get) {
+        var learner = SubjectLearning.get(sid);
+        if (learner && learner.next) { var next = learner.next(); id = next && next.id; }
+      }
+      if (id) ids.push(id);
+    } else if (page === 'paperStudy' && global.Papers && Papers.get) {
+      var paper = Papers.get(ui.paperId);
+      if (paper && Array.isArray(paper.questions)) paper.questions.forEach(function (q) {
+        if (q && q.knowledge_id) ids.push(q.knowledge_id);
+      });
+    } else if (page === 'remediationStudy' && global.Remediation && Remediation.state) {
+      var wrong = Remediation.state()[ui.remediationId];
+      if (wrong && wrong.knowledge_id) ids.push(wrong.knowledge_id);
+    } else if (page === 'scienceCompletion') {
+      var done = ui.scienceCompletion || {};
+      if (done.id || done.kid) ids.push(done.id || done.kid);
+    } else if (page === 'englishCompletion') {
+      var english = ui.englishCompletion || {};
+      var ctx = String(english.contextId || english.id || '');
+      if (ctx.indexOf('K:') === 0) ids.push(ctx.slice(2));
+    }
+    return Array.from(new Set(ids.filter(packs.known)));
+  }
+
+  function prepareForPage(page) {
+    if (global.StudyPacks) StudyPacks.retain(selectedPacks(page));
+  }
+
+  function pageScopeKey(page) {
+    return page + '|' + selectedPacks(page).join(',');
+  }
+
   function pageSpec(page) {
-    return PAGE_DEPS[page] || null;
+    var plain = PAGE_DEPS[page] || {};
+    var ids = selectedPacks(page), keys = (plain.keys || []).slice();
+    // 学习记录中的旧错题可能只存题号；实际打开记录时才回查整库，保留旧备份兼容。
+    if (page === 'records' && global.StudyPacks) keys.push('questionBank5');
+    if (page === 'subjectStudy' && global.StudyPacks && global.Store) {
+      var sid = (Store.get().ui || {}).studySubject;
+      if (sid === 'math') keys = ['solidGeometryFigures'];
+      else if (sid === 'physics') keys = ['physicsKinematicsFigures'];
+      else keys = [];
+    }
+    ids.forEach(function (id) { keys.push('lesson:' + id); });
+    // 先等当课内容以及已声明的配套图，再展示可写、可选中正文；不在阅读中换根节点。
+    return keys.length ? { keys: keys, blocking: plain.blocking || ids.length > 0 } : null;
   }
 
   function missingKeysForPage(page) {
@@ -235,39 +284,6 @@
     });
   }
 
-  function scheduleIdleStep(idx) {
-    if (idx >= PRELOAD_ORDER.length) return;
-    var key = PRELOAD_ORDER[idx];
-    function runNext() {
-      if (isLoaded(key)) {
-        scheduleIdleStep(idx + 1);
-        return;
-      }
-      ensure(key).then(function () {
-        if (typeof global.setTimeout === 'function') {
-          global.setTimeout(function () { scheduleIdleStep(idx + 1); }, 180);
-        } else {
-          scheduleIdleStep(idx + 1);
-        }
-      });
-    }
-    if (typeof global.requestIdleCallback === 'function') {
-      try {
-        global.requestIdleCallback(runNext, { timeout: 2000 });
-        return;
-      } catch (e) {}
-    }
-    if (typeof global.setTimeout === 'function') {
-      global.setTimeout(runNext, idx === 0 ? 350 : 250);
-    }
-  }
-
-  function scheduleIdlePreload() {
-    if (preloadStarted || !canInjectScript()) return;
-    preloadStarted = true;
-    scheduleIdleStep(0);
-  }
-
   global.LazyData = {
     isLoaded: isLoaded,
     ensure: ensure,
@@ -278,6 +294,7 @@
     isReadyForPage: isReadyForPage,
     isBlockingPage: isBlockingPage,
     ensureForPage: ensureForPage,
-    scheduleIdlePreload: scheduleIdlePreload
+    prepareForPage: prepareForPage,
+    pageScopeKey: pageScopeKey
   };
 })(typeof window !== 'undefined' ? window : this);

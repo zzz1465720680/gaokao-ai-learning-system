@@ -205,4 +205,4 @@ python -X utf8 tools/check_doc_links.py --strict
 | 已隔离旧 AI 改写题 | <!--fact:qbank.archived_ai-->488<!--/fact--> | `qbank.archived_ai` |
 | 旧理科课程（数/物/化/生） | <!--fact:legacy.math-->162<!--/fact--> / <!--fact:legacy.physics-->196<!--/fact--> / <!--fact:legacy.chemistry-->193<!--/fact--> / <!--fact:legacy.biology-->168<!--/fact-->，合计 <!--fact:legacy.science_total-->719<!--/fact--> | `legacy.*` |
 | 英语旧版知识点 / 精讲 / 单科题库 | <!--fact:legacy.english_kps-->244<!--/fact--> / <!--fact:legacy.english_guides-->141<!--/fact--> / <!--fact:legacy.english_qbank-->303<!--/fact--> | `legacy.english_*` |
-| `index.html` 脚本 / 样式表 | <!--fact:frontend.scripts-->158<!--/fact--> / <!--fact:frontend.stylesheets-->23<!--/fact--> | `frontend.*` |
+| `index.html` 脚本 / 样式表 | <!--fact:frontend.scripts-->112<!--/fact--> / <!--fact:frontend.stylesheets-->23<!--/fact--> | `frontend.*` |

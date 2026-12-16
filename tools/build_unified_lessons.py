@@ -897,6 +897,9 @@ def main(argv=None):
     curriculum = build_curriculum(sources)
     _, data_by_id, routed_items = validate_lessons(sources, curriculum=curriculum)
     write_output(data_by_id, curriculum, routed_items=routed_items)
+    if OUTPUT_PATH == ROOT / 'js' / 'data' / 'unifiedLessons.js':
+        from build_study_packs import main as refresh_study_packs
+        refresh_study_packs([])
     print('[完成] 统一课程数据层构建成功。')
     return 0
 

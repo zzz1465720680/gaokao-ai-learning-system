@@ -264,81 +264,124 @@
     return badge(status, map[status] || '');
   }
 
-  /* ---------------- 长页数学公式视口优先 + 空闲分批排版 ---------------- */
-  var mathObs = null, mathIdleId = 0, mathIdleRic = false;
+  /* 长课按真实段落排版，保留同一份阅读 DOM；弹窗/小组件走原同步入口。 */
+  var mathJob = null;
   function cancelMathProgressive() {
-    if (mathObs) { try { mathObs.disconnect(); } catch (e) {} mathObs = null; }
-    if (mathIdleId) {
-      try {
-        if (mathIdleRic && typeof global.cancelIdleCallback === 'function') global.cancelIdleCallback(mathIdleId);
-        else if (typeof global.clearTimeout === 'function') global.clearTimeout(mathIdleId);
-      } catch (e) {}
-      mathIdleId = 0; mathIdleRic = false;
+    var job = mathJob;
+    if (!job) return;
+    mathJob = null;
+    if (job.observer) job.observer.disconnect();
+    if (job.timer) {
+      if (job.idle && global.cancelIdleCallback) global.cancelIdleCallback(job.timer);
+      else if (global.clearTimeout) global.clearTimeout(job.timer);
     }
+  }
+  function flushMathProgressive() {
+    var job = mathJob;
+    if (!job) return;
+    cancelMathProgressive();
+    if (!job.root.isConnected) return;
+    job.pending.forEach(function (unit) { if (unit.isConnected) job.render(unit); });
+  }
+  if (global.addEventListener) {
+    global.addEventListener('beforeprint', flushMathProgressive);
+    global.addEventListener('keydown', function (event) {
+      // 先让浏览器原生查找可以匹配排版后的公式，不拦截浏览器行为。
+      if ((event.ctrlKey || event.metaKey) && !event.altKey && String(event.key).toLowerCase() === 'f') flushMathProgressive();
+    }, true);
   }
   function renderMathProgressive(root, opts, glueFn) {
     if (!global.renderMathInElement || !root) return;
-    var txt = root.textContent || '';
-    if (txt.indexOf('$') < 0 && txt.indexOf('\\') < 0) return;
-    var canProg = (typeof global.IntersectionObserver === 'function' && typeof root.getBoundingClientRect === 'function' &&
-      typeof global.innerHeight === 'number' && global.innerHeight > 0 && (root.id === 'view' || txt.length > 4000));
-    if (!canProg) { global.renderMathInElement(root, opts); if (glueFn) glueFn(root); return; }
-    var raw = root.querySelectorAll('section, article, .card, .science-card, .science-section, .lesson-section, .question-card, .study-card, details');
-    var blocks = [];
-    for (var i = 0; i < raw.length; i++) {
-      var n = raw[i], covered = false, p = n && n.parentNode;
-      while (p && p !== root) { if (blocks.indexOf(p) >= 0) { covered = true; break; } p = p.parentNode; }
-      if (n && !covered) blocks.push(n);
+    function render(unit) {
+      global.renderMathInElement(unit, opts);
+      if (glueFn) glueFn(unit);
     }
-    if (blocks.length < 6) { global.renderMathInElement(root, opts); if (glueFn) glueFn(root); return; }
+    if (root.id !== 'view' || !root.isConnected || !root.ownerDocument ||
+        typeof root.ownerDocument.createTreeWalker !== 'function' || typeof global.IntersectionObserver !== 'function') {
+      if (/[$\\]/.test(root.textContent || '')) render(root);
+      return;
+    }
     cancelMathProgressive();
-    function doOne(el) {
-      if (!el || (el.getAttribute && el.getAttribute('data-math-rendered') === '1')) return;
-      var t = el.textContent || '';
-      if (t.indexOf('$') >= 0 || t.indexOf('\\') >= 0) { global.renderMathInElement(el, opts); if (glueFn) glueFn(el); }
-      if (el.setAttribute) el.setAttribute('data-math-rendered', '1');
-    }
-    var limit = (global.innerHeight || 900) * 1.45, deferred = [];
-    for (var k = 0; k < blocks.length; k++) {
-      var blk = blocks[k], bt = blk.textContent || '';
-      if (bt.indexOf('$') < 0 && bt.indexOf('\\') < 0) continue;
-      var top = 0; try { top = blk.getBoundingClientRect().top; } catch (e) {}
-      if (top <= limit) doOne(blk); else deferred.push(blk);
-    }
-    if (!deferred.length) return;
-    var pending = new Set(deferred);
-    var obs = new global.IntersectionObserver(function (entries) {
-      for (var j = 0; j < entries.length; j++) {
-        var ent = entries[j];
-        if (!ent || !ent.isIntersecting) continue;
-        obs.unobserve(ent.target);
-        if (pending.has(ent.target)) { pending.delete(ent.target); if (ent.target.isConnected) doOne(ent.target); }
+    var walker = root.ownerDocument.createTreeWalker(root, 4); // SHOW_TEXT
+    var readingUnit = 'p,li,td,th,h1,h2,h3,h4,h5,h6,summary,figcaption,blockquote';
+    var ignore = '.katex,script,style,pre,code,textarea,select,option,noscript,math';
+    var units = new Set();
+    var text;
+    while ((text = walker.nextNode())) {
+      if (!/[$\\]/.test(text.nodeValue || '')) continue;
+      var parent = text.parentElement;
+      if (!parent || !parent.closest || parent.closest(ignore)) continue;
+      var unit = parent.closest(readingUnit) || parent;
+      if (!root.contains(unit) || unit === root) {
+        // 极少数直接挂在视图根的公式也不能漏排。
+        render(root);
+        return;
       }
-      if (pending.size === 0 && mathObs === obs) cancelMathProgressive();
-    }, { rootMargin: '420px 0px 420px 0px' });
-    mathObs = obs;
-    deferred.forEach(function (blk) { obs.observe(blk); });
-    function nextChunk() {
-      if (mathObs !== obs || pending.size === 0) { if (mathObs === obs) cancelMathProgressive(); return; }
-      var work = function () {
-        mathIdleId = 0;
-        if (mathObs !== obs) return;
-        var it = pending.values(), c = 0;
-        while (c < 2) {
-          var step = it.next(); if (step.done) break;
-          pending.delete(step.value);
-          try { obs.unobserve(step.value); } catch (e) {}
-          if (step.value && step.value.isConnected) doOne(step.value);
-          c++;
-        }
-        if (pending.size > 0) nextChunk(); else cancelMathProgressive();
-      };
-      if (typeof global.requestIdleCallback === 'function') { mathIdleRic = true; mathIdleId = global.requestIdleCallback(work, { timeout: 600 }); }
-      else if (typeof global.setTimeout === 'function') { mathIdleRic = false; mathIdleId = global.setTimeout(work, 45); }
+      units.add(unit);
     }
-    nextChunk();
+    if (!units.size) return;
+    // 防止 p/列表或表格内重叠覆盖，且统一读完所有几何数据后才修改 DOM。
+    var blocks = [];
+    units.forEach(function (unit) {
+      var parent = unit.parentElement;
+      while (parent && parent !== root && !units.has(parent)) parent = parent.parentElement;
+      if (parent !== root) return;
+      var rect = unit.getBoundingClientRect();
+      var height = global.innerHeight || 900;
+      var distance = rect.height ? Math.max(-rect.bottom, rect.top - height, 0) : Infinity;
+      blocks.push({ unit: unit, distance: distance });
+    });
+    blocks.sort(function (a, b) { return a.distance - b.distance; });
+    var job = { root: root, pending: new Set(), observer: null, timer: 0, idle: false, render: render };
+    var clock = global.performance && global.performance.now ? function () { return global.performance.now(); } : Date.now;
+    var start = clock();
+    for (var i = 0; i < blocks.length; i++) {
+      if (i < 20 && blocks[i].distance <= 260 && (i < 2 || clock() - start < 9)) render(blocks[i].unit);
+      else job.pending.add(blocks[i].unit);
+    }
+    if (!job.pending.size) return;
+    mathJob = job;
+    function take(unit) {
+      if (!job.pending.delete(unit)) return;
+      if (job.observer) job.observer.unobserve(unit);
+      if (unit.isConnected) render(unit);
+    }
+    // 可视区域变化优先排；长课一次最多排几块，交还主线程后再处理。
+    var visible = new Set();
+    job.observer = new global.IntersectionObserver(function (entries) {
+      if (mathJob !== job) return;
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && job.pending.has(entry.target)) visible.add(entry.target);
+        else visible.delete(entry.target);
+      });
+    }, { rootMargin: '360px 0px 360px 0px' });
+    job.pending.forEach(function (unit) { job.observer.observe(unit); });
+    function schedule() {
+      if (!job.pending.size || !root.isConnected) { if (mathJob === job) cancelMathProgressive(); return; }
+      function run(deadline) {
+        job.timer = 0;
+        if (mathJob !== job || !root.isConnected) { if (mathJob === job) cancelMathProgressive(); return; }
+        var started = clock(), count = 0;
+        do {
+          var near = visible.values().next();
+          var unit = near.done ? job.pending.values().next().value : near.value;
+          if (!unit) break;
+          visible.delete(unit);
+          take(unit);
+          count++;
+        } while (count < 6 && clock() - started < 7 && (!deadline || deadline.timeRemaining() > 1));
+        schedule();
+      }
+      if (global.requestIdleCallback) {
+        job.idle = true;
+        job.timer = global.requestIdleCallback(run, { timeout: visible.size ? 80 : 250 });
+      } else {
+        job.idle = false;
+        job.timer = global.setTimeout(run, 20);
+      }
+    }
+    schedule();
   }
-
   function parseMultiBlanks(stemText) {
     var s = String(stemText || '');
     var re = /_{2,}|＿{2,}/g;

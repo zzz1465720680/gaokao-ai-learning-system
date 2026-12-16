@@ -239,50 +239,55 @@
         }
         var page = Pages[current];
         if (!page) { current = 'today'; page = Pages.today; }
+        if (global.LazyData && LazyData.prepareForPage) LazyData.prepareForPage(current);
+        var lazyKey = global.LazyData && LazyData.pageScopeKey ? LazyData.pageScopeKey(current) : current;
         var lazyMissing = !!(global.LazyData && typeof LazyData.isReadyForPage === 'function' && !LazyData.isReadyForPage(current));
         var lazyBlocking = lazyMissing && typeof LazyData.isBlockingPage === 'function' && LazyData.isBlockingPage(current);
-        var lazyFailedInfo = lazyMissing ? lazyFailedByPage[current] : null;
+        var lazyFailedInfo = lazyMissing ? lazyFailedByPage[lazyKey] : null;
+        // 占位页不是可读课堂；异步成功以后用原来的进入方式恢复位置。
+        var contentRenderOpts = lazyBlocking ? { routeSwitch: !!opts.routeSwitch, resetScroll: !!opts.resetScroll }
+          : { routeSwitch: false, resetScroll: false };
         if (!lazyMissing) {
-          delete lazyFailedByPage[current];
-          delete lazyAutoRetriesByPage[current];
+          delete lazyFailedByPage[lazyKey];
+          delete lazyAutoRetriesByPage[lazyKey];
         }
         if (lazyMissing && !lazyFailedInfo && typeof LazyData.ensureForPage === 'function') {
           var targetPage = current;
           var seq = lazyRouteGuard.next(), initialInk = inkRevision();
           LazyData.ensureForPage(targetPage).then(function onPageData(res) {
-            if (!lazyRouteGuard.isCurrent(seq) || current !== targetPage) return;
+            if (!lazyRouteGuard.isCurrent(seq) || current !== targetPage || (LazyData.pageScopeKey && LazyData.pageScopeKey(current) !== lazyKey)) return;
             var stillMissing = !LazyData.isReadyForPage(targetPage);
             var interacting = !lazyBlocking && keepClassroomDom(initialInk);
             if (!res || res.ok === false || stillMissing) {
-              var retries = Number(lazyAutoRetriesByPage[targetPage]) || 0;
+              var retries = Number(lazyAutoRetriesByPage[lazyKey]) || 0;
               if (retries < 1) {
-                lazyAutoRetriesByPage[targetPage] = retries + 1;
+                lazyAutoRetriesByPage[lazyKey] = retries + 1;
                 if (typeof LazyData.clearFailures === 'function') {
                   LazyData.clearFailures(LazyData.missingKeysForPage(targetPage));
                 }
                 if (interacting) return LazyData.ensureForPage(targetPage).then(onPageData);
-                render({ routeSwitch: false, resetScroll: false });
+                render(contentRenderOpts);
                 return;
               }
-              lazyFailedByPage[targetPage] = {
+              lazyFailedByPage[lazyKey] = {
                 failed: (res && Array.isArray(res.failed) && res.failed.length)
                   ? res.failed
                   : LazyData.missingKeysForPage(targetPage).map(function (k) { return { key: k, error: 'load-error' }; })
               };
               if (lazyBlocking) {
-                render({ routeSwitch: false, resetScroll: false });
+                render(contentRenderOpts);
               }
               return;
             }
-            delete lazyFailedByPage[targetPage];
-            delete lazyAutoRetriesByPage[targetPage];
+            delete lazyFailedByPage[lazyKey];
+            delete lazyAutoRetriesByPage[lazyKey];
             if (!res.loaded || !res.loaded.length) return;
             if (!lazyBlocking) {
               var ae = document.activeElement;
               var editingInView = !!(ae && view && view.contains && view.contains(ae) && /^(INPUT|TEXTAREA|SELECT)$/i.test(ae.tagName || ''));
               if (editingInView || interacting) { refreshChrome(); return; }
             }
-            render({ routeSwitch: false, resetScroll: false });
+            render(contentRenderOpts);
           });
         }
         try {
@@ -298,12 +303,12 @@
                   type: 'button',
                   text: '重试加载',
                   onclick: function () {
-                    delete lazyFailedByPage[current];
-                    delete lazyAutoRetriesByPage[current];
+                    delete lazyFailedByPage[lazyKey];
+                    delete lazyAutoRetriesByPage[lazyKey];
                     if (global.LazyData && typeof LazyData.clearFailures === 'function') {
                       LazyData.clearFailures(LazyData.missingKeysForPage(current));
                     }
-                    render({ routeSwitch: false, resetScroll: false });
+                    render(contentRenderOpts);
                   }
                 }),
                 h('button.btn', {
@@ -372,7 +377,7 @@
         if (global.LearningUI && typeof LearningUI.attachQuestionStemDock === 'function') {
           try { LearningUI.attachQuestionStemDock(view); } catch (e) {}
         }
-        if (global.StudyExperience) StudyExperience.onPageRendered({ routeSwitch: !!opts.routeSwitch });
+        if (!lazyBlocking && global.StudyExperience) StudyExperience.onPageRendered({ routeSwitch: !!opts.routeSwitch });
         if (global.LearningUI && typeof LearningUI.syncQuestionStemDock === 'function') {
           try { LearningUI.syncQuestionStemDock(); } catch (e) {}
         }
@@ -665,7 +670,7 @@
    */
   function waitForAppStyles() {
     if (!document || typeof document.querySelectorAll !== 'function') return null;
-    var links = document.querySelectorAll('link[rel="stylesheet"][data-defer-css]');
+    var links = document.querySelectorAll('link[rel="stylesheet"][data-startup-css]');
     if (!links || !links.length) return null;
     var pending = [];
     for (var i = 0; i < links.length; i++) {
@@ -917,9 +922,6 @@
         }
         if (global.SceneBackdrop && typeof SceneBackdrop.schedulePreload === 'function') {
           SceneBackdrop.schedulePreload();
-        }
-        if (global.LazyData && typeof LazyData.scheduleIdlePreload === 'function') {
-          LazyData.scheduleIdlePreload();
         }
       }
     });

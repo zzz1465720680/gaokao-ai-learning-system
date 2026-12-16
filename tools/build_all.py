@@ -45,6 +45,7 @@ STEPS = [
     ('build_review_briefs.py', '靶向复习讲义数据层（js/data/reviewBriefs.js）', True),
     ('build_mobile_catalog.py', '手机端只读伴侣轻量课程目录', True),
     ('build_question_bank.py', '五科独立真题库（js/data/questionBank5.js）', True),
+    ('build_study_packs.py', '首屏课程索引和按课分包（保留题库及旧课）', True),
     ('build_chinese_data.py', '语文四大板块运行时数据层（跨学科阅读/逻辑/文言/潜台词）', True),
     ('build_extracurricular.py', '课外拓展微课书架与深度电子书数据层（js/data/extracurricularData.js）', True),
     ('check_repo_hygiene.py', '仓库卫生与文档事实锚点完工门禁', True),

@@ -556,6 +556,8 @@
     }
     var qb = global.QUESTION_BANK5;
     if (qb && qb.by_id && qb.by_id[qid]) return qb.by_id[qid];
+    var scoped = global.StudyPacks && StudyPacks.bankQuestion(qid);
+    if (scoped) return scoped;
     if (sid === 'physics') {
       var pcq = physicsCheckQuestionById(qid);
       if (pcq) return pcq;

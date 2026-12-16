@@ -36,6 +36,7 @@
     if(!isUnifiedEnglishLesson(kid))return null;
     var c=context(id);
     if(!((c.round || 1)>1))return null;
+    if(global.StudyPacks && StudyPacks.needs(kid))return c.reviewQuestions || null;
     if(Array.isArray(c.reviewQuestions) && c.reviewQuestions.length){
       if(global.Subjects && typeof Subjects.sanitizeReviewQuestions==='function'){
         return Subjects.sanitizeReviewQuestions('english',kid,c) || c.reviewQuestions;
@@ -44,7 +45,14 @@
     }
     if(global.Subjects && typeof Subjects.buildReviewQuestions==='function'){
       var picked=Subjects.buildReviewQuestions('english',kid,c);
-      if(picked && picked.length){c.reviewQuestions=picked;return picked;}
+      if(picked && picked.length){
+        c.reviewQuestions=picked;
+        if(global.StudyPacks && !c.incomingReconciled && global.ReviewPolicy && ReviewPolicy.consumeIncomingWrongs){
+          ReviewPolicy.consumeIncomingWrongs('english',kid,c);
+          Store.save();
+        }
+        return picked;
+      }
     }
     return null;
   }
@@ -614,7 +622,7 @@
   function retry(id){return Store.transaction(function(){var c=context(id);var prevHist={round:c.round,responses:c.responses,reflection:c.reflection,completedAt:c.completedAt,dueDate:c.dueDate || '',teaching:c.teaching || null,questionHints:c.questionHints || {},questionHelp:c.questionHelp || {},usedHintCount:c.usedHintCount || 0,hintExamples:c.hintExamples || {},exposures:c.exposures || {},exposureQuestions:c.exposureQuestions || {},reviewQuestions:Array.isArray(c.reviewQuestions)?c.reviewQuestions:[]};if(c.cooldownMeta)prevHist.cooldownMeta=c.cooldownMeta;if(Array.isArray(c.incomingWrongs) && c.incomingWrongs.length)prevHist.incomingWrongs=c.incomingWrongs;if(c.assignedIncomingWrongs)prevHist.assignedIncomingWrongs=c.assignedIncomingWrongs;
     if(c.incomingReconciled)prevHist.incomingReconciled=true;
     delete c.incomingReconciled;delete c.assignedIncomingWrongs;
-    c.history.push(clone(prevHist));c.round++;c.responses={};c.drafts={};c.completedAt='';c.dueDate='';c.reflection='';c.readDone=false;c.questionHints={};c.questionHelp={};c.usedHintCount=0;c.hintExamples={};c.hintUsed=false;c.teaching={stage:'concepts',example:0,practiceCount:1,selfCheck:'',visited:{}};delete c.reviewQuestions;delete c.cooldownMeta;delete c.routedDueRestore;c.incomingWrongs=[];if(id.slice(0,2)==='K:' && isUnifiedEnglishLesson(id.slice(2)) && global.Subjects && typeof Subjects.buildReviewQuestions==='function'){var kid=id.slice(2),RP=global.ReviewPolicy,prof=(RP && typeof RP.getReviewRoundProfile==='function')?RP.getReviewRoundProfile('english',kid,c):null;if(RP && typeof RP.getIncomingWrongs==='function' && (!prof || prof.mode!=='cooldown-reset')){c.incomingWrongs=RP.getIncomingWrongs('english',kid,c);}c.reviewQuestions=Subjects.buildReviewQuestions('english',kid,c);if(RP && typeof RP.consumeIncomingWrongs==='function'){RP.consumeIncomingWrongs('english',kid,c);}}return {ok:true};});}
+    c.history.push(clone(prevHist));c.round++;c.responses={};c.drafts={};c.completedAt='';c.dueDate='';c.reflection='';c.readDone=false;c.questionHints={};c.questionHelp={};c.usedHintCount=0;c.hintExamples={};c.hintUsed=false;c.teaching={stage:'concepts',example:0,practiceCount:1,selfCheck:'',visited:{}};delete c.reviewQuestions;delete c.cooldownMeta;delete c.routedDueRestore;c.incomingWrongs=[];if(id.slice(0,2)==='K:' && isUnifiedEnglishLesson(id.slice(2)) && global.Subjects && typeof Subjects.buildReviewQuestions==='function'){var kid=id.slice(2),RP=global.ReviewPolicy,prof=(RP && typeof RP.getReviewRoundProfile==='function')?RP.getReviewRoundProfile('english',kid,c):null;if(RP && typeof RP.getIncomingWrongs==='function' && (!prof || prof.mode!=='cooldown-reset')){c.incomingWrongs=RP.getIncomingWrongs('english',kid,c);}if(!global.StudyPacks || !StudyPacks.needs(kid)){c.reviewQuestions=Subjects.buildReviewQuestions('english',kid,c);if(RP && typeof RP.consumeIncomingWrongs==='function'){RP.consumeIncomingWrongs('english',kid,c);}}}return {ok:true};});}
   function previousRoundSummary(id){
     if(id.slice(0,2)!=='K:' || !global.Subjects || typeof Subjects.previousRoundSummary!=='function')return null;
     var kid=id.slice(2);

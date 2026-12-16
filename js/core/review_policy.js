@@ -71,6 +71,8 @@
     if (u && u.routed_questions && u.routed_questions[qid]) return u.routed_questions[qid];
     var qb = global.QUESTION_BANK5;
     if (qb && qb.by_id && qb.by_id[qid]) return qb.by_id[qid];
+    var scoped = global.StudyPacks && StudyPacks.bankQuestion(qid);
+    if (scoped) return scoped;
     if (sid === 'english' && global.COURSE_CONTENT && global.COURSE_CONTENT.questions && global.COURSE_CONTENT.questions[qid]) {
       return global.COURSE_CONTENT.questions[qid];
     }

@@ -2,11 +2,22 @@
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const {parseHTML}=require('linkedom');
 const root=path.resolve(__dirname,'../..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8');
-// 按入口顺序模拟资源就绪后的页面。只缓存编译结果，课程和示范对象必须在各用例内独立生成。
+// 按入口顺序模拟资源就绪后的页面。本组覆盖业务与界面，不使用网络。
+// 使用完整的权威夹具替代按课传输；真实包与该夹具的逐课等值、路由过期、重试由 study-pack-delivery.cjs 验证。
 const scripts = new Map();
+const parts = rel => JSON.parse(fs.readFileSync(path.join(root,rel),'utf8').split(' = ')[1].trim().replace(/;$/, '')).modules.map(x=>x.path);
+const scienceFixture = ['js/data/scienceGuideSeed.js','js/data/scienceBaseModuleManifest.js','js/data/scienceModuleManifest.js',
+  'js/core/science-guide-modules.js',...parts('js/data/scienceBaseModuleManifest.js'),
+  ...parts('js/data/scienceModuleManifest.js'),'js/core/science-guide-modules-finish.js'];
 const files = Array.from(parseHTML(html).document.querySelectorAll('script[src],script[type="application/x-lazy-data"]'),
   node => (node.getAttribute('src') || node.getAttribute('data-url')).split('?')[0])
-  .filter(file => file.startsWith('js/') && file !== 'js/core/storage_db.js' && file !== 'js/ui/app.js');
+  .filter(file => file.startsWith('js/') && file !== 'js/core/storage_db.js' && file !== 'js/ui/app.js')
+  .flatMap(file => {
+    if (file === 'js/data/studyCatalog.js') return ['js/data/unifiedLessons.js'];
+    if (file === 'js/core/study_packs.js') return [];
+    if (file === 'js/ui/pages-dashboard.js') return [...scienceFixture,file];
+    return [file];
+  });
 function prepareDOM(dom) {
   // linkedom 的单选下拉框只提供读取，补齐浏览器赋值行为。
   const proto = dom.HTMLSelectElement.prototype;

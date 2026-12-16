@@ -1334,11 +1334,18 @@
       if (!unifiedLesson(id)) return null;
       var c = context(id);
       if (!(c.round > 1)) return null;
+      if (global.StudyPacks && StudyPacks.needs(id)) return c.reviewQuestions || null;
       if (Array.isArray(c.reviewQuestions) && c.reviewQuestions.length) {
         return sanitizeReviewQuestions(sid, id, c) || c.reviewQuestions;
       }
       var picked = buildReviewQuestions(sid, id, c);
       c.reviewQuestions = picked;
+      // 从首页起轮时可能尚未到课；资料齐后才冻结题单并接收错题。
+      if (global.StudyPacks && !c.incomingReconciled &&
+          global.ReviewPolicy && ReviewPolicy.consumeIncomingWrongs) {
+        ReviewPolicy.consumeIncomingWrongs(sid, id, c);
+        Store.save();
+      }
       return picked;
     }
     function requiredQuestionIds(id) {
@@ -2467,9 +2474,11 @@
           if (RP && typeof RP.getIncomingWrongs === 'function' && (!prof || prof.mode !== 'cooldown-reset')) {
             nextCtx.incomingWrongs = RP.getIncomingWrongs(sid, id, nextCtx);
           }
-          nextCtx.reviewQuestions = buildReviewQuestions(sid, id, nextCtx);
-          if (RP && typeof RP.consumeIncomingWrongs === 'function') {
-            RP.consumeIncomingWrongs(sid, id, nextCtx);
+          if (!global.StudyPacks || !StudyPacks.needs(id)) {
+            nextCtx.reviewQuestions = buildReviewQuestions(sid, id, nextCtx);
+            if (RP && typeof RP.consumeIncomingWrongs === 'function') {
+              RP.consumeIncomingWrongs(sid, id, nextCtx);
+            }
           }
         }
         state().contexts[id] = nextCtx;

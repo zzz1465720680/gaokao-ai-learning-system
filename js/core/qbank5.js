@@ -66,6 +66,7 @@
     /* 优先走构建器倒排索引（含副知识点 secondary_ids）；索引缺失时回退全扫描。 */
     byKnowledge: function (sid, kid) {
       var b = bank();
+      if (!b && global.StudyPacks) return StudyPacks.bankFor(kid, 'linked', sid);
       var idx = b && b.indexes && b.indexes.by_knowledge;
       var byId = b && b.by_id;
       if (idx && byId) {
@@ -86,6 +87,7 @@
     /* 按最晚解锁课（unlock_kid）查询：所有考察知识点在课表中均不晚于 unlockKid 的题目。 */
     byUnlock: function (sid, unlockKid) {
       var b = bank();
+      if (!b && global.StudyPacks) return StudyPacks.bankFor(unlockKid, 'unlocked', sid);
       var idx = b && b.indexes && b.indexes.by_unlock;
       var byId = b && b.by_id;
       if (idx && byId) {

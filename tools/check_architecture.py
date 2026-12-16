@@ -89,27 +89,31 @@ def check_a1_index_order():
     i_bio = idx('js/data/biology.js')
     i_chi = idx('js/data/chinese.js')
     i_conn = idx('js/data/subjectConnections.js')
-    i_uni = idx('js/data/unifiedLessons.js')
+    i_uni = idx('js/data/studyCatalog.js')
+    i_pack = idx('js/core/study_packs.js')
     i_subj = idx('js/core/subjects.js')
     i_rsel = idx('js/core/review_selector.js')
     i_qb5 = idx('js/core/qbank5.js')
     i_dom = idx('js/ui/dom.js')
     i_life = idx('js/ui/page-lifecycle.js')
-    i_seed = idx('js/data/scienceGuideSeed.js')
-    i_fin = idx('js/core/science-guide-modules-finish.js')
     i_app = idx('js/ui/app.js')
 
     if i_store >= 0 and i_async >= 0 and not (i_store < i_async):
         errs.append('js/core/async_utils.js 必须位于 js/core/store.js 之后')
     if min(i_eng, i_rpol, i_cc) >= 0 and not (i_eng < i_rpol < i_cc):
         errs.append('核心加载序违规：必须满足 engine.js < review_policy.js < course_content.js')
-    if min(i_bio, i_chi, i_conn, i_uni, i_subj) >= 0:
-        if not (i_bio < i_chi < i_conn < i_uni < i_subj):
-            errs.append('数据加载序违规：必须满足 biology.js < chinese.js < subjectConnections.js < unifiedLessons.js < subjects.js')
+    if min(i_bio, i_chi, i_conn, i_uni, i_pack, i_subj) >= 0:
+        if not (i_bio < i_chi < i_conn < i_uni < i_pack < i_subj):
+            errs.append('数据加载序违规：必须满足学科数据 < studyCatalog.js < study_packs.js < subjects.js')
     if min(i_subj, i_rsel, i_qb5) >= 0 and not (i_subj < i_rsel < i_qb5):
         errs.append('核心加载序违规：必须满足 subjects.js < review_selector.js < qbank5.js')
-    if i_uni >= 0 and i_seed >= 0 and i_fin >= 0 and (i_seed <= i_uni <= i_fin):
-        errs.append('js/data/unifiedLessons.js 严禁插入旧理科指纹区间 [scienceGuideSeed.js, science-guide-modules-finish.js]')
+    excluded = {'js/data/unifiedLessons.js', 'js/data/questionBank5.js',
+                'js/data/scienceGuideSeed.js', 'js/data/scienceGuides.js',
+                'js/core/science-guide-modules.js', 'js/core/science-guide-modules-finish.js'}
+    if any(rel in excluded or rel.startswith(('js/data/science-modules/', 'js/data/study-packs/')) for rel in scripts):
+        errs.append('首屏不得执行整课、整库、旧理科模块或单课数据；按课包只能由固定清单加载')
+    if not re.search(r'data-lazy-key="questionBank5"[^>]*data-url="js/data/questionBank5\.js\?v=', html):
+        errs.append('完整真题库必须仍可由显式题库入口按版本加载')
     if i_dom >= 0 and i_life >= 0 and not (i_dom < i_life):
         errs.append('js/ui/page-lifecycle.js 必须位于 js/ui/dom.js 之后')
     if i_app >= 0 and i_app != len(scripts) - 1:
