@@ -336,11 +336,15 @@ def main():
     parser.add_argument('--build-index', action='store_true', help='生成 content/question_bank/index.json 索引表')
     parser.add_argument('--require-provenance', action='store_true', default=True,
                         help='origin=sourced 必须带完整原卷溯源字段（默认已开启）')
+    parser.add_argument('--public-schema', action='store_true',
+                        help='只验公开材料和来源字段，不读取原卷索引，不写入任何文件')
     args = parser.parse_args()
+    if args.public_schema and args.build_index:
+        parser.error('--public-schema 不能与 --build-index 同时使用')
 
     global REQUIRE_PROVENANCE, RAW_PAPERS
     REQUIRE_PROVENANCE = True
-    RAW_PAPERS = load_raw_papers()
+    RAW_PAPERS = {} if args.public_schema else load_raw_papers()
 
     targets = [args.subject] if args.subject else VALID_SUBJECTS
     subject_kids, base_kid_counts = load_subject_kids_and_counts()
@@ -447,7 +451,7 @@ def main():
                 f'[不变量违背] 知识点 {kid} 在全库仅有 {total_avail} 道题（必须至少 2 道以支撑错题换题补习）'
             )
 
-    print(f"{'学科':<10} | {'文件数':<6} | {'总题量':<6} | {'真实来源 (sourced)':<18} | {'题型分布'}")
+    print(f"{'学科':<10} | {'文件数':<6} | {'总题量':<6} | {'标记来源 (sourced)':<18} | {'题型分布'}")
     print('-' * 65)
     for sid in targets:
         st = stats[sid]
@@ -468,7 +472,11 @@ def main():
             print(f'  ... 以及另外 {len(all_errors) - 20} 项错误')
         sys.exit(1)
     else:
-        print('✅ 题库储备池校验全部通过（结构、原卷溯源、好题规范、配图命名、知识点 >=2 题不变量均合规）！')
+        print('✅ 题库储备池校验全部通过（结构、来源字段、好题规范、配图命名、知识点至少 2 题不变量）。')
+        if RAW_PAPERS:
+            print('原卷索引：已比对元数据；逐题原文仍需单独审计。')
+        else:
+            print('原卷索引与逐题原文：未核对。')
         if args.build_index:
             idx_file = os.path.join(QB_DIR, 'index.json')
             payload = {

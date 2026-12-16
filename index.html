@@ -10,7 +10,7 @@
 <style id="bootSplashCritical">html.boot-splash-on,html.boot-splash-on body{margin:0;padding:0}html.boot-splash-on:not(.boot-leaving-bg),html.boot-splash-on:not(.boot-leaving-bg) body{background:#e2e9e7;overflow:hidden}html.boot-splash-waiting #app{visibility:hidden}.app-boot-splash{position:fixed;inset:0;z-index:9999;background:#e2e9e7}</style>
 <link rel="preload" as="image" type="image/webp" href="assets/boot-splash-hero.webp?v=20261126-splash-4" media="(min-width: 641px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="assets/boot-splash-mobile.webp?v=20261126-splash-4" media="(max-width: 640px)" fetchpriority="high">
-<link rel="stylesheet" href="css/boot-splash.css?v=20261204-perf-1">
+<link rel="stylesheet" href="css/boot-splash.css?v=20261216-real-stages-1">
 <link rel="stylesheet" href="css/style.css?v=20261209-text-sel-1" media="print" onload="this.media='all'" data-defer-css data-startup-css>
 <link rel="stylesheet" href="css/course-content.css?v=20261208-lamp-iso-1" media="print" onload="this.media='all'" data-defer-css>
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css" media="print" onload="this.media='all'" data-defer-css>
@@ -36,7 +36,7 @@
 </head>
 <body>
 
-<div id="appBootSplash" class="app-boot-splash" role="status" aria-live="polite" aria-busy="true" aria-label="系统正在加载">
+<div id="appBootSplash" class="app-boot-splash" role="region" aria-label="学习系统开屏" data-stage="starting">
   <div class="boot-scene" aria-hidden="true">
     <picture class="boot-picture">
       <source media="(max-width: 640px)" srcset="assets/boot-splash-mobile.webp?v=20261126-splash-4" type="image/webp">
@@ -47,13 +47,13 @@
 
   <div class="boot-topbar">
     <div class="boot-brand">高考 AI 备考</div>
-    <div class="boot-subjects" aria-label="六科载入进度">
-      <span class="boot-subj" data-idx="0">语文</span>
-      <span class="boot-subj" data-idx="1">数学</span>
-      <span class="boot-subj" data-idx="2">英语</span>
-      <span class="boot-subj" data-idx="3">物理</span>
-      <span class="boot-subj" data-idx="4">化学</span>
-      <span class="boot-subj" data-idx="5">生物</span>
+    <div class="boot-subjects" aria-label="六科学习">
+      <span class="boot-subj">语文</span>
+      <span class="boot-subj">数学</span>
+      <span class="boot-subj">英语</span>
+      <span class="boot-subj">物理</span>
+      <span class="boot-subj">化学</span>
+      <span class="boot-subj">生物</span>
     </div>
   </div>
 
@@ -63,23 +63,21 @@
     </div>
     <p class="boot-subtitle">2027 福建六科循序备考，今天从清晨书桌开始。</p>
     <div class="boot-action-wrap">
-      <button type="button" class="boot-anchor" id="bootAnchorBtn">
-        <span class="boot-fill" aria-hidden="true"></span>
-        <span class="boot-fill-edge" aria-hidden="true"></span>
+      <button type="button" class="boot-anchor" id="bootAnchorBtn" aria-label="就绪后进入书桌">
         <span class="boot-anchor-face boot-meter">
-          <span class="boot-stage-text">准备今日学习空间</span>
-          <span class="boot-pct">0%</span>
+          <span class="boot-stage-text" aria-hidden="true">正在启动学习系统</span>
         </span>
         <span class="boot-anchor-face boot-ready-face">
           <span class="boot-countdown">距 2027 高考 <b class="boot-days">0</b> 天 · 进入书桌</span>
           <span class="boot-ready-fallback">书桌已就绪 · 进入书桌</span>
         </span>
       </button>
-      <p class="boot-skip">点击或按任意键立即进入</p>
+      <span class="boot-stage-live" role="status" aria-atomic="true">正在启动学习系统</span>
+      <p class="boot-skip">书桌就绪后自动进入</p>
     </div>
   </div>
 </div>
-<script src="js/ui/boot-splash.js?v=20261208-fast-boot-1"></script>
+<script src="js/ui/boot-splash.js?v=20261216-real-stages-1"></script>
 
 <div id="app">
 
@@ -271,6 +269,6 @@
 <script type="application/x-lazy-data" data-lazy-key="extracurricular" data-url="js/data/extracurricularData.js?v=20261203-crypto-v2"></script>
 <script src="js/ui/pages-extracurricular.js?v=20261203-glm54-1" defer></script>
 <script src="js/ui/scene-backdrop.js?v=20261209-banana3-25d-5" defer></script>
-<script src="js/ui/app.js?v=20261216-study-pack-1" defer></script>
+<script src="js/ui/app.js?v=20261216-real-stages-1" defer></script>
 </body>
 </html>

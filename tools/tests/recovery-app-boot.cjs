@@ -1,12 +1,178 @@
-/* Actual app.js startup, routing and chrome in controlled DOM/localStorage.
-   IndexedDB is omitted; select.value is adapted to standard browser semantics.
-   Local AI availability is simulated offline; no network call is made. */
-const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
-const {runtime,click,tick,root,clone}=require('./recovery-dom-runtime.cjs');
-async function boot(mem){const c=runtime({mem:mem||{}});c.addEventListener=(...args)=>c.document.defaultView.addEventListener(...args);c.fetch=async()=>{throw Error('Offline test, no network')};c.matchMedia=()=>({matches:false,addEventListener(){}});const sample=c.document.getElementById('subjectSelect');let proto=Object.getPrototypeOf(sample);while(proto&&!Object.getOwnPropertyDescriptor(proto,'value'))proto=Object.getPrototypeOf(proto);const descriptor=Object.getOwnPropertyDescriptor(proto,'value');if(!descriptor.set)Object.defineProperty(proto,'value',{configurable:true,get:descriptor.get,set(value){for(const option of this.options)option.selected=option.value===String(value);}});vm.runInContext(fs.readFileSync(path.join(root,'js/ui/app.js'),'utf8'),c,{filename:'js/ui/app.js'});await tick();await tick();return c;}
-function healthy(c){assert.ok(!c.document.querySelector('.report'),'App render must not fall back to an error panel');assert.ok(c.document.getElementById('pageTitle').textContent);}
-const tests=[];const test=(name,run)=>tests.push({name,run});
-test('The real app boots offline with usable navigation, save chrome and reading theme',async()=>{const c=await boot();healthy(c);assert.equal(c.App.current(),'today');assert.equal(c.document.getElementById('pageTitle').textContent,'今天');assert.equal(c.document.documentElement.dataset.theme,'light');assert.equal(c.document.documentElement.dataset.paper,'true');assert.ok(c.document.getElementById('footSave').textContent.includes('自动保存'));assert.equal(c.Store.get().question_attempts.length,0);for(const page of ['courses','records','settings','today']){c.App.go(page);healthy(c);assert.equal(c.App.current(),page);assert.equal(c.Store.get().ui.lastPage,page);}});
-test('Real routing mounts an English explanation before practice and retains its draft',async()=>{const c=await boot(),id='K:FILL-0005';c.Store.get().ui.contentContext=id;c.App.go('courseStudy');healthy(c);assert.equal(c.Subjects.active(),'english');assert.equal(c.document.querySelectorAll('.course-question').length,0);click(c,'03 自己做');healthy(c);const q=c.CourseContent.questions(id)[0],before=clone(c.Store.get().question_attempts);const input=c.document.querySelector('.course-question textarea');assert.ok(input);input.value='my pending response';input.dispatchEvent(new c.Event('input'));c.App.go('today');c.App.go('courseStudy');healthy(c);assert.equal(c.document.querySelector('.course-question textarea').value,'my pending response');assert.equal(c.CourseContent.context(id).drafts[q.id],'my pending response');assert.deepEqual(clone(c.Store.get().question_attempts),before);});
-test('Real subject routing and theme controls do not replace stored learning records',async()=>{const c=await boot();c.Subjects.select('biology');c.Store.get().ui.studySubject='biology';c.Store.get().ui.subjectLessons={biology:'BIO-GENE-0011'};c.App.go('subjectStudy');await tick();await tick();healthy(c);assert.equal(c.Subjects.active(),'biology');assert.ok(c.document.querySelector('.linkage-diagram'));assert.equal(c.document.querySelectorAll('.physics-question').length,0);const before=clone(c.SubjectLearning.get('biology').context('BIO-GENE-0011'));for(let i=0;i<2;i++)c.document.getElementById('themeBtn').dispatchEvent(new c.Event('click'));assert.equal(c.document.documentElement.dataset.theme,'dark');assert.deepEqual(clone(c.SubjectLearning.get('biology').context('BIO-GENE-0011')),before);c.App.go('settings');const checkbox=[...c.document.querySelectorAll('input[type="checkbox"]')].find(x=>x.parentNode.textContent.includes('轻纸纹'));assert.ok(checkbox);checkbox.checked=false;checkbox.dispatchEvent(new c.Event('change'));assert.equal(c.document.documentElement.dataset.paper,'false');assert.equal(c.Store.get().question_attempts.length,0);});
-(async()=>{const results=[];for(const {name,run} of tests){try{await run();results.push({name,passed:true});console.log('PASS '+name);}catch(error){results.push({name,passed:false,error:error.stack});console.error('FAIL '+name+'\n'+error.stack);}}const report={scope:'Actual app.js startup with controlled DOM/localStorage and simulated offline AI. No real browser, IndexedDB or Windows claim.',passed:results.filter(x=>x.passed).length,total:results.length,results};fs.writeFileSync(path.join(root,'docs/recovery/app-boot-tests.json'),JSON.stringify(report,null,2)+'\n');if(report.passed!==report.total)process.exitCode=1;})();
+
+'use strict';
+// 真实浏览器启动、读课、保存及关闭重开检查。只使用独立测试档案，不连接日用代理。
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { chromium } = require('playwright-core');
+const root = fs.realpathSync(path.resolve(__dirname, '../..'));
+const origin = 'https://gaokao-offline-check.test';
+const courseId = 'PHY-EXP-0001';
+const note = '浏览器自检合成便签：复查量程后再判断。';
+const temp = fs.realpathSync(os.tmpdir());
+const profile = fs.mkdtempSync(path.join(temp, 'gaokao-startup-check-'));
+const options = { headless: true, viewport: { width: 1360, height: 900 }, reducedMotion: 'reduce',
+  serviceWorkers: 'block', args: ['--disable-background-networking'] };
+if (process.env.GAOKAO_CHROMIUM) options.executablePath = process.env.GAOKAO_CHROMIUM;
+else if (process.platform === 'win32') options.channel = 'msedge';
+
+async function isolated() {
+  const browser = await chromium.launchPersistentContext(profile, options);
+  await browser.route('**/*', async function (route) {
+    const url = new URL(route.request().url());
+    let f;
+    try { f = decodeURIComponent(url.pathname).replace(/^\/+/, '') || 'index.html'; }
+    catch (e) { return route.abort(); }
+    if (url.origin !== origin || route.request().method() !== 'GET' || f.includes('\\') ||
+        !/^(?:index\.html$|(?:assets|js|css)\/)/.test(f) || f.split('/').includes('..')) return route.abort();
+    const filename = path.resolve(root, f);
+    try {
+      const actual = fs.realpathSync(filename);
+      if (!actual.startsWith(root + path.sep) || !fs.statSync(actual).isFile()) return route.abort();
+      return route.fulfill({ path: actual });
+    } catch (e) { return route.abort(); }
+  });
+  await browser.addInitScript(function () {
+    const values = [];
+    window.__gaokaoBootStages = values;
+    function record(s) { if (s && values[values.length - 1] !== s) values.push(s); }
+    new MutationObserver(function (rows) {
+      let last = null;
+      for (const m of rows) {
+        if (m.type === 'attributes' && m.target.id === 'appBootSplash') {
+          record(m.oldValue);
+          last = m.target;
+        } else if (m.type === 'childList') {
+          for (const child of m.addedNodes) if (child.id === 'appBootSplash') {
+            record('starting');
+            last = child;
+          }
+        }
+      }
+      if (last) record(last.getAttribute('data-stage'));
+    }).observe(document, { subtree: true, childList: true, attributes: true, attributeOldValue: true, attributeFilter: ['data-stage'] });
+  });
+  return browser;
+}
+
+async function openToday(browser, checkStages) {
+  const page = browser.pages()[0] || await browser.newPage();
+  const uncaught = [];
+  page.on('pageerror', err => uncaught.push(err.message));
+  await page.goto(origin + '/index.html', { waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => window.App?.current() === 'today' && window.BootSplash && !BootSplash.isActive());
+  const skip = page.getByRole('button', { name: '先看看今日安排', exact: true });
+  if (await skip.isVisible()) await skip.click();
+  await page.locator('#nav [data-page="courses"]').waitFor({ state: 'visible' });
+  await page.waitForFunction(() => !FocusMode.isWelcomeOpen());
+  if (checkStages) {
+    const stages = await page.evaluate(() => window.__gaokaoBootStages);
+    for (const state of ['starting', 'records', 'desk', 'ready']) assert.ok(stages.includes(state), JSON.stringify(stages));
+    assert.equal(await page.locator('#appBootSplash').count(), 0);
+    assert.equal(await page.locator('.boot-pct').count(), 0);
+    // 主题跟随当前时段；首页可能不显示主题开关，不固定假设为浅色。
+    assert.match(await page.locator('html').getAttribute('data-theme') || '', /^(?:light|dark)$/);
+  }
+  return { page, uncaught };
+}
+
+async function openFormalPhysics(page) {
+  await page.locator('#nav [data-page="courses"]').click();
+  const name = await page.evaluate(id => Subjects.catalog('physics', 'lessons').find(x => x.id === id)?.title, courseId);
+  assert.ok(name, '目录中缺少自检课程');
+  await page.getByRole('searchbox', { name: '搜索课程库' }).fill(name);
+  await page.locator('[data-course-id="physics:' + courseId + '"] button').click();
+  await page.waitForFunction(() => App.current() === 'physicsStudy' && !!document.querySelector('.lesson-section p'));
+  await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')));
+  assert.ok(await page.locator('#view .katex').count() > 1);
+  assert.equal(await page.locator('#view .katex-error').count(), 0);
+  assert.equal(await page.evaluate(() => !!window.QUESTION_BANK5), false);
+}
+async function markOneStroke(page) {
+  await page.locator('#scratchpadBtn').click();
+  const canvas = page.locator('#scratchpadCanvas');
+  await canvas.waitFor({ state: 'visible' });
+  const b = await canvas.boundingBox();
+  assert.ok(b && b.width > 120 && b.height > 105);
+  await page.mouse.move(b.x + 62, b.y + 55);
+  await page.mouse.down();
+  await page.mouse.move(b.x + 128, b.y + 83, { steps: 10 });
+  await page.mouse.up();
+  assert.equal(await page.evaluate(() => Scratchpad.getState().strokeCount), 1);
+  await page.evaluate(() => Scratchpad.flushSave());
+  await page.locator('#scratchpadBtn').click();
+}
+function savedInk(page) {
+  return page.evaluate(() => {
+    const state = Scratchpad.getState(), key = state.contextKey;
+    const entry = JSON.parse(localStorage.getItem('gk.scratchpad.v1') || '{}').courses?.[key];
+    return { count: state.strokeCount, geometry: entry?.pages?.[entry.pageIndex]?.strokes || [] };
+  });
+}
+function reading(page) {
+  return page.evaluate(() => ({
+    y: Math.round(scrollY),
+    heading: [...document.querySelectorAll('.lesson-section h3')]
+      .filter(x => x.getBoundingClientRect().top < 320).pop()?.textContent || ''
+  }));
+}
+
+(async function () {
+  let first, second;
+  try {
+    first = await isolated();
+    const a = await openToday(first, true);
+    console.log('✅ 实际开屏与首页：真实阶段、可点击导航、主题初始化');
+    await openFormalPhysics(a.page);
+    await markOneStroke(a.page);
+    await a.page.evaluate(value => FocusMode.saveNotes(value, []), note);
+    await a.page.evaluate(() => {
+      window.dispatchEvent(new WheelEvent('wheel', { deltaY: 1 }));
+      window.scrollTo({ top: 1800, behavior: 'instant' });
+    });
+    await a.page.waitForFunction(() => Math.abs(scrollY - 1800) < 50);
+    await a.page.evaluate(() => StudyExperience.captureNow());
+    const position = await reading(a.page);
+    assert.ok(position.heading);
+    // 与应用的保存顺序相同：先收齐草稿，再等待主学习记录的 IndexedDB 确认。
+    const result = await a.page.evaluate(async () => {
+      const draft = await PageLifecycle.flushAllDraftsAsync();
+      if (!draft.ok) return { ok: false, error: draft.error };
+      return Store.flush({ reason: 'close', waitMobileSync: false });
+    });
+    assert.ok(result?.ok && !result.pending, result?.error || '未确认主学习记录落盘');
+    const ink = await savedInk(a.page);
+    assert.equal(ink.count, 1);
+    assert.equal(ink.geometry.length, 1);
+    assert.deepEqual(a.uncaught, []);
+    console.log('✅ 实际正课：正文与公式、草稿纸、保存便签和阅读位置');
+    await first.close();
+    first = null;
+
+    second = await isolated();
+    const b = await openToday(second, false);
+    assert.equal(await b.page.evaluate(() => FocusMode.readNotes().text), note);
+    await b.page.getByRole('button', { name: '继续上次学习', exact: true }).first().click();
+    await b.page.waitForFunction(() => App.current() === 'physicsStudy' && !!document.querySelector('.lesson-section p'));
+    await b.page.evaluate(() => window.dispatchEvent(new Event('beforeprint')));
+    await b.page.waitForFunction(y => Math.abs(scrollY - y) < 140, position.y);
+    assert.equal((await reading(b.page)).heading, position.heading);
+    assert.deepEqual(await savedInk(b.page), ink);
+    await b.page.locator('#scratchpadBtn').click();
+    assert.ok(await b.page.evaluate(() => Scratchpad._exportDataUrl().length > 500));
+    assert.deepEqual(b.uncaught, []);
+    console.log('✅ 关闭整个测试浏览器再重开：续读同一小节，便签及笔迹可读回');
+  } finally {
+    if (first) await first.close();
+    if (second) await second.close();
+    // 只删除本次在系统临时目录创建的唯一测试档案，绝不触及日用浏览器。
+    const own = fs.realpathSync(profile);
+    assert.equal(path.dirname(own), temp);
+    assert.ok(path.basename(own).startsWith('gaokao-startup-check-'));
+    fs.rmSync(own, { recursive: true, force: true, maxRetries: 3 });
+  }
+})().catch(error => {
+  console.error(error.stack || error);
+  process.exitCode = 1;
+});

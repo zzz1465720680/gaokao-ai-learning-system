@@ -170,11 +170,11 @@ html.boot-splash-on .focus-welcome-overlay,
   transition: transform .42s var(--boot-ease), opacity .36s var(--boot-ease);
 }
 
-.boot-subj.is-lit {
+.app-boot-splash.is-ready .boot-subj {
   color: var(--boot-ink);
 }
 
-.boot-subj.is-lit::after {
+.app-boot-splash.is-ready .boot-subj::after {
   transform: scaleX(1);
   opacity: .9;
 }
@@ -284,39 +284,6 @@ html.boot-splash-on .focus-welcome-overlay,
   outline-offset: 3px;
 }
 
-.boot-fill {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(90deg, rgba(255, 255, 255, .06) 0%, rgba(184, 232, 214, .22) 100%);
-  transform-origin: 0 50%;
-  transform: scaleX(0);
-  will-change: transform, opacity;
-  transition: transform .28s linear, opacity .42s var(--boot-ease);
-}
-
-.boot-fill-edge {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2.5px;
-  pointer-events: none;
-  background: linear-gradient(90deg, #88cbb4 0%, var(--boot-gold) 100%);
-  transform-origin: 0 50%;
-  transform: scaleX(0);
-  will-change: transform, opacity;
-  transition: transform .28s linear, opacity .42s var(--boot-ease);
-}
-
-.app-boot-splash.is-ready .boot-fill {
-  opacity: .16;
-}
-
-.app-boot-splash.is-ready .boot-fill-edge {
-  opacity: .92;
-}
-
 .boot-anchor-face {
   position: relative;
   z-index: 1;
@@ -326,12 +293,20 @@ html.boot-splash-on .focus-welcome-overlay,
 .boot-meter {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+  justify-content: center;
   width: 100%;
   opacity: 1;
   transform: none;
   transition: opacity .34s var(--boot-ease), transform .34s var(--boot-ease);
+}
+
+.boot-stage-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .boot-stage-text {
@@ -339,15 +314,6 @@ html.boot-splash-on .focus-welcome-overlay,
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-.boot-pct {
-  font-size: 14px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: var(--boot-gold);
-  letter-spacing: .02em;
-  flex-shrink: 0;
 }
 
 .boot-ready-face {

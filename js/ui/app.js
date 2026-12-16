@@ -710,7 +710,7 @@
   }
 
   /**
-   * 开屏揭幕：优先交给 BootSplash（js/ui/boot-splash.js）演完「满格 + 倒计时 + 破晓揭幕」，
+   * 开屏揭幕：优先交给 BootSplash（js/ui/boot-splash.js）在确认应用状态后揭幕，
    * 揭幕前通过 onBeforeReveal 挂载目标覆层（避免底层今天页一闪而过），揭幕后再执行 onDone。
    * 可重复调用（boot() 的 finally 兜底），回调只会执行一次。
    */
@@ -736,7 +736,7 @@
         daysLeft = computeDaysLeft(S0, (S0 && S0.settings && S0.settings.todayOverride) ? Engine.overall() : null);
       } catch (e) { daysLeft = null; }
       try {
-        BootSplash.finish({ daysLeft: daysLeft, onBeforeReveal: beforeReveal, onDone: done });
+        BootSplash.finish({ ready: opts.ready === true, daysLeft: daysLeft, onBeforeReveal: beforeReveal, onDone: done });
         return;
       } catch (e2) { /* 降级为直接移除 */ }
     }
@@ -763,7 +763,9 @@
       nav = document.getElementById('nav');
       sidebar = document.getElementById('sidebar');
 
+      if (global.BootSplash && typeof BootSplash.setPhase === 'function') BootSplash.setPhase('records');
       await Store.initialize();
+      if (global.BootSplash && typeof BootSplash.setPhase === 'function') BootSplash.setPhase('desk');
       var stylesPromise = waitForAppStyles();
       if (stylesPromise) await stylesPromise;
       Store.subscribe(function (st, meta) {
@@ -897,6 +899,7 @@
 
     // 在开屏破晓揭幕前先就位「入座自习」开场仪式，让虹膜直接揭开最终画面、杜绝底层「今天」页闪烁；揭幕后聚焦主按钮
     dismissBootSplash({
+      ready: true,
       onBeforeReveal: function () {
         if (global.FocusMode && typeof FocusMode.maybeShowLaunchGate === 'function') {
           if (FocusMode.maybeShowLaunchGate(current === 'today' ? (startHash || '') : current)) {

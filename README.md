@@ -17,10 +17,14 @@
 | 仅启动本地服务（浏览器调试） | `python server/ai_server.py --port 8899 --open-browser` |
 | 纯离线打开（客观题与阅读可用） | 直接用浏览器打开 [`index.html`](index.html) |
 | 全量重建离线数据层 | `python -X utf8 tools/build_all.py` |
-| 题库一键验收门禁 | `python -X utf8 tools/qbank_gate.py` |
+| 公开仓题库、构建与课包自检 | `python -X utf8 tools/qbank_gate.py --public`（原卷未核对） |
+| 完整题库入库验收 | `python -X utf8 tools/qbank_gate.py`（需要本机持有完整原卷资料） |
+| 浏览器启动、续读和保存自检 | `node tools/tests/recovery-app-boot.cjs` |
 | 课程规范检查与预览索引同步 | `python -X utf8 tools/check_lessons.py --render-preview` |
 | 仓库卫生与文档事实同步门禁 | `python -X utf8 tools/check_repo_hygiene.py --sync-facts` |
 | 全仓架构规范自动门禁（A1–A10） | `python -X utf8 tools/check_architecture.py` |
+
+浏览器自检需要测试环境里可用的 `playwright-core`，不增加应用运行依赖。Windows 默认用已安装的 Edge；其他系统可将 `GAOKAO_CHROMIUM` 指向本机 Chromium 可执行文件，或使用 Playwright 已安装的 Chromium。每次从隔离空档案启动，用合成记录验证「首页 → 课程库 → 正课 → 保存 → 关闭重开」，不访问日用浏览器档案或线上 AI。该自检不等同于 Windows WebView2 原生关窗验收。
 
 > **在线 AI 配置说明**：系统支持任意兼容 **OpenAI Chat Completions** 协议的模型服务。启动本地服务或桌面客户端后，在「设置」页填写服务商的 `Base URL`、`API Key` 与 `Model` 即可启用划词问 AI、填空/大题批改与语文轨 2 诊断（勾选「记住密钥」时经 Windows DPAPI 加密保存在本机 `server/data/ai_config.bin`，绝不写入前端源码或仓库）。
 
